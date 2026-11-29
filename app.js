@@ -706,6 +706,7 @@ function resetScreenPos(name) {
   else if (name === 'vizmore') top('vzMoreWrap');
   else if (name === 'heatmap') top('vzHeatWrap');
   else if (name === 'sizeup') top('vzSizeWrap');
+  else if (name === 'poetry') top('pzWrap');
   else if (name === 'saved') top('svWrap');
   else if (name === 'plans') top('plWrap');
   else if (name === 'search') top('seWrap');
@@ -772,6 +773,7 @@ function goToScreen(name) {
   if (name === 'search') { try { Search.render(); } catch (e) { /* ignore */ } }
   if (name === 'parallels') { try { if (prevScreen === 'more') Par.reset(); } catch (e) { /* ignore */ } try { Cmp.show(); } catch (e) { try { Par.render(); } catch (e2) { /* ignore */ } } }
   if (name === 'genealogy') { try { Gen.render(); } catch (e) { /* ignore */ } }
+  if (name === 'poetry') { try { PoetryViz.render(); } catch (e) { /* ignore */ } }
   if (name === 'timeline') {
     renderTimeline();
   }

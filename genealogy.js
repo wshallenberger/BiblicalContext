@@ -20,7 +20,7 @@
   function nodeBtn(id) {
     var n = data.nodes[id], tag = n.r.m && n.r.l ? 'b' : n.r.m ? 'm' : 'l';
     var w = (n.w || []).map(function (x) { return '<span class="ge-w" data-w="' + esc(x.n) + '">♀ ' + esc(x.n) + '</span>'; }).join('');
-    return '<li><button type="button" class="ge-n t-' + tag + '" data-id="' + id + '"><span class="ge-nm">' + esc(n.n) + '</span>' + (n.a ? '<small>' + esc(n.a) + '</small>' : '') + '</button>' + w + '</li>';
+    return '<li><button type="button" class="ge-n t-' + tag + '" data-id="' + id + '"><span class="ge-nm">' + esc(n.n) + '</span>' + (n.a ? '<small>' + esc(n.a) + '</small>' : '') + (n.fam ? '<span class="ge-fk" title="Family in Genesis">+ family</span>' : '') + '</button>' + w + '</li>';
   }
   function colHtml(c) {
     var g = c.g;
@@ -73,6 +73,12 @@
     if (rl) rows += relLine('l', rl);
     if (rows) h += '<div class="ge-rel">' + rows + '</div>';
     (n.w || []).forEach(function (x) { h += '<div class="ge-wc"><b>♀ ' + esc(x.n) + '</b><p>' + esc(x.note) + '</p></div>'; });
+    // the wider family in Genesis: wives, brothers, the other sons. Each name opens the verse it comes from.
+    if (n.fam) h += '<div class="ge-fam"><h4>Family in Genesis</h4>' + n.fam.map(function (g) {
+      return '<div class="ge-fg"><span class="ge-fl">' + esc(g[0]) + '</span><div>' + g[1].map(function (p) {
+        return '<button type="button" class="ge-ref ge-fm' + (p[3] === 'in this line' ? ' line' : '') + '" data-b="genesis" data-c="' + p[1] + '" data-v="' + p[2] + '"' + (p[3] ? ' title="' + esc(p[3]) + '"' : '') + '><b>' + esc(p[0]) + '</b><i>' + p[1] + ':' + p[2] + '</i></button>';
+      }).join('') + '</div></div>';
+    }).join('') + '<p class="ge-fn">Tap a name to read where Genesis names them. Gold names are in Jesus’ line.</p></div>';
     var rf = ''; if (n.r.m) rf += ref('matthew', 1, n.r.m); if (n.r.l) rf += ref('luke', 3, n.r.l);
     if (rf) h += '<div class="ge-refs">' + rf + '</div>';
     det.innerHTML = h; det.hidden = false; det.classList.add('on');

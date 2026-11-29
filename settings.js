@@ -119,5 +119,5 @@
   }
   function start() { load(); apply(); build(); paint(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
-  window.ViSettings = { get: function () { return Object.assign({}, st); }, set: set, hidden: function () { return st.hide.slice(); } };
+  window.ViSettings = { get: function () { return Object.assign({}, st); }, set: set, fonts: FONTS, sizes: SIZES, loadFonts: loadFonts, hidden: function () { return st.hide.slice(); } };
 })();

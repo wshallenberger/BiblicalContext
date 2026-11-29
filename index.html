@@ -4431,8 +4431,8 @@
   }
 
   /* r149: Reader's layout and the Hebrew Poetry Guide */
-  :root{ --pg1:#b4472f; --pg2:#3f6aa6; --pg3:#4f8a4b; --pg4:#7d58a8; --pg5:#2f8a8a; --pg6:#b08a1e; }
-  [data-theme="dark"]{ --pg1:#e2826b; --pg2:#86a8e0; --pg3:#8cc389; --pg4:#b89ae0; --pg5:#74c4c4; --pg6:#e3c25e; }
+  :root{ --pg1:#c0664a; --pg2:#5479b0; --pg3:#5f9259; --pg4:#8a6bb0; --pg5:#3f9391; --pg6:#b68f2a; }
+  [data-theme="dark"]{ --pg1:#de8a70; --pg2:#8eaee0; --pg3:#93c48f; --pg4:#bba0e0; --pg5:#7cc6c3; --pg6:#e0c065; }
   .rv-wrap{ position:relative; flex:none; margin-left:auto; }
   .rv-wrap + .rd-search{ margin-left:0; }
   .rd-view{ width:32px; height:30px; display:grid; place-items:center; background:none; border:1px solid var(--line); border-radius:7px; color:var(--gold); cursor:pointer; padding:0; }
@@ -4479,7 +4479,7 @@
   .pg-t{ flex:1; }
   .pg-v{ flex:none; font:500 10.5px 'IBM Plex Mono',monospace; color:var(--parchment-dim); }
   .pg-abc{ display:flex; flex-wrap:wrap; gap:4px; margin:0 0 8px; direction:rtl; justify-content:flex-end; }
-  .pg-l{ width:26px; height:26px; display:grid; place-items:center; border-radius:6px; color:#fff; font:600 15px 'Times New Roman',serif; }
+  .pg-l{ width:26px; height:26px; display:grid; place-items:center; border-radius:6px; color:#fff; font:500 15px 'Noto Serif Hebrew','Times New Roman',serif; }
   .pg-notes{ margin:2px 0 8px; font-size:12.5px; line-height:1.45; color:var(--parchment); }
   .pg-notes summary{ cursor:pointer; font-weight:600; color:var(--gold); font-size:12px; }
   .pg-notes ul{ margin:6px 0 0; padding-left:18px; }
@@ -4576,6 +4576,146 @@
   .pr-trad p{ margin:6px 0 0; font:14px/1.6 'Literata',serif; }
   .pr-when{ margin-bottom:22px; }
   .pr-when .tp-tile{ min-height:78px; }
+
+  /* r153: the reader's view menu holds the reading settings too */
+  .rv-menu{ width:292px; max-height:calc(100vh - 170px); max-height:calc(100dvh - 170px); overflow-y:auto; overscroll-behavior:contain; }
+  .rv-row{ margin:0 0 9px; }
+  .rv-row > span{ font-weight:600; }
+  .rv-col{ flex-direction:column; align-items:stretch; gap:6px; }
+  .rv-sep{ height:1px; background:var(--line); margin:4px -12px 12px; }
+  .rv-pg{ background:rgba(var(--gold-rgb),.07); border:1px solid rgba(var(--gold-rgb),.25); border-radius:10px; padding:9px 10px 8px; margin:0 0 12px; }
+  .rv-pg .rv-hint{ margin-bottom:8px; }
+  .rv-links{ display:flex; gap:14px; flex-wrap:wrap; }
+  .rv-shape{ font:600 12px 'IBM Plex Sans',sans-serif; color:var(--gold); background:none; border:0; padding:2px 0; cursor:pointer; }
+  .rv-size{ display:flex; align-items:center; border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+  .rv-size button{ font:600 12px 'IBM Plex Sans',sans-serif; width:34px; padding:5px 0; background:none; border:0; color:var(--parchment); cursor:pointer; }
+  .rv-size button:disabled{ opacity:.35; cursor:default; }
+  .rv-size span{ min-width:46px; text-align:center; font:500 12px 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); border-left:1px solid var(--line); border-right:1px solid var(--line); padding:5px 0; }
+  .rv-fonts{ display:grid; grid-template-columns:repeat(3,1fr); gap:5px; }
+  .rv-fonts button{ font-size:13px; padding:6px 4px; border:1px solid var(--line); border-radius:8px; background:none; color:var(--parchment); cursor:pointer; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .rv-fonts button.on{ border-color:var(--gold); background:rgba(var(--gold-rgb),.14); color:var(--gold); }
+  .rv-seg button{ padding:5px 9px; }
+  body.no-rl .rv-row .wj{ color:inherit; }
+  .rv-all{ display:block; width:100%; margin-top:4px; padding:8px 0 2px; border:0; border-top:1px solid var(--line); background:none; font:600 12px 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); text-align:left; cursor:pointer; }
+
+  /* r153: poetry guide colors as soft tinted blocks (Read), and Visualize > Hebrew poetry */
+  #verseList.pg-has > .verse[class*="pg-c"]{ box-shadow:none; padding:4px 10px; margin:0 -10px 6px; border-radius:8px; }
+  #verseList.pg-has > .verse.pg-c1, #verseList.pg-has .rd-blk.pg-b1{ background:color-mix(in srgb, var(--pg1) 11%, transparent); }
+  #verseList.pg-has > .verse.pg-c2, #verseList.pg-has .rd-blk.pg-b2{ background:color-mix(in srgb, var(--pg2) 11%, transparent); }
+  #verseList.pg-has > .verse.pg-c3, #verseList.pg-has .rd-blk.pg-b3{ background:color-mix(in srgb, var(--pg3) 12%, transparent); }
+  #verseList.pg-has > .verse.pg-c4, #verseList.pg-has .rd-blk.pg-b4{ background:color-mix(in srgb, var(--pg4) 11%, transparent); }
+  #verseList.pg-has > .verse.pg-c5, #verseList.pg-has .rd-blk.pg-b5{ background:color-mix(in srgb, var(--pg5) 11%, transparent); }
+  #verseList.pg-has > .verse.pg-c6, #verseList.pg-has .rd-blk.pg-b6{ background:color-mix(in srgb, var(--pg6) 14%, transparent); }
+  #verseList.pg-has .rd-blk[class*="pg-b"]{ border-left:0; border-radius:8px; margin-left:-8px; margin-right:-8px; padding-top:2px; padding-bottom:2px; padding-right:8px; }
+  #verseList.pg-has .rd-blk.pg-b1:has(+ .rd-blk.pg-b1){ border-bottom-left-radius:0; border-bottom-right-radius:0; }
+  #verseList.pg-has .rd-blk.pg-b2:has(+ .rd-blk.pg-b2){ border-bottom-left-radius:0; border-bottom-right-radius:0; }
+  #verseList.pg-has .rd-blk.pg-b3:has(+ .rd-blk.pg-b3){ border-bottom-left-radius:0; border-bottom-right-radius:0; }
+  #verseList.pg-has .rd-blk.pg-b4:has(+ .rd-blk.pg-b4){ border-bottom-left-radius:0; border-bottom-right-radius:0; }
+  #verseList.pg-has .rd-blk.pg-b5:has(+ .rd-blk.pg-b5){ border-bottom-left-radius:0; border-bottom-right-radius:0; }
+  #verseList.pg-has .rd-blk.pg-b6:has(+ .rd-blk.pg-b6){ border-bottom-left-radius:0; border-bottom-right-radius:0; }
+  #verseList.pg-has .rd-blk.pg-b1 + .rd-blk.pg-b1, #verseList.pg-has .rd-blk.pg-b2 + .rd-blk.pg-b2, #verseList.pg-has .rd-blk.pg-b3 + .rd-blk.pg-b3,
+  #verseList.pg-has .rd-blk.pg-b4 + .rd-blk.pg-b4, #verseList.pg-has .rd-blk.pg-b5 + .rd-blk.pg-b5, #verseList.pg-has .rd-blk.pg-b6 + .rd-blk.pg-b6{ border-top-left-radius:0; border-top-right-radius:0; }
+  .pg-chip{ border-radius:999px; padding:0 6px; }
+
+  #screen-poetry .st-wrap{ max-width:620px; }
+  .pz-chips{ display:flex; gap:6px; overflow-x:auto; padding:2px 0 10px; margin:0 0 4px; scrollbar-width:none; }
+  .pz-chips::-webkit-scrollbar{ display:none; }
+  .pz-chips .vz-chip{ flex:none; }
+  .pz-card{ background:var(--ink-raised); border:1px solid var(--line); border-radius:16px; padding:16px 16px 14px; font-family:'IBM Plex Sans',sans-serif; }
+  .pz-hd{ display:flex; align-items:flex-start; justify-content:space-between; gap:10px; }
+  .pz-nm{ font:600 10.5px 'IBM Plex Mono',monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--gold); }
+  .pz-hd h3{ margin:2px 0 0; font:600 20px/1.2 'Literata',serif; color:var(--parchment); }
+  .pz-kind{ flex:none; font:600 11px 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); border:1px solid var(--line); border-radius:999px; padding:3px 10px; margin-top:2px; }
+  .pz-how{ margin:8px 0 14px; font-size:13px; line-height:1.45; color:var(--parchment); }
+  .pz-shape{ margin:0 0 6px; }
+  .pz-b{ display:flex; align-items:center; gap:9px; width:100%; box-sizing:border-box; text-align:left; font:inherit; color:var(--parchment); background:color-mix(in srgb, var(--parchment-dim) 9%, transparent); border:1px solid transparent; border-radius:12px; padding:10px 12px; margin:0 0 7px; cursor:pointer; transition:transform .12s, box-shadow .12s; }
+  .pz-b:active{ transform:scale(.985); }
+  .pz-b.pz-sel{ box-shadow:0 0 0 2px var(--gold); }
+  .pz-t1{ background:color-mix(in srgb, var(--pg1) 15%, transparent); border-color:color-mix(in srgb, var(--pg1) 30%, transparent); }
+  .pz-t2{ background:color-mix(in srgb, var(--pg2) 15%, transparent); border-color:color-mix(in srgb, var(--pg2) 30%, transparent); }
+  .pz-t3{ background:color-mix(in srgb, var(--pg3) 16%, transparent); border-color:color-mix(in srgb, var(--pg3) 32%, transparent); }
+  .pz-t4{ background:color-mix(in srgb, var(--pg4) 15%, transparent); border-color:color-mix(in srgb, var(--pg4) 30%, transparent); }
+  .pz-t5{ background:color-mix(in srgb, var(--pg5) 15%, transparent); border-color:color-mix(in srgb, var(--pg5) 30%, transparent); }
+  .pz-t6{ background:color-mix(in srgb, var(--pg6) 18%, transparent); border-color:color-mix(in srgb, var(--pg6) 36%, transparent); }
+  .pz-k{ flex:none; min-width:24px; height:24px; display:grid; place-items:center; border-radius:999px; font:700 11px 'IBM Plex Mono',monospace; color:#fff; padding:0 5px; box-sizing:border-box; }
+  .pz-k.pg-c1{ background:var(--pg1); } .pz-k.pg-c2{ background:var(--pg2); } .pz-k.pg-c3{ background:var(--pg3); } .pz-k.pg-c4{ background:var(--pg4); } .pz-k.pg-c5{ background:var(--pg5); } .pz-k.pg-c6{ background:var(--pg6); }
+  [data-theme="dark"] .pz-k{ color:#1b1712; }
+  .pz-bt{ flex:1; font-size:13.5px; line-height:1.35; }
+  .pz-bt q{ font:italic 14px/1.35 'Literata',serif; quotes:'“' '”'; }
+  .pz-bv{ flex:none; font:500 10.5px 'IBM Plex Mono',monospace; color:var(--parchment-dim); }
+  /* mirror */
+  .pz-chi{ position:relative; padding:2px 0; }
+  .pz-axis{ position:absolute; left:50%; top:0; bottom:7px; border-left:1.5px dashed color-mix(in srgb, var(--parchment-dim) 45%, transparent); }
+  .pz-chi .pz-b{ position:relative; width:auto; }
+  .pz-chi .pz-mid{ border-width:1.5px; box-shadow:0 6px 16px rgba(60,50,20,.12); }
+  .pz-chi .pz-mid .pz-bt{ font-weight:600; }
+  /* bookends */
+  .pz-frame .pz-body{ margin:0 0 7px 14px; padding:0 0 0 12px; border-left:2px solid color-mix(in srgb, var(--parchment-dim) 30%, transparent); }
+  .pz-end{ justify-content:center; text-align:center; }
+  .pz-end .pz-bt{ text-align:center; }
+  /* center */
+  .pz-cen{ position:relative; }
+  .pz-thread{ position:absolute; left:24px; top:14px; bottom:14px; border-left:2px dotted color-mix(in srgb, var(--parchment-dim) 45%, transparent); }
+  .pz-cen .pz-b{ position:relative; }
+  .pz-heart{ display:flex; justify-content:center; margin:4px 0 11px; }
+  .pz-heart span{ font:italic 600 15px 'Literata',serif; color:var(--gold); background:var(--ink); border:1.5px solid rgba(var(--gold-rgb),.55); border-radius:999px; padding:7px 18px; box-shadow:0 4px 14px rgba(var(--gold-rgb),.18); position:relative; }
+  /* refrain */
+  .pz-rf{ padding:7px 12px; margin:-3px 0 12px 22px; width:calc(100% - 22px); border-style:dashed; }
+  .pz-rf .pz-k{ min-width:20px; height:20px; font-size:10px; }
+  .pz-stzw{ margin:0 0 9px; }
+  .pz-stzw .pz-stz{ margin:0; border-bottom-left-radius:4px; border-bottom-right-radius:4px; }
+  .pz-echo{ display:flex; align-items:center; gap:8px; margin:3px 0 0 22px; padding:5px 10px; border-radius:0 0 10px 10px; background:color-mix(in srgb, var(--pg6) 12%, transparent); font-size:12px; color:var(--parchment-dim); }
+  .pz-echo q{ flex:1; font:italic 12.5px 'Literata',serif; color:var(--parchment); quotes:'“' '”'; }
+  .pz-echo b{ font:600 11px 'IBM Plex Mono',monospace; color:var(--pg6); }
+  .pz-ticks{ display:flex; gap:2px; flex-wrap:wrap; max-width:70px; }
+  .pz-ticks i{ width:4px; height:10px; border-radius:2px; background:var(--pg6); opacity:.7; }
+  /* acrostic */
+  .pz-grid{ display:grid; grid-template-columns:repeat(auto-fill, minmax(52px, 1fr)); gap:6px; direction:rtl; margin:0 0 7px; }
+  .pz-tile{ direction:ltr; flex-direction:column; justify-content:center; gap:1px; padding:7px 2px 6px; margin:0; border-radius:10px; text-align:center; }
+  .pz-h{ font:500 24px/1.15 'Noto Serif Hebrew','SBL Hebrew','Times New Roman',serif; color:var(--parchment); }
+  .pz-hn{ font:600 9.5px 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); }
+  .pz-tile .pz-bv{ font-size:9.5px; }
+  .pz-odd{ border-style:dashed; border-width:1.5px; }
+  .pz-lead{ background:color-mix(in srgb, var(--parchment-dim) 9%, transparent); }
+  /* pairs */
+  .pz-row{ display:flex; align-items:stretch; gap:6px; margin:0 0 7px; }
+  .pz-row .pz-b{ flex:1; margin:0; flex-direction:column; align-items:flex-start; gap:6px; }
+  .pz-row .pz-bv{ align-self:flex-end; }
+  .pz-vs{ align-self:center; font:italic 600 11px 'Literata',serif; color:var(--parchment-dim); }
+  .pz-lhd{ display:flex; justify-content:space-between; font:italic 12px 'Literata',serif; color:var(--parchment-dim); margin:4px 6px 4px; }
+  .pz-ladder{ position:relative; margin:0 0 9px; }
+  .pz-rung{ display:grid; grid-template-columns:1fr 26px 1fr; align-items:center; width:100%; border:0; padding:0; margin:0 0 3px; background:none; cursor:pointer; font:inherit; }
+  .pz-rung span{ padding:6px 10px; font:15px/1.25 'Literata',serif; color:var(--parchment); }
+  .pz-rung .pz-l{ text-align:right; background:color-mix(in srgb, var(--pg2) 14%, transparent); border-radius:9px 0 0 9px; }
+  .pz-rung .pz-r{ text-align:left; background:color-mix(in srgb, var(--pg1) 14%, transparent); border-radius:0 9px 9px 0; }
+  .pz-rung i{ height:100%; display:grid; place-items:center; font:600 9.5px 'IBM Plex Mono',monospace; font-style:normal; color:var(--parchment-dim); background:color-mix(in srgb, var(--parchment-dim) 10%, transparent); }
+  .pz-rung.pz-sel span{ box-shadow:inset 0 0 0 1.5px var(--gold); }
+  .pz-plain{ background:none; border:1px dashed var(--line); color:var(--parchment-dim); }
+  /* the verses of a tapped part */
+  .pz-txt{ margin:-2px 0 10px; padding:10px 12px 8px; border-radius:10px; background:var(--ink); border:1px solid var(--line); animation:pzIn .18s ease-out; }
+  .pz-txt p{ margin:0 0 6px; font:15px/1.6 var(--read-font,'Literata'),serif; color:var(--parchment); }
+  .pz-txt sup{ font:600 9.5px 'IBM Plex Mono',monospace; color:var(--gold); margin:0 3px 0 2px; }
+  @keyframes pzIn{ from{ opacity:0; transform:translateY(-4px); } to{ opacity:1; transform:none; } }
+  .pz-tap{ margin:2px 0 10px; font-size:11.5px; color:var(--parchment-dim); text-align:center; }
+  .pz-sum{ margin:0 0 8px; font-size:13px; line-height:1.5; color:var(--parchment); }
+  .pz-acts{ display:flex; align-items:center; gap:16px; flex-wrap:wrap; margin-top:12px; padding-top:12px; border-top:1px solid var(--line); }
+  .pz-go{ font:600 13px 'IBM Plex Sans',sans-serif; color:var(--on-gold,#fff); background:var(--gold); border:0; border-radius:999px; padding:8px 16px; cursor:pointer; }
+  .pz-txt .pz-go{ font-size:12px; padding:5px 12px; background:none; color:var(--gold); border:1px solid rgba(var(--gold-rgb),.5); }
+  .pz-hw{ font:600 12.5px 'IBM Plex Sans',sans-serif; color:var(--gold); background:none; border:0; padding:0; cursor:pointer; text-decoration:underline; text-underline-offset:3px; }
+
+  /* r153: the wider family in Genesis, in the Family tree */
+  .ge-fk{ display:inline-block; margin-left:6px; font:600 9.5px 'IBM Plex Sans',sans-serif; color:var(--gold); border:1px solid rgba(var(--gold-rgb),.45); border-radius:999px; padding:0 6px; vertical-align:1px; }
+  .ge-fam{ margin:12px 0 0; padding:10px 0 0; border-top:1px solid var(--line); }
+  .ge-fam h4{ margin:0 0 8px; font:600 10.5px 'IBM Plex Mono',monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--gold); }
+  .ge-fg{ display:grid; grid-template-columns:82px 1fr; gap:8px; margin:0 0 8px; align-items:start; }
+  .ge-fl{ font:600 11.5px/1.3 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); padding-top:5px; }
+  .ge-fg > div{ display:flex; flex-wrap:wrap; gap:5px; }
+  .ge-ref.ge-fm{ display:inline-flex; align-items:baseline; gap:5px; border-color:var(--line); color:var(--parchment); padding:4px 9px; }
+  .ge-fm b{ font:500 13px 'Literata',serif; }
+  .ge-fm i{ font:500 10px 'IBM Plex Mono',monospace; font-style:normal; color:var(--parchment-dim); }
+  .ge-fm.line{ border-color:var(--gold); background:rgba(var(--gold-rgb),.1); }
+  .ge-fm.line b{ color:var(--gold); font-weight:600; }
+  .ge-fn{ margin:4px 0 0; font:11.5px/1.4 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); }
 </style>
 </head>
 <body>
@@ -4594,7 +4734,7 @@
           <button type="button" class="vt-btn" id="vtOpen" aria-haspopup="listbox" aria-expanded="false" aria-label="Bible version">BSB ▾</button>
           <div class="vt-menu" id="vtMenu" role="listbox" aria-label="Bible version" hidden></div>
         </div>
-        <div class="rv-wrap"><button type="button" class="rd-view" id="rdView" aria-haspopup="true" aria-expanded="false" aria-label="Reading view: layout and poetry guide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 6h16M4 10h16M7 14h13M7 18h10"/></svg></button><div class="rv-menu" id="rdViewMenu" hidden></div></div>
+        <div class="rv-wrap"><button type="button" class="rd-view" id="rdView" aria-haspopup="true" aria-expanded="false" aria-label="Reading view: layout, text and colors"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 6h16M4 10h16M7 14h13M7 18h10"/></svg></button><div class="rv-menu" id="rdViewMenu" hidden></div></div>
         <button type="button" class="rd-search" data-search aria-label="Search the Bible"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg></button>
       </div>
       <div class="reader" id="reader">
@@ -4987,6 +5127,16 @@
       </div>
     </div>
 
+    <div class="screen" id="screen-poetry">
+      <div class="st-wrap" id="pzWrap">
+        <button type="button" class="mu-back" id="pzBack">&lsaquo; More</button>
+        <h2 class="st-title">Hebrew poetry</h2>
+        <p class="st-hint mu-intro">Hebrew poems have shapes: mirrors, bookends, refrains, alphabets. Pick a poem to see its shape.</p>
+        <div class="pz-chips" id="pzChips"></div>
+        <div id="pzMain"></div>
+      </div>
+    </div>
+
     <div class="screen" id="screen-heatmap">
       <div class="vz-full" id="vzHeatWrap">
         <div class="vz-head">
@@ -5046,7 +5196,7 @@
         <button type="button" class="mu-back" id="geBack">&lsaquo; Timeline</button>
         <div class="tl-views ge-viewwrap"><div class="tv-seg ge-views" role="group" aria-label="Timeline view"><button type="button" data-gv="line">Timeline</button><button type="button" data-gv="lanes">Year by Year</button><button type="button" class="on" data-gv="tree">Family Tree</button></div></div>
         <h2 class="st-title">The family tree of Jesus</h2>
-        <p class="st-hint">Matthew and Luke each list Jesus’ ancestors. Here they are in one tree: where the two lists agree, and where they go their own way. Tap a name for details.</p>
+        <p class="st-hint">Matthew and Luke each list Jesus’ ancestors. Here they are in one tree: where the two lists agree, and where they go their own way. Tap a name for details; names marked <span class="ge-fk">+ family</span> also show their wider family in Genesis.</p>
         <div class="ge-main">
           <div class="ge-left">
             <details class="pa-lens ge-intro"><summary>How the two lists differ</summary><div id="geIntro"></div></details>
@@ -5152,16 +5302,13 @@
           <div class="st-row"><span class="st-l">Layout</span>
             <div class="st-seg" data-key="layout" role="group" aria-label="Layout"><button type="button" data-v="verses">Verses</button><button type="button" data-v="reader">Reader&rsquo;s</button></div>
           </div>
-          <div class="st-row"><span class="st-l">Poetry guide</span>
-            <div class="st-seg" data-key="poetry" role="group" aria-label="Poetry guide"><button type="button" data-v="off">Off</button><button type="button" data-v="on">On</button></div>
-          </div>
           <div class="st-row"><span class="st-l">Verse numbers</span>
             <div class="st-seg" data-key="vnums" role="group" aria-label="Verse numbers"><button type="button" data-v="on">Show</button><button type="button" data-v="off">Hide</button></div>
           </div>
           <div class="st-row"><span class="st-l"><span class="wj">Words of Jesus</span> in red</span>
             <div class="st-seg" data-key="redletter" role="group" aria-label="Words of Jesus in red"><button type="button" data-v="on">On</button><button type="button" data-v="off">Off</button></div>
           </div>
-          <p class="st-hint">Applies to the Bible text in Read and in the verse card. Red letters show in the BSB. Reader&rsquo;s layout drops the verse numbers and sets the text in paragraphs and poetry lines, like a book. The poetry guide colors the structure of selected poems.</p>
+          <p class="st-hint">Applies to the Bible text in Read and in the verse card. Red letters show in the BSB. Reader&rsquo;s layout drops the verse numbers and sets the text in paragraphs and poetry lines, like a book. On a poem with a guide, the view button above the chapter can color its structure.</p>
         </section>
 
         <section class="st-card">
@@ -5271,6 +5418,7 @@
 <script src="genealogy.js"></script>
 <script src="viz.js"></script>
 <script src="rmode.js"></script>
+<script src="poetryviz.js"></script>
 <script src="journeys.js"></script>
 <script src="commentary.js"></script>
 <script src="glossary.js"></script>
