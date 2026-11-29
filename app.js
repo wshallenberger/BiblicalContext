@@ -2446,7 +2446,7 @@ function renderSheetTiles(ch, verseNum) {
   let tr;
   if (t) {
     const def = t.gloss || firstS(t.meaning);
-    tr = `<span class="ov-words"><span class="ov-w"><span class="ov-w1"><span class="ov-greek"><b>${escHtml(t.ovGreek || String(t.greek).split(' (')[0])}</b></span> \u2013 <b>${escHtml((t.ovEnglish || t.english).charAt(0).toUpperCase() + (t.ovEnglish || t.english).slice(1))}</b></span><span class="ov-say">${escHtml(entrySound(t))}</span></span></span><span class="ov-sn ov-sn5 sh-def">${escHtml(clipTo(def, 90))}</span>`;
+    tr = `<span class="ov-words"><span class="ov-w"><span class="ov-w1"><span class="ov-greek"><b>${escHtml(t.ovGreek || String(t.greek).split(' (')[0])}</b></span> \u2013 <b>${escHtml((t.ovEnglish || t.english).charAt(0).toUpperCase() + (t.ovEnglish || t.english).slice(1))}</b></span></span></span><span class="ov-sn ov-sn5 sh-def">${escHtml(clipTo(def, 90))}</span>`;
   } else {
     tr = `<span class="ov-sn ov-sn5">No keyword in this verse. Tap to see the chapter's key words.</span>`;
   }
@@ -2594,7 +2594,7 @@ function drawWbw(box, words, data, big) {
   box.innerHTML =
     `<div class="wbw-legend"><span class="c-v">Verb</span><span class="c-n">Noun</span><span class="c-a">Adjective / pronoun</span><span class="c-o">Little words</span></div>` +
     (heb ? `<p class="wbw-dir">Hebrew reads from right to left. The first word is on the right.</p>` : '') +
-    `<div class="wbw-row${big ? ' big' : ''}${heb ? ' heb' : ''}"${heb ? ' dir="rtl"' : ''}>${words.map((w, i) => `<button class="wbw-chip c-${wbwClass(w[6])}" data-i="${i}"><span class="g">${escHtml(wbwTrim(w[0]))}</span><span class="t">${escHtml(wordSound(w[0], w[1]))}</span><span class="e">${escHtml(w[2])}</span></button>`).join('')}</div>` +
+    `<div class="wbw-row${big ? ' big' : ''}${heb ? ' heb' : ''}"${heb ? ' dir="rtl"' : ''}>${words.map((w, i) => `<button class="wbw-chip c-${wbwClass(w[6])}" data-i="${i}"><span class="g">${escHtml(wbwTrim(w[0]))}</span><span class="e">${escHtml(w[2])}</span></button>`).join('')}</div>` +
     `<div class="wbw-card" style="display:none"></div>` +
     (big ? `<p class="wbw-credit">Word data: <a href="https://www.stepbible.org" target="_blank" rel="noopener">STEP Bible</a>${heb ? ' (TAHOT, from the Leningrad Codex)' : ''} · CC BY 4.0</p>` : '');
   if (heb) box.classList.add('heb-words'); else box.classList.remove('heb-words');
