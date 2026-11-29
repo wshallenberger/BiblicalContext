@@ -833,6 +833,35 @@
      1,
      1
     ]
+   ],
+   "ev": 731,
+   "go": [
+    "exodus",
+    1,
+    1
+   ]
+  },
+  {
+   "id": "ex_moses_born",
+   "s": "exodus",
+   "z": 2,
+   "t": "Moses drawn out of the Nile",
+   "d": "Debated",
+   "c": "d",
+   "r": "Exodus 2",
+   "sum": "A Hebrew baby hidden among the reeds is found by Pharaoh’s daughter and named Moses: “I drew him out of the water” (Exodus 2:10).",
+   "ev": 732,
+   "go": [
+    "exodus",
+    2,
+    1
+   ],
+   "bk": [
+    [
+     1,
+     2,
+     2
+    ]
    ]
   },
   {
@@ -850,6 +879,12 @@
      3,
      4
     ]
+   ],
+   "ev": 734,
+   "go": [
+    "exodus",
+    3,
+    1
    ]
   },
   {
@@ -877,6 +912,12 @@
      113,
      118
     ]
+   ],
+   "ev": 741,
+   "go": [
+    "exodus",
+    12,
+    1
    ]
   },
   {
@@ -893,6 +934,35 @@
      1,
      12,
      15
+    ]
+   ],
+   "ev": 743,
+   "go": [
+    "exodus",
+    14,
+    1
+   ]
+  },
+  {
+   "id": "ex_manna",
+   "s": "exodus",
+   "z": 2,
+   "t": "Manna, water from the rock and Amalek",
+   "d": "Debated",
+   "c": "d",
+   "r": "Exodus 16-18",
+   "sum": "In the wilderness God feeds Israel with manna and quail, gives water from the rock at Rephidim, and gives victory over Amalek; Jethro advises Moses.",
+   "ev": 745,
+   "go": [
+    "exodus",
+    16,
+    1
+   ],
+   "bk": [
+    [
+     1,
+     16,
+     18
     ]
    ]
   },
@@ -911,6 +981,12 @@
      19,
      20
     ]
+   ],
+   "ev": 749,
+   "go": [
+    "exodus",
+    20,
+    1
    ]
   },
   {
