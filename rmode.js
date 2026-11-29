@@ -249,6 +249,11 @@
     if (a) a.disabled = i <= 0; if (z) z.disabled = i >= sz.length - 1;
     var g = guideFor(currentBook, currentChapterNum), pg = $('rvPoetry');
     if (pg) { pg.hidden = !g; if (g) $('rvForm').textContent = g.form + ', ' + ({ chiasm: 'a mirror poem', frame: 'with bookends', center: 'built around its center', refrain: 'with a refrain', acrostic: 'an alphabet poem', pairs: 'in pairs' }[g.kind] || 'a poem'); }
+    var ln = $('rvLines');
+    if (ln) {
+      ln.hidden = true;
+      if (!g && window.PoetryViz) { var bk = currentBook, cn = currentChapterNum; PoetryViz.poemFor(bk, cn).then(function (r) { if (r && bk === currentBook && cn === currentChapterNum) { ln.hidden = false; ln.dataset.k = r.key; $('rvLinesT').textContent = r.name ? r.name + ' is a poem.' : 'This chapter is a poem.'; } }); }
+    }
     var vn = $('rvNums'); if (vn) vn.hidden = s.layout === 'reader';      // Reader's has no numbers to show
   }
   function buildMenu() {
@@ -263,6 +268,8 @@
         '<div class="rv-pg" id="rvPoetry" hidden><div class="rv-row"><span>Poetry guide</span>' + seg('poetry', [['off', 'Off'], ['on', 'On']]) + '</div>' +
           '<p class="rv-hint"><b id="rvForm"></b>. The guide colors its parts.</p>' +
           '<div class="rv-links"><button type="button" class="rv-shape">See its shape ›</button><button type="button" class="rv-how">How Hebrew poetry works</button></div></div>' +
+        '<div class="rv-pg" id="rvLines" hidden><p class="rv-hint"><b id="rvLinesT"></b> See how its lines pair up and answer each other.</p>' +
+          '<div class="rv-links"><button type="button" class="rv-lines">See its lines ›</button><button type="button" class="rv-how">How Hebrew poetry works</button></div></div>' +
         '<div class="rv-sep"></div>' +
         '<div class="rv-row"><span>Text size</span><div class="rv-size"><button type="button" data-rz="-1" aria-label="Smaller text">A&minus;</button><span id="rvSize">100%</span><button type="button" data-rz="1" aria-label="Bigger text">A+</button></div></div>' +
         '<div class="rv-row rv-col"><span>Font</span><div class="rv-fonts">' + F.map(function (f) { return '<button type="button" data-rf="' + f.id + '" style="font-family:' + f.css.replace(/"/g, "'") + '">' + esc(SHORT[f.id] || f.name) + '</button>'; }).join('') + '</div></div>' +
@@ -278,6 +285,7 @@
       if ((b = ev.target.closest('[data-rf]')) && V) { V.set('font', b.dataset.rf); paintMenu(); return; }
       if ((b = ev.target.closest('[data-rz]')) && V) { var i = V.get().size + Number(b.dataset.rz); if (i >= 0 && i < V.sizes.length) V.set('size', i); paintMenu(); return; }
       if (ev.target.closest('.rv-how')) { close(); openHow(); return; }
+      if ((b = ev.target.closest('.rv-lines'))) { close(); var lk = $('rvLines').dataset.k; if (window.PoetryViz && lk) PoetryViz.open(lk); return; }
       if (ev.target.closest('.rv-shape')) { close(); if (window.PoetryViz) PoetryViz.open(currentBook + '/' + currentChapterNum); return; }
       if (ev.target.closest('.rv-all')) { close(); if (typeof goToScreen === 'function') goToScreen('settings'); }
     });

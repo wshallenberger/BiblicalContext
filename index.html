@@ -3954,8 +3954,8 @@
   }
 
   /* r149: Reader's layout and the Hebrew Poetry Guide */
-  :root{ --pg1:#c0664a; --pg2:#5479b0; --pg3:#5f9259; --pg4:#8a6bb0; --pg5:#3f9391; --pg6:#b68f2a; }
-  [data-theme="dark"]{ --pg1:#de8a70; --pg2:#8eaee0; --pg3:#93c48f; --pg4:#bba0e0; --pg5:#7cc6c3; --pg6:#e0c065; }
+  :root{ --pg1:#c2453a; --pg2:#3a6db5; --pg3:#c08a1a; --pg4:#4f8a46; --pg5:#7a5aa8; --pg6:#2f8a86; }
+  [data-theme="dark"]{ --pg1:#ec7f72; --pg2:#86aeea; --pg3:#e3b553; --pg4:#93c48f; --pg5:#bba0e0; --pg6:#6fc7c2; }
   .rv-wrap{ position:relative; flex:none; margin-left:auto; }
   .rv-wrap + .rd-search{ margin-left:0; }
   .rd-view{ width:32px; height:30px; display:grid; place-items:center; background:none; border:1px solid var(--line); border-radius:7px; color:var(--gold); cursor:pointer; padding:0; }
@@ -4153,7 +4153,6 @@
   .pz-shape{ margin:0 0 6px; }
   .pz-b{ display:flex; align-items:center; gap:9px; width:100%; box-sizing:border-box; text-align:left; font:inherit; color:var(--parchment); background:color-mix(in srgb, var(--parchment-dim) 9%, transparent); border:1px solid transparent; border-radius:12px; padding:10px 12px; margin:0 0 7px; cursor:pointer; transition:transform .12s, box-shadow .12s; }
   .pz-b:active{ transform:scale(.985); }
-  .pz-b.pz-sel{ box-shadow:0 0 0 2px var(--gold); }
   .pz-t1{ background:color-mix(in srgb, var(--pg1) 15%, transparent); border-color:color-mix(in srgb, var(--pg1) 30%, transparent); }
   .pz-t2{ background:color-mix(in srgb, var(--pg2) 15%, transparent); border-color:color-mix(in srgb, var(--pg2) 30%, transparent); }
   .pz-t3{ background:color-mix(in srgb, var(--pg3) 16%, transparent); border-color:color-mix(in srgb, var(--pg3) 32%, transparent); }
@@ -4212,18 +4211,11 @@
   .pz-rung .pz-l{ text-align:right; background:color-mix(in srgb, var(--pg2) 14%, transparent); border-radius:9px 0 0 9px; }
   .pz-rung .pz-r{ text-align:left; background:color-mix(in srgb, var(--pg1) 14%, transparent); border-radius:0 9px 9px 0; }
   .pz-rung i{ height:100%; display:grid; place-items:center; font:600 9.5px 'IBM Plex Mono',monospace; font-style:normal; color:var(--parchment-dim); background:color-mix(in srgb, var(--parchment-dim) 10%, transparent); }
-  .pz-rung.pz-sel span{ box-shadow:inset 0 0 0 1.5px var(--gold); }
   .pz-plain{ background:none; border:1px dashed var(--line); color:var(--parchment-dim); }
   /* the verses of a tapped part */
-  .pz-txt{ margin:-2px 0 10px; padding:10px 12px 8px; border-radius:10px; background:var(--ink); border:1px solid var(--line); animation:pzIn .18s ease-out; }
-  .pz-txt p{ margin:0 0 6px; font:15px/1.6 var(--read-font,'Literata'),serif; color:var(--parchment); }
-  .pz-txt sup{ font:600 9.5px 'IBM Plex Mono',monospace; color:var(--gold); margin:0 3px 0 2px; }
-  @keyframes pzIn{ from{ opacity:0; transform:translateY(-4px); } to{ opacity:1; transform:none; } }
-  .pz-tap{ margin:2px 0 10px; font-size:11.5px; color:var(--parchment-dim); text-align:center; }
   .pz-sum{ margin:0 0 8px; font-size:13px; line-height:1.5; color:var(--parchment); }
   .pz-acts{ display:flex; align-items:center; gap:16px; flex-wrap:wrap; margin-top:12px; padding-top:12px; border-top:1px solid var(--line); }
   .pz-go{ font:600 13px 'IBM Plex Sans',sans-serif; color:var(--on-gold,#fff); background:var(--gold); border:0; border-radius:999px; padding:8px 16px; cursor:pointer; }
-  .pz-txt .pz-go{ font-size:12px; padding:5px 12px; background:none; color:var(--gold); border:1px solid rgba(var(--gold-rgb),.5); }
   .pz-hw{ font:600 12.5px 'IBM Plex Sans',sans-serif; color:var(--gold); background:none; border:0; padding:0; cursor:pointer; text-decoration:underline; text-underline-offset:3px; }
 
   /* r153: the wider family in Genesis, in the Family tree */
@@ -4261,6 +4253,116 @@
   .phone.nav-dock::after{ transform:translateY(22px); }
   .hm-ck-sec{ width:100%; transform:scaleX(0); transform-origin:0 50%; transition:transform 1s linear; }
   @media (prefers-reduced-motion:reduce){ .hm-ck-sec, .phone .bottom-nav > *, .phone .bottom-nav svg, .phone::after{ transition:none; } }
+
+  /* r156: Hebrew poetry wide guide: shape beside the text, linked parts, cues, step-through, and Lines for every poem */
+  #screen-poetry .st-wrap{ max-width:none; }
+  #pzWrap > *{ max-width:620px; margin-left:auto; margin-right:auto; }
+  .phone.wide #pzWrap{ padding:18px 32px 40px; }
+  .phone.wide #pzWrap > *{ max-width:1080px; }
+  .pz-tabs{ display:inline-flex; margin-bottom:10px; }
+  #pzWrap > .pz-tabs{ display:flex; width:max-content; margin-left:0; }
+  .phone.wide #pzWrap > .pz-tabs{ margin-left:max(0px, calc((100% - 1080px)/2)); }
+  .pz-tabs button{ white-space:nowrap; border:0; background:none; font:600 12.5px 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); padding:6px 14px; border-radius:999px; cursor:pointer; }
+  .pz-tabs button.on{ background:var(--gold); color:var(--on-gold,#fff); }
+  .pz-nums{ display:grid; grid-template-columns:repeat(auto-fill, minmax(38px,1fr)); gap:4px; margin-bottom:12px; }
+  .pz-nums button{ position:relative; font:600 11.5px 'IBM Plex Mono',monospace; color:var(--parchment); background:var(--ink-raised); border:1px solid var(--line); border-radius:7px; padding:5px 0; cursor:pointer; }
+  .phone.wide .pz-nums{ grid-template-columns:repeat(auto-fill, minmax(34px,1fr)); }
+  .pz-nums button.on{ background:var(--gold); border-color:var(--gold); color:var(--on-gold,#fff); }
+  .pz-nums button.pz-hasg::after, .pz-nkey i{ content:''; position:absolute; top:3px; right:3px; width:6px; height:6px; border-radius:50%; background:var(--pg3); }
+  .pz-nkey{ grid-column:1/-1; margin:2px 0 0; font-size:11px; color:var(--parchment-dim); }
+  .pz-nkey i{ position:relative; display:inline-block; top:-1px; right:auto; margin-right:4px; }
+  .pz-songs{ display:grid; grid-template-columns:repeat(auto-fill, minmax(190px,1fr)); gap:6px; margin-bottom:12px; }
+  .pz-songs button{ text-align:left; background:var(--ink-raised); border:1px solid var(--line); border-radius:10px; padding:8px 11px; cursor:pointer; display:flex; flex-direction:column; gap:2px; }
+  .pz-songs b{ font:600 13px 'Literata',serif; color:var(--parchment); }
+  .pz-songs span{ font:500 10.5px 'IBM Plex Mono',monospace; color:var(--parchment-dim); }
+  .pz-songs button.on{ border-color:var(--gold); box-shadow:0 0 0 1px var(--gold); }
+  /* stronger part colours */
+  .pz-t1{ background:color-mix(in srgb, var(--pg1) 20%, transparent); border-color:color-mix(in srgb, var(--pg1) 55%, transparent); }
+  .pz-t2{ background:color-mix(in srgb, var(--pg2) 20%, transparent); border-color:color-mix(in srgb, var(--pg2) 55%, transparent); }
+  .pz-t3{ background:color-mix(in srgb, var(--pg3) 24%, transparent); border-color:color-mix(in srgb, var(--pg3) 60%, transparent); }
+  .pz-t4{ background:color-mix(in srgb, var(--pg4) 20%, transparent); border-color:color-mix(in srgb, var(--pg4) 55%, transparent); }
+  .pz-t5{ background:color-mix(in srgb, var(--pg5) 20%, transparent); border-color:color-mix(in srgb, var(--pg5) 55%, transparent); }
+  .pz-t6{ background:color-mix(in srgb, var(--pg6) 20%, transparent); border-color:color-mix(in srgb, var(--pg6) 55%, transparent); }
+  .pz-b, .pz-sec, .pz-u, .pz-rung{ transition:opacity .18s, transform .18s, box-shadow .18s, background-color .18s; }
+  .pz-focus .pz-shape [data-i]:not(.pz-on), .pz-focus .pz-right [data-i]:not(.pz-on){ opacity:.42; }
+  .pz-b.pz-on{ box-shadow:0 0 0 1.5px color-mix(in srgb, var(--parchment) 55%, transparent); }
+  .pz-b.pz-main{ box-shadow:0 0 0 2px var(--gold); transform:scale(1.015); }
+  .pz-tile.pz-main{ transform:scale(1.08); }
+  .pz-ladder.pz-on .pz-rung span{ box-shadow:inset 0 0 0 1px color-mix(in srgb, var(--parchment) 35%, transparent); }
+  /* two columns on a computer */
+  .pz-cols{ display:block; }
+  .pz-left{ min-width:0; }
+  .pz-right{ min-width:0; margin-top:16px; padding-top:14px; border-top:1px solid var(--line); }
+  .pz-rh{ margin:0 0 10px; font:600 10.5px 'IBM Plex Mono',monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--parchment-dim); }
+  .phone.wide .pz-card{ padding:22px 24px 18px; }
+  .phone.wide .pz-cols{ display:grid; grid-template-columns:minmax(0,5fr) minmax(0,6fr); gap:28px; align-items:start; }
+  .phone.wide .pz-left{ position:sticky; top:0; }
+  .phone.wide .pz-right{ margin-top:0; padding-top:0; border-top:0; padding-left:24px; border-left:1px solid var(--line); }
+  .phone.wide .pz-cx{ display:none; }
+  .phone.wide .pz-how{ max-width:720px; font-size:14px; }
+  /* the whole poem, part by part */
+  .pz-sec{ position:relative; margin:0 0 8px; padding:8px 12px 8px 14px; border-left:4px solid transparent; cursor:pointer; }
+  .pz-sec p{ margin:4px 0 0; font:15.5px/1.65 var(--read-font,'Literata'),serif; color:var(--parchment); }
+  .pz-sec sup, .pz-lines sup, .pz-cxt sup, .pz-ex sup{ font:600 9.5px 'IBM Plex Mono',monospace; color:var(--gold); margin:0 3px 0 2px; }
+  .pz-sl{ display:flex; align-items:center; gap:7px; font:600 11px 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); }
+  .pz-sl .pz-k{ min-width:20px; height:20px; font-size:10px; }
+  .pz-s1{ border-left-color:var(--pg1); background:color-mix(in srgb, var(--pg1) 8%, transparent); }
+  .pz-s2{ border-left-color:var(--pg2); background:color-mix(in srgb, var(--pg2) 8%, transparent); }
+  .pz-s3{ border-left-color:var(--pg3); background:color-mix(in srgb, var(--pg3) 11%, transparent); }
+  .pz-s4{ border-left-color:var(--pg4); background:color-mix(in srgb, var(--pg4) 8%, transparent); }
+  .pz-s5{ border-left-color:var(--pg5); background:color-mix(in srgb, var(--pg5) 8%, transparent); }
+  .pz-s6{ border-left-color:var(--pg6); background:color-mix(in srgb, var(--pg6) 10%, transparent); }
+  .pz-s0{ border-left-color:var(--line); }
+  .pz-sec.pz-main{ background:color-mix(in srgb, var(--parchment) 6%, var(--ink-raised)); box-shadow:0 0 0 1px var(--line); }
+  .pz-s1.pz-main{ background:color-mix(in srgb, var(--pg1) 17%, transparent); } .pz-s2.pz-main{ background:color-mix(in srgb, var(--pg2) 17%, transparent); }
+  .pz-s3.pz-main{ background:color-mix(in srgb, var(--pg3) 21%, transparent); } .pz-s6.pz-main{ background:color-mix(in srgb, var(--pg6) 19%, transparent); }
+  /* legend, cue, step-through */
+  .pz-leg{ display:flex; flex-wrap:wrap; gap:6px 14px; margin:10px 0 0; font-size:11.5px; color:var(--parchment-dim); }
+  .pz-leg span{ display:inline-flex; align-items:center; gap:6px; }
+  .pz-leg u{ text-decoration-color:var(--gold); text-decoration-thickness:2px; text-underline-offset:3px; color:var(--parchment); }
+  .pz-sw{ width:12px; height:12px; border-radius:3px; display:inline-block; }
+  .pz-sw1{ background:var(--pg1); } .pz-sw2{ background:var(--pg2); } .pz-sw3{ background:var(--pg3); } .pz-sw4{ background:var(--pg4); } .pz-sw5{ background:var(--pg5); } .pz-sw6{ background:var(--pg6); }
+  .pz-bar{ width:4px; height:14px; border-radius:2px; display:inline-block; }
+  .pz-bar1{ background:var(--pg1); } .pz-bar2{ background:var(--pg2); }
+  .pz-cue{ display:flex; gap:10px; margin:12px 0 0; padding:11px 13px; border-radius:12px; background:var(--ink); border:1px solid var(--line); }
+  .pz-cue-i{ flex:none; color:var(--gold); font-size:14px; line-height:1.4; }
+  .pz-cue-b{ flex:1; min-width:0; }
+  .pz-cue-t{ margin:0; font-size:13.5px; line-height:1.5; color:var(--parchment); }
+  .pz-cue-t b{ display:block; font:600 12px 'IBM Plex Sans',sans-serif; color:var(--gold); margin-bottom:2px; }
+  .pz-cxt{ margin:8px 0 6px; font:15px/1.6 var(--read-font,'Literata'),serif; color:var(--parchment); }
+  .pz-go-s{ margin-top:6px; font-size:12px; padding:5px 12px; background:none; color:var(--gold); border:1px solid rgba(var(--gold-rgb),.5); }
+  .pz-steps{ display:flex; align-items:center; gap:10px; margin:10px 0 0; }
+  .pz-st{ font:600 12.5px 'IBM Plex Sans',sans-serif; color:var(--parchment); background:var(--ink-raised); border:1px solid var(--line); border-radius:999px; padding:7px 14px; cursor:pointer; }
+  .pz-play{ color:var(--gold); font-size:10px; }
+  .pz-stn{ font:500 11px 'IBM Plex Mono',monospace; color:var(--parchment-dim); }
+  .pz-rs{ margin-left:auto; font:600 12px 'IBM Plex Sans',sans-serif; color:var(--gold); background:none; border:0; cursor:pointer; text-decoration:underline; text-underline-offset:3px; }
+  .pz-notes[open] summary{ margin-bottom:4px; }
+  /* lines and pairs */
+  .pz-stats{ display:flex; flex-wrap:wrap; gap:8px; margin:0 0 12px; }
+  .pz-stats span{ display:flex; align-items:baseline; gap:6px; padding:8px 12px; border-radius:10px; background:color-mix(in srgb, var(--parchment-dim) 9%, transparent); font-size:12px; color:var(--parchment-dim); }
+  .pz-stats b{ font:600 18px 'Literata',serif; color:var(--parchment); }
+  .pz-kinds{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; }
+  .pz-kd{ padding:9px 10px; border-radius:10px; border:1px solid var(--line); background:var(--ink); }
+  .pz-kd b{ display:block; font:600 12.5px 'IBM Plex Sans',sans-serif; color:var(--gold); margin-bottom:2px; }
+  .pz-kd span{ font-size:11.5px; line-height:1.4; color:var(--parchment-dim); }
+  .pz-ex{ display:block; width:100%; text-align:left; margin:10px 0 0; padding:10px 12px; border-radius:10px; border:1px dashed rgba(var(--gold-rgb),.5); background:none; cursor:pointer; font:inherit; }
+  .pz-exl{ display:block; font:600 10.5px 'IBM Plex Mono',monospace; letter-spacing:.06em; text-transform:uppercase; color:var(--gold); margin-bottom:5px; }
+  .pz-ex .pz-ln{ display:block; }
+  .pz-lines{ font:15.5px/1.6 var(--read-font,'Literata'),serif; color:var(--parchment); }
+  .pz-u{ position:relative; margin:0 0 6px; padding:5px 10px 5px 8px; border-radius:8px; cursor:pointer; }
+  .pz-u:hover{ background:color-mix(in srgb, var(--parchment-dim) 7%, transparent); }
+  .pz-ln{ margin:0; padding:1px 0 1px 10px; border-left:3px solid var(--pg1); color:var(--parchment); }
+  .pz-l2{ margin-left:22px; border-left-color:var(--pg2); }
+  .pz-ex .pz-l2{ margin-left:18px; }
+  .pz-rep{ background:color-mix(in srgb, var(--pg6) 16%, transparent); border-left-color:var(--pg6); border-radius:0 6px 6px 0; }
+  .pz-lines u, .pz-ex u{ text-decoration-color:var(--gold); text-decoration-thickness:2px; text-underline-offset:3px; }
+  .pz-tag{ position:absolute; right:8px; top:6px; font:600 9.5px 'IBM Plex Sans',sans-serif; letter-spacing:.04em; text-transform:uppercase; color:var(--pg1); border:1px solid color-mix(in srgb, var(--pg1) 45%, transparent); border-radius:999px; padding:1px 7px; }
+  .pz-turn{ padding-right:56px; }
+  .pz-gap{ height:12px; }
+  .pz-u.pz-main{ background:color-mix(in srgb, var(--gold) 12%, transparent); box-shadow:0 0 0 1px rgba(var(--gold-rgb),.45); }
+  .pz-focus .pz-lines .pz-u:not(.pz-on){ opacity:.45; }
+  .pz-shp{ margin-top:12px; font:600 12.5px 'IBM Plex Sans',sans-serif; color:var(--gold); background:none; border:1px solid rgba(var(--gold-rgb),.5); border-radius:999px; padding:6px 14px; cursor:pointer; }
+  @media (prefers-reduced-motion: reduce){ .pz-b, .pz-sec, .pz-u, .pz-rung{ transition:none; } }
 </style>
 </head>
 <body>
@@ -4676,8 +4778,10 @@
       <div class="st-wrap" id="pzWrap">
         <button type="button" class="mu-back" id="pzBack">&lsaquo; More</button>
         <h2 class="st-title">Hebrew poetry</h2>
-        <p class="st-hint mu-intro">Hebrew poems have shapes: mirrors, bookends, refrains, alphabets. Pick a poem to see its shape.</p>
+        <p class="st-hint mu-intro">Hebrew poems have shapes: mirrors, bookends, refrains, alphabets. And every poem is built from lines that answer each other.</p>
+        <div class="map-seg pz-tabs" id="pzTabs" role="tablist"></div>
         <div class="pz-chips" id="pzChips"></div>
+        <div class="pz-nums" id="pzNums" hidden></div>
         <div id="pzMain"></div>
       </div>
     </div>

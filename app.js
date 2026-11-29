@@ -1936,7 +1936,7 @@ const isWideEnv = () => { try { return window.matchMedia(WIDE_MQ).matches; } cat
 let wideWas = isWideEnv(), rotSeen = {}, rotTimer = null;
 function tlApplyWide() {
   const ph = document.querySelector('.phone'); if (!ph) return;
-  const on = isWideEnv() && (currentScreen === 'timeline' || currentScreen === 'map' || currentScreen === 'parallels' || currentScreen === 'genealogy' || currentScreen === 'heatmap');
+  const on = isWideEnv() && (currentScreen === 'timeline' || currentScreen === 'map' || currentScreen === 'parallels' || currentScreen === 'genealogy' || currentScreen === 'heatmap' || currentScreen === 'poetry');
   if (ph.classList.contains('wide') !== on) {
     ph.classList.toggle('wide', on);
     // on a computer the frame jumps between phone and wide; a short fade covers the jump
