@@ -2059,8 +2059,42 @@ function bookGroupsHTML(openState, rowsFor) {
 }
 const HUB_ICON = {
   word: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5v-15ZM20 5.5c0-.8-.7-1.5-1.5-1.5H13v15h5.5c.8 0 1.5.7 1.5 1.5v-15Z"/></svg>',
-  time: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.2 2"/></svg>'
+  time: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.2 2"/></svg>',
+  pray: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2c1.6 1.8 2.4 3.2 2.4 4.4a2.4 2.4 0 0 1-4.8 0c0-1.2.8-2.6 2.4-4.4Z"/><path d="M9 12.5h6v8H9z"/><path d="M6.5 20.5h11"/></svg>'
 };
+// ---------- Prayers to Pray (data/prayers.json): in the Read hub, and "Prayers for every time" on A Time for Everything ----------
+let prayersP = null, navPrayW = null, navPrayBack = 'hub';
+function loadPrayers() { return prayersP || (prayersP = fetch('data/prayers.json').then(r => (r.ok ? r.json() : null)).catch(() => { prayersP = null; return null; })); }
+function prayerCard(p, k) {
+  const ref = p.r ? `<button type="button" class="tp-ctx" data-ctx="${p.r.join('|')}">Read in context ›</button>` : '';
+  return `<article class="tp-card pr-card" data-k="${k}"><header><b>${escHtml(p.t)}</b>${ref}</header><p class="pr-src">${escHtml(p.src)}</p><blockquote class="tp-txt pr-txt">${escHtml(p.text)}</blockquote><button type="button" class="tp-more" hidden>More</button>` +
+    (p.trad ? `<details class="pr-trad"><summary>The traditional words (Book of Common Prayer, 1662)</summary><p>${escHtml(p.trad)}</p></details>` : '') +
+    `<p class="tp-note pr-about">${escHtml(p.about)}</p></article>`;
+}
+function prayWhenTiles(d) {
+  return `<div class="tp-tiles all pr-when">${d.when.map(w => `<button type="button" class="tp-tile" data-pw="${w.i}"><b>${escHtml(w.t)}</b><span>${escHtml(w.s)}</span><i>${w.n} prayers</i></button>`).join('')}</div>`;
+}
+function renderPrayers(body) {
+  body.innerHTML = '<p class="tp-intro">Loading…</p>';
+  const want = navStep, wantW = navPrayW;
+  loadPrayers().then(d => {
+    if (navStep !== want || navPrayW !== wantW || currentScreen !== 'booknav') return;
+    if (!d) { body.innerHTML = '<p class="tp-intro">The prayers could not be loaded. Check your connection and try again.</p>'; return; }
+    let k = 0;
+    if (want === 'praywhen') {
+      const w = d.when.find(x => x.i === wantW) || d.when[0];
+      navSet(w.t, true);
+      const list = []; d.groups.forEach(g => g.c.forEach(p => { if (p.w.includes(w.i)) list.push(p); }));
+      body.innerHTML = `<p class="tp-intro">${escHtml(w.s)}: ${list.length} prayers from Scripture and the church.</p>` + list.map(p => prayerCard(p, k++)).join('') +
+        `<button type="button" class="tp-showall" data-step="prayers">All prayers</button>`;
+    } else {
+      navSet(d.title, true);
+      body.innerHTML = `<p class="tp-intro">${escHtml(d.intro)}</p><h3 class="hub-h">Pray for a time</h3>${prayWhenTiles(d)}` +
+        d.groups.map(g => `<section class="tp-sec pr-sec"><h3 class="tp-h" style="--c:var(--gold)"><b>${escHtml(g.t)}</b><span>${escHtml(g.s)}</span></h3>${g.c.map(p => prayerCard(p, k++)).join('')}</section>`).join('');
+    }
+    requestAnimationFrame(() => body.querySelectorAll('.pr-card').forEach(c => { const q = c.querySelector('.tp-txt'); if (q.scrollHeight > q.clientHeight + 2) c.querySelector('.tp-more').hidden = false; }));
+  });
+}
 let topicOpen = {};        // which groups are open on the A Time for Everything page (all closed at first)
 const TOPIC_COL = { hard: '#8c4646', good: '#b8860b', topic: '#4d5f8f' };
 
@@ -2104,12 +2138,14 @@ function renderBookNav() {
     if (navOpen === null) navOpen = {};
     const groups = bookGroupsHTML(navOpen, bs => bs.map(b => `<div class="nav-item" data-bk="${b.slug}"><span class="nav-item-name">${escHtml(b.name)}</span><span class="nav-item-meta">${b.availableChapters.length} / ${b.totalChapters} ch.</span></div>`).join(''));
     body.innerHTML = `<button type="button" class="hub-card hub-time" data-step="topics"><span class="hub-ic">${HUB_ICON.time}</span><span class="hub-tx"><b>A Time for Everything…</b><span>Passages for what you are feeling or facing: in hard times, in good times, and by topic.</span></span><i class="hub-go">›</i></button>
+      <button type="button" class="hub-card hub-pray" data-step="prayers"><span class="hub-ic">${HUB_ICON.pray}</span><span class="hub-tx"><b>Prayers to Pray</b><span>The Lord’s Prayer, the Psalms and prayers of the church, for morning, night, meals and hard days.</span></span><span class="hub-go">›</span></button>
       <h2 class="hub-sec">Read the Word</h2>
       <p class="hub-sub">${escHtml(booksHeld().charAt(0).toUpperCase() + booksHeld().slice(1))}</p>
       <button type="button" class="rd-pass nav-find" id="navFind" aria-haspopup="dialog" aria-expanded="false"><span>Find a book and chapter</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
       <div class="dh-groups">${groups}</div>`;
     return;
   }
+  if (navStep === 'prayers' || navStep === 'praywhen') { renderPrayers(body); return; }
   // 'topics' and 'topic' need the collections file
   body.innerHTML = '<p class="tp-intro">Loading…</p>';
   const want = navStep, wantId = navTopicId;
@@ -2122,6 +2158,10 @@ function renderBookNav() {
         const open = !!topicOpen[g.i], more = g.c.length > 4;
         return `<section class="tp-sec" data-tg="${g.i}" style="--c:${TOPIC_COL[g.i] || '#8a6d0b'}"><h3 class="tp-h"><b>${escHtml(g.t)}</b><span>${escHtml(g.s)}</span></h3><div class="tp-tiles${open ? ' all' : ''}">${g.c.map((c, k) => `<button type="button" class="tp-tile${k >= 4 ? ' tp-x' : ''}" data-topic="${c.i}"><b>${escHtml(c.t)}</b><span>${escHtml(c.b)}</span><i>${c.p.length} passages</i></button>`).join('')}</div>${more ? `<button type="button" class="tp-showall" data-showall="${g.i}">${open ? 'Show fewer' : 'Show all ' + g.c.length}</button>` : ''}</section>`;
       }).join('');
+      loadPrayers().then(p => {
+        if (!p || navStep !== 'topics' || currentScreen !== 'booknav' || body.querySelector('.pr-when')) return;
+        body.insertAdjacentHTML('beforeend', `<section class="tp-sec" style="--c:var(--gold)"><h3 class="tp-h"><b>Prayers for Every Time</b><span>Words to pray from Scripture and the church</span></h3>${prayWhenTiles(p)}<button type="button" class="tp-showall" data-step="prayers">All ${p.groups.reduce((n, g) => n + g.c.length, 0)} prayers</button></section>`);
+      });
       return;
     }
     let col = null; d.groups.forEach(g => g.c.forEach(c => { if (c.i === wantId) col = c; }));
@@ -2147,7 +2187,9 @@ function renderBookNav() {
     if (sa) { const id = sa.dataset.showall; topicOpen[id] = topicOpen[id] ? 0 : 1; const g = sa.parentNode; g.querySelector('.tp-tiles').classList.toggle('all', !!topicOpen[id]); sa.textContent = topicOpen[id] ? 'Show fewer' : 'Show all ' + g.querySelectorAll('.tp-tile').length; return; }
     const st = t.closest('[data-step]'), tp = t.closest('[data-topic]'), bk = t.closest('[data-bk]'), cx = t.closest('[data-ctx]'), more = t.closest('.tp-more'), find = t.closest('#navFind');
     if (find) { navOpenPicker(find); return; }
-    if (st) { navStep = st.dataset.step; renderBookNav(); return; }
+    const pw = t.closest('[data-pw]');
+    if (pw) { navPrayBack = navStep; navPrayW = pw.dataset.pw; navStep = 'praywhen'; renderBookNav(); return; }
+    if (st) { if (st.dataset.step === 'prayers' && navStep !== 'prayers') navPrayBack = navStep === 'praywhen' ? navPrayBack : navStep; navStep = st.dataset.step; renderBookNav(); return; }
     if (tp) { navTopicId = tp.dataset.topic; navStep = 'topic'; renderBookNav(); return; }
     if (bk) { navBrowsingBook = bk.dataset.bk; navStep = 'chapters'; renderBookNav(); return; }
     if (cx) { const r = cx.dataset.ctx.split('|'); openPassage(r[0], Number(r[1]), Number(r[2]), false); return; }
@@ -2158,6 +2200,7 @@ function renderBookNav() {
 navBackBtn.addEventListener('click', () => {
   if (navStep === 'chapters') { navStep = 'hub'; navBrowsingBook = null; }
   else if (navStep === 'topic') { navStep = 'topics'; navTopicId = null; }
+  else if (navStep === 'praywhen' || navStep === 'prayers') { navStep = ['hub', 'topics', 'prayers'].includes(navPrayBack) && navPrayBack !== navStep ? navPrayBack : 'hub'; navPrayBack = 'hub'; }
   else navStep = 'hub';
   renderBookNav();
 });
@@ -2403,7 +2446,7 @@ function renderSheetTiles(ch, verseNum) {
   let tr;
   if (t) {
     const def = t.gloss || firstS(t.meaning);
-    tr = `<span class="ov-words"><span class="ov-w"><span class="ov-w1"><span class="ov-greek"><b>${escHtml(t.ovGreek || String(t.greek).split(' (')[0])}</b></span> \u2013 <b>${escHtml((t.ovEnglish || t.english).charAt(0).toUpperCase() + (t.ovEnglish || t.english).slice(1))}</b></span></span></span><span class="ov-sn ov-sn5 sh-def">${escHtml(clipTo(def, 90))}</span>`;
+    tr = `<span class="ov-words"><span class="ov-w"><span class="ov-w1"><span class="ov-greek"><b>${escHtml(t.ovGreek || String(t.greek).split(' (')[0])}</b></span> \u2013 <b>${escHtml((t.ovEnglish || t.english).charAt(0).toUpperCase() + (t.ovEnglish || t.english).slice(1))}</b></span><span class="ov-say">${escHtml(entrySound(t))}</span></span></span><span class="ov-sn ov-sn5 sh-def">${escHtml(clipTo(def, 90))}</span>`;
   } else {
     tr = `<span class="ov-sn ov-sn5">No keyword in this verse. Tap to see the chapter's key words.</span>`;
   }
@@ -2491,6 +2534,59 @@ function clampBlock(el, maxH, moreLabel, lessLabel) {
   el.insertAdjacentElement('afterend', btn);
 }
 const wbwTrim = s => String(s).replace(/[\s·,.;:·;¶—]+$/g, '');
+// ---------- Say it: an English sound-it-out for a Greek word (ἠγάπησεν -> ay-GAH-pay-sen) ----------
+// Classroom (Erasmian) pronunciation, the one most English-speaking Bible teachers use; the stressed syllable is in capitals.
+// Hebrew words keep the STEP transliteration (bereshit), which already reads phonetically.
+function sayGreek(word) {
+  const ws = String(word || '').trim().split(/\s+/);
+  if (ws.length > 1) return ws.map(sayGreek).filter(Boolean).join(' ');
+  const s = String(word || '').normalize('NFD').toLowerCase();
+  const V = 'αεηιουω', toks = [];   // tokens: {v: vowel sound} or {c: consonant}, with accent and breathing flags
+  for (let i = 0; i < s.length; i++) {
+    const ch = s[i];
+    if (V.includes(ch)) {
+      let marks = ''; let j = i + 1; while (j < s.length && /[̀-ͯ]/.test(s[j])) { marks += s[j]; j++; }
+      const nx = s[j]; let marks2 = ''; let k = j + 1; while (k < s.length && /[̀-ͯ]/.test(s[k])) { marks2 += s[k]; k++; }
+      const pair = ch + nx;
+      if (nx && /^(αι|ει|οι|υι|ου|αυ|ευ|ηυ)$/.test(pair) && !marks2.includes('̈') && !marks.includes('̈')) {
+        const m = marks + marks2; toks.push({ v: pair, acc: /[́̀͂]/.test(m), h: m.includes('̔') }); i = k - 1;
+      } else { toks.push({ v: ch, acc: /[́̀͂]/.test(marks), h: marks.includes('̔') }); i = j - 1; }
+    } else if ('βγδζθκλμνξπρσςτφχψ'.includes(ch)) {
+      let j = i + 1, m = ''; while (j < s.length && /[̀-ͯ]/.test(s[j])) { m += s[j]; j++; }
+      toks.push({ c: ch }); i = j - 1;
+    }
+  }
+  if (!toks.some(t => t.v)) return '';
+  const C = { β: 'b', γ: 'g', δ: 'd', ζ: 'z', θ: 'th', κ: 'k', λ: 'l', μ: 'm', ν: 'n', ξ: 'x', π: 'p', ρ: 'r', σ: 's', ς: 's', τ: 't', φ: 'f', χ: 'kh', ψ: 'ps' };
+  const VO = { α: 'ah', ε: 'eh', η: 'ay', ι: 'ee', ο: 'oh', υ: 'oo', ω: 'oh', αι: 'eye', ει: 'ay', οι: 'oy', υι: 'wee', ου: 'oo', αυ: 'ow', ευ: 'yoo', ηυ: 'yoo' };
+  const VC = { ε: 'e', ο: 'o' };   // short vowels in a closed syllable
+  const con = (t, nx) => t.c === 'γ' && nx && /[γκχξ]/.test(nx.c || '') ? 'n' : C[t.c];
+  // syllables: each vowel is a nucleus; one consonant between vowels starts the next syllable, a cluster splits after its first consonant
+  const syl = []; let cur = { on: '', v: null, co: '', acc: false };
+  let pend = [];
+  toks.forEach((t, i) => {
+    if (t.c) { pend.push([t.c, con(t, toks[i + 1])]); return; }
+    const J = a => a.map(p => p[1]).join('');
+    if (cur.v === null) { cur.on = J(pend); }
+    else {
+      // a stop followed by r or l stays together at the start of the next syllable (Ab-ra-am -> ah-brah-AHM)
+      let cut = pend.length > 1 ? 1 : 0;
+      if (pend.length >= 2 && /[ρλ]/.test(pend[pend.length - 1][0]) && /[βγδθκπτφχ]/.test(pend[pend.length - 2][0])) cut = pend.length - 2;
+      cur.co = J(pend.slice(0, cut)); syl.push(cur); cur = { on: J(pend.slice(cut)), v: null, co: '', acc: false };
+    }
+    pend = []; cur.v = t.v; cur.acc = t.acc; if (t.h && !syl.length && !cur.on) cur.on = 'h';
+  });
+  cur.co = pend.map(p => p[1]).join(''); syl.push(cur);
+  return syl.map(x => {
+    const vs = x.co && VC[x.v] ? VC[x.v] : VO[x.v] || x.v;
+    const out = x.on + vs + x.co;
+    return x.acc && syl.length > 1 ? out.toUpperCase() : out;
+  }).join('-');
+}
+// what to show under a word: the sound-it-out for Greek, the transliteration for Hebrew
+function wordSound(orig, translit) { return /[Ͱ-Ͽἀ-῿]/.test(orig || '') ? sayGreek(orig) : (translit || ''); }
+// a key word from the study notes ("ἀγάπη (agapē)"): its sound-it-out line
+function entrySound(e) { const g = String((e && e.greek) || ''), m = g.match(/^(.*?)\s*\(([^)]*)\)/); return m ? wordSound(m[1], m[2]) : wordSound(g, ''); }
 function drawWbw(box, words, data, big) {
   const heb = /^H\d/.test((words.find(w => w[3]) || [])[3] || '');
   const counts = {};
@@ -2498,7 +2594,7 @@ function drawWbw(box, words, data, big) {
   box.innerHTML =
     `<div class="wbw-legend"><span class="c-v">Verb</span><span class="c-n">Noun</span><span class="c-a">Adjective / pronoun</span><span class="c-o">Little words</span></div>` +
     (heb ? `<p class="wbw-dir">Hebrew reads from right to left. The first word is on the right.</p>` : '') +
-    `<div class="wbw-row${big ? ' big' : ''}${heb ? ' heb' : ''}"${heb ? ' dir="rtl"' : ''}>${words.map((w, i) => `<button class="wbw-chip c-${wbwClass(w[6])}" data-i="${i}"><span class="g">${escHtml(wbwTrim(w[0]))}</span><span class="e">${escHtml(w[2])}</span></button>`).join('')}</div>` +
+    `<div class="wbw-row${big ? ' big' : ''}${heb ? ' heb' : ''}"${heb ? ' dir="rtl"' : ''}>${words.map((w, i) => `<button class="wbw-chip c-${wbwClass(w[6])}" data-i="${i}"><span class="g">${escHtml(wbwTrim(w[0]))}</span><span class="t">${escHtml(wordSound(w[0], w[1]))}</span><span class="e">${escHtml(w[2])}</span></button>`).join('')}</div>` +
     `<div class="wbw-card" style="display:none"></div>` +
     (big ? `<p class="wbw-credit">Word data: <a href="https://www.stepbible.org" target="_blank" rel="noopener">STEP Bible</a>${heb ? ' (TAHOT, from the Leningrad Codex)' : ''} · CC BY 4.0</p>` : '');
   if (heb) box.classList.add('heb-words'); else box.classList.remove('heb-words');
@@ -2516,6 +2612,7 @@ function drawWbw(box, words, data, big) {
     const n = w[3] ? counts[w[3]] : 0;
     card.innerHTML =
       `<div class="bg"><span${heb ? ' class="he" dir="rtl" lang="he"' : ''}>${escHtml(wbwTrim(w[0]))}</span><i>${escHtml(w[1])}</i></div>` +
+      (!heb && sayGreek(w[0]) ? `<div class="ln say"><b>SAY IT</b>${escHtml(sayGreek(w[0]))}</div>` : '') +
       `<div class="ln"><b>IN THIS VERSE</b>${escHtml(wbwTrim(w[2]))}</div>` +
       (worldFor(null, w[3]) ? `<div class="ln wd"><b>IN THEIR WORLD</b><span>${escHtml(worldFor(null, w[3]))}</span></div>` : '') +
       (lex ? `<div class="ln"><b>ROOT</b>${lex}</div>` : '') +
@@ -3287,7 +3384,7 @@ function renderFolderContent() {
         <span class="word-english">${entry.english}</span>
         <span class="word-verseref">${entry.verseRef}</span>
       </div>
-      <span class="word-greek">${entry.greek}</span>
+      <span class="word-greek">${entry.greek}</span>${entrySound(entry) && /[\u0370-\u03FF\u1F00-\u1FFF]/.test(entry.greek) ? `<span class="word-say">Say it: <b>${escHtml(entrySound(entry))}</b></span>` : ''}
       <p class="word-meaning exp-body">${entry.meaning}</p>
       <div class="exp-extra">${(() => { const w = worldFor(Object.assign({ _wk: currentBook + '/' + currentChapterNum + '|' + String(entry.english).toLowerCase() }, entry)); return w ? `<p class="kw-world"><b>IN THEIR WORLD</b>${escHtml(w)}</p>` : ''; })()}${usageBlock}</div>
       <span class="exp-more"><span class="exp-lbl">Read more</span><svg width="10" height="6" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
@@ -4044,7 +4141,7 @@ function renderOverview(ctx) {
   const words = '<span class="ov-words">' + (ctx.translation || []).slice(0, 3).map(w => {
     const gloss = w.gloss || String(w.meaning).split('.')[0];
     const cap = gloss.charAt(0).toUpperCase() + gloss.slice(1);
-    return `<span class="ov-w"><span class="ov-w1"><span class="ov-greek"><b>${escHtml(w.ovGreek || String(w.greek).split(' (')[0])}</b></span> – <b>${escHtml((w.ovEnglish || w.english).charAt(0).toUpperCase() + (w.ovEnglish || w.english).slice(1))}</b></span><span class="ov-def">${escHtml(cap)}</span></span>`;
+    return `<span class="ov-w"><span class="ov-w1"><span class="ov-greek"><b>${escHtml(w.ovGreek || String(w.greek).split(' (')[0])}</b></span> – <b>${escHtml((w.ovEnglish || w.english).charAt(0).toUpperCase() + (w.ovEnglish || w.english).slice(1))}</b></span><span class="ov-say">${escHtml(entrySound(w))}</span><span class="ov-def">${escHtml(cap)}</span></span>`;
   }).join('') + '</span>';
   const clip = (s, n) => { s = String(s).replace(/<[^>]*>/g, ''); return s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…' : s; };
   const firstSentence = s => { s = String(s).replace(/<[^>]*>/g, '').trim(); const m = s.match(/^(.+?)([.:])(\s|$)/); return m ? m[1] + '.' : s; };

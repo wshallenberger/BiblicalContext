@@ -1,0 +1,458 @@
+{
+ "title": "Prayers to Pray",
+ "intro": "Prayers from Scripture and from Christians through the ages, to read slowly or pray aloud. Bible prayers are in the Berean Standard Bible; the prayers of the church keep their old wording.",
+ "groups": [
+  {
+   "i": "jesus",
+   "t": "Prayers of Jesus",
+   "s": "The prayer He taught, and prayers He prayed",
+   "c": [
+    {
+     "i": "lords",
+     "t": "The Lord’s Prayer",
+     "src": "Matthew 6:9-13",
+     "about": "Jesus gave this prayer as a pattern: “So then, this is how you should pray” (v.9). Luke 11:2-4 has a shorter form. The closing words churches add, “For thine is the kingdom…”, are found in later manuscripts. The Greek word for “daily” (epiousios) appears only here and in Luke’s version.",
+     "text": "Our Father in heaven, hallowed be Your name.\nYour kingdom come, Your will be done, on earth as it is in heaven.\nGive us this day our daily bread.\nAnd forgive us our debts, as we also have forgiven our debtors.\nAnd lead us not into temptation, but deliver us from the evil one.",
+     "w": [
+      "morning",
+      "evening"
+     ],
+     "r": [
+      "matthew",
+      6,
+      9,
+      13
+     ],
+     "trad": "Our Father, which art in heaven, Hallowed be thy Name. Thy kingdom come. Thy will be done, in earth as it is in heaven. Give us this day our daily bread. And forgive us our trespasses, As we forgive them that trespass against us. And lead us not into temptation; But deliver us from evil: For thine is the kingdom, The power, and the glory, For ever and ever. Amen."
+    },
+    {
+     "i": "gethsemane",
+     "t": "Not my will, but Yours",
+     "src": "Matthew 26:39",
+     "about": "Jesus prayed this in Gethsemane the night before the cross, three times (Matthew 26:39-44). It is the prayer for when what God asks is hard.",
+     "text": "My Father, if it is possible, let this cup pass from Me. Yet not as I will, but as You will.",
+     "w": [
+      "afraid"
+     ],
+     "r": [
+      "matthew",
+      26,
+      39,
+      39
+     ]
+    },
+    {
+     "i": "john17",
+     "t": "That they may all be one",
+     "src": "John 17:20-23",
+     "about": "From Jesus’ prayer on the night of the Last Supper. Here He prays not only for the disciples but “also for those who will believe in Me through their message” (v.20).",
+     "text": "I am not asking on behalf of them alone, but also on behalf of those who will believe in Me through their message, that all of them may be one, as You, Father, are in Me, and I am in You. May they also be in Us, so that the world may believe that You sent Me. I have given them the glory You gave Me, so that they may be one as We are one— I in them and You in Me—that they may be perfectly united, so that the world may know that You sent Me and have loved them just as You have loved Me.",
+     "w": [
+      "bless"
+     ],
+     "r": [
+      "john",
+      17,
+      20,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "i": "ot",
+   "t": "From the Psalms and the Law",
+   "s": "Prayers Israel prayed for three thousand years",
+   "c": [
+    {
+     "i": "priestly",
+     "t": "The Priestly Blessing",
+     "src": "Numbers 6:24-26",
+     "about": "God gave these words to Aaron and his sons to bless Israel. Two tiny silver scrolls with this blessing, from about 600 BC, were found at Ketef Hinnom in Jerusalem, the oldest known Bible text.",
+     "text": "May the LORD bless you and keep you;\nmay the LORD cause His face to shine upon you and be gracious to you;\nmay the LORD lift up His countenance toward you and give you peace.",
+     "w": [
+      "bless",
+      "evening"
+     ]
+    },
+    {
+     "i": "shema",
+     "t": "The Shema",
+     "src": "Deuteronomy 6:4-5",
+     "about": "Shema is the first word: Hear. Faithful Jews say it every morning and evening, “when you lie down and when you get up” (Deuteronomy 6:7). Jesus called it the greatest commandment (Mark 12:29-30).",
+     "text": "Hear, O Israel: The LORD our God, the LORD is One. And you shall love the LORD your God with all your heart and with all your soul and with all your strength.",
+     "w": [
+      "morning",
+      "evening"
+     ]
+    },
+    {
+     "i": "ps23",
+     "t": "The LORD Is My Shepherd",
+     "src": "Psalm 23:1-6",
+     "about": "David’s psalm of trust, prayed at bedsides and gravesides for three thousand years.",
+     "text": "The LORD is my shepherd; I shall not want.\nHe makes me lie down in green pastures; He leads me beside quiet waters.\nHe restores my soul; He guides me in the paths of righteousness for the sake of His name.\nEven though I walk through the valley of the shadow of death, I will fear no evil, for You are with me; Your rod and Your staff, they comfort me.\nYou prepare a table before me in the presence of my enemies. You anoint my head with oil; my cup overflows.\nSurely goodness and mercy will follow me all the days of my life, and I will dwell in the house of the LORD forever.",
+     "w": [
+      "afraid",
+      "evening"
+     ],
+     "r": [
+      "psalms",
+      23,
+      1,
+      6
+     ]
+    },
+    {
+     "i": "ps121",
+     "t": "My Help Comes from the LORD",
+     "src": "Psalm 121:1-8",
+     "about": "A Song of Ascents, sung by pilgrims on the road up to Jerusalem. A prayer for journeys and for sleepless nights: He who watches over you will not slumber.",
+     "text": "I lift up my eyes to the hills. From where does my help come?\nMy help comes from the LORD, the Maker of heaven and earth.\nHe will not allow your foot to slip; your Protector will not slumber.\nBehold, the Protector of Israel will neither slumber nor sleep.\nThe LORD is your keeper; the LORD is the shade on your right hand.\nThe sun will not strike you by day, nor the moon by night.\nThe LORD will guard you from all evil; He will preserve your soul.\nThe LORD will watch over your coming and going, both now and forevermore.",
+     "w": [
+      "afraid",
+      "morning"
+     ],
+     "r": [
+      "psalms",
+      121,
+      1,
+      8
+     ]
+    },
+    {
+     "i": "ps51",
+     "t": "Create in Me a Clean Heart",
+     "src": "Psalm 51:1-4, 10-12",
+     "about": "David’s prayer after Nathan confronted him over Bathsheba (2 Samuel 12). The church has prayed it as the great prayer of repentance.",
+     "text": "Have mercy on me, O God, according to Your loving devotion; according to Your great compassion, blot out my transgressions.\nWash me clean of my iniquity and cleanse me from my sin.\nFor I know my transgressions, and my sin is always before me.\nAgainst You, You only, have I sinned and done what is evil in Your sight, so that You may be proved right when You speak and blameless when You judge.\n…\nCreate in me a clean heart, O God, and renew a right spirit within me.\nCast me not away from Your presence; take not Your Holy Spirit from me.\nRestore to me the joy of Your salvation, and sustain me with a willing spirit.",
+     "w": [
+      "sorry"
+     ],
+     "r": [
+      "psalms",
+      51,
+      1,
+      12
+     ]
+    },
+    {
+     "i": "ps139",
+     "t": "Search Me, O God",
+     "src": "Psalm 139:23-24",
+     "about": "The last lines of the psalm that begins, “O LORD, You have searched me and known me.” A prayer to start the day honestly.",
+     "text": "Search me, O God, and know my heart; test me and know my concerns.\nSee if there is any offensive way in me; lead me in the way everlasting.",
+     "w": [
+      "sorry",
+      "morning"
+     ],
+     "r": [
+      "psalms",
+      139,
+      23,
+      24
+     ]
+    },
+    {
+     "i": "ps103",
+     "t": "Bless the LORD, O My Soul",
+     "src": "Psalm 103:1-5",
+     "about": "David talks to himself and tells his soul to remember all God has done.",
+     "text": "Bless the LORD, O my soul; all that is within me, bless His holy name.\nBless the LORD, O my soul, and do not forget all His kind deeds—\nHe who forgives all your iniquities and heals all your diseases,\nwho redeems your life from the Pit and crowns you with loving devotion and compassion,\nwho satisfies you with good things, so that your youth is renewed like the eagle's.",
+     "w": [
+      "praise"
+     ],
+     "r": [
+      "psalms",
+      103,
+      1,
+      5
+     ]
+    },
+    {
+     "i": "hannah",
+     "t": "Hannah’s Prayer",
+     "src": "1 Samuel 2:1-2",
+     "about": "Hannah prayed this when she brought her son Samuel to the house of the LORD, after years of praying for a child. Mary’s song in Luke 1 echoes it.",
+     "text": "At that time Hannah prayed: “My heart rejoices in the LORD in whom my horn is exalted. My mouth speaks boldly against my enemies, for I rejoice in Your salvation.\nThere is no one holy like the LORD. Indeed, there is no one besides You! And there is no Rock like our God.",
+     "w": [
+      "praise"
+     ]
+    }
+   ]
+  },
+  {
+   "i": "nt",
+   "t": "Songs and Prayers of the New Testament",
+   "s": "Mary, Simeon, Paul and the last words of the Bible",
+   "c": [
+    {
+     "i": "magnificat",
+     "t": "Mary’s Song (the Magnificat)",
+     "src": "Luke 1:46-55",
+     "about": "Mary’s song when she visited Elizabeth. Its Latin name comes from its first word, “magnifies.” Churches have sung it at evening prayer for centuries.",
+     "text": "My soul magnifies the Lord,\nand my spirit rejoices in God my Savior!\nFor He has looked with favor on the humble state of His servant. From now on all generations will call me blessed.\nFor the Mighty One has done great things for me. Holy is His name.\nHis mercy extends to those who fear Him, from generation to generation.\nHe has performed mighty deeds with His arm; He has scattered those who are proud in the thoughts of their hearts.\nHe has brought down rulers from their thrones, but has exalted the humble.\nHe has filled the hungry with good things, but has sent the rich away empty.\nHe has helped His servant Israel, remembering to be merciful,\nas He promised to our fathers, to Abraham and his descendants forever.",
+     "w": [
+      "praise"
+     ],
+     "r": [
+      "luke",
+      1,
+      46,
+      55
+     ]
+    },
+    {
+     "i": "nunc",
+     "t": "Simeon’s Song (Nunc Dimittis)",
+     "src": "Luke 2:29-32",
+     "about": "The old man Simeon held the baby Jesus in the temple and was ready to die in peace. Christians have prayed it at the close of the day since ancient times.",
+     "text": "Sovereign Lord, as You have promised, You now dismiss Your servant in peace.\nFor my eyes have seen Your salvation,\nwhich You have prepared in the sight of all people,\na light for revelation to the Gentiles, and for glory to Your people Israel.",
+     "w": [
+      "evening"
+     ],
+     "r": [
+      "luke",
+      2,
+      29,
+      32
+     ]
+    },
+    {
+     "i": "eph3",
+     "t": "Paul’s Prayer for the Ephesians",
+     "src": "Ephesians 3:14-21",
+     "about": "Paul kneels to pray that believers would know the love of Christ “that surpasses knowledge” (v.19). A prayer to pray over people you love.",
+     "text": "For this reason I bow my knees before the Father, from whom every family in heaven and on earth derives its name. I ask that out of the riches of His glory He may strengthen you with power through His Spirit in your inner being, so that Christ may dwell in your hearts through faith. Then you, being rooted and grounded in love, will have power, together with all the saints, to comprehend the length and width and height and depth of the love of Christ, and to know this love that surpasses knowledge, that you may be filled with all the fullness of God. Now to Him who is able to do immeasurably more than all we ask or imagine, according to His power that is at work within us, to Him be the glory in the church and in Christ Jesus throughout all generations, forever and ever. Amen.",
+     "w": [
+      "bless"
+     ],
+     "r": [
+      "ephesians",
+      3,
+      14,
+      21
+     ]
+    },
+    {
+     "i": "jude",
+     "t": "To Him Who Is Able",
+     "src": "Jude 1:24-25",
+     "about": "The closing praise of Jude’s letter, often said as a blessing at the end of a service.",
+     "text": "Now to Him who is able to keep you from stumbling and to present you unblemished in His glorious presence, with great joy— to the only God our Savior be glory, majesty, dominion, and authority through Jesus Christ our Lord before all time, and now, and for all eternity. Amen.",
+     "w": [
+      "praise",
+      "bless"
+     ],
+     "r": [
+      "jude",
+      1,
+      24,
+      25
+     ]
+    },
+    {
+     "i": "maranatha",
+     "t": "Come, Lord Jesus",
+     "src": "Revelation 22:20-21",
+     "about": "The last prayer in the Bible. Paul writes it in Aramaic, Marana tha, “Come, Lord!” (1 Corinthians 16:22).",
+     "text": "He who testifies to these things says, \"Yes, I am coming soon.\" Amen. Come, Lord Jesus! The grace of the Lord Jesus be with all the saints. Amen.",
+     "w": [
+      "morning",
+      "evening"
+     ],
+     "r": [
+      "revelation",
+      22,
+      20,
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "i": "church",
+   "t": "Prayers of the Church",
+   "s": "Prayed by Christians through the centuries",
+   "c": [
+    {
+     "i": "jesusprayer",
+     "t": "The Jesus Prayer",
+     "src": "Eastern Christian tradition",
+     "about": "Built from the cries of the tax collector (Luke 18:13) and the blind man by the road (Luke 18:38). Eastern Christians repeat it quietly through the day, often with the rhythm of breathing.",
+     "text": "Lord Jesus Christ, Son of God,\nhave mercy on me, a sinner.",
+     "w": [
+      "sorry",
+      "afraid"
+     ]
+    },
+    {
+     "i": "creed",
+     "t": "The Apostles’ Creed",
+     "src": "Book of Common Prayer, 1662",
+     "about": "Not a prayer but a statement of faith, said aloud by churches since early times; it grew from the questions asked at baptism in Rome. “Catholick” means universal, “the quick” means the living, and “hell” here means the place of the dead.",
+     "text": "I believe in God the Father Almighty, Maker of heaven and earth:\nAnd in Jesus Christ his only Son our Lord,\nWho was conceived by the Holy Ghost, Born of the Virgin Mary,\nSuffered under Pontius Pilate, Was crucified, dead, and buried:\nHe descended into hell;\nThe third day he rose again from the dead,\nHe ascended into heaven,\nAnd sitteth on the right hand of God the Father Almighty;\nFrom thence he shall come to judge the quick and the dead.\nI believe in the Holy Ghost;\nThe holy Catholick Church;\nThe Communion of Saints;\nThe Forgiveness of sins;\nThe Resurrection of the body,\nAnd the life everlasting. Amen.",
+     "w": [
+      "morning"
+     ]
+    },
+    {
+     "i": "gloria",
+     "t": "Glory Be (Gloria Patri)",
+     "src": "An ancient hymn of praise, in the Book of Common Prayer, 1662",
+     "about": "Said or sung at the end of psalms in Christian worship since the 4th century.",
+     "text": "Glory be to the Father, and to the Son,\nand to the Holy Ghost;\nas it was in the beginning, is now, and ever shall be,\nworld without end. Amen.",
+     "w": [
+      "praise"
+     ]
+    },
+    {
+     "i": "doxology",
+     "t": "The Doxology",
+     "src": "Thomas Ken, 1709",
+     "about": "The last verse of Ken’s morning and evening hymns, written for the boys of Winchester College. Many churches sing it every Sunday, and many families sing it as a grace before meals.",
+     "text": "Praise God, from whom all blessings flow;\nPraise Him, all creatures here below;\nPraise Him above, ye heavenly host;\nPraise Father, Son, and Holy Ghost.",
+     "w": [
+      "praise",
+      "meal"
+     ]
+    },
+    {
+     "i": "morningcollect",
+     "t": "A Prayer for the Morning",
+     "src": "Book of Common Prayer, 1662 (the Collect for Grace)",
+     "about": "Thomas Cranmer’s English for an ancient Latin prayer, said at Morning Prayer in the Church of England since 1549.",
+     "text": "O Lord, our heavenly Father, Almighty and everlasting God, who hast safely brought us to the beginning of this day; Defend us in the same with thy mighty power; and grant that this day we fall into no sin, neither run into any kind of danger; but that all our doings may be ordered by thy governance, to do always that is righteous in thy sight; through Jesus Christ our Lord. Amen.",
+     "w": [
+      "morning"
+     ]
+    },
+    {
+     "i": "eveningcollect",
+     "t": "Lighten Our Darkness",
+     "src": "Book of Common Prayer, 1662 (Evening Prayer)",
+     "about": "The last collect of Evening Prayer, said at dusk in English churches for nearly five hundred years.",
+     "text": "Lighten our darkness, we beseech thee, O Lord; and by thy great mercy defend us from all perils and dangers of this night; for the love of thy only Son, our Saviour, Jesus Christ. Amen.",
+     "w": [
+      "evening",
+      "afraid"
+     ]
+    },
+    {
+     "i": "purity",
+     "t": "The Collect for Purity",
+     "src": "Book of Common Prayer, 1662",
+     "about": "A prayer from the medieval Latin services that Thomas Cranmer translated and put at the start of the Communion service. A prayer for a clean heart before worship.",
+     "text": "Almighty God, unto whom all hearts be open, all desires known, and from whom no secrets are hid: Cleanse the thoughts of our hearts by the inspiration of thy Holy Spirit, that we may perfectly love thee, and worthily magnify thy holy Name; through Christ our Lord. Amen.",
+     "w": [
+      "sorry",
+      "morning"
+     ]
+    },
+    {
+     "i": "patrick",
+     "t": "Christ Be with Me",
+     "src": "St Patrick’s Breastplate, in the version of Cecil Frances Alexander, 1889",
+     "about": "Part of an old Irish prayer for protection traditionally credited to St Patrick (5th century), though the Irish text is probably a few centuries later.",
+     "text": "Christ be with me, Christ within me,\nChrist behind me, Christ before me,\nChrist beside me, Christ to win me,\nChrist to comfort and restore me.\nChrist beneath me, Christ above me,\nChrist in quiet, Christ in danger,\nChrist in hearts of all that love me,\nChrist in mouth of friend and stranger.",
+     "w": [
+      "morning",
+      "afraid"
+     ]
+    },
+    {
+     "i": "richard",
+     "t": "Day by Day",
+     "src": "St Richard of Chichester (died 1253)",
+     "about": "A prayer of the bishop of Chichester in England, said to be his words on his deathbed.",
+     "text": "Thanks be to thee, my Lord Jesus Christ, for all the benefits thou hast given me, for all the pains and insults thou hast borne for me. O most merciful Redeemer, friend and brother, may I know thee more clearly, love thee more dearly, and follow thee more nearly, day by day. Amen.",
+     "w": [
+      "morning",
+      "praise"
+     ]
+    },
+    {
+     "i": "augustine",
+     "t": "Our Heart Is Restless",
+     "src": "Augustine, Confessions 1.1 (about AD 400), translated by E. B. Pusey, 1838",
+     "about": "The opening of Augustine’s Confessions, the story of his conversion, written as one long prayer to God.",
+     "text": "Great art Thou, O Lord, and greatly to be praised;\ngreat is Thy power, and Thy wisdom infinite.\n…\nThou madest us for Thyself,\nand our heart is restless, until it repose in Thee.",
+     "w": [
+      "praise"
+     ]
+    }
+   ]
+  },
+  {
+   "i": "children",
+   "t": "With Children",
+   "s": "Short prayers for meals and bedtime",
+   "c": [
+    {
+     "i": "cennick",
+     "t": "Be Present at Our Table",
+     "src": "John Cennick, 1741",
+     "about": "A grace before meals by the English hymn writer John Cennick. It fits the tune of the Doxology.",
+     "text": "Be present at our table, Lord;\nBe here and everywhere adored;\nThese mercies bless, and grant that we\nMay feast in fellowship with Thee.",
+     "w": [
+      "meal"
+     ]
+    },
+    {
+     "i": "nowilay",
+     "t": "Now I Lay Me Down to Sleep",
+     "src": "The New England Primer, 18th century",
+     "about": "The bedtime prayer of generations of American children, printed in the New England Primer.",
+     "text": "Now I lay me down to sleep,\nI pray the Lord my soul to keep;\nIf I should die before I wake,\nI pray the Lord my soul to take.",
+     "w": [
+      "evening"
+     ]
+    }
+   ]
+  }
+ ],
+ "when": [
+  {
+   "i": "morning",
+   "t": "In the Morning",
+   "s": "To begin the day",
+   "n": 10
+  },
+  {
+   "i": "evening",
+   "t": "At Night",
+   "s": "To end the day",
+   "n": 8
+  },
+  {
+   "i": "meal",
+   "t": "At Meals",
+   "s": "Grace before eating",
+   "n": 2
+  },
+  {
+   "i": "sorry",
+   "t": "When I Have Done Wrong",
+   "s": "Confession and a clean heart",
+   "n": 4
+  },
+  {
+   "i": "afraid",
+   "t": "When I Am Afraid",
+   "s": "Protection and trust",
+   "n": 6
+  },
+  {
+   "i": "praise",
+   "t": "To Praise God",
+   "s": "Thanks and worship",
+   "n": 8
+  },
+  {
+   "i": "bless",
+   "t": "To Bless Others",
+   "s": "Prayers to pray over people",
+   "n": 4
+  }
+ ]
+}
