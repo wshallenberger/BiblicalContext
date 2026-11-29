@@ -22,7 +22,8 @@ let WW = { w: {}, k: {}, e: {} };
 const wwP = fetch('data/word-world.json').then(r => (r.ok ? r.json() : null)).then(j => { if (j) WW = j; }).catch(() => {});
 let SUM = {};
 let ddFrom = null, ddFromNext = null;   // where the Deep Dive was opened from (a verse in the reader)
-const sumP = fetch('data/summaries.json').then(r => (r.ok ? r.json() : {})).then(j => { SUM = j || {}; }).catch(() => {});
+let sumP0 = null;      // commentary summaries (350 KB): loaded when commentary is first drawn, or soon after the app opens
+function sumP() { return sumP0 || (sumP0 = fetch('data/summaries.json').then(r => (r.ok ? r.json() : {})).then(j => { SUM = j || {}; }).catch(() => {})); }
 let chapterIndex = null;
 const chapterIndexP = fetch('data/chapter-index.json').then(r => (r.ok ? r.json() : null)).then(j => { chapterIndex = j; return j; }).catch(() => null);
 const GOSPEL_FACTS = {
@@ -159,7 +160,8 @@ let liveMap = null;
 let liveMapBuilding = false, livePending = null, liveChapterPin = null;
 // the Deep Dive maps now use the same nature look as the main Map screen
 function ensureLiveMap() {
-  if (liveMap || liveMapBuilding || typeof maplibregl === 'undefined') return;
+  if (liveMap || liveMapBuilding) return;
+  if (typeof maplibregl === 'undefined') { mapLib().then(ok => { if (ok) ensureLiveMap(); }); return; }
   liveMapBuilding = true;
   Promise.all([loadNatureStyle(), loadEvents().catch(() => null)]).then(([st]) => {
     liveMapBuilding = false; buildLiveMap(st);
@@ -473,6 +475,23 @@ function drawAccordion(sections) {
 }
 
 // ---------- Boot ----------
+// the data the Deep Dive draws on, loaded once and shared
+function ddData() { return Promise.all([loadMapImages(), loadLibs(), loadBooks(), loadWC()]); }
+// The map library (MapLibre, about 800 KB) is loaded the first time a map is needed, not before the app can open.
+// Its stylesheet goes in ahead of the app's own styles, so the app's map styling still wins.
+const ML_VER = '4.7.1';
+let mapLibP = null;
+function mapLib() {
+  if (typeof maplibregl !== 'undefined') return Promise.resolve(true);
+  return mapLibP || (mapLibP = new Promise(res => {
+    const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = `https://unpkg.com/maplibre-gl@${ML_VER}/dist/maplibre-gl.css`;
+    document.head.insertBefore(css, document.querySelector('head style'));
+    const s = document.createElement('script'); s.src = `https://unpkg.com/maplibre-gl@${ML_VER}/dist/maplibre-gl.js`; s.async = true;
+    s.onload = () => res(typeof maplibregl !== 'undefined');
+    s.onerror = () => { mapLibP = null; s.remove(); res(false); };
+    document.head.appendChild(s);
+  }));
+}
 async function init() {
   manifest = await fetchJSON('data/manifest.json');
   currentBook = (manifest.books.find(b => b.slug === 'matthew') || manifest.books[0]).slug;
@@ -491,12 +510,17 @@ async function init() {
     }
   } catch (e) { /* storage unavailable; fall back to Matthew */ }
 
-  // archaeology photos are needed by the Deep Dive; never let a slow/missing file block the app for long
-  await Promise.race([Promise.all([loadMapImages(), loadLibs(), loadBooks(), loadWC()]), new Promise(r => setTimeout(r, 3000))]);
-  Promise.all([loadLibs(), loadBooks(), loadWC()]).then(() => { try { if (currentChapterData && currentChapterData.context) fillTemplateTabs(currentChapterData.context); } catch (e) {} });
+  // The first screen needs only the chapter. The Deep Dive's data (photos, people, places, book overviews, word counts)
+  // and the map library load right after it, so they never hold up opening the app; a Deep Dive already open is redrawn when they land.
   await loadChapter();
   goToScreen((window.Home && Home.startScreen()) || 'read');
   readLast = null; // the opening screen is not a place someone was reading
+  setTimeout(() => {
+    sumP();
+    ddData().then(() => { try { if (currentScreen === 'deepdive' && currentChapterData && currentChapterData.context) renderFolderContent(); } catch (e) {} });
+    const idle = window.requestIdleCallback || (f => setTimeout(f, 1500));
+    idle(() => mapLib());
+  }, 300);
 
   navButtons.forEach(btn => {
     btn.addEventListener('click', async () => {
@@ -1913,7 +1937,11 @@ let wideWas = isWideEnv(), rotSeen = {}, rotTimer = null;
 function tlApplyWide() {
   const ph = document.querySelector('.phone'); if (!ph) return;
   const on = isWideEnv() && (currentScreen === 'timeline' || currentScreen === 'map' || currentScreen === 'parallels' || currentScreen === 'genealogy' || currentScreen === 'heatmap');
-  ph.classList.toggle('wide', on);
+  if (ph.classList.contains('wide') !== on) {
+    ph.classList.toggle('wide', on);
+    // on a computer the frame jumps between phone and wide; a short fade covers the jump
+    if (window.innerWidth >= 700) { ph.classList.remove('ph-morph'); void ph.offsetWidth; ph.classList.add('ph-morph'); clearTimeout(tlApplyWide.t); tlApplyWide.t = setTimeout(() => ph.classList.remove('ph-morph'), 300); }
+  }
   rotHint();
 }
 function rotHint() {
@@ -2376,12 +2404,11 @@ async function loadChapter() {
   verseListEl.innerHTML = '';
 
   try {
-    currentChapterData = await fetchJSON(`data/${currentBook}/${currentChapterNum}.json`);
-    applyKwExtra(currentChapterData, await loadKwExtra());
-    applyPlacesExtra(currentChapterData, await loadPlacesExtra());
-    await wwP;
-    await loadRedLetter(currentBook);
-    if (window.RM) await RM.prep(currentBook);
+    // the chapter and what it is drawn with, all at once rather than one after another
+    const [ch, kw, pl] = await Promise.all([fetchJSON(`data/${currentBook}/${currentChapterNum}.json`), loadKwExtra(), loadPlacesExtra(), wwP, loadRedLetter(currentBook), window.RM ? RM.prep(currentBook) : null]);
+    currentChapterData = ch;
+    applyKwExtra(currentChapterData, kw);
+    applyPlacesExtra(currentChapterData, pl);
   } catch (err) {
     bookLabel.textContent = '';
     chapterTitle.textContent = '';
@@ -2435,56 +2462,6 @@ function findTranslationEntry(verseNum) {
   return null;
 }
 
-// Verse sheet: same compact tiles as the chapter Overview. Each tile opens its tab.
-function renderSheetTiles(ch, verseNum) {
-  const ctx = ch.context, ov = ctx.overview || null;
-  const strip = x => String(x == null ? '' : x).replace(/<[^>]*>/g, '').trim();
-  const clipTo = (x, n) => { x = strip(x); return x.length > n ? x.slice(0, n - 1).replace(/\s+\S*$/, '') + '\u2026' : x; };
-  const firstS = x => { x = strip(x); const m = x.match(/^(.+?[.!?])(\s|$)/); return m ? m[1] : x; };
-  const tile = (label, color, go, inner, section) =>
-    `<button class="ov-blk" data-go="${go}" ${section ? `data-section="${section}"` : ''}><span class="ov-h" style="color:${color}">${label}<i>\u203a</i></span>${inner}</button>`;
-
-  const t = findTranslationEntry(verseNum);
-  let tr;
-  if (t) {
-    const def = t.gloss || firstS(t.meaning);
-    tr = `<span class="ov-words"><span class="ov-w"><span class="ov-w1"><span class="ov-greek"><b>${escHtml(t.ovGreek || String(t.greek).split(' (')[0])}</b></span> \u2013 <b>${escHtml((t.ovEnglish || t.english).charAt(0).toUpperCase() + (t.ovEnglish || t.english).slice(1))}</b></span></span></span><span class="ov-sn ov-sn5 sh-def">${escHtml(clipTo(def, 90))}</span>`;
-  } else {
-    tr = `<span class="ov-sn ov-sn5">No keyword in this verse. Tap to see the chapter's key words.</span>`;
-  }
-
-  const place = (ov && ov.placeName) || (ctx.mapCoords && ctx.mapCoords.placeName) || toTitleCase(strip(ctx.mapLabel).split('\u2014')[0].trim());
-  const settingLine = ov && ov.settingLine ? ov.settingLine : firstS(ctx.setting);
-  const setting = `<span class="ov-sn ov-sn5">${escHtml(clipTo(place + '. ' + settingLine, 130))}</span>`;
-
-  const timeline = `<span class="ov-sn ov-sn5">${escHtml(clipTo(String(ctx.timelineImmediate).split(' \u2014 ')[0], 120))}</span>`;
-
-  const author = ov && ov.author
-    ? `<span class="ov-kv"><span><em>AUTHOR</em>${escHtml(ov.author)}</span></span><span class="ov-sn ov-sn3 sh-def">${escHtml(ov.genre || '')}</span>`
-    : `<span class="ov-sn ov-sn5">${escHtml(clipTo(ctx.author, 90))}</span>`;
-
-  sheetGrid.innerHTML =
-    tile('TRANSLATION', 'var(--gold)', 'translation', tr) +
-    tile('SETTING', 'var(--verdigris)', 'context', setting, 'setting') +
-    tile('TIMELINE', 'var(--blue)', 'context', timeline, 'timeline') +
-    tile('ORIGINAL WRITING', 'var(--verdigris)', 'author', author);
-
-  const w1 = sheetGrid.querySelector('.ov-w1');
-  if (w1) { let fs = 12.5; w1.style.fontSize = fs + 'px'; while (w1.scrollWidth > w1.clientWidth && fs > 8) { fs -= 0.5; w1.style.fontSize = fs + 'px'; } }
-
-  sheetGrid.querySelectorAll('.ov-blk').forEach(btn => btn.addEventListener('click', () => {
-    ddMarkFromVerse();
-    closeSheet();
-    goToScreen('deepdive');
-    setTab(tabOrder.indexOf(btn.dataset.go));
-    const sec = btn.dataset.section;
-    if (btn.dataset.go === 'context' && sec) {
-      const head = document.querySelector(`.accordion-head[data-section="${sec}"]`);
-      if (head && !accordionOpen[sec]) head.click();
-      if (head) head.scrollIntoView({ block: 'start' });
-    }
-  }));
-}
 
 
 // Word-by-word view (verse sheet + Translation tab). Data: STEP Bible (CC BY 4.0), one file per chapter, loaded on demand.
@@ -2518,22 +2495,6 @@ function capList(listEl, cap) {
   btn.addEventListener('click', () => { const open = extra[0].hidden; extra.forEach(k => { k.hidden = !open; }); btn.textContent = open ? 'Show fewer' : `Show ${extra.length} more`; });
   listEl.insertAdjacentElement('afterend', btn);
   listEl._reveal = () => { extra.forEach(k => { k.hidden = false; }); btn.textContent = 'Show fewer'; };
-}
-// Compact pattern: clamp a block to maxH px with a fade + toggle button; no button if it already fits.
-function clampBlock(el, maxH, moreLabel, lessLabel) {
-  if (!el || el.dataset.clamped) return;
-  if (el.scrollHeight <= maxH + 8) return;
-  el.dataset.clamped = '1';
-  el.classList.add('clamp');
-  el.style.maxHeight = maxH + 'px';
-  const btn = document.createElement('button');
-  btn.type = 'button'; btn.className = 'show-toggle'; btn.textContent = moreLabel;
-  btn.addEventListener('click', () => {
-    const open = el.classList.toggle('clamp-open');
-    el.style.maxHeight = open ? 'none' : maxH + 'px';
-    btn.textContent = open ? lessLabel : moreLabel;
-  });
-  el.insertAdjacentElement('afterend', btn);
 }
 const wbwTrim = s => String(s).replace(/[\s·,.;:·;¶—]+$/g, '');
 // ---------- Say it: an English sound-it-out for a Greek word (ἠγάπησεν -> ay-GAH-pay-sen) ----------
@@ -2730,7 +2691,7 @@ function loadCommentary(slug, chap) {
       return fetch(`data/mix/${slug}/${chap}.json`).then(r => (r.ok ? r.json() : null)).catch(() => null);
     });
   }
-  return cmCache[key].then(r => sumP.then(() => cmFilter(r)));
+  return cmCache[key].then(r => sumP().then(() => cmFilter(r)));
 }
 // Settings > Commentary voices: tiles from a voice the reader has switched off are left out (the data files are untouched)
 function cmVoiceKey(who, kind) {
@@ -3109,14 +3070,6 @@ function fitSheet() {
 
 // ---------- Round 30: safe scrolling, closing the verse sheet, swipes ----------
 // scrollIntoView can also slide the whole phone frame up (the bottom bar then lands mid-screen). This only scrolls the nearest scrolling box.
-// Verse sheet: a small, gentle scroll that puts the top of el just under the top of its block.
-function revealTop(el, gap) {
-  try {
-    const bd = el.closest('.sx-body'); if (!bd) return;
-    const to = bd.scrollTop + (el.getBoundingClientRect().top - bd.getBoundingClientRect().top) - (gap || 0);
-    bd.scrollTo({ top: Math.max(0, to), behavior: 'smooth' });
-  } catch (e) {}
-}
 function revealIn(el) {
   try {
     let p = el.parentElement;
@@ -4249,7 +4202,8 @@ let ovMapSeq = 0;
 function initOvMap(ctx) {
   if (ovMap) { try { ovMap.remove(); } catch (e) {} ovMap = null; }
   const el = document.getElementById('ovMapLive');
-  if (!el || typeof maplibregl === 'undefined' || !ctx.mapCoords) return;
+  if (!el || !ctx.mapCoords) return;
+  if (typeof maplibregl === 'undefined') { const s0 = ovMapSeq; mapLib().then(ok => { if (ok && s0 === ovMapSeq && document.body.contains(el)) initOvMap(ctx); }); return; }
   const seq = ++ovMapSeq;
   Promise.all([loadNatureStyle(), loadEvents().catch(() => null)]).then(([style]) => {
     if (seq !== ovMapSeq || !document.body.contains(el)) return;
@@ -5196,12 +5150,20 @@ let mapBuilding = false;
 function ensureMainMap() {
   if (mapMain) { requestAnimationFrame(() => mapMain.resize()); return; }
   if (mapBuilding) return;
-  if (typeof maplibregl === 'undefined') { const m = document.getElementById('mapMsg'); m.textContent = 'The map library could not load. Check your connection and reload.'; m.hidden = false; return; }
+  if (typeof maplibregl === 'undefined') {
+    mapBuilding = true;
+    mapLib().then(ok => {
+      mapBuilding = false;
+      if (ok) { ensureMainMap(); return; }
+      const m = document.getElementById('mapMsg'); m.textContent = 'The map library could not load. Check your connection and reload.'; m.hidden = false;
+    });
+    return;
+  }
   mapBuilding = true;
   loadNatureStyle().then(st => { mapBuilding = false; buildMainMap(st); });
 }
 function buildMainMap(style) {
-  mapMain = new maplibregl.Map({ container: 'bigMap', style, center: [35.34, 32.15], zoom: 6.6, minZoom: 3, attributionControl: false });
+  mapMain = new maplibregl.Map({ container: 'bigMap', style, center: [35.34, 32.15], zoom: 6.6, minZoom: 3, attributionControl: false, trackResize: false });   // resized by the observer below, once a frame
   mapMain.addControl(new maplibregl.AttributionControl({ compact: true }));
   mapMain.dragRotate.disable(); mapMain.touchZoomRotate.disableRotation();
   mapMain.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
@@ -5211,7 +5173,13 @@ function buildMainMap(style) {
     const ro = new ResizeObserver(insetUpdate);
     ['mapDock', 'mapCard'].forEach(id => { const el = document.getElementById(id); if (el) ro.observe(el); });
     const wrapEl = document.querySelector('#screen-map .map-wrap'); if (wrapEl) ro.observe(wrapEl);
-    const rm = new ResizeObserver(() => { if (mapMain) { mapMain.resize(); renderMarkers(); } });
+    // while a window is being dragged this fires constantly: resize the map once a frame, and redraw the pins once it settles
+    let rmRaf = 0, rmT = 0;
+    const rm = new ResizeObserver(() => {
+      if (!mapMain || currentScreen !== 'map') return;
+      if (!rmRaf) rmRaf = requestAnimationFrame(() => { rmRaf = 0; if (mapMain) mapMain.resize(); });
+      clearTimeout(rmT); rmT = setTimeout(() => { if (mapMain) renderMarkers(); }, 140);
+    });
     rm.observe(document.getElementById('bigMap'));
   }
   insetUpdate();

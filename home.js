@@ -158,7 +158,6 @@
     } else if (t === 'genealogy') { try { Gen.open('timeline'); } catch (e) { goToScreen('genealogy'); } }
     else goToScreen(t);
   }
-  function inTour() { try { return !!tour; } catch (e) { return false; } }
 
   // ---------- Read: plan and saved shortcuts above the book list ----------
   function readQuick(on) {
@@ -406,7 +405,7 @@
       });
     },
     word: function () {
-      return getJSON('data/word-counts.json').then(function (wc) {
+      return (typeof loadWC === 'function' ? loadWC() : getJSON('data/word-counts.json')).then(function (wc) {
         var pool = [];
         try {
           var top = (wc && wc.top) || {}, ww = (typeof WW !== 'undefined' && WW.w) || {};
@@ -443,13 +442,18 @@
     var f = $('hmFeed'); if (!f || feed.busy) return; feed.busy = true; if (first) feed.fills = 0;
     var kinds = planBatch();
     if (!kinds.length) { f.innerHTML = '<p class="hm-sub">Nothing is switched on here. Tap the pencil to pick what you would like to learn about.</p>'; feed.busy = false; return; }
-    Promise.all(kinds.map(function (k) { return makers[k]().catch(function () { return null; }); })).then(function (cards) {
+    // each card goes in as soon as it is ready, so a card waiting on a big file (photos, people) never holds up the rest
+    var shown = 0, cleared = !first;
+    Promise.all(kinds.map(function (k) {
+      return makers[k]().catch(function () { return null; }).then(function (card) {
+        var g = $('hmFeed'); if (!g || !card) return;
+        if (!cleared) { g.innerHTML = ''; cleared = true; }
+        g.insertAdjacentHTML('beforeend', card); shown++;
+        if (first && shown === 1) g.scrollLeft = 0;
+      });
+    })).then(function () {
       f = $('hmFeed'); feed.busy = false; if (!f) return;
-      cards = cards.filter(Boolean);
-      if (first) f.innerHTML = '';
-      if (!cards.length && first) { f.innerHTML = '<p class="hm-sub">Nothing to show yet. Check your connection and try again.</p>'; return; }
-      f.insertAdjacentHTML('beforeend', cards.join(''));
-      if (first) f.scrollLeft = 0;
+      if (!shown && first) { f.innerHTML = '<p class="hm-sub">Nothing to show yet. Check your connection and try again.</p>'; return; }
       if (f.scrollWidth < f.clientWidth * 2.5 && feed.fills++ < 6) addBatch(false);   // always leave something to scroll to
     });
   }
@@ -504,7 +508,7 @@
     var box = $('hmClock');
     if (!box) { clearInterval(clockTimer); clockTimer = null; clockKey = -1; return; }
     var d = new Date(), h = d.getHours() % 12 || 12, m = d.getMinutes(), s = d.getSeconds(), key = h * 100 + m;
-    var bar = $('hmCkSec'); if (bar) bar.style.width = (((s * 1000 + d.getMilliseconds()) / 60000) * 100).toFixed(1) + '%';
+    var bar = $('hmCkSec'); if (bar) bar.style.transform = 'scaleX(' + ((s * 1000 + d.getMilliseconds()) / 60000).toFixed(4) + ')';
     if (key !== clockKey || !$('hmCkNum').textContent.trim()) { clockKey = key; clockPaint(h, m); }
   }
   function clockStart() { clockKey = -1; clockTick(); if (!clockTimer) clockTimer = setInterval(clockTick, 1000); }

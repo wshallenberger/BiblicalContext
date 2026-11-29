@@ -55,8 +55,6 @@
   // ---------- small form pieces ----------
   function opts(list, cur, label) { return list.map(function (x) { var v = x[0], n = x[1]; return '<option value="' + esc(v) + '"' + (String(v) === String(cur) ? ' selected' : '') + '>' + esc(n) + '</option>'; }).join(''); }
   function ph(txt, on) { return on ? '<option value="">' + txt + '</option>' : ''; }
-  function bookOpts(cur, p) { return ph('Book', p) + opts(Bk.slugs().map(function (b) { return [b, Bk.name(b)]; }), cur); }
-  function chOpts(b, cur, p) { var a = []; if (b) for (var i = 1; i <= chCount(b); i++) a.push([i, i]); return ph('Ch.', p) + opts(a, cur); }
   function vOpts(n, cur, p, t) { var a = []; for (var i = 1; i <= n; i++) a.push([i, i]); return ph(t || 'v.', p) + opts(a, cur); }
   // small one-line selects: the little label sits inside the box, so a whole reference fits on one row
   function field(label, id, html, cls, off) { return '<label class="cmp-f' + (cls ? ' ' + cls : '') + (off ? ' off' : '') + '"><span>' + label + '</span><select id="' + id + '" aria-label="' + label + '"' + (off ? ' disabled' : '') + '>' + html + '</select></label>'; }

@@ -46,7 +46,7 @@
   var libP = null, lib = null;       // lib.v[key] = { n: pieces, b: { book: { chapter: [ {e, v} ] } } }
   function hidden() { try { return cmHidden(); } catch (e) { return []; } }
   function loadLib() {
-    return libP || (libP = Promise.all(Bk.slugs().map(function (b) { return fetch('data/mix/' + b + '.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); }).concat([sumP])).then(function (r) {
+    return libP || (libP = Promise.all(Bk.slugs().map(function (b) { return fetch('data/mix/' + b + '.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); }).concat([sumP()])).then(function (r) {
       var v = {};
       Bk.slugs().forEach(function (b, i) {
         var d = r[i]; if (!d) return;

@@ -1,10 +1,11 @@
 /* sw.js — makes Daily Butter installable and usable without internet.
  * Version label below changes with every release so phones notice the update.
- *   - The app itself (pages, scripts) is fetched fresh when online and kept for when you are offline.
+ *   - The app itself (pages, scripts) opens from the copy saved with this version, so it starts at once on any signal.
+ *     A new version is downloaded in the background; the app then shows its "new version" bar, and a tap switches over.
  *   - Data (chapters, commentary, timeline, ...) is served from the phone's saved copy first and refreshed in the background.
  *   - ESV and NLT text (/api/...) is NEVER saved: the publishers do not allow it, so those versions need a connection.
  */
-const VER = 'r153';
+const VER = 'r154';
 const SHELL = 'vi-shell-' + VER;
 const DATA = 'vi-data';                     // chapters and pictures; survives updates; this is what "Download for offline use" fills
 const CDN = ['fonts.googleapis.com', 'fonts.gstatic.com', 'unpkg.com'];
@@ -44,15 +45,24 @@ async function networkFirst(req, ms) {
     throw err;
   }
 }
+// the app's own files: the copy saved for this version, so opening never waits on the network
+async function shellFirst(req) {
+  const c = await caches.open(SHELL);
+  const hit = await c.match(req, { ignoreSearch: true });
+  if (hit) return hit;
+  return networkFirst(req, 4000);
+}
 async function freshAndStore(req) {            // a deliberate "download now" request
   const res = await fetch(req);
   if (res && res.ok) (await caches.open(DATA)).put(req, res.clone());
   return res;
 }
 async function staleWhileRevalidate(req) {
-  const hit = await caches.match(req);
+  // this version's own copy first (data/manifest.json is saved with the app), then the phone's saved data
+  const hit = await (await caches.open(SHELL)).match(req) || await caches.match(req);
   const net = fetch(req).then(res => {
-    if (res && (res.ok || res.type === 'opaque')) caches.open(DATA).then(c => c.put(req, res.clone()));
+    // copy the response now: once the page has read it, it can no longer be copied (before r154 this is why data was never saved)
+    if (res && (res.ok || res.type === 'opaque')) { const copy = res.clone(); caches.open(DATA).then(c => c.put(req, copy)); }
     return res;
   }).catch(() => null);
   if (hit) { net.catch(() => {}); return hit; }
@@ -72,8 +82,9 @@ self.addEventListener('fetch', e => {
       if (/\.(json|jpg|jpeg|png|webp|svg)$/.test(p) && p.indexOf('registry.json') < 0 && p.indexOf('offline-files.json') < 0) { e.respondWith(freshAndStore(req)); }
       return;
     }
-    const shell = req.mode === 'navigate' || /\.(html|js|webmanifest)$/.test(p) || /\/$/.test(p) || /registry\.json$/.test(p) || /offline-files\.json$/.test(p);
-    e.respondWith(shell ? networkFirst(req, 4000) : staleWhileRevalidate(req));
+    if (/registry\.json$/.test(p) || /offline-files\.json$/.test(p)) { e.respondWith(networkFirst(req, 4000)); return; }   // lists that must be current
+    const shell = req.mode === 'navigate' || /\.(html|js|webmanifest)$/.test(p) || /\/$/.test(p);
+    e.respondWith(shell ? shellFirst(req) : staleWhileRevalidate(req));
   } else if (CDN.indexOf(url.hostname) >= 0) {
     e.respondWith(staleWhileRevalidate(req));
   }

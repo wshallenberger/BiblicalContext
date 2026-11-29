@@ -27,7 +27,6 @@
   function def(id) { for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i]; return null; }
   function have(id) { return !!def(id); }
   function pd(d) { return d.license === 'public-domain'; }
-  function tagOf(d) { return d.name.toUpperCase() + (pd(d) ? ' · PUBLIC DOMAIN' : ''); }
   function bookName(slug) { return slug.replace(/-/g, ' ').replace(/\b[a-z]/g, function (c) { return c.toUpperCase(); }); }
 
   // ---------- reading a chapter in any version -> { verseNumber: text } or null ----------
