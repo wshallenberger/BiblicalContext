@@ -4669,6 +4669,12 @@
   ::view-transition-old(phone){ display:none; }
   ::view-transition-new(phone){ animation:vtIn .26s var(--m-ease) both; }
   @keyframes vtIn{ from{ opacity:.25; } }
+
+  /* r168: the first Hebrew word's sound, to the right of the line, pointing back at the word */
+  .pz-hel{ display:flex; align-items:baseline; gap:7px; margin:1px 0 0; }
+  .pz-hel .pz-he{ display:block; flex:0 1 auto; min-width:0; margin:0; text-align:right; }
+  .pz-ph{ flex:none; font:500 11.5px 'IBM Plex Sans',sans-serif; color:var(--gold); white-space:nowrap; }
+  .pz-ph i{ font:italic 500 12.5px 'Literata',serif; }
 </style>
 </head>
 <body>

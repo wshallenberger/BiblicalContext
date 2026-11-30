@@ -121,7 +121,9 @@
     if (!ws || !ws.length) return '';
     var t = ws.map(function (w) { return w[0]; }).join(' ');
     var m = /^([\u05d0-\u05ea][\u0591-\u05c7]*)/.exec(t), first = m ? m[1] : '';
-    return '<span class="pz-he" lang="he" dir="rtl">' + (first ? '<b>' + esc(first) + '</b>' : '') + esc(t.slice(first.length)) + '</span>';
+    // the sound of the first word sits to the right of the line, just past that word, with an arrow pointing back to it
+    var ph = ws[0][1] ? '<span class="pz-ph" title="How the first word sounds">← <i>' + esc(ws[0][1]) + '</i></span>' : '';
+    return '<span class="pz-hel"><span class="pz-he" lang="he" dir="rtl">' + (first ? '<b>' + esc(first) + '</b>' : '') + esc(t.slice(first.length)) + '</span>' + ph + '</span>';
   }
   function cOf(g, i) { var p = g.parts[i], n = g.parts.slice(0, i).filter(function (q) { return q.k; }).length; return colOf(p.k, n, g.kind); }
   // a tappable part. extra: more classes; st: inline style
