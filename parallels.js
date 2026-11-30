@@ -74,7 +74,7 @@
       var others = present(h.g).filter(function (k) { return k !== mine; }).map(function (k) { return NAME[k]; });
       if (!others.length) return;
       el.dataset.g = h.g.id; el.dataset.k = mine;
-      el.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13M13 4l4 4-4 4"/><path d="M20 16H7M11 12l-4 4 4 4"/></svg><span class="sx-par-t"><b>Gospel parallel</b> · ' + esc(others.join(', ')) + '</span><em>›</em>' + (hits.length > 1 ? '<i>+' + (hits.length - 1) + '</i>' : '');
+      el.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13M13 4l4 4-4 4"/><path d="M20 16H7M11 12l-4 4 4 4"/></svg><span class="sx-par-t"><b>Gospel Parallel</b></span><em>›</em>' + (hits.length > 1 ? '<i>+' + (hits.length - 1) + '</i>' : '');
       el.setAttribute('aria-label', 'Also told in ' + others.join(', ') + '. See the parallel passages and what differs.');
       el.hidden = false;
     });

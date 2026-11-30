@@ -2592,7 +2592,7 @@ function drawWbw(box, words, data, big) {
   const row = box.querySelector('.wbw-row');
   if (pane) pane.classList.remove('gr-focus');
   // Verse inspector: the words stay on top and the study of one word sits underneath, starting with the verse's key word
-  if (sheetMode) box.classList.add('wbw-split'); else box.classList.remove('wbw-split');
+  box.classList.remove('wbw-split');
   const allBtn = null;
   const reduce = () => window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   const fillCard = (w, kw) => {
@@ -2605,8 +2605,8 @@ function drawWbw(box, words, data, big) {
       (worldFor(null, w[3]) ? `<div class="ln wd"><b>IN THEIR WORLD</b><span>${escHtml(worldFor(null, w[3]))}</span></div>` : '') +
       (lex ? `<div class="ln"><b>ROOT</b>${lex}</div>` : '') +
       (w[6] ? `<div class="ln"><b>GRAMMAR</b>${escHtml(w[6])}</div>` : '') +
-      (n ? `<div class="ln"><b>IN THIS CHAPTER</b>${n} time${n === 1 ? '' : 's'}</div>` : '') +
-      (w[3] && WC ? gospelUsageHTML(w[3]) : '');
+      (sheetMode ? mentionsHTML(w[3], n) : (n ? `<div class="ln"><b>IN THIS CHAPTER</b>${n} time${n === 1 ? '' : 's'}</div>` : '') +
+      (w[3] && WC ? gospelUsageHTML(w[3]) : ''));
     card.style.display = '';
   };
   // Verse sheet: the tapped word glides to the top of the block and its card opens under it, the other words fade away.
@@ -2646,26 +2646,22 @@ function drawWbw(box, words, data, big) {
       a.onfinish = () => { if (++n === others.length) apply(); };
     });
   };
+  // Verse inspector: the words, centered; the key word carries a small dot. Tap a word to open its details below it.
   if (sheetMode && chips.length) {
-    const k = keyWordIndex(words);
-    chips[k].classList.add('on'); fillCard(words[k], true);
-    // the first verse of a book can open before its Glossary data arrives; then pick again (unless a word was tapped)
+    const k = keyWordIndex(words); chips[k].classList.add('key');
+    row.insertAdjacentHTML('afterend', '<p class="wbw-hint">Tap a word to see what it means. <i></i> marks a key word.</p>');
     if (window.GV && GV.whenReady) GV.whenReady().then(ok => {
-      if (!ok || !box.isConnected || chips.some(c => c.dataset.tapped)) return;
-      const k2 = keyWordIndex(words); if (k2 === k) return;
-      chips.forEach((c, j) => c.classList.toggle('on', j === k2)); fillCard(words[k2], true);
+      if (!ok || !box.isConnected) return;
+      const k2 = keyWordIndex(words); chips.forEach((c, j) => c.classList.toggle('key', j === k2));
     });
-    // long verses: bring the key word into view in the word list
-    requestAnimationFrame(() => { const r = row.getBoundingClientRect(), c = chips[k].getBoundingClientRect(); if (c.bottom > r.bottom || c.top < r.top) row.scrollTop += c.top - r.top - 4; });
   }
   chips.forEach(chip => chip.addEventListener('click', () => {
     const was = chip.classList.contains('on');
     if (sheetMode) {
-      if (was) return;
-      chip.dataset.tapped = '1';
-      chips.forEach(c => c.classList.toggle('on', c === chip));
-      fillCard(words[Number(chip.dataset.i)], false); card.scrollTop = 0;
-      if (!reduce() && card.animate) card.animate([{ opacity: 0, transform: 'translateY(4px)' }, { opacity: 1, transform: 'none' }], { duration: 180, easing: 'ease-out' });
+      chips.forEach(c => c.classList.toggle('on', c === chip && !was));
+      if (was) { closeCard(); return; }
+      fillCard(words[Number(chip.dataset.i)], chip.classList.contains('key'));
+      openCard();
       return;
     }
     // Translation tab: tap a word to open its card, tap it again to close it
@@ -2675,6 +2671,38 @@ function drawWbw(box, words, data, big) {
     revealIn(card);
   }));
   if (allBtn) allBtn.addEventListener('click', unfocus);
+  // the details slide open under the words, and the section scrolls just enough to show them
+  function openCard() {
+    const shown = card.style.display !== 'none' && card.dataset.open === '1';
+    card.style.display = ''; card.dataset.open = '1';
+    if (!reduce() && card.animate) {
+      if (!shown) { const h = card.scrollHeight; card.animate([{ height: '0px', opacity: 0 }, { height: h + 'px', opacity: 1 }], { duration: 260, easing: 'cubic-bezier(.2,.8,.2,1)' }); }
+      else card.animate([{ opacity: .3 }, { opacity: 1 }], { duration: 180, easing: 'ease-out' });
+    }
+    const bd = card.closest('.sx-body');
+    if (bd) setTimeout(() => { const r = bd.getBoundingClientRect(), c = card.getBoundingClientRect(); if (c.bottom > r.bottom) bd.scrollTo({ top: bd.scrollTop + Math.min(c.bottom - r.bottom + 8, c.top - r.top - 8), behavior: reduce() ? 'auto' : 'smooth' }); }, shown ? 0 : 60);
+  }
+  function closeCard() {
+    card.dataset.open = '';
+    if (reduce() || !card.animate) { card.style.display = 'none'; return; }
+    const h = card.offsetHeight, a = card.animate([{ height: h + 'px', opacity: 1 }, { height: '0px', opacity: 0 }], { duration: 200, easing: 'ease-in' });
+    a.onfinish = () => { if (card.dataset.open !== '1') card.style.display = 'none'; };
+  }
+}
+// "Mentions elsewhere" for a word in the verse inspector: this chapter, this book, and the top three other books
+function mentionsHTML(code, inChap) {
+  const e = code && WC && WC.w && WC.w[code];
+  const row = (l, v) => `<div class="ln"><b>${l}</b>${v}</div>`;
+  const times = n => `${fmtN(n)} time${n === 1 ? '' : 's'}`;
+  let out = '';
+  if (inChap) out += row('IN THIS CHAPTER', times(inChap));
+  if (e) {
+    const sl = Bk.slugs(), me = sl.indexOf(currentBook);
+    if (me >= 0 && e[me]) out += row('IN ' + escHtml(Bk.name(currentBook).toUpperCase()), times(e[me]));
+    const others = wcIdx(code).filter(i => i !== me && e[i] > 0).sort((a, b) => e[b] - e[a]).slice(0, 3);
+    out += row('IN OTHER BOOKS', others.length ? others.map(i => `${escHtml(Bk.name(sl[i]))} ${fmtN(e[i])}`).join(' · ') : 'Not elsewhere in the books in this app');
+  }
+  return out ? `<div class="wbw-ment"><p class="wbw-mh">Mentions elsewhere</p>${out}</div>` : '';
 }
 // The verse's key word: one the Glossary has an entry for (by Strong's number), or else its first weighty verb or noun.
 // Very common words (be, say, have, do, come, the, and, he) are passed over.
@@ -2776,11 +2804,18 @@ function cmVoiceKey(who, kind) {
   return '';
 }
 function cmHidden() { try { return (window.ViSettings && ViSettings.hidden) ? ViSettings.hidden() : []; } catch (e) { return []; } }
+// favorite voices first, in the order they were starred (Settings > Commentary voices)
+function cmFav() { try { return (window.ViSettings && ViSettings.get().fav) || []; } catch (e) { return []; } }
+function cmRank(list) {
+  const fav = cmFav(); if (!fav.length) return list;
+  const rank = e => { const i = fav.indexOf(cmVoiceKey(e[1], e[0])); return i < 0 ? 999 : i; };
+  return list.map((e, i) => [e, i]).sort((a, b) => (rank(a[0]) - rank(b[0])) || (a[1] - b[1])).map(x => x[0]);
+}
 function cmFilter(r) {
   const hide = cmHidden();
-  if (!r || !hide.length) return r;
+  if (!r || (!hide.length && !cmFav().length)) return r;
   const out = {};
-  Object.keys(r).forEach(v => { out[v] = Array.isArray(r[v]) ? r[v].filter(e => hide.indexOf(cmVoiceKey(e[1], e[0])) < 0) : r[v]; });
+  Object.keys(r).forEach(v => { out[v] = Array.isArray(r[v]) ? cmRank(r[v].filter(e => hide.indexOf(cmVoiceKey(e[1], e[0])) < 0)) : r[v]; });
   return out;
 }
 const cmShort = { 'Augustine of Hippo': 'Augustine', 'Origen of Alexandria': 'Origen', 'Ambrose of Milan': 'Ambrose', 'Hilary of Poitiers': 'Hilary', 'Gregory the Dialogist': 'Gregory the Great', 'Basil of Caesarea': 'Basil', 'Alcuin of York': 'Alcuin', 'Remigius of Rheims': 'Remigius', 'Cyril of Alexandria': 'Cyril of Alexandria', 'Tim Mackie · BibleProject': 'Tim Mackie' };
@@ -2884,7 +2919,7 @@ function linkBlurb(e, sm) {
   return '';
 }
 function drawCommentary(box, entries, openFirst, showCredit, cap, focus) {
-  const list = entries.slice(0, 4);
+  const list = entries.slice(0, box.closest && box.closest('.sx-body') ? 2 : 4);   // the verse inspector shows two voices, side by side
   const shown = cap && list.length > cap ? cap : list.length;
   const rawSum = e => SUM[e[4]] || null;
   const sumOf = e => { const x = rawSum(e); return x && x.s ? x : null; };
@@ -3061,7 +3096,7 @@ function cmFit() {
   box.style.removeProperty('--cm-lines'); box.style.removeProperty('--cm-fs'); box.classList.remove('cm-tight');
   if (!box.classList.contains('cm-focus')) {
     // longest that fits: start long and shorten until the four tiles fit the box
-    let n = 14; box.style.setProperty('--cm-lines', String(n));
+    let n = 24; box.style.setProperty('--cm-lines', String(n));
     while (n > 2 && over()) { n--; box.style.setProperty('--cm-lines', String(n)); }
     if (over()) box.classList.add('cm-tight');
   } else {

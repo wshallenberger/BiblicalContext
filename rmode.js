@@ -254,6 +254,9 @@
       ln.hidden = true;
       if (!g && window.PoetryViz) { var bk = currentBook, cn = currentChapterNum; PoetryViz.poemFor(bk, cn).then(function (r) { if (r && bk === currentBook && cn === currentChapterNum) { ln.hidden = false; ln.dataset.k = r.key; $('rvLinesT').textContent = r.name ? r.name + ' is a poem.' : 'This chapter is a poem.'; } }); }
     }
+    var hid = s.vtabs || [], VTN = { cm: 'Commentary', gr: 'Greek', cp: 'Versions', gl: 'Glossary' };
+    m.querySelectorAll('[data-vt]').forEach(function (b) { b.classList.toggle('on', hid.indexOf(b.dataset.vt) < 0); });
+    var vs = $('rvViSum'); if (vs) vs.textContent = hid.length ? ['cm', 'gr', 'cp', 'gl'].filter(function (t) { return hid.indexOf(t) < 0; }).map(function (t) { return VTN[t]; }).join(' · ') : 'All sections';
     var ts = $('rvTextSum'); if (ts) ts.textContent = (SHORT[s.font] || '') + ' · ' + Math.round((sz[i] || 1) * 100) + '% · ' + ({ tight: 'Tight', normal: 'Normal', roomy: 'Roomy' }[s.lh] || '');
   }
   function buildMenu() {
@@ -279,6 +282,10 @@
         '<div class="rv-row"><span>Style</span>' + seg('theme', [['light', 'Light'], ['dark', 'Dark'], ['auto', 'Auto']]) + '</div>' +
         '<div class="rv-row"><span>Jesus’ words <span class="wj">in red</span></span>' + seg('redletter', [['on', 'On'], ['off', 'Off']]) + '</div>' +
         '<div class="rv-row"><span>Glossary highlights</span>' + seg('gloss', [['always', 'Always'], ['on', 'On'], ['off', 'Off']]) + '</div>' +
+        '<details class="rv-text rv-vi" id="rvVi"><summary><b>Verse inspector</b><i id="rvViSum"></i></summary><div class="rv-tx">' +
+          '<div class="rv-vtabs">' + [['cm', 'Commentary'], ['gr', 'Greek / Hebrew'], ['cp', 'Compare versions'], ['gl', 'Glossary']].map(function (t) { return '<button type="button" data-vt="' + t[0] + '">' + t[1] + '</button>'; }).join('') + '</div>' +
+          '<button type="button" class="rv-golink" data-goto="voices">Commentary voices and favorites ›</button>' +
+        '</div></details>' +
         '<button type="button" class="rv-all">All settings ›</button>';
     }
     m.addEventListener('click', function (ev) {
@@ -289,6 +296,12 @@
       if (ev.target.closest('.rv-how')) { close(); openHow(); return; }
       if ((b = ev.target.closest('.rv-lines'))) { close(); var lk = $('rvLines').dataset.k; if (window.PoetryViz && lk) PoetryViz.open(lk); return; }
       if (ev.target.closest('.rv-shape')) { close(); if (window.PoetryViz) PoetryViz.open(currentBook + '/' + currentChapterNum); return; }
+      if ((b = ev.target.closest('[data-vt]')) && V) {
+        var h = (V.get().vtabs || []).slice(), i = h.indexOf(b.dataset.vt);
+        if (i >= 0) h.splice(i, 1); else if (h.length < 3) h.push(b.dataset.vt);
+        V.set('vtabs', h); paintMenu(); return;
+      }
+      if (ev.target.closest('[data-goto="voices"]') && V) { close(); V.openAt('stVoicesSec', 'fav'); return; }
       if (ev.target.closest('.rv-all')) { close(); if (typeof goToScreen === 'function') goToScreen('settings'); }
     });
     function close() { m.hidden = true; btn.setAttribute('aria-expanded', 'false'); }

@@ -127,8 +127,8 @@
     var cnt = btn.querySelector('.gx-n'); if (cnt) cnt.textContent = inV.length ? String(inV.length) : '';
     if (!inV.length && !inC.length) { box.innerHTML = '<p class="gx-none">Nothing in the Glossary for this verse yet.</p>'; return; }
     box.innerHTML = (inV.length ? '<h4 class="gx-h">In this verse</h4>' + inV.map(function (id) { return row(id, cur.d.e[id]); }).join('') : '') +
-      (inC.length ? '<h4 class="gx-h">Also in ' + esc(bookName(cur.b) + ' ' + cur.c) + '</h4><div class="gx-chips">' +
-        inC.map(function (id) { var e = cur.d.e[id]; return '<button type="button" class="gx-chip" data-gl="' + esc(id) + '"><i class="gx-dot gx-s-' + e[1] + '"></i>' + esc(title(e)) + '</button>'; }).join('') + '</div>' : '') +
+      (inC.length ? '<details class="gx-more"><summary>Also in ' + esc(bookName(cur.b) + ' ' + cur.c) + ' (' + inC.length + ')</summary><div class="gx-chips">' +
+        inC.map(function (id) { var e = cur.d.e[id]; return '<button type="button" class="gx-chip" data-gl="' + esc(id) + '"><i class="gx-dot gx-s-' + e[1] + '"></i>' + esc(title(e)) + '</button>'; }).join('') + '</div></details>' : '') +
       '<button type="button" class="gx-all">Open the Glossary ›</button>';
   }
 

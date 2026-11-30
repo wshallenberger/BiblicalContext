@@ -5,7 +5,7 @@
 (function () {
   'use strict';
   var KEY = 'vi_set';
-  var DEF = { theme: 'light', font: 'literata', size: 1, lh: 'normal', vnums: 'on', redletter: 'on', resetpos: 'on', navhide: 'on', layout: 'verses', poetry: 'off', gloss: 'on', vtabs: [], hide: [] };
+  var DEF = { theme: 'light', font: 'literata', size: 1, lh: 'normal', vnums: 'on', redletter: 'on', resetpos: 'on', navhide: 'on', layout: 'verses', poetry: 'off', gloss: 'on', vtabs: [], fav: [], hide: [] };
   var VOICES = [
     { id: 'piper', name: 'John Piper' }, { id: 'keller', name: 'Tim Keller' }, { id: 'guzik', name: 'David Guzik' },
     { id: 'henry', name: 'Matthew Henry' }, { id: 'spurgeon', name: 'Charles Spurgeon' }, { id: 'lewis', name: 'C.S. Lewis' },
@@ -39,6 +39,7 @@
       lh: LH[o.lh] ? o.lh : DEF.lh,
       vnums: 'on',                                         // Reader's layout is the way to read without numbers
       gloss: o.gloss === 'off' || o.gloss === 'always' ? o.gloss : 'on',
+      fav: Array.isArray(o.fav) ? o.fav.filter(function (x) { return typeof x === 'string'; }).slice(0, 30) : [],
       vtabs: Array.isArray(o.vtabs) ? o.vtabs.filter(function (x) { return ['cm', 'gr', 'cp', 'gl'].indexOf(x) >= 0; }).slice(0, 3) : [],
       redletter: o.redletter === 'off' ? 'off' : 'on',
       resetpos: o.resetpos === 'off' ? 'off' : 'on',
@@ -79,7 +80,13 @@
     w.querySelectorAll('.st-seg').forEach(function (g) {
       g.querySelectorAll('button').forEach(function (b) { b.classList.toggle('on', b.dataset.v === String(st[g.dataset.key])); });
     });
-    w.querySelectorAll('#stVoices button[data-voice]').forEach(function (b) { b.classList.toggle('on', st.hide.indexOf(b.dataset.voice) < 0); });
+    w.querySelectorAll('#stVoices button[data-voice]').forEach(function (b) {
+      var f = st.fav.indexOf(b.dataset.voice);
+      b.classList.toggle('on', st.hide.indexOf(b.dataset.voice) < 0); b.classList.toggle('fav', f >= 0);
+      var n = b.querySelector('.st-fn'); if (n) n.textContent = f >= 0 ? '★ ' + (f + 1) : '';
+    });
+    w.querySelectorAll('#stVoiceMode button').forEach(function (b) { b.classList.toggle('on', b.dataset.m === voiceMode); });
+    var vh = document.getElementById('stVoiceHint'); if (vh) vh.textContent = voiceMode === 'fav' ? 'Tap a voice to make it a favorite (tap again to remove it). Favorites come first, in the order you pick them, so they are the ones you see in the verse inspector.' : 'Tap a name to hide or show it. Hidden voices disappear from the verse inspector and from Deep Dive.';
     w.querySelectorAll('#stVtabs button[data-t]').forEach(function (b) { var on = st.vtabs.indexOf(b.dataset.t) < 0; b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); });
     var vs = document.getElementById('stVoicesAll'); if (vs) vs.disabled = st.hide.length === 0;
     w.querySelectorAll('#stFonts button').forEach(function (b) { b.classList.toggle('on', b.dataset.f === st.font); });
@@ -94,6 +101,7 @@
     if (k === 'vtabs') try { document.dispatchEvent(new CustomEvent('vi-vtabs')); } catch (e) {}
   }
 
+  var voiceMode = 'show';                               // what a tap on a voice does: show/hide, or favorite
   function build() {
     var vt = document.getElementById('stVtabs');
     if (vt) vt.addEventListener('click', function (ev) {
@@ -107,13 +115,22 @@
     box.addEventListener('click', function (ev) { var b = ev.target.closest('button'); if (b) set('font', b.dataset.f); });
     var vb = document.getElementById('stVoices');
     if (vb) {
-      vb.innerHTML = VOICES.map(function (v) { return '<button type="button" data-voice="' + v.id + '">' + v.name + '</button>'; }).join('');
+      vb.innerHTML = VOICES.map(function (v) { return '<button type="button" data-voice="' + v.id + '"><span class="st-fn"></span>' + v.name + '</button>'; }).join('');
       vb.addEventListener('click', function (ev) {
         var b = ev.target.closest('button[data-voice]'); if (!b) return;
-        var h = st.hide.slice(), i = h.indexOf(b.dataset.voice); if (i >= 0) h.splice(i, 1); else h.push(b.dataset.voice);
+        var id = b.dataset.voice;
+        if (voiceMode === 'fav') {                         // favorites: first tap adds (at the end of the order), second removes
+          var f = st.fav.slice(), j = f.indexOf(id); if (j >= 0) f.splice(j, 1); else f.push(id);
+          var hh = st.hide.slice(), k = hh.indexOf(id); if (k >= 0 && j < 0) { hh.splice(k, 1); st.hide = hh; }   // a favorite is shown
+          set('fav', f); return;
+        }
+        var h = st.hide.slice(), i = h.indexOf(id); if (i >= 0) h.splice(i, 1); else h.push(id);
         set('hide', h);
       });
       document.getElementById('stVoicesAll').onclick = function () { set('hide', []); };
+      var vm = document.getElementById('stVoiceMode');
+      if (vm) vm.addEventListener('click', function (ev) { var b = ev.target.closest('button[data-m]'); if (!b) return; voiceMode = b.dataset.m; paint(); });
+      var fc = document.getElementById('stFavClear'); if (fc) fc.onclick = function () { set('fav', []); };
     }
     document.getElementById('stWrap').addEventListener('click', function (ev) {
       var b = ev.target.closest('.st-seg button'); if (!b) return;
@@ -122,7 +139,7 @@
     });
     document.getElementById('stSmaller').onclick = function () { if (st.size > 0) set('size', st.size - 1); };
     document.getElementById('stBigger').onclick = function () { if (st.size < SIZES.length - 1) set('size', st.size + 1); };
-    document.getElementById('stReset').onclick = function () { st = { theme: DEF.theme, font: DEF.font, size: 1, lh: DEF.lh, vnums: DEF.vnums, redletter: DEF.redletter, resetpos: DEF.resetpos, navhide: DEF.navhide, layout: DEF.layout, poetry: DEF.poetry, gloss: DEF.gloss, vtabs: [], hide: [] }; save(); apply(); paint(); try { document.dispatchEvent(new CustomEvent('vi-layout', { detail: { key: 'reset' } })); } catch (e) {} };
+    document.getElementById('stReset').onclick = function () { st = { theme: DEF.theme, font: DEF.font, size: 1, lh: DEF.lh, vnums: DEF.vnums, redletter: DEF.redletter, resetpos: DEF.resetpos, navhide: DEF.navhide, layout: DEF.layout, poetry: DEF.poetry, gloss: DEF.gloss, vtabs: [], fav: [], hide: [] }; save(); apply(); paint(); try { document.dispatchEvent(new CustomEvent('vi-layout', { detail: { key: 'reset' } })); } catch (e) {} };
     var scr = document.getElementById('screen-settings');
     if (scr && typeof MutationObserver !== 'undefined') new MutationObserver(function () { if (scr.classList.contains('active')) loadFonts(); }).observe(scr, { attributes: true, attributeFilter: ['class'] });
     if (window.matchMedia) {
@@ -133,5 +150,15 @@
   }
   function start() { load(); apply(); build(); paint(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
-  window.ViSettings = { get: function () { return Object.assign({}, st); }, set: set, fonts: FONTS, sizes: SIZES, loadFonts: loadFonts, hidden: function () { return st.hide.slice(); } };
+  function openAt(id, mode) {
+    if (mode) voiceMode = mode;
+    goToScreen('settings');
+    setTimeout(function () {
+      var el = document.getElementById(id); if (!el) return;
+      var d = el.tagName === 'DETAILS' ? el : el.querySelector('details'); if (d) d.open = true;
+      paint();
+      var w = document.getElementById('stWrap'); if (w) { try { w.scrollTo({ top: el.closest('section').offsetTop - 12, behavior: 'smooth' }); } catch (e) { w.scrollTop = el.closest('section').offsetTop - 12; } }
+    }, 60);
+  }
+  window.ViSettings = { openAt: openAt, get: function () { return Object.assign({}, st); }, set: set, fonts: FONTS, sizes: SIZES, loadFonts: loadFonts, hidden: function () { return st.hide.slice(); } };
 })();
