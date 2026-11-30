@@ -767,8 +767,10 @@ function goToScreen(name) {
   const prevScreen = currentScreen;
   if (prevScreen && prevScreen !== name) { try { leaveScreen(prevScreen); } catch (e) { /* ignore */ } }
   currentScreen = name;
-  tlApplyWide();
+  const morphing = tlApplyWide();
   screens.forEach(s => s.classList.toggle('active', s.id === `screen-${name}`));
+  // a new screen fades in (unless the frame is morphing, which brings its own cross-fade)
+  if (prevScreen && prevScreen !== name && !morphing) { const el = document.getElementById('screen-' + name); if (el) { el.classList.add('scr-in'); clearTimeout(el._scr); el._scr = setTimeout(() => el.classList.remove('scr-in'), 260); } }
   navReserve(name);
   try { Home.go(prevScreen, name); } catch (e) { /* ignore */ }
   try { if (window.Viz) Viz.show(name); } catch (e) { /* ignore */ }
@@ -1934,15 +1936,36 @@ function tlClose() {
 const WIDE_MQ = '(min-width:700px) and (min-height:521px), (orientation:landscape) and (max-height:520px)';
 const isWideEnv = () => { try { return window.matchMedia(WIDE_MQ).matches; } catch (e) { return false; } };
 let wideWas = isWideEnv(), rotSeen = {}, rotTimer = null;
+// Is the frame wide (or about to be)? During the morph the class flips a frame later, so code asks this instead.
+const isWideNow = () => { const ph = document.querySelector('.phone'); return !!ph && (ph._wide !== undefined ? ph._wide : ph.classList.contains('wide')); };
+let morphReady = false, morphN = 0;
 function tlApplyWide() {
   const ph = document.querySelector('.phone'); if (!ph) return;
   const on = isWideEnv() && (currentScreen === 'timeline' || currentScreen === 'map' || currentScreen === 'parallels' || currentScreen === 'genealogy' || currentScreen === 'heatmap' || currentScreen === 'poetry');
-  if (ph.classList.contains('wide') !== on) {
-    ph.classList.toggle('wide', on);
-    // on a computer the frame jumps between phone and wide; a short fade covers the jump
-    if (window.innerWidth >= 700) { ph.classList.remove('ph-morph'); void ph.offsetWidth; ph.classList.add('ph-morph'); clearTimeout(tlApplyWide.t); tlApplyWide.t = setTimeout(() => ph.classList.remove('ph-morph'), 300); }
+  let started = false;
+  if (isWideNow() !== on) {
+    ph._wide = on;
+    const flip = () => { ph.classList.toggle('wide', on); };
+    // On a computer the frame morphs between phone and wide. The browser animates snapshots of the two frames (a view
+    // transition), so nothing is laid out again while it moves; the new layout is drawn once, at its final size.
+    const desk = window.innerWidth >= 700 && !window.matchMedia('(orientation:landscape) and (max-height:520px)').matches;
+    const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (morphReady && desk && !calm && document.startViewTransition) {
+      const root = document.documentElement, n = ++morphN;
+      root.classList.add('vt-morph');
+      let t = null;
+      try { t = document.startViewTransition(flip); } catch (e) { flip(); }
+      const done = () => { if (n === morphN) root.classList.remove('vt-morph'); };
+      if (t) t.finished.then(done, done); else done();
+      started = true;
+    } else {
+      flip();
+      if (morphReady && desk && !calm) { ph.classList.remove('ph-morph'); void ph.offsetWidth; ph.classList.add('ph-morph'); clearTimeout(tlApplyWide.t); tlApplyWide.t = setTimeout(() => ph.classList.remove('ph-morph'), 300); }
+    }
   }
+  morphReady = true;
   rotHint();
+  return started;
 }
 function rotHint() {
   const el = document.getElementById('rotHint'); if (!el) return;
@@ -5019,12 +5042,12 @@ function onMarkerTap(ids, centers, pure, hubName) {
   if (span < 0.012 || mapMain.getZoom() >= 13) showPicker(evs, hubName);
   else mapMain.fitBounds(b, { padding: { top: 70, bottom: 200, left: 70, right: 70 }, maxZoom: 13, duration: 500 });
 }
-const mapSideCard = () => document.querySelector('.phone').classList.contains('wide') || window.matchMedia('(orientation:landscape) and (max-height:520px)').matches; // the card sits beside the map instead of under it
+const mapSideCard = () => isWideNow() || window.matchMedia('(orientation:landscape) and (max-height:520px)').matches; // the card sits beside the map instead of under it
 function fitMapToShown(extraBottom) {
   if (!mapMain || !mapMainReady || !mapShown.length) return;
   if (!extraBottom && !mapExtra && !mapActiveStory() && mapF.tst === 'all' && mapF.book === 'all' && mapF.chapter === 'all' && mapF.from <= 1 && mapF.to >= mapMaxI) {
     // no filters: the starting view is centered on Aqraba and zoomed out so a good chunk of the land shows
-    const wide = document.querySelector('.phone').classList.contains('wide');
+    const wide = isWideNow();
     mapMain.flyTo({ center: [35.34, 32.15], zoom: mapMain.getContainer().clientHeight < 480 ? 6.1 : wide ? 7.0 : 6.5, padding: { top: 0, bottom: 50, left: 0, right: 0 }, duration: 600 });
     return;
   }
@@ -5035,7 +5058,7 @@ function fitMapToShown(extraBottom) {
     const near = pts.filter(p => Math.abs(p[0] - mx) < 2 && Math.abs(p[1] - my) < 2); if (near.length) pts = near;
   }
   const b = new maplibregl.LngLatBounds(pts[0], pts[0]); pts.forEach(p => b.extend(p));
-  const isWide = document.querySelector('.phone').classList.contains('wide');
+  const isWide = isWideNow();
   const side = mapSideCard(), cardEl = document.getElementById('mapCard'), cardOn = !cardEl.hidden && extraBottom;
   const pad = isWide ? { top: 60, bottom: 100, left: 40, right: 40 + (cardOn ? cardEl.offsetWidth : 0) }
     : side ? { top: 50, bottom: 80, left: 30, right: 30 + (cardOn ? cardEl.offsetWidth : 0) }

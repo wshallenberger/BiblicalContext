@@ -4363,6 +4363,101 @@
   .pz-focus .pz-lines .pz-u:not(.pz-on){ opacity:.45; }
   .pz-shp{ margin-top:12px; font:600 12.5px 'IBM Plex Sans',sans-serif; color:var(--gold); background:none; border:1px solid rgba(var(--gold-rgb),.5); border-radius:999px; padding:6px 14px; cursor:pointer; }
   @media (prefers-reduced-motion: reduce){ .pz-b, .pz-sec, .pz-u, .pz-rung{ transition:none; } }
+
+  /* r157: motion. Everything that appears or goes away moves: quick (about a fifth of a second), opacity and transform only,
+     so nothing is laid out again while it moves. Opening uses @starting-style; closing keeps the element shown until its
+     fade ends (display ... allow-discrete). Browsers without these simply show and hide as before. */
+  :root{ --m-in:.2s; --m-out:.13s; --m-ease:cubic-bezier(.2,.8,.2,1); --m-ease-out:cubic-bezier(.4,0,1,1); }
+
+  /* the frame morphs between phone and wide (a view transition, see tlApplyWide) */
+  .phone{ view-transition-name:phone; }
+  html.vt-morph .phone{ box-shadow:none; }
+  ::view-transition-old(root){ display:none; }
+  ::view-transition-new(root){ animation:none; mix-blend-mode:normal; }
+  ::view-transition-group(phone){ animation-duration:.36s; animation-timing-function:cubic-bezier(.3,.75,.2,1); border-radius:36px; background:var(--ink); box-shadow:0 40px 80px rgba(var(--shadow-rgb),0.45), 0 0 0 8px var(--bezel); }
+  ::view-transition-image-pair(phone){ overflow:hidden; border-radius:36px; isolation:isolate; }
+  /* both pictures keep their real size, centred like the frame, so the content stays still while the frame grows or shrinks around it */
+  ::view-transition-old(phone), ::view-transition-new(phone){ height:100%; width:100%; object-fit:none; object-position:50% 50%; mix-blend-mode:normal; }
+  ::view-transition-old(phone){ animation:vtOut .2s var(--m-ease-out) both; }
+  ::view-transition-new(phone){ animation:vtIn .28s .06s var(--m-ease) both; }
+  @keyframes vtOut{ to{ opacity:0; } }
+  @keyframes vtIn{ from{ opacity:0; } }
+
+  /* screens fade in */
+  .screen.scr-in{ animation:scrIn .18s var(--m-ease); }
+  @keyframes scrIn{ from{ opacity:0; } }
+
+  /* drop-downs: Read view menu, translations, search versions, Year by year */
+  .rv-menu, .vt-menu, .sx-vmenu, .yb-pop{
+    transition:opacity var(--m-in) var(--m-ease), transform var(--m-in) var(--m-ease), display var(--m-in) allow-discrete;
+    transform-origin:top right;
+  }
+  .sx-vmenu, .yb-pop{ transform-origin:top left; }
+  .rv-menu[hidden], .vt-menu[hidden], .sx-vmenu[hidden], .yb-pop[hidden]{
+    display:none; opacity:0; transform:translateY(-6px) scale(.97);
+    transition-duration:var(--m-out); transition-timing-function:var(--m-ease-out);
+  }
+  @starting-style{ .rv-menu, .vt-menu, .sx-vmenu, .yb-pop{ opacity:0; transform:translateY(-6px) scale(.97); } }
+
+  /* the book and chapter picker */
+  .bcp{ transition:display var(--m-in) allow-discrete; }
+  .bcp-scrim{ transition:opacity var(--m-in) var(--m-ease); }
+  .bcp-panel{ transition:opacity var(--m-in) var(--m-ease), transform var(--m-in) var(--m-ease); }
+  .bcp[hidden]{ transition-duration:var(--m-out); }
+  .bcp[hidden] .bcp-scrim{ opacity:0; transition-duration:var(--m-out); }
+  .bcp[hidden] .bcp-panel{ opacity:0; transform:translateY(-6px) scale(.985); transition-duration:var(--m-out); transition-timing-function:var(--m-ease-out); }
+  @starting-style{ .bcp-scrim{ opacity:0; } .bcp.full .bcp-panel{ opacity:0; transform:translateY(10px); } }
+
+  /* full-screen book picker */
+  .pick-overlay{ transition:opacity var(--m-in) var(--m-ease), transform var(--m-in) var(--m-ease), display var(--m-in) allow-discrete; }
+  .pick-overlay[hidden]{ display:none; opacity:0; transform:translateY(12px); transition-duration:var(--m-out); }
+  @starting-style{ .pick-overlay{ opacity:0; transform:translateY(12px); } }
+
+  /* sheets and modals: the backdrop fades, the sheet slides up (or grows in the middle on a computer) */
+  .lib-modal{ transition:opacity var(--m-in) var(--m-ease), display var(--m-in) allow-discrete; }
+  .lib-modal[hidden]{ display:none; opacity:0; transition-duration:var(--m-out); }
+  .lib-sheet{ transition:transform .24s var(--m-ease); }
+  .lib-modal[hidden] .lib-sheet{ transform:translateY(40px); transition-duration:var(--m-out); }
+  @starting-style{ .lib-modal{ opacity:0; } .lib-sheet{ transform:translateY(40px); } }
+  .pg-how-wrap{ display:flex; opacity:0; visibility:hidden; pointer-events:none; transition:opacity var(--m-out) var(--m-ease-out), visibility 0s var(--m-out); }
+  .pg-how-wrap.open{ opacity:1; visibility:visible; pointer-events:auto; transition:opacity var(--m-in) var(--m-ease), visibility 0s; }
+  .pg-how-box{ transform:translateY(30px); transition:transform var(--m-out) var(--m-ease-out); }
+  .pg-how-wrap.open .pg-how-box{ transform:none; transition:transform .24s var(--m-ease); }
+  @media (min-width:700px){ .pg-how-box{ transform:scale(.96); } }
+
+  /* the map's cards, list, filters and messages */
+  .map-card, .map-list, .map-fpanel, .map-msg{ transition:opacity var(--m-in) var(--m-ease), translate var(--m-in) var(--m-ease), display var(--m-in) allow-discrete; }
+  .map-card[hidden], .map-list[hidden], .map-fpanel[hidden], .map-msg[hidden]{ display:none; opacity:0; transition-duration:var(--m-out); transition-timing-function:var(--m-ease-out); }
+  .map-card[hidden]{ translate:0 12px; } .map-list[hidden]{ translate:0 28px; } .map-fpanel[hidden]{ translate:0 8px; }
+  .phone.wide .map-card[hidden]{ translate:16px 0; } .phone.wide .map-list[hidden]{ translate:20px 0; }
+  @starting-style{
+    .map-card{ opacity:0; translate:0 12px; } .map-list{ opacity:0; translate:0 28px; } .map-fpanel{ opacity:0; translate:0 8px; } .map-msg{ opacity:0; }
+    .phone.wide .map-card{ translate:16px 0; } .phone.wide .map-list{ translate:20px 0; }
+  }
+
+  /* the timeline's detail panel, the update bar, word usage */
+  .tl-detail{ transition:opacity var(--m-in) var(--m-ease), translate var(--m-in) var(--m-ease); }
+  @starting-style{ .tl-detail{ opacity:0; translate:0 10px; } .phone.wide .tl-detail{ translate:12px 0; } }
+  .upd-bar{ transition:opacity var(--m-in) var(--m-ease), translate var(--m-in) var(--m-ease), display var(--m-in) allow-discrete; }
+  .upd-bar[hidden]{ opacity:0; translate:0 -10px; transition-duration:var(--m-out); }
+  @starting-style{ .upd-bar{ opacity:0; translate:0 -10px; } }
+  .word-usage-panel{ transition:opacity var(--m-in) var(--m-ease), translate var(--m-in) var(--m-ease), display var(--m-in) allow-discrete; opacity:0; translate:0 -4px; }
+  .word-usage-panel.open{ opacity:1; translate:0 0; }
+  @starting-style{ .word-usage-panel.open{ opacity:0; translate:0 -4px; } }
+
+  /* things that arrive on their own: Home feed cards as each one is ready, the Compare pop-up */
+  #hmFeed > .lc, .cmx-pop{ transition:opacity .26s var(--m-ease), translate .26s var(--m-ease); }
+  @starting-style{ #hmFeed > .lc{ opacity:0; translate:10px 0; } .cmx-pop{ opacity:0; translate:0 -4px; } }
+
+  /* every "details" section (What to notice, notes, accordions) opens and closes smoothly */
+  details{ interpolate-size:allow-keywords; }
+  details::details-content{ block-size:0; overflow:clip; opacity:0; transition:block-size .22s var(--m-ease), opacity .18s var(--m-ease), content-visibility .22s allow-discrete; }
+  details[open]::details-content{ block-size:auto; opacity:1; }
+
+  @media (prefers-reduced-motion: reduce){
+    .screen.scr-in{ animation:none; }
+    .rv-menu, .vt-menu, .sx-vmenu, .yb-pop, .bcp, .bcp-scrim, .bcp-panel, .pick-overlay, .lib-modal, .lib-sheet, .pg-how-wrap, .pg-how-box, .map-card, .map-list, .map-fpanel, .map-msg, .tl-detail, .upd-bar, .word-usage-panel, #hmFeed > .lc, .cmx-pop, details::details-content{ transition:none !important; }
+  }
 </style>
 </head>
 <body>

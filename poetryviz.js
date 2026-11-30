@@ -49,7 +49,7 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function bookName(b) { return b === 'psalms' ? 'Psalm' : b.split('-').map(function (w, i) { return /^\d/.test(w) ? w : w.charAt(0).toUpperCase() + w.slice(1); }).join(' '); }
   function nameOf(k) { var p = k.split('/'); return bookName(p[0]) + ' ' + p[1]; }
-  function wide() { var ph = document.querySelector('.phone'); return !!(ph && ph.classList.contains('wide')); }
+  function wide() { try { return isWideNow(); } catch (e) { var ph = document.querySelector('.phone'); return !!(ph && ph.classList.contains('wide')); } }
   function getJ(u) { return fetch(u).then(function (r) { if (!r.ok) throw 0; return r.json(); }); }
   function load() {
     var w = [];
