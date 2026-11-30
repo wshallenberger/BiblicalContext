@@ -43,36 +43,63 @@
   }
   function title(e) { return e[1] === 'greek' ? e[0] : e[0].replace(/\s*\((.*?)\)\s*$/, ''); }
 
-  // ---------- highlights in the verse text ----------
+  // ---------- highlights ----------
+  // text nodes of a verse, leaving out its verse number
   function textNodes(el) {
-    var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), out = [], n;
+    var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, { acceptNode: function (n) { return n.parentNode.closest && n.parentNode.closest('.verse-num') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT; } }), out = [], n;
     while ((n = w.nextNode())) out.push(n);
     return out;
   }
-  function mark() {
-    var box = $('sheetVerseText'); if (!box || !cur || !cur.hits) return;
-    if (box.querySelector('.gx')) return;
-    var whole = box.textContent, base = whole.indexOf(cur.text);
+  // wrap the hits that fall inside text[a, b) of a verse; el shows exactly that slice (or the whole BSB verse)
+  function markEl(el, text, a, b, hits, d) {
+    if (!el || !hits || !hits.length || el.querySelector('.gx')) return;
+    var nodes = textNodes(el), pos = 0, map = [], plain = '';
+    nodes.forEach(function (n) { map.push([pos, n]); pos += n.nodeValue.length; plain += n.nodeValue; });
+    var slice = text.slice(a, b), base = slice ? plain.indexOf(slice) : -1;
     if (base < 0) return;                                   // another version is showing
-    var nodes = textNodes(box), pos = 0, map = [];
-    nodes.forEach(function (n) { map.push([pos, n]); pos += n.nodeValue.length; });
     function at(i) { for (var k = map.length - 1; k >= 0; k--) if (map[k][0] <= i) return [map[k][1], i - map[k][0]]; return null; }
-    cur.hits.filter(function (h) { return h[1] >= 0; }).sort(function (a, b) { return b[1] - a[1]; }).forEach(function (h) {
-      var s = at(base + h[1]), e = at(base + h[2] - 1); if (!s || !e || s[0] !== e[0]) return;   // skip a span that crosses red letters
+    hits.filter(function (h) { return h[1] >= a && h[2] <= b; }).sort(function (x, y) { return y[1] - x[1]; }).forEach(function (h) {
+      var s0 = at(base + h[1] - a), e0 = at(base + h[2] - a - 1); if (!s0 || !e0 || s0[0] !== e0[0]) return;   // skip a span that crosses red letters
       try {
-        var r = document.createRange(); r.setStart(s[0], s[1]); r.setEnd(e[0], e[1] + 1);
-        var m = document.createElement('button'); m.type = 'button'; m.className = 'gx'; m.dataset.gx = h[0]; m.dataset.s = (cur.d.e[h[0]] || [])[1] || '';
+        var r = document.createRange(); r.setStart(s0[0], s0[1]); r.setEnd(e0[0], e0[1] + 1);
+        var m = document.createElement('span'); m.setAttribute('role', 'button'); m.tabIndex = 0; m.className = 'gx'; m.dataset.gx = h[0]; m.dataset.s = (d.e[h[0]] || [])[1] || '';
         r.surroundContents(m);
       } catch (err) {}
     });
   }
+  function mark() {
+    if (!cur || !cur.hits) return;
+    markEl($('sheetVerseText'), cur.text, 0, cur.text.length, cur.hits, cur.d);
+  }
+  // the reading page (setting: Always)
+  var page = { b: null, c: null, n: 0 };
+  function mode() { try { return ViSettings.get().gloss || 'on'; } catch (e) { return 'on'; } }
+  function unmarkPage() {
+    document.querySelectorAll('#verseList .gx').forEach(function (m) { var p = m.parentNode; while (m.firstChild) p.insertBefore(m.firstChild, m); p.removeChild(m); p.normalize(); });
+  }
+  function markPage(book, chap) {
+    var n = ++page.n; page.b = book; page.c = chap;
+    if (mode() !== 'always') { unmarkPage(); return; }
+    load(book).then(function (d) {
+      if (!d || n !== page.n) return;
+      var texts = {}; try { currentChapterData.verses.forEach(function (v) { texts[v.num] = v.text; }); } catch (e) { return; }
+      document.querySelectorAll('#verseList .verse[data-verse]').forEach(function (el) {
+        var v = Number(el.dataset.verse), t = texts[v]; if (t == null) return;
+        var hits = d.v[chap + ':' + v]; if (!hits) return;
+        var a = el.dataset.a != null ? Number(el.dataset.a) : 0, b = el.dataset.b != null ? Math.min(Number(el.dataset.b), t.length) : t.length;
+        markEl(el, t, a, b, hits, d);
+      });
+    });
+  }
 
   // ---------- the pop-up ----------
-  function closePop() { var p = $('gxPop'); if (p) p.hidden = true; var s = $('sheetVerseText'); if (s) s.querySelectorAll('.gx.on').forEach(function (x) { x.classList.remove('on'); }); }
+  function closePop() { var p = $('gxPop'); if (p) p.hidden = true; document.querySelectorAll('.gx.on').forEach(function (x) { x.classList.remove('on'); }); }
   function openPop(btn) {
-    var e = cur && cur.d.e[btn.dataset.gx]; if (!e) return;
-    var sh = btn.closest('.sheet') || document.body, p = $('gxPop');
-    if (!p) { p = document.createElement('div'); p.id = 'gxPop'; p.className = 'gx-pop'; p.setAttribute('role', 'dialog'); sh.appendChild(p); }
+    var inPage = !!btn.closest('#verseList'), d = inPage ? DATA[page.b] : (cur && cur.d);
+    var e = d && d.e[btn.dataset.gx]; if (!e) return;
+    var sh = btn.closest('.sheet') || $('reader') || document.body, p = $('gxPop');
+    if (!p) { p = document.createElement('div'); p.id = 'gxPop'; p.className = 'gx-pop'; p.setAttribute('role', 'dialog'); }
+    if (p.parentNode !== sh) sh.appendChild(p);
     var wasOn = btn.classList.contains('on'); closePop(); if (wasOn) return;
     btn.classList.add('on');
     p.innerHTML = '<div class="gx-ph"><b>' + esc(title(e)) + '</b><span class="gx-k gx-s-' + e[1] + '">' + esc(kind(e)) + '</span></div>' +
@@ -107,17 +134,22 @@
 
   function openGl(id) {
     var back = { label: 'Read', fn: function () { goToScreen('read'); } };
-    try { closeSheet(); } catch (e) {}
+    try { if (document.getElementById('sheet').classList.contains('open')) closeSheet(); } catch (e) {}
     try { if (id) Gl.open(id, back); else goToScreen('glossary'); } catch (e) {}
   }
 
   document.addEventListener('click', function (ev) {
     var t = ev.target; if (!t.closest) return;
     var b;
-    if ((b = t.closest('#sheetVerseText .gx'))) { ev.stopPropagation(); openPop(b); return; }
+    if ((b = t.closest('#sheetVerseText .gx, #verseList .gx'))) { ev.stopPropagation(); ev.preventDefault(); openPop(b); return; }
     if ((b = t.closest('[data-gl]'))) { if (t.closest('#gxPop, #glSheet')) { openGl(b.dataset.gl); return; } }
     if ((b = t.closest('#glSheet .gx-all'))) { openGl(null); return; }
     if (!t.closest('#gxPop')) closePop();
+  }, true);
+
+  document.addEventListener('keydown', function (ev) {
+    if ((ev.key === 'Enter' || ev.key === ' ') && ev.target.classList && ev.target.classList.contains('gx')) { ev.preventDefault(); ev.stopPropagation(); openPop(ev.target); }
+    if (ev.key === 'Escape') closePop();
   }, true);
 
   // another version can repaint the verse text; when the BSB comes back, so do the highlights
@@ -127,7 +159,10 @@
     new MutationObserver(function () { clearTimeout(t); t = setTimeout(function () { closePop(); mark(); }, 30); }).observe(box, { childList: true, characterData: true, subtree: true });
   }
 
+  document.addEventListener('vi-gloss', function () { try { markPage(currentBook, currentChapterNum); } catch (e) {} closePop(); });
+
   window.GV = {
+    onChapter: function (book, chap) { closePop(); markPage(book, chap); },
     onSheet: function (book, chap, v) {
       watch(); closePop();
       var n = ++seq, text = '';

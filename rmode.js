@@ -278,7 +278,7 @@
         '</div></details>' +
         '<div class="rv-row"><span>Style</span>' + seg('theme', [['light', 'Light'], ['dark', 'Dark'], ['auto', 'Auto']]) + '</div>' +
         '<div class="rv-row"><span>Jesus’ words <span class="wj">in red</span></span>' + seg('redletter', [['on', 'On'], ['off', 'Off']]) + '</div>' +
-        '<div class="rv-row"><span>Glossary highlights</span>' + seg('gloss', [['on', 'On'], ['off', 'Off']]) + '</div>' +
+        '<div class="rv-row"><span>Glossary highlights</span>' + seg('gloss', [['always', 'Always'], ['on', 'On'], ['off', 'Off']]) + '</div>' +
         '<button type="button" class="rv-all">All settings ›</button>';
     }
     m.addEventListener('click', function (ev) {

@@ -2473,6 +2473,7 @@ function renderChapter() {
   try { if (window.VT) VT.afterRender(currentBook, currentChapterNum); } catch (e) { /* versions are optional */ }
   try { if (window.Plans) Plans.afterRender(currentBook, currentChapterNum); } catch (e) { /* plans are optional */ }
   try { if (window.RM) RM.after(currentBook, currentChapterNum); } catch (e) { /* the poetry guide is optional */ }
+  try { if (window.GV) GV.onChapter(currentBook, currentChapterNum); } catch (e) { /* the glossary is optional */ }
 }
 
 // ---------- Summary sheet ----------
@@ -3036,9 +3037,12 @@ function sxTab(p) {
   if (p === 'cm') cmFit();
   sxFade();
 }
+// the first section the reader keeps on (Settings > Verse inspector)
+function sxFirst() { let h = []; try { h = ViSettings.get().vtabs || []; } catch (e) { /* defaults */ } return ['cm', 'gr', 'cp', 'gl'].find(t => h.indexOf(t) < 0) || 'cm'; }
+document.addEventListener('vi-vtabs', () => { const on = document.querySelector('#sxMain .sx-tabs button.on'); let h = []; try { h = ViSettings.get().vtabs || []; } catch (e) { /* defaults */ } if (!on || h.indexOf(on.dataset.p) >= 0) sxTab(sxFirst()); });
 function sxReset() {
   sheet.scrollTop = 0;
-  sxTab('cm');
+  sxTab(sxFirst());
   const m = document.getElementById('sxVerMenu'); if (m) m.hidden = true;
 }
 (function () {

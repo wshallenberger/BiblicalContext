@@ -30,6 +30,18 @@
     acrostic: 'Hebrew reads right to left. Each letter of the alphabet, aleph to taw, starts the next verse or stanza.',
     pairs: 'Read across. Each side is set against its opposite.'
   };
+  // the shapes, in the order they are offered: name, its usual term, and what is happening in it
+  var SHAPES = [
+    ['chiasm', 'Mirror', 'chiasm', 'The poem walks in to a center and back out again: A, B, C, then B′, A′. The second half answers the first in reverse order, so the line in the middle carries the main point. Hebrew writers often put the heart of a poem in the middle, not at the end.'],
+    ['frame', 'Bookends', 'inclusio', 'The poem opens and closes with the same words. Like bookends on a shelf, the matching lines hold everything between them together and name what the whole poem is about.'],
+    ['center', 'Center', 'pivot', 'The poem climbs toward one key line in the middle and then comes down the other side. Everything before leads up to it, and everything after flows from it.'],
+    ['refrain', 'Refrain', 'chorus', 'A line comes back again and again, like a chorus. The refrain marks off the stanzas, and it is the line the writer wants you to carry away.'],
+    ['acrostic', 'A to Z', 'acrostic', 'Each verse or stanza starts with the next letter of the Hebrew alphabet, from aleph to taw (22 letters). It helped people learn the poem by heart, and it says the subject is covered completely, from A to Z.'],
+    ['pairs', 'Pairs', 'contrast', 'Two sides are set against each other: the righteous and the wicked, a time to plant and a time to uproot. Read across: each line is answered by its opposite.']
+  ];
+  function shapeInfo(kind) { return SHAPES.filter(function (x) { return x[0] === kind; })[0] || [kind, SHAPE[kind] || kind, '', HOWTO[kind] || '']; }
+  function examplesOf(kind) { return Object.keys(PG || {}).filter(function (k) { return PG[k].kind === kind; }); }
+  var lastOf = {};                                     // the example last seen for each shape
   var OWN = {
     'psalms/23': 'Follow the shepherd: before you, beside you, then behind you. In the middle, “He” becomes “You.”',
     'psalms/1': 'Two ways, side by side. The last verse sets them against each other one final time.',
@@ -265,15 +277,19 @@
       var cc = cOf(g, i);
       return '<section class="pz-sec pz-s' + cc + '" data-i="' + i + '"><span class="pz-sl">' + (p.k ? '<b class="pz-k pg-c' + cc + '">' + esc(g.kind === 'acrostic' ? (p.h || p.k) : p.k) + '</b>' : '') + esc(g.kind === 'acrostic' ? p.k : p.t) + ' · ' + vLabel(sp[i]) + '</span><p>' + textOf(k, sp[i]) + '</p></section>';
     }).join('');
+    var si = shapeInfo(g.kind), ex = examplesOf(g.kind);
     m.innerHTML = '<article class="pz-card pz-gd pz-' + g.kind + '">' +
-      '<header class="pz-hd"><div><span class="pz-nm">' + esc(nameOf(k)) + '</span><h3>' + esc(g.form) + '</h3></div><span class="pz-kind">' + esc(SHAPE[g.kind] || '') + '</span></header>' +
-      '<p class="pz-how">' + esc(OWN[k] || HOWTO[g.kind] || '') + '</p>' +
+      '<header class="pz-shd"><span class="pz-nm">The shape</span><h3>' + esc(si[1]) + (si[2] ? ' <small>' + esc(si[2]) + '</small>' : '') + '</h3></header>' +
+      '<p class="pz-sdesc">' + esc(si[3]) + '</p>' +
+      '<p class="pz-hint">' + esc(HOWTO[g.kind] || '') + '</p>' +
+      (g.notes && g.notes.length ? '<div class="pz-notice"><h4>What to notice</h4><ul>' + g.notes.map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('') + '</ul></div>' : '') +
+      '<div class="pz-exbar"><span class="pz-exl">The example</span>' + (ex.length > 1 ? '<span class="pz-exs">' + ex.map(function (x) { return '<button type="button" class="' + (x === k ? 'on' : '') + '" data-pz="' + x + '">' + esc(nameOf(x)) + '</button>'; }).join('') + '</span>' : '') + '</div>' +
+      '<p class="pz-poem"><b>' + esc(nameOf(k)) + '</b> · ' + esc(g.form) + (OWN[k] ? '<span>' + esc(OWN[k]) + '</span>' : '') + '</p>' +
       '<div class="pz-cols"><div class="pz-left">' +
         '<div class="pz-shape">' + shape(k, g, sp) + '</div>' +
         legend(legendFor(g)) + cueBox('Tap a part, or step through the poem in order.') + stepBar() +
       '</div><div class="pz-right"><h4 class="pz-rh">The whole poem</h4>' + sec + '</div></div>' +
       '<p class="pz-sum">' + esc(g.sum) + '</p>' +
-      (g.notes && g.notes.length ? '<details class="pg-notes pz-notes" open><summary>What to notice</summary><ul>' + g.notes.map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('') + '</ul></details>' : '') +
       '<div class="pz-acts"><button type="button" class="pz-go" data-go="1">Read with colors ›</button><button type="button" class="pz-hw">How Hebrew poetry works</button></div>' +
       '</article>';
     var order = g.parts.map(function (p, i) { return i; });
@@ -389,7 +405,8 @@
     var t = $('pzTabs'), b = $('pzChips'), nums = $('pzNums'); if (!t || !b) return;
     t.innerHTML = '<button type="button" data-tab="guides" class="' + (tab === 'guides' ? 'on' : '') + '">Shape guides</button><button type="button" data-tab="all" class="' + (tab === 'all' ? 'on' : '') + '">Every poem</button>';
     if (tab === 'guides') {
-      b.innerHTML = Object.keys(PG).map(function (k) { return '<button type="button" class="vz-chip' + (k === cur ? ' on' : '') + '" data-pz="' + k + '">' + esc(nameOf(k)) + '</button>'; }).join('');
+      var kind = PG[keyOf(cur)] && !songOf(cur) ? PG[keyOf(cur)].kind : '';
+      b.innerHTML = SHAPES.filter(function (x) { return examplesOf(x[0]).length; }).map(function (x) { return '<button type="button" class="vz-chip' + (x[0] === kind ? ' on' : '') + '" data-shape="' + x[0] + '">' + esc(x[1]) + '</button>'; }).join('');
       nums.innerHTML = ''; nums.hidden = true;
     } else {
       b.innerHTML = BOOKS.map(function (x) { return '<button type="button" class="vz-chip' + (x[0] === book ? ' on' : '') + '" data-bk="' + x[0] + '">' + esc(x[1]) + '</button>'; }).join('');
@@ -460,7 +477,7 @@
       setTimeout(function () { var r = $('reader'); if (r) r.scrollTop = 0; var sc = document.querySelector('#screen-read .scroll'); if (sc) sc.scrollTop = 0; }, 150);
     });
   }
-  function pick(id) { cur = id; try { localStorage.setItem('vi_pz', cur); } catch (e) {} draw(true, tab === 'all'); }
+  function pick(id) { if (PG[id]) lastOf[PG[id].kind] = id; cur = id; try { localStorage.setItem('vi_pz', cur); } catch (e) {} draw(true, tab === 'all'); }
 
   document.addEventListener('click', function (ev) {
     var t = ev.target; if (!t.closest || !t.closest('#screen-poetry')) return;
@@ -473,6 +490,7 @@
       pickers(); return;
     }
     if ((b = t.closest('[data-bk]'))) { book = b.dataset.bk; pickers(); return; }
+    if ((b = t.closest('[data-shape]'))) { var ex = examplesOf(b.dataset.shape); if (ex.length) pick(lastOf[b.dataset.shape] && ex.indexOf(lastOf[b.dataset.shape]) >= 0 ? lastOf[b.dataset.shape] : ex[0]); return; }
     if ((b = t.closest('[data-pz]'))) { if (b.classList.contains('pz-shp')) { tab = 'guides'; } pick(b.dataset.pz); return; }
     if ((b = t.closest('.pz-hw'))) { try { RM.openHow(); } catch (e) {} return; }
     if ((b = t.closest('.pz-go'))) { readAt(b.dataset.v ? Number(b.dataset.v) : (PG[keyOf(cur)] ? PG[keyOf(cur)].parts[0].v : 1)); return; }

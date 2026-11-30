@@ -3006,7 +3006,7 @@
   .sx-body{ display:flex; flex-direction:column; }
   .sx-body > .sx-pane{ flex:none; }
   .sx-body > .sx-pane[data-p="gr"]:not([hidden]){ flex:1 0 auto; display:flex; flex-direction:column; }
-  html .sheet.sx .sx-pane[data-p="gr"] #wbw{ margin:auto 0; }
+  html .sheet.sx .sx-pane[data-p="gr"] #wbw{ margin:8px 0 auto; }
   html .sheet.sx .sx-pane[data-p="gr"].gr-focus #wbw{ margin:0; }
   .sheet.sx .wbw-row{ justify-content:center; align-content:center; align-items:center; }
   .sheet.sx .wbw-focus .wbw-row{ justify-content:flex-start; }
@@ -4550,6 +4550,59 @@
   /* r162: the clock's name moves to a faint line at the bottom, and the sky pattern fades out behind the words */
   .hm-ck-tag{ align-self:center; margin-top:10px; font:600 9px 'IBM Plex Mono',monospace; letter-spacing:.24em; text-transform:uppercase; color:var(--skt); opacity:.32; }
   .hm-sky{ -webkit-mask-image:radial-gradient(ellipse 60% 56% at 50% 47%, transparent 52%, #000 92%); mask-image:radial-gradient(ellipse 60% 56% at 50% 47%, transparent 52%, #000 92%); }
+
+  /* r163: Settings > Verse inspector (choose its sections) */
+  .st-fold > details > summary{ list-style:none; display:flex; align-items:baseline; gap:10px; cursor:pointer; }
+  .st-fold > details > summary::-webkit-details-marker{ display:none; }
+  .st-fold > details > summary h3{ margin:0; }
+  .st-fold > details > summary i{ flex:1; font-style:normal; font-size:12px; color:var(--parchment-dim); }
+  .st-fold > details > summary::after{ content:''; width:7px; height:7px; border-right:1.5px solid var(--gold); border-bottom:1.5px solid var(--gold); transform:rotate(45deg) translateY(-3px); transition:transform .2s var(--m-ease); }
+  .st-fold > details[open] > summary::after{ transform:rotate(225deg); }
+  .st-vtabs{ display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:10px; }
+  .st-vtabs button{ display:flex; flex-direction:column; gap:3px; text-align:left; padding:10px 12px; border-radius:12px; border:1px solid var(--line); background:none; cursor:pointer; color:var(--parchment-dim); transition:background-color .15s, border-color .15s; }
+  .st-vtabs button b{ display:flex; align-items:center; gap:7px; font:600 13px 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); }
+  .st-vtabs button b::before{ content:''; width:14px; height:14px; flex:none; border-radius:4px; border:1.5px solid var(--line); box-sizing:border-box; }
+  .st-vtabs button span{ font-size:11.5px; line-height:1.35; }
+  .st-vtabs button.on{ border-color:rgba(var(--gold-rgb),.55); background:rgba(var(--gold-rgb),.08); }
+  .st-vtabs button.on b{ color:var(--parchment); }
+  .st-vtabs button.on b::before{ border-color:var(--gold); background:var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/11px no-repeat; }
+  /* hidden sections leave the verse inspector; the tabs share the row */
+  body.no-sx-cm .sx-tabs [data-p="cm"], body.no-sx-gr .sx-tabs [data-p="gr"], body.no-sx-cp .sx-tabs [data-p="cp"], body.no-sx-gl .sx-tabs [data-p="gl"]{ display:none; }
+  .sx-tabs{ grid-template-columns:none !important; grid-auto-flow:column; grid-auto-columns:minmax(0,1fr); }
+  body.no-sx-cm .sx-tabs [data-p="gr"]::before, body.no-sx-cm.no-sx-gr .sx-tabs [data-p="cp"]::before, body.no-sx-cm.no-sx-gr.no-sx-cp .sx-tabs [data-p="gl"]::before{ display:none; }
+  /* Glossary marks on the reading page (setting: Always) */
+  #verseList .gx{ --gc:var(--gold); display:inline; font:inherit; color:inherit; border:0; border-radius:2px; padding:0; margin:0; cursor:pointer; background:none;
+    box-shadow:inset 0 -1.5px color-mix(in srgb, var(--gc) 55%, transparent); -webkit-tap-highlight-color:transparent; }
+  #verseList .gx:hover, #verseList .gx.on{ background:color-mix(in srgb, var(--gc) 14%, transparent); }
+  [data-theme="dark"] #verseList .gx{ box-shadow:inset 0 -1.5px color-mix(in srgb, var(--gc) 55%, white); }
+  #reader{ position:relative; }
+  /* a bigger verse inspector: the sheet goes nearly edge to edge, its sections get more height, and the Deep Dive button is a small pill */
+  .sheet.sx{ padding:8px 8px 12px; max-height:94%; }
+  .sheet.sx > .sheet-handle{ margin-bottom:10px; }
+  .sheet.sx > .sx-top, .sheet.sx > .sx-par, .sheet.sx > .vt-chips, .sheet.sx > .sx-warn{ margin-left:10px; margin-right:10px; }
+  .sheet.sx > .sheet-verse-text{ margin-left:0; margin-right:0; padding-left:10px; padding-right:10px; }
+  .sx-block{ height:calc(var(--sx-h) * 2.15); margin-bottom:8px; }
+  .sheet.sx .dive-btn, .sheet.sx .dive-btn:not(.x){ display:block; width:auto; margin:2px auto 0; padding:7px 16px; font-size:12.5px; border-radius:999px; }
+
+  /* r163: the poetry guide starts from the shape: its name and what happens in it, what to notice, then the poem as the example */
+  .pz-shd .pz-nm{ display:block; font:600 10px 'IBM Plex Mono',monospace; letter-spacing:.12em; text-transform:uppercase; color:var(--gold); }
+  .pz-shd h3{ margin:3px 0 0; font:500 24px/1.2 'Literata',serif; color:var(--parchment); }
+  .pz-shd h3 small{ font:italic 400 15px 'Literata',serif; color:var(--parchment-dim); margin-left:4px; }
+  .pz-sdesc{ margin:8px 0 0; font:15px/1.6 'Literata',serif; color:var(--parchment); max-width:46em; }
+  .pz-hint{ margin:6px 0 0; font-size:12.5px; line-height:1.5; color:var(--parchment-dim); max-width:46em; }
+  .pz-notice{ margin:14px 0 0; padding:10px 14px 10px 13px; border-left:3px solid var(--gold); background:rgba(var(--gold-rgb),.07); border-radius:0 10px 10px 0; max-width:46em; }
+  .pz-notice h4{ margin:0 0 4px; font:600 11px 'IBM Plex Mono',monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--gold); }
+  .pz-notice ul{ margin:0; padding-left:18px; font-size:13.5px; line-height:1.5; color:var(--parchment); }
+  .pz-notice li + li{ margin-top:3px; }
+  .pz-exbar{ display:flex; align-items:center; flex-wrap:wrap; gap:8px; margin:18px 0 0; padding-top:12px; border-top:1px solid var(--line); }
+  .pz-exl{ font:600 10px 'IBM Plex Mono',monospace; letter-spacing:.1em; text-transform:uppercase; color:var(--parchment-dim); }
+  .pz-exs{ display:flex; flex-wrap:wrap; gap:5px; }
+  .pz-exs button{ font:600 11.5px 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); background:none; border:1px solid var(--line); border-radius:999px; padding:3px 10px; cursor:pointer; }
+  .pz-exs button.on{ color:var(--on-gold,#fff); background:var(--gold); border-color:var(--gold); }
+  .pz-poem{ margin:6px 0 12px; font-size:12.5px; color:var(--parchment-dim); }
+  .pz-poem b{ font-weight:600; color:var(--parchment); }
+  .pz-poem span{ display:block; margin-top:2px; font-size:12px; }
+  .pz-gd .pz-sum{ font-size:13px; color:var(--parchment-dim); }
 </style>
 </head>
 <body>
@@ -4965,7 +5018,7 @@
       <div class="st-wrap" id="pzWrap">
         <button type="button" class="mu-back" id="pzBack">&lsaquo; More</button>
         <h2 class="st-title">Hebrew poetry</h2>
-        <p class="st-hint mu-intro">Hebrew poems have shapes: mirrors, bookends, refrains, alphabets. And every poem is built from lines that answer each other.</p>
+        <p class="st-hint mu-intro">Hebrew poets built their poems in shapes. Pick a shape to see how it works, with a psalm as the example. Or look at the lines of every poem.</p>
         <div class="map-seg pz-tabs" id="pzTabs" role="tablist"></div>
         <div class="pz-chips" id="pzChips"></div>
         <div class="pz-nums" id="pzNums" hidden></div>
@@ -5139,12 +5192,26 @@
             <div class="st-seg" data-key="layout" role="group" aria-label="Layout"><button type="button" data-v="verses">Verses</button><button type="button" data-v="reader">Reader&rsquo;s</button></div>
           </div>
           <div class="st-row"><span class="st-l">Glossary highlights</span>
-            <div class="st-seg" data-key="gloss" role="group" aria-label="Glossary highlights in the verse card"><button type="button" data-v="on">On</button><button type="button" data-v="off">Off</button></div>
+            <div class="st-seg" data-key="gloss" role="group" aria-label="Glossary highlights"><button type="button" data-v="always">Always</button><button type="button" data-v="on">On</button><button type="button" data-v="off">Off</button></div>
           </div>
+          <p class="st-hint">Always: words with a Glossary entry are marked on the reading page too. On: only in the verse inspector. Off: no marks (the Glossary tab stays).</p>
           <div class="st-row"><span class="st-l"><span class="wj">Words of Jesus</span> in red</span>
             <div class="st-seg" data-key="redletter" role="group" aria-label="Words of Jesus in red"><button type="button" data-v="on">On</button><button type="button" data-v="off">Off</button></div>
           </div>
           <p class="st-hint">Applies to the Bible text in Read and in the verse card. Red letters show in the BSB. Reader&rsquo;s layout drops the verse numbers and sets the text in paragraphs and poetry lines, like a book. On a poem with a guide, the view button above the chapter can color its structure.</p>
+        </section>
+
+        <section class="st-card st-fold">
+          <details id="stVi"><summary><h3>Verse inspector</h3><i>What shows when you tap a verse</i></summary>
+          <p class="st-hint st-top">Tap to turn a section on or off. Keep only the ones you use; at least one stays on.</p>
+          <div class="st-vtabs" id="stVtabs" role="group" aria-label="Verse inspector sections">
+            <button type="button" data-t="cm"><b>Commentary</b><span>What teachers through the centuries said</span></button>
+            <button type="button" data-t="gr"><b>Greek / Hebrew</b><span>Each word in the original language</span></button>
+            <button type="button" data-t="cp"><b>Compare versions</b><span>The verse in other Bibles</span></button>
+            <button type="button" data-t="gl"><b>Glossary</b><span>People, places and words in the verse</span></button>
+          </div>
+          <p class="st-hint" id="stVtabsNote" hidden>At least one section stays on.</p>
+          </details>
         </section>
 
         <section class="st-card">

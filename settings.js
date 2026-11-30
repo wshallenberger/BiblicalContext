@@ -5,7 +5,7 @@
 (function () {
   'use strict';
   var KEY = 'vi_set';
-  var DEF = { theme: 'light', font: 'literata', size: 1, lh: 'normal', vnums: 'on', redletter: 'on', resetpos: 'on', navhide: 'on', layout: 'verses', poetry: 'off', gloss: 'on', hide: [] };
+  var DEF = { theme: 'light', font: 'literata', size: 1, lh: 'normal', vnums: 'on', redletter: 'on', resetpos: 'on', navhide: 'on', layout: 'verses', poetry: 'off', gloss: 'on', vtabs: [], hide: [] };
   var VOICES = [
     { id: 'piper', name: 'John Piper' }, { id: 'keller', name: 'Tim Keller' }, { id: 'guzik', name: 'David Guzik' },
     { id: 'henry', name: 'Matthew Henry' }, { id: 'spurgeon', name: 'Charles Spurgeon' }, { id: 'lewis', name: 'C.S. Lewis' },
@@ -38,7 +38,8 @@
       size: typeof o.size === 'number' && o.size >= 0 && o.size < SIZES.length ? Math.round(o.size) : DEF.size,
       lh: LH[o.lh] ? o.lh : DEF.lh,
       vnums: 'on',                                         // Reader's layout is the way to read without numbers
-      gloss: o.gloss === 'off' ? 'off' : 'on',
+      gloss: o.gloss === 'off' || o.gloss === 'always' ? o.gloss : 'on',
+      vtabs: Array.isArray(o.vtabs) ? o.vtabs.filter(function (x) { return ['cm', 'gr', 'cp', 'gl'].indexOf(x) >= 0; }).slice(0, 3) : [],
       redletter: o.redletter === 'off' ? 'off' : 'on',
       resetpos: o.resetpos === 'off' ? 'off' : 'on',
       navhide: o.navhide === 'off' ? 'off' : 'on',
@@ -67,6 +68,7 @@
     document.body.classList.toggle('no-vnums', st.vnums === 'off');
     document.body.classList.toggle('no-rl', st.redletter === 'off');
     document.body.classList.toggle('no-gx', st.gloss === 'off');
+    ['cm', 'gr', 'cp', 'gl'].forEach(function (t) { document.body.classList.toggle('no-sx-' + t, st.vtabs.indexOf(t) >= 0); });
     document.body.classList.toggle('no-navhide', st.navhide === 'off');
     document.body.classList.toggle('rd-mode', st.layout === 'reader');
     document.body.classList.toggle('pg-on', st.poetry === 'on');
@@ -78,6 +80,7 @@
       g.querySelectorAll('button').forEach(function (b) { b.classList.toggle('on', b.dataset.v === String(st[g.dataset.key])); });
     });
     w.querySelectorAll('#stVoices button[data-voice]').forEach(function (b) { b.classList.toggle('on', st.hide.indexOf(b.dataset.voice) < 0); });
+    w.querySelectorAll('#stVtabs button[data-t]').forEach(function (b) { var on = st.vtabs.indexOf(b.dataset.t) < 0; b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); });
     var vs = document.getElementById('stVoicesAll'); if (vs) vs.disabled = st.hide.length === 0;
     w.querySelectorAll('#stFonts button').forEach(function (b) { b.classList.toggle('on', b.dataset.f === st.font); });
     var v = document.getElementById('stSizeVal'); if (v) v.textContent = Math.round(SIZES[st.size] * 100) + '%';
@@ -87,9 +90,18 @@
   function set(k, v) {
     var was = st[k]; st[k] = v; save(); apply(); paint();
     if ((k === 'layout' || k === 'poetry') && was !== v) try { document.dispatchEvent(new CustomEvent('vi-layout', { detail: { key: k } })); } catch (e) {}
+    if (k === 'gloss' && was !== v) try { document.dispatchEvent(new CustomEvent('vi-gloss')); } catch (e) {}
+    if (k === 'vtabs') try { document.dispatchEvent(new CustomEvent('vi-vtabs')); } catch (e) {}
   }
 
   function build() {
+    var vt = document.getElementById('stVtabs');
+    if (vt) vt.addEventListener('click', function (ev) {
+      var b = ev.target.closest('button[data-t]'); if (!b) return;
+      var h = st.vtabs.slice(), i = h.indexOf(b.dataset.t);
+      if (i >= 0) h.splice(i, 1); else { if (h.length >= 3) { var n = document.getElementById('stVtabsNote'); if (n) { n.hidden = false; clearTimeout(n._t); n._t = setTimeout(function () { n.hidden = true; }, 2600); } return; } h.push(b.dataset.t); }
+      set('vtabs', h);
+    });
     var box = document.getElementById('stFonts'); if (!box) return;
     box.innerHTML = FONTS.map(function (f) { return '<button type="button" data-f="' + f.id + '" style="font-family:' + f.css + '">' + f.name + '</button>'; }).join('');
     box.addEventListener('click', function (ev) { var b = ev.target.closest('button'); if (b) set('font', b.dataset.f); });
@@ -110,7 +122,7 @@
     });
     document.getElementById('stSmaller').onclick = function () { if (st.size > 0) set('size', st.size - 1); };
     document.getElementById('stBigger').onclick = function () { if (st.size < SIZES.length - 1) set('size', st.size + 1); };
-    document.getElementById('stReset').onclick = function () { st = { theme: DEF.theme, font: DEF.font, size: 1, lh: DEF.lh, vnums: DEF.vnums, redletter: DEF.redletter, resetpos: DEF.resetpos, navhide: DEF.navhide, layout: DEF.layout, poetry: DEF.poetry, gloss: DEF.gloss, hide: [] }; save(); apply(); paint(); try { document.dispatchEvent(new CustomEvent('vi-layout', { detail: { key: 'reset' } })); } catch (e) {} };
+    document.getElementById('stReset').onclick = function () { st = { theme: DEF.theme, font: DEF.font, size: 1, lh: DEF.lh, vnums: DEF.vnums, redletter: DEF.redletter, resetpos: DEF.resetpos, navhide: DEF.navhide, layout: DEF.layout, poetry: DEF.poetry, gloss: DEF.gloss, vtabs: [], hide: [] }; save(); apply(); paint(); try { document.dispatchEvent(new CustomEvent('vi-layout', { detail: { key: 'reset' } })); } catch (e) {} };
     var scr = document.getElementById('screen-settings');
     if (scr && typeof MutationObserver !== 'undefined') new MutationObserver(function () { if (scr.classList.contains('active')) loadFonts(); }).observe(scr, { attributes: true, attributeFilter: ['class'] });
     if (window.matchMedia) {
