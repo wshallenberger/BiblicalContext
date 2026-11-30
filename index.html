@@ -4546,6 +4546,10 @@
   .hm-clock .hm-ctx, html[data-theme="dark"] .hm-clock .hm-ctx{ color:var(--ska); border-color:color-mix(in srgb, var(--ska) 55%, transparent); background:color-mix(in srgb, var(--skt) 6%, var(--sk2)); }
   .hm-clock .hm-ck-sec{ background:color-mix(in srgb, var(--ska) 65%, transparent); }
   .hm-clock{ box-shadow:0 8px 22px -10px rgba(var(--shadow-rgb),.5), inset 0 0 0 1px color-mix(in srgb, var(--skt) 10%, transparent) !important; }
+
+  /* r162: the clock's name moves to a faint line at the bottom, and the sky pattern fades out behind the words */
+  .hm-ck-tag{ align-self:center; margin-top:10px; font:600 9px 'IBM Plex Mono',monospace; letter-spacing:.24em; text-transform:uppercase; color:var(--skt); opacity:.32; }
+  .hm-sky{ -webkit-mask-image:radial-gradient(ellipse 60% 56% at 50% 47%, transparent 52%, #000 92%); mask-image:radial-gradient(ellipse 60% 56% at 50% 47%, transparent 52%, #000 92%); }
 </style>
 </head>
 <body>
