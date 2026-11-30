@@ -4679,6 +4679,10 @@
   /* r169: in the verse inspector the two commentary voices are long blocks, each the full width, one above the other */
   .sheet.sx #cmSheet .cm-grid{ grid-template-columns:1fr; }
   .sheet.sx #cmSheet .cm-tile{ grid-column:auto; }
+  /* r170: three voices; on short screens the blocks tighten so all three still fit */
+  .sheet.sx #cmSheet .cm-body.cm-tight .cm-tile{ padding-top:5px; padding-bottom:5px; }
+  .sheet.sx #cmSheet .cm-body.cm-tight .cm-tile .cm-work{ display:none; }   /* short screens: name and words only */
+  .sheet.sx #cmSheet .cm-body.cm-tight + .cm-all-btn{ margin-top:4px; }
 </style>
 </head>
 <body>

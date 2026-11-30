@@ -2919,7 +2919,7 @@ function linkBlurb(e, sm) {
   return '';
 }
 function drawCommentary(box, entries, openFirst, showCredit, cap, focus) {
-  const list = entries.slice(0, box.closest && box.closest('.sx-body') ? 2 : 4);   // the verse inspector shows two voices, side by side
+  const list = entries.slice(0, box.closest && box.closest('.sx-body') ? 3 : 4);   // the verse inspector shows three voices, as long blocks that fit without scrolling
   const shown = cap && list.length > cap ? cap : list.length;
   const rawSum = e => SUM[e[4]] || null;
   const sumOf = e => { const x = rawSum(e); return x && x.s ? x : null; };
