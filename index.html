@@ -171,7 +171,6 @@
     background: rgba(var(--gold-rgb),0.16);
     color: var(--verse-active);
   }
-  body.no-vnums .verse-num{ display:none; }
   .verse-num{
     font-family:'IBM Plex Mono', monospace;
     font-size: 9.5px;
@@ -4503,6 +4502,19 @@
   .gx-chip{ font:500 12px 'IBM Plex Sans',sans-serif; color:var(--parchment); background:var(--ink-raised); border:1px solid var(--line); border-radius:999px; padding:5px 11px; cursor:pointer; }
   .gx-all{ margin-top:12px; font:600 12px 'IBM Plex Sans',sans-serif; color:var(--gold); background:none; border:0; padding:0; cursor:pointer; text-decoration:underline; text-underline-offset:3px; }
   .gx-none{ font-size:12.5px; color:var(--parchment-dim); margin:8px 0; }
+
+  /* r160: Glossary highlights can be turned off (the words stay plain; the Glossary tab stays) */
+  body.no-gx .sheet-verse-text .gx{ background:none !important; box-shadow:none !important; pointer-events:none; cursor:auto; }
+  /* the Read menu: one collapsed Text row holds size, font and line spacing */
+  .rv-text{ margin:0 0 9px; border:1px solid var(--line); border-radius:10px; }
+  .rv-text > summary{ list-style:none; display:flex; align-items:center; gap:8px; padding:8px 10px; cursor:pointer; font-size:13px; font-weight:600; color:var(--parchment); }
+  .rv-text > summary::-webkit-details-marker{ display:none; }
+  .rv-text > summary b{ font-weight:600; }
+  .rv-text > summary i{ flex:1; min-width:0; font-style:normal; font-weight:400; font-size:11.5px; color:var(--parchment-dim); text-align:right; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .rv-text > summary::after{ content:''; flex:none; width:7px; height:7px; border-right:1.5px solid var(--gold); border-bottom:1.5px solid var(--gold); transform:rotate(45deg) translate(-2px,-2px); transition:transform .2s var(--m-ease); }
+  .rv-text[open] > summary::after{ transform:rotate(225deg) translate(-2px,-2px); }
+  .rv-tx{ padding:2px 10px 4px; border-top:1px solid var(--line); }
+  .rv-tx .rv-row{ margin:8px 0; }
 </style>
 </head>
 <body>
@@ -5091,8 +5103,8 @@
           <div class="st-row"><span class="st-l">Layout</span>
             <div class="st-seg" data-key="layout" role="group" aria-label="Layout"><button type="button" data-v="verses">Verses</button><button type="button" data-v="reader">Reader&rsquo;s</button></div>
           </div>
-          <div class="st-row"><span class="st-l">Verse numbers</span>
-            <div class="st-seg" data-key="vnums" role="group" aria-label="Verse numbers"><button type="button" data-v="on">Show</button><button type="button" data-v="off">Hide</button></div>
+          <div class="st-row"><span class="st-l">Glossary highlights</span>
+            <div class="st-seg" data-key="gloss" role="group" aria-label="Glossary highlights in the verse card"><button type="button" data-v="on">On</button><button type="button" data-v="off">Off</button></div>
           </div>
           <div class="st-row"><span class="st-l"><span class="wj">Words of Jesus</span> in red</span>
             <div class="st-seg" data-key="redletter" role="group" aria-label="Words of Jesus in red"><button type="button" data-v="on">On</button><button type="button" data-v="off">Off</button></div>

@@ -254,7 +254,7 @@
       ln.hidden = true;
       if (!g && window.PoetryViz) { var bk = currentBook, cn = currentChapterNum; PoetryViz.poemFor(bk, cn).then(function (r) { if (r && bk === currentBook && cn === currentChapterNum) { ln.hidden = false; ln.dataset.k = r.key; $('rvLinesT').textContent = r.name ? r.name + ' is a poem.' : 'This chapter is a poem.'; } }); }
     }
-    var vn = $('rvNums'); if (vn) vn.hidden = s.layout === 'reader';      // Reader's has no numbers to show
+    var ts = $('rvTextSum'); if (ts) ts.textContent = (SHORT[s.font] || '') + ' · ' + Math.round((sz[i] || 1) * 100) + '% · ' + ({ tight: 'Tight', normal: 'Normal', roomy: 'Roomy' }[s.lh] || '');
   }
   function buildMenu() {
     var btn = $('rdView'), m = $('rdViewMenu'); if (!btn || !m) return;
@@ -271,12 +271,14 @@
         '<div class="rv-pg" id="rvLines" hidden><p class="rv-hint"><b id="rvLinesT"></b> See how its lines pair up and answer each other.</p>' +
           '<div class="rv-links"><button type="button" class="rv-lines">See its lines ›</button><button type="button" class="rv-how">How Hebrew poetry works</button></div></div>' +
         '<div class="rv-sep"></div>' +
-        '<div class="rv-row"><span>Text size</span><div class="rv-size"><button type="button" data-rz="-1" aria-label="Smaller text">A&minus;</button><span id="rvSize">100%</span><button type="button" data-rz="1" aria-label="Bigger text">A+</button></div></div>' +
-        '<div class="rv-row rv-col"><span>Font</span><div class="rv-fonts">' + F.map(function (f) { return '<button type="button" data-rf="' + f.id + '" style="font-family:' + f.css.replace(/"/g, "'") + '">' + esc(SHORT[f.id] || f.name) + '</button>'; }).join('') + '</div></div>' +
-        '<div class="rv-row"><span>Line spacing</span>' + seg('lh', [['tight', 'Tight'], ['normal', 'Normal'], ['roomy', 'Roomy']]) + '</div>' +
+        '<details class="rv-text" id="rvText"><summary><b>Text</b><i id="rvTextSum"></i></summary><div class="rv-tx">' +
+          '<div class="rv-row"><span>Size</span><div class="rv-size"><button type="button" data-rz="-1" aria-label="Smaller text">A&minus;</button><span id="rvSize">100%</span><button type="button" data-rz="1" aria-label="Bigger text">A+</button></div></div>' +
+          '<div class="rv-row rv-col"><span>Font</span><div class="rv-fonts">' + F.map(function (f) { return '<button type="button" data-rf="' + f.id + '" style="font-family:' + f.css.replace(/"/g, "'") + '">' + esc(SHORT[f.id] || f.name) + '</button>'; }).join('') + '</div></div>' +
+          '<div class="rv-row"><span>Spacing</span>' + seg('lh', [['tight', 'Tight'], ['normal', 'Normal'], ['roomy', 'Roomy']]) + '</div>' +
+        '</div></details>' +
         '<div class="rv-row"><span>Style</span>' + seg('theme', [['light', 'Light'], ['dark', 'Dark'], ['auto', 'Auto']]) + '</div>' +
         '<div class="rv-row"><span>Jesus’ words <span class="wj">in red</span></span>' + seg('redletter', [['on', 'On'], ['off', 'Off']]) + '</div>' +
-        '<div class="rv-row" id="rvNums"><span>Verse numbers</span>' + seg('vnums', [['on', 'Show'], ['off', 'Hide']]) + '</div>' +
+        '<div class="rv-row"><span>Glossary highlights</span>' + seg('gloss', [['on', 'On'], ['off', 'Off']]) + '</div>' +
         '<button type="button" class="rv-all">All settings ›</button>';
     }
     m.addEventListener('click', function (ev) {
