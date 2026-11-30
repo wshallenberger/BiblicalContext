@@ -2805,7 +2805,7 @@
 
   /* r45: the three verse-sheet headings sit in three equal columns; Compare Translations wraps to two lines */
   .sx-h{ padding:0 10px; }
-  .sx-tabs{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0; width:100%; }
+  .sx-tabs{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:0; width:100%; }
   .sx-tabs button{ justify-content:center; text-align:center; white-space:normal; line-height:1.18; padding:0 6px; font-size:9px; letter-spacing:.06em; }
   .sx-tabs button + button::before{ left:0; margin:0; }
   .sx-tabs button.on::after{ left:14%; right:14%; }
@@ -4458,6 +4458,45 @@
     .screen.scr-in{ animation:none; }
     .rv-menu, .vt-menu, .sx-vmenu, .yb-pop, .bcp, .bcp-scrim, .bcp-panel, .pick-overlay, .lib-modal, .lib-sheet, .pg-how-wrap, .pg-how-box, .map-card, .map-list, .map-fpanel, .map-msg, .tl-detail, .upd-bar, .word-usage-panel, #hmFeed > .lc, .cmx-pop, details::details-content{ transition:none !important; }
   }
+
+  /* r158: the Glossary in the verse card: highlighted words, a pop-up, and a Glossary tab */
+  .sheet-verse-text .gx{ display:inline; font:inherit; color:inherit; background:rgba(var(--gold-rgb),.14); border:0; border-radius:3px; padding:0 1px; margin:0; cursor:pointer;
+    box-shadow:inset 0 -1.5px rgba(var(--gold-rgb),.65); transition:background-color .15s; -webkit-tap-highlight-color:transparent; }
+  .sheet-verse-text .gx:hover, .sheet-verse-text .gx.on{ background:rgba(var(--gold-rgb),.3); }
+  .gx-pop{ position:absolute; z-index:30; box-sizing:border-box; padding:10px 12px 10px; border-radius:12px; background:var(--ink-raised); border:1px solid rgba(var(--gold-rgb),.45);
+    box-shadow:0 14px 30px -10px rgba(var(--shadow-rgb),.4); font-family:'IBM Plex Sans',sans-serif;
+    transition:opacity var(--m-in) var(--m-ease), transform var(--m-in) var(--m-ease), display var(--m-in) allow-discrete; transform-origin:var(--ax,50%) 0; }
+  .gx-pop[hidden]{ display:none; opacity:0; transform:translateY(-4px) scale(.97); transition-duration:var(--m-out); }
+  @starting-style{ .gx-pop{ opacity:0; transform:translateY(-4px) scale(.97); } }
+  .gx-pop::before{ content:''; position:absolute; top:-6px; left:calc(var(--ax,50%) - 6px); width:10px; height:10px; background:var(--ink-raised); border-left:1px solid rgba(var(--gold-rgb),.45); border-top:1px solid rgba(var(--gold-rgb),.45); transform:rotate(45deg); }
+  .gx-ph{ display:flex; align-items:center; justify-content:space-between; gap:8px; }
+  .gx-ph b{ font:600 15px 'Literata',serif; color:var(--parchment); }
+  .gx-pop p{ margin:5px 0 8px; font-size:13px; line-height:1.45; color:var(--parchment); }
+  .gx-more{ display:block; margin-top:3px; }
+  .gx-og{ font-family:'Noto Serif Hebrew','SBL Greek','Literata',serif; font-size:1.08em; }
+  .gx-open{ font:600 12px 'IBM Plex Sans',sans-serif; color:var(--gold); background:none; border:1px solid rgba(var(--gold-rgb),.5); border-radius:999px; padding:4px 11px; cursor:pointer; }
+  .gx-k{ flex:none; font:600 9.5px 'IBM Plex Sans',sans-serif; letter-spacing:.04em; text-transform:uppercase; padding:2px 7px; border-radius:999px; color:#fff; background:#666; }
+  .gx-dot{ display:inline-block; width:7px; height:7px; border-radius:50%; margin-right:6px; background:#666; vertical-align:1px; }
+  .gx-s-people{ background:#7a3b46; } .gx-s-places{ background:#3f6a55; } .gx-s-parables{ background:#8a6a2c; } .gx-s-miracles{ background:#2f5f6a; }
+  .gx-s-prophecy{ background:#5a3f6b; } .gx-s-events{ background:#8b4a2f; } .gx-s-greek{ background:#2e4766; } .gx-s-ideas{ background:#6e5a2a; }
+  .gx-s-names{ background:#4d5f2f; } .gx-s-holydays{ background:#9a5a2a; } .gx-s-covenants{ background:#5b3a3a; } .gx-s-groups{ background:#4a5a6a; }
+  .gx-s-items{ background:#6a4a30; } .gx-s-archaeology{ background:#58594a; } .gx-s-customs{ background:#7a4a5e; } .gx-s-background{ background:#3a5a5a; }
+  .gx-s-commentary{ background:#6a3a2a; } .gx-s-translations{ background:#3a4a6a; }
+  [data-theme="dark"] .gx-k{ filter:brightness(1.25) saturate(.9); }
+  .sx-tabs button[data-p="gl"]{ flex-wrap:nowrap; white-space:nowrap; }
+  .sx-tabs .gx-n:not(:empty){ margin-left:4px; min-width:14px; height:14px; padding:0 4px; box-sizing:border-box; border-radius:999px; background:rgba(var(--gold-rgb),.22); color:var(--gold); font-size:8.5px; display:inline-grid; place-items:center; letter-spacing:0; }
+  .gx-tab{ padding:2px 0 6px; font-family:'IBM Plex Sans',sans-serif; }
+  .gx-h{ margin:8px 0 6px; font:600 10px 'IBM Plex Mono',monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--parchment-dim); }
+  .gx-row{ display:flex; align-items:flex-start; gap:10px; width:100%; text-align:left; background:none; border:0; border-bottom:1px solid var(--line); padding:9px 2px; cursor:pointer; font:inherit; color:var(--parchment); }
+  .gx-row .gx-k{ margin-top:2px; min-width:58px; text-align:center; box-sizing:border-box; }
+  .gx-rt{ flex:1; min-width:0; display:flex; flex-direction:column; gap:2px; }
+  .gx-rt b{ font:600 14px 'Literata',serif; }
+  .gx-rt span{ font-size:12.5px; line-height:1.45; color:var(--parchment-dim); }
+  .gx-row em{ font-style:normal; color:var(--gold); align-self:center; }
+  .gx-chips{ display:flex; flex-wrap:wrap; gap:6px; }
+  .gx-chip{ font:500 12px 'IBM Plex Sans',sans-serif; color:var(--parchment); background:var(--ink-raised); border:1px solid var(--line); border-radius:999px; padding:5px 11px; cursor:pointer; }
+  .gx-all{ margin-top:12px; font:600 12px 'IBM Plex Sans',sans-serif; color:var(--gold); background:none; border:0; padding:0; cursor:pointer; text-decoration:underline; text-underline-offset:3px; }
+  .gx-none{ font-size:12.5px; color:var(--parchment-dim); margin:8px 0; }
 </style>
 </head>
 <body>
@@ -5107,12 +5146,13 @@
 
     <section class="sx-block" id="sxMain" aria-label="Commentary, original Greek and translation comparison">
       <header class="sx-h">
-        <div class="sx-tabs" role="tablist"><button type="button" role="tab" class="on" data-p="cm">Commentary</button><button type="button" role="tab" data-p="gr">Original Greek</button><button type="button" role="tab" data-p="cp">Compare Translations</button></div>
+        <div class="sx-tabs" role="tablist"><button type="button" role="tab" class="on" data-p="cm">Commentary</button><button type="button" role="tab" data-p="gr">Original Greek</button><button type="button" role="tab" data-p="cp">Compare Translations</button><button type="button" role="tab" data-p="gl">Glossary<span class="gx-n"></span></button></div>
       </header>
       <div class="sx-body" id="sxMainBody">
         <div class="sx-pane" data-p="cm"><div class="wbw" id="cmSheet"></div></div>
         <div class="sx-pane" data-p="gr" hidden><div class="wbw" id="wbw"></div></div>
         <div class="sx-pane" data-p="cp" hidden><div id="cpBody"></div></div>
+        <div class="sx-pane" data-p="gl" hidden><div class="gx-tab" id="glSheet"></div></div>
       </div>
     </section>
 
@@ -5166,6 +5206,7 @@
 <script src="journeys.js"></script>
 <script src="commentary.js"></script>
 <script src="glossary.js"></script>
+<script src="glossverse.js"></script>
 <script src="home.js"></script>
 <script src="pwa.js"></script>
 <script src="app.js"></script>

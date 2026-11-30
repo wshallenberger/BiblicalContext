@@ -3066,6 +3066,7 @@ function openSummary(verseNum) {
   try { if (window.VT) VT.onSheet(currentBook, currentChapterNum, verseNum, verseEntry.text); } catch (e) { /* versions are optional */ }
   try { if (window.Saved) Saved.onSheet(currentBook, currentChapterNum, verseNum, verseEntry.text); } catch (e) { /* saved verses are optional */ }
   try { if (window.Par) Par.mark(currentBook, currentChapterNum, verseNum); } catch (e) { /* parallels are optional */ }
+  try { if (window.GV) GV.onSheet(currentBook, currentChapterNum, verseNum); } catch (e) { /* the glossary is optional */ }
   wbwTabVerse = verseNum;
   cmTabVerse = verseNum;
   renderLearnMore(ch, verseNum);
@@ -3123,6 +3124,7 @@ function closeSheet() {
   sheet.style.transform = ''; sheet.style.transition = '';
   document.querySelectorAll('#verseList .verse.active').forEach(v => v.classList.remove('active'));
   const vm = document.getElementById('sxVerMenu'); if (vm) vm.hidden = true;
+  try { if (window.GV) GV.close(); } catch (e) { /* ignore */ }
 }
 backdrop.addEventListener('click', closeSheet);
 // Tap the very top of the sheet (the grab bar) to close it; drag the sheet down to close it.
