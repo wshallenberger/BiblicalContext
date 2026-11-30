@@ -2806,14 +2806,45 @@ function cmVoiceKey(who, kind) {
 function cmHidden() { try { return (window.ViSettings && ViSettings.hidden) ? ViSettings.hidden() : []; } catch (e) { return []; } }
 // favorite voices first, in the order they were starred (Settings > Commentary voices)
 function cmFav() { try { return (window.ViSettings && ViSettings.get().fav) || []; } catch (e) { return []; } }
+// Without favorites (and after them) this order leads: Piper, Begg, Henry, Barclay, MacArthur. Joel Kramer comes last:
+// his work is best for archaeology, and it is in the Glossary and the map.
+const CM_DEFAULT = ['piper', 'begg', 'henry', 'barclay', 'macarthur'];
+function cmRankOf(e) {
+  const k = cmVoiceKey(e[1], e[0]), f = cmFav().indexOf(k);
+  if (f >= 0) return f;
+  const d = CM_DEFAULT.indexOf(k); if (d >= 0) return 100 + d;
+  if (k === 'kramer') return 900;
+  return e[0] === 'e' ? 300 : 200;
+}
 function cmRank(list) {
-  const fav = cmFav(); if (!fav.length) return list;
-  const rank = e => { const i = fav.indexOf(cmVoiceKey(e[1], e[0])); return i < 0 ? 999 : i; };
-  return list.map((e, i) => [e, i]).sort((a, b) => (rank(a[0]) - rank(b[0])) || (a[1] - b[1])).map(x => x[0]);
+  return list.map((e, i) => [e, i]).sort((a, b) => (cmRankOf(a[0]) - cmRankOf(b[0])) || (a[1] - b[1])).map(x => x[0]);
+}
+// The verse inspector's voices for a verse: everything in the chapter that covers the verse (a sermon on vv.6-7 counts for
+// verse 7), one piece per voice (the closest fit), pieces with words before bare titles, then in the order above.
+function cmForVerse(ch, v) {
+  if (!ch) return [];
+  const span = e => { const m = String(e[5] || e[2] || '').match(/vv?\.(\d+)(?:[–-](\d+))?/); return m ? [Number(m[1]), Number(m[2] || m[1])] : null; };
+  const pool = [], seen = {};
+  Object.keys(ch).filter(k => /^\d+$/.test(k)).forEach(k => (ch[k] || []).forEach(e => {
+    if (!Array.isArray(e)) return;
+    const id = e[1] + '|' + e[4] + '|' + e[2]; if (seen[id]) return;
+    const sp = span(e), here = Number(k) === v;
+    if (!here && !(sp && sp[0] <= v && v <= sp[1])) return;
+    seen[id] = 1; pool.push({ e, here, w: sp ? sp[1] - sp[0] : (here ? 0 : 99) });
+  }));
+  const words = e => !(e[7] !== 'c' && (e[1] === 'John Piper' || e[1] === 'Charles Spurgeon' || e[7] === 't')) || !!(SUM[e[4]] && SUM[e[4]].s);
+  const best = {};
+  pool.forEach(p => {
+    const k = cmVoiceKey(p.e[1], p.e[0]) || p.e[1], b = best[k];
+    const score = x => (words(x.e) ? 0 : 1000) + (x.here ? 0 : 10) + x.w;
+    if (!b || score(p) < score(b)) best[k] = p;
+  });
+  const fav = cmFav(), key = e => (fav.indexOf(cmVoiceKey(e[1], e[0])) >= 0 ? 0 : (words(e) ? 1000 : 5000)) + cmRankOf(e);   // favorites first even if bare titles
+  return Object.values(best).sort((a, b) => key(a.e) - key(b.e)).map(p => p.e);
 }
 function cmFilter(r) {
   const hide = cmHidden();
-  if (!r || (!hide.length && !cmFav().length)) return r;
+  if (!r) return r;
   const out = {};
   Object.keys(r).forEach(v => { out[v] = Array.isArray(r[v]) ? cmRank(r[v].filter(e => hide.indexOf(cmVoiceKey(e[1], e[0])) < 0)) : r[v]; });
   return out;
@@ -3014,7 +3045,7 @@ async function renderSheetCommentary(verseNum) {
   box.innerHTML = '';
   const data = await loadCommentary(currentBook, currentChapterNum);
   if (seq !== cmSeq) return;
-  const ents = data && data[String(verseNum)];
+  const ents = cmForVerse(data, verseNum);
   if (!ents || !ents.length) {
     box.innerHTML = '<p class="sx-empty">No commentary is written for this exact verse yet. Open the Chapter Deep Dive for the notes on the whole chapter.</p>';
     return;
