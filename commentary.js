@@ -234,7 +234,7 @@
   }
   function top() { var w = $('cmWrap'); if (w) w.scrollTop = 0; }
   function home() { pop = ''; st.view = 'home'; st.f = 'all'; st.b = ''; st.c = 0; st.v = 0; }     // a fresh visit starts with an empty search
-  function open(b, c) { pop = ''; if (Bk.slugs().indexOf(b) >= 0) { st.b = b; st.c = Number(c) || 1; st.v = 0; } st.view = 'home'; st.f = 'all'; goToScreen('commentary'); }
+  function open(b, c, v) { pop = ''; if (Bk.slugs().indexOf(b) >= 0) { st.b = b; st.c = Number(c) || 1; st.v = Number(v) || 0; } st.view = 'home'; st.f = 'all'; goToScreen('commentary'); }
 
   document.addEventListener('change', function (e) {
     var t = e.target; if (!t || !t.closest || !t.closest('#cmMain')) return;

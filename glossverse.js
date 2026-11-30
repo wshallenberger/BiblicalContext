@@ -175,6 +175,13 @@
         cur.d = d; cur.hits = d.v[chap + ':' + v] || []; tab(); mark();
       });
     },
-    close: closePop
+    close: closePop,
+    // resolves when this verse's Glossary data is in hand
+    whenReady: function () { var c = cur; return c ? load(c.b).then(function () { return c === cur; }) : Promise.resolve(false); },
+    // the Strong's numbers of the Hebrew and Greek words this verse has Glossary entries for, in verse order
+    keyStrongs: function () {
+      if (!cur || !cur.d || !cur.hits) return [];
+      return cur.hits.map(function (h) { var e = cur.d.e[h[0]]; return e && e[1] === 'greek' && e[3] ? e[3] : null; }).filter(Boolean);
+    }
   };
 })();

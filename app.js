@@ -2591,13 +2591,14 @@ function drawWbw(box, words, data, big) {
   const pane = box.closest('.sx-pane');
   const row = box.querySelector('.wbw-row');
   if (pane) pane.classList.remove('gr-focus');
-  if (sheetMode) row.insertAdjacentHTML('beforeend', '<button type="button" class="wbw-all">‹ All words</button>');
-  const allBtn = row.querySelector('.wbw-all');
+  // Verse inspector: the words stay on top and the study of one word sits underneath, starting with the verse's key word
+  if (sheetMode) box.classList.add('wbw-split'); else box.classList.remove('wbw-split');
+  const allBtn = null;
   const reduce = () => window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const fillCard = w => {
+  const fillCard = (w, kw) => {
     const lex = w[4] ? `<span>${heb ? '<bdi class="he" lang="he">' + escHtml(w[4]) + '</bdi>' : escHtml(w[4])}${w[5] ? ' · ' + escHtml(w[5]) : ''}${w[3] ? ' · ' + escHtml(w[3]) : ''}</span>` : '';
     const n = w[3] ? counts[w[3]] : 0;
-    card.innerHTML =
+    card.innerHTML = (kw ? '<span class="wbw-kw">Key word in this verse</span>' : '') +
       `<div class="bg"><span${heb ? ' class="he" dir="rtl" lang="he"' : ''}>${escHtml(wbwTrim(w[0]))}</span><i>${escHtml(w[1])}</i></div>` +
       (!heb && sayGreek(w[0]) ? `<div class="ln say"><b>SAY IT</b>${escHtml(sayGreek(w[0]))}</div>` : '') +
       `<div class="ln"><b>IN THIS VERSE</b>${escHtml(wbwTrim(w[2]))}</div>` +
@@ -2645,9 +2646,28 @@ function drawWbw(box, words, data, big) {
       a.onfinish = () => { if (++n === others.length) apply(); };
     });
   };
+  if (sheetMode && chips.length) {
+    const k = keyWordIndex(words);
+    chips[k].classList.add('on'); fillCard(words[k], true);
+    // the first verse of a book can open before its Glossary data arrives; then pick again (unless a word was tapped)
+    if (window.GV && GV.whenReady) GV.whenReady().then(ok => {
+      if (!ok || !box.isConnected || chips.some(c => c.dataset.tapped)) return;
+      const k2 = keyWordIndex(words); if (k2 === k) return;
+      chips.forEach((c, j) => c.classList.toggle('on', j === k2)); fillCard(words[k2], true);
+    });
+    // long verses: bring the key word into view in the word list
+    requestAnimationFrame(() => { const r = row.getBoundingClientRect(), c = chips[k].getBoundingClientRect(); if (c.bottom > r.bottom || c.top < r.top) row.scrollTop += c.top - r.top - 4; });
+  }
   chips.forEach(chip => chip.addEventListener('click', () => {
     const was = chip.classList.contains('on');
-    if (sheetMode) { if (was) unfocus(); else focusChip(chip); return; }
+    if (sheetMode) {
+      if (was) return;
+      chip.dataset.tapped = '1';
+      chips.forEach(c => c.classList.toggle('on', c === chip));
+      fillCard(words[Number(chip.dataset.i)], false); card.scrollTop = 0;
+      if (!reduce() && card.animate) card.animate([{ opacity: 0, transform: 'translateY(4px)' }, { opacity: 1, transform: 'none' }], { duration: 180, easing: 'ease-out' });
+      return;
+    }
     // Translation tab: tap a word to open its card, tap it again to close it
     chips.forEach(c => c.classList.toggle('on', c === chip && !was));
     if (was) { card.style.display = 'none'; return; }
@@ -2655,6 +2675,18 @@ function drawWbw(box, words, data, big) {
     revealIn(card);
   }));
   if (allBtn) allBtn.addEventListener('click', unfocus);
+}
+// The verse's key word: one the Glossary has an entry for (by Strong's number), or else its first weighty verb or noun.
+// Very common words (be, say, have, do, come, the, and, he) are passed over.
+const WBW_COMMON = new Set(['G1510', 'G1492', 'G3708', 'G2036', 'G5346', 'G3004', 'G1096', 'G2192', 'G4160', 'G2064', 'G3588', 'G2532', 'G846', 'G1161', 'G3754', 'G1519', 'G1722', 'G3739', 'G3778', 'G1473', 'G4771',
+  'H559', 'H1961', 'H6213', 'H935', 'H853', 'H834', 'H3605', 'H413', 'H5921', 'H3588', 'H1931', 'H3808', 'H3068']);
+function keyWordIndex(words) {
+  const keys = (window.GV && GV.keyStrongs && GV.keyStrongs()) || [];
+  for (const k of keys) { const i = words.findIndex(w => w[3] === k); if (i >= 0) return i; }
+  const ok = (w, c) => wbwClass(w[6]) === c && w[3] && !WBW_COMMON.has(String(w[3]).replace(/[a-z]$/, ''));
+  let i = words.findIndex(w => ok(w, 'v')); if (i >= 0) return i;
+  i = words.findIndex(w => ok(w, 'n')); if (i >= 0) return i;
+  i = words.findIndex(w => wbwClass(w[6]) !== 'o'); return i >= 0 ? i : 0;
 }
 function wbwNone() { return Bk.lang(currentBook) === 'Hebrew' ? 'No word-by-word data for this verse.' : 'No word-by-word data for this verse. Some verses appear only in later manuscripts and are left out of the earliest Greek text.'; }
 // The verse sheet tab says "Greek" or "Hebrew" to match the book
@@ -2954,7 +2986,20 @@ async function renderSheetCommentary(verseNum) {
   }
   box.innerHTML = '<div class="cm-body"></div>';
   drawCommentary(box.querySelector('.cm-body'), ents, false, false, 0, true);
+  // the verse card shows four voices; Study > Commentary has every voice on this verse
+  box.insertAdjacentHTML('beforeend', `<button type="button" class="cm-all-btn" data-cmall="${verseNum}">More commentary on ${escHtml(currentChapterData.book === 'Psalms' ? 'Psalm' : currentChapterData.book)} ${currentChapterNum}:${verseNum} ›</button>`);
+  cmFit();
 }
+document.addEventListener('click', ev => {
+  const p = ev.target.closest && ev.target.closest('#sxPoem');
+  if (p && p.dataset.k) { const k = p.dataset.k; closeSheet(); try { PoetryViz.open(k); } catch (e) { /* optional */ } }
+});
+document.addEventListener('click', ev => {
+  const b = ev.target.closest && ev.target.closest('[data-cmall]'); if (!b) return;
+  const v = Number(b.dataset.cmall), bk = currentBook, c = currentChapterNum;
+  closeSheet();
+  try { Cm.open(bk, c, v); } catch (e) { /* commentary is optional */ }
+});
 async function renderCmTab() {
   const vers = document.getElementById('cmVers');
   if (!vers || !currentChapterData) return;
@@ -3015,7 +3060,9 @@ function cmFit() {
   const over = () => bd.scrollHeight > bd.clientHeight + 1;
   box.style.removeProperty('--cm-lines'); box.style.removeProperty('--cm-fs'); box.classList.remove('cm-tight');
   if (!box.classList.contains('cm-focus')) {
-    for (let n = 4; n >= 2 && over(); n--) box.style.setProperty('--cm-lines', String(n - 1 < 2 ? 2 : n - 1));
+    // longest that fits: start long and shorten until the four tiles fit the box
+    let n = 14; box.style.setProperty('--cm-lines', String(n));
+    while (n > 2 && over()) { n--; box.style.setProperty('--cm-lines', String(n)); }
     if (over()) box.classList.add('cm-tight');
   } else {
     for (let fs = 12.5; fs >= 10.5 && over(); fs -= 0.5) box.style.setProperty('--cm-fs', fs + 'px');
@@ -3035,6 +3082,10 @@ function sxTab(p) {
   main.querySelectorAll('.sx-pane').forEach(x => { x.hidden = x.dataset.p !== p; });
   const bd = document.getElementById('sxMainBody'); if (bd) bd.scrollTop = 0;
   if (p === 'cm') cmFit();
+  if (p === 'gr') requestAnimationFrame(() => {        // bring the chosen word into view in a long word list
+    const row = document.querySelector('#wbw .wbw-split .wbw-row'), on = row && row.querySelector('.wbw-chip.on'); if (!on) return;
+    const r = row.getBoundingClientRect(), c = on.getBoundingClientRect(); if (c.bottom > r.bottom || c.top < r.top) row.scrollTop += c.top - r.top - 4;
+  });
   sxFade();
 }
 // the first section the reader keeps on (Settings > Verse inspector)
@@ -3071,6 +3122,10 @@ function openSummary(verseNum) {
   try { if (window.Saved) Saved.onSheet(currentBook, currentChapterNum, verseNum, verseEntry.text); } catch (e) { /* saved verses are optional */ }
   try { if (window.Par) Par.mark(currentBook, currentChapterNum, verseNum); } catch (e) { /* parallels are optional */ }
   try { if (window.GV) GV.onSheet(currentBook, currentChapterNum, verseNum); } catch (e) { /* the glossary is optional */ }
+  try {
+    const pp = document.getElementById('sxPoem'); if (pp) { pp.hidden = true; pp.dataset.k = ''; }
+    if (pp && window.PoetryViz) { const bk = currentBook, cn = currentChapterNum; PoetryViz.poemFor(bk, cn, verseNum).then(r => { if (r && bk === currentBook && cn === currentChapterNum) { pp.dataset.k = r.key; pp.querySelector('b').textContent = r.name || 'Hebrew poetry'; pp.hidden = false; } }); }
+  } catch (e) { /* the poetry guide is optional */ }
   wbwTabVerse = verseNum;
   cmTabVerse = verseNum;
   renderLearnMore(ch, verseNum);

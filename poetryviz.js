@@ -535,12 +535,13 @@
       }).catch(function () { var m = $('pzMain'); if (m) m.innerHTML = '<p class="se-none">The poetry guides could not load. Check your connection and try again.</p>'; });
     },
     // for Read: does this chapter have a poem to show? (guide key, or a lines key)
-    poemFor: function (b, c) {
+    // v (optional): for a song inside a story chapter, only its own verses count
+    poemFor: function (b, c, v) {
       return load().then(function () {
         var k = b + '/' + c;
         if (PG[k]) return { key: k, guide: true };
         if (IDX.books[b] && IDX.books[b].indexOf(Number(c)) >= 0) return { key: k, guide: false };
-        var s = IDX.songs.filter(function (x) { return x.key === k; })[0];
+        var s = IDX.songs.filter(function (x) { return x.key === k && (!v || (v >= x.a && v <= x.b)); })[0];
         return s ? { key: k + '@' + s.a, guide: false, name: s.name } : null;
       }).catch(function () { return null; });
     }
