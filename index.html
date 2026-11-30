@@ -4675,6 +4675,10 @@
   .pz-hel .pz-he{ display:block; flex:0 1 auto; min-width:0; margin:0; text-align:right; }
   .pz-ph{ flex:none; font:500 11.5px 'IBM Plex Sans',sans-serif; color:var(--gold); white-space:nowrap; }
   .pz-ph i{ font:italic 500 12.5px 'Literata',serif; }
+
+  /* r169: in the verse inspector the two commentary voices are long blocks, each the full width, one above the other */
+  .sheet.sx #cmSheet .cm-grid{ grid-template-columns:1fr; }
+  .sheet.sx #cmSheet .cm-tile{ grid-column:auto; }
 </style>
 </head>
 <body>
