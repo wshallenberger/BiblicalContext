@@ -105,9 +105,23 @@
       var t = v.text;
       if (v.num === s.a && s.from) { var i = t.indexOf(s.from); if (i > 0) t = t.slice(i); }
       if (v.num === s.b && s.upto) { var j = t.indexOf(s.upto); if (j > 0) t = t.slice(0, j); }
-      out.push('<sup>' + v.num + '</sup>' + esc(t.trim()));
+      var he = heb[k] && PG[k] && PG[k].kind === 'acrostic' ? heLine(heb[k][String(v.num)]) : '';
+      out.push(he ? '<span class="pz-vv"><sup>' + v.num + '</sup>' + esc(t.trim()) + he + '</span>' : '<sup>' + v.num + '</sup>' + esc(t.trim()));
     });
     return out.join(' ');
+  }
+  // A to Z poems: the Hebrew of each verse, small, under the English, its first letter (the acrostic letter) in gold
+  var heb = {};
+  function loadHeb(k) {
+    if (heb[k] !== undefined) return Promise.resolve(heb[k]);
+    var p = k.split('/');
+    return getJ('data/words/' + p[0] + '/' + p[1] + '.json').then(function (j) { heb[k] = j; return j; }).catch(function () { heb[k] = null; return null; });
+  }
+  function heLine(ws) {
+    if (!ws || !ws.length) return '';
+    var t = ws.map(function (w) { return w[0]; }).join(' ');
+    var m = /^([\u05d0-\u05ea][\u0591-\u05c7]*)/.exec(t), first = m ? m[1] : '';
+    return '<span class="pz-he" lang="he" dir="rtl">' + (first ? '<b>' + esc(first) + '</b>' : '') + esc(t.slice(first.length)) + '</span>';
   }
   function cOf(g, i) { var p = g.parts[i], n = g.parts.slice(0, i).filter(function (q) { return q.k; }).length; return colOf(p.k, n, g.kind); }
   // a tappable part. extra: more classes; st: inline style
@@ -429,7 +443,7 @@
     sel = -1; step = -1;
     if (!force && view && view.id === id && m.firstChild) { paint(); return; }
     m.innerHTML = '<p class="se-none">Loading…</p>';
-    var w = [loadChap(k)]; if (!g) w.push(loadLay(k.split('/')[0]));
+    var w = [loadChap(k)]; if (!g) w.push(loadLay(k.split('/')[0])); else if (g.kind === 'acrostic') w.push(null, loadHeb(k));
     Promise.all(w).then(function (r) {
       if (id !== cur) return;
       var c = r[0];
