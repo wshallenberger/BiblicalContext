@@ -2656,8 +2656,8 @@ function drawWbw(box, words, data, big) {
   if (allBtn) allBtn.addEventListener('click', unfocus);
 }
 function wbwNone() { return Bk.lang(currentBook) === 'Hebrew' ? 'No word-by-word data for this verse.' : 'No word-by-word data for this verse. Some verses appear only in later manuscripts and are left out of the earliest Greek text.'; }
-// The verse sheet tab says "Original Greek" or "Original Hebrew" to match the book
-function wbwTabLabel() { const t = document.querySelector('.sx-tabs [data-p="gr"]'); if (t) t.textContent = 'Original ' + Bk.lang(currentBook); const m = document.getElementById('sxMain'); if (m) m.setAttribute('aria-label', 'Commentary, original ' + Bk.lang(currentBook) + ' and translation comparison'); }
+// The verse sheet tab says "Greek" or "Hebrew" to match the book
+function wbwTabLabel() { const t = document.querySelector('.sx-tabs [data-p="gr"]'); if (t) t.textContent = Bk.lang(currentBook); const m = document.getElementById('sxMain'); if (m) m.setAttribute('aria-label', 'Commentary, original ' + Bk.lang(currentBook) + ' and translation comparison'); }
 async function renderWordStrip(verseNum) {
   wbwTabLabel();
   const box = document.getElementById('wbw');

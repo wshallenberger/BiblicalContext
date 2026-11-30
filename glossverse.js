@@ -61,7 +61,7 @@
       var s = at(base + h[1]), e = at(base + h[2] - 1); if (!s || !e || s[0] !== e[0]) return;   // skip a span that crosses red letters
       try {
         var r = document.createRange(); r.setStart(s[0], s[1]); r.setEnd(e[0], e[1] + 1);
-        var m = document.createElement('button'); m.type = 'button'; m.className = 'gx'; m.dataset.gx = h[0];
+        var m = document.createElement('button'); m.type = 'button'; m.className = 'gx'; m.dataset.gx = h[0]; m.dataset.s = (cur.d.e[h[0]] || [])[1] || '';
         r.surroundContents(m);
       } catch (err) {}
     });

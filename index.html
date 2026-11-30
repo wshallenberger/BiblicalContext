@@ -4460,9 +4460,15 @@
   }
 
   /* r158: the Glossary in the verse card: highlighted words, a pop-up, and a Glossary tab */
-  .sheet-verse-text .gx{ display:inline; font:inherit; color:inherit; background:rgba(var(--gold-rgb),.14); border:0; border-radius:3px; padding:0 1px; margin:0; cursor:pointer;
-    box-shadow:inset 0 -1.5px rgba(var(--gold-rgb),.65); transition:background-color .15s; -webkit-tap-highlight-color:transparent; }
-  .sheet-verse-text .gx:hover, .sheet-verse-text .gx.on{ background:rgba(var(--gold-rgb),.3); }
+  /* each highlight takes the colour of its kind of entry (people, places, Greek, customs...), kept soft */
+  .sheet-verse-text .gx{ --gc:var(--gold); display:inline; font:inherit; color:inherit; border:0; border-radius:3px; padding:0 1px; margin:0; cursor:pointer;
+    background:color-mix(in srgb, var(--gc) 11%, transparent); box-shadow:inset 0 -2px color-mix(in srgb, var(--gc) 60%, transparent);
+    transition:background-color .15s, box-shadow .15s; -webkit-tap-highlight-color:transparent; }
+  .sheet-verse-text .gx:hover, .sheet-verse-text .gx.on{ background:color-mix(in srgb, var(--gc) 22%, transparent); box-shadow:inset 0 -2px var(--gc); }
+  .gx[data-s="people"]{ --gc:#a4505e; } .gx[data-s="places"]{ --gc:#4d8a6b; } .gx[data-s="greek"]{ --gc:#4a6fa0; } .gx[data-s="items"], .gx[data-s="customs"]{ --gc:#a5683a; }
+  .gx[data-s="ideas"], .gx[data-s="names"], .gx[data-s="covenants"]{ --gc:#9a7a22; } .gx[data-s="archaeology"], .gx[data-s="background"]{ --gc:#5b7f7f; }
+  .gx[data-s="events"], .gx[data-s="miracles"], .gx[data-s="parables"], .gx[data-s="prophecy"]{ --gc:#7a5a9a; } .gx[data-s="groups"]{ --gc:#5a6f86; }
+  [data-theme="dark"] .sheet-verse-text .gx{ background:color-mix(in srgb, var(--gc) 20%, transparent); box-shadow:inset 0 -2px color-mix(in srgb, var(--gc) 55%, white); }
   .gx-pop{ position:absolute; z-index:30; box-sizing:border-box; padding:10px 12px 10px; border-radius:12px; background:var(--ink-raised); border:1px solid rgba(var(--gold-rgb),.45);
     box-shadow:0 14px 30px -10px rgba(var(--shadow-rgb),.4); font-family:'IBM Plex Sans',sans-serif;
     transition:opacity var(--m-in) var(--m-ease), transform var(--m-in) var(--m-ease), display var(--m-in) allow-discrete; transform-origin:var(--ax,50%) 0; }
@@ -5146,7 +5152,7 @@
 
     <section class="sx-block" id="sxMain" aria-label="Commentary, original Greek and translation comparison">
       <header class="sx-h">
-        <div class="sx-tabs" role="tablist"><button type="button" role="tab" class="on" data-p="cm">Commentary</button><button type="button" role="tab" data-p="gr">Original Greek</button><button type="button" role="tab" data-p="cp">Compare Translations</button><button type="button" role="tab" data-p="gl">Glossary<span class="gx-n"></span></button></div>
+        <div class="sx-tabs" role="tablist"><button type="button" role="tab" class="on" data-p="cm">Commentary</button><button type="button" role="tab" data-p="gr">Greek</button><button type="button" role="tab" data-p="cp">Compare Versions</button><button type="button" role="tab" data-p="gl">Glossary<span class="gx-n"></span></button></div>
       </header>
       <div class="sx-body" id="sxMainBody">
         <div class="sx-pane" data-p="cm"><div class="wbw" id="cmSheet"></div></div>
