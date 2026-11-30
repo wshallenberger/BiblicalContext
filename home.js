@@ -234,7 +234,7 @@
   var drawers = {
     votd: function () {
       if (load().hero === 'clock') {
-        return '<section class="hm-hero hm-clock" id="hmClock">' + motif(5, false) + '<div class="hm-hero-in">' +
+        return '<section class="hm-hero hm-clock" id="hmClock" data-sky="' + skyOf(new Date().getHours()) + '">' + skyArt() + '<div class="hm-hero-in">' +
           '<span class="hm-pill">Bible Clock</span><div class="hm-ck"><span class="hm-ck-bk" id="hmCkBk">&nbsp;</span><div class="hm-ck-num" id="hmCkNum">&nbsp;</div><span class="hm-ck-ap" id="hmCkAp">&nbsp;</span>' +
           '<blockquote class="hm-ck-vt" id="hmCkVt"></blockquote><p class="hm-vr" id="hmCkRef"></p></div>' +
           '<button type="button" class="hm-ctx" id="hmCkCtx" hidden>Read in context</button></div><i class="hm-ck-sec" id="hmCkSec"></i></section>';
@@ -504,10 +504,23 @@
       inner.classList.add('in');
     });
   }
+  // Sky by the hour: the clock card takes the colours of the real time of day, with a faint dial of hour marks
+  // (a dot marks the time on it) and stars after dark.
+  function skyOf(H) { return H >= 5 && H < 7 ? 'dawn' : H < 11 && H >= 7 ? 'morning' : H < 15 && H >= 11 ? 'midday' : H < 18 && H >= 15 ? 'afternoon' : H < 20 && H >= 18 ? 'dusk' : 'night'; }
+  function skyArt() {
+    var t = '', i, r = rng(42), st = '';
+    for (i = 0; i < 60; i++) { var a = i * 6 * Math.PI / 180, big = i % 5 === 0, r1 = big ? 112 : 117, r2 = 122;
+      t += '<line x1="' + (150 + r1 * Math.sin(a)).toFixed(1) + '" y1="' + (150 - r1 * Math.cos(a)).toFixed(1) + '" x2="' + (150 + r2 * Math.sin(a)).toFixed(1) + '" y2="' + (150 - r2 * Math.cos(a)).toFixed(1) + '"' + (big ? ' class="b"' : '') + '/>'; }
+    for (i = 0; i < 34; i++) st += '<circle cx="' + (r() * 300).toFixed(1) + '" cy="' + (r() * 300).toFixed(1) + '" r="' + (0.4 + r() * 1.1).toFixed(2) + '"/>';
+    return '<svg class="hm-sky" viewBox="0 0 300 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g class="hm-sky-st">' + st + '</g>' +
+      '<g class="hm-sky-dial">' + t + '</g><g class="hm-sky-hand" id="hmSkyHand"><circle cx="150" cy="30" r="3.2"/></g></svg>';
+  }
   function clockTick() {
     var box = $('hmClock');
     if (!box) { clearInterval(clockTimer); clockTimer = null; clockKey = -1; return; }
     var d = new Date(), h = d.getHours() % 12 || 12, m = d.getMinutes(), s = d.getSeconds(), key = h * 100 + m;
+    var sky = skyOf(d.getHours()); if (box.dataset.sky !== sky) box.dataset.sky = sky;
+    var hand = $('hmSkyHand'); if (hand && key !== clockKey) hand.setAttribute('transform', 'rotate(' + (((d.getHours() % 12) + m / 60) * 30).toFixed(1) + ' 150 150)');
     var bar = $('hmCkSec'); if (bar) bar.style.transform = 'scaleX(' + ((s * 1000 + d.getMilliseconds()) / 60000).toFixed(4) + ')';
     if (key !== clockKey || !$('hmCkNum').textContent.trim()) { clockKey = key; clockPaint(h, m); }
   }
