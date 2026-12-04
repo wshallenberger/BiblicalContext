@@ -990,6 +990,52 @@
    ]
   },
   {
+   "id": "ex_covenant",
+   "s": "exodus",
+   "z": 2,
+   "t": "The covenant sealed with blood",
+   "d": "Debated",
+   "c": "d",
+   "r": "Exodus 21-24",
+   "sum": "God gives the laws of the Book of the Covenant, and Moses seals the covenant: “This is the blood of the covenant that the LORD has made with you” (Exodus 24:8).",
+   "ev": 751,
+   "go": [
+    "exodus",
+    24,
+    1
+   ],
+   "bk": [
+    [
+     1,
+     21,
+     24
+    ]
+   ]
+  },
+  {
+   "id": "ex_calf",
+   "s": "exodus",
+   "z": 2,
+   "t": "The golden calf",
+   "d": "Debated",
+   "c": "d",
+   "r": "Exodus 32-34",
+   "sum": "While Moses is on the mountain the people worship a golden calf; Moses pleads for them, and God renews the covenant and proclaims His name, “compassionate and gracious” (Exodus 34:6).",
+   "ev": 755,
+   "go": [
+    "exodus",
+    32,
+    1
+   ],
+   "bk": [
+    [
+     1,
+     32,
+     34
+    ]
+   ]
+  },
+  {
    "id": "tabernacle",
    "s": "exodus",
    "z": 2,
@@ -1004,6 +1050,12 @@
      25,
      40
     ]
+   ],
+   "ev": 760,
+   "go": [
+    "exodus",
+    40,
+    1
    ]
   },
   {

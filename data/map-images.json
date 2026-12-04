@@ -3435,6 +3435,86 @@
   "exodus:20": [
    "ex_westlaw",
    "ex_nash"
+  ],
+  "exodus:21": [
+   "ex_tissotten",
+   "ex_hammurabi"
+  ],
+  "exodus:22": [
+   "ex_westlaw",
+   "ex_hammurabirelief"
+  ],
+  "exodus:23": [
+   "ex_gerome",
+   "ex_gezer"
+  ],
+  "exodus:24": [
+   "ex_tissotforbids",
+   "ex_sinaidawn"
+  ],
+  "exodus:25": [
+   "ex_gerome",
+   "ex_menorah"
+  ],
+  "exodus:26": [
+   "ex_westlaw",
+   "ex_acacia"
+  ],
+  "exodus:27": [
+   "ex_daniellart",
+   "ex_beersheba"
+  ],
+  "exodus:28": [
+   "ex_costume",
+   "ex_jewelry"
+  ],
+  "exodus:29": [
+   "ex_costume",
+   "ex_samaritan"
+  ],
+  "exodus:30": [
+   "ex_gerome",
+   "ex_beersheba"
+  ],
+  "exodus:31": [
+   "ex_bezalel",
+   "ex_nash"
+  ],
+  "exodus:32": [
+   "ex_poussincalf",
+   "ex_cattle"
+  ],
+  "exodus:33": [
+   "ex_blakecalf",
+   "ex_sinaidawn"
+  ],
+  "exodus:34": [
+   "ex_rembrandt",
+   "ex_michelangelo"
+  ],
+  "exodus:35": [
+   "ex_tissotspeak",
+   "ex_acacia"
+  ],
+  "exodus:36": [
+   "ex_bezalel",
+   "ex_tents"
+  ],
+  "exodus:37": [
+   "ex_gerome",
+   "ex_menorah"
+  ],
+  "exodus:38": [
+   "ex_daniellart",
+   "ex_mirror"
+  ],
+  "exodus:39": [
+   "ex_costume",
+   "ex_jewelry"
+  ],
+  "exodus:40": [
+   "ex_westlaw",
+   "ex_daniell"
   ]
  },
  "ac_ascmat": {
@@ -8891,6 +8971,78 @@
   "d": "Moses Receiving the Law on Mount Sinai, by Benjamin West (1784, Parliamentary Art Collection, London). Moses rises into the cloud holding the tablets while the people below shrink back in fear: “Moses approached the thick darkness where God was” (Exodus 20:21).",
   "a": "Benjamin West (1784), Parliamentary Art Collection, public domain / Wikimedia Commons"
  },
+ "ex_tissotten": {
+  "k": "art",
+  "f": "Tissot_Moses_and_the_Ten_Commandments.jpg",
+  "c": "Moses and the Ten Commandments, by James Tissot (about 1896-1902, Jewish Museum, New York). Moses holds the tablets of the covenant; the laws of chapters 21-23 spell out how its ten words are to be lived: “These are the ordinances that you are to set before them” (Exodus 21:1).",
+  "n": "Tissot, Moses and the Ten Commandments",
+  "d": "Moses and the Ten Commandments, by James Tissot (about 1896-1902, Jewish Museum, New York). Moses holds the tablets of the covenant; the laws of chapters 21-23 spell out how its ten words are to be lived: “These are the ordinances that you are to set before them” (Exodus 21:1).",
+  "a": "James Tissot (about 1896-1902), public domain / Wikimedia Commons"
+ },
+ "ex_tissotforbids": {
+  "k": "art",
+  "f": "Tissot_Moses_Forbids_the_People_to_Follow_Him.jpg",
+  "c": "Moses Forbids the People to Follow Him, by James Tissot (about 1896-1902, Jewish Museum, New York). “Moses alone shall approach the LORD, but the others must not come near. And the people may not go up with him” (Exodus 24:2).",
+  "n": "Tissot, Moses Forbids the People",
+  "d": "Moses Forbids the People to Follow Him, by James Tissot (about 1896-1902, Jewish Museum, New York). “Moses alone shall approach the LORD, but the others must not come near. And the people may not go up with him” (Exodus 24:2).",
+  "a": "James Tissot (about 1896-1902), public domain / Wikimedia Commons"
+ },
+ "ex_bezalel": {
+  "k": "art",
+  "f": "Tissot_Bezalel.jpg",
+  "c": "Bezalel, also called The Goldsmith, by James Tissot (about 1896-1902, Jewish Museum, New York). God filled Bezalel “with the Spirit of God, with skill, ability, and knowledge in all kinds of craftsmanship” (Exodus 31:3).",
+  "n": "Tissot, Bezalel",
+  "d": "Bezalel, also called The Goldsmith, by James Tissot (about 1896-1902, Jewish Museum, New York). God filled Bezalel “with the Spirit of God, with skill, ability, and knowledge in all kinds of craftsmanship” (Exodus 31:3).",
+  "a": "James Tissot (about 1896-1902), public domain / Wikimedia Commons"
+ },
+ "ex_costume": {
+  "k": "art",
+  "f": "The_Costume_of_the_High_Priest,_James_Jacques_Tissot_(1896-1901)(The_Jewish_Museum).jpg",
+  "c": "The Costume of the High Priest, by James Tissot (about 1896-1902, Jewish Museum, New York): the ephod, the breastpiece of twelve stones, the blue robe and the turban with its gold plate. The garments were made “to give him glory and splendor” (Exodus 28:2).",
+  "n": "Tissot, The Costume of the High Priest",
+  "d": "The Costume of the High Priest, by James Tissot (about 1896-1902, Jewish Museum, New York): the ephod, the breastpiece of twelve stones, the blue robe and the turban with its gold plate. The garments were made “to give him glory and splendor” (Exodus 28:2).",
+  "a": "James Tissot (about 1896-1902), public domain / Wikimedia Commons"
+ },
+ "ex_poussincalf": {
+  "k": "art",
+  "f": "GoldCalf.jpg",
+  "c": "The Adoration of the Golden Calf, by Nicolas Poussin (1633-34, National Gallery, London). The people dance around the calf on its pedestal while, far off on the mountain, Moses comes down with the tablets: “the people sat down to eat and drink, and got up to indulge in revelry” (Exodus 32:6).",
+  "n": "Poussin, The Adoration of the Golden Calf",
+  "d": "The Adoration of the Golden Calf, by Nicolas Poussin (1633-34, National Gallery, London). The people dance around the calf on its pedestal while, far off on the mountain, Moses comes down with the tablets: “the people sat down to eat and drink, and got up to indulge in revelry” (Exodus 32:6).",
+  "a": "Nicolas Poussin (1633-34), public domain / Wikimedia Commons"
+ },
+ "ex_blakecalf": {
+  "k": "art",
+  "f": "William_Blake_-_Moses_Indignant_at_the_Golden_Calf.jpg",
+  "c": "Moses Indignant at the Golden Calf, by William Blake (about 1799-1800). The calf is gone by chapter 33, but its shadow falls over the whole chapter: “You are a stiff-necked people. If I should go with you for a single moment, I would destroy you” (Exodus 33:5).",
+  "n": "Blake, Moses Indignant at the Golden Calf",
+  "d": "Moses Indignant at the Golden Calf, by William Blake (about 1799-1800). The calf is gone by chapter 33, but its shadow falls over the whole chapter: “You are a stiff-necked people. If I should go with you for a single moment, I would destroy you” (Exodus 33:5).",
+  "a": "William Blake (about 1799-1800), public domain / Wikimedia Commons"
+ },
+ "ex_rembrandt": {
+  "k": "art",
+  "f": "Rembrandt_-_Moses_with_the_Ten_Commandments_-_Google_Art_Project.jpg",
+  "c": "Moses with the Ten Commandments, by Rembrandt (1659, Gemäldegalerie, Berlin). Moses raises the two stone tablets above his head. Whether he is about to break the first tablets or is showing the people the second set is debated. In chapter 34 God tells him, “Chisel out two stone tablets like the originals” (Exodus 34:1).",
+  "n": "Rembrandt, Moses with the Ten Commandments",
+  "d": "Moses with the Ten Commandments, by Rembrandt (1659, Gemäldegalerie, Berlin). Moses raises the two stone tablets above his head. Whether he is about to break the first tablets or is showing the people the second set is debated. In chapter 34 God tells him, “Chisel out two stone tablets like the originals” (Exodus 34:1).",
+  "a": "Rembrandt (1659), Gemäldegalerie Berlin, public domain / Wikimedia Commons"
+ },
+ "ex_tissotspeak": {
+  "k": "art",
+  "f": "Tissot_Moses_and_Aaron_Speak_to_the_People.jpg",
+  "c": "Moses and Aaron Speak to the People, by James Tissot (about 1896-1902, Jewish Museum, New York). “Moses assembled the whole congregation of Israel and said to them, ‘These are the things that the LORD has commanded you to do’” (Exodus 35:1).",
+  "n": "Tissot, Moses and Aaron Speak to the People",
+  "d": "Moses and Aaron Speak to the People, by James Tissot (about 1896-1902, Jewish Museum, New York). “Moses assembled the whole congregation of Israel and said to them, ‘These are the things that the LORD has commanded you to do’” (Exodus 35:1).",
+  "a": "James Tissot (about 1896-1902), public domain / Wikimedia Commons"
+ },
+ "ex_daniellart": {
+  "k": "art",
+  "f": "Edward_Thomas_Daniell_-_Summit_of_Mount_Sinai_or_Jebel_Musa_-_B1977.14.4637_-_Yale_Center_for_British_Art.jpg",
+  "c": "The Summit of Mount Sinai, or Jebel Musa, a watercolor by Edward Thomas Daniell (1840, Yale Center for British Art). On the mountain God shows Moses the altar and the courtyard: “It is to be made just as you were shown on the mountain” (Exodus 27:8).",
+  "n": "Daniell, Summit of Mount Sinai",
+  "d": "The Summit of Mount Sinai, or Jebel Musa, a watercolor by Edward Thomas Daniell (1840, Yale Center for British Art). On the mountain God shows Moses the altar and the courtyard: “It is to be made just as you were shown on the mountain” (Exodus 27:8).",
+  "a": "Edward Thomas Daniell (1840), Yale Center for British Art, CC0 / Wikimedia Commons"
+ },
  "ex_qantir": {
   "k": "dig",
   "f": "Kolossalstatue_Qantir.JPG",
@@ -9050,5 +9202,69 @@
   "n": "The Nash Papyrus",
   "d": "The Nash Papyrus (2nd-1st century BC, Cambridge University Library), a single sheet with the Ten Commandments and the Shema. Until the Dead Sea Scrolls were found it was the oldest known Hebrew Bible text.",
   "a": "Public domain / Wikimedia Commons"
+ },
+ "ex_hammurabi": {
+  "k": "dig",
+  "f": "P1050763_Louvre_code_Hammurabi_face_rwk.JPG",
+  "c": "The stele of Hammurabi’s laws (about 1754 BC, Louvre, Paris), a black stone pillar over two meters tall. Like Exodus 21 it rules on goring oxen and on injuries, “eye for eye, tooth for tooth” (Exodus 21:24), but its penalties depend on the victim’s class.",
+  "n": "The stele of Hammurabi",
+  "d": "The stele of Hammurabi’s laws (about 1754 BC, Louvre, Paris), a black stone pillar over two meters tall. Like Exodus 21 it rules on goring oxen and on injuries, “eye for eye, tooth for tooth” (Exodus 21:24), but its penalties depend on the victim’s class.",
+  "a": "Photo: Mbzt, CC BY 3.0 / Wikimedia Commons"
+ },
+ "ex_hammurabirelief": {
+  "k": "dig",
+  "f": "F0182_Louvre_Code_Hammourabi_Bas-relief_Sb8_rwk.jpg",
+  "c": "The top of the stele of Hammurabi, king of Babylon (about 1754 BC, Louvre): the king stands before the seated sun god Shamash, god of justice. Below the scene the stele lists nearly 300 laws, several of them close to the laws of Exodus 21-22 on oxen, theft and injury.",
+  "n": "Hammurabi before Shamash",
+  "d": "The top of the stele of Hammurabi, king of Babylon (about 1754 BC, Louvre): the king stands before the seated sun god Shamash, god of justice. Below the scene the stele lists nearly 300 laws, several of them close to the laws of Exodus 21-22 on oxen, theft and injury.",
+  "a": "Photo: Mbzt, CC BY 3.0 / Wikimedia Commons"
+ },
+ "ex_gezer": {
+  "k": "dig",
+  "f": "Gezer_calendar_close_up.jpg",
+  "c": "The Gezer Calendar (about the 10th century BC, Istanbul Archaeology Museums), a small limestone tablet listing the months of the farming year: planting, the barley harvest, the harvest and measuring, the vintage, the summer fruit. Israel’s three feasts followed the same year (Exodus 23:14-16).",
+  "n": "The Gezer Calendar",
+  "d": "The Gezer Calendar (about the 10th century BC, Istanbul Archaeology Museums), a small limestone tablet listing the months of the farming year: planting, the barley harvest, the harvest and measuring, the vintage, the summer fruit. Israel’s three feasts followed the same year (Exodus 23:14-16).",
+  "a": "Photo: Oncenawhile, CC BY-SA / Wikimedia Commons"
+ },
+ "ex_menorah": {
+  "k": "dig",
+  "f": "Carrying_off_the_Menorah_from_the_Temple_in_Jerusalem_depicted_on_a_frieze_on_the_Arch_of_Titus_in_the_Forum_Romanum.JPG",
+  "c": "Roman soldiers carry the lampstand of the Jerusalem temple in triumph, a relief on the Arch of Titus in Rome (about AD 81). Like the lampstand of Exodus it has six branches out of a central shaft, “three on one side and three on the other” (Exodus 25:32).",
+  "n": "The lampstand on the Arch of Titus",
+  "d": "Roman soldiers carry the lampstand of the Jerusalem temple in triumph, a relief on the Arch of Titus in Rome (about AD 81). Like the lampstand of Exodus it has six branches out of a central shaft, “three on one side and three on the other” (Exodus 25:32).",
+  "a": "Public domain / Wikimedia Commons"
+ },
+ "ex_acacia": {
+  "k": "now",
+  "f": "MakhteshGadolAcacia.jpg",
+  "c": "An acacia tree in Makhtesh Gadol in the Negev. Acacias are almost the only trees of the Sinai and Negev deserts; their hard, dense wood was used for the ark, the table, the altars and the upright frames of the tabernacle (Exodus 26:15).",
+  "n": "An acacia in the Negev",
+  "d": "An acacia tree in Makhtesh Gadol in the Negev. Acacias are almost the only trees of the Sinai and Negev deserts; their hard, dense wood was used for the ark, the table, the altars and the upright frames of the tabernacle (Exodus 26:15).",
+  "a": "Wikimedia Commons"
+ },
+ "ex_beersheba": {
+  "k": "dig",
+  "f": "PikiWiki_Israel_36695_Tel_Beer_Sheva.JPG",
+  "c": "Tel Be’er Sheva, the mound of biblical Beersheba. A large four-horned altar of cut stones, built in the 8th century BC and later taken apart, was found here; reassembled, it stands three cubits high, the height given for the altar of Exodus 27:1.",
+  "n": "Tel Be’er Sheva",
+  "d": "Tel Be’er Sheva, the mound of biblical Beersheba. A large four-horned altar of cut stones, built in the 8th century BC and later taken apart, was found here; reassembled, it stands three cubits high, the height given for the altar of Exodus 27:1.",
+  "a": "Photo: Moshe David, PikiWiki Israel, CC BY 2.5 / Wikimedia Commons"
+ },
+ "ex_michelangelo": {
+  "k": "art",
+  "f": "Rome-Basilique_San_Pietro_in_Vincoli-Moise_MichelAnge.jpg",
+  "c": "Michelangelo’s Moses (about 1513-15, San Pietro in Vincoli, Rome), with two horns on his head. The Latin Vulgate translated the Hebrew “his face had become radiant” (Exodus 34:29) as his face was horned, because the verb comes from the word for a horn.",
+  "n": "Michelangelo’s Moses",
+  "d": "Michelangelo’s Moses (about 1513-15, San Pietro in Vincoli, Rome), with two horns on his head. The Latin Vulgate translated the Hebrew “his face had become radiant” (Exodus 34:29) as his face was horned, because the verb comes from the word for a horn.",
+  "a": "Photo: Jean-Christophe Benoist, CC BY 3.0 / Wikimedia Commons"
+ },
+ "ex_mirror": {
+  "k": "dig",
+  "f": "Mirror_with_a_Handle_in_the_Shape_of_a_Young_Woman_MET_66.99.25_03.jpg",
+  "c": "A bronze mirror with a handle in the shape of a young woman, from Egypt (about 1550-1391 BC, Metropolitan Museum of Art). Mirrors were polished bronze. The basin of the tabernacle was made “from the mirrors of the women who served at the entrance to the Tent of Meeting” (Exodus 38:8).",
+  "n": "An Egyptian bronze mirror",
+  "d": "A bronze mirror with a handle in the shape of a young woman, from Egypt (about 1550-1391 BC, Metropolitan Museum of Art). Mirrors were polished bronze. The basin of the tabernacle was made “from the mirrors of the women who served at the entrance to the Tent of Meeting” (Exodus 38:8).",
+  "a": "Metropolitan Museum of Art, CC0 / Wikimedia Commons"
  }
 }
