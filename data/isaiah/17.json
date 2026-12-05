@@ -1,0 +1,244 @@
+{
+ "book": "Isaiah",
+ "chapter": 17,
+ "title": "The Burden against Damascus",
+ "translation": "BSB",
+ "verses": [
+  {
+   "num": 1,
+   "text": "This is the burden against Damascus: \"Behold, Damascus is no longer a city; it has become a heap of ruins."
+  },
+  {
+   "num": 2,
+   "text": "The cities of Aroer are forsaken; they will be left to the flocks, which will lie down with no one to fear."
+  },
+  {
+   "num": 3,
+   "text": "The fortress will disappear from Ephraim, and the sovereignty from Damascus. The remnant of Aram will be like the splendor of the Israelites,\" declares the LORD of Hosts."
+  },
+  {
+   "num": 4,
+   "text": "\"In that day the splendor of Jacob will fade, and the fat of his body will waste away,"
+  },
+  {
+   "num": 5,
+   "text": "as the reaper gathers the standing grain and harvests the ears with his arm, as one gleans heads of grain in the Valley of Rephaim."
+  },
+  {
+   "num": 6,
+   "text": "Yet gleanings will remain, like an olive tree that has been beaten— two or three berries atop the tree, four or five on its fruitful branches,\" declares the LORD, the God of Israel."
+  },
+  {
+   "num": 7,
+   "text": "In that day men will look to their Maker and turn their eyes to the Holy One of Israel."
+  },
+  {
+   "num": 8,
+   "text": "They will not look to the altars they have fashioned with their hands or to the Asherahs and incense altars they have made with their fingers."
+  },
+  {
+   "num": 9,
+   "text": "In that day their strong cities will be like forsaken thickets and summits, abandoned to the Israelites and to utter desolation."
+  },
+  {
+   "num": 10,
+   "text": "For you have forgotten the God of your salvation and failed to remember the Rock of your refuge. Therefore, though you cultivate delightful plots and set out cuttings from exotic vines—"
+  },
+  {
+   "num": 11,
+   "text": "though on the day you plant you make them grow, and on that morning you help your seed sprout— yet the harvest will vanish on the day of disease and incurable pain."
+  },
+  {
+   "num": 12,
+   "text": "Alas, the tumult of many peoples; they rage like the roaring seas and clamoring nations; they rumble like the crashing of mighty waters."
+  },
+  {
+   "num": 13,
+   "text": "The nations rage like the rush of many waters. He rebukes them, and they flee far away, driven before the wind like chaff on the hills, like tumbleweeds before a gale."
+  },
+  {
+   "num": 14,
+   "text": "In the evening, there is sudden terror! Before morning, they are no more! This is the portion of those who loot us and the lot of those who plunder us."
+  }
+ ],
+ "context": {
+  "author": "The book names Isaiah son of Amoz, a prophet in Jerusalem under kings Uzziah, Jotham, Ahaz and Hezekiah, about 740-700 BC (Isaiah 1:1). The New Testament quotes the book as Isaiah’s (Matthew 3:3; John 12:38-41). Many scholars think chapters 40-66 come from later prophets in Isaiah’s tradition, writing near the end of the exile; others hold the whole book is Isaiah’s.",
+  "genre": "Prophecy: oracles against the nations (Isaiah 13-23)",
+  "audience": "Judah, told that the LORD rules over Babylon, Assyria, Moab, Egypt and Tyre",
+  "mapLabel": "THE NATIONS",
+  "setting": "“This is the burden against Damascus: ‘Behold, Damascus is no longer a city; it has become a heap of ruins’” (v.1). The towns are left to the flocks, and Ephraim, its ally, will lose its fortress too: “The remnant of Aram will be like the splendor of the Israelites” (vv.2-3). Israel’s glory will thin out like a field after the reapers, leaving only gleanings, “two or three berries atop the tree” (vv.4-6). “In that day men will look to their Maker and turn their eyes to the Holy One of Israel” (v.7), not to their altars and Asherah poles (v.8). “For you have forgotten the God of your salvation and failed to remember the Rock of your refuge” (v.10); their exotic gardens will yield only disease and pain (vv.10-11). Then the nations roar like the sea: “Alas, the tumult of many peoples; they rage like the roaring seas” (v.12). But God rebukes them, and they flee “like chaff on the hills” (v.13). “In the evening, there is sudden terror! Before morning, they are no more!” (v.14).",
+  "custom": "Damascus, capital of Aram, was Israel’s rival and sometime ally; with Israel it attacked Judah about 734 BC (chapter 7). Tiglath-pileser III took Damascus in 732 BC, executed King Rezin and deported its people (2 Kings 16:9). The “delightful plots” of verses 10-11 were probably gardens for the dying-and-rising god Adonis or Tammuz, planted to sprout quickly and wither. The roaring sea was an ancient picture of chaos opposing God. The last verses fit the night Sennacherib’s army was struck down outside Jerusalem: “In the evening, there is sudden terror! Before morning, they are no more!”",
+  "timelineImmediate": "Chapter 18 turns to Cush, the land of whirring wings beyond the rivers, whose envoys will one day bring gifts to Mount Zion.",
+  "timelineBible": "Paul and the early Christians knew Damascus as the city where Saul met the risen Jesus and was baptized (Acts 9:1-19). Jesus calms the raging sea with a word (Mark 4:39), and the Psalms sing that God stills the roaring of the seas and the tumult of the nations (Psalm 65:7).",
+  "translation": [
+   {
+    "english": "Rock",
+    "greek": "צוּר (tsur)",
+    "verseRef": "v.10",
+    "meaning": "A rock, a cliff, a stronghold. One of the oldest names for God as protector (Deuteronomy 32:4).",
+    "gloss": "Rock",
+    "strongs": "H6697",
+    "lang": "Hebrew"
+   },
+   {
+    "english": "Asherahs",
+    "greek": "אֲשֵׁרָה (asherah)",
+    "verseRef": "v.8",
+    "meaning": "Wooden poles or trees for the goddess Asherah, set up beside altars. Hezekiah cut them down (2 Kings 18:4).",
+    "gloss": "Asherah",
+    "strongs": "H842",
+    "lang": "Hebrew"
+   },
+   {
+    "english": "tumult",
+    "greek": "הָמוֹן (hamon)",
+    "verseRef": "v.12",
+    "meaning": "A roar, a noise, a crowd, a multitude. The sound of the nations like the sea.",
+    "gloss": "Roar",
+    "strongs": "H1995",
+    "lang": "Hebrew"
+   }
+  ],
+  "gospelParallels": [
+   {
+    "ref": "Acts 9:1-9",
+    "note": "The road to Damascus."
+   },
+   {
+    "ref": "Mark 4:35-41",
+    "note": "Even the wind and the sea obey Him."
+   },
+   {
+    "ref": "Luke 21:25-28",
+    "note": "Nations in dismay at the roaring of the sea."
+   }
+  ],
+  "otBackground": [
+   {
+    "ref": "2 Kings 16:5-9",
+    "note": "Assyria takes Damascus."
+   },
+   {
+    "ref": "Psalm 46:1-6",
+    "note": "Though its waters roar."
+   },
+   {
+    "ref": "Amos 1:3-5",
+    "note": "Amos against Damascus."
+   }
+  ],
+  "mapCoords": {
+   "lat": 33.5115,
+   "lng": 36.3098,
+   "zoom": 6,
+   "placeName": "Damascus, capital of Aram"
+  },
+  "overview": {
+   "summary": "Damascus will become a heap of ruins and Israel’s glory will thin to gleanings, until people turn from their altars to their Maker; the raging nations are rebuked and gone by morning.",
+   "settingLine": "Damascus, capital of Aram, and Ephraim.",
+   "placeName": "Damascus, capital of Aram",
+   "history": [
+    {
+     "h": "The fall of Damascus",
+     "t": "732 BC, to Tiglath-pileser III."
+    },
+    {
+     "h": "Rezin",
+     "t": "The last king of Aram, killed by the Assyrians."
+    }
+   ],
+   "customs": [
+    {
+     "h": "Gleaning",
+     "t": "Olives left on the high branches were left for the poor."
+    },
+    {
+     "h": "Gardens of Adonis",
+     "t": "Quick-growing plantings for a dying god."
+    }
+   ],
+   "archaeology": [
+    {
+     "h": "Tiglath-pileser’s records",
+     "t": "Describe the siege of Damascus and its gardens cut down."
+    },
+    {
+     "h": "Aramaic inscriptions",
+     "t": "Kings of Aram left inscriptions such as the Tel Dan stele."
+    }
+   ],
+   "discussion": "Israel “failed to remember the Rock of your refuge” (v.10) and planted exotic gardens instead. What do I plant my hopes in when I forget God?",
+   "book": "The book of Isaiah · 66 chapters. The vision of Isaiah son of Amoz: judgment and hope for Judah and the nations, the Holy One of Israel, the child called Immanuel, the coming King, and the servant who suffers for his people.",
+   "author": "Isaiah son of Amoz",
+   "genre": "Oracles against the nations",
+   "audience": "Judah, and the nations around it",
+   "refNotes": {
+    "2 Kings 16:5-9": "How Damascus fell",
+    "Psalm 46:1-6": "God over the raging nations",
+    "Amos 1:3-5": "An earlier oracle"
+   },
+   "peoplePlaces": [
+    {
+     "n": "Damascus and Aram",
+     "d": "Brought to ruin"
+    },
+    {
+     "n": "Ephraim",
+     "d": "Israel, losing its glory"
+    },
+    {
+     "n": "The roaring nations",
+     "d": "Rebuked and gone by morning"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "v.1-6",
+     "label": "Damascus and Ephraim"
+    },
+    {
+     "when": "v.7-11",
+     "label": "Turning to their Maker"
+    },
+    {
+     "when": "v.12-14",
+     "label": "The roaring nations"
+    }
+   ]
+  },
+  "biblePlaces": [
+   {
+    "name": "Damascus, capital of Aram",
+    "lat": 33.5115,
+    "lng": 36.3098,
+    "verses": [
+     1,
+     3
+    ],
+    "slug": "damascus"
+   },
+   {
+    "name": "Samaria, capital of Israel (Ephraim)",
+    "lat": 32.276,
+    "lng": 35.197,
+    "verses": [
+     3
+    ],
+    "slug": "samaria"
+   }
+  ],
+  "biblePlacesCredit": "Place positions are approximate.",
+  "biblePlacesRadius": 0.8,
+  "sparkNotes": "This is the burden against Damascus: Behold, Damascus is no longer a city; it has become a heap of ruins. The fortress will disappear from Ephraim, and the sovereignty from Damascus. The remnant of Aram will be like the splendor of the Israelites, declares the LORD of Hosts. In that day the splendor of Jacob will fade, and the fat of his body will waste away, In that day men will look to their Maker and turn their eyes to the Holy One of Israel. For you have forgotten the God of your salvation and failed to remember the Rock of your refuge. Therefore, though you cultivate delightful plots and set out cuttings from exotic vines— Alas, the tumult of many peoples; they rage like the roaring seas and clamoring nations; they rumble like the crashing of mighty waters. The nations rage like the rush of many waters. He rebukes them, and they flee far away, driven before the wind like chaff on the hills, like tumbleweeds before a gale. In the evening, there is sudden terror! Before morning, they are no more! This is the portion of those who loot us and the lot of those who plunder us.",
+  "historicalImage": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Britishmuseumassyrianreliefarchersnimrud.jpg",
+   "caption": "“City under siege”: an Assyrian wall relief from the Central Palace at Nimrud (about 728 BC, British Museum), from the reign of Tiglath-pileser III, who took Damascus in 732 BC. “Behold, Damascus is no longer a city; it has become a heap of ruins” (Isaiah 17:1).",
+   "credit": "Photo: Wikimedia Commons, CC BY-SA 3.0"
+  },
+  "currentImage": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Umayyad_Mosque,_Damascus,_Syria.jpg",
+   "caption": "The Umayyad Mosque in the old city of Damascus, built on the site of a Roman temple, which stood where the temple of Hadad, the god of Aram, had stood before it. Damascus was the capital of Aram in Isaiah’s day (Isaiah 17:1-3).",
+   "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0 / Wikimedia Commons"
+  }
+ }
+}

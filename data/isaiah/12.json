@@ -1,0 +1,211 @@
+{
+ "book": "Isaiah",
+ "chapter": 12,
+ "title": "Springs of Salvation",
+ "translation": "BSB",
+ "verses": [
+  {
+   "num": 1,
+   "text": "In that day you will say: \"O LORD, I will praise You. Although You were angry with me, Your anger has turned away, and You have comforted me."
+  },
+  {
+   "num": 2,
+   "text": "Surely God is my salvation; I will trust and not be afraid. For the LORD GOD is my strength and my song, and He also has become my salvation.\""
+  },
+  {
+   "num": 3,
+   "text": "With joy you will draw water from the springs of salvation,"
+  },
+  {
+   "num": 4,
+   "text": "and on that day you will say: \"Give praise to the LORD; proclaim His name! Make His works known among the peoples; declare that His name is exalted."
+  },
+  {
+   "num": 5,
+   "text": "Sing to the LORD, for He has done glorious things. Let this be known in all the earth."
+  },
+  {
+   "num": 6,
+   "text": "Cry out and sing, O citizen of Zion, for great among you is the Holy One of Israel.\""
+  }
+ ],
+ "context": {
+  "author": "The book names Isaiah son of Amoz, a prophet in Jerusalem under kings Uzziah, Jotham, Ahaz and Hezekiah, about 740-700 BC (Isaiah 1:1). The New Testament quotes the book as Isaiah’s (Matthew 3:3; John 12:38-41). Many scholars think chapters 40-66 come from later prophets in Isaiah’s tradition, writing near the end of the exile; others hold the whole book is Isaiah’s.",
+  "genre": "Prophecy: oracles of judgment and hope for Judah and Jerusalem (Isaiah 1-12)",
+  "audience": "Judah and Jerusalem under kings Uzziah, Jotham, Ahaz and Hezekiah",
+  "mapLabel": "JUDAH AND ITS NEIGHBORS",
+  "setting": "The first part of the book ends with a song for “that day.” “O LORD, I will praise You. Although You were angry with me, Your anger has turned away, and You have comforted me” (v.1). “Surely God is my salvation; I will trust and not be afraid. For the LORD GOD is my strength and my song, and He also has become my salvation” (v.2). “With joy you will draw water from the springs of salvation” (v.3). The song turns outward: “Give praise to the LORD; proclaim His name! Make His works known among the peoples” (v.4). “Sing to the LORD, for He has done glorious things. Let this be known in all the earth” (v.5). “Cry out and sing, O citizen of Zion, for great among you is the Holy One of Israel” (v.6).",
+  "custom": "The words of verse 2b, “The LORD is my strength and my song, and He has become my salvation” (Exodus 15:2), are taken from the Song of the Sea: the new exodus of chapter 11 ends with a new song, as the first exodus did. The Hebrew word for salvation in verse 2 is yeshuah, from the same root as the names Isaiah (Yesha‘yahu, the LORD saves) and Jesus. In the time of the second temple, verse 3 was sung at the Feast of Booths, when priests drew water from the Pool of Siloam and poured it out at the altar, praying for rain. The Mishnah says that whoever has not seen that rejoicing has never seen joy.",
+  "timelineImmediate": "Chapter 13 begins a series of burdens, or oracles, against the nations, starting with Babylon and the Day of the LORD.",
+  "timelineBible": "On the last day of the Feast of Booths, when the water was being poured out, Jesus stood and cried, “If anyone is thirsty, let him come to Me and drink” (John 7:37). He offered the Samaritan woman living water (John 4:10-14), and Revelation ends with “the water of life” (Revelation 22:17) freely given.",
+  "translation": [
+   {
+    "english": "salvation",
+    "greek": "יְשׁוּעָה (yeshuah)",
+    "verseRef": "v.2",
+    "meaning": "Salvation, rescue, victory. From the same root come the names Isaiah, Joshua and Jesus.",
+    "gloss": "Salvation",
+    "strongs": "H3444",
+    "lang": "Hebrew"
+   },
+   {
+    "english": "comforted",
+    "greek": "נָחַם (nacham)",
+    "verseRef": "v.1",
+    "meaning": "To comfort, to console, to change one’s mind. It becomes the keynote of Isaiah 40: “Comfort, comfort My people.”",
+    "gloss": "To comfort",
+    "strongs": "H5162",
+    "lang": "Hebrew"
+   },
+   {
+    "english": "springs",
+    "greek": "מַעְיָן (ma’yan)",
+    "verseRef": "v.3",
+    "meaning": "A spring, a fountain. Salvation is pictured as a well that never runs dry.",
+    "gloss": "Spring",
+    "strongs": "H4599",
+    "lang": "Hebrew"
+   }
+  ],
+  "gospelParallels": [
+   {
+    "ref": "John 7:37-39",
+    "note": "If anyone is thirsty."
+   },
+   {
+    "ref": "John 4:10-14",
+    "note": "Living water."
+   },
+   {
+    "ref": "Revelation 22:17",
+    "note": "The water of life without cost."
+   }
+  ],
+  "otBackground": [
+   {
+    "ref": "Exodus 15:1-2",
+    "note": "The LORD is my strength and my song."
+   },
+   {
+    "ref": "Psalm 118:14",
+    "note": "He has become my salvation."
+   },
+   {
+    "ref": "Isaiah 55:1",
+    "note": "Come to the waters."
+   }
+  ],
+  "mapCoords": {
+   "lat": 31.778,
+   "lng": 35.2354,
+   "zoom": 6,
+   "placeName": "Mount Zion, the temple hill in Jerusalem"
+  },
+  "overview": {
+   "summary": "A short song of the redeemed: God’s anger has turned to comfort, God is my salvation, and with joy His people draw water from the springs of salvation and tell the nations what He has done.",
+   "settingLine": "Zion, on the day of salvation.",
+   "placeName": "Mount Zion, the temple hill in Jerusalem",
+   "history": [
+    {
+     "h": "Isaiah’s name",
+     "t": "Yesha‘yahu means the LORD is salvation."
+    },
+    {
+     "h": "Water-drawing at Booths",
+     "t": "A temple festival described in the Mishnah (Sukkah 4-5)."
+    }
+   ],
+   "customs": [
+    {
+     "h": "Drawing water",
+     "t": "A daily chore, here turned into a picture of joy."
+    },
+    {
+     "h": "Songs of victory",
+     "t": "Sung after deliverance, like the songs of Moses and Miriam."
+    }
+   ],
+   "archaeology": [
+    {
+     "h": "The Gihon spring",
+     "t": "Jerusalem’s only spring, the city’s water source since the Bronze Age."
+    },
+    {
+     "h": "The Pool of Siloam",
+     "t": "The pool of Jesus’ day was uncovered in 2004."
+    }
+   ],
+   "discussion": "“I will trust and not be afraid” (v.2). What fear in my life most needs to be met with that kind of trust?",
+   "book": "The book of Isaiah · 66 chapters. The vision of Isaiah son of Amoz: judgment and hope for Judah and the nations, the Holy One of Israel, the child called Immanuel, the coming King, and the servant who suffers for his people.",
+   "author": "Isaiah son of Amoz",
+   "genre": "Prophecy (poetry)",
+   "audience": "Judah and Jerusalem",
+   "refNotes": {
+    "Exodus 15:1-2": "The first song of salvation",
+    "Psalm 118:14": "The same line in the psalms",
+    "Isaiah 55:1": "The invitation to drink"
+   },
+   "peoplePlaces": [
+    {
+     "n": "The redeemed",
+     "d": "Who sing on that day"
+    },
+    {
+     "n": "The citizen of Zion",
+     "d": "Called to cry out and sing"
+    },
+    {
+     "n": "The Holy One of Israel",
+     "d": "Great in their midst"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "v.1-2",
+     "label": "God is my salvation"
+    },
+    {
+     "when": "v.3",
+     "label": "Springs of salvation"
+    },
+    {
+     "when": "v.4-6",
+     "label": "Make His works known"
+    }
+   ]
+  },
+  "biblePlaces": [
+   {
+    "name": "Mount Zion, the temple hill in Jerusalem",
+    "lat": 31.778,
+    "lng": 35.2354,
+    "verses": [
+     6
+    ],
+    "slug": "jerusalem"
+   },
+   {
+    "name": "The Gihon spring and the upper pool (approximate)",
+    "lat": 31.7731,
+    "lng": 35.2367,
+    "verses": [
+     3
+    ],
+    "slug": "gihon"
+   }
+  ],
+  "biblePlacesCredit": "Place positions are approximate.",
+  "biblePlacesRadius": 0.8,
+  "sparkNotes": "In that day you will say: O LORD, I will praise You. Although You were angry with me, Your anger has turned away, and You have comforted me. Surely God is my salvation; I will trust and not be afraid. For the LORD GOD is my strength and my song, and He also has become my salvation. With joy you will draw water from the springs of salvation, and on that day you will say: Give praise to the LORD; proclaim His name! Make His works known among the peoples; declare that His name is exalted. Sing to the LORD, for He has done glorious things. Let this be known in all the earth. Cry out and sing, O citizen of Zion, for great among you is the Holy One of Israel.",
+  "historicalImage": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaiah_by_O.Chirikov_(Muz.ist.relig).jpg",
+   "caption": "The holy prophet Isaiah, an icon by Osip Chirikov (19th century, State Museum of the History of Religion, St Petersburg). Isaiah 12 is the song of the redeemed: “Surely God is my salvation; I will trust and not be afraid” (Isaiah 12:2).",
+   "credit": "Osip Chirikov (19th century), public domain / Wikimedia Commons"
+  },
+  "currentImage": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gihon_Spring_IMG_5895.JPG",
+   "caption": "The Gihon spring in the City of David, Jerusalem’s only spring, whose water fed the pools of the city. “With joy you will draw water from the springs of salvation” (Isaiah 12:3).",
+   "credit": "Photo: Deror_avi, CC BY-SA 3.0 / Wikimedia Commons"
+  }
+ }
+}

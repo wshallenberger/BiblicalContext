@@ -1645,6 +1645,63 @@
      0,
      0
     ]
+   ],
+   "ev": 791,
+   "go": [
+    "isaiah",
+    1,
+    1
+   ]
+  },
+  {
+   "id": "is_call",
+   "s": "divided",
+   "z": 2,
+   "t": "Isaiah sees the LORD in the temple",
+   "d": "c. 740 BC",
+   "c": "a",
+   "r": "Isaiah 6",
+   "sum": "In the year King Uzziah died Isaiah sees the Lord on His throne, hears the seraphim cry “Holy, holy, holy,” and answers, “Here am I. Send me!” (Isaiah 6:8).",
+   "ev": 794,
+   "go": [
+    "isaiah",
+    6,
+    1
+   ],
+   "bk": [
+    [
+     22,
+     6,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "is_immanuel",
+   "s": "divided",
+   "z": 2,
+   "t": "Ahaz and the sign of Immanuel",
+   "d": "c. 735-732 BC",
+   "c": "a",
+   "r": "Isaiah 7-9; 2 Kings 16",
+   "sum": "When Syria and Israel attack Judah, Ahaz turns to Assyria for help. Isaiah calls him to trust God and gives the sign: “the virgin will be with child and will give birth to a son, and will call Him Immanuel” (Isaiah 7:14).",
+   "ev": 795,
+   "go": [
+    "isaiah",
+    7,
+    1
+   ],
+   "bk": [
+    [
+     22,
+     7,
+     9
+    ],
+    [
+     11,
+     16,
+     16
+    ]
    ]
   },
   {
@@ -1692,6 +1749,52 @@
     ]
    ],
    "n": "Psalm 80 names no date; the link is a common suggestion."
+  },
+  {
+   "id": "is_ashdod",
+   "s": "divided",
+   "z": 2,
+   "t": "Ashdod falls; Isaiah walks barefoot",
+   "d": "c. 711 BC",
+   "c": "a",
+   "r": "Isaiah 20",
+   "sum": "Sargon II’s army takes rebel Ashdod, and Isaiah walks naked and barefoot as a sign that Egypt and Cush cannot save those who trust in them.",
+   "ev": 805,
+   "go": [
+    "isaiah",
+    20,
+    1
+   ],
+   "bk": [
+    [
+     22,
+     20,
+     20
+    ]
+   ]
+  },
+  {
+   "id": "is_egypt",
+   "s": "divided",
+   "z": 2,
+   "t": "Judah seeks help from Egypt",
+   "d": "c. 703-701 BC",
+   "c": "a",
+   "r": "Isaiah 28-31",
+   "sum": "Hezekiah’s court sends envoys to Egypt against Assyria. Isaiah warns: “By repentance and rest you would be saved; your strength would lie in quiet confidence” (Isaiah 30:15).",
+   "ev": 813,
+   "go": [
+    "isaiah",
+    30,
+    1
+   ],
+   "bk": [
+    [
+     22,
+     28,
+     31
+    ]
+   ]
   },
   {
    "id": "hezekiah",

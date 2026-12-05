@@ -4447,7 +4447,7 @@ const MAP_TST = Bk.map(Bk.testament);
 let EVENTS = null, EV_BY_ID = {};
 let mapMain = null, mapMainReady = false, mapStyleFailed = false;
 let mapF = { tst: 'all', book: 'all', chapter: 'all', from: 1, to: 9999 };
-let mapMaxI = 760;       // number of the last event (set when events load)
+let mapMaxI = 813;       // number of the last event (set when events load)
 let mapStory = '';       // '' or a story id (see MAP_STORIES): draws the path and numbers the stops
 // a story is never carried over from an earlier visit: the map always opens with no filters
 // Stories follow one life through the events, in order. More can be added (Life of Paul comes with Acts).
@@ -4561,6 +4561,10 @@ const MAP_STORIES = [
     key: Array.from({ length: 760 - 730 }, (_, k) => 731 + k),
     short: [731, 732, 734, 736, 737, 741, 742, 743, 744, 745, 746, 748, 749, 751, 752, 755, 757, 760],
     blurb: 'All 40 chapters, from slavery in Egypt to the Ten Commandments, the golden calf and the tabernacle filled with God’s glory. The early pins stand in the eastern Nile delta, where Goshen and the store cities lay, and many place Pharaoh’s court at Pi-Ramesses. The route of the exodus, the place of the sea crossing and the site of Mount Sinai are all debated; the pins follow the traditional route through western and southern Sinai to Jebel Musa, and the notes give the other views. Chapters 21-40 all take place at the mountain, so their pins gather around it. Numbers show the order of the book.' },
+  { id: 'isaiah', name: 'Isaiah', color: '#6b4f7a', ready: true, match: e => typeof e.i === 'number' && e.i > 790 && e.i <= 850 && !e.bg,
+    key: Array.from({ length: 813 - 790 }, (_, k) => 791 + k),
+    short: [791, 792, 794, 795, 797, 798, 799, 800, 802, 804, 805, 807, 808, 809, 811, 813],
+    blurb: 'Chapters 1-30. Isaiah lived and preached in Jerusalem, so the pins for his messages to Judah stand on the temple hill, at the upper pool where he met Ahaz, by the waters of Shiloah and in Galilee, where Assyria struck first. The burdens against the nations (13-23) are pinned on the city or land each one names: Babylon, Kir of Moab, Damascus, Cush, Egypt, Ashdod and Tyre, though Isaiah spoke them in Jerusalem. The Isaiah Apocalypse (24-27) looks to the whole earth and Mount Zion, and the woes (28-30) move from Samaria to Jerusalem and the embassy to Zoan in Egypt. Numbers show the order of the book.' },
   { id: 'psalms', name: 'Psalms', color: '#4f6f8f', ready: true, match: e => typeof e.i === 'number' && e.i > 592 && e.i <= 668 && !e.bg,
     key: [593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643, 644, 645, 646, 647, 648, 649, 650, 651, 652, 653, 654, 655, 656, 657, 658, 659, 660, 661, 662, 663, 664, 665, 666, 667, 668],
     short: [593, 594, 597, 600, 602, 604, 607, 610, 611, 615, 617, 619, 621, 623, 625, 628, 630, 632, 636, 637, 640, 642, 645, 646, 649, 652, 654, 656, 657, 658, 661, 664, 666, 668],
@@ -4628,6 +4632,9 @@ const MAP_PERIODS = [
   { n: 'Exodus: out of Egypt (1-13)', a: 731, b: 742 },
   { n: 'Exodus: to Sinai (14-20)', a: 743, b: 749 },
   { n: 'Exodus: covenant, calf and tabernacle (21-40)', a: 750, b: 760 },
+  { n: 'Isaiah: Judah, Immanuel and the King (1-12)', a: 791, b: 799 },
+  { n: 'Isaiah: the burdens against the nations (13-23)', a: 800, b: 808 },
+  { n: 'Isaiah: the apocalypse and the woes (24-30)', a: 809, b: 813 },
   { n: 'Psalms: Book One, 1-20', a: 593, b: 598 },
   { n: 'Psalms: Book One, 21-40', a: 599, b: 605 },
   { n: 'Psalms: 41-60 (into Book Two)', a: 606, b: 617 },
@@ -4789,7 +4796,7 @@ function mapRangeLabel() {
   if (bar) { bar.style.left = ((mapF.from - 1) / span * 100) + '%'; bar.style.right = (100 - (Math.min(mapF.to, mapMaxI) - 1) / span * 100) + '%'; }
 }
 const MAP_STORY_GROUPS = [
-  { k: 'ot', n: 'Old Testament', ids: ['genesis', 'exodus', 'psalms', 'proverbs', 'ecclesiastes'] },
+  { k: 'ot', n: 'Old Testament', ids: ['genesis', 'exodus', 'psalms', 'proverbs', 'ecclesiastes', 'isaiah'] },
   { k: 'jesus', n: 'Jesus and the early church', ids: ['jesus', 'acts', 'paul'] },
   { k: 'paul', n: 'Paul’s letters', ids: ['romans', '1cor', '2cor', 'gal', 'eph', 'phil', 'col', 'th1', 'th2', 'tim1', 'tim2', 'titus', 'philemon'] },
   { k: 'other', n: 'Hebrews to Revelation', ids: ['hebrews', 'james', '1peter', '2peter', '1john', '2john', '3john', 'jude', 'revelation'] }
