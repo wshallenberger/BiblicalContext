@@ -1,0 +1,210 @@
+{
+ "book": "Leviticus",
+ "chapter": 12,
+ "title": "Purification after Childbirth",
+ "translation": "BSB",
+ "verses": [
+  {
+   "num": 1,
+   "text": "Then the LORD said to Moses,"
+  },
+  {
+   "num": 2,
+   "text": "\"Say to the Israelites, 'A woman who becomes pregnant and gives birth to a son will be unclean for seven days, as she is during the days of her menstruation."
+  },
+  {
+   "num": 3,
+   "text": "And on the eighth day the flesh of the boy's foreskin is to be circumcised."
+  },
+  {
+   "num": 4,
+   "text": "The woman shall continue in purification from her bleeding for thirty-three days. She must not touch anything sacred or go into the sanctuary until the days of her purification are complete."
+  },
+  {
+   "num": 5,
+   "text": "If, however, she gives birth to a daughter, the woman will be unclean for two weeks as she is during her menstruation. Then she must continue in purification from her bleeding for sixty-six days."
+  },
+  {
+   "num": 6,
+   "text": "When the days of her purification are complete, whether for a son or for a daughter, she is to bring to the priest at the entrance to the Tent of Meeting a year-old lamb for a burnt offering and a young pigeon or a turtledove for a sin offering."
+  },
+  {
+   "num": 7,
+   "text": "And the priest will present them before the LORD and make atonement for her; and she shall be ceremonially cleansed from her flow of blood. This is the law for a woman giving birth, whether to a male or to a female."
+  },
+  {
+   "num": 8,
+   "text": "But if she cannot afford a lamb, she shall bring two turtledoves or two young pigeons, one for a burnt offering and the other for a sin offering. Then the priest will make atonement for her, and she will be clean.'\""
+  }
+ ],
+ "context": {
+  "author": "Leviticus names no author, but over and over it says, “The LORD said to Moses,” and it ends, “These are the commandments that the LORD gave to Moses for the Israelites on Mount Sinai” (Leviticus 27:34). Jewish and Christian tradition credit the five books of the Law to Moses. Many scholars think its priestly laws were gathered and shaped over a long time.",
+  "genre": "Law: clean and unclean, and the Day of Atonement (Leviticus 11-16)",
+  "audience": "Israel, a people living around God’s dwelling and kept clean to live near Him",
+  "mapLabel": "THE CAMP AT SINAI",
+  "setting": "A short chapter about mothers. “A woman who becomes pregnant and gives birth to a son will be unclean for seven days, as she is during the days of her menstruation” (v.2). “And on the eighth day the flesh of the boy’s foreskin is to be circumcised” (v.3). She then continues “in purification from her bleeding for thirty-three days” and may not touch anything sacred or enter the sanctuary (v.4). For a daughter, the times are doubled: two weeks and sixty-six days (v.5). At the end she brings “a year-old lamb for a burnt offering and a young pigeon or a turtledove for a sin offering” (v.6), and the priest makes atonement for her (v.7). “But if she cannot afford a lamb, she shall bring two turtledoves or two young pigeons” (v.8).",
+  "custom": "The uncleanness came from the loss of blood, not from any sin in giving birth; blood was the life (17:11), and its loss put a person out of the ordinary state. The sin offering here is a purification offering, not a penalty. Why the time is doubled for a girl is not explained; suggestions include the belief that a girl would one day bear children herself, or simple custom. The forty days for a son (seven plus thirty-three) shaped the Christian feast of the Presentation, forty days after Christmas.",
+  "timelineImmediate": "Chapter 13 begins two long chapters on skin diseases and mildew, and how the priest is to judge them.",
+  "timelineBible": "Forty days after Jesus was born, Mary and Joseph went to Jerusalem “when the time of purification according to the Law of Moses was complete” (Luke 2:22) and offered “A pair of turtledoves or two young pigeons” (Luke 2:24), the offering of a poor family. Jesus was circumcised on the eighth day (Luke 2:21). Paul says Christ was “born of a woman, born under the law” (Galatians 4:4).",
+  "translation": [
+   {
+    "english": "purification",
+    "greek": "טֹהַר (tohar)",
+    "verseRef": "v.4",
+    "meaning": "Purification, cleansing: the days a mother waited before returning to the sanctuary.",
+    "gloss": "Purification",
+    "strongs": "H2892",
+    "lang": "Hebrew"
+   },
+   {
+    "english": "circumcised",
+    "greek": "מוּל (mul)",
+    "verseRef": "v.3",
+    "meaning": "To circumcise, the sign of God’s covenant with Abraham (Genesis 17:10-12), done on the eighth day.",
+    "gloss": "To circumcise",
+    "strongs": "H4135",
+    "lang": "Hebrew"
+   },
+   {
+    "english": "turtledove",
+    "greek": "תֹּר (tor)",
+    "verseRef": "v.6",
+    "meaning": "A turtledove, a small wild dove. Doves were the offering of those who could not afford a lamb.",
+    "gloss": "Turtledove",
+    "strongs": "H8449",
+    "lang": "Hebrew"
+   }
+  ],
+  "gospelParallels": [
+   {
+    "ref": "Luke 2:21-24",
+    "note": "Mary’s purification and the offering."
+   },
+   {
+    "ref": "Galatians 4:4-5",
+    "note": "Born of a woman, born under the law."
+   },
+   {
+    "ref": "Luke 2:25-35",
+    "note": "Simeon in the temple."
+   }
+  ],
+  "otBackground": [
+   {
+    "ref": "Genesis 17:9-14",
+    "note": "Circumcision on the eighth day."
+   },
+   {
+    "ref": "Leviticus 15:19-30",
+    "note": "Uncleanness from blood."
+   },
+   {
+    "ref": "1 Samuel 1:21-28",
+    "note": "Hannah brings Samuel."
+   }
+  ],
+  "mapCoords": {
+   "lat": 28.539,
+   "lng": 33.975,
+   "zoom": 6,
+   "placeName": "The Tent of Meeting in the camp at Mount Sinai (Jebel Musa by tradition; other sites are proposed)"
+  },
+  "overview": {
+   "summary": "After giving birth a mother is unclean for a time, longer for a daughter, and then brings a burnt offering and a sin offering, two birds if she is poor, to be made clean.",
+   "settingLine": "The camp at Sinai.",
+   "placeName": "The Tent of Meeting in the camp at Mount Sinai (Jebel Musa by tradition; other sites are proposed)",
+   "history": [
+    {
+     "h": "Forty days",
+     "t": "The total period for a son is forty days."
+    },
+    {
+     "h": "The Presentation",
+     "t": "Christians remember Mary keeping this law on 2 February."
+    }
+   ],
+   "customs": [
+    {
+     "h": "Eighth-day circumcision",
+     "t": "Still kept by Jewish families today."
+    },
+    {
+     "h": "Doves as offerings",
+     "t": "Dove sellers worked in the temple courts in Jesus’ day."
+    }
+   ],
+   "archaeology": [
+    {
+     "h": "Dovecotes",
+     "t": "Rock-cut columbaria for raising doves are found in Judea."
+    },
+    {
+     "h": "Birth amulets",
+     "t": "Amulets for mothers and babies are common finds."
+    }
+   ],
+   "discussion": "The law made a way for the poorest mother to come to God (v.8), and Mary used it. What does it mean to me that Jesus was born into a poor family?",
+   "book": "The book of Leviticus · 27 chapters. God dwells among His people: the offerings, the priests, clean and unclean, the Day of Atonement, and the call to be holy because He is holy.",
+   "author": "Moses, by tradition",
+   "genre": "Law",
+   "audience": "Israel at Sinai",
+   "refNotes": {
+    "Genesis 17:9-14": "The covenant sign",
+    "Leviticus 15:19-30": "A related law",
+    "1 Samuel 1:21-28": "A mother at the sanctuary"
+   },
+   "peoplePlaces": [
+    {
+     "n": "The mother",
+     "d": "Who waits and then brings her offering"
+    },
+    {
+     "n": "The newborn son",
+     "d": "Circumcised on the eighth day"
+    },
+    {
+     "n": "The priest",
+     "d": "Who makes atonement for her"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "v.1-4",
+     "label": "A son"
+    },
+    {
+     "when": "v.5",
+     "label": "A daughter"
+    },
+    {
+     "when": "v.6-8",
+     "label": "The offering"
+    }
+   ]
+  },
+  "biblePlaces": [
+   {
+    "name": "The Tent of Meeting in the camp at Mount Sinai (Jebel Musa by tradition; other sites are proposed)",
+    "lat": 28.539,
+    "lng": 33.975,
+    "verses": [
+     6
+    ],
+    "slug": "sinai"
+   }
+  ],
+  "biblePlacesCredit": "Place positions are approximate.",
+  "biblePlacesRadius": 0.8,
+  "sparkNotes": "Then the LORD said to Moses, Say to the Israelites, 'A woman who becomes pregnant and gives birth to a son will be unclean for seven days, as she is during the days of her menstruation. And on the eighth day the flesh of the boy's foreskin is to be circumcised. The woman shall continue in purification from her bleeding for thirty-three days. She must not touch anything sacred or go into the sanctuary until the days of her purification are complete. If, however, she gives birth to a daughter, the woman will be unclean for two weeks as she is during her menstruation. Then she must continue in purification from her bleeding for sixty-six days. When the days of her purification are complete, whether for a son or for a daughter, she is to bring to the priest at the entrance to the Tent of Meeting a year-old lamb for a burnt offering and a young pigeon or a turtledove for a sin offering. And the priest will present them before the LORD and make atonement for her; and she shall be ceremonially cleansed from her flow of blood. This is the law for a woman giving birth, whether to a male or to a female. But if she cannot afford a lamb, she shall bring two turtledoves or two young pigeons, one for a burnt offering and the other for a sin offering. Then the priest will make atonement for her, and she will be clean.'",
+  "historicalImage": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giotto_di_Bondone_-_No._19_Scenes_from_the_Life_of_Christ_-_3._Presentation_of_Christ_at_the_Temple_-_WGA09197.jpg",
+   "caption": "The Presentation of Christ at the Temple, by Giotto (1304-06, Scrovegni Chapel, Padua). Forty days after Jesus was born, Mary and Joseph kept the law of Leviticus 12 and brought “a pair of turtledoves or two young pigeons” (Luke 2:24), the offering of a family who could not afford a lamb.",
+   "credit": "Giotto di Bondone (1304-06), public domain / Wikimedia Commons"
+  },
+  "currentImage": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Streptopelia_turtur,_Hayarkon_Park,_Tel_Aviv_PikiWiki_Israel_37157.jpg",
+   "caption": "A turtledove (Streptopelia turtur) in Hayarkon Park, Tel Aviv. Turtledoves pass through Israel each spring. A mother who could not afford a lamb was to bring “two turtledoves or two young pigeons” (Leviticus 12:8).",
+   "credit": "Photo: alon rozgovits, PikiWiki Israel, CC BY 2.5 / Wikimedia Commons"
+  }
+ }
+}

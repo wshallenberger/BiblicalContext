@@ -1059,6 +1059,57 @@
    ]
   },
   {
+   "id": "lv_priests",
+   "s": "exodus",
+   "z": 2,
+   "t": "Aaron and his sons are ordained",
+   "d": "Debated",
+   "c": "d",
+   "r": "Leviticus 8-10",
+   "sum": "At Sinai Moses ordains Aaron and his sons as priests. On the eighth day “Fire came out from the presence of the LORD and consumed the burnt offering” (Leviticus 9:24), but Nadab and Abihu die for offering unauthorized fire.",
+   "ev": 853,
+   "go": [
+    "leviticus",
+    8,
+    1
+   ],
+   "bk": [
+    [
+     2,
+     8,
+     10
+    ]
+   ]
+  },
+  {
+   "id": "lv_atonement",
+   "s": "exodus",
+   "z": 2,
+   "t": "The Day of Atonement is given",
+   "d": "Debated",
+   "c": "d",
+   "r": "Leviticus 16",
+   "sum": "God gives the Day of Atonement: once a year the high priest enters the Most Holy Place with blood, and the scapegoat carries Israel’s sins into the wilderness.",
+   "ev": 858,
+   "go": [
+    "leviticus",
+    16,
+    1
+   ],
+   "bk": [
+    [
+     2,
+     16,
+     16
+    ],
+    [
+     2,
+     23,
+     23
+    ]
+   ]
+  },
+  {
    "id": "wilderness",
    "s": "exodus",
    "z": 2,

@@ -4447,7 +4447,7 @@ const MAP_TST = Bk.map(Bk.testament);
 let EVENTS = null, EV_BY_ID = {};
 let mapMain = null, mapMainReady = false, mapStyleFailed = false;
 let mapF = { tst: 'all', book: 'all', chapter: 'all', from: 1, to: 9999 };
-let mapMaxI = 813;       // number of the last event (set when events load)
+let mapMaxI = 865;       // number of the last event (set when events load)
 let mapStory = '';       // '' or a story id (see MAP_STORIES): draws the path and numbers the stops
 // a story is never carried over from an earlier visit: the map always opens with no filters
 // Stories follow one life through the events, in order. More can be added (Life of Paul comes with Acts).
@@ -4561,6 +4561,10 @@ const MAP_STORIES = [
     key: Array.from({ length: 760 - 730 }, (_, k) => 731 + k),
     short: [731, 732, 734, 736, 737, 741, 742, 743, 744, 745, 746, 748, 749, 751, 752, 755, 757, 760],
     blurb: 'All 40 chapters, from slavery in Egypt to the Ten Commandments, the golden calf and the tabernacle filled with God’s glory. The early pins stand in the eastern Nile delta, where Goshen and the store cities lay, and many place Pharaoh’s court at Pi-Ramesses. The route of the exodus, the place of the sea crossing and the site of Mount Sinai are all debated; the pins follow the traditional route through western and southern Sinai to Jebel Musa, and the notes give the other views. Chapters 21-40 all take place at the mountain, so their pins gather around it. Numbers show the order of the book.' },
+  { id: 'leviticus', name: 'Leviticus', color: '#8c3b3b', ready: true, match: e => typeof e.i === 'number' && e.i > 850 && e.i <= 900 && !e.bg,
+    key: Array.from({ length: 865 - 850 }, (_, k) => 851 + k),
+    short: [851, 853, 854, 855, 856, 857, 858, 859, 860, 862, 864, 865],
+    blurb: 'All 27 chapters. Leviticus never leaves the camp at Mount Sinai: God speaks from the Tent of Meeting, Aaron and his sons are ordained, the first sacrifices are offered, and Israel learns to live as a holy people. So most pins stand together at Jebel Musa, the traditional Sinai (other sites are proposed). Two stand just outside the camp, where the unclean lived and the blasphemer was stoned, and one marks the wilderness where the scapegoat was sent. The Jubilee laws look ahead to the land of Canaan. Numbers show the order of the book.' },
   { id: 'isaiah', name: 'Isaiah', color: '#6b4f7a', ready: true, match: e => typeof e.i === 'number' && e.i > 790 && e.i <= 850 && !e.bg,
     key: Array.from({ length: 813 - 790 }, (_, k) => 791 + k),
     short: [791, 792, 794, 795, 797, 798, 799, 800, 802, 804, 805, 807, 808, 809, 811, 813],
@@ -4632,6 +4636,9 @@ const MAP_PERIODS = [
   { n: 'Exodus: out of Egypt (1-13)', a: 731, b: 742 },
   { n: 'Exodus: to Sinai (14-20)', a: 743, b: 749 },
   { n: 'Exodus: covenant, calf and tabernacle (21-40)', a: 750, b: 760 },
+  { n: 'Leviticus: offerings and priests (1-10)', a: 851, b: 855 },
+  { n: 'Leviticus: clean, unclean and atonement (11-16)', a: 856, b: 859 },
+  { n: 'Leviticus: be holy (17-27)', a: 860, b: 865 },
   { n: 'Isaiah: Judah, Immanuel and the King (1-12)', a: 791, b: 799 },
   { n: 'Isaiah: the burdens against the nations (13-23)', a: 800, b: 808 },
   { n: 'Isaiah: the apocalypse and the woes (24-30)', a: 809, b: 813 },
@@ -4796,7 +4803,7 @@ function mapRangeLabel() {
   if (bar) { bar.style.left = ((mapF.from - 1) / span * 100) + '%'; bar.style.right = (100 - (Math.min(mapF.to, mapMaxI) - 1) / span * 100) + '%'; }
 }
 const MAP_STORY_GROUPS = [
-  { k: 'ot', n: 'Old Testament', ids: ['genesis', 'exodus', 'psalms', 'proverbs', 'ecclesiastes', 'isaiah'] },
+  { k: 'ot', n: 'Old Testament', ids: ['genesis', 'exodus', 'leviticus', 'psalms', 'proverbs', 'ecclesiastes', 'isaiah'] },
   { k: 'jesus', n: 'Jesus and the early church', ids: ['jesus', 'acts', 'paul'] },
   { k: 'paul', n: 'Paul’s letters', ids: ['romans', '1cor', '2cor', 'gal', 'eph', 'phil', 'col', 'th1', 'th2', 'tim1', 'tim2', 'titus', 'philemon'] },
   { k: 'other', n: 'Hebrews to Revelation', ids: ['hebrews', 'james', '1peter', '2peter', '1john', '2john', '3john', 'jude', 'revelation'] }
