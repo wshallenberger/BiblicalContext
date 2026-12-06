@@ -4023,6 +4023,102 @@
   "deuteronomy:34": [
    "dt_signorelli",
    "dt_palms"
+  ],
+  "joshua:1": [
+   "js_sanctuary",
+   "js_cedars"
+  ],
+  "joshua:2": [
+   "js_rahab",
+   "js_scarlet"
+  ],
+  "joshua:3": [
+   "js_jordandry",
+   "js_jordanriver"
+  ],
+  "joshua:4": [
+   "js_crossing",
+   "js_plain"
+  ],
+  "joshua:5": [
+   "js_commander",
+   "js_palms"
+  ],
+  "joshua:6": [
+   "js_walls",
+   "js_tell"
+  ],
+  "joshua:7": [
+   "js_achan",
+   "js_achan2"
+  ],
+  "joshua:8": [
+   "js_ai",
+   "js_ebalaltar"
+  ],
+  "joshua:9": [
+   "js_gibeonites",
+   "js_gibeon"
+  ],
+  "joshua:10": [
+   "js_martin",
+   "js_aijalon"
+  ],
+  "joshua:11": [
+   "js_horses",
+   "js_hazor"
+  ],
+  "joshua:12": [
+   "js_kings31",
+   "js_megiddo"
+  ],
+  "joshua:13": [
+   "js_canaanmap",
+   "js_coast"
+  ],
+  "joshua:14": [
+   "js_caleb",
+   "js_mamre"
+  ],
+  "joshua:15": [
+   "js_achsah",
+   "js_dvir"
+  ],
+  "joshua:16": [
+   "js_lotter",
+   "js_gezer"
+  ],
+  "joshua:17": [
+   "js_divide",
+   "js_shechem"
+  ],
+  "joshua:18": [
+   "js_lots",
+   "js_shiloh"
+  ],
+  "joshua:19": [
+   "js_loggia",
+   "js_dan"
+  ],
+  "joshua:20": [
+   "js_refuge",
+   "js_kedesh"
+  ],
+  "joshua:21": [
+   "js_costume",
+   "js_hebron"
+  ],
+  "joshua:22": [
+   "js_drawingriver",
+   "js_jordanmoab"
+  ],
+  "joshua:23": [
+   "js_exhort",
+   "js_tibneh"
+  ],
+  "joshua:24": [
+   "js_covenant",
+   "js_balata"
   ]
  },
  "ac_ascmat": {
@@ -11782,5 +11878,469 @@
   "n": "The Memorial Church of Moses",
   "d": "Inside the Memorial Church of Moses on Mount Nebo, with its Byzantine floor mosaics (2019). No one knows where Moses was buried: “no one to this day knows the location of his grave” (Deuteronomy 34:6).",
   "a": "Photo: Osama Shukir Muhammed Amin, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "js_sanctuary": {
+  "k": "art",
+  "f": "Josué_dans_le_tabernacle_(Joshua_1_2)_•_invenit_James_Tissot_•_pinxit_James_Tissot_•_excudit_Maurice_de_Brunoff_apud_Philip_de_Vere_•_praesentat_Phillip_Medhurst.jpg",
+  "c": "Joshua in the tabernacle, after a design by James Tissot (printed 1904). After Moses’ death God tells Joshua, “Be strong and courageous, for you shall give these people the inheritance of the land” (Joshua 1:6).",
+  "n": "Joshua in the tabernacle, after Tissot",
+  "d": "Joshua in the tabernacle, after a design by James Tissot (printed 1904). After Moses’ death God tells Joshua, “Be strong and courageous, for you shall give these people the inheritance of the land” (Joshua 1:6).",
+  "a": "After a design by James Tissot, printed by M. de Brunoff (1904), Phillip Medhurst Collection, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "js_rahab": {
+  "k": "art",
+  "f": "Tissot_The_Harlot_of_Jericho_and_the_Two_Spies.jpg",
+  "c": "The Harlot of Jericho and the Two Spies, by James Tissot or a follower (about 1896-1902, Jewish Museum, New York). Rahab “let them down by a rope through the window, since the house where she lived was built into the wall of the city” (Joshua 2:15).",
+  "n": "Tissot, The Harlot of Jericho and the Two Spies",
+  "d": "The Harlot of Jericho and the Two Spies, by James Tissot or a follower (about 1896-1902, Jewish Museum, New York). Rahab “let them down by a rope through the window, since the house where she lived was built into the wall of the city” (Joshua 2:15).",
+  "a": "James Tissot or follower (about 1896-1902), public domain / Wikimedia Commons"
+ },
+ "js_jordandry": {
+  "k": "art",
+  "f": "Israëlieten_trekken_onder_leiding_van_Jozua_de_drooggevallen_Jordaan_over,_RP-P-OB-45.829.jpg",
+  "c": "The Israelites cross the dry riverbed of the Jordan under Joshua, a Dutch print of 1712 (Rijksmuseum). The priests with the ark “stood firm on dry ground in the middle of the Jordan, while all Israel crossed over” (Joshua 3:17).",
+  "n": "Crossing the dry Jordan, Dutch print 1712",
+  "d": "The Israelites cross the dry riverbed of the Jordan under Joshua, a Dutch print of 1712 (Rijksmuseum). The priests with the ark “stood firm on dry ground in the middle of the Jordan, while all Israel crossed over” (Joshua 3:17).",
+  "a": "Print (1712), Rijksmuseum, Amsterdam, CC0 / Wikimedia Commons"
+ },
+ "js_crossing": {
+  "k": "art",
+  "f": "Oversteken_van_de_rivier_de_Jordaan_De_geschiedenis_van_Jozua_(serietitel),_RP-P-1904-3362.jpg",
+  "c": "The crossing of the Jordan, from a 1567 series of prints on the history of Joshua (Rijksmuseum). Twelve men each carried a stone from the riverbed “to serve as a sign among you” (Joshua 4:6).",
+  "n": "The crossing of the Jordan, Dutch print 1567",
+  "d": "The crossing of the Jordan, from a 1567 series of prints on the history of Joshua (Rijksmuseum). Twelve men each carried a stone from the riverbed “to serve as a sign among you” (Joshua 4:6).",
+  "a": "Print (1567), Rijksmuseum, Amsterdam, CC0 / Wikimedia Commons"
+ },
+ "js_commander": {
+  "k": "art",
+  "f": "Jozua_knielt_voor_de_'Vorst_van_het_Heir_des_Heeren',_RP-P-OB-45.315.jpg",
+  "c": "Joshua kneels before the commander of the LORD’s army, a Dutch print of 1708 (Rijksmuseum). “Take off your sandals, for the place where you are standing is holy” (Joshua 5:15).",
+  "n": "Joshua kneels before the commander, 1708",
+  "d": "Joshua kneels before the commander of the LORD’s army, a Dutch print of 1708 (Rijksmuseum). “Take off your sandals, for the place where you are standing is holy” (Joshua 5:15).",
+  "a": "Print (1708), Rijksmuseum, Amsterdam, CC0 / Wikimedia Commons"
+ },
+ "js_walls": {
+  "k": "art",
+  "f": "046.The_Walls_of_Jericho_Fall_Down.jpg",
+  "c": "The Walls of Jericho Fall Down, by Gustave Doré (1866). “When they heard the blast of the horn, the people gave a great shout, and the wall collapsed” (Joshua 6:20).",
+  "n": "Doré, The Walls of Jericho Fall Down",
+  "d": "The Walls of Jericho Fall Down, by Gustave Doré (1866). “When they heard the blast of the horn, the people gave a great shout, and the wall collapsed” (Joshua 6:20).",
+  "a": "Gustave Doré (1866), public domain / Wikimedia Commons"
+ },
+ "js_trumpets": {
+  "k": "art",
+  "f": "Tissot_The_Seven_Trumpets_of_Jericho.jpg",
+  "c": "The Seven Trumpets of Jericho, by James Tissot or a follower (about 1896-1902, Jewish Museum, New York). Seven priests with rams’ horns marched before the ark around the city.",
+  "n": "Tissot, The Seven Trumpets of Jericho",
+  "d": "The Seven Trumpets of Jericho, by James Tissot or a follower (about 1896-1902, Jewish Museum, New York). Seven priests with rams’ horns marched before the ark around the city.",
+  "a": "James Tissot or follower (about 1896-1902), public domain / Wikimedia Commons"
+ },
+ "js_fouquet": {
+  "k": "art",
+  "f": "Prise_de_Jéricho.jpg",
+  "c": "The Taking of Jericho, by Jean Fouquet (about 1470-75), from a manuscript of Josephus’ Jewish Antiquities (Bibliothèque nationale de France). Fouquet paints Jericho as a French walled town.",
+  "n": "Fouquet, The Taking of Jericho",
+  "d": "The Taking of Jericho, by Jean Fouquet (about 1470-75), from a manuscript of Josephus’ Jewish Antiquities (Bibliothèque nationale de France). Fouquet paints Jericho as a French walled town.",
+  "a": "Jean Fouquet (about 1470-75), public domain / Wikimedia Commons"
+ },
+ "js_sparesrahab": {
+  "k": "art",
+  "f": "047.Joshua_Spares_Rahab.jpg",
+  "c": "Joshua Spares Rahab, by Gustave Doré (1866). “Joshua spared Rahab the prostitute, with her father’s household and all who belonged to her” (Joshua 6:25).",
+  "n": "Doré, Joshua Spares Rahab",
+  "d": "Joshua Spares Rahab, by Gustave Doré (1866). “Joshua spared Rahab the prostitute, with her father’s household and all who belonged to her” (Joshua 6:25).",
+  "a": "Gustave Doré (1866), public domain / Wikimedia Commons"
+ },
+ "js_achan": {
+  "k": "art",
+  "f": "048.Achan_Is_Stoned_to_Death.jpg",
+  "c": "Achan Is Stoned to Death, by Gustave Doré (1866). Achan had taken a cloak, silver and gold from Jericho, and Joshua said, “Why have you brought this trouble upon us?” (Joshua 7:25).",
+  "n": "Doré, Achan Is Stoned to Death",
+  "d": "Achan Is Stoned to Death, by Gustave Doré (1866). Achan had taken a cloak, silver and gold from Jericho, and Joshua said, “Why have you brought this trouble upon us?” (Joshua 7:25).",
+  "a": "Gustave Doré (1866), public domain / Wikimedia Commons"
+ },
+ "js_ai": {
+  "k": "art",
+  "f": "Ai_is_taken_by_Joshua_(Joshua_8_19)_gouache_on_board_by_James_Tissot_Jewish_Museum_New_York.jpg",
+  "c": "Ai is taken by Joshua, after a design by James Tissot (printed 1904). The men in ambush “entered the city, captured it, and immediately set it on fire” (Joshua 8:19).",
+  "n": "Ai is taken by Joshua, after Tissot",
+  "d": "Ai is taken by Joshua, after a design by James Tissot (printed 1904). The men in ambush “entered the city, captured it, and immediately set it on fire” (Joshua 8:19).",
+  "a": "After a design by James Tissot, printed by M. de Brunoff (1904), Phillip Medhurst Collection, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "js_burnsai": {
+  "k": "art",
+  "f": "049.Joshua_Burns_the_Town_of_Ai.jpg",
+  "c": "Joshua Burns the Town of Ai, by Gustave Doré (1866). “So Joshua burned Ai and made it a permanent heap of ruins” (Joshua 8:28).",
+  "n": "Doré, Joshua Burns the Town of Ai",
+  "d": "Joshua Burns the Town of Ai, by Gustave Doré (1866). “So Joshua burned Ai and made it a permanent heap of ruins” (Joshua 8:28).",
+  "a": "Gustave Doré (1866), public domain / Wikimedia Commons"
+ },
+ "js_gibeonites": {
+  "k": "art",
+  "f": "La_ruse_des_Gabaonites_(Joshua_9_6)_•_invenit_James_Tissot_•_pinxit_James_Tissot_•_excudit_Maurice_de_Brunoff_apud_Philip_de_Vere_•_praesentat_Phillip_Medhurst.jpg",
+  "c": "The ruse of the Gibeonites, after a design by James Tissot (printed 1904). The men of Gibeon came with worn sacks, patched wineskins and dry, moldy bread, saying, “We have come from a distant land” (Joshua 9:6).",
+  "n": "The ruse of the Gibeonites, after Tissot",
+  "d": "The ruse of the Gibeonites, after a design by James Tissot (printed 1904). The men of Gibeon came with worn sacks, patched wineskins and dry, moldy bread, saying, “We have come from a distant land” (Joshua 9:6).",
+  "a": "After a design by James Tissot, printed by M. de Brunoff (1904), Phillip Medhurst Collection, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "js_martin": {
+  "k": "art",
+  "f": "John_Martin_-_Joshua_Commanding_the_Sun_to_Stand_Still_-_Google_Art_Project.jpg",
+  "c": "Joshua Commanding the Sun to Stand Still upon Gibeon, by John Martin (about 1840 version of his 1816 painting). “O sun, stand still over Gibeon, O moon, over the Valley of Aijalon” (Joshua 10:12).",
+  "n": "John Martin, Joshua Commanding the Sun to Stand Still",
+  "d": "Joshua Commanding the Sun to Stand Still upon Gibeon, by John Martin (about 1840 version of his 1816 painting). “O sun, stand still over Gibeon, O moon, over the Valley of Aijalon” (Joshua 10:12).",
+  "a": "John Martin, public domain / Wikimedia Commons"
+ },
+ "js_doresun": {
+  "k": "art",
+  "f": "051.Joshua_Commands_the_Sun_to_Stand_Still.jpg",
+  "c": "Joshua Commands the Sun to Stand Still, by Gustave Doré (1866). “There has been no day like it before or since” (Joshua 10:14).",
+  "n": "Doré, Joshua Commands the Sun to Stand Still",
+  "d": "Joshua Commands the Sun to Stand Still, by Gustave Doré (1866). “There has been no day like it before or since” (Joshua 10:14).",
+  "a": "Gustave Doré (1866), public domain / Wikimedia Commons"
+ },
+ "js_fivekings": {
+  "k": "art",
+  "f": "Josué_et_les_cinq_rois_captifs_(Joshua_10_24)_•_invenit_James_Tissot_•_pinxit_James_Tissot_•_excudit_Maurice_de_Brunoff_apud_Philip_de_Vere_•_praesentat_Phillip_Medhurst.jpg",
+  "c": "Joshua and the five captive kings, after a design by James Tissot (printed 1904). The kings of Jerusalem, Hebron, Jarmuth, Lachish and Eglon were found hiding in the cave at Makkedah (Joshua 10:16-27).",
+  "n": "Joshua and the five captive kings, after Tissot",
+  "d": "Joshua and the five captive kings, after a design by James Tissot (printed 1904). The kings of Jerusalem, Hebron, Jarmuth, Lachish and Eglon were found hiding in the cave at Makkedah (Joshua 10:16-27).",
+  "a": "After a design by James Tissot, printed by M. de Brunoff (1904), Phillip Medhurst Collection, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "js_giants": {
+  "k": "art",
+  "f": "Destruction_des_géants_par_Josué_(Joshua_11_21)_•_invenit_James_Tissot_•_pinxit_James_Tissot_•_excudit_Maurice_de_Brunoff_apud_Philip_de_Vere_•_praesentat_Phillip_Medhurst.jpg",
+  "c": "Joshua destroys the giants, after a design by James Tissot (printed 1904). “At that time Joshua proceeded to eliminate the Anakim from the hill country” (Joshua 11:21).",
+  "n": "Joshua destroys the giants, after Tissot",
+  "d": "Joshua destroys the giants, after a design by James Tissot (printed 1904). “At that time Joshua proceeded to eliminate the Anakim from the hill country” (Joshua 11:21).",
+  "a": "After a design by James Tissot, printed by M. de Brunoff (1904), Phillip Medhurst Collection, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "js_horses": {
+  "k": "art",
+  "f": "Jozua_verlamt_de_paarden_en_verbrandt_de_wagens_der_volken,_RP-P-OB-103.437.jpg",
+  "c": "Joshua hamstrings the horses and burns the chariots, a Dutch print of 1705 (Rijksmuseum). At the waters of Merom God told Joshua, “You are to hamstring their horses and burn up their chariots” (Joshua 11:6).",
+  "n": "Hamstringing the horses, Dutch print 1705",
+  "d": "Joshua hamstrings the horses and burns the chariots, a Dutch print of 1705 (Rijksmuseum). At the waters of Merom God told Joshua, “You are to hamstring their horses and burn up their chariots” (Joshua 11:6).",
+  "a": "Print (1705), Rijksmuseum, Amsterdam, CC0 / Wikimedia Commons"
+ },
+ "js_kings31": {
+  "k": "art",
+  "f": "Eenendertig_koningen_verslagen_door_Jozua_De_geschiedenis_van_Jozua_(serietitel),_RP-P-1904-3370.jpg",
+  "c": "Thirty-one kings defeated by Joshua, the last print of a 1567 series on the history of Joshua (Rijksmuseum). Chapter 12 lists the kings, ending, “thirty-one kings in all” (Joshua 12:24).",
+  "n": "Thirty-one kings, Dutch print 1567",
+  "d": "Thirty-one kings defeated by Joshua, the last print of a 1567 series on the history of Joshua (Rijksmuseum). Chapter 12 lists the kings, ending, “thirty-one kings in all” (Joshua 12:24).",
+  "a": "Print (1567), Rijksmuseum, Amsterdam, CC0 / Wikimedia Commons"
+ },
+ "js_canaanmap": {
+  "k": "map",
+  "f": "John_Martin,_The_land_of_Canaan_as_Divided_Among_the_Twelve_Tribes_(FL45605201_3942173).jpg",
+  "c": "The land of Canaan as divided among the twelve tribes, a 19th-century map drawn by T. Conder. Chapters 13-21 of Joshua record the boundaries and towns of each tribe.",
+  "n": "Canaan divided among the tribes, map by Conder",
+  "d": "The land of Canaan as divided among the twelve tribes, a 19th-century map drawn by T. Conder. Chapters 13-21 of Joshua record the boundaries and towns of each tribe.",
+  "a": "Map by T. Conder, public domain / Wikimedia Commons"
+ },
+ "js_caleb": {
+  "k": "art",
+  "f": "Tissot_The_Grapes_of_Canaan.jpg",
+  "c": "The Grapes of Canaan, by James Tissot (about 1896-1902, Jewish Museum, New York). Forty-five years after he spied out the land, Caleb asked Joshua, “Now therefore give me this hill country that the LORD promised me on that day” (Joshua 14:12).",
+  "n": "Tissot, The Grapes of Canaan",
+  "d": "The Grapes of Canaan, by James Tissot (about 1896-1902, Jewish Museum, New York). Forty-five years after he spied out the land, Caleb asked Joshua, “Now therefore give me this hill country that the LORD promised me on that day” (Joshua 14:12).",
+  "a": "James Tissot (about 1896-1902), public domain / Wikimedia Commons"
+ },
+ "js_achsah": {
+  "k": "art",
+  "f": "Achsa_en_Otniël,_RP-P-1878-A-649.jpg",
+  "c": "Acsah and Othniel, a Dutch print of about 1635-40 (Rijksmuseum). Caleb gave his daughter Acsah to Othniel, who captured Debir, and she asked her father, “give me springs of water as well” (Joshua 15:19).",
+  "n": "Acsah and Othniel, Dutch print",
+  "d": "Acsah and Othniel, a Dutch print of about 1635-40 (Rijksmuseum). Caleb gave his daughter Acsah to Othniel, who captured Debir, and she asked her father, “give me springs of water as well” (Joshua 15:19).",
+  "a": "Print (about 1635-40), Rijksmuseum, Amsterdam, CC0 / Wikimedia Commons"
+ },
+ "js_lotter": {
+  "k": "map",
+  "f": "1759_map_Holy_Land_and_12_Tribes.jpg",
+  "c": "The Holy Land divided among the twelve tribes, a map by Tobias Conrad Lotter (1759). Ephraim and Manasseh, the sons of Joseph, received the central hill country (Joshua 16-17).",
+  "n": "Lotter, the Holy Land and the twelve tribes (1759)",
+  "d": "The Holy Land divided among the twelve tribes, a map by Tobias Conrad Lotter (1759). Ephraim and Manasseh, the sons of Joseph, received the central hill country (Joshua 16-17).",
+  "a": "Tobias Conrad Lotter (1759), public domain / Wikimedia Commons"
+ },
+ "js_divide": {
+  "k": "art",
+  "f": "Jozua_en_Eleazar_delen_het_beloofde_land_uit,_RP-P-OB-102.828.jpg",
+  "c": "Joshua and Eleazar divide the promised land, a Dutch book illustration of 1720-28 (Rijksmuseum). The daughters of Zelophehad came before “Eleazar the priest, Joshua son of Nun, and the leaders” to claim their inheritance (Joshua 17:4).",
+  "n": "Joshua and Eleazar divide the land, 1720s",
+  "d": "Joshua and Eleazar divide the promised land, a Dutch book illustration of 1720-28 (Rijksmuseum). The daughters of Zelophehad came before “Eleazar the priest, Joshua son of Nun, and the leaders” to claim their inheritance (Joshua 17:4).",
+  "a": "Print (1720-28), Rijksmuseum, Amsterdam, CC0 / Wikimedia Commons"
+ },
+ "js_lots": {
+  "k": "art",
+  "f": "The_Phillip_Medhurst_Picture_Torah_587._The_land_divided._Numbers_cap_26_vv_51-62._Pintz.jpg",
+  "c": "The land divided, an 18th-century engraving after Pintz made for Numbers 26. At Shiloh, “Joshua cast lots for them in the presence of the LORD” (Joshua 18:10).",
+  "n": "The land divided, after Pintz",
+  "d": "The land divided, an 18th-century engraving after Pintz made for Numbers 26. At Shiloh, “Joshua cast lots for them in the presence of the LORD” (Joshua 18:10).",
+  "a": "Engraving after Pintz, Phillip Medhurst Collection, photo by Philip De Vere, CC BY-SA 3.0 / Wikimedia Commons"
+ },
+ "js_loggia": {
+  "k": "art",
+  "f": "Eleazar_en_Jozua_verdelen_het_Beloofde_Land_tussen_de_twaalf_stammen_Schilderingen_in_de_Loggia_van_Rafaël_(serietitel),_RP-P-OB-35.449.jpg",
+  "c": "Eleazar and Joshua divide the promised land among the twelve tribes, a print of 1615 after the paintings in Raphael’s Loggia in the Vatican (Rijksmuseum). The division ended at the entrance to the Tent of Meeting at Shiloh (Joshua 19:51).",
+  "n": "Eleazar and Joshua divide the land, after Raphael’s Loggia",
+  "d": "Eleazar and Joshua divide the promised land among the twelve tribes, a print of 1615 after the paintings in Raphael’s Loggia in the Vatican (Rijksmuseum). The division ended at the entrance to the Tent of Meeting at Shiloh (Joshua 19:51).",
+  "a": "Print (1615), Rijksmuseum, Amsterdam, CC0 / Wikimedia Commons"
+ },
+ "js_refuge": {
+  "k": "art",
+  "f": "Foster_Story_OTB_173_FleeingToTheCityOfRefuge.jpg",
+  "c": "Fleeing to the City of Refuge, from Charles Foster’s The Story of the Bible (1884). Joshua names the six cities, so that anyone who kills a person accidentally “may flee there” (Joshua 20:3).",
+  "n": "Fleeing to the City of Refuge",
+  "d": "Fleeing to the City of Refuge, from Charles Foster’s The Story of the Bible (1884). Joshua names the six cities, so that anyone who kills a person accidentally “may flee there” (Joshua 20:3).",
+  "a": "Illustrator for Charles Foster, The Story of the Bible (1884), public domain / Wikimedia Commons"
+ },
+ "js_costume": {
+  "k": "art",
+  "f": "The_Costume_of_the_High_Priest,_James_Jacques_Tissot_(1896-1901)(The_Jewish_Museum).jpg",
+  "c": "The Costume of the High Priest, by James Tissot (about 1896-1902, Jewish Museum, New York). The Levites came to Eleazar the priest and Joshua at Shiloh to ask for the towns Moses had promised them (Joshua 21:1-2).",
+  "n": "Tissot, The Costume of the High Priest",
+  "d": "The Costume of the High Priest, by James Tissot (about 1896-1902, Jewish Museum, New York). The Levites came to Eleazar the priest and Joshua at Shiloh to ask for the towns Moses had promised them (Joshua 21:1-2).",
+  "a": "James Tissot (about 1896-1902), public domain / Wikimedia Commons"
+ },
+ "js_drawingriver": {
+  "k": "art",
+  "f": "Volk_van_Israël_steekt_de_rivier_over_Historie_van_Jozua,_(4)_(serietitel),_RP-T-1962-52.jpg",
+  "c": "The people of Israel cross the river, a Dutch design drawing of about 1552-1616 for a series on Joshua (Rijksmuseum). In chapter 22 the eastern tribes go home across the Jordan, “according to the command of the LORD through Moses” (Joshua 22:9).",
+  "n": "Israel crosses the river, Dutch drawing",
+  "d": "The people of Israel cross the river, a Dutch design drawing of about 1552-1616 for a series on Joshua (Rijksmuseum). In chapter 22 the eastern tribes go home across the Jordan, “according to the command of the LORD through Moses” (Joshua 22:9).",
+  "a": "Drawing (about 1552-1616), Rijksmuseum, Amsterdam, CC0 / Wikimedia Commons"
+ },
+ "js_exhort": {
+  "k": "art",
+  "f": "Jozua_vermaant_het_volk_om_trouw_aan_God_te_blijven_Historie_van_Jozua_(serietitel),_RP-T-1962-53.jpg",
+  "c": "Joshua urges the people to stay faithful to God, a Dutch design drawing of about 1552-1616 (Rijksmuseum). “Therefore watch yourselves carefully, that you love the LORD your God” (Joshua 23:11).",
+  "n": "Joshua urges faithfulness, Dutch drawing",
+  "d": "Joshua urges the people to stay faithful to God, a Dutch design drawing of about 1552-1616 (Rijksmuseum). “Therefore watch yourselves carefully, that you love the LORD your God” (Joshua 23:11).",
+  "a": "Drawing (about 1552-1616), Rijksmuseum, Amsterdam, CC0 / Wikimedia Commons"
+ },
+ "js_covenant": {
+  "k": "art",
+  "f": "Verbond_van_Jozua_en_Israël_met_God,_RP-P-OB-102.729.jpg",
+  "c": "The covenant of Joshua and Israel with God, a Dutch book illustration of 1728 (Rijksmuseum). Joshua took “a large stone and set it up there under the oak that was near the sanctuary of the LORD” (Joshua 24:26).",
+  "n": "The covenant of Joshua and Israel, 1728",
+  "d": "The covenant of Joshua and Israel with God, a Dutch book illustration of 1728 (Rijksmuseum). Joshua took “a large stone and set it up there under the oak that was near the sanctuary of the LORD” (Joshua 24:26).",
+  "a": "Print (1728), Rijksmuseum, Amsterdam, CC0 / Wikimedia Commons"
+ },
+ "js_cedars": {
+  "k": "now",
+  "f": "Cedars_of_God_(Lebanon_cedar_forest),_Lebanon.jpg",
+  "c": "The Cedars of God in the mountains of Lebanon (2008). God promised Joshua land “from the wilderness and Lebanon to the great River Euphrates” (Joshua 1:4).",
+  "n": "The Cedars of God in Lebanon",
+  "d": "The Cedars of God in the mountains of Lebanon (2008). God promised Joshua land “from the wilderness and Lebanon to the great River Euphrates” (Joshua 1:4).",
+  "a": "Photo: Vyacheslav Argenberg, CC BY 4.0 / Wikimedia Commons"
+ },
+ "js_scarlet": {
+  "k": "art",
+  "f": "Rahab_hangs_the_scarlet_cord_from_her_window._Autotype_after_Wellcome_V0034410.jpg",
+  "c": "Rahab hangs the scarlet cord from her window, an autotype after Frederic Shields (1877, Wellcome Collection). “She tied the scarlet cord in the window” (Joshua 2:21).",
+  "n": "Shields, Rahab and the scarlet cord",
+  "d": "Rahab hangs the scarlet cord from her window, an autotype after Frederic Shields (1877, Wellcome Collection). “She tied the scarlet cord in the window” (Joshua 2:21).",
+  "a": "After Frederic Shields (1877), Wellcome Collection, CC BY 4.0 / Wikimedia Commons"
+ },
+ "js_jordanriver": {
+  "k": "now",
+  "f": "The_Jordan_River_near_Jericho_(27306337895).jpg",
+  "c": "The Jordan River near Jericho (2016). It now carries a small part of its ancient flow. In Joshua’s day “the Jordan overflows its banks throughout the harvest season” (Joshua 3:15).",
+  "n": "The Jordan near Jericho",
+  "d": "The Jordan River near Jericho (2016). It now carries a small part of its ancient flow. In Joshua’s day “the Jordan overflows its banks throughout the harvest season” (Joshua 3:15).",
+  "a": "Photo: Ian Scott, CC BY-SA 2.0 / Wikimedia Commons"
+ },
+ "js_plain": {
+  "k": "now",
+  "f": "The_Jordan_Valley_or_Plain_of_Jericho.jpg",
+  "c": "The Jordan valley, or plain of Jericho, about 1910. Israel “camped at Gilgal on the eastern border of Jericho” (Joshua 4:19), where Joshua set up the twelve stones.",
+  "n": "The plain of Jericho, about 1910",
+  "d": "The Jordan valley, or plain of Jericho, about 1910. Israel “camped at Gilgal on the eastern border of Jericho” (Joshua 4:19), where Joshua set up the twelve stones.",
+  "a": "Oregon State University Special Collections, no known restrictions / Wikimedia Commons"
+ },
+ "js_palms": {
+  "k": "now",
+  "f": "Palm_farms_in_Jericho.jpg",
+  "c": "Date palms at Jericho (2021). After Passover at Gilgal Israel ate the produce of the land, and “the day after they had eaten from the produce of the land, the manna ceased” (Joshua 5:12).",
+  "n": "Date palms at Jericho",
+  "d": "Date palms at Jericho (2021). After Passover at Gilgal Israel ate the produce of the land, and “the day after they had eaten from the produce of the land, the manna ceased” (Joshua 5:12).",
+  "a": "Photo: MohmmadRjab, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "js_tell": {
+  "k": "dig",
+  "f": "Tell_es-Sultan,_Jericho,_Palestine2.jpg",
+  "c": "Tell es-Sultan, the mound of ancient Jericho, with excavation trenches (2011). Excavators have long debated what remains of the city from Joshua’s time.",
+  "n": "Tell es-Sultan, ancient Jericho",
+  "d": "Tell es-Sultan, the mound of ancient Jericho, with excavation trenches (2011). Excavators have long debated what remains of the city from Joshua’s time.",
+  "a": "Photo: Diego Delso, CC BY-SA 3.0 / Wikimedia Commons"
+ },
+ "js_achan2": {
+  "k": "art",
+  "f": "L'interrogatoire_d'Achan_et_Josué_(Joshua_7_20)_•_invenit_James_Tissot_•_pinxit_James_Tissot_•_excudit_Maurice_de_Brunoff_apud_Philip_de_Vere_•_praesentat_Phillip_Medhurst.jpg",
+  "c": "Achan questioned by Joshua, after a design by James Tissot (printed 1904). Achan confessed, “I have sinned against the LORD, the God of Israel” (Joshua 7:20).",
+  "n": "Achan questioned, after Tissot",
+  "d": "Achan questioned by Joshua, after a design by James Tissot (printed 1904). Achan confessed, “I have sinned against the LORD, the God of Israel” (Joshua 7:20).",
+  "a": "After a design by James Tissot, printed by M. de Brunoff (1904), Phillip Medhurst Collection, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "js_ebalaltar": {
+  "k": "dig",
+  "f": "Altar_of_Mount_Ebal_-_panoramio.jpg",
+  "c": "The stone structure on Mount Ebal excavated by Adam Zertal in the 1980s (2012). After Ai, “Joshua built an altar on Mount Ebal to the LORD, the God of Israel” (Joshua 8:30); whether this structure is that altar is debated.",
+  "n": "The structure on Mount Ebal",
+  "d": "The stone structure on Mount Ebal excavated by Adam Zertal in the 1980s (2012). After Ai, “Joshua built an altar on Mount Ebal to the LORD, the God of Israel” (Joshua 8:30); whether this structure is that altar is debated.",
+  "a": "Photo: Elad Tzur, CC BY 3.0 / Wikimedia Commons"
+ },
+ "js_gibeon": {
+  "k": "dig",
+  "f": "PikiWiki_Israel_71363_el_jib_givon.jpg",
+  "c": "The great rock-cut pool at el-Jib, ancient Gibeon, photographed in 1968. Jar handles stamped with the name Gibeon were found here. The Gibeonites became “woodcutters and water carriers” for Israel (Joshua 9:21).",
+  "n": "The pool at Gibeon",
+  "d": "The great rock-cut pool at el-Jib, ancient Gibeon, photographed in 1968. Jar handles stamped with the name Gibeon were found here. The Gibeonites became “woodcutters and water carriers” for Israel (Joshua 9:21).",
+  "a": "Photo: Roni Kenigsberg (1968), CC BY 2.5 / Wikimedia Commons"
+ },
+ "js_aijalon": {
+  "k": "now",
+  "f": "Jaffa_to_Jerusalem._Valley_of_Ajalon._Joshua_10-12-15_LOC_matpc.22719.jpg",
+  "c": "The Valley of Aijalon on the road from Jaffa to Jerusalem (Matson Collection, 1950-77). Down this valley Joshua chased the five kings, and prayed, “O sun, stand still over Gibeon, O moon, over the Valley of Aijalon” (Joshua 10:12).",
+  "n": "The Valley of Aijalon",
+  "d": "The Valley of Aijalon on the road from Jaffa to Jerusalem (Matson Collection, 1950-77). Down this valley Joshua chased the five kings, and prayed, “O sun, stand still over Gibeon, O moon, over the Valley of Aijalon” (Joshua 10:12).",
+  "a": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+ },
+ "js_bethhoron": {
+  "k": "now",
+  "f": "Jaffa_to_Jerusalem._Ascent_to_Beth_Horon_LOC_matpc.22720.jpg",
+  "c": "The ascent of Beth-horon (Matson Collection, 1950-77). Israel pursued the Amorites “along the ascent to Beth-horon” (Joshua 10:10), while God threw down hailstones on them.",
+  "n": "The ascent of Beth-horon",
+  "d": "The ascent of Beth-horon (Matson Collection, 1950-77). Israel pursued the Amorites “along the ascent to Beth-horon” (Joshua 10:10), while God threw down hailstones on them.",
+  "a": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+ },
+ "js_lachish": {
+  "k": "dig",
+  "f": "Tel_Lachish,_aerial_01.JPG",
+  "c": "Tel Lachish from the air. Its king was one of the five who attacked Gibeon, and Joshua took Lachish on the second day (Joshua 10:32).",
+  "n": "Tel Lachish from the air",
+  "d": "Tel Lachish from the air. Its king was one of the five who attacked Gibeon, and Joshua took Lachish on the second day (Joshua 10:32).",
+  "a": "Photo: Asaf.Z, CC BY-SA 3.0 / Wikimedia Commons"
+ },
+ "js_hazor": {
+  "k": "dig",
+  "f": "Tel-Hazor-1905.jpg",
+  "c": "The excavated upper city of Tel Hazor (2022). “Hazor was formerly the head of all these kingdoms” (Joshua 11:10), and a burned destruction layer of the 13th century BC has been found there.",
+  "n": "Tel Hazor",
+  "d": "The excavated upper city of Tel Hazor (2022). “Hazor was formerly the head of all these kingdoms” (Joshua 11:10), and a burned destruction layer of the 13th century BC has been found there.",
+  "a": "Photo: Bukvoed, CC BY 4.0 / Wikimedia Commons"
+ },
+ "js_megiddo": {
+  "k": "dig",
+  "f": "AERIAL_VIEW_OF_TEL_MEGIDDO_(7723470910).jpg",
+  "c": "Tel Megiddo from the air (2012). “The king of Megiddo” is one of the thirty-one kings in Joshua’s list (Joshua 12:21), though Manasseh could not drive out its people (Joshua 17:11-12).",
+  "n": "Tel Megiddo from the air",
+  "d": "Tel Megiddo from the air (2012). “The king of Megiddo” is one of the thirty-one kings in Joshua’s list (Joshua 12:21), though Manasseh could not drive out its people (Joshua 17:11-12).",
+  "a": "Photo: Israel Ministry of Tourism, CC BY-SA 2.0 / Wikimedia Commons"
+ },
+ "js_coast": {
+  "k": "now",
+  "f": "Mediterranean_coast_of_the_Western_Galilee_from_Rosh_Hanikra_(21420789138).jpg",
+  "c": "The coast of western Galilee from Rosh Hanikra (2015). Joshua 13 lists land still to be taken, including the Philistine coast and the Sidonians in the north (Joshua 13:2-6).",
+  "n": "The coast of western Galilee",
+  "d": "The coast of western Galilee from Rosh Hanikra (2015). Joshua 13 lists land still to be taken, including the Philistine coast and the Sidonians in the north (Joshua 13:2-6).",
+  "a": "Photo: Takuya Asada, CC BY 2.0 / Wikimedia Commons"
+ },
+ "js_mamre": {
+  "k": "dig",
+  "f": "Oak_of_Mamre_1.jpg",
+  "c": "The traditional site of Mamre near Hebron. “Joshua blessed Caleb son of Jephunneh and gave him Hebron as his inheritance” (Joshua 14:13).",
+  "n": "Mamre near Hebron",
+  "d": "The traditional site of Mamre near Hebron. “Joshua blessed Caleb son of Jephunneh and gave him Hebron as his inheritance” (Joshua 14:13).",
+  "a": "Photo: Copper Kettle, CC BY-SA 2.0 / Wikimedia Commons"
+ },
+ "js_dvir": {
+  "k": "dig",
+  "f": "TelDvir5417.JPG",
+  "c": "Khirbet Rabud southwest of Hebron, which many identify with Debir (2013). Caleb promised his daughter to the man who took it, and Othniel captured it (Joshua 15:15-17).",
+  "n": "Khirbet Rabud, Debir",
+  "d": "Khirbet Rabud southwest of Hebron, which many identify with Debir (2013). Caleb promised his daughter to the man who took it, and Othniel captured it (Joshua 15:15-17).",
+  "a": "Photo: Yaakov, CC BY-SA 3.0 / Wikimedia Commons"
+ },
+ "js_gezer": {
+  "k": "dig",
+  "f": "Tel-Gezer-387.jpg",
+  "c": "Tel Gezer (2012). Ephraim “did not drive out the Canaanites who lived in Gezer” (Joshua 16:10), who stayed among them as forced laborers.",
+  "n": "Tel Gezer",
+  "d": "Tel Gezer (2012). Ephraim “did not drive out the Canaanites who lived in Gezer” (Joshua 16:10), who stayed among them as forced laborers.",
+  "a": "Photo: Bukvoed, CC BY 4.0 / Wikimedia Commons"
+ },
+ "js_shechem": {
+  "k": "now",
+  "f": "Shechem_and_Mount_Gerizim_(4879170359).jpg",
+  "c": "Shechem in the pass below Mount Gerizim, about 1915. Shechem and the hills around it fell to Manasseh and Ephraim (Joshua 17:2, 7).",
+  "n": "Shechem about 1915",
+  "d": "Shechem in the pass below Mount Gerizim, about 1915. Shechem and the hills around it fell to Manasseh and Ephraim (Joshua 17:2, 7).",
+  "a": "Oregon State University Special Collections, no known copyright restrictions / Wikimedia Commons"
+ },
+ "js_shiloh": {
+  "k": "dig",
+  "f": "Tel_Shiloh_(biblical_site)_2017.jpg",
+  "c": "Tel Shiloh with its visitor center (2017). “Then the whole congregation of Israel assembled at Shiloh and set up the Tent of Meeting there” (Joshua 18:1).",
+  "n": "Tel Shiloh",
+  "d": "Tel Shiloh with its visitor center (2017). “Then the whole congregation of Israel assembled at Shiloh and set up the Tent of Meeting there” (Joshua 18:1).",
+  "a": "Photo: Deg777, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "js_dan": {
+  "k": "dig",
+  "f": "Tel_Dan_-_Canaanite_Gate.jpg",
+  "c": "The mud-brick Canaanite gate at Tel Dan, from the Middle Bronze Age. The tribe of Dan “went up and fought against Leshem, captured it” and renamed it Dan (Joshua 19:47).",
+  "n": "The Canaanite gate at Tel Dan",
+  "d": "The mud-brick Canaanite gate at Tel Dan, from the Middle Bronze Age. The tribe of Dan “went up and fought against Leshem, captured it” and renamed it Dan (Joshua 19:47).",
+  "a": "Photo: Adrianlw, public domain / Wikimedia Commons"
+ },
+ "js_kedesh": {
+  "k": "dig",
+  "f": "109597_the_roman_temple_of_kadesh_naphtali_in_the_east_of_PikiWiki_Israel.jpg",
+  "c": "The Roman temple at Tel Kedesh in Upper Galilee (2017). Kedesh in Galilee was the northernmost city of refuge west of the Jordan (Joshua 20:7).",
+  "n": "Tel Kedesh in Galilee",
+  "d": "The Roman temple at Tel Kedesh in Upper Galilee (2017). Kedesh in Galilee was the northernmost city of refuge west of the Jordan (Joshua 20:7).",
+  "a": "Photo: Shlomo Roded, CC BY 2.5 / Wikimedia Commons"
+ },
+ "js_hebron": {
+  "k": "now",
+  "f": "Hebron_Cave_of_the_Patriarchs.jpg",
+  "c": "The Cave of the Patriarchs in Hebron. Hebron was given to the priests, the descendants of Aaron, as a city of refuge, though its fields went to Caleb (Joshua 21:11-13).",
+  "n": "The Cave of the Patriarchs, Hebron",
+  "d": "The Cave of the Patriarchs in Hebron. Hebron was given to the priests, the descendants of Aaron, as a city of refuge, though its fields went to Caleb (Joshua 21:11-13).",
+  "a": "Photo: Djampa, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "js_jordanmoab": {
+  "k": "now",
+  "f": "여리고_맞은편_모압_평지_앞_요단_강.jpg",
+  "c": "The Jordan River near the plains of Moab (2007). The eastern tribes built “an imposing altar there by the Jordan” (Joshua 22:10) as a witness that they too belonged to the LORD.",
+  "n": "The Jordan near the plains of Moab",
+  "d": "The Jordan River near the plains of Moab (2007). The eastern tribes built “an imposing altar there by the Jordan” (Joshua 22:10) as a witness that they too belonged to the LORD.",
+  "a": "Photo: Yong Woo Park, CC0 / Wikimedia Commons"
+ },
+ "js_tibneh": {
+  "k": "dig",
+  "f": "Kh._Tibneh_(Thamnachar).jpg",
+  "c": "Khirbet Tibneh in the hills of Ephraim, often identified with Timnath-serah, Joshua’s town (1998). “They buried him in the land of his inheritance, at Timnath-serah” (Joshua 24:30).",
+  "n": "Khirbet Tibneh",
+  "d": "Khirbet Tibneh in the hills of Ephraim, often identified with Timnath-serah, Joshua’s town (1998). “They buried him in the land of his inheritance, at Timnath-serah” (Joshua 24:30).",
+  "a": "Photo: Scholasate, CC BY-SA 3.0 / Wikimedia Commons"
+ },
+ "js_balata": {
+  "k": "dig",
+  "f": "Tel_Balata_in_2022.jpg",
+  "c": "Tell Balata, ancient Shechem, in Nablus (2022). “Joshua assembled all the tribes of Israel at Shechem” (Joshua 24:1) to renew the covenant.",
+  "n": "Tell Balata, ancient Shechem",
+  "d": "Tell Balata, ancient Shechem, in Nablus (2022). “Joshua assembled all the tribes of Israel at Shechem” (Joshua 24:1) to renew the covenant.",
+  "a": "Photo: NaturalSoundsYEAH!, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "js_joshuatomb": {
+  "k": "now",
+  "f": "Joshua's_Tomb_at_Kifl_Hares.jpg",
+  "c": "The traditional tomb of Joshua at Kifl Haris in Samaria (2007), one of the places where tradition locates Timnath-serah.",
+  "n": "Joshua’s tomb at Kifl Haris",
+  "d": "The traditional tomb of Joshua at Kifl Haris in Samaria (2007), one of the places where tradition locates Timnath-serah.",
+  "a": "Photo: Shuki, CC BY 2.5 / Wikimedia Commons"
  }
 }

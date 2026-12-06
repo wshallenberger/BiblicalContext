@@ -1315,18 +1315,47 @@
    "t": "Joshua crosses the Jordan; Jericho falls",
    "d": "c. 1406 or c. 1230 BC",
    "c": "d",
-   "r": "Joshua 3-6",
-   "sum": "Israel enters Canaan and the walls of Jericho fall.",
+   "r": "Joshua 1-6",
+   "sum": "Joshua leads Israel across the Jordan on dry ground, Rahab hides the spies, and the walls of Jericho fall: “When they heard the blast of the horn, the people gave a great shout, and the wall collapsed” (Joshua 6:20).",
    "bk": [
     [
      5,
-     3,
+     1,
      6
     ],
     [
      18,
      114,
      114
+    ]
+   ],
+   "ev": 1023,
+   "go": [
+    "joshua",
+    3,
+    1
+   ]
+  },
+  {
+   "id": "js_conquest",
+   "s": "land",
+   "z": 2,
+   "t": "Ai, Gibeon, and the southern and northern campaigns",
+   "d": "Debated",
+   "c": "d",
+   "r": "Joshua 7-12",
+   "sum": "After Achan’s sin and the taking of Ai, Israel makes a treaty with Gibeon, defeats the southern kings while the sun stands still, and defeats Jabin of Hazor in the north. “Joshua waged war against all these kings for a long period of time” (Joshua 11:18).",
+   "ev": 1033,
+   "go": [
+    "joshua",
+    10,
+    1
+   ],
+   "bk": [
+    [
+     5,
+     7,
+     12
     ]
    ]
   },
@@ -1338,12 +1367,41 @@
    "d": "Debated",
    "c": "d",
    "r": "Joshua 13-21",
-   "sum": "Each tribe receives its territory.",
+   "sum": "Eleazar and Joshua divide the land by lot at Gilgal and Shiloh, Caleb receives Hebron, and the cities of refuge and Levite towns are set apart. “Not one of all the LORD’s good promises to the house of Israel had failed; everything was fulfilled” (Joshua 21:45).",
    "bk": [
     [
      5,
      13,
      21
+    ]
+   ],
+   "ev": 1044,
+   "go": [
+    "joshua",
+    14,
+    1
+   ]
+  },
+  {
+   "id": "js_shechem",
+   "s": "land",
+   "z": 2,
+   "t": "The covenant at Shechem; Joshua dies",
+   "d": "Debated",
+   "c": "d",
+   "r": "Joshua 22-24",
+   "sum": "The aged Joshua gathers Israel at Shechem and calls them to choose: “As for me and my house, we will serve the LORD!” (Joshua 24:15). He dies at 110 and is buried at Timnath-serah.",
+   "ev": 1051,
+   "go": [
+    "joshua",
+    24,
+    1
+   ],
+   "bk": [
+    [
+     5,
+     22,
+     24
     ]
    ]
   },

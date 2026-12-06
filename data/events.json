@@ -20411,5 +20411,741 @@
    "dt_signorelli",
    "dt_nebochurch"
   ]
+ },
+ {
+  "i": 1021,
+  "t": "Joshua commissioned",
+  "p": "Shittim on the plains of Moab",
+  "la": 31.84,
+  "ln": 35.66,
+  "r": [
+   [
+    "joshua",
+    1,
+    1,
+    1,
+    18
+   ]
+  ],
+  "rs": "Josh1:1-18",
+  "s": "After Moses’ death God tells Joshua to lead Israel across the Jordan. \"Have I not commanded you to be strong and courageous? Do not be afraid; do not be discouraged, for the LORD your God is with you wherever you go.'\"",
+  "n": "Shittim, or Abel-shittim, was Israel’s last camp on the plains of Moab; it is often placed at Tell el-Hammam, and the pin is approximate.",
+  "im": [
+   "js_sanctuary",
+   "js_cedars"
+  ]
+ },
+ {
+  "i": 1022,
+  "t": "Rahab hides the spies",
+  "p": "Jericho",
+  "la": 31.871,
+  "ln": 35.444,
+  "r": [
+   [
+    "joshua",
+    2,
+    1,
+    2,
+    24
+   ]
+  ],
+  "rs": "Josh2:1-24",
+  "s": "Two spies lodge with Rahab, who hides them and confesses the LORD. \"When we heard this, our hearts melted and everyone's courage failed because of you, for the LORD your God is God in the heavens above and on the earth below.\"",
+  "n": "Ancient Jericho is Tell es-Sultan, by the spring on the west edge of modern Jericho.",
+  "im": [
+   "js_rahab",
+   "js_scarlet"
+  ]
+ },
+ {
+  "i": 1023,
+  "t": "Israel crosses the Jordan",
+  "p": "The Jordan opposite Jericho",
+  "la": 31.84,
+  "ln": 35.54,
+  "r": [
+   [
+    "joshua",
+    3,
+    1,
+    3,
+    17
+   ]
+  ],
+  "rs": "Josh3:1-17",
+  "s": "The waters stop upstream at Adam when the priests step in. \"The priests carrying the ark of the covenant of the LORD stood firm on dry ground in the middle of the Jordan, while all Israel crossed over the dry ground, until the entire nation had crossed the Jordan.\"",
+  "n": "The crossing was opposite Jericho; the waters stood up at Adam, usually placed at Tell ed-Damiyeh about 30 km upstream.",
+  "im": [
+   "js_jordandry",
+   "js_jordanriver"
+  ]
+ },
+ {
+  "i": 1024,
+  "t": "Twelve stones at Gilgal",
+  "p": "Gilgal",
+  "la": 31.86,
+  "ln": 35.49,
+  "r": [
+   [
+    "joshua",
+    4,
+    1,
+    4,
+    24
+   ]
+  ],
+  "rs": "Josh4:1-24",
+  "s": "Stones from the riverbed are set up as a memorial. \"you are to tell them, 'Israel crossed the Jordan on dry ground.'\"",
+  "n": "The site of Gilgal is not known; several places east of Jericho have been suggested, and the pin is approximate.",
+  "im": [
+   "js_crossing",
+   "js_plain"
+  ]
+ },
+ {
+  "i": 1025,
+  "t": "Circumcision and Passover at Gilgal",
+  "p": "Gilgal",
+  "la": 31.86,
+  "ln": 35.49,
+  "r": [
+   [
+    "joshua",
+    5,
+    1,
+    5,
+    12
+   ]
+  ],
+  "rs": "Josh5:1-12",
+  "s": "The new generation is circumcised, keeps Passover, and the manna stops. \"Then the LORD said to Joshua, 'Today I have rolled away the reproach of Egypt from you.' So that place has been called Gilgal to this day.\"",
+  "n": "The site of Gilgal is not known; several places east of Jericho have been suggested, and the pin is approximate.",
+  "im": [
+   "js_palms",
+   "js_crossing"
+  ]
+ },
+ {
+  "i": 1026,
+  "t": "The Commander of the LORD’s army",
+  "p": "Near Jericho",
+  "la": 31.871,
+  "ln": 35.444,
+  "r": [
+   [
+    "joshua",
+    5,
+    13,
+    5,
+    15
+   ]
+  ],
+  "rs": "Josh5:13-15",
+  "s": "\"'Neither,' He replied. 'I have now come as Commander of the LORD's army.' Then Joshua fell facedown in reverence and asked Him, 'What does my Lord have to say to His servant?'\" \"The Commander of the LORD's army replied, 'Take off your sandals, for the place where you are standing is holy.' And Joshua did so.\"",
+  "n": "The meeting took place near Jericho; the pin is approximate.",
+  "im": [
+   "js_commander",
+   "js_palms"
+  ]
+ },
+ {
+  "i": 1027,
+  "t": "The walls of Jericho fall",
+  "p": "Jericho",
+  "la": 31.871,
+  "ln": 35.444,
+  "r": [
+   [
+    "joshua",
+    6,
+    1,
+    6,
+    21
+   ]
+  ],
+  "rs": "Josh6:1-21",
+  "s": "Israel marches around the city for seven days. \"So when the rams' horns sounded, the people shouted. When they heard the blast of the horn, the people gave a great shout, and the wall collapsed. Then all the people charged straight into the city and captured it.\"",
+  "n": "Excavators have long debated what remains of Jericho from Joshua’s time.",
+  "im": [
+   "js_walls",
+   "js_trumpets"
+  ]
+ },
+ {
+  "i": 1028,
+  "t": "Rahab spared",
+  "p": "Jericho",
+  "la": 31.871,
+  "ln": 35.444,
+  "r": [
+   [
+    "joshua",
+    6,
+    22,
+    6,
+    27
+   ]
+  ],
+  "rs": "Josh6:22-27",
+  "s": "\"And Joshua spared Rahab the prostitute, with her father's household and all who belonged to her, because she hid the men Joshua had sent to spy out Jericho. So she has lived among the Israelites to this day.\"",
+  "n": "Rahab and her family were brought out to live among Israel.",
+  "im": [
+   "js_sparesrahab",
+   "js_tell"
+  ]
+ },
+ {
+  "i": 1029,
+  "t": "Achan’s sin and defeat at Ai",
+  "p": "Ai and the Valley of Achor",
+  "la": 31.917,
+  "ln": 35.261,
+  "r": [
+   [
+    "joshua",
+    7,
+    1,
+    7,
+    26
+   ]
+  ],
+  "rs": "Josh7:1-26",
+  "s": "Achan takes some of the devoted things, and Israel is routed at Ai. \"Israel has sinned; they have transgressed My covenant that I commanded them, and they have taken some of what was devoted to destruction. Indeed, they have stolen and lied, and they have put these things with their own possessions.\"",
+  "n": "Ai is placed by many at et-Tell near Bethel, though that site shows no city of the Late Bronze Age; Khirbet el-Maqatir nearby has also been proposed.",
+  "im": [
+   "js_achan",
+   "js_achan2"
+  ]
+ },
+ {
+  "i": 1030,
+  "t": "Ai taken by ambush",
+  "p": "Ai",
+  "la": 31.917,
+  "ln": 35.261,
+  "r": [
+   [
+    "joshua",
+    8,
+    1,
+    8,
+    29
+   ]
+  ],
+  "rs": "Josh8:1-29",
+  "s": "Joshua holds out his lance, and the ambush takes the city. \"So Joshua burned Ai and made it a permanent heap of ruins, a desolation to this day.\"",
+  "n": "Ai is placed by many at et-Tell near Bethel, though that site shows no city of the Late Bronze Age; Khirbet el-Maqatir nearby has also been proposed.",
+  "im": [
+   "js_ai",
+   "js_burnsai"
+  ]
+ },
+ {
+  "i": 1031,
+  "t": "The law read at Mount Ebal",
+  "p": "Mount Ebal and Mount Gerizim",
+  "la": 32.233,
+  "ln": 35.273,
+  "r": [
+   [
+    "joshua",
+    8,
+    30,
+    8,
+    35
+   ]
+  ],
+  "rs": "Josh8:30-35",
+  "s": "Joshua builds an altar, writes the law on stones and reads the blessings and curses. \"Afterward, Joshua read aloud all the words of the law—the blessings and the curses—according to all that is written in the Book of the Law.\"",
+  "n": "Ebal and Gerizim face each other across the pass at Shechem (modern Nablus).",
+  "im": [
+   "js_ebalaltar",
+   "dt_ebalview"
+  ]
+ },
+ {
+  "i": 1032,
+  "t": "The Gibeonite treaty",
+  "p": "Gibeon",
+  "la": 31.847,
+  "ln": 35.185,
+  "r": [
+   [
+    "joshua",
+    9,
+    1,
+    9,
+    27
+   ]
+  ],
+  "rs": "Josh9:1-27",
+  "s": "The Gibeonites trick Israel into a treaty. \"Then the men of Israel sampled their provisions, but did not seek the counsel of the LORD.\"",
+  "n": "Gibeon is el-Jib, about 9 km northwest of Jerusalem.",
+  "im": [
+   "js_gibeonites",
+   "js_gibeon"
+  ]
+ },
+ {
+  "i": 1033,
+  "t": "The sun stands still",
+  "p": "Gibeon and the Valley of Aijalon",
+  "la": 31.84,
+  "ln": 35.02,
+  "r": [
+   [
+    "joshua",
+    10,
+    1,
+    10,
+    15
+   ]
+  ],
+  "rs": "Josh10:1-15",
+  "s": "Five Amorite kings attack Gibeon, and Joshua prays. \"On the day that the LORD gave the Amorites over to the Israelites, Joshua spoke to the LORD in the presence of Israel: 'O sun, stand still over Gibeon, O moon, over the Valley of Aijalon.'\" \"There has been no day like it before or since, when the LORD listened to the voice of a man, because the LORD fought for Israel.\"",
+  "n": "The Valley of Aijalon runs west from the hills toward the coastal plain, below Gibeon and Beth-horon.",
+  "im": [
+   "js_martin",
+   "js_aijalon"
+  ]
+ },
+ {
+  "i": 1034,
+  "t": "Hailstones on the ascent of Beth-horon",
+  "p": "The ascent of Beth-horon",
+  "la": 31.88,
+  "ln": 35.13,
+  "r": [
+   [
+    "joshua",
+    10,
+    9,
+    10,
+    11
+   ]
+  ],
+  "rs": "Josh10:9-11",
+  "s": "\"As they fled before Israel along the descent from Beth-horon to Azekah, the LORD cast down on them large hailstones from the sky, and more of them were killed by the hailstones than by the swords of the Israelites.\"",
+  "n": "The ascent of Beth-horon was the main pass from Gibeon down to the Valley of Aijalon.",
+  "im": [
+   "js_doresun",
+   "js_bethhoron"
+  ]
+ },
+ {
+  "i": 1035,
+  "t": "Five kings at Makkedah",
+  "p": "Makkedah",
+  "la": 31.62,
+  "ln": 34.88,
+  "r": [
+   [
+    "joshua",
+    10,
+    16,
+    10,
+    27
+   ]
+  ],
+  "rs": "Josh10:16-27",
+  "s": "The five kings hide in a cave and are captured. \"'Do not be afraid or discouraged,' Joshua said. 'Be strong and courageous, for the LORD will do this to all the enemies you fight.'\"",
+  "n": "Makkedah lay in the Shephelah, the foothills of Judah; its site is debated and the pin is approximate.",
+  "im": [
+   "js_fivekings",
+   "js_lachish"
+  ]
+ },
+ {
+  "i": 1036,
+  "t": "The southern campaign",
+  "p": "Lachish",
+  "la": 31.565,
+  "ln": 34.849,
+  "r": [
+   [
+    "joshua",
+    10,
+    28,
+    10,
+    43
+   ]
+  ],
+  "rs": "Josh10:28-43",
+  "s": "Joshua takes Makkedah, Libnah, Lachish, Eglon, Hebron and Debir. \"And because the LORD, the God of Israel, fought for Israel, Joshua captured all these kings and their land in one campaign.\"",
+  "n": "Tel Lachish is one of the largest mounds in the Shephelah.",
+  "im": [
+   "js_lachish",
+   "js_fivekings"
+  ]
+ },
+ {
+  "i": 1037,
+  "t": "Victory at the waters of Merom",
+  "p": "The waters of Merom",
+  "la": 33.0,
+  "ln": 35.45,
+  "r": [
+   [
+    "joshua",
+    11,
+    1,
+    11,
+    9
+   ]
+  ],
+  "rs": "Josh11:1-9",
+  "s": "Jabin of Hazor gathers the kings of the north. \"Then the LORD said to Joshua, 'Do not be afraid of them, for by this time tomorrow I will deliver all of them slain before Israel. You are to hamstring their horses and burn up their chariots.'\"",
+  "n": "The waters of Merom are usually placed in Upper Galilee, west of Hazor; the pin is approximate.",
+  "im": [
+   "js_horses",
+   "js_hazor"
+  ]
+ },
+ {
+  "i": 1038,
+  "t": "Hazor burned",
+  "p": "Hazor",
+  "la": 33.017,
+  "ln": 35.568,
+  "r": [
+   [
+    "joshua",
+    11,
+    10,
+    11,
+    23
+   ]
+  ],
+  "rs": "Josh11:10-23",
+  "s": "\"At that time Joshua turned back and captured Hazor and put its king to the sword, because Hazor was formerly the head of all these kingdoms.\" \"So Joshua took the entire land, in keeping with all that the LORD had spoken to Moses. And Joshua gave it as an inheritance to Israel according to the allotments to their tribes. Then the land had rest from war.\"",
+  "n": "Tel Hazor, north of the Sea of Galilee, was the largest city in Canaan.",
+  "im": [
+   "js_hazor",
+   "js_giants"
+  ]
+ },
+ {
+  "i": 1039,
+  "t": "Thirty-one kings defeated",
+  "p": "Megiddo and the land west of the Jordan",
+  "la": 32.585,
+  "ln": 35.185,
+  "r": [
+   [
+    "joshua",
+    12,
+    1,
+    12,
+    24
+   ]
+  ],
+  "rs": "Josh12:1-24",
+  "s": "A list of the kings defeated east and west of the Jordan. \"and the king of Tirzah, one. So there were thirty-one kings in all.\"",
+  "n": "The pin marks Megiddo, one of the cities on the list.",
+  "im": [
+   "js_kings31",
+   "js_megiddo"
+  ]
+ },
+ {
+  "i": 1040,
+  "t": "Caleb receives Hebron",
+  "p": "Hebron",
+  "la": 31.535,
+  "ln": 35.098,
+  "r": [
+   [
+    "joshua",
+    14,
+    6,
+    14,
+    15
+   ]
+  ],
+  "rs": "Josh14:6-15",
+  "s": "At eighty-five Caleb asks for the hill country of the Anakim. \"Now therefore give me this hill country that the LORD promised me on that day, for you yourself heard then that the Anakim were there, with great and fortified cities. Perhaps with the LORD's help I will drive them out, as the LORD has spoken.'\"",
+  "n": "Hebron lies in the highest hills of Judah, south of Jerusalem.",
+  "im": [
+   "js_caleb",
+   "js_mamre"
+  ]
+ },
+ {
+  "i": 1041,
+  "t": "Othniel takes Debir",
+  "p": "Debir",
+  "la": 31.46,
+  "ln": 35.02,
+  "r": [
+   [
+    "joshua",
+    15,
+    13,
+    15,
+    19
+   ]
+  ],
+  "rs": "Josh15:13-19",
+  "s": "Othniel captures Debir and marries Acsah, who asks for springs. \"'Give me a blessing,' she answered. 'Since you have given me land in the Negev, give me springs of water as well.' So Caleb gave her both the upper and lower springs.\"",
+  "n": "Debir is placed by many at Khirbet Rabud southwest of Hebron.",
+  "im": [
+   "js_achsah",
+   "js_dvir"
+  ]
+ },
+ {
+  "i": 1042,
+  "t": "Gezer not driven out",
+  "p": "Gezer",
+  "la": 31.859,
+  "ln": 34.92,
+  "r": [
+   [
+    "joshua",
+    16,
+    1,
+    16,
+    10
+   ]
+  ],
+  "rs": "Josh16:1-10",
+  "s": "Ephraim receives its land, but the Canaanites of Gezer stay. \"But they did not drive out the Canaanites who lived in Gezer. So the Canaanites dwell among the Ephraimites to this day, but they are forced laborers.\"",
+  "n": "Tel Gezer guards the road from the coast up to Jerusalem.",
+  "im": [
+   "js_lotter",
+   "js_gezer"
+  ]
+ },
+ {
+  "i": 1043,
+  "t": "The daughters of Zelophehad",
+  "p": "Manasseh, near Shechem",
+  "la": 32.213,
+  "ln": 35.282,
+  "r": [
+   [
+    "joshua",
+    17,
+    1,
+    17,
+    18
+   ]
+  ],
+  "rs": "Josh17:1-18",
+  "s": "\"They approached Eleazar the priest, Joshua son of Nun, and the leaders, and said, 'The LORD commanded Moses to give us an inheritance among our brothers.' So Joshua gave them an inheritance among their father's brothers, in keeping with the command of the LORD.\"",
+  "n": "Manasseh’s land west of the Jordan lay around Shechem; the pin is approximate.",
+  "im": [
+   "js_divide",
+   "js_shechem"
+  ]
+ },
+ {
+  "i": 1044,
+  "t": "The tent of meeting at Shiloh",
+  "p": "Shiloh",
+  "la": 32.056,
+  "ln": 35.29,
+  "r": [
+   [
+    "joshua",
+    18,
+    1,
+    18,
+    10
+   ]
+  ],
+  "rs": "Josh18:1-10",
+  "s": "Israel assembles at Shiloh, maps the land, and casts lots. \"And Joshua cast lots for them in the presence of the LORD at Shiloh, where he distributed the land to the Israelites according to their divisions.\"",
+  "n": "Tel Shiloh lies in the hills of Ephraim north of Jerusalem, where the tent of meeting stood in the time of the judges.",
+  "im": [
+   "js_lots",
+   "js_shiloh"
+  ]
+ },
+ {
+  "i": 1045,
+  "t": "Dan takes Leshem",
+  "p": "Dan",
+  "la": 33.249,
+  "ln": 35.652,
+  "r": [
+   [
+    "joshua",
+    19,
+    40,
+    19,
+    48
+   ]
+  ],
+  "rs": "Josh19:40-48",
+  "s": "\"Later, when the territory of the Danites was lost to them, they went up and fought against Leshem, captured it, and put it to the sword. So they took possession of Leshem, settled there, and renamed it after their father Dan.\"",
+  "n": "Leshem, also called Laish, is Tel Dan at the springs of the Jordan.",
+  "im": [
+   "js_dan",
+   "js_canaanmap"
+  ]
+ },
+ {
+  "i": 1046,
+  "t": "Joshua receives Timnath-serah",
+  "p": "Timnath-serah",
+  "la": 32.012,
+  "ln": 35.11,
+  "r": [
+   [
+    "joshua",
+    19,
+    49,
+    19,
+    51
+   ]
+  ],
+  "rs": "Josh19:49-51",
+  "s": "\"as the LORD had commanded. They gave him the city of Timnath-serah in the hill country of Ephraim, as he requested. He rebuilt the city and settled in it.\"",
+  "n": "Timnath-serah is usually placed at Khirbet Tibneh in the hills of Ephraim.",
+  "im": [
+   "js_tibneh",
+   "js_loggia"
+  ]
+ },
+ {
+  "i": 1047,
+  "t": "The cities of refuge",
+  "p": "Kedesh, Shechem and Hebron",
+  "la": 33.112,
+  "ln": 35.531,
+  "r": [
+   [
+    "joshua",
+    20,
+    1,
+    20,
+    9
+   ]
+  ],
+  "rs": "Josh20:1-9",
+  "s": "\"so that anyone who kills another unintentionally or accidentally may flee there. These will be your refuge from the avenger of blood.\"",
+  "n": "The pin marks Kedesh in Galilee, the northernmost of the six cities.",
+  "im": [
+   "js_refuge",
+   "js_kedesh"
+  ]
+ },
+ {
+  "i": 1048,
+  "t": "Every promise fulfilled",
+  "p": "Shiloh",
+  "la": 32.056,
+  "ln": 35.29,
+  "r": [
+   [
+    "joshua",
+    21,
+    1,
+    21,
+    45
+   ]
+  ],
+  "rs": "Josh21:1-45",
+  "s": "The Levites receive forty-eight towns. \"Not one of all the LORD's good promises to the house of Israel had failed; everything was fulfilled.\"",
+  "n": "Tel Shiloh lies in the hills of Ephraim north of Jerusalem, where the tent of meeting stood in the time of the judges.",
+  "im": [
+   "js_costume",
+   "js_hebron"
+  ]
+ },
+ {
+  "i": 1049,
+  "t": "The altar of witness",
+  "p": "Geliloth by the Jordan",
+  "la": 31.84,
+  "ln": 35.54,
+  "r": [
+   [
+    "joshua",
+    22,
+    10,
+    22,
+    34
+   ]
+  ],
+  "rs": "Josh22:10-34",
+  "s": "The eastern tribes build an altar by the Jordan, and war is averted. \"So the Reubenites and Gadites named the altar Witness, for they said, 'It is a witness between us that the LORD is God.'\"",
+  "n": "The site of Geliloth by the Jordan is unknown; the pin is approximate.",
+  "im": [
+   "js_drawingriver",
+   "js_jordanmoab"
+  ]
+ },
+ {
+  "i": 1050,
+  "t": "Joshua’s farewell to the leaders",
+  "p": "Probably Shiloh",
+  "la": 32.056,
+  "ln": 35.29,
+  "r": [
+   [
+    "joshua",
+    23,
+    1,
+    23,
+    16
+   ]
+  ],
+  "rs": "Josh23:1-16",
+  "s": "\"Now behold, today I am going the way of all the earth, and you know with all your heart and soul that not one of the good promises the LORD your God made to you has failed. Everything was fulfilled for you; not one promise has failed.\"",
+  "n": "The place is not named; the pin stands at Shiloh, where the tent of meeting stood.",
+  "im": [
+   "js_exhort",
+   "js_tibneh"
+  ]
+ },
+ {
+  "i": 1051,
+  "t": "The covenant at Shechem",
+  "p": "Shechem",
+  "la": 32.213,
+  "ln": 35.282,
+  "r": [
+   [
+    "joshua",
+    24,
+    1,
+    24,
+    28
+   ]
+  ],
+  "rs": "Josh24:1-28",
+  "s": "\"But if it is unpleasing in your sight to serve the LORD, then choose for yourselves this day whom you will serve, whether the gods your fathers served beyond the Euphrates, or the gods of the Amorites in whose land you are living. As for me and my house, we will serve the LORD!'\"",
+  "n": "Ancient Shechem is Tell Balata in Nablus, between Mount Ebal and Mount Gerizim.",
+  "im": [
+   "js_covenant",
+   "js_balata"
+  ]
+ },
+ {
+  "i": 1052,
+  "t": "Joshua dies; Joseph’s bones buried",
+  "p": "Timnath-serah and Shechem",
+  "la": 32.012,
+  "ln": 35.11,
+  "r": [
+   [
+    "joshua",
+    24,
+    29,
+    24,
+    33
+   ]
+  ],
+  "rs": "Josh24:29-33",
+  "s": "\"Some time later, Joshua son of Nun, the servant of the LORD, died at the age of 110.\" \"Israel had served the LORD throughout the days of Joshua and of the elders who outlived him and who had experienced all the works that the LORD had done for Israel.\"",
+  "n": "Joshua was buried at Timnath-serah; another tradition places his tomb at Kifl Haris. Joseph’s bones were buried at Shechem.",
+  "im": [
+   "js_joshuatomb",
+   "js_tibneh"
+  ]
  }
 ]

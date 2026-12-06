@@ -1,0 +1,241 @@
+{
+ "book": "Joshua",
+ "chapter": 20,
+ "title": "The Cities of Refuge",
+ "translation": "BSB",
+ "verses": [
+  {
+   "num": 1,
+   "text": "Then the LORD said to Joshua,"
+  },
+  {
+   "num": 2,
+   "text": "\"Tell the Israelites to designate the cities of refuge, as I instructed you through Moses,"
+  },
+  {
+   "num": 3,
+   "text": "so that anyone who kills another unintentionally or accidentally may flee there. These will be your refuge from the avenger of blood."
+  },
+  {
+   "num": 4,
+   "text": "When someone flees to one of these cities, stands at the entrance of the city gate, and states his case before its elders, they are to bring him into the city and give him a place to live among them."
+  },
+  {
+   "num": 5,
+   "text": "Now if the avenger of blood pursues him, they must not surrender the manslayer into his hand, because that man killed his neighbor accidentally without prior malice."
+  },
+  {
+   "num": 6,
+   "text": "He is to stay in that city until he stands trial before the assembly and until the death of the high priest serving at that time. Then the manslayer may return to his own home in the city from which he fled.\""
+  },
+  {
+   "num": 7,
+   "text": "So they set apart Kedesh in Galilee in the hill country of Naphtali, Shechem in the hill country of Ephraim, and Kiriath-arba (that is, Hebron) in the hill country of Judah."
+  },
+  {
+   "num": 8,
+   "text": "And beyond the Jordan, east of Jericho, they designated Bezer on the wilderness plateau from the tribe of Reuben, Ramoth in Gilead from the tribe of Gad, and Golan in Bashan from the tribe of Manasseh."
+  },
+  {
+   "num": 9,
+   "text": "These are the cities appointed for all the Israelites and foreigners among them, so that anyone who kills a person unintentionally may flee there and not die by the hand of the avenger of blood prior to standing trial before the assembly."
+  }
+ ],
+ "context": {
+  "author": "Joshua names no author. It says that Joshua “recorded these things in the Book of the Law of God” (Joshua 24:26), and Jewish tradition credits most of the book to Joshua, with the account of his death added by others. Many scholars see it as part of a history running from Deuteronomy to Kings, shaped over a long time and completed during or after the exile.",
+  "genre": "Boundary lists and narrative: the land divided among the tribes (Joshua 13-21)",
+  "audience": "Israel, each tribe and family with its inheritance",
+  "mapLabel": "DIVIDING THE LAND",
+  "setting": "God tells Joshua, “Tell the Israelites to designate the cities of refuge, as I instructed you through Moses” (v.2), “so that anyone who kills another unintentionally or accidentally may flee there. These will be your refuge from the avenger of blood” (v.3). The one who flees “stands at the entrance of the city gate, and states his case before its elders” (v.4), and they take him in. The avenger of blood may not take him, “because that man killed his neighbor accidentally without prior malice” (v.5). “He is to stay in that city until he stands trial before the assembly and until the death of the high priest serving at that time” (v.6), and then he may go home. Six cities are chosen, three on each side of the Jordan. West: “Kedesh in Galilee in the hill country of Naphtali, Shechem in the hill country of Ephraim, and Kiriath-arba (that is, Hebron) in the hill country of Judah” (v.7). East: Bezer, Ramoth in Gilead and Golan in Bashan (v.8). They are “for all the Israelites and foreigners among them” (v.9).",
+  "custom": "In the ancient world a killing was often answered by the nearest male relative, the go’el or ‘redeemer,’ whose duty was to avenge the blood of his kin. The cities of refuge limited this: a person who killed by accident could flee to safety, have his case heard, and live. The cities were spread so that one was within reach from anywhere in the land, north, center and south on both sides of the Jordan. The death of the high priest released the manslayer, as though that death closed the case. Later Jewish tradition says roads to the cities were kept clear and marked with signs reading ‘Refuge.’",
+  "timelineImmediate": "Chapter 21 lists the forty-eight towns given to the Levites and ends with God’s promises fulfilled.",
+  "timelineBible": "Hebrews uses the picture: “we who have fled to take hold of the hope set before us may be strongly encouraged” (Hebrews 6:18). “God is our refuge and strength, an ever-present help in times of trouble” (Psalm 46:1). Many readers see Christ in the cities of refuge and in the high priest whose death set the manslayer free: “there is now no condemnation for those who are in Christ Jesus” (Romans 8:1).",
+  "translation": [
+   {
+    "english": "refuge",
+    "greek": "מִקְלָט (miqlat)",
+    "verseRef": "v.3",
+    "meaning": "A refuge, an asylum, a place of safety.",
+    "gloss": "Refuge",
+    "strongs": "H4733",
+    "lang": "Hebrew"
+   },
+   {
+    "english": "avenger",
+    "greek": "גָּאַל (goel)",
+    "verseRef": "v.3",
+    "meaning": "A kinsman-redeemer; the relative who buys back land, redeems a relative from slavery, or avenges blood. Boaz is Ruth’s goel.",
+    "gloss": "Redeemer, avenger",
+    "strongs": "H1350",
+    "lang": "Hebrew"
+   },
+   {
+    "english": "unintentionally",
+    "greek": "שְׁגָגָה (shegagah)",
+    "verseRef": "v.3",
+    "meaning": "An error, an unintentional sin, a mistake made without knowing.",
+    "gloss": "Unintentional",
+    "strongs": "H7684",
+    "lang": "Hebrew"
+   }
+  ],
+  "gospelParallels": [
+   {
+    "ref": "Hebrews 6:17-20",
+    "note": "We who have fled for refuge."
+   },
+   {
+    "ref": "Romans 8:1-4",
+    "note": "No condemnation."
+   },
+   {
+    "ref": "Hebrews 9:11-15",
+    "note": "The death of the High Priest."
+   }
+  ],
+  "otBackground": [
+   {
+    "ref": "Numbers 35:9-28",
+    "note": "The law of the cities of refuge."
+   },
+   {
+    "ref": "Deuteronomy 19:1-13",
+    "note": "Roads to refuge."
+   },
+   {
+    "ref": "Psalm 46:1-3",
+    "note": "God is our refuge."
+   }
+  ],
+  "mapCoords": {
+   "lat": 33.112,
+   "lng": 35.531,
+   "zoom": 6,
+   "placeName": "Kedesh in Galilee"
+  },
+  "overview": {
+   "summary": "God tells Joshua to set apart six cities of refuge, three on each side of the Jordan, where someone who killed by accident could flee from the avenger of blood, have his case heard, and live until the high priest’s death.",
+   "settingLine": "Six cities from Kedesh in Galilee to Hebron, and three east of the Jordan.",
+   "placeName": "Kedesh in Galilee",
+   "history": [
+    {
+     "h": "Kedesh, Shechem and Hebron",
+     "t": "Refuge cities north, center and south."
+    },
+    {
+     "h": "Bezer, Ramoth and Golan",
+     "t": "Refuge cities east of the Jordan."
+    }
+   ],
+   "customs": [
+    {
+     "h": "The avenger of blood",
+     "t": "The nearest kinsman avenged a death."
+    },
+    {
+     "h": "The city gate",
+     "t": "Where elders heard cases."
+    }
+   ],
+   "archaeology": [
+    {
+     "h": "Tel Kedesh",
+     "t": "A large site in Upper Galilee with later Persian and Roman buildings."
+    },
+    {
+     "h": "City gates",
+     "t": "Many gates had benches where elders sat."
+    }
+   ],
+   "discussion": "God made a way of safety for people who did harm without meaning to. Where do I need to run to God for refuge?",
+   "book": "The book of Joshua · 24 chapters. Israel crosses the Jordan, takes the land under Joshua, divides it among the tribes, and renews the covenant at Shechem.",
+   "author": "Joshua and later editors, by tradition",
+   "genre": "Lists and narrative",
+   "audience": "The tribes of Israel",
+   "refNotes": {
+    "Numbers 35:9-28": "The law Joshua carried out",
+    "Deuteronomy 19:1-13": "The cities spread across the land",
+    "Psalm 46:1-3": "God Himself as refuge"
+   },
+   "peoplePlaces": [
+    {
+     "n": "The manslayer",
+     "d": "Who killed without intent"
+    },
+    {
+     "n": "The avenger of blood",
+     "d": "The nearest relative of the dead"
+    },
+    {
+     "n": "The elders of the city",
+     "d": "Who heard the case"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "v.1-6",
+     "label": "The law of refuge"
+    },
+    {
+     "when": "v.7",
+     "label": "Three cities west of the Jordan"
+    },
+    {
+     "when": "v.8-9",
+     "label": "Three cities east of the Jordan"
+    }
+   ]
+  },
+  "biblePlaces": [
+   {
+    "name": "Kedesh in Galilee",
+    "lat": 33.112,
+    "lng": 35.531,
+    "verses": [
+     7
+    ],
+    "slug": "kedesh"
+   },
+   {
+    "name": "Shechem (Tell Balata)",
+    "lat": 32.213,
+    "lng": 35.282,
+    "verses": [
+     7
+    ],
+    "slug": "shechem"
+   },
+   {
+    "name": "Hebron (Kiriath-arba)",
+    "lat": 31.535,
+    "lng": 35.098,
+    "verses": [
+     7
+    ],
+    "slug": "hebron"
+   },
+   {
+    "name": "Gilead, east of the Jordan",
+    "lat": 32.1,
+    "lng": 35.8,
+    "verses": [
+     8
+    ],
+    "slug": "gilead"
+   }
+  ],
+  "biblePlacesCredit": "Place positions are approximate.",
+  "biblePlacesRadius": 0.8,
+  "sparkNotes": "Tell the Israelites to designate the cities of refuge, as I instructed you through Moses, so that anyone who kills another unintentionally or accidentally may flee there. These will be your refuge from the avenger of blood. When someone flees to one of these cities, stands at the entrance of the city gate, and states his case before its elders, they are to bring him into the city and give him a place to live among them. Now if the avenger of blood pursues him, they must not surrender the manslayer into his hand, because that man killed his neighbor accidentally without prior malice. He is to stay in that city until he stands trial before the assembly and until the death of the high priest serving at that time. Then the manslayer may return to his own home in the city from which he fled. So they set apart Kedesh in Galilee in the hill country of Naphtali, Shechem in the hill country of Ephraim, and Kiriath-arba (that is, Hebron) in the hill country of Judah. And beyond the Jordan, east of Jericho, they designated Bezer on the wilderness plateau from the tribe of Reuben, Ramoth in Gilead from the tribe of Gad, and Golan in Bashan from the tribe of Manasseh. These are the cities appointed for all the Israelites and foreigners among them, so that anyone who kills a person unintentionally may flee there and not die by the hand of the avenger of blood prior to standing trial before the assembly.",
+  "historicalImage": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Foster_Story_OTB_173_FleeingToTheCityOfRefuge.jpg",
+   "caption": "Fleeing to the City of Refuge, from Charles Foster’s The Story of the Bible (1884). Joshua names the six cities, so that anyone who kills a person accidentally “may flee there” (Joshua 20:3).",
+   "credit": "Illustrator for Charles Foster, The Story of the Bible (1884), public domain / Wikimedia Commons"
+  },
+  "currentImage": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/109597_the_roman_temple_of_kadesh_naphtali_in_the_east_of_PikiWiki_Israel.jpg",
+   "caption": "The Roman temple at Tel Kedesh in Upper Galilee (2017). Kedesh in Galilee was the northernmost city of refuge west of the Jordan (Joshua 20:7).",
+   "credit": "Photo: Shlomo Roded, CC BY 2.5 / Wikimedia Commons"
+  }
+ }
+}
