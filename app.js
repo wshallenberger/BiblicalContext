@@ -4447,7 +4447,7 @@ const MAP_TST = Bk.map(Bk.testament);
 let EVENTS = null, EV_BY_ID = {};
 let mapMain = null, mapMainReady = false, mapStyleFailed = false;
 let mapF = { tst: 'all', book: 'all', chapter: 'all', from: 1, to: 9999 };
-let mapMaxI = 924;       // number of the last event (set when events load)
+let mapMaxI = 982;       // number of the last event (set when events load)
 let mapStory = '';       // '' or a story id (see MAP_STORIES): draws the path and numbers the stops
 // a story is never carried over from an earlier visit: the map always opens with no filters
 // Stories follow one life through the events, in order. More can be added (Life of Paul comes with Acts).
@@ -4569,6 +4569,10 @@ const MAP_STORIES = [
     key: Array.from({ length: 924 - 900 }, (_, k) => 901 + k),
     short: [901, 903, 905, 906, 908, 909, 910, 912, 913, 914, 915, 916, 917, 918, 919, 920, 922, 924],
     blurb: 'All 36 chapters. Numbers begins in the camp at Mount Sinai (the pins stand at Jebel Musa, the traditional site) and follows Israel on the march: to Taberah and Hazeroth, whose sites are uncertain, to Kadesh on the edge of Canaan, where the spies went up to Hebron and the people refused to enter. Many of the forty years are tied to Kadesh, usually placed at Ein el-Qudeirat. The route then turns around Edom to Mount Hor (Jabal Harun by tradition), the bronze snake on the road south, and north past the Arnon to Heshbon and Bashan. The last chapters are set on the plains of Moab across the Jordan from Jericho: Balaam on the heights of Pisgah and Peor, the sin at Shittim, the second census, the war with Midian and the eastern tribes in Gilead. Numbers show the order of the book.' },
+  { id: 'deuteronomy', name: 'Deuteronomy', color: '#3f6b6b', ready: true, match: e => typeof e.i === 'number' && e.i > 960 && e.i <= 1020 && !e.bg,
+    key: Array.from({ length: 982 - 960 }, (_, k) => 961 + k),
+    short: [961, 962, 965, 966, 968, 969, 970, 972, 973, 975, 976, 978, 979, 980, 982],
+    blurb: 'All 34 chapters. Deuteronomy is Moses’ farewell, spoken on the plains of Moab across the Jordan from Jericho, so many pins stand there. The story pins follow his memories: Horeb (Jebel Musa by tradition), Kadesh-barnea, the road past Seir, and the victories over Sihon at Jahaz and Og at Edrei in Bashan. Other pins look ahead to places in the land: Gerizim and Ebal at Shechem, and Jerusalem, the place God later chose. The last pin is Mount Nebo, where Moses died. Numbers show the order of the book.' },
   { id: 'isaiah', name: 'Isaiah', color: '#6b4f7a', ready: true, match: e => typeof e.i === 'number' && e.i > 790 && e.i <= 850 && !e.bg,
     key: Array.from({ length: 813 - 790 }, (_, k) => 791 + k),
     short: [791, 792, 794, 795, 797, 798, 799, 800, 802, 804, 805, 807, 808, 809, 811, 813],
@@ -4646,6 +4650,9 @@ const MAP_PERIODS = [
   { n: 'Numbers: counted at Sinai (1-10)', a: 901, b: 905 },
   { n: 'Numbers: the wilderness years (11-20)', a: 906, b: 913 },
   { n: 'Numbers: to the plains of Moab (21-36)', a: 914, b: 924 },
+  { n: 'Deuteronomy: remembering the journey (1-11)', a: 961, b: 972 },
+  { n: 'Deuteronomy: laws for the land (12-26)', a: 973, b: 975 },
+  { n: 'Deuteronomy: covenant and farewell (27-34)', a: 976, b: 982 },
   { n: 'Isaiah: Judah, Immanuel and the King (1-12)', a: 791, b: 799 },
   { n: 'Isaiah: the burdens against the nations (13-23)', a: 800, b: 808 },
   { n: 'Isaiah: the apocalypse and the woes (24-30)', a: 809, b: 813 },
@@ -4810,7 +4817,7 @@ function mapRangeLabel() {
   if (bar) { bar.style.left = ((mapF.from - 1) / span * 100) + '%'; bar.style.right = (100 - (Math.min(mapF.to, mapMaxI) - 1) / span * 100) + '%'; }
 }
 const MAP_STORY_GROUPS = [
-  { k: 'ot', n: 'Old Testament', ids: ['genesis', 'exodus', 'leviticus', 'numbers', 'psalms', 'proverbs', 'ecclesiastes', 'isaiah'] },
+  { k: 'ot', n: 'Old Testament', ids: ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 'psalms', 'proverbs', 'ecclesiastes', 'isaiah'] },
   { k: 'jesus', n: 'Jesus and the early church', ids: ['jesus', 'acts', 'paul'] },
   { k: 'paul', n: 'Paul’s letters', ids: ['romans', '1cor', '2cor', 'gal', 'eph', 'phil', 'col', 'th1', 'th2', 'tim1', 'tim2', 'titus', 'philemon'] },
   { k: 'other', n: 'Hebrews to Revelation', ids: ['hebrews', 'james', '1peter', '2peter', '1john', '2john', '3john', 'jude', 'revelation'] }

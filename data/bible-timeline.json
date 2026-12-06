@@ -1263,6 +1263,29 @@
    ]
   },
   {
+   "id": "dt_speeches",
+   "s": "exodus",
+   "z": 2,
+   "t": "Moses’ speeches on the plains of Moab",
+   "d": "Debated",
+   "c": "d",
+   "r": "Deuteronomy 1-30",
+   "sum": "In the fortieth year Moses retells Israel’s journey, repeats the Ten Commandments and the Shema, explains the law for life in the land, and sets before the people life and death: “Therefore choose life” (Deuteronomy 30:19).",
+   "ev": 961,
+   "go": [
+    "deuteronomy",
+    1,
+    1
+   ],
+   "bk": [
+    [
+     4,
+     1,
+     30
+    ]
+   ]
+  },
+  {
    "id": "deut",
    "s": "exodus",
    "z": 2,
@@ -1277,6 +1300,12 @@
      31,
      34
     ]
+   ],
+   "ev": 982,
+   "go": [
+    "deuteronomy",
+    34,
+    1
    ]
   },
   {

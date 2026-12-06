@@ -1,0 +1,255 @@
+{
+ "book": "Deuteronomy",
+ "chapter": 34,
+ "title": "The Death of Moses",
+ "translation": "BSB",
+ "verses": [
+  {
+   "num": 1,
+   "text": "Then Moses went up from the plains of Moab to Mount Nebo, to the top of Pisgah, which faces Jericho. And the LORD showed him the whole land—from Gilead as far as Dan,"
+  },
+  {
+   "num": 2,
+   "text": "all of Naphtali, the land of Ephraim and Manasseh, all the land of Judah as far as the Western Sea,"
+  },
+  {
+   "num": 3,
+   "text": "the Negev, and the region from the Valley of Jericho (the City of Palms) all the way to Zoar."
+  },
+  {
+   "num": 4,
+   "text": "And the LORD said to him, \"This is the land that I swore to give Abraham, Isaac, and Jacob when I said, 'I will give it to your descendants.' I have let you see it with your own eyes, but you will not cross into it.\""
+  },
+  {
+   "num": 5,
+   "text": "So Moses the servant of the LORD died there in the land of Moab, as the LORD had said."
+  },
+  {
+   "num": 6,
+   "text": "And He buried him in a valley in the land of Moab facing Beth-peor, and no one to this day knows the location of his grave."
+  },
+  {
+   "num": 7,
+   "text": "Moses was a hundred and twenty years old when he died, yet his eyes were not weak, and his vitality had not diminished."
+  },
+  {
+   "num": 8,
+   "text": "The Israelites grieved for Moses in the plains of Moab thirty days, until the time of weeping and mourning for Moses came to an end."
+  },
+  {
+   "num": 9,
+   "text": "Now Joshua son of Nun was filled with the spirit of wisdom because Moses had laid his hands on him. So the Israelites obeyed him and did as the LORD had commanded Moses."
+  },
+  {
+   "num": 10,
+   "text": "Since that time, no prophet has risen in Israel like Moses, whom the LORD knew face to face—"
+  },
+  {
+   "num": 11,
+   "text": "no prophet who did all the signs and wonders that the LORD sent Moses to do in the land of Egypt to Pharaoh and to all his officials and all his land,"
+  },
+  {
+   "num": 12,
+   "text": "and no prophet who performed all the mighty acts of power and awesome deeds that Moses did in the sight of all Israel."
+  }
+ ],
+ "context": {
+  "author": "Deuteronomy presents itself as Moses’ own words: “These are the words that Moses spoke to all Israel in the wilderness east of the Jordan” (Deuteronomy 1:1), and “Moses wrote down this law” (Deuteronomy 31:9). Jewish and Christian tradition credit it to Moses, with the account of his death added by another hand. Many scholars connect the book in its present form with the “Book of the Law” found in the temple under King Josiah in 622 BC (2 Kings 22).",
+  "genre": "Covenant and farewell: blessings and curses, the song and blessing of Moses, and his death (Deuteronomy 27-34)",
+  "audience": "Israel renewing the covenant before Moses dies",
+  "mapLabel": "COVENANT AND FAREWELL",
+  "setting": "“Then Moses went up from the plains of Moab to Mount Nebo, to the top of Pisgah, which faces Jericho. And the LORD showed him the whole land—from Gilead as far as Dan” (v.1), to the Western Sea, the Negev, and “the Valley of Jericho (the City of Palms) all the way to Zoar” (v.3). God says, “This is the land that I swore to give Abraham, Isaac, and Jacob … I have let you see it with your own eyes, but you will not cross into it” (v.4). “So Moses the servant of the LORD died there in the land of Moab, as the LORD had said. And He buried him in a valley in the land of Moab facing Beth-peor, and no one to this day knows the location of his grave” (vv.5-6). “Moses was a hundred and twenty years old when he died, yet his eyes were not weak, and his vitality had not diminished” (v.7). Israel mourns thirty days. “Now Joshua son of Nun was filled with the spirit of wisdom because Moses had laid his hands on him” (v.9). The book, and the Torah, closes: “Since that time, no prophet has risen in Israel like Moses, whom the LORD knew face to face” (v.10).",
+  "custom": "From Mount Nebo on a clear day you can see the Dead Sea, Jericho, the Jordan valley and the hills of Judah, sometimes as far as Jerusalem. A Byzantine church on the summit, now the Memorial Church of Moses, remembers him. That God Himself buried Moses and no one knows the grave may have kept it from becoming a shrine. Jewish tradition says Joshua wrote these last verses, since they tell of Moses’ death. The final verses look back from a later time, saying no prophet since has been like Moses.",
+  "timelineImmediate": "The story continues in the book of Joshua, as Israel crosses the Jordan into the land.",
+  "timelineBible": "Moses appeared with Elijah and Jesus on the mountain of transfiguration, at last in the land (Matthew 17:1-3). Jude mentions a dispute over Moses’ body (Jude 1:9). Hebrews says “Moses was faithful as a servant in all God’s house” (Hebrews 3:5), “But Christ is faithful as the Son over God’s house” (Hebrews 3:6).",
+  "translation": [
+   {
+    "english": "servant",
+    "greek": "עֶבֶד (eved)",
+    "verseRef": "v.5",
+    "meaning": "A servant, slave, minister. ‘Servant of the LORD’ is Moses’ highest title.",
+    "gloss": "Servant",
+    "strongs": "H5650",
+    "lang": "Hebrew"
+   },
+   {
+    "english": "spirit",
+    "greek": "רוּחַ (ruach)",
+    "verseRef": "v.9",
+    "meaning": "Spirit, breath; Joshua was filled with the spirit of wisdom.",
+    "gloss": "Spirit",
+    "strongs": "H7307",
+    "lang": "Hebrew"
+   },
+   {
+    "english": "face to face",
+    "greek": "פָּנֶה (panim)",
+    "verseRef": "v.10",
+    "meaning": "Face, presence. God knew Moses face to face.",
+    "gloss": "Face",
+    "strongs": "H6440",
+    "lang": "Hebrew"
+   }
+  ],
+  "gospelParallels": [
+   {
+    "ref": "Matthew 17:1-8",
+    "note": "Moses on the mountain with Jesus."
+   },
+   {
+    "ref": "Hebrews 3:1-6",
+    "note": "Moses the servant, Christ the Son."
+   },
+   {
+    "ref": "Jude 1:9",
+    "note": "The archangel and the body of Moses."
+   }
+  ],
+  "otBackground": [
+   {
+    "ref": "Numbers 27:12-23",
+    "note": "Moses sees the land; Joshua appointed."
+   },
+   {
+    "ref": "Joshua 1:1-9",
+    "note": "After the death of Moses."
+   },
+   {
+    "ref": "Exodus 33:7-11",
+    "note": "Face to face, as a friend."
+   }
+  ],
+  "mapCoords": {
+   "lat": 31.768,
+   "lng": 35.725,
+   "zoom": 6,
+   "placeName": "Pisgah and Mount Nebo"
+  },
+  "overview": {
+   "summary": "Moses climbs Mount Nebo, sees the whole promised land, and dies there at a hundred and twenty; God buries him in an unknown grave, Israel mourns thirty days, Joshua leads in his place, and the book closes saying no prophet has arisen in Israel like Moses, whom the LORD knew face to face.",
+   "settingLine": "Mount Nebo and the plains of Moab.",
+   "placeName": "Pisgah and Mount Nebo",
+   "history": [
+    {
+     "h": "Moses’ death",
+     "t": "At 120, with his strength undimmed."
+    },
+    {
+     "h": "Joshua",
+     "t": "Filled with the spirit of wisdom."
+    }
+   ],
+   "customs": [
+    {
+     "h": "Thirty days’ mourning",
+     "t": "As for Aaron."
+    },
+    {
+     "h": "An unknown grave",
+     "t": "God Himself buried Moses."
+    }
+   ],
+   "archaeology": [
+    {
+     "h": "Memorial Church of Moses",
+     "t": "A Byzantine church on Mount Nebo with fine mosaics."
+    },
+    {
+     "h": "View from Nebo",
+     "t": "Jericho and the Dead Sea are visible below."
+    }
+   ],
+   "discussion": "Moses saw the land but did not enter it, yet he finished faithfully. How do I want to finish what God has given me to do?",
+   "book": "The book of Deuteronomy · 34 chapters. Moses’ last words on the plains of Moab: the story retold, the law explained, the covenant renewed, and the death of Moses.",
+   "author": "Moses, by tradition",
+   "genre": "Covenant and farewell",
+   "audience": "Israel on the plains of Moab",
+   "refNotes": {
+    "Numbers 27:12-23": "The first word of this day",
+    "Joshua 1:1-9": "The story continues",
+    "Exodus 33:7-11": "What face to face meant"
+   },
+   "peoplePlaces": [
+    {
+     "n": "Moses",
+     "d": "The servant of the LORD"
+    },
+    {
+     "n": "Joshua son of Nun",
+     "d": "Who leads Israel on"
+    },
+    {
+     "n": "Israel",
+     "d": "Who mourns thirty days"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "v.1-4",
+     "label": "Moses sees the land"
+    },
+    {
+     "when": "v.5-8",
+     "label": "Moses dies"
+    },
+    {
+     "when": "v.9-12",
+     "label": "None like Moses"
+    }
+   ]
+  },
+  "biblePlaces": [
+   {
+    "name": "Pisgah and Mount Nebo",
+    "lat": 31.768,
+    "lng": 35.725,
+    "verses": [
+     1
+    ],
+    "slug": "pisgah"
+   },
+   {
+    "name": "Jericho, the City of Palms",
+    "lat": 31.871,
+    "lng": 35.444,
+    "verses": [
+     1,
+     3
+    ],
+    "slug": "jericho"
+   },
+   {
+    "name": "The valley opposite Beth-peor (approximate)",
+    "lat": 31.82,
+    "lng": 35.68,
+    "verses": [
+     6
+    ],
+    "slug": "bethpeor"
+   },
+   {
+    "name": "The plains of Moab across from Jericho, where Moses spoke",
+    "lat": 31.84,
+    "lng": 35.6,
+    "verses": [
+     5,
+     8
+    ],
+    "slug": "moab"
+   }
+  ],
+  "biblePlacesCredit": "Place positions are approximate.",
+  "biblePlacesRadius": 0.8,
+  "sparkNotes": "Then Moses went up from the plains of Moab to Mount Nebo, to the top of Pisgah, which faces Jericho. And the LORD showed him the whole land—from Gilead as far as Dan, And the LORD said to him, This is the land that I swore to give Abraham, Isaac, and Jacob when I said, 'I will give it to your descendants.' I have let you see it with your own eyes, but you will not cross into it. So Moses the servant of the LORD died there in the land of Moab, as the LORD had said. And He buried him in a valley in the land of Moab facing Beth-peor, and no one to this day knows the location of his grave. Moses was a hundred and twenty years old when he died, yet his eyes were not weak, and his vitality had not diminished. Now Joshua son of Nun was filled with the spirit of wisdom because Moses had laid his hands on him. So the Israelites obeyed him and did as the LORD had commanded Moses. Since that time, no prophet has risen in Israel like Moses, whom the LORD knew face to face— and no prophet who performed all the mighty acts of power and awesome deeds that Moses did in the sight of all Israel.",
+  "historicalImage": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Signorelli,_Luca_-_Moses%27s_Testament_and_Death_-_1481-82.jpg",
+   "caption": "The Testament and Death of Moses, by Luca Signorelli and Bartolomeo della Gatta (1481-82), a fresco in the Sistine Chapel. Moses reads the law, hands his staff to Joshua, looks at the land, and at the far left is mourned.",
+   "credit": "Luca Signorelli and Bartolomeo della Gatta (1481-82), public domain / Wikimedia Commons"
+  },
+  "currentImage": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Palm_farms_in_Jericho.jpg",
+   "caption": "Date palm plantations at Jericho (2021). From Nebo God showed Moses “the Valley of Jericho (the City of Palms) all the way to Zoar” (Deuteronomy 34:3).",
+   "credit": "Photo: MohmmadRjab, CC BY-SA 4.0 / Wikimedia Commons"
+  }
+ }
+}
