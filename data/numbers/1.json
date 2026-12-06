@@ -1,0 +1,395 @@
+{
+ "book": "Numbers",
+ "chapter": 1,
+ "title": "The First Census",
+ "translation": "BSB",
+ "verses": [
+  {
+   "num": 1,
+   "text": "On the first day of the second month of the second year after the Israelites had come out of the land of Egypt, the LORD spoke to Moses in the Tent of Meeting in the Wilderness of Sinai. He said:"
+  },
+  {
+   "num": 2,
+   "text": "\"Take a census of the whole congregation of Israel by their clans and families, listing every man by name, one by one."
+  },
+  {
+   "num": 3,
+   "text": "You and Aaron are to number those who are twenty years of age or older by their divisions—everyone who can serve in Israel's army."
+  },
+  {
+   "num": 4,
+   "text": "And one man from each tribe, the head of each family, must be there with you."
+  },
+  {
+   "num": 5,
+   "text": "These are the names of the men who are to assist you: From the tribe of Reuben, Elizur son of Shedeur;"
+  },
+  {
+   "num": 6,
+   "text": "from Simeon, Shelumiel son of Zurishaddai;"
+  },
+  {
+   "num": 7,
+   "text": "from Judah, Nahshon son of Amminadab;"
+  },
+  {
+   "num": 8,
+   "text": "from Issachar, Nethanel son of Zuar;"
+  },
+  {
+   "num": 9,
+   "text": "from Zebulun, Eliab son of Helon;"
+  },
+  {
+   "num": 10,
+   "text": "from the sons of Joseph: from Ephraim, Elishama son of Ammihud, and from Manasseh, Gamaliel son of Pedahzur;"
+  },
+  {
+   "num": 11,
+   "text": "from Benjamin, Abidan son of Gideoni;"
+  },
+  {
+   "num": 12,
+   "text": "from Dan, Ahiezer son of Ammishaddai;"
+  },
+  {
+   "num": 13,
+   "text": "from Asher, Pagiel son of Ocran;"
+  },
+  {
+   "num": 14,
+   "text": "from Gad, Eliasaph son of Deuel;"
+  },
+  {
+   "num": 15,
+   "text": "and from Naphtali, Ahira son of Enan.\""
+  },
+  {
+   "num": 16,
+   "text": "These men were appointed from the congregation; they were the leaders of the tribes of their fathers, the heads of the clans of Israel."
+  },
+  {
+   "num": 17,
+   "text": "So Moses and Aaron took these men who had been designated by name,"
+  },
+  {
+   "num": 18,
+   "text": "and on the first day of the second month they assembled the whole congregation and recorded their ancestry by clans and families, counting one by one the names of those twenty years of age or older,"
+  },
+  {
+   "num": 19,
+   "text": "just as the LORD had commanded Moses. So Moses numbered them in the Wilderness of Sinai:"
+  },
+  {
+   "num": 20,
+   "text": "From the sons of Reuben, the firstborn of Israel, according to the records of their clans and families, counting one by one the names of every male twenty years of age or older who could serve in the army,"
+  },
+  {
+   "num": 21,
+   "text": "those registered to the tribe of Reuben numbered 46,500."
+  },
+  {
+   "num": 22,
+   "text": "From the sons of Simeon, according to the records of their clans and families, counting one by one the names of every male twenty years of age or older who could serve in the army,"
+  },
+  {
+   "num": 23,
+   "text": "those registered to the tribe of Simeon numbered 59,300."
+  },
+  {
+   "num": 24,
+   "text": "From the sons of Gad, according to the records of their clans and families, counting the names of all those twenty years of age or older who could serve in the army,"
+  },
+  {
+   "num": 25,
+   "text": "those registered to the tribe of Gad numbered 45,650."
+  },
+  {
+   "num": 26,
+   "text": "From the sons of Judah, according to the records of their clans and families, counting the names of all those twenty years of age or older who could serve in the army,"
+  },
+  {
+   "num": 27,
+   "text": "those registered to the tribe of Judah numbered 74,600."
+  },
+  {
+   "num": 28,
+   "text": "From the sons of Issachar, according to the records of their clans and families, counting the names of all those twenty years of age or older who could serve in the army,"
+  },
+  {
+   "num": 29,
+   "text": "those registered to the tribe of Issachar numbered 54,400."
+  },
+  {
+   "num": 30,
+   "text": "From the sons of Zebulun, according to the records of their clans and families, counting the names of all those twenty years of age or older who could serve in the army,"
+  },
+  {
+   "num": 31,
+   "text": "those registered to the tribe of Zebulun numbered 57,400."
+  },
+  {
+   "num": 32,
+   "text": "From the sons of Joseph:"
+  },
+  {
+   "num": 33,
+   "text": "From the sons of Ephraim, according to the records of their clans and families, counting the names of all those twenty years of age or older who could serve in the army, those registered to the tribe of Ephraim numbered 40,500."
+  },
+  {
+   "num": 34,
+   "text": "And from the sons of Manasseh, according to the records of their clans and families, counting the names of all those twenty years of age or older who could serve in the army,"
+  },
+  {
+   "num": 35,
+   "text": "those registered to the tribe of Manasseh numbered 32,200."
+  },
+  {
+   "num": 36,
+   "text": "From the sons of Benjamin, according to the records of their clans and families, counting the names of all those twenty years of age or older who could serve in the army,"
+  },
+  {
+   "num": 37,
+   "text": "those registered to the tribe of Benjamin numbered 35,400."
+  },
+  {
+   "num": 38,
+   "text": "From the sons of Dan, according to the records of their clans and families, counting the names of all those twenty years of age or older who could serve in the army,"
+  },
+  {
+   "num": 39,
+   "text": "those registered to the tribe of Dan numbered 62,700."
+  },
+  {
+   "num": 40,
+   "text": "From the sons of Asher, according to the records of their clans and families, counting the names of all those twenty years of age or older who could serve in the army,"
+  },
+  {
+   "num": 41,
+   "text": "those registered to the tribe of Asher numbered 41,500."
+  },
+  {
+   "num": 42,
+   "text": "From the sons of Naphtali, according to the records of their clans and families, counting the names of all those twenty years of age or older who could serve in the army,"
+  },
+  {
+   "num": 43,
+   "text": "those registered to the tribe of Naphtali numbered 53,400."
+  },
+  {
+   "num": 44,
+   "text": "These were the men numbered by Moses and Aaron, with the assistance of the twelve leaders of Israel, each one representing his family."
+  },
+  {
+   "num": 45,
+   "text": "So all the Israelites twenty years of age or older who could serve in Israel's army were counted according to their families."
+  },
+  {
+   "num": 46,
+   "text": "And all those counted totaled 603,550."
+  },
+  {
+   "num": 47,
+   "text": "The Levites, however, were not numbered along with them by the tribe of their fathers."
+  },
+  {
+   "num": 48,
+   "text": "For the LORD had said to Moses:"
+  },
+  {
+   "num": 49,
+   "text": "\"Do not number the tribe of Levi in the census with the other Israelites."
+  },
+  {
+   "num": 50,
+   "text": "Instead, you are to appoint the Levites over the tabernacle of the Testimony, all its furnishings, and everything in it. They shall carry the tabernacle and all its articles, care for it, and camp around it."
+  },
+  {
+   "num": 51,
+   "text": "Whenever the tabernacle is to move, the Levites are to take it down, and whenever it is to be pitched, the Levites are to set it up. Any outsider who goes near it must be put to death."
+  },
+  {
+   "num": 52,
+   "text": "The Israelites are to camp by their divisions, each man in his own camp and under his own standard."
+  },
+  {
+   "num": 53,
+   "text": "But the Levites are to camp around the tabernacle of the Testimony and watch over it, so that no wrath will fall on the congregation of Israel. So the Levites are responsible for the tabernacle of the Testimony.\""
+  },
+  {
+   "num": 54,
+   "text": "Thus the Israelites did everything just as the LORD had commanded Moses."
+  }
+ ],
+ "context": {
+  "author": "Numbers names no author, but it records that “At the LORD’s command, Moses recorded the stages of their journey” (Numbers 33:2). Jewish and Christian tradition credit the five books of the Law to Moses. Many scholars think the book was compiled from older lists, laws and stories over a long time.",
+  "genre": "Law and lists: the census, the camp, the Levites and the last laws at Sinai (Numbers 1-10)",
+  "audience": "Israel organized as God’s people on the march, with His dwelling at the center",
+  "mapLabel": "THE CAMP AT SINAI",
+  "setting": "Numbers opens thirteen months after the exodus, with Israel still camped at Mount Sinai: “On the first day of the second month of the second year after the Israelites had come out of the land of Egypt, the LORD spoke to Moses in the Tent of Meeting in the Wilderness of Sinai” (v.1). God tells Moses and Aaron to count “those who are twenty years of age or older by their divisions—everyone who can serve in Israel’s army” (v.3), with a leader from each tribe to help (vv.4-16). The count goes tribe by tribe, from Reuben to Naphtali (vv.20-43), and comes to a total: “And all those counted totaled 603,550” (v.46). One tribe is left out. “The Levites, however, were not numbered along with them” (v.47), because they were set over the tabernacle to carry it, guard it and “camp around it” (v.50), “so that no wrath will fall on the congregation of Israel” (v.53).",
+  "custom": "Ancient kings counted men for war and for taxes, and in Israel a census could go badly wrong (2 Samuel 24). Here God Himself orders the count, and it is a muster of an army: men of fighting age, listed by tribe, clan and family. The English title comes from the Greek and Latin name, Numbers, after the two counts in chapters 1 and 26. The Hebrew name is Bemidbar, In the Wilderness, from the first verse, and that is what the book is about: forty years between Sinai and the promised land. The large totals have long been discussed. Some read them as they stand; others think the Hebrew word for ‘thousand’ (eleph) can also mean a clan or military unit, which would make the army smaller. Either way, the count shows that God had kept His promise to make Abraham’s family a great people.",
+  "timelineImmediate": "Chapter 2 sets out the camp: three tribes on each side of the Tent of Meeting, each under its own standard.",
+  "timelineBible": "God promised Abraham descendants “like the stars in the sky” (Genesis 22:17), and Exodus 1:7 says Israel had multiplied in Egypt. A second census in Numbers 26 counts the next generation, after the first had died in the wilderness. Jesus says the hairs of a disciple’s head are all numbered (Matthew 10:30), and Revelation 7 numbers the servants of God from each tribe of Israel.",
+  "translation": [
+   {
+    "english": "wilderness",
+    "greek": "מִדְבָּר (midbar)",
+    "verseRef": "v.1",
+    "meaning": "Wilderness, open country for grazing, the dry land between settled places. Bemidbar, In the wilderness, is the Hebrew name of the book.",
+    "gloss": "Wilderness",
+    "strongs": "H4057",
+    "lang": "Hebrew"
+   },
+   {
+    "english": "take a census",
+    "greek": "פָּקַד (paqad)",
+    "verseRef": "v.3",
+    "meaning": "To count, to muster, to visit or attend to. The same verb is used when God visits His people (Genesis 50:24).",
+    "gloss": "To count",
+    "strongs": "H6485",
+    "lang": "Hebrew"
+   },
+   {
+    "english": "army",
+    "greek": "צָבָא (tsava)",
+    "verseRef": "v.3",
+    "meaning": "An army, a host, those who go out to war. God is called the LORD of Hosts with the same word.",
+    "gloss": "Army",
+    "strongs": "H6635",
+    "lang": "Hebrew"
+   }
+  ],
+  "gospelParallels": [
+   {
+    "ref": "Matthew 10:29-31",
+    "note": "Every hair of your head is numbered."
+   },
+   {
+    "ref": "Revelation 7:4-8",
+    "note": "Twelve thousand from each tribe."
+   },
+   {
+    "ref": "Luke 2:1-5",
+    "note": "Another census, and a journey to Bethlehem."
+   }
+  ],
+  "otBackground": [
+   {
+    "ref": "Genesis 22:15-18",
+    "note": "Descendants like the stars."
+   },
+   {
+    "ref": "Exodus 30:11-16",
+    "note": "A ransom for each man counted."
+   },
+   {
+    "ref": "2 Samuel 24:1-10",
+    "note": "David’s census goes wrong."
+   }
+  ],
+  "mapCoords": {
+   "lat": 28.552,
+   "lng": 33.968,
+   "zoom": 6,
+   "placeName": "The camp in the Wilderness of Sinai (Jebel Musa by tradition; other sites are proposed)"
+  },
+  "overview": {
+   "summary": "At Sinai God has Moses and Aaron count the men of Israel able to go to war, tribe by tribe, to a total of 603,550, while the Levites are kept apart to carry and guard the tabernacle.",
+   "settingLine": "The camp in the Wilderness of Sinai, a year after leaving Egypt.",
+   "placeName": "The camp in the Wilderness of Sinai (Jebel Musa by tradition; other sites are proposed)",
+   "history": [
+    {
+     "h": "A year at Sinai",
+     "t": "Israel arrived in the third month of the first year (Exodus 19:1)."
+    },
+    {
+     "h": "Two censuses",
+     "t": "Chapters 1 and 26 count two generations."
+    }
+   ],
+   "customs": [
+    {
+     "h": "Mustering for war",
+     "t": "Men of twenty and over were counted for the army."
+    },
+    {
+     "h": "Tribe, clan, family",
+     "t": "Israel was organized in three levels of kinship."
+    }
+   ],
+   "archaeology": [
+    {
+     "h": "Military lists",
+     "t": "Lists of soldiers by unit survive from Mari and Ugarit."
+    },
+    {
+     "h": "Eleph",
+     "t": "The word for thousand may also mean a clan or unit."
+    }
+   ],
+   "discussion": "God counts His people by name, one by one. What does it mean to me that I am known by name and numbered among His people?",
+   "book": "The book of Numbers · 36 chapters. Israel counted and arranged at Sinai, the journey through the wilderness, a generation lost to unbelief, and a new generation ready on the plains of Moab.",
+   "author": "Moses, by tradition",
+   "genre": "Law and narrative",
+   "audience": "Israel at Sinai",
+   "refNotes": {
+    "Genesis 22:15-18": "The promise behind the count",
+    "Exodus 30:11-16": "The census tax",
+    "2 Samuel 24:1-10": "A census without God’s word"
+   },
+   "peoplePlaces": [
+    {
+     "n": "Moses and Aaron",
+     "d": "Who take the count"
+    },
+    {
+     "n": "Twelve tribal leaders",
+     "d": "One from each tribe"
+    },
+    {
+     "n": "The Levites",
+     "d": "Kept apart for the tabernacle"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "v.1-16",
+     "label": "Count the men of war"
+    },
+    {
+     "when": "v.17-46",
+     "label": "Tribe by tribe: 603,550"
+    },
+    {
+     "when": "v.47-54",
+     "label": "The Levites set apart"
+    }
+   ]
+  },
+  "biblePlaces": [
+   {
+    "name": "The camp in the Wilderness of Sinai (Jebel Musa by tradition; other sites are proposed)",
+    "lat": 28.552,
+    "lng": 33.968,
+    "verses": [
+     1,
+     19
+    ],
+    "slug": "sinai"
+   }
+  ],
+  "biblePlacesCredit": "Place positions are approximate.",
+  "biblePlacesRadius": 0.8,
+  "sparkNotes": "On the first day of the second month of the second year after the Israelites had come out of the land of Egypt, the LORD spoke to Moses in the Tent of Meeting in the Wilderness of Sinai. He said: Take a census of the whole congregation of Israel by their clans and families, listing every man by name, one by one. You and Aaron are to number those who are twenty years of age or older by their divisions—everyone who can serve in Israel's army. and on the first day of the second month they assembled the whole congregation and recorded their ancestry by clans and families, counting one by one the names of those twenty years of age or older, And all those counted totaled 603,550. The Levites, however, were not numbered along with them by the tribe of their fathers. Instead, you are to appoint the Levites over the tabernacle of the Testimony, all its furnishings, and everything in it. They shall carry the tabernacle and all its articles, care for it, and camp around it. But the Levites are to camp around the tabernacle of the Testimony and watch over it, so that no wrath will fall on the congregation of Israel. So the Levites are responsible for the tabernacle of the Testimony.",
+  "historicalImage": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%A9r%C3%B4me,_Jean-L%C3%A9on_-_Moses_on_Mount_Sinai_Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-1895-1900.jpg",
+   "caption": "Moses on Mount Sinai, by Jean-Léon Gérôme (1895-1900). Numbers opens a year after the exodus, with Israel still camped below the mountain: “the LORD spoke to Moses in the Tent of Meeting in the Wilderness of Sinai” (Numbers 1:1).",
+   "credit": "Jean-Léon Gérôme (1895-1900), public domain / Wikimedia Commons"
+  },
+  "currentImage": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Sinai_morning_01.jpg",
+   "caption": "Morning on Jebel Musa, the traditional Mount Sinai (2008). Israel camped below the mountain for about a year before the census of Numbers 1.",
+   "credit": "Photo: Abraham, CC BY-SA 4.0 / Wikimedia Commons"
+  }
+ }
+}

@@ -1110,6 +1110,29 @@
    ]
   },
   {
+   "id": "nu_census",
+   "s": "exodus",
+   "z": 2,
+   "t": "Israel is counted and leaves Sinai",
+   "d": "Debated",
+   "c": "d",
+   "r": "Numbers 1-10",
+   "sum": "A year after the exodus, God has Moses count the tribes and arrange them around the Tent of Meeting. Then the cloud lifts and Israel sets out from Sinai, with Moses praying, “Rise up, O LORD! May Your enemies be scattered” (Numbers 10:35).",
+   "ev": 901,
+   "go": [
+    "numbers",
+    1,
+    1
+   ],
+   "bk": [
+    [
+     3,
+     1,
+     10
+    ]
+   ]
+  },
+  {
    "id": "wilderness",
    "s": "exodus",
    "z": 2,
@@ -1138,6 +1161,104 @@
      18,
      106,
      106
+    ]
+   ],
+   "ev": 909,
+   "go": [
+    "numbers",
+    13,
+    1
+   ]
+  },
+  {
+   "id": "nu_korah",
+   "s": "exodus",
+   "z": 2,
+   "t": "Korah’s rebellion",
+   "d": "Debated",
+   "c": "d",
+   "r": "Numbers 16-17",
+   "sum": "Korah, Dathan and Abiram rise against Moses and Aaron, and the earth swallows them. Aaron’s staff then buds, blossoms and bears almonds as God’s sign of His chosen priest (Numbers 17:8).",
+   "ev": 910,
+   "go": [
+    "numbers",
+    16,
+    1
+   ],
+   "bk": [
+    [
+     3,
+     16,
+     17
+    ]
+   ]
+  },
+  {
+   "id": "nu_serpent",
+   "s": "exodus",
+   "z": 2,
+   "t": "Meribah and the bronze snake",
+   "d": "Debated",
+   "c": "d",
+   "r": "Numbers 20-21",
+   "sum": "Moses strikes the rock at Meribah and is barred from the land, Aaron dies on Mount Hor, and when snakes bite the people, “If anyone who was bitten looked at the bronze snake, he would live” (Numbers 21:9).",
+   "ev": 914,
+   "go": [
+    "numbers",
+    21,
+    1
+   ],
+   "bk": [
+    [
+     3,
+     20,
+     21
+    ]
+   ]
+  },
+  {
+   "id": "nu_balaam",
+   "s": "exodus",
+   "z": 2,
+   "t": "Balaam blesses Israel",
+   "d": "Debated",
+   "c": "d",
+   "r": "Numbers 22-24",
+   "sum": "Balak king of Moab hires Balaam to curse Israel, but God turns every curse to blessing: “A star will come forth from Jacob, and a scepter will arise from Israel” (Numbers 24:17).",
+   "ev": 917,
+   "go": [
+    "numbers",
+    22,
+    1
+   ],
+   "bk": [
+    [
+     3,
+     22,
+     24
+    ]
+   ]
+  },
+  {
+   "id": "nu_moab",
+   "s": "exodus",
+   "z": 2,
+   "t": "A new generation on the plains of Moab",
+   "d": "Debated",
+   "c": "d",
+   "r": "Numbers 26-36",
+   "sum": "After Peor a new generation is counted on the plains of Moab. Joshua is appointed to succeed Moses, and God sets the borders of the land and the cities of refuge.",
+   "ev": 919,
+   "go": [
+    "numbers",
+    26,
+    1
+   ],
+   "bk": [
+    [
+     3,
+     26,
+     36
     ]
    ]
   },

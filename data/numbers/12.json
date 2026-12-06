@@ -1,0 +1,255 @@
+{
+ "book": "Numbers",
+ "chapter": 12,
+ "title": "Miriam and Aaron Against Moses",
+ "translation": "BSB",
+ "verses": [
+  {
+   "num": 1,
+   "text": "Then Miriam and Aaron criticized Moses because of the Cushite woman he had married, for he had taken a Cushite wife."
+  },
+  {
+   "num": 2,
+   "text": "\"Does the LORD speak only through Moses?\" they said. \"Does He not also speak through us?\" And the LORD heard this."
+  },
+  {
+   "num": 3,
+   "text": "Now Moses was a very humble man, more so than any man on the face of the earth."
+  },
+  {
+   "num": 4,
+   "text": "And suddenly the LORD said to Moses, Aaron, and Miriam, \"You three, come out to the Tent of Meeting.\" So the three went out,"
+  },
+  {
+   "num": 5,
+   "text": "and the LORD came down in a pillar of cloud, stood at the entrance to the Tent, and summoned Aaron and Miriam. When both of them had stepped forward,"
+  },
+  {
+   "num": 6,
+   "text": "He said, \"Hear now My words: If there is a prophet among you, I, the LORD, will reveal Myself to him in a vision; I will speak to him in a dream."
+  },
+  {
+   "num": 7,
+   "text": "But this is not so with My servant Moses; he is faithful in all My house."
+  },
+  {
+   "num": 8,
+   "text": "I speak with him face to face, clearly and not in riddles; he sees the form of the LORD. Why then were you unafraid to speak against My servant Moses?\""
+  },
+  {
+   "num": 9,
+   "text": "So the anger of the LORD burned against them, and He departed."
+  },
+  {
+   "num": 10,
+   "text": "As the cloud lifted from above the Tent, suddenly Miriam became leprous, white as snow. Aaron turned toward her, saw that she was leprous,"
+  },
+  {
+   "num": 11,
+   "text": "and said to Moses, \"My lord, please do not hold against us this sin we have so foolishly committed."
+  },
+  {
+   "num": 12,
+   "text": "Please do not let her be like a stillborn infant whose flesh is half consumed when he comes out of his mother's womb.\""
+  },
+  {
+   "num": 13,
+   "text": "So Moses cried out to the LORD, \"O God, please heal her!\""
+  },
+  {
+   "num": 14,
+   "text": "But the LORD answered Moses, \"If her father had but spit in her face, would she not have been in disgrace for seven days? Let her be confined outside the camp for seven days; after that she may be brought back in.\""
+  },
+  {
+   "num": 15,
+   "text": "So Miriam was confined outside the camp for seven days, and the people did not move on until she was brought in again."
+  },
+  {
+   "num": 16,
+   "text": "After that, the people set out from Hazeroth and camped in the Wilderness of Paran."
+  }
+ ],
+ "context": {
+  "author": "Numbers names no author, but it records that “At the LORD’s command, Moses recorded the stages of their journey” (Numbers 33:2). Jewish and Christian tradition credit the five books of the Law to Moses. Many scholars think the book was compiled from older lists, laws and stories over a long time.",
+  "genre": "Narrative: complaints, rebellion and judgment in the wilderness (Numbers 11-21)",
+  "audience": "Israel, learning from a generation that would not trust God",
+  "mapLabel": "THE WILDERNESS",
+  "setting": "At Hazeroth, Moses’ own brother and sister turn on him. “Then Miriam and Aaron criticized Moses because of the Cushite woman he had married” (v.1), but the real complaint comes next: “Does the LORD speak only through Moses? … Does He not also speak through us?” (v.2). The writer adds: “Now Moses was a very humble man, more so than any man on the face of the earth” (v.3). God calls all three to the tent and answers for Moses. To other prophets He speaks in visions and dreams, “But this is not so with My servant Moses; he is faithful in all My house. I speak with him face to face, clearly and not in riddles” (vv.7-8). When the cloud lifts, Miriam is “leprous, white as snow” (v.10). Aaron begs Moses, and Moses prays, “O God, please heal her!” (v.13). She is shut out of the camp for seven days, “and the people did not move on until she was brought in again” (v.15).",
+  "custom": "Cush was the land south of Egypt, along the Nile in modern Sudan. Whether this wife was Zipporah the Midianite (Exodus 2:21) or a second wife is debated; either way she was a foreigner. Miriam is named first and is the one punished, which suggests she led the complaint. She was a prophet herself (Exodus 15:20) and had led the women in song at the sea. To spit in someone’s face was a deep public shame, and seven days apart was the normal time of shame or uncleanness. The whole camp waited for her, a sign of her place in Israel.",
+  "timelineImmediate": "In chapter 13 Moses sends twelve spies into Canaan from the Wilderness of Paran.",
+  "timelineBible": "Hebrews takes up God’s words: “Moses was faithful as a servant in all God’s house” (Hebrews 3:5), “But Christ is faithful as the Son over God’s house” (Hebrews 3:6). Micah names Miriam with Moses and Aaron as leaders God sent (Micah 6:4). Jesus says, “I am gentle and humble in heart” (Matthew 11:29).",
+  "translation": [
+   {
+    "english": "humble",
+    "greek": "עָנָו (anav)",
+    "verseRef": "v.3",
+    "meaning": "Humble, meek, lowly; one who does not push himself forward but waits on God.",
+    "gloss": "Humble",
+    "strongs": "H6035",
+    "lang": "Hebrew"
+   },
+   {
+    "english": "faithful",
+    "greek": "אָמַן (aman)",
+    "verseRef": "v.7",
+    "meaning": "To be firm, faithful, trustworthy. The word amen comes from it.",
+    "gloss": "Faithful",
+    "strongs": "H539",
+    "lang": "Hebrew"
+   },
+   {
+    "english": "leprous",
+    "greek": "צָרַע (tsara)",
+    "verseRef": "v.10",
+    "meaning": "To have a skin disease, the condition described in Leviticus 13.",
+    "gloss": "Leprous",
+    "strongs": "H6879",
+    "lang": "Hebrew"
+   }
+  ],
+  "gospelParallels": [
+   {
+    "ref": "Hebrews 3:1-6",
+    "note": "Moses faithful in all God’s house."
+   },
+   {
+    "ref": "Matthew 11:28-30",
+    "note": "Gentle and humble in heart."
+   },
+   {
+    "ref": "James 4:10-12",
+    "note": "Do not speak against one another."
+   }
+  ],
+  "otBackground": [
+   {
+    "ref": "Exodus 15:19-21",
+    "note": "Miriam the prophetess sings."
+   },
+   {
+    "ref": "Exodus 33:7-11",
+    "note": "Face to face, as a man speaks with his friend."
+   },
+   {
+    "ref": "Deuteronomy 24:8-9",
+    "note": "Remember what God did to Miriam."
+   }
+  ],
+  "mapCoords": {
+   "lat": 28.875,
+   "lng": 34.42,
+   "zoom": 6,
+   "placeName": "Hazeroth, perhaps Ain Hudra in Sinai"
+  },
+  "overview": {
+   "summary": "Miriam and Aaron speak against Moses over his Cushite wife and his authority, God declares that He speaks with Moses face to face, Miriam is struck with a skin disease and shut out of the camp for seven days, and Moses prays for her healing.",
+   "settingLine": "Hazeroth, on the way from Sinai to Paran.",
+   "placeName": "Hazeroth, perhaps Ain Hudra in Sinai",
+   "history": [
+    {
+     "h": "Miriam",
+     "t": "The sister who watched over baby Moses (Exodus 2:4)."
+    },
+    {
+     "h": "Cush",
+     "t": "The land south of Egypt."
+    }
+   ],
+   "customs": [
+    {
+     "h": "Spitting in the face",
+     "t": "A public shame lasting seven days."
+    },
+    {
+     "h": "Outside the camp",
+     "t": "Those with skin disease lived apart."
+    }
+   ],
+   "archaeology": [
+    {
+     "h": "Ain Hudra",
+     "t": "An oasis in eastern Sinai often matched with Hazeroth."
+    },
+    {
+     "h": "Kushite peoples",
+     "t": "Egyptian art shows Nubians from Cush."
+    }
+   ],
+   "discussion": "Moses did not defend himself; he prayed for the sister who wronged him. How do I respond when people close to me criticize me?",
+   "book": "The book of Numbers · 36 chapters. Israel counted and arranged at Sinai, the journey through the wilderness, a generation lost to unbelief, and a new generation ready on the plains of Moab.",
+   "author": "Moses, by tradition",
+   "genre": "Narrative",
+   "audience": "Israel in the wilderness",
+   "refNotes": {
+    "Exodus 15:19-21": "Miriam at her best",
+    "Exodus 33:7-11": "How God spoke with Moses",
+    "Deuteronomy 24:8-9": "Moses remembers this day"
+   },
+   "peoplePlaces": [
+    {
+     "n": "Miriam",
+     "d": "Moses’ sister, a prophetess"
+    },
+    {
+     "n": "Aaron",
+     "d": "Moses’ brother, the high priest"
+    },
+    {
+     "n": "Moses",
+     "d": "The humble servant God defends"
+    },
+    {
+     "n": "The Cushite woman",
+     "d": "Moses’ wife"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "v.1-3",
+     "label": "Miriam and Aaron complain"
+    },
+    {
+     "when": "v.4-9",
+     "label": "God speaks for Moses"
+    },
+    {
+     "when": "v.10-16",
+     "label": "Miriam shut out and restored"
+    }
+   ]
+  },
+  "biblePlaces": [
+   {
+    "name": "Hazeroth, perhaps Ain Hudra in Sinai",
+    "lat": 28.875,
+    "lng": 34.42,
+    "verses": [
+     16
+    ],
+    "slug": "hazeroth"
+   },
+   {
+    "name": "The Wilderness of Paran (approximate)",
+    "lat": 30.3,
+    "lng": 34.7,
+    "verses": [
+     16
+    ],
+    "slug": "paran"
+   }
+  ],
+  "biblePlacesCredit": "Place positions are approximate.",
+  "biblePlacesRadius": 0.8,
+  "sparkNotes": "Then Miriam and Aaron criticized Moses because of the Cushite woman he had married, for he had taken a Cushite wife. Does the LORD speak only through Moses? they said. Does He not also speak through us? And the LORD heard this. Now Moses was a very humble man, more so than any man on the face of the earth. But this is not so with My servant Moses; he is faithful in all My house. I speak with him face to face, clearly and not in riddles; he sees the form of the LORD. Why then were you unafraid to speak against My servant Moses? As the cloud lifted from above the Tent, suddenly Miriam became leprous, white as snow. Aaron turned toward her, saw that she was leprous, So Moses cried out to the LORD, O God, please heal her! So Miriam was confined outside the camp for seven days, and the people did not move on until she was brought in again.",
+  "historicalImage": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tissot_Miriam_Shut_Out_from_the_Camp.jpg",
+   "caption": "Miriam Shut Out from the Camp, by James Tissot (about 1896-1902, Jewish Museum, New York). Struck with a skin disease after speaking against Moses, “Miriam was confined outside the camp for seven days, and the people did not move on until she was brought in again” (Numbers 12:15).",
+   "credit": "James Tissot (about 1896-1902), public domain / Wikimedia Commons"
+  },
+  "currentImage": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NachalParan1.jpg",
+   "caption": "A dry wadi of Nahal Paran in the Negev. After Hazeroth “the people set out from Hazeroth and camped in the Wilderness of Paran” (Numbers 12:16), and from there Moses sent the spies.",
+   "credit": "Photo: Wilson44691, public domain / Wikimedia Commons"
+  }
+ }
+}
