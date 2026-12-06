@@ -4447,7 +4447,7 @@ const MAP_TST = Bk.map(Bk.testament);
 let EVENTS = null, EV_BY_ID = {};
 let mapMain = null, mapMainReady = false, mapStyleFailed = false;
 let mapF = { tst: 'all', book: 'all', chapter: 'all', from: 1, to: 9999 };
-let mapMaxI = 1052;       // number of the last event (set when events load)
+let mapMaxI = 1116;       // number of the last event (set when events load)
 let mapStory = '';       // '' or a story id (see MAP_STORIES): draws the path and numbers the stops
 // a story is never carried over from an earlier visit: the map always opens with no filters
 // Stories follow one life through the events, in order. More can be added (Life of Paul comes with Acts).
@@ -4577,6 +4577,10 @@ const MAP_STORIES = [
     key: Array.from({ length: 1052 - 1020 }, (_, k) => 1021 + k),
     short: [1021, 1022, 1023, 1024, 1027, 1029, 1030, 1031, 1032, 1033, 1035, 1037, 1038, 1040, 1044, 1046, 1047, 1049, 1051, 1052],
     blurb: 'All 24 chapters. Joshua begins at Shittim on the plains of Moab, crosses the Jordan opposite Jericho, and camps at Gilgal, whose site is not known. The story pins follow the conquest: Jericho, Ai (its site is debated), the covenant at Mount Ebal, Gibeon and the pass of Beth-horon down to the Valley of Aijalon, the southern cities, and Hazor in the north. The second half follows the division of the land: Caleb at Hebron, Othniel at Debir, Gezer, the tent at Shiloh, Dan in the far north, Kedesh, a city of refuge, and Joshua’s own town of Timnath-serah. The book ends with the covenant at Shechem. Numbers show the order of the book.' },
+  { id: 'judges', name: 'Judges', color: '#7a3b2e', ready: true, match: e => typeof e.i === 'number' && e.i > 1080 && e.i <= 1140 && !e.bg,
+    key: Array.from({ length: 1116 - 1080 }, (_, k) => 1081 + k),
+    short: [1081, 1083, 1085, 1087, 1088, 1089, 1091, 1093, 1094, 1097, 1099, 1102, 1103, 1104, 1105, 1106, 1109, 1110, 1112, 1113, 1116],
+    blurb: 'All 21 chapters. Judges ranges over the whole land as different tribes are oppressed and rescued: Bezek and Bethel after Joshua’s death, Ehud at the City of Palms, Deborah’s palm and Mount Tabor above the Kishon, Gideon at the spring of Harod and Succoth across the Jordan, Abimelech at Shechem and Thebez, Jephthah in Gilead, and Samson at Zorah, Timnah, the Valley of Sorek and Gaza. The last chapters move from Micah’s house to Dan in the far north, then to Gibeah, Mizpah and Shiloh. Several sites, such as Bochim, Ophrah and Mizpah of Gilead, are uncertain, and their pins are approximate. Numbers show the order of the book.' },
   { id: 'isaiah', name: 'Isaiah', color: '#6b4f7a', ready: true, match: e => typeof e.i === 'number' && e.i > 790 && e.i <= 850 && !e.bg,
     key: Array.from({ length: 813 - 790 }, (_, k) => 791 + k),
     short: [791, 792, 794, 795, 797, 798, 799, 800, 802, 804, 805, 807, 808, 809, 811, 813],
@@ -4660,6 +4664,9 @@ const MAP_PERIODS = [
   { n: 'Joshua: into the land (1-8)', a: 1021, b: 1031 },
   { n: 'Joshua: the campaigns (9-12)', a: 1032, b: 1039 },
   { n: 'Joshua: the land divided and the farewell (13-24)', a: 1040, b: 1052 },
+  { n: 'Judges: after Joshua to Deborah (1-5)', a: 1081, b: 1090 },
+  { n: 'Judges: Gideon to Jephthah (6-12)', a: 1091, b: 1104 },
+  { n: 'Judges: Samson and no king (13-21)', a: 1105, b: 1116 },
   { n: 'Isaiah: Judah, Immanuel and the King (1-12)', a: 791, b: 799 },
   { n: 'Isaiah: the burdens against the nations (13-23)', a: 800, b: 808 },
   { n: 'Isaiah: the apocalypse and the woes (24-30)', a: 809, b: 813 },
@@ -4824,7 +4831,7 @@ function mapRangeLabel() {
   if (bar) { bar.style.left = ((mapF.from - 1) / span * 100) + '%'; bar.style.right = (100 - (Math.min(mapF.to, mapMaxI) - 1) / span * 100) + '%'; }
 }
 const MAP_STORY_GROUPS = [
-  { k: 'ot', n: 'Old Testament', ids: ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 'joshua', 'psalms', 'proverbs', 'ecclesiastes', 'isaiah'] },
+  { k: 'ot', n: 'Old Testament', ids: ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 'joshua', 'judges', 'psalms', 'proverbs', 'ecclesiastes', 'isaiah'] },
   { k: 'jesus', n: 'Jesus and the early church', ids: ['jesus', 'acts', 'paul'] },
   { k: 'paul', n: 'Paul’s letters', ids: ['romans', '1cor', '2cor', 'gal', 'eph', 'phil', 'col', 'th1', 'th2', 'tim1', 'tim2', 'titus', 'philemon'] },
   { k: 'other', n: 'Hebrews to Revelation', ids: ['hebrews', 'james', '1peter', '2peter', '1john', '2john', '3john', 'jude', 'revelation'] }

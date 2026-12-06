@@ -1413,17 +1413,138 @@
    "d": "c. 1380-1050 BC",
    "c": "d",
    "r": "Judges",
-   "sum": "Israel repeats a cycle of turning from God, trouble, and rescue by leaders like Deborah, Gideon and Samson.",
+   "sum": "After Joshua, Israel repeats a cycle of turning from God, oppression, crying out, and rescue: “Then the LORD raised up judges, who saved them from the hands of those who plundered them” (Judges 2:16).",
    "bk": [
     [
      6,
-     0,
-     0
+     1,
+     21
     ],
     [
      18,
      83,
      83
+    ]
+   ],
+   "ev": 1083,
+   "go": [
+    "judges",
+    2,
+    1
+   ]
+  },
+  {
+   "id": "jg_deborah",
+   "s": "land",
+   "z": 2,
+   "t": "Deborah and Barak defeat Sisera",
+   "d": "Debated",
+   "c": "d",
+   "r": "Judges 4-5",
+   "sum": "Deborah the prophetess sends Barak to Mount Tabor, God routs Sisera’s chariots at the Kishon, and Jael kills Sisera. “From the heavens the stars fought; from their courses they fought against Sisera” (Judges 5:20).",
+   "ev": 1088,
+   "go": [
+    "judges",
+    4,
+    1
+   ],
+   "bk": [
+    [
+     6,
+     4,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "jg_gideon",
+   "s": "land",
+   "z": 2,
+   "t": "Gideon and the three hundred",
+   "d": "Debated",
+   "c": "d",
+   "r": "Judges 6-8",
+   "sum": "God calls Gideon to save Israel from the Midianites and routs them with three hundred men. Gideon refuses the crown: “The LORD shall rule over you” (Judges 8:23).",
+   "ev": 1093,
+   "go": [
+    "judges",
+    7,
+    1
+   ],
+   "bk": [
+    [
+     6,
+     6,
+     8
+    ]
+   ]
+  },
+  {
+   "id": "jg_jephthah",
+   "s": "land",
+   "z": 2,
+   "t": "Jephthah and the Ammonites",
+   "d": "Debated",
+   "c": "d",
+   "r": "Judges 10-12",
+   "sum": "The outcast Jephthah defeats the Ammonites but makes a rash vow that falls on his only daughter. “I have given my word to the LORD and cannot take it back” (Judges 11:35).",
+   "ev": 1102,
+   "go": [
+    "judges",
+    11,
+    1
+   ],
+   "bk": [
+    [
+     6,
+     10,
+     12
+    ]
+   ]
+  },
+  {
+   "id": "jg_samson",
+   "s": "land",
+   "z": 2,
+   "t": "Samson and the Philistines",
+   "d": "Debated",
+   "c": "d",
+   "r": "Judges 13-16",
+   "sum": "Samson, a Nazirite from birth, fights the Philistines alone, is betrayed by Delilah, and dies pulling down the temple of Dagon. “O Lord GOD, please remember me” (Judges 16:28).",
+   "ev": 1109,
+   "go": [
+    "judges",
+    16,
+    1
+   ],
+   "bk": [
+    [
+     6,
+     13,
+     16
+    ]
+   ]
+  },
+  {
+   "id": "jg_noking",
+   "s": "land",
+   "z": 2,
+   "t": "No king in Israel",
+   "d": "Early in the time of the judges",
+   "c": "d",
+   "r": "Judges 17-21",
+   "sum": "Micah’s idol, the migration of Dan, the crime at Gibeah and the war against Benjamin. “In those days there was no king in Israel; everyone did what was right in his own eyes” (Judges 21:25).",
+   "ev": 1113,
+   "go": [
+    "judges",
+    19,
+    1
+   ],
+   "bk": [
+    [
+     6,
+     17,
+     21
     ]
    ]
   },

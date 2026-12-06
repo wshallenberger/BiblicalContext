@@ -21147,5 +21147,833 @@
    "js_joshuatomb",
    "js_tibneh"
   ]
+ },
+ {
+  "i": 1081,
+  "t": "Judah defeats Adoni-bezek",
+  "p": "Bezek",
+  "la": 32.37,
+  "ln": 35.38,
+  "r": [
+   [
+    "judges",
+    1,
+    1,
+    1,
+    7
+   ]
+  ],
+  "rs": "Judg1:1-7",
+  "s": "After Joshua’s death Judah goes up first. \"Then Adoni-bezek said, 'Seventy kings with their thumbs and big toes cut off have gathered the scraps under my table. As I have done to them, so God has repaid me.' And they brought him to Jerusalem, where he died.\"",
+  "n": "Bezek is placed by many at Khirbet Ibziq, northeast of Shechem; others look for a site in Judah. The pin is approximate.",
+  "im": [
+   "jg_adonibezek",
+   "jg_bethel"
+  ]
+ },
+ {
+  "i": 1082,
+  "t": "Bethel taken; the Canaanites remain",
+  "p": "Bethel (Luz)",
+  "la": 31.931,
+  "ln": 35.226,
+  "r": [
+   [
+    "judges",
+    1,
+    22,
+    1,
+    36
+   ]
+  ],
+  "rs": "Judg1:22-36",
+  "s": "Joseph takes Bethel, but tribe after tribe fails. \"When Israel became stronger, they pressed the Canaanites into forced labor, but they never drove them out completely.\"",
+  "n": "Bethel is the village of Beitin, north of Jerusalem.",
+  "im": [
+   "jg_bethel",
+   "jg_adonibezek"
+  ]
+ },
+ {
+  "i": 1083,
+  "t": "Weeping at Bochim",
+  "p": "Bochim",
+  "la": 31.95,
+  "ln": 35.25,
+  "r": [
+   [
+    "judges",
+    2,
+    1,
+    2,
+    5
+   ]
+  ],
+  "rs": "Judg2:1-5",
+  "s": "\"When the angel of the LORD had spoken these words to all the Israelites, the people lifted up their voices and wept.\"",
+  "n": "Bochim, ‘weepers,’ is otherwise unknown; the pin near Bethel is a guess.",
+  "im": [
+   "jg_bochim",
+   "jg_tibneh"
+  ]
+ },
+ {
+  "i": 1084,
+  "t": "Othniel delivers Israel",
+  "p": "Debir and Judah",
+  "la": 31.46,
+  "ln": 35.02,
+  "r": [
+   [
+    "judges",
+    3,
+    7,
+    3,
+    11
+   ]
+  ],
+  "rs": "Judg3:7-11",
+  "s": "\"The Spirit of the LORD came upon him, and he became Israel's judge and went out to war. And the LORD delivered Cushan-rishathaim king of Aram into the hand of Othniel, who prevailed against him.\"",
+  "n": "Othniel was from Judah, where he had taken Debir; the pin is approximate.",
+  "im": [
+   "jg_othniel",
+   "jg_bochim"
+  ]
+ },
+ {
+  "i": 1085,
+  "t": "Ehud kills Eglon",
+  "p": "Near Jericho, the City of Palms",
+  "la": 31.871,
+  "ln": 35.444,
+  "r": [
+   [
+    "judges",
+    3,
+    12,
+    3,
+    30
+   ]
+  ],
+  "rs": "Judg3:12-30",
+  "s": "\"And Ehud reached with his left hand, pulled the sword from his right thigh, and plunged it into Eglon's belly.\" \"So Moab was subdued under the hand of Israel that day, and the land had rest for eighty years.\"",
+  "n": "Eglon held the City of Palms, Jericho; Ehud trapped the Moabites at the fords of the Jordan.",
+  "im": [
+   "jg_ehud",
+   "jg_palms"
+  ]
+ },
+ {
+  "i": 1086,
+  "t": "Shamgar and the oxgoad",
+  "p": "The Philistine border",
+  "la": 31.785,
+  "ln": 34.912,
+  "r": [
+   [
+    "judges",
+    3,
+    31,
+    3,
+    31
+   ]
+  ],
+  "rs": "Judg3:31-31",
+  "s": "\"After Ehud came Shamgar son of Anath. And he too saved Israel, striking down six hundred Philistines with an oxgoad.\"",
+  "n": "The place of Shamgar’s fight is not named; the pin is set on the Philistine border.",
+  "im": [
+   "jg_shamgar",
+   "jg_philistine"
+  ]
+ },
+ {
+  "i": 1087,
+  "t": "Deborah under her palm",
+  "p": "Between Ramah and Bethel",
+  "la": 31.9,
+  "ln": 35.23,
+  "r": [
+   [
+    "judges",
+    4,
+    1,
+    4,
+    10
+   ]
+  ],
+  "rs": "Judg4:1-10",
+  "s": "\"Now Deborah, a prophetess, the wife of Lappidoth, was judging Israel at that time.\" \"And she would sit under the Palm of Deborah between Ramah and Bethel in the hill country of Ephraim, where the Israelites would go up to her for judgment.\"",
+  "n": "Deborah’s palm stood between Ramah and Bethel in the hills of Ephraim.",
+  "im": [
+   "jg_deborah",
+   "jg_tabor"
+  ]
+ },
+ {
+  "i": 1088,
+  "t": "Barak defeats Sisera",
+  "p": "Mount Tabor and the Kishon",
+  "la": 32.687,
+  "ln": 35.39,
+  "r": [
+   [
+    "judges",
+    4,
+    11,
+    4,
+    16
+   ]
+  ],
+  "rs": "Judg4:11-16",
+  "s": "\"Then Deborah said to Barak, 'Arise, for this is the day that the LORD has delivered Sisera into your hand. Has not the LORD gone before you?' So Barak came down from Mount Tabor with ten thousand men following him.\" \"And in front of him the LORD routed with the sword Sisera, all his charioteers, and all his army. Sisera abandoned his chariot and fled on foot.\"",
+  "n": "Barak gathered on Mount Tabor and swept down on Sisera’s chariots by the Kishon.",
+  "im": [
+   "jg_tabor",
+   "jg_kishon"
+  ]
+ },
+ {
+  "i": 1089,
+  "t": "Jael kills Sisera",
+  "p": "Heber’s tent near Kedesh",
+  "la": 33.112,
+  "ln": 35.531,
+  "r": [
+   [
+    "judges",
+    4,
+    17,
+    4,
+    24
+   ]
+  ],
+  "rs": "Judg4:17-24",
+  "s": "\"But as he lay sleeping from exhaustion, Heber's wife Jael took a tent peg, grabbed a hammer, and went silently to Sisera. She drove the peg through his temple and into the ground, and he died.\"",
+  "n": "Heber the Kenite had pitched his tent near Kedesh (4:11); the pin is approximate.",
+  "im": [
+   "jg_jael",
+   "jg_dorejael"
+  ]
+ },
+ {
+  "i": 1090,
+  "t": "The Song of Deborah",
+  "p": "The River Kishon",
+  "la": 32.6,
+  "ln": 35.2,
+  "r": [
+   [
+    "judges",
+    5,
+    1,
+    5,
+    31
+   ]
+  ],
+  "rs": "Judg5:1-31",
+  "s": "\"From the heavens the stars fought; from their courses they fought against Sisera.\" \"The River Kishon swept them away, the ancient river, the River Kishon. March on, O my soul, in strength!\"",
+  "n": "The Kishon flows across the Jezreel valley past Megiddo and Taanach to the sea.",
+  "im": [
+   "jg_song",
+   "jg_kishon"
+  ]
+ },
+ {
+  "i": 1091,
+  "t": "The angel calls Gideon",
+  "p": "Ophrah of the Abiezrites",
+  "la": 32.6,
+  "ln": 35.29,
+  "r": [
+   [
+    "judges",
+    6,
+    11,
+    6,
+    24
+   ]
+  ],
+  "rs": "Judg6:11-24",
+  "s": "\"And the angel of the LORD appeared to Gideon and said, 'The LORD is with you, O mighty man of valor.'\" \"The LORD turned to him and said, 'Go in the strength you have and save Israel from the hand of Midian. Am I not sending you?'\"",
+  "n": "Gideon’s Ophrah, in Manasseh, has not been located with certainty; the pin is approximate.",
+  "im": [
+   "jg_gideonaltar",
+   "jg_jezreel"
+  ]
+ },
+ {
+  "i": 1092,
+  "t": "Gideon tears down Baal’s altar; the fleece",
+  "p": "Ophrah",
+  "la": 32.6,
+  "ln": 35.29,
+  "r": [
+   [
+    "judges",
+    6,
+    25,
+    6,
+    40
+   ]
+  ],
+  "rs": "Judg6:25-40",
+  "s": "\"So the Spirit of the LORD came upon Gideon, who blew the ram's horn and rallied the Abiezrites behind him.\" \"And that is what happened. When Gideon arose the next morning, he squeezed the fleece and wrung out the dew—a bowlful of water.\"",
+  "n": "Gideon’s Ophrah has not been located with certainty; the pin is approximate.",
+  "im": [
+   "jg_fleece",
+   "jg_jezreel"
+  ]
+ },
+ {
+  "i": 1093,
+  "t": "Gideon’s three hundred",
+  "p": "The spring of Harod",
+  "la": 32.551,
+  "ln": 35.356,
+  "r": [
+   [
+    "judges",
+    7,
+    1,
+    7,
+    8
+   ]
+  ],
+  "rs": "Judg7:1-8",
+  "s": "\"Then the LORD said to Gideon, 'With the three hundred men who lapped the water I will save you and deliver the Midianites into your hand. But all the others are to go home.'\"",
+  "n": "Ein Harod lies at the foot of Mount Gilboa, facing the hill of Moreh across the valley.",
+  "im": [
+   "jg_threehundred",
+   "jg_harod"
+  ]
+ },
+ {
+  "i": 1094,
+  "t": "Horns, jars and torches",
+  "p": "The Midianite camp by the hill of Moreh",
+  "la": 32.62,
+  "ln": 35.4,
+  "r": [
+   [
+    "judges",
+    7,
+    9,
+    7,
+    25
+   ]
+  ],
+  "rs": "Judg7:9-25",
+  "s": "\"The three companies blew their horns and shattered their jars. Holding the torches in their left hands and the horns in their right hands, they shouted, 'A sword for the LORD and for Gideon!'\" \"Each Israelite took his position around the camp, and the entire Midianite army fled, crying out as they ran.\"",
+  "n": "The Midianites camped in the valley near the hill of Moreh.",
+  "im": [
+   "jg_routed",
+   "jg_moreh"
+  ]
+ },
+ {
+  "i": 1095,
+  "t": "Succoth, Penuel and the kings of Midian",
+  "p": "Succoth",
+  "la": 32.197,
+  "ln": 35.622,
+  "r": [
+   [
+    "judges",
+    8,
+    4,
+    8,
+    21
+   ]
+  ],
+  "rs": "Judg8:4-21",
+  "s": "\"So Gideon said to the men of Succoth, 'Please give my troops some bread, for they are exhausted, and I am still pursuing Zebah and Zalmunna, the kings of Midian.'\"",
+  "n": "Succoth is identified by many with Tell Deir Alla in the Jordan valley; Penuel lay nearby on the Jabbok.",
+  "im": [
+   "jg_succoth",
+   "jg_deiralla"
+  ]
+ },
+ {
+  "i": 1096,
+  "t": "Gideon refuses the crown",
+  "p": "Ophrah",
+  "la": 32.6,
+  "ln": 35.29,
+  "r": [
+   [
+    "judges",
+    8,
+    22,
+    8,
+    35
+   ]
+  ],
+  "rs": "Judg8:22-35",
+  "s": "\"But Gideon replied, 'I will not rule over you, nor will my son. The LORD shall rule over you.'\" \"From all this Gideon made an ephod, which he placed in Ophrah, his hometown. But soon all Israel prostituted themselves by worshiping it there, and it became a snare to Gideon and his household.\"",
+  "n": "Gideon set up his ephod in Ophrah, his hometown.",
+  "im": [
+   "jg_ephod",
+   "jg_dore300"
+  ]
+ },
+ {
+  "i": 1097,
+  "t": "Abimelech made king at Shechem",
+  "p": "Shechem",
+  "la": 32.213,
+  "ln": 35.282,
+  "r": [
+   [
+    "judges",
+    9,
+    1,
+    9,
+    6
+   ]
+  ],
+  "rs": "Judg9:1-6",
+  "s": "\"He went to his father's house in Ophrah, and on one stone murdered his seventy brothers, the sons of Jerubbaal. But Jotham, the youngest son of Jerubbaal, survived, because he hid himself.\" \"Then all the leaders of Shechem and Beth-millo gathered beside the oak at the pillar in Shechem and proceeded to make Abimelech their king.\"",
+  "n": "Ancient Shechem is Tell Balata in Nablus.",
+  "im": [
+   "jg_abimelech",
+   "jg_shechem"
+  ]
+ },
+ {
+  "i": 1098,
+  "t": "Jotham’s fable",
+  "p": "Mount Gerizim",
+  "la": 32.213,
+  "ln": 35.282,
+  "r": [
+   [
+    "judges",
+    9,
+    7,
+    9,
+    21
+   ]
+  ],
+  "rs": "Judg9:7-21",
+  "s": "\"One day the trees set out to anoint a king for themselves. They said to the olive tree, 'Reign over us.'\" \"But the thornbush replied, 'If you really are anointing me as king over you, come and find refuge in my shade. But if not, may fire come out of the thornbush and consume the cedars of Lebanon.'\"",
+  "n": "Jotham spoke from the top of Mount Gerizim, above Shechem.",
+  "im": [
+   "jg_shechem",
+   "jg_abimelech"
+  ]
+ },
+ {
+  "i": 1099,
+  "t": "Abimelech dies at Thebez",
+  "p": "Thebez",
+  "la": 32.32,
+  "ln": 35.37,
+  "r": [
+   [
+    "judges",
+    9,
+    50,
+    9,
+    57
+   ]
+  ],
+  "rs": "Judg9:50-57",
+  "s": "\"But a woman dropped an upper millstone on Abimelech's head, crushing his skull.\" \"In this way God repaid the wickedness that Abimelech had done to his father in murdering his seventy brothers.\"",
+  "n": "Thebez is often placed at Tubas, north of Shechem.",
+  "im": [
+   "jg_millstone",
+   "jg_doreabimelech"
+  ]
+ },
+ {
+  "i": 1100,
+  "t": "Tola and Jair",
+  "p": "Gilead",
+  "la": 32.1,
+  "ln": 35.8,
+  "r": [
+   [
+    "judges",
+    10,
+    1,
+    10,
+    5
+   ]
+  ],
+  "rs": "Judg10:1-5",
+  "s": "\"He had thirty sons who rode on thirty donkeys. And they had thirty towns in the land of Gilead, which to this day are called Havvoth-jair.\"",
+  "n": "Jair’s thirty towns were in Gilead east of the Jordan.",
+  "im": [
+   "jg_jair",
+   "jg_philistine"
+  ]
+ },
+ {
+  "i": 1101,
+  "t": "“I will no longer save you”",
+  "p": "Mizpah in Gilead",
+  "la": 32.2,
+  "ln": 35.75,
+  "r": [
+   [
+    "judges",
+    10,
+    6,
+    10,
+    18
+   ]
+  ],
+  "rs": "Judg10:6-18",
+  "s": "\"So they put away the foreign gods from among them and served the LORD, and He could no longer bear the misery of Israel.\"",
+  "n": "The Ammonites camped in Gilead and Israel at Mizpah; the site of this Mizpah is debated.",
+  "im": [
+   "jg_philistine",
+   "jg_jair"
+  ]
+ },
+ {
+  "i": 1102,
+  "t": "Jephthah defeats the Ammonites",
+  "p": "Gilead and Ammon",
+  "la": 31.954,
+  "ln": 35.934,
+  "r": [
+   [
+    "judges",
+    11,
+    1,
+    11,
+    33
+   ]
+  ],
+  "rs": "Judg11:1-33",
+  "s": "\"So Jephthah crossed over to the Ammonites to fight against them, and the LORD delivered them into his hand.\"",
+  "n": "The Ammonite capital was Rabbah, modern Amman; Jephthah struck twenty towns from Aroer to Minnith.",
+  "im": [
+   "jg_jephthahsees",
+   "jg_jephthahland"
+  ]
+ },
+ {
+  "i": 1103,
+  "t": "Jephthah’s daughter",
+  "p": "Mizpah in Gilead",
+  "la": 32.2,
+  "ln": 35.75,
+  "r": [
+   [
+    "judges",
+    11,
+    34,
+    11,
+    40
+   ]
+  ],
+  "rs": "Judg11:34-40",
+  "s": "\"And when Jephthah returned home to Mizpah, there was his daughter coming out to meet him with tambourines and dancing! She was his only child; he had no son or daughter besides her.\"",
+  "n": "Jephthah’s home was at Mizpah in Gilead; its site is debated.",
+  "im": [
+   "jg_jephthah",
+   "jg_mourn"
+  ]
+ },
+ {
+  "i": 1104,
+  "t": "Shibboleth at the fords",
+  "p": "The fords of the Jordan",
+  "la": 32.1,
+  "ln": 35.55,
+  "r": [
+   [
+    "judges",
+    12,
+    1,
+    12,
+    7
+   ]
+  ],
+  "rs": "Judg12:1-7",
+  "s": "\"they told him, 'Please say Shibboleth.' If he said, 'Sibboleth,' because he could not pronounce it correctly, they seized him and killed him at the fords of the Jordan. So at that time 42,000 Ephraimites were killed.\"",
+  "n": "The pin marks the Jordan fords between Gilead and Ephraim; the exact crossing is not named.",
+  "im": [
+   "jg_ibzan",
+   "jg_jordan"
+  ]
+ },
+ {
+  "i": 1105,
+  "t": "The birth of Samson",
+  "p": "Zorah",
+  "la": 31.77,
+  "ln": 34.98,
+  "r": [
+   [
+    "judges",
+    13,
+    1,
+    13,
+    25
+   ]
+  ],
+  "rs": "Judg13:1-25",
+  "s": "\"For behold, you will conceive and give birth to a son. And no razor shall come over his head, because the boy will be a Nazirite to God from the womb, and he will begin the deliverance of Israel from the hand of the Philistines.'\" \"So the woman gave birth to a son and named him Samson. The boy grew, and the LORD blessed him.\"",
+  "n": "Zorah is Tel Tzora, above the Sorek valley west of Jerusalem.",
+  "im": [
+   "jg_manoah",
+   "jg_zorah"
+  ]
+ },
+ {
+  "i": 1106,
+  "t": "Samson, the lion and the riddle",
+  "p": "Timnah",
+  "la": 31.785,
+  "ln": 34.912,
+  "r": [
+   [
+    "judges",
+    14,
+    1,
+    14,
+    20
+   ]
+  ],
+  "rs": "Judg14:1-20",
+  "s": "\"and the Spirit of the LORD came powerfully upon him, and he tore the lion apart with his bare hands as one would tear a young goat. But he did not tell his father or mother what he had done.\" \"So he said to them: 'Out of the eater came something to eat, and out of the strong came something sweet.' For three days they were unable to explain the riddle.\"",
+  "n": "Timnah is Tel Batash in the Sorek valley, on the border of Philistia.",
+  "im": [
+   "jg_lion",
+   "jg_timnah"
+  ]
+ },
+ {
+  "i": 1107,
+  "t": "Foxes and fire; the jawbone",
+  "p": "Lehi in Judah",
+  "la": 31.69,
+  "ln": 35.0,
+  "r": [
+   [
+    "judges",
+    15,
+    1,
+    15,
+    20
+   ]
+  ],
+  "rs": "Judg15:1-20",
+  "s": "\"Then Samson went out and caught three hundred foxes. And he took torches, turned the foxes tail-to-tail, and fastened a torch between each pair of tails.\" \"He found the fresh jawbone of a donkey, reached out his hand and took it, and struck down a thousand men.\"",
+  "n": "The rock of Etam and Lehi were in Judah; neither site is known for certain, and the pin is approximate.",
+  "im": [
+   "jg_foxes",
+   "jg_jawbone"
+  ]
+ },
+ {
+  "i": 1108,
+  "t": "The gates of Gaza",
+  "p": "Gaza",
+  "la": 31.5,
+  "ln": 34.466,
+  "r": [
+   [
+    "judges",
+    16,
+    1,
+    16,
+    3
+   ]
+  ],
+  "rs": "Judg16:1-3",
+  "s": "\"But Samson lay there only until midnight, when he got up, took hold of the doors of the city gate and both gateposts, and pulled them out, bar and all. Then he put them on his shoulders and took them to the top of the mountain overlooking Hebron.\"",
+  "n": "Gaza was the southernmost Philistine city; its ancient mound lies under the modern city.",
+  "im": [
+   "jg_gates",
+   "jg_gazagate"
+  ]
+ },
+ {
+  "i": 1109,
+  "t": "Samson and Delilah",
+  "p": "The Valley of Sorek",
+  "la": 31.76,
+  "ln": 34.95,
+  "r": [
+   [
+    "judges",
+    16,
+    4,
+    16,
+    22
+   ]
+  ],
+  "rs": "Judg16:4-22",
+  "s": "\"Samson told her all that was in his heart: 'My hair has never been cut, because I have been a Nazirite to God from my mother's womb. If I am shaved, my strength will leave me, and I will become as weak as any other man.'\" \"Then she called out, 'Samson, the Philistines are here!' When Samson awoke from his sleep, he thought, 'I will escape as I did before and shake myself free.' But he did not know that the LORD had departed from him.\"",
+  "n": "The Valley of Sorek runs west from the hills of Judah past Zorah and Timnah toward the coast.",
+  "im": [
+   "jg_delilah",
+   "jg_sorek"
+  ]
+ },
+ {
+  "i": 1110,
+  "t": "The death of Samson",
+  "p": "The temple of Dagon at Gaza",
+  "la": 31.5,
+  "ln": 34.466,
+  "r": [
+   [
+    "judges",
+    16,
+    23,
+    16,
+    31
+   ]
+  ],
+  "rs": "Judg16:23-31",
+  "s": "\"Then Samson called out to the LORD: 'O Lord GOD, please remember me. Strengthen me, O God, just once more, so that with one vengeful blow I may pay back the Philistines for my two eyes.'\" \"Samson said, 'Let me die with the Philistines.' Then he pushed with all his might, and the temple fell on the lords and all the people in it. So in his death he killed more than he had killed in his life.\"",
+  "n": "Samson died in the temple of Dagon at Gaza and was buried between Zorah and Eshtaol.",
+  "im": [
+   "jg_deathsamson",
+   "jg_mill"
+  ]
+ },
+ {
+  "i": 1111,
+  "t": "Micah’s idol",
+  "p": "The hill country of Ephraim",
+  "la": 32.05,
+  "ln": 35.2,
+  "r": [
+   [
+    "judges",
+    17,
+    1,
+    17,
+    13
+   ]
+  ],
+  "rs": "Judg17:1-13",
+  "s": "\"In those days there was no king in Israel; everyone did what was right in his own eyes.\"",
+  "n": "Micah’s town in the hills of Ephraim is not named; the pin is approximate.",
+  "im": [
+   "jg_idols",
+   "jg_elfigure"
+  ]
+ },
+ {
+  "i": 1112,
+  "t": "Dan takes Laish",
+  "p": "Dan",
+  "la": 33.249,
+  "ln": 35.652,
+  "r": [
+   [
+    "judges",
+    18,
+    1,
+    18,
+    31
+   ]
+  ],
+  "rs": "Judg18:1-31",
+  "s": "\"They named it Dan, after their forefather Dan, who was born to Israel—though the city was formerly named Laish.\"",
+  "n": "Laish is Tel Dan at the springs of the Jordan below Mount Hermon.",
+  "im": [
+   "jg_idolsdrawing",
+   "jg_dan"
+  ]
+ },
+ {
+  "i": 1113,
+  "t": "The crime at Gibeah",
+  "p": "Gibeah of Benjamin",
+  "la": 31.82,
+  "ln": 35.23,
+  "r": [
+   [
+    "judges",
+    19,
+    1,
+    19,
+    30
+   ]
+  ],
+  "rs": "Judg19:1-30",
+  "s": "\"And everyone who saw it said, 'Nothing like this has been seen or done from the day the Israelites came out of the land of Egypt until this day. Think it over, take counsel, and speak up!'\"",
+  "n": "Gibeah is usually identified with Tell el-Ful, about 5 km north of Jerusalem.",
+  "im": [
+   "jg_levite",
+   "jg_gibeah"
+  ]
+ },
+ {
+  "i": 1114,
+  "t": "Israel gathers at Mizpah",
+  "p": "Mizpah of Benjamin",
+  "la": 31.886,
+  "ln": 35.217,
+  "r": [
+   [
+    "judges",
+    20,
+    1,
+    20,
+    17
+   ]
+  ],
+  "rs": "Judg20:1-17",
+  "s": "\"Then all the Israelites from Dan to Beersheba and from the land of Gilead came out, and the congregation assembled as one man before the LORD at Mizpah.\"",
+  "n": "Mizpah of Benjamin is often identified with Tell en-Nasbeh north of Jerusalem.",
+  "im": [
+   "jg_vow",
+   "jg_mizpah"
+  ]
+ },
+ {
+  "i": 1115,
+  "t": "The ambush at Gibeah",
+  "p": "Gibeah",
+  "la": 31.82,
+  "ln": 35.23,
+  "r": [
+   [
+    "judges",
+    20,
+    18,
+    20,
+    48
+   ]
+  ],
+  "rs": "Judg20:18-48",
+  "s": "\"The LORD defeated Benjamin in the presence of Israel, and on that day the Israelites slaughtered 25,100 Benjamites, all armed with swords.\"",
+  "n": "Gibeah is usually identified with Tell el-Ful; the survivors fled to the rock of Rimmon to the northeast.",
+  "im": [
+   "jg_ambush",
+   "jg_gibeah"
+  ]
+ },
+ {
+  "i": 1116,
+  "t": "Jabesh-gilead and the dancers of Shiloh",
+  "p": "Shiloh",
+  "la": 32.056,
+  "ln": 35.29,
+  "r": [
+   [
+    "judges",
+    21,
+    1,
+    21,
+    25
+   ]
+  ],
+  "rs": "Judg21:1-25",
+  "s": "\"The Benjamites did as instructed and carried away the number of women they needed from the dancers they caught. They went back to their own inheritance, rebuilt their cities, and settled in them.\" \"In those days there was no king in Israel; everyone did what was right in his own eyes.\"",
+  "n": "Shiloh lies north of Bethel “east of the road that goes up from Bethel to Shechem” (21:19); Jabesh-gilead was east of the Jordan.",
+  "im": [
+   "jg_shilohdancers",
+   "jg_shiloh"
+  ]
  }
 ]
