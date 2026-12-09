@@ -39,16 +39,18 @@
     ['votd', 'Verse or Bible Clock', 'The top card. Pick a verse for the day, or a clock that tells the time in Scripture.', 'full'],
     ['left', 'Continue Reading', 'Jump back into the chapter you were reading.', 'half'],
     ['plan', 'Current reading plan', 'The next day of the plan you are on.', 'half'],
-    ['discover', 'Learn something new', 'A feed to scroll through: places, paintings, archaeology, history, customs, verses and more.', 'full'],
+    ['discover', 'Learn something new', 'A feed of interesting things: Hebrew poetry, history, customs, archaeology, paintings and places.', 'full'],
     ['saves', 'Saved verses', 'Your latest favorites, bookmarks and highlights.', 'full'],
     ['study', 'Keep studying', 'Pick up a chapter study or a Gospel story.', 'full'],
     ['tools', 'Quick tools', 'Shortcuts to search, the map, the timeline and more.', 'full']
   ];
-  var KINDS = [['scripture', 'Scriptures'], ['place', 'Places and photos'], ['art', 'Paintings'], ['dig', 'Archaeology'], ['history', 'History, customs and setting'], ['voice', 'Commentary'], ['person', 'People'], ['moment', 'Moments on the timeline'], ['story', 'Gospel stories'], ['word', 'Greek words']];
+  // r181+: the feed is about interesting things; the rest can still be switched on with the pencil
+  var KINDS = [['poetry', 'Hebrew poetry'], ['history', 'Historical context'], ['custom', 'Customs'], ['dig', 'Archaeology'], ['art', 'Paintings'], ['place', 'Places and photos'],
+    ['scripture', 'Verses'], ['person', 'People'], ['moment', 'Moments on the timeline'], ['story', 'Gospel stories'], ['voice', 'Commentary'], ['word', 'Greek words']];
   var DEFAULT = {
     v: 2, hero: 'clock', order: ['votd', 'left', 'plan', 'discover', 'saves', 'study', 'tools'],
     on: { votd: 1, left: 1, plan: 1, discover: 1, saves: 0, study: 0, tools: 0 },
-    kinds: { scripture: 1, place: 1, art: 1, dig: 1, history: 1, voice: 1, person: 1, moment: 1, story: 1, word: 1 }, open: 'home', par: ''
+    kinds: { poetry: 1, history: 1, custom: 1, dig: 1, art: 1, place: 1, scripture: 0, person: 0, moment: 0, story: 0, voice: 0, word: 0 }, kv: 3, open: 'home', par: ''
   };
   var PRESETS = {
     welcome: { name: 'Welcome', d: 'A verse, your place, your plan and something new.', order: ['votd', 'left', 'plan', 'discover', 'saves', 'study', 'tools'], on: ['votd', 'left', 'plan', 'discover'] },
@@ -71,7 +73,7 @@
           cfg.order = o;
         }
         if (s.on && typeof s.on === 'object') CARDS.forEach(function (c) { if (c[0] in s.on) cfg.on[c[0]] = s.on[c[0]] ? 1 : 0; });
-        if (s.kinds && typeof s.kinds === 'object') KINDS.forEach(function (k) { if (k[0] in s.kinds) cfg.kinds[k[0]] = s.kinds[k[0]] ? 1 : 0; });
+        if (s.kv === 3 && s.kinds && typeof s.kinds === 'object') KINDS.forEach(function (k) { if (k[0] in s.kinds) cfg.kinds[k[0]] = s.kinds[k[0]] ? 1 : 0; });   // older choices were for the old mix: start fresh once
       }
       if (s.hero === 'clock' || s.hero === 'votd') cfg.hero = s.hero;
       if (s.open === 'left' || s.open === 'home') cfg.open = s.open;
@@ -215,6 +217,7 @@
   }
   function greeting() { var h = new Date().getHours(); return h < 12 ? 'Good morning' : h < 18 ? 'Good afternoon' : 'Good evening'; }
   var KICON = {
+    poetry: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 6h9M5 10h12M8 14h9M8 18h7"/><path d="M3 6v12" opacity=".5"/></svg>',
     scripture: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>',
     place: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg>',
     dig: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v3c-3 1-4 4-4 7 0 4 2 8 6 8s6-4 6-8c0-3-1-6-4-7V3"/><path d="M7 11h10"/></svg>',
@@ -302,7 +305,7 @@
   function photoCard(kind, kicker, title, body, src, credit, actions, pos) {
     // a picture card: the picture fills the card; the words sit in a slim band at the bottom (under a fifth of the card) with the rest behind "More"
     var more = body ? '<button type="button" class="lc-go alt lc-more" aria-expanded="false">More ▾</button>' : '';
-    return '<article class="lc lc-photo lc-' + kind + '"><img class="lc-bg" src="' + esc(src) + '" alt="" loading="lazy"' + (pos ? ' style="object-position:' + pos + '"' : '') + ' onerror="this.closest(\'.lc\').classList.add(\'bad\');this.remove()">' +
+    return '<article class="lc lc-photo lc-' + kind + '"><img class="lc-bg" src="' + esc(src) + '" alt="" loading="lazy"' + (pos ? ' style="object-position:' + pos + '"' : '') + ' onerror="imgRetry(this)">' +
       '<span class="lc-scrim"></span><div class="lc-top"><span class="lc-k">' + esc(kicker) + '</span>' + (credit ? '<span class="lc-cr">' + esc(credit) + '</span>' : '') + '</div>' +
       '<div class="lc-in"><h4>' + esc(title) + '</h4>' + (body ? '<p>' + esc(body) + '</p>' : '') +
       '<div class="lc-a">' + (actions || '') + more + '</div></div></article>';
@@ -364,8 +367,6 @@
         L.forEach(function (e) {
           if (e.set) pool.push({ t: 'set', e: e });
           (e.his || []).forEach(function (x) { pool.push({ t: 'his', e: e, x: x }); });
-          (e.cus || []).forEach(function (x) { pool.push({ t: 'cus', e: e, x: x }); });
-          (e.ot || []).forEach(function (x) { pool.push({ t: 'ot', e: e, x: x }); });
         });
         var it = nextOf('history', pool); if (!it) return null;
         var e = it.e, study = btn('Study ' + chapName(e), 'data-hm="deep" data-b="' + e.b + '" data-c="' + e.c + '"');
@@ -373,9 +374,33 @@
           if (e.im) return loadMapImages().then(function () { return photoCard('history', 'Where it happens · ' + chapName(e), e.t, e.set, wm({ u: e.im.u }, 800), e.im.c, study, '50% 30%'); });
           return textCard('history', 'Where it happens · ' + chapName(e), e.t, e.set, study);
         }
-        if (it.t === 'his') return textCard('history', 'The history behind it · ' + chapName(e), it.x.h, it.x.t, study);
-        if (it.t === 'cus') return textCard('custom', 'A custom you might miss · ' + chapName(e), it.x.h, it.x.t, study);
-        return textCard('ot', 'Looking back · ' + chapName(e), it.x.r, it.x.n, study);
+        return textCard('history', 'The history behind it · ' + chapName(e), it.x.h, it.x.t, study);
+      });
+    },
+    custom: function () {
+      return loadLearn().then(function (L) {
+        var pool = []; L.forEach(function (e) { (e.cus || []).forEach(function (x) { pool.push({ e: e, x: x }); }); });
+        var it = nextOf('custom', pool); if (!it) return null;
+        return textCard('custom', 'A custom you might miss · ' + chapName(it.e), it.x.h, it.x.t, btn('Study ' + chapName(it.e), 'data-hm="deep" data-b="' + it.e.b + '" data-c="' + it.e.c + '"'));
+      });
+    },
+    // r182: a snippet from one of the Hebrew poetry guides
+    poetry: function () {
+      return getJSON('data/poetry.json').then(function (PG) {
+        if (!poetryPool) {
+          var seen = {}; poetryPool = [];
+          Object.keys(PG || {}).forEach(function (k) { (PG[k].notes || []).forEach(function (n) { seen[n] = (seen[n] || 0) + 1; }); });
+          Object.keys(PG || {}).forEach(function (k) {
+            var g = PG[k];
+            (g.notes || []).forEach(function (n) { if (seen[n] === 1) poetryPool.push({ k: k, g: g, n: n }); });
+            if (g.kind !== 'stanzas') poetryPool.push({ k: k, g: g, n: g.sum, shape: 1 });
+          });
+        }
+        var it = nextOf('poetry', poetryPool); if (!it) return null;
+        var bc = it.k.split('/'), nm = (bc[0] === 'psalms' ? 'Psalm' : bookName(bc[0])) + ' ' + bc[1];
+        var KN = { chiasm: 'a mirror poem', frame: 'with bookends', center: 'built around its center', refrain: 'with a refrain', acrostic: 'an alphabet poem', pairs: 'in pairs', stanzas: 'in movements' };
+        return textCard('poetry', 'Hebrew poetry · ' + nm + (it.shape ? ' · ' + (KN[it.g.kind] || '') : ''), it.g.form, it.n,
+          btn('Read ' + nm, 'data-hm="read" data-b="' + bc[0] + '" data-c="' + bc[1] + '"') + btn('See its shape', 'data-hm="poem" data-k="' + esc(it.k) + '"', true));
       });
     },
     voice: function () {
@@ -416,7 +441,8 @@
       });
     }
   };
-  var WEIGHT = { scripture: 2, place: 3, art: 3, dig: 2, history: 3, voice: 1, person: 1, moment: 1, story: 1, word: 1 };
+  var WEIGHT = { poetry: 3, history: 3, custom: 2, dig: 3, art: 3, place: 3, scripture: 1, voice: 1, person: 1, moment: 1, story: 1, word: 1 };
+  var poetryPool = null;
   function planBatch() {
     var c = load(), list = [];
     KINDS.forEach(function (k) { if (c.kinds[k[0]]) for (var i = 0; i < (WEIGHT[k[0]] || 1); i++) list.push(k[0]); });
@@ -443,14 +469,19 @@
     var kinds = planBatch();
     if (!kinds.length) { f.innerHTML = '<p class="hm-sub">Nothing is switched on here. Tap the pencil to pick what you would like to learn about.</p>'; feed.busy = false; return; }
     // each card goes in as soon as it is ready, so a card waiting on a big file (photos, people) never holds up the rest
-    var shown = 0, cleared = !first;
-    Promise.all(kinds.map(function (k) {
-      return makers[k]().catch(function () { return null; }).then(function (card) {
-        var g = $('hmFeed'); if (!g || !card) return;
+    // r182: cards go in in the planned (mixed) order, each as soon as it and the ones before it are ready
+    var shown = 0, cleared = !first, ready = [], done = [], next = 0;
+    function flush() {
+      var g = $('hmFeed'); if (!g) return;
+      while (next < kinds.length && done[next]) {
+        var card = ready[next++]; if (!card) continue;
         if (!cleared) { g.innerHTML = ''; cleared = true; }
         g.insertAdjacentHTML('beforeend', card); shown++;
         if (first && shown === 1) g.scrollLeft = 0;
-      });
+      }
+    }
+    Promise.all(kinds.map(function (k, i) {
+      return makers[k]().catch(function () { return null; }).then(function (card) { ready[i] = card; done[i] = true; flush(); });
     })).then(function () {
       f = $('hmFeed'); feed.busy = false; if (!f) return;
       if (!shown && first) { f.innerHTML = '<p class="hm-sub">Nothing to show yet. Check your connection and try again.</p>'; return; }
@@ -655,6 +686,7 @@
       else if (a === 'site') { loadLibs().then(function () { var x = SITE_BY_ID[b.dataset.id]; if (x) openLibModal(siteCardHTML(x, true)); }); }
       else if (a === 'ent') { loadLibs().then(function () { var x = PEOPLE_BY_ID[b.dataset.id]; if (x) openLibModal(entCardHTML(x, true)); }); }
       else if (a === 'map') { try { focusMapAt(Number(b.dataset.la), Number(b.dataset.ln), b.dataset.name || '', 13); } catch (x) { goToScreen('map'); } }
+      else if (a === 'poem') { try { PoetryViz.open(b.dataset.k); } catch (x) {} }
       else if (a === 'cm') { try { Cm.open(b.dataset.b, Number(b.dataset.c)); } catch (x) { goToScreen('commentary'); } }
       else if (a === 'kind') { c.kinds[b.dataset.k] = c.kinds[b.dataset.k] ? 0 : 1; save(); feedReset(); renderCust(); }
       else if (a === 'hero') { c.hero = b.dataset.k === 'clock' ? 'clock' : 'votd'; save(); renderCust(); }

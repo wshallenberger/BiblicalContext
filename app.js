@@ -344,6 +344,20 @@ function renderCarousel() {
 const WM_WIDTHS = [20, 40, 60, 120, 250, 330, 500, 960, 1280, 1920];
 function wmW(w) { w = Number(w) || 500; for (const s of WM_WIDTHS) if (s >= w) return s; return 1920; }
 function wmSnap(u) { return typeof u === 'string' ? u.replace(/([?&]width=)(\d+)/, (m, a, n) => a + wmW(n)) : u; }
+// r182: a picture that fails is tried again (Wikimedia sometimes turns a request away for a moment) before it is given up on.
+// Try 1: the same address after a pause. Try 2: another size. Then the picture is removed and its card shows text only.
+function imgRetry(el) {
+  const n = Number(el.dataset.try || 0), src = el.getAttribute('src') || '';
+  if (n >= 2 || !src) { const lc = el.closest('.lc'); if (lc) lc.classList.add('bad'); el.remove(); return; }
+  el.dataset.try = n + 1;
+  setTimeout(() => {
+    if (!el.isConnected) return;
+    let u = src;
+    if (n === 1) u = /[?&]width=\d+/.test(src) ? src.replace(/([?&]width=)\d+/, (m, w) => w + '1280') : src + (src.includes('?') ? '&' : '?') + 'width=1280';
+    el.removeAttribute('src'); el.setAttribute('src', u);
+  }, n === 0 ? 1500 : 3500);
+}
+window.imgRetry = imgRetry;
 function displayImageUrl(url) {
   if (url && url.includes('commons.wikimedia.org/wiki/Special:FilePath/') && !url.includes('?')) {
     return url + '?width=960';
@@ -1911,7 +1925,7 @@ function tlSelect(id, center) {
     <h3 class="tl-dt">${escHtml(e.t)}</h3>
     <p class="tl-dmeta"><span>${escHtml(e.d)}</span><span class="tl-cert c-${e.c}">${TL_CERT[e.c] || ''}</span></p>
     ${why}
-    ${img ? `<img class="tl-dimg" src="${escHtml(mapImgUrl(img, 600))}" alt="${escHtml(img.c || '')}" loading="lazy" decoding="async" onerror="this.remove()">` : ''}
+    ${img ? `<img class="tl-dimg" src="${escHtml(mapImgUrl(img, 600))}" alt="${escHtml(img.c || '')}" loading="lazy" decoding="async" onerror="imgRetry(this)">` : ''}
     <p class="tl-ds">${escHtml(e.sum)}</p>
     <p class="tl-dr"><b>${escHtml(evd && evd.r ? evd.r.map(refLabel).join('; ') : e.r)}</b></p>
     ${e.n ? `<p class="tl-dn">${escHtml(e.n)}</p>` : ''}
@@ -4286,16 +4300,16 @@ function renderOverview(ctx) {
     <div class="ov-grid">
       ${block('ov-full ov-sum', 'SUMMARY', 'var(--verdigris)', 'context', `<span class="ov-title">${escHtml(currentChapterData.title)}</span><span class="ov-sumtext">${escHtml(ov.summary || ctx.sparkNotes)}</span>`, 'setting')}
       ${ctx.currentImage && ctx.currentImage.url
-        ? `<button class="ov-blk ov-setblk" data-go="gallery" data-section="setting"><span class="ov-setphoto"><img src="${displayImageUrl(ctx.currentImage.url)}" alt="" loading="lazy" decoding="async" onerror="this.remove()"><span class="ov-artlabel" style="color:#fff">SETTING<i>›</i></span><span class="ov-placename">${escHtml(place)}</span></span><span class="ov-setdesc">${escHtml(ovShortCap(ov.settingLine || '', 44))}</span></button>`
+        ? `<button class="ov-blk ov-setblk" data-go="gallery" data-section="setting"><span class="ov-setphoto"><img src="${displayImageUrl(ctx.currentImage.url)}" alt="" loading="lazy" decoding="async" onerror="imgRetry(this)"><span class="ov-artlabel" style="color:#fff">SETTING<i>›</i></span><span class="ov-placename">${escHtml(place)}</span></span><span class="ov-setdesc">${escHtml(ovShortCap(ov.settingLine || '', 44))}</span></button>`
         : block('', 'SETTING', 'var(--verdigris)', 'gallery', `<span class="ov-sn ov-sn3">${escHtml(place)}. ${escHtml(ov.settingLine || '')}</span>`, 'setting')}
       ${block('', 'HISTORY', 'var(--blue)', 'context', seg(ov.history, 'var(--verdigris)'), 'setting')}
       ${block('', 'CUSTOMS', 'var(--burgundy)', 'context', seg(ov.customs, 'var(--blue)'), 'setting')}
       ${block('', 'TRANSLATIONS', 'var(--gold)', 'translation', words)}
-      ${img ? `<button class="ov-blk ov-full ov-artblk" data-go="gallery"><img src="${displayImageUrl(img.url)}" alt="${escHtml(img.caption)}" loading="lazy" decoding="async"><span class="ov-artlabel">ART<i>›</i></span><span class="ov-artcap">${escHtml(ovShortCap(img.caption))}</span></button>` : block('ov-full', 'ART', 'var(--gold)', 'gallery', '<span class="ov-sn">Artwork coming soon.</span>')}
+      ${img ? `<button class="ov-blk ov-full ov-artblk" data-go="gallery"><img src="${displayImageUrl(img.url)}" alt="${escHtml(img.caption)}" loading="lazy" decoding="async" onerror="imgRetry(this)"><span class="ov-artlabel">ART<i>›</i></span><span class="ov-artcap">${escHtml(ovShortCap(img.caption))}</span></button>` : block('ov-full', 'ART', 'var(--gold)', 'gallery', '<span class="ov-sn">Artwork coming soon.</span>')}
       ${block('ov-refblk', 'REFERENCES', 'var(--gold)', 'xref', refs)}
       ${block('ov-cmblk', 'COMMENTARY', 'var(--burgundy)', 'commentary', voices)}
       ${arch
-        ? `<button class="ov-blk ov-setblk${arch.img ? ' ov-setfit' : ''}" data-go="archaeology"><span class="ov-setphoto"><img src="${escHtml(displayImageUrl(arch.url))}" alt="" loading="lazy" decoding="async" onerror="this.remove()"><span class="ov-artlabel" style="color:#fff">ARCHAEOLOGY<i>›</i></span><span class="ov-placename">${escHtml(arch.name)}</span></span><span class="ov-setdesc">${escHtml(ovShortCap(arch.desc, 44))}</span></button>`
+        ? `<button class="ov-blk ov-setblk${arch.img ? ' ov-setfit' : ''}" data-go="archaeology"><span class="ov-setphoto"><img src="${escHtml(displayImageUrl(arch.url))}" alt="" loading="lazy" decoding="async" onerror="imgRetry(this)"><span class="ov-artlabel" style="color:#fff">ARCHAEOLOGY<i>›</i></span><span class="ov-placename">${escHtml(arch.name)}</span></span><span class="ov-setdesc">${escHtml(ovShortCap(arch.desc, 44))}</span></button>`
         : block('', 'ARCHAEOLOGY', 'var(--blue)', 'archaeology', ov.archaeology ? seg(ov.archaeology, 'var(--gold)') : '<span class="ov-sn ov-sn3">Sites, digs and artifacts tied to this chapter. Coming soon.</span>')}
       ${block('ov-top', 'ORIGINAL WRITING', 'var(--verdigris)', 'author', `<span class="ov-kv"><span><em>AUTHOR</em>${escHtml(ov.author || clip(ctx.author, 70))}</span><span><em>GENRE</em>${escHtml(ov.genre || String(ctx.genre).split(/[,—.]/)[0])}</span><span><em>AUDIENCE</em>${escHtml(ov.audience || clip(ctx.audience, 60))}</span>${GOSPEL_FACTS[currentBook] ? `<span><em>FOCUS</em>${escHtml(GOSPEL_FACTS[currentBook].focus)}</span>` : ''}</span>`, 'writing')}
       ${block('ov-full ov-tlblk', 'TIMELINE', 'var(--blue)', 'context', `<span class="ov-tl3" id="ovTl3">${tl3Html()}</span><span class="ov-tlcap">IN THIS CHAPTER</span><span class="ov-rail">${tl}</span>`, 'timeline')}
@@ -4718,7 +4732,7 @@ function loadEvents() {
 // Event photos: each event has an `im` list of keys into MAPIMG (or inline {k,u,c,a} objects for fallback pins).
 function mapImgs(e) { return (e.im || []).map(x => (typeof x === 'string' ? MAPIMG[x] : x)).filter(Boolean); }
 function mapImgUrl(img, w) {
-  if (img.u) return wmSnap(img.u);
+  if (img.u) return /commons\.wikimedia\.org\/wiki\/Special:FilePath\/[^?]+$/.test(img.u) ? img.u + '?width=' + wmW(w || 960) : wmSnap(img.u);   // never the full-size original
   if (/^https?:/.test(img.f)) return wmSnap(img.f);
   return 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(img.f) + '?width=' + wmW(w);
 }
@@ -5479,7 +5493,7 @@ function selectEvent(e, fly) {
     card.querySelectorAll('.mc-img img').forEach(im => im.addEventListener('error', () => { im.replaceWith(Object.assign(document.createElement('span'), { className: 'mc-noimg', textContent: 'Image unavailable offline' })); }));
   }
 }
-function evThumb(e, w) { const h = mapHero(e); return h ? `<img src="${escHtml(mkThumb(h, w))}" alt="" loading="lazy" decoding="async" onerror="this.remove()">` : ''; }
+function evThumb(e, w) { const h = mapHero(e); return h ? `<img src="${escHtml(mkThumb(h, w))}" alt="" loading="lazy" decoding="async" onerror="imgRetry(this)">` : ''; }
 // ----- Story walk-through: one stop at a time, with a bar showing how much is left -----
 let mapWalk = null; // { mode: 'full' | 'short', seq: [events], k: index of the current stop }
 function walkSeq(mode) {

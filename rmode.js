@@ -104,7 +104,7 @@
   // the text nodes of a verse element, without its number, marks or our own chips
   function textNodes(el) {
     var out = [], w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, { acceptNode: function (n) {
-      var p = n.parentNode; while (p && p !== el) { if (p.classList && (p.classList.contains('verse-num') || p.classList.contains('vmk') || p.classList.contains('pg-chip'))) return NodeFilter.FILTER_REJECT; p = p.parentNode; }
+      var p = n.parentNode; while (p && p !== el) { if (p.classList && (p.classList.contains('verse-num') || p.classList.contains('vmk') || p.classList.contains('pg-chip') || p.classList.contains('gk-tag'))) return NodeFilter.FILTER_REJECT; p = p.parentNode; }
       return NodeFilter.FILTER_ACCEPT; } });
     while (w.nextNode()) out.push(w.currentNode);
     return out;
@@ -214,7 +214,46 @@
     });
     (g.ref || []).forEach(function (ph) { box.querySelectorAll('.verse').forEach(function (e) { markPhrase(e, ph); }); });
   }
+  // ---------- r182: kinds of writing (data/genre.json): a colored bar down each passage and a label where a new kind begins ----------
+  var GK = null, gkP = null;
+  var GKN = { story: 'Story', poetry: 'Poetry', speech: 'Speech', law: 'Law', prophecy: 'Prophecy', wisdom: 'Wisdom', song: 'Prayer & song', list: 'Genealogy & lists', parable: 'Parable', letter: 'Letter', apoc: 'Apocalyptic' };
+  var GKD = { story: 'Events told in order: what happened, to whom, and where.', poetry: 'Poems and blessings in paired lines, outside the Psalms.', speech: 'A sermon, teaching or address spoken to listeners.',
+    law: 'Commands and rules for worship and daily life.', prophecy: 'God’s message through a prophet: warning, judgment and hope.', wisdom: 'Sayings and reflections on how to live well.',
+    song: 'Psalms, hymns and prayers addressed to God.', list: 'Family lines, census counts, borders and names.', parable: 'A short story Jesus told to make a point.',
+    letter: 'A letter written to a church or a person.', apoc: 'Visions full of symbols about God’s victory and the end.' };
+  function genreOn() { return st().genre === 'on'; }
+  function loadGenre() { return gkP || (gkP = fetch('data/genre.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { gkP = null; return {}; }).then(function (d) { GK = d || {}; return GK; })); }
+  function clearGenre() {
+    var box = $('verseList'); if (!box) return;
+    box.classList.remove('gk-has');
+    box.querySelectorAll('.gk-key,.gk-tag').forEach(function (x) { x.remove(); });
+    box.querySelectorAll('[data-gk]').forEach(function (x) { x.removeAttribute('data-gk'); });
+  }
+  function applyGenre(book, chap) {
+    clearGenre();
+    var runs = GK && GK[book] && GK[book][String(chap)], box = $('verseList');
+    if (!runs || !box) return;
+    box.classList.add('gk-has');
+    var nums = Array.prototype.map.call(box.querySelectorAll('.verse[data-verse]'), function (e) { return Number(e.dataset.verse); });
+    var vmax = Math.max.apply(null, nums.concat([0])), seen = [];
+    runs.forEach(function (r, i) {
+      var to = i + 1 < runs.length ? runs[i + 1][0] - 1 : vmax;
+      if (seen.indexOf(r[1]) < 0) seen.push(r[1]);
+      for (var v = r[0]; v <= to; v++) els(v).forEach(function (e) { e.setAttribute('data-gk', r[1]); });
+      var tag = document.createElement('span'); tag.className = 'gk-tag'; tag.setAttribute('data-gk', r[1]); tag.textContent = GKN[r[1]] || r[1]; tag.title = GKD[r[1]] || '';
+      for (var w = r[0]; w <= to; w++) if (insertAt(w, null, tag)) break;
+    });
+    // in Reader's layout each line or paragraph takes the kind of the piece it starts with
+    box.querySelectorAll('.rd-blk').forEach(function (bk) { var f = bk.querySelector('.rd-seg[data-gk]'); if (f) bk.setAttribute('data-gk', f.getAttribute('data-gk')); });
+    var key = document.createElement('details'); key.className = 'gk-key';
+    key.innerHTML = '<summary><span class="gk-kt">Kinds of writing</span>' + seen.map(function (k) { return '<span class="gk-tag" data-gk="' + k + '">' + esc(GKN[k] || k) + '</span>'; }).join('') + '<span class="pg-chev" aria-hidden="true"></span></summary>' +
+      '<div class="gk-body">' + seen.map(function (k) { return '<p><span class="gk-dot" data-gk="' + k + '"></span><b>' + esc(GKN[k]) + '.</b> ' + esc(GKD[k] || '') + '</p>'; }).join('') +
+      '<p class="gk-note">The colors mark the main kind of each passage. Turn them off in the reading menu (the lines button at the top).</p></div>';
+    var at = box.querySelector(':scope > .pg-card') || box.querySelector(':scope > .ps-title'); box.insertBefore(key, at ? at.nextSibling : box.firstChild);   // after the poetry guide, if there is one
+  }
   function after(book, chap) {
+    if (!genreOn()) clearGenre();
+    else loadGenre().then(function () { if (book === currentBook && chap === currentChapterNum) applyGenre(book, chap); });
     if (!guideOn()) { clearGuide(); return; }
     loadGuide().then(function () { if (book === currentBook && chap === currentChapterNum) applyGuide(book, chap); });
   }
@@ -302,6 +341,8 @@
       m.innerHTML =
         '<div class="rv-row"><span>Layout</span>' + seg('layout', [['verses', 'Verses'], ['reader', 'Reader’s']]) + '</div>' +
         '<p class="rv-hint">Reader’s: no verse numbers, the text in paragraphs and poetry lines.</p>' +
+        '<div class="rv-row"><span>Kinds of writing</span>' + seg('genre', [['off', 'Off'], ['on', 'On']]) + '</div>' +
+        '<p class="rv-hint">Colors each passage by its kind: story, poetry, speech, law, prophecy and more.</p>' +
         '<div class="rv-pg" id="rvPoetry" hidden><div class="rv-row"><span>Poetry guide</span>' + seg('poetry', [['off', 'Off'], ['on', 'On']]) + '</div>' +
           '<p class="rv-hint"><b id="rvForm"></b>. The guide colors its parts.</p>' +
           '<div class="rv-links"><button type="button" class="rv-shape">See its shape ›</button><button type="button" class="rv-how">How Hebrew poetry works</button></div></div>' +

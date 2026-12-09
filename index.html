@@ -3294,7 +3294,7 @@
   .lc-text .lc-k{ color:var(--k); }
   .lc-text p{ font:15.5px/1.62 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); display:-webkit-box; -webkit-line-clamp:9; -webkit-box-orient:vertical; overflow:hidden; }
   .lc-text .lc-go{ color:var(--k); border-color:color-mix(in srgb, var(--k) 60%, transparent); }
-  .lc-history{ --k:#9a6a2a; } .lc-custom{ --k:var(--verdigris); } .lc-ot{ --k:var(--blue); } .lc-voice{ --k:var(--burgundy); } .lc-person{ --k:var(--gold); }
+  .lc-poetry{ --k:#6b5aa6; } html[data-theme="dark"] .lc-poetry{ --k:#b4a6e6; } .lc-history{ --k:#9a6a2a; } .lc-custom{ --k:var(--verdigris); } .lc-ot{ --k:var(--blue); } .lc-voice{ --k:var(--burgundy); } .lc-person{ --k:var(--gold); }
   .lc-moment{ --k:var(--blue); } .lc-story{ --k:var(--verdigris); } .lc-word{ --k:#7a5fa8; } .lc-dig{ --k:#9a6a2a; }
   html[data-theme="dark"] .lc-history, html[data-theme="dark"] .lc-dig{ --k:#d6a45a; } html[data-theme="dark"] .lc-word{ --k:#b59ae0; }
   .lc-word h4{ margin-top:10px; }
@@ -4730,6 +4730,31 @@
   details.pr-sec[open] .pr-chev{ transform:rotate(-135deg); margin-top:-2px !important; }
   details.pr-sec > .pr-card{ margin:10px 10px; }
   details.pr-sec > .pr-card:last-child{ margin-bottom:12px; }
+  /* r182: kinds of writing. A bar down the left of each passage and a small label where a new kind begins */
+  [data-gk="story"]{ --gk:#9a7a46; } [data-gk="poetry"]{ --gk:#7b62b8; } [data-gk="speech"]{ --gk:#2f73a8; } [data-gk="law"]{ --gk:#b04848; }
+  [data-gk="prophecy"]{ --gk:#c8692c; } [data-gk="wisdom"]{ --gk:#4e8f4a; } [data-gk="song"]{ --gk:#b84d86; } [data-gk="list"]{ --gk:#7a808a; }
+  [data-gk="parable"]{ --gk:#1e8f8a; } [data-gk="letter"]{ --gk:#4b5fa8; } [data-gk="apoc"]{ --gk:#b8901a; }
+  html[data-theme="dark"] [data-gk]{ --gk-l:1; }
+  html[data-theme="dark"] [data-gk="story"]{ --gk:#d0ab6e; } html[data-theme="dark"] [data-gk="poetry"]{ --gk:#a994e0; } html[data-theme="dark"] [data-gk="speech"]{ --gk:#6fa8d8; } html[data-theme="dark"] [data-gk="law"]{ --gk:#e07c7c; }
+  html[data-theme="dark"] [data-gk="prophecy"]{ --gk:#eb9a62; } html[data-theme="dark"] [data-gk="wisdom"]{ --gk:#86c47f; } html[data-theme="dark"] [data-gk="song"]{ --gk:#e186b6; } html[data-theme="dark"] [data-gk="list"]{ --gk:#a9afb8; }
+  html[data-theme="dark"] [data-gk="parable"]{ --gk:#5ccac4; } html[data-theme="dark"] [data-gk="letter"]{ --gk:#8b9de0; } html[data-theme="dark"] [data-gk="apoc"]{ --gk:#e3bd52; }
+  #verseList.gk-has > .verse[data-gk]{ box-shadow:inset 3px 0 0 var(--gk) !important; padding-left:12px; margin-left:-12px; }
+  #verseList.gk-has > .verse[data-gk][class*="pg-c"]{ padding-left:13px; }
+  #verseList.gk-has .rd-blk[data-gk]{ box-shadow:inset 3px 0 0 var(--gk); padding-left:calc(1.6em + 9px); margin-left:-12px; }
+  #verseList.gk-has .rd-p[data-gk], #verseList.gk-has .rd-m[data-gk]{ padding-left:12px; }
+  #verseList.gk-has .rd-q2[data-gk]{ padding-left:calc(2.8em + 9px); }
+  .gk-tag{ display:inline-block; vertical-align:2px; margin:0 6px 0 0; padding:1px 7px 1px 6px; border-radius:999px; font:700 9.5px/1.5 'IBM Plex Mono',monospace; letter-spacing:.06em; text-transform:uppercase; text-indent:0;
+    color:var(--gk); background:color-mix(in srgb, var(--gk) 13%, transparent); border:1px solid color-mix(in srgb, var(--gk) 40%, transparent); white-space:nowrap; }
+  .verse .gk-tag{ font-family:'IBM Plex Mono',monospace; }
+  details.gk-key{ margin:2px 0 14px; border:1px solid var(--line); border-radius:12px; background:var(--ink-raised); font-family:'IBM Plex Sans',sans-serif; }
+  details.gk-key > summary{ list-style:none; cursor:pointer; position:relative; display:flex; flex-wrap:wrap; align-items:center; gap:6px 4px; padding:9px 38px 9px 12px; }
+  details.gk-key > summary::-webkit-details-marker{ display:none; }
+  details.gk-key .gk-kt{ font:600 10px 'IBM Plex Mono',monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--gold); margin-right:4px; }
+  details.gk-key[open] .pg-chev{ transform:rotate(-135deg); margin-top:-2px; }
+  .gk-body{ padding:8px 12px 10px; border-top:1px solid var(--line); font-size:12.5px; line-height:1.45; color:var(--parchment); }
+  .gk-body p{ margin:0 0 6px; } .gk-body b{ font-weight:600; }
+  .gk-dot{ display:inline-block; width:9px; height:9px; border-radius:3px; background:var(--gk); margin-right:7px; vertical-align:0; }
+  .gk-note{ color:var(--parchment-dim); font-size:11.5px; margin-top:8px !important; }
 </style>
 </head>
 <body>
