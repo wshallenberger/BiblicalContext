@@ -358,6 +358,19 @@ function imgRetry(el) {
   }, n === 0 ? 1500 : 3500);
 }
 window.imgRetry = imgRetry;
+// every other Wikimedia picture (study pages, archaeology, people) gets the same second and third try, but keeps its place if all fail
+document.addEventListener('error', ev => {
+  const el = ev.target;
+  if (!el || el.tagName !== 'IMG' || el.hasAttribute('onerror') || !/wikimedia\.org/.test(el.getAttribute('src') || '')) return;
+  const n = Number(el.dataset.try || 0); if (n >= 2) return;
+  el.dataset.try = n + 1;
+  setTimeout(() => {
+    if (!el.isConnected) return;
+    const src = el.getAttribute('src') || '';
+    const u = n === 1 ? (/[?&]width=\d+/.test(src) ? src.replace(/([?&]width=)\d+/, (m, w) => w + '1280') : src + (src.includes('?') ? '&' : '?') + 'width=1280') : src;
+    el.removeAttribute('src'); el.setAttribute('src', u);
+  }, n === 0 ? 1500 : 3500);
+}, true);
 function displayImageUrl(url) {
   if (url && url.includes('commons.wikimedia.org/wiki/Special:FilePath/') && !url.includes('?')) {
     return url + '?width=960';
