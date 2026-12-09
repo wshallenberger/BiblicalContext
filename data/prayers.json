@@ -60,32 +60,10 @@
    ]
   },
   {
-   "i": "ot",
-   "t": "From the Psalms and the Law",
-   "s": "Prayers Israel prayed for three thousand years",
+   "i": "david",
+   "t": "Prayers of David",
+   "s": "The shepherd king’s psalms of trust, confession and praise",
    "c": [
-    {
-     "i": "priestly",
-     "t": "The Priestly Blessing",
-     "src": "Numbers 6:24-26",
-     "about": "God gave these words to Aaron and his sons to bless Israel. Two tiny silver scrolls with this blessing, from about 600 BC, were found at Ketef Hinnom in Jerusalem, the oldest known Bible text.",
-     "text": "May the LORD bless you and keep you;\nmay the LORD cause His face to shine upon you and be gracious to you;\nmay the LORD lift up His countenance toward you and give you peace.",
-     "w": [
-      "bless",
-      "evening"
-     ]
-    },
-    {
-     "i": "shema",
-     "t": "The Shema",
-     "src": "Deuteronomy 6:4-5",
-     "about": "Shema is the first word: Hear. Faithful Jews say it every morning and evening, “when you lie down and when you get up” (Deuteronomy 6:7). Jesus called it the greatest commandment (Mark 12:29-30).",
-     "text": "Hear, O Israel: The LORD our God, the LORD is One. And you shall love the LORD your God with all your heart and with all your soul and with all your strength.",
-     "w": [
-      "morning",
-      "evening"
-     ]
-    },
     {
      "i": "ps23",
      "t": "The LORD Is My Shepherd",
@@ -101,23 +79,6 @@
       23,
       1,
       6
-     ]
-    },
-    {
-     "i": "ps121",
-     "t": "My Help Comes from the LORD",
-     "src": "Psalm 121:1-8",
-     "about": "A Song of Ascents, sung by pilgrims on the road up to Jerusalem. A prayer for journeys and for sleepless nights: He who watches over you will not slumber.",
-     "text": "I lift up my eyes to the hills. From where does my help come?\nMy help comes from the LORD, the Maker of heaven and earth.\nHe will not allow your foot to slip; your Protector will not slumber.\nBehold, the Protector of Israel will neither slumber nor sleep.\nThe LORD is your keeper; the LORD is the shade on your right hand.\nThe sun will not strike you by day, nor the moon by night.\nThe LORD will guard you from all evil; He will preserve your soul.\nThe LORD will watch over your coming and going, both now and forevermore.",
-     "w": [
-      "afraid",
-      "morning"
-     ],
-     "r": [
-      "psalms",
-      121,
-      1,
-      8
      ]
     },
     {
@@ -167,6 +128,52 @@
       103,
       1,
       5
+     ]
+    }
+   ]
+  },
+  {
+   "i": "ot",
+   "t": "Prayers of Israel",
+   "s": "From the Law and the Psalms, and Hannah’s song",
+   "c": [
+    {
+     "i": "priestly",
+     "t": "The Priestly Blessing",
+     "src": "Numbers 6:24-26",
+     "about": "God gave these words to Aaron and his sons to bless Israel. Two tiny silver scrolls with this blessing, from about 600 BC, were found at Ketef Hinnom in Jerusalem, the oldest known Bible text.",
+     "text": "May the LORD bless you and keep you;\nmay the LORD cause His face to shine upon you and be gracious to you;\nmay the LORD lift up His countenance toward you and give you peace.",
+     "w": [
+      "bless",
+      "evening"
+     ]
+    },
+    {
+     "i": "shema",
+     "t": "The Shema",
+     "src": "Deuteronomy 6:4-5",
+     "about": "Shema is the first word: Hear. Faithful Jews say it every morning and evening, “when you lie down and when you get up” (Deuteronomy 6:7). Jesus called it the greatest commandment (Mark 12:29-30).",
+     "text": "Hear, O Israel: The LORD our God, the LORD is One. And you shall love the LORD your God with all your heart and with all your soul and with all your strength.",
+     "w": [
+      "morning",
+      "evening"
+     ]
+    },
+    {
+     "i": "ps121",
+     "t": "My Help Comes from the LORD",
+     "src": "Psalm 121:1-8",
+     "about": "A Song of Ascents, sung by pilgrims on the road up to Jerusalem. A prayer for journeys and for sleepless nights: He who watches over you will not slumber.",
+     "text": "I lift up my eyes to the hills. From where does my help come?\nMy help comes from the LORD, the Maker of heaven and earth.\nHe will not allow your foot to slip; your Protector will not slumber.\nBehold, the Protector of Israel will neither slumber nor sleep.\nThe LORD is your keeper; the LORD is the shade on your right hand.\nThe sun will not strike you by day, nor the moon by night.\nThe LORD will guard you from all evil; He will preserve your soul.\nThe LORD will watch over your coming and going, both now and forevermore.",
+     "w": [
+      "afraid",
+      "morning"
+     ],
+     "r": [
+      "psalms",
+      121,
+      1,
+      8
      ]
     },
     {

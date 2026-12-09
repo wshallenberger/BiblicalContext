@@ -614,6 +614,7 @@ async function goPassage(slug, n) {
 function openPassagePicker(anchor) { BCPick.open({ anchor, slug: currentBook, chapter: currentChapterNum, onPick: goPassage }); }
 document.getElementById('ddPickBtn').addEventListener('click', ev => openPassagePicker(ev.currentTarget));
 document.getElementById('readPick').addEventListener('click', ev => openPassagePicker(ev.currentTarget));
+document.getElementById('readPickCh').addEventListener('click', ev => BCPick.open({ anchor: ev.currentTarget, slug: currentBook, chapter: currentChapterNum, onPick: goPassage, chapters: true }));
 document.getElementById('pickX').addEventListener('click', () => { pickOverlay.hidden = true; });
 pickBack.addEventListener('click', pickShowBooks);
 
@@ -624,7 +625,7 @@ function syncQuickNav() {
     pb.firstChild.textContent = (bk ? bk.name : '') + ' ' + currentChapterNum + ' ';
   }
   const rl = document.getElementById('readPickLbl');
-  if (rl && manifest) { const bk = manifest.books.find(b => b.slug === currentBook); rl.textContent = (bk ? bk.name : '') + ' ' + currentChapterNum; }
+  if (rl && manifest) { const bk = manifest.books.find(b => b.slug === currentBook); rl.textContent = bk ? bk.name : ''; const rc = document.getElementById('readPickChLbl'); if (rc) rc.textContent = String(currentChapterNum); }
   populateBookSelect(readBookSelect);
   populateChapterSelect(readChapterSelect);
   populateBookSelect(ddBookSelect);
@@ -2117,6 +2118,7 @@ const HUB_ICON = {
 };
 // ---------- Prayers to Pray (data/prayers.json): in the Read hub, and "Prayers for every time" on A Time for Everything ----------
 let prayersP = null, navPrayW = null, navPrayBack = 'hub';
+const prayOpen = {};     // r181: which people's prayers are open (all closed at first, remembered while the app is open)
 function loadPrayers() { return prayersP || (prayersP = fetch('data/prayers.json').then(r => (r.ok ? r.json() : null)).catch(() => { prayersP = null; return null; })); }
 function prayerCard(p, k) {
   const ref = p.r ? `<button type="button" class="tp-ctx" data-ctx="${p.r.join('|')}">Read in context ›</button>` : '';
@@ -2143,7 +2145,9 @@ function renderPrayers(body) {
     } else {
       navSet(d.title, true);
       body.innerHTML = `<p class="tp-intro">${escHtml(d.intro)}</p><h3 class="hub-h">Pray for a time</h3>${prayWhenTiles(d)}` +
-        d.groups.map(g => `<section class="tp-sec pr-sec"><h3 class="tp-h" style="--c:var(--gold)"><b>${escHtml(g.t)}</b><span>${escHtml(g.s)}</span></h3>${g.c.map(p => prayerCard(p, k++)).join('')}</section>`).join('');
+        `<h3 class="hub-h">Prayers by who prayed them</h3>` +
+        d.groups.map(g => `<details class="tp-sec pr-sec" data-g="${g.i}"${prayOpen[g.i] ? ' open' : ''}><summary class="tp-h pr-h" style="--c:var(--gold)"><b>${escHtml(g.t)}</b><span>${escHtml(g.s)}</span><i class="pr-n">${g.c.length} prayer${g.c.length === 1 ? '' : 's'}</i><span class="pr-chev" aria-hidden="true"></span></summary>${g.c.map(p => prayerCard(p, k++)).join('')}</details>`).join('');
+      body.querySelectorAll('details.pr-sec').forEach(x => x.addEventListener('toggle', () => { prayOpen[x.dataset.g] = x.open; if (x.open) x.querySelectorAll('.pr-card').forEach(c => { const q = c.querySelector('.tp-txt'); c.querySelector('.tp-more').hidden = !(q.scrollHeight > q.clientHeight + 2); }); }));
     }
     requestAnimationFrame(() => body.querySelectorAll('.pr-card').forEach(c => { const q = c.querySelector('.tp-txt'); if (q.scrollHeight > q.clientHeight + 2) c.querySelector('.tp-more').hidden = false; }));
   });
@@ -6006,3 +6010,18 @@ document.addEventListener('click', e => {
 })();
 
 init();
+
+// r181: Read's top bar shrinks once the text scrolls: passage and version move up and fade a little, the view and search buttons fade away
+(function () {
+  const rd = document.getElementById('reader'), sc = document.getElementById('screen-read'); if (!rd || !sc) return;
+  let on = false, raf = 0;
+  const set = v => {
+    if (v === on) return;
+    if (v) { const b = document.getElementById('rdView'); if (b && b.getAttribute('aria-expanded') === 'true') return; }   // never hide an open menu's button
+    on = v; sc.classList.toggle('rd-compact', v);
+  };
+  rd.addEventListener('scroll', () => {
+    if (raf) return;
+    raf = requestAnimationFrame(() => { raf = 0; const y = rd.scrollTop; if (y > 28) set(true); else if (y < 6) set(false); });
+  }, { passive: true });
+})();

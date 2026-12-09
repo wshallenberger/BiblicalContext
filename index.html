@@ -3809,8 +3809,7 @@
   .dh-g > summary b{ color:color-mix(in srgb, var(--c) 72%, var(--parchment)); }
   .dh-g > summary em{ background:color-mix(in srgb, var(--c) 16%, transparent); border-radius:999px; padding:2px 7px; }
   .dh-g[open] > summary{ background:color-mix(in srgb, var(--c) 8%, transparent); }
-  #readPick, #screen-booknav .nav-top-find, #screen-booknav .nav-find{ border:2px solid var(--gold); box-shadow:0 0 0 3px rgba(var(--gold-rgb),.14); }
-  #readPick{ padding:6px 8px 6px 10px; }
+  #readPassW, #screen-booknav .nav-top-find, #screen-booknav .nav-find{ border:2px solid var(--gold); box-shadow:0 0 0 3px rgba(var(--gold-rgb),.14); }
   .sheet.sx{ --sx-h:192px; }
   @media (max-height:720px){ .sheet.sx{ --sx-h:160px; } }
   @media (max-height:520px) and (orientation:landscape){ .sheet.sx{ --sx-h:138px; } }
@@ -4124,6 +4123,18 @@
   body.no-rl .rv-row .wj{ color:inherit; }
   .rv-all{ display:block; width:100%; margin-top:4px; padding:8px 0 2px; border:0; border-top:1px solid var(--line); background:none; font:600 12px 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); text-align:left; cursor:pointer; }
 
+  /* r181: the guide is a closed box at the top of the chapter */
+  details.pg-card{ padding:0; }
+  details.pg-card > summary.pg-hd{ list-style:none; cursor:pointer; margin:0; padding:10px 40px 10px 14px; position:relative; display:flex; flex-direction:column; align-items:flex-start; gap:2px; -webkit-tap-highlight-color:transparent; }
+  details.pg-card > summary::-webkit-details-marker{ display:none; }
+  details.pg-card .pg-tag i{ font-style:normal; letter-spacing:.04em; color:var(--parchment-dim); text-transform:none; }
+  details.pg-card .pg-form i{ font-style:normal; font-weight:500; color:var(--parchment-dim); }
+  .pg-chev{ position:absolute; right:16px; top:50%; width:8px; height:8px; margin-top:-6px; border-right:2px solid var(--gold); border-bottom:2px solid var(--gold); transform:rotate(45deg); transition:transform .2s ease; }
+  details.pg-card[open] .pg-chev{ transform:rotate(-135deg); margin-top:-2px; }
+  details.pg-card > .pg-body{ padding:10px 14px 12px; border-top:1px solid var(--line); }
+  details.pg-card .pg-notes > b{ display:block; font-size:12px; color:var(--gold); margin-bottom:2px; }
+  .pg-btns{ display:flex; flex-wrap:wrap; gap:6px 16px; align-items:center; }
+  .pg-viz{ font:600 12px 'IBM Plex Sans',sans-serif; color:var(--gold); background:none; border:0; padding:2px 0; cursor:pointer; text-decoration:underline; text-underline-offset:3px; }
   /* r153: poetry guide colors as soft tinted blocks (Read), and Visualize > Hebrew poetry */
   #verseList.pg-has > .verse[class*="pg-c"]{ box-shadow:none; padding:4px 10px; margin:0 -10px 6px; border-radius:8px; }
   #verseList.pg-has > .verse.pg-c1, #verseList.pg-has .rd-blk.pg-b1{ background:color-mix(in srgb, var(--pg1) 11%, transparent); }
@@ -4689,6 +4700,36 @@
 
   /* r171: a little more room for the verse inspector's sections */
   .sx-block{ height:calc(var(--sx-h) * 1.9); }
+
+  /* r181: the book and the chapter are two buttons in one pill: tap the number to change chapter only */
+  .rd-passw{ flex:0 1 auto; min-width:0; display:flex; align-items:stretch; border-radius:9px; background:var(--ink-raised); overflow:hidden; }
+  .rd-passw .rd-pass{ flex:0 1 auto; border:0; border-radius:0; background:none; justify-content:flex-start; gap:5px; }
+  .rd-passw .rd-pb{ padding:6px 8px 6px 11px; min-width:0; }
+  .rd-passw .rd-pb span{ overflow:hidden; text-overflow:ellipsis; }
+  .rd-passw .rd-pc{ flex:none; padding:6px 9px 6px 9px; border-left:1px solid var(--line); font-variant-numeric:tabular-nums; }
+  .rd-passw .rd-pass[aria-expanded="true"]{ background:rgba(var(--gold-rgb),.12); }
+  .rd-passw .rd-pass:active{ background:rgba(var(--gold-rgb),.16); }
+  #screen-read .rd-top .vt-menuwrap{ margin-left:0; margin-right:auto; }
+  /* r181: scrolled down, the top bar shrinks: the passage and version move up and fade a little, the reading-view and search buttons fade away upward */
+  #screen-read .rd-top{ position:relative; transition:padding .32s cubic-bezier(.2,.7,.2,1), background-color .32s ease, border-color .32s ease; }
+  #screen-read .rd-top .rd-passw, #screen-read .rd-top .vt-menuwrap{ transform-origin:left center; transition:transform .32s cubic-bezier(.2,.7,.2,1), opacity .32s ease, box-shadow .32s ease, border-color .32s ease; }
+  #screen-read .rd-top .rv-wrap, #screen-read .rd-top .rd-search{ transition:transform .3s cubic-bezier(.2,.7,.2,1), opacity .22s ease, visibility 0s linear 0s; }
+  #screen-read.rd-compact .rd-top{ padding-top:3px; padding-bottom:3px; border-bottom-color:transparent; background-color:color-mix(in srgb, var(--ink) 88%, transparent); }
+  #screen-read.rd-compact .rd-top .rd-passw{ transform:translate(-4px,-1px) scale(.86); opacity:.78; box-shadow:none; border-color:transparent; background:transparent; }
+  #screen-read.rd-compact .rd-top .vt-menuwrap{ transform:translate(-14px,-1px) scale(.86); opacity:.7; }
+  #screen-read.rd-compact .rd-top .rv-wrap, #screen-read.rd-compact .rd-top .rd-search{ opacity:0; transform:translateY(-14px) scale(.85); pointer-events:none; visibility:hidden; transition:transform .3s cubic-bezier(.2,.7,.2,1), opacity .22s ease, visibility 0s linear .3s; }
+  @media (prefers-reduced-motion: reduce){ #screen-read .rd-top, #screen-read .rd-top > *{ transition:none !important; } }
+  /* r181: Prayers to Pray, each person's prayers fold away */
+  details.pr-sec{ margin:0 0 10px; border:1px solid var(--line); border-radius:12px; background:var(--ink-raised); padding:0; }
+  details.pr-sec > summary.pr-h{ list-style:none; cursor:pointer; position:relative; margin:0; padding:12px 40px 12px 14px; border-left:4px solid var(--c); border-radius:11px; -webkit-tap-highlight-color:transparent; }
+  details.pr-sec > summary::-webkit-details-marker{ display:none; }
+  details.pr-sec[open] > summary.pr-h{ border-bottom-left-radius:0; border-bottom-right-radius:0; border-bottom:1px solid var(--line); }
+  details.pr-sec .pr-h b{ white-space:normal; font-size:17px; }
+  details.pr-sec .pr-n{ display:block; margin-top:4px; font:600 10.5px 'IBM Plex Mono',monospace; letter-spacing:.04em; font-style:normal; color:var(--gold); }
+  .pr-chev{ position:absolute !important; right:16px; top:50%; width:8px; height:8px; margin-top:-6px !important; border-right:2px solid var(--gold); border-bottom:2px solid var(--gold); transform:rotate(45deg); transition:transform .2s ease; }
+  details.pr-sec[open] .pr-chev{ transform:rotate(-135deg); margin-top:-2px !important; }
+  details.pr-sec > .pr-card{ margin:10px 10px; }
+  details.pr-sec > .pr-card:last-child{ margin-bottom:12px; }
 </style>
 </head>
 <body>
@@ -4701,7 +4742,7 @@
     <!-- READ SCREEN -->
     <div class="screen active" id="screen-read">
       <div class="quick-nav rd-top">
-        <button type="button" class="rd-pass" id="readPick" aria-haspopup="dialog" aria-expanded="false" aria-label="Choose a book and chapter"><span id="readPickLbl">Luke 2</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="rd-passw" id="readPassW"><button type="button" class="rd-pass rd-pb" id="readPick" aria-haspopup="dialog" aria-expanded="false" aria-label="Choose a book"><span id="readPickLbl">Luke</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button><button type="button" class="rd-pass rd-pc" id="readPickCh" aria-haspopup="dialog" aria-expanded="false" aria-label="Choose a chapter"><span id="readPickChLbl">2</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button></div>
         <select id="readBookSelect" hidden></select><select id="readChapterSelect" hidden></select>
         <div class="vt-menuwrap">
           <button type="button" class="vt-btn" id="vtOpen" aria-haspopup="listbox" aria-expanded="false" aria-label="Bible version">BSB ▾</button>

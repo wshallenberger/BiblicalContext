@@ -145,6 +145,7 @@
     build();
     if (!books().length) return;
     st.opts = opts || {}; st.q = ''; st.view = 'books'; st.book = null; input.value = '';
+    if (st.opts.chapters && find(st.opts.slug)) { st.view = 'chapters'; st.book = st.opts.slug; }   // r181: the chapter button opens straight on this book's chapters
     root.classList.toggle('full', !!st.opts.full);
     root.hidden = false;
     place(st.opts.anchor);

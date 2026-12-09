@@ -142,17 +142,30 @@
     box.querySelectorAll('mark.pg-ref').forEach(function (m) { var p = m.parentNode; while (m.firstChild) p.insertBefore(m.firstChild, m); p.removeChild(m); p.normalize(); });
     box.querySelectorAll('[class*="pg-"]').forEach(function (x) { for (var i = 0; i <= 6; i++) { x.classList.remove('pg-c' + i); x.classList.remove('pg-b' + i); } });
   }
-  function card(g, book, chap) {
+  var KINDN = { chiasm: 'a mirror poem', frame: 'with bookends', center: 'built around its center', refrain: 'with a refrain', acrostic: 'an alphabet poem', pairs: 'in pairs', stanzas: 'in movements' };
+  // the verses the poem covers: from its first lettered part to the end of its last one
+  function spanOf(g, nv) {
+    var ks = [], i;
+    for (i = 0; i < g.parts.length; i++) if (g.parts[i].k) ks.push(i);
+    if (!ks.length) return null;
+    var last = ks[ks.length - 1], nx = g.parts[last + 1];
+    return { a: g.parts[ks[0]].v, b: nx ? (nx.from ? nx.v : nx.v - 1) : nv };
+  }
+  // r181: a closed box at the top. Closed it shows "Poetry Guide (verses x–y)" and the kind of poem; open it shows the rest.
+  function card(g, book, chap, nv) {
     var parts = g.parts.filter(function (p) { return p.k; });
     var chips = g.kind === 'acrostic'
       ? '<div class="pg-abc">' + parts.map(function (p, i) { return '<span class="pg-l pg-c' + colOf(p.k, i, g.kind) + '" title="' + esc(p.t) + '">' + esc(p.h || '') + '</span>'; }).join('') + '</div>'
       : '<ol class="pg-parts">' + g.parts.map(function (p, i) { var n = g.parts.slice(0, i).filter(function (q) { return q.k; }).length; return p.k ? '<li><span class="pg-k pg-c' + colOf(p.k, n, g.kind) + '">' + esc(p.k) + '</span><span class="pg-t">' + esc(p.t) + '</span><span class="pg-v">' + esc(refOf(book, chap, p)) + '</span></li>' : ''; }).join('') + '</ol>';
-    var c = document.createElement('div'); c.className = 'pg-card';
-    c.innerHTML = '<div class="pg-hd"><span class="pg-tag">Poetry guide</span><span class="pg-form">' + esc(g.form) + '</span></div>' +
-      '<p class="pg-sum">' + esc(g.sum) + '</p>' + chips +
-      (g.notes && g.notes.length ? '<details class="pg-notes"><summary>What to notice</summary><ul>' + g.notes.map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('') + '</ul></details>' : '') +
-      '<button type="button" class="pg-how">How Hebrew poetry works</button>';
+    var sp = spanOf(g, nv), rng = sp ? (sp.a === sp.b ? 'verse ' + sp.a : 'verses ' + sp.a + '–' + sp.b) : '';
+    var c = document.createElement('details'); c.className = 'pg-card';
+    c.innerHTML = '<summary class="pg-hd"><span class="pg-tag">Poetry Guide' + (rng ? ' <i>(' + rng + ')</i>' : '') + '</span>' +
+        '<span class="pg-form">' + esc(g.form) + (KINDN[g.kind] ? ' <i>· ' + KINDN[g.kind] + '</i>' : '') + '</span><span class="pg-chev" aria-hidden="true"></span></summary>' +
+      '<div class="pg-body"><p class="pg-sum">' + esc(g.sum) + '</p>' + chips +
+      (g.notes && g.notes.length ? '<div class="pg-notes"><b>What to notice</b><ul>' + g.notes.map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('') + '</ul></div>' : '') +
+      '<div class="pg-btns"><button type="button" class="pg-how">How Hebrew poetry works</button><button type="button" class="pg-viz">View in Visualizer ›</button></div></div>';
     c.querySelector('.pg-how').addEventListener('click', openHow);
+    c.querySelector('.pg-viz').addEventListener('click', function () { if (window.PoetryViz) PoetryViz.open(book + '/' + chap); });
     return c;
   }
   function applyGuide(book, chap) {
@@ -160,7 +173,8 @@
     if (!guideOn()) return;
     var g = guideFor(book, chap), box = $('verseList'); if (!g || !box) return;
     box.classList.add('pg-has');
-    var pt = box.querySelector(':scope > .ps-title'); box.insertBefore(card(g, book, chap), pt ? pt.nextSibling : box.firstChild);
+    var nv0 = Math.max.apply(null, Array.prototype.map.call(box.querySelectorAll('.verse[data-verse]'), function (e) { return Number(e.dataset.verse); }).concat([0]));
+    var pt = box.querySelector(':scope > .ps-title'); box.insertBefore(card(g, book, chap, nv0), pt ? pt.nextSibling : box.firstChild);
     // colour each verse by the part it starts in
     var nums = Array.prototype.map.call(box.querySelectorAll('.verse[data-verse]'), function (e) { return Number(e.dataset.verse); });
     var vmax = Math.max.apply(null, nums.concat([0]));
@@ -268,7 +282,7 @@
     var a = m.querySelector('[data-rz="-1"]'), z = m.querySelector('[data-rz="1"]');
     if (a) a.disabled = i <= 0; if (z) z.disabled = i >= sz.length - 1;
     var g = guideFor(currentBook, currentChapterNum), pg = $('rvPoetry');
-    if (pg) { pg.hidden = !g; if (g) $('rvForm').textContent = g.form + ', ' + ({ chiasm: 'a mirror poem', frame: 'with bookends', center: 'built around its center', refrain: 'with a refrain', acrostic: 'an alphabet poem', pairs: 'in pairs', stanzas: 'in movements' }[g.kind] || 'a poem'); }
+    if (pg) { pg.hidden = !g; if (g) $('rvForm').textContent = g.form + ', ' + (KINDN[g.kind] || 'a poem'); }
     var ln = $('rvLines');
     if (ln) {
       ln.hidden = true;
