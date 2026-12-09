@@ -21,14 +21,15 @@
   'use strict';
   var PG = null, IDX = null, cur = null, prev = 'vizmore', chap = {}, lay = {}, tab = 'guides', book = 'psalms';
   var sel = -1, step = -1, view = null;      // view: what is drawn now (guide or lines), for the handlers
-  var SHAPE = { chiasm: 'Mirror', frame: 'Bookends', center: 'Center', refrain: 'Refrain', acrostic: 'A to Z', pairs: 'Pairs' };
+  var SHAPE = { chiasm: 'Mirror', frame: 'Bookends', center: 'Center', refrain: 'Refrain', acrostic: 'A to Z', pairs: 'Pairs', stanzas: 'Movements' };
   var HOWTO = {
     chiasm: 'Read from the outside in. Matching letters (B and B′) say the same thing, and the middle carries the point.',
     frame: 'The same words open and close the poem. Everything between them is what the bookends are about.',
     center: 'Read top to bottom. The line in the middle is the heart of the poem.',
     refrain: 'Each stanza ends on the same line, like a chorus. The refrain is the line to carry away.',
     acrostic: 'Hebrew reads right to left. Each letter of the alphabet, aleph to taw, starts the next verse or stanza.',
-    pairs: 'Read across. Each side is set against its opposite.'
+    pairs: 'Read across. Each side is set against its opposite.',
+    stanzas: 'Read top to bottom. Each color is one stage of the poem; notice where the mood turns.'
   };
   // the shapes, in the order they are offered: name, its usual term, and what is happening in it
   var SHAPES = [
@@ -37,10 +38,20 @@
     ['center', 'Center', 'pivot', 'The poem climbs toward one key line in the middle and then comes down the other side. Everything before leads up to it, and everything after flows from it.'],
     ['refrain', 'Refrain', 'chorus', 'A line comes back again and again, like a chorus. The refrain marks off the stanzas, and it is the line the writer wants you to carry away.'],
     ['acrostic', 'A to Z', 'acrostic', 'Each verse or stanza starts with the next letter of the Hebrew alphabet, from aleph to taw (22 letters). It helped people learn the poem by heart, and it says the subject is covered completely, from A to Z.'],
-    ['pairs', 'Pairs', 'contrast', 'Two sides are set against each other: the righteous and the wicked, a time to plant and a time to uproot. Read across: each line is answered by its opposite.']
+    ['pairs', 'Pairs', 'contrast', 'Two sides are set against each other: the righteous and the wicked, a time to plant and a time to uproot. Read across: each line is answered by its opposite.'],
+    ['stanzas', 'Movements', 'stanzas', 'The poem moves through stages, one after another: a cry for help, then trust, then praise; or a call to worship, the reason, and a second call. Each stage has its own color. Watch for the turn, the place where the mood changes.']
   ];
   function shapeInfo(kind) { return SHAPES.filter(function (x) { return x[0] === kind; })[0] || [kind, SHAPE[kind] || kind, '', HOWTO[kind] || '']; }
-  function examplesOf(kind) { return Object.keys(PG || {}).filter(function (k) { return PG[k].kind === kind; }); }
+  // guides of one shape (a song inside a story is shown by its lines, not as a whole-chapter guide)
+  function examplesOf(kind) { return Object.keys(PG || {}).filter(function (k) { return PG[k].kind === kind && !PG[k].story; }); }
+  // the examples offered in a guide's bar: the first-made guides of that shape, the one shown, and its neighbours, at most 12
+  var FEAT = ['psalms/1', 'psalms/8', 'psalms/23', 'psalms/34', 'psalms/42', 'psalms/43', 'psalms/46', 'psalms/67', 'psalms/119', 'psalms/136', 'psalms/145', 'psalms/150', 'proverbs/31', 'ecclesiastes/3', 'psalms/19', 'psalms/51', 'psalms/103', 'psalms/107', 'psalms/121', 'psalms/139'];
+  function barOf(kind, k) {
+    var ex = examplesOf(kind); if (ex.length <= 12) return ex;
+    var i = ex.indexOf(k), near = ex.slice(Math.max(0, i - 3), i + 4);
+    var out = ex.filter(function (x) { return FEAT.indexOf(x) >= 0 || near.indexOf(x) >= 0; });
+    return out.length > 12 ? out.filter(function (x) { return near.indexOf(x) >= 0 || FEAT.indexOf(x) < 8; }).slice(0, 12) : out;
+  }
   var lastOf = {};                                     // the example last seen for each shape
   var OWN = {
     'psalms/23': 'Follow the shepherd: before you, beside you, then behind you. In the middle, “He” becomes “You.”',
@@ -51,7 +62,7 @@
     'psalms/43': 'The third stanza of Psalm 42, closed by the same refrain.'
   };
   var LEG = { acrostic: [[1, 'one letter'], [2, 'the next letter']] };
-  var BOOKS = [['psalms', 'Psalms'], ['proverbs', 'Proverbs'], ['ecclesiastes', 'Ecclesiastes'], ['songs', 'Songs in the stories']];
+  var BOOKS = [['psalms', 'Psalms'], ['proverbs', 'Proverbs'], ['ecclesiastes', 'Ecclesiastes'], ['isaiah', 'Isaiah'], ['songs', 'Songs in the stories']];
   var STOP = {};
   ('the a an and or but of to in on at by for with from as is are was were be been his her him he she it its they them their ' +
    'you your yours i me my mine we us our who whom whose that this these those which what when where not no nor so all will ' +
@@ -168,7 +179,7 @@
       var hasR = g.parts.some(function (p) { return p.k === 'R'; }), rf = (g.ref && g.ref[0]) || '';
       return '<div class="pz-ref">' + idx.map(function (i) {
         var p = g.parts[i];
-        if (p.k === 'R') return blk(g, i, sp, 'pz-rf', '', '<span class="pz-k pg-c6">R</span><span class="pz-bt"><q>' + esc(rf) + '</q></span><span class="pz-bv">' + vLabel(sp[i]) + '</span>');
+        if (p.k === 'R') return blk(g, i, sp, 'pz-rf', '', '<span class="pz-k pg-c6">R</span><span class="pz-bt"><q>' + esc(p.q || rf) + '</q></span><span class="pz-bv">' + vLabel(sp[i]) + '</span>');
         if (hasR) return blk(g, i, sp, 'pz-stz');
         var n = sp[i].b - sp[i].a + 1;
         return '<div class="pz-stzw">' + blk(g, i, sp, 'pz-stz') + '<div class="pz-echo"><span class="pz-ticks">' + new Array(n + 1).join('<i></i>') + '</span><q>' + esc(rf) + '</q><b>×' + n + '</b></div></div>';
@@ -248,6 +259,11 @@
       var L = g.parts.slice(0, i + 1).filter(function (q) { return q.k; }).length, T = g.parts.filter(function (q) { return q.k; }).length;
       return 'Letter ' + L + ' of ' + T + ': ' + p.k + ' (' + (p.h || '') + '). In Hebrew this part starts with it.' + (p.t !== p.k ? ' ' + p.t + '.' : '');
     }
+    if (g.kind === 'stanzas') {
+      var sn = g.parts.slice(0, i + 1).filter(function (q) { return q.k; }).length, sa = g.parts.filter(function (q) { return q.k; }).length;
+      if (!p.k) return 'Outside the poem: ' + p.t + '.';
+      return 'Movement ' + sn + ' of ' + sa + '.' + (sn === 1 ? ' Where does the poem start?' : sn === sa ? ' Where has the poem arrived?' : ' What has changed since the last part?');
+    }
     if (g.kind === 'pairs') {
       if (k === 'ecclesiastes/3' && i === 1) return 'Fourteen pairs of opposites. Read each rung across: one time, then its other side.';
       var o = i % 2 ? i - 1 : i + 1;
@@ -293,7 +309,7 @@
       var cc = cOf(g, i);
       return '<section class="pz-sec pz-s' + cc + '" data-i="' + i + '"><span class="pz-sl">' + (p.k ? '<b class="pz-k pg-c' + cc + '">' + esc(g.kind === 'acrostic' ? (p.h || p.k) : p.k) + '</b>' : '') + esc(g.kind === 'acrostic' ? p.k : p.t) + ' · ' + vLabel(sp[i]) + '</span><p>' + textOf(k, sp[i]) + '</p></section>';
     }).join('');
-    var si = shapeInfo(g.kind), ex = examplesOf(g.kind);
+    var si = shapeInfo(g.kind), ex = barOf(g.kind, k);
     m.innerHTML = '<article class="pz-card pz-gd pz-' + g.kind + '">' +
       '<header class="pz-shd"><span class="pz-nm">The shape</span><h3>' + esc(si[1]) + (si[2] ? ' <small>' + esc(si[2]) + '</small>' : '') + '</h3></header>' +
       '<p class="pz-sdesc">' + esc(si[3]) + '</p>' +
@@ -532,6 +548,8 @@
   window.PoetryViz = {
     open: function (key) {
       var c = null; try { c = currentScreen; } catch (e) {}
+      // a song inside a story chapter (a guide marked story) opens as the song's lines
+      if (key && PG && PG[key] && PG[key].story && IDX) { var sg = IDX.songs.filter(function (x) { return x.key === key; })[0]; if (sg) key = key + '@' + sg.a; }
       if (c && c !== 'poetry') prev = c;
       if (key) { cur = key; try { localStorage.setItem('vi_pz', key); } catch (e) {} tab = null; }
       view = null;
@@ -555,7 +573,7 @@
     poemFor: function (b, c, v) {
       return load().then(function () {
         var k = b + '/' + c;
-        if (PG[k]) return { key: k, guide: true };
+        if (PG[k] && !PG[k].story) return { key: k, guide: true };
         if (IDX.books[b] && IDX.books[b].indexOf(Number(c)) >= 0) return { key: k, guide: false };
         var s = IDX.songs.filter(function (x) { return x.key === k && (!v || (v >= x.a && v <= x.b)); })[0];
         return s ? { key: k + '@' + s.a, guide: false, name: s.name } : null;

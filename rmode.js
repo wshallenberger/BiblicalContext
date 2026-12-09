@@ -91,7 +91,11 @@
   function colOf(k, i, kind) {
     if (!k) return 0;
     if (kind === 'acrostic') return (i % 2) ? 2 : 1;
-    return COL[k.charAt(0)] || 0;
+    if (kind === 'stanzas') return (i % 5) + 1;   // movements in order: each part its own colour
+    var ix = k.charCodeAt(0) - 65;
+    if (kind === 'frame' && ix > 0 && ix < 26 && k !== 'R') return ((ix - 1) % 4) + 2;   // inside the bookends: never the bookend colour
+    if (COL[k.charAt(0)]) return COL[k.charAt(0)];
+    return (ix >= 0 && ix < 26) ? (ix % 5) + 1 : 0;   // F, G, H... keep cycling
   }
   function refOf(book, chap, p) { return 'v' + p.v + (p.from ? 'b' : ''); }
   function guideFor(book, chap) { return PG && PG[book + '/' + chap] || null; }
@@ -142,7 +146,7 @@
     var parts = g.parts.filter(function (p) { return p.k; });
     var chips = g.kind === 'acrostic'
       ? '<div class="pg-abc">' + parts.map(function (p, i) { return '<span class="pg-l pg-c' + colOf(p.k, i, g.kind) + '" title="' + esc(p.t) + '">' + esc(p.h || '') + '</span>'; }).join('') + '</div>'
-      : '<ol class="pg-parts">' + g.parts.map(function (p, i) { return p.k ? '<li><span class="pg-k pg-c' + colOf(p.k, i, g.kind) + '">' + esc(p.k) + '</span><span class="pg-t">' + esc(p.t) + '</span><span class="pg-v">' + esc(refOf(book, chap, p)) + '</span></li>' : ''; }).join('') + '</ol>';
+      : '<ol class="pg-parts">' + g.parts.map(function (p, i) { var n = g.parts.slice(0, i).filter(function (q) { return q.k; }).length; return p.k ? '<li><span class="pg-k pg-c' + colOf(p.k, n, g.kind) + '">' + esc(p.k) + '</span><span class="pg-t">' + esc(p.t) + '</span><span class="pg-v">' + esc(refOf(book, chap, p)) + '</span></li>' : ''; }).join('') + '</ol>';
     var c = document.createElement('div'); c.className = 'pg-card';
     c.innerHTML = '<div class="pg-hd"><span class="pg-tag">Poetry guide</span><span class="pg-form">' + esc(g.form) + '</span></div>' +
       '<p class="pg-sum">' + esc(g.sum) + '</p>' + chips +
@@ -166,11 +170,18 @@
       if (idx < 0) continue;
       var c = colOf(g.parts[idx].k, g.parts.filter(function (p, j) { return p.k && j < idx; }).length, g.kind);
       if (c) els(v).forEach(function (e) { e.classList.add('pg-c' + c); });
-      // a part that starts inside this verse colours the text from there on (reader's layout pieces only)
+      // a part that starts inside this verse colours the text from there on, to the next such part (reader's layout pieces only)
+      var segs = els(v).filter(function (e) { return e.classList.contains('rd-seg'); }), at = {};
       g.parts.forEach(function (p, i) {
         if (p.v !== v || !p.from) return;
-        var c2 = colOf(p.k, g.parts.filter(function (q, j) { return q.k && j < i; }).length, g.kind);
-        els(v).forEach(function (e) { if (e.classList.contains('rd-seg') && e.textContent.indexOf(p.from) === 0) { for (var z = 0; z <= 6; z++) e.classList.remove('pg-c' + z); if (c2) e.classList.add('pg-c' + c2); } });
+        for (var s = 0; s < segs.length; s++) if (segs[s].textContent.indexOf(p.from) === 0) { at[s] = colOf(p.k, g.parts.filter(function (q, j) { return q.k && j < i; }).length, g.kind); break; }
+      });
+      var cur = null;
+      segs.forEach(function (e, s) {
+        if (s in at) cur = at[s];
+        if (cur === null) return;
+        for (var z = 0; z <= 6; z++) e.classList.remove('pg-c' + z);
+        if (cur) e.classList.add('pg-c' + cur);
       });
     }
     // in Reader's layout each line or paragraph takes the colour of the part it starts in (a bar down its left side)
@@ -203,6 +214,7 @@
     ['Bookends (inclusio)', 'The same words open and close a poem or section, framing what is inside and telling you what it is about.'],
     ['Refrain', 'A repeated line closes each stanza, like a chorus. It is often the line to remember.'],
     ['Acrostic', 'Each verse or stanza begins with the next letter of the Hebrew alphabet, aleph to taw (22 letters). It says "complete, A to Z" and made poems easier to memorize.'],
+    ['Movements', 'Many poems move through stages without a mirror or refrain: a cry for help, then trust, then praise. The guide gives each stage its own color and letter, in order.'],
     ['Selah', 'A word in 39 psalms and Habakkuk 3, probably a pause or musical break. Its exact meaning is unknown.']
   ];
   function openHow() {
@@ -211,7 +223,7 @@
       m = document.createElement('div'); m.id = 'pgHow'; m.className = 'pg-how-wrap';
       m.innerHTML = '<div class="pg-how-box" role="dialog" aria-modal="true" aria-label="How Hebrew poetry works"><div class="pg-how-hd"><h3>How Hebrew poetry works</h3><button type="button" class="pg-x" aria-label="Close">×</button></div>' +
         HOW.map(function (h) { return '<div class="pg-how-i"><b>' + esc(h[0]) + '</b><p>' + esc(h[1]) + '</p></div>'; }).join('') +
-        '<div class="pg-how-i"><b>Guides so far</b><p class="pg-list" id="pgList"></p><button type="button" class="pg-how pg-shapes">See their shapes in Visualize ›</button></div></div>';
+        '<div class="pg-how-i"><b>Every poetry guide</b><p class="pg-list" id="pgList"></p><button type="button" class="pg-how pg-shapes">See their shapes in Visualize ›</button></div></div>';
       document.body.appendChild(m);
       m.addEventListener('click', function (ev) {
         if (ev.target.closest('.pg-shapes')) { m.classList.remove('open'); var k = null; try { if (guideFor(currentBook, currentChapterNum)) k = currentBook + '/' + currentChapterNum; } catch (e) {} if (window.PoetryViz) PoetryViz.open(k); return; }
@@ -221,8 +233,16 @@
     loadGuide().then(function () { var l = $('pgList'); if (l) l.innerHTML = listHtml(); bindList(l, function () { m.classList.remove('open'); }); });
     m.classList.add('open');
   }
-  function nameOf(k) { var b = k.split('/')[0], c = k.split('/')[1]; return (b === 'psalms' ? 'Psalm' : b.charAt(0).toUpperCase() + b.slice(1)) + ' ' + c; }
-  function listHtml() { return PG ? Object.keys(PG).map(function (k) { return '<button type="button" data-pg="' + k + '">' + esc(nameOf(k)) + '</button>'; }).join('') : ''; }
+  function bookTitle(b) { return b.split('-').map(function (w) { return /^\d/.test(w) ? w : w.charAt(0).toUpperCase() + w.slice(1); }).join(' '); }
+  // every guide, grouped by book: the book's name, then its chapter numbers
+  function listHtml() {
+    if (!PG) return '';
+    var by = {}, order = [];
+    Object.keys(PG).forEach(function (k) { var b = k.split('/')[0]; if (!by[b]) { by[b] = []; order.push(b); } by[b].push(Number(k.split('/')[1])); });
+    return order.map(function (b) {
+      return '<span class="pg-lb"><b>' + esc(bookTitle(b)) + '</b>' + by[b].sort(function (x, y) { return x - y; }).map(function (c) { return '<button type="button" data-pg="' + b + '/' + c + '">' + c + '</button>'; }).join('') + '</span>';
+    }).join('');
+  }
   function bindList(el, done) {
     if (!el || el.dataset.bound) return; el.dataset.bound = '1';
     el.addEventListener('click', function (ev) {
@@ -248,7 +268,7 @@
     var a = m.querySelector('[data-rz="-1"]'), z = m.querySelector('[data-rz="1"]');
     if (a) a.disabled = i <= 0; if (z) z.disabled = i >= sz.length - 1;
     var g = guideFor(currentBook, currentChapterNum), pg = $('rvPoetry');
-    if (pg) { pg.hidden = !g; if (g) $('rvForm').textContent = g.form + ', ' + ({ chiasm: 'a mirror poem', frame: 'with bookends', center: 'built around its center', refrain: 'with a refrain', acrostic: 'an alphabet poem', pairs: 'in pairs' }[g.kind] || 'a poem'); }
+    if (pg) { pg.hidden = !g; if (g) $('rvForm').textContent = g.form + ', ' + ({ chiasm: 'a mirror poem', frame: 'with bookends', center: 'built around its center', refrain: 'with a refrain', acrostic: 'an alphabet poem', pairs: 'in pairs', stanzas: 'in movements' }[g.kind] || 'a poem'); }
     var ln = $('rvLines');
     if (ln) {
       ln.hidden = true;
@@ -295,7 +315,7 @@
       if ((b = ev.target.closest('[data-rz]')) && V) { var i = V.get().size + Number(b.dataset.rz); if (i >= 0 && i < V.sizes.length) V.set('size', i); paintMenu(); return; }
       if (ev.target.closest('.rv-how')) { close(); openHow(); return; }
       if ((b = ev.target.closest('.rv-lines'))) { close(); var lk = $('rvLines').dataset.k; if (window.PoetryViz && lk) PoetryViz.open(lk); return; }
-      if (ev.target.closest('.rv-shape')) { close(); if (window.PoetryViz) PoetryViz.open(currentBook + '/' + currentChapterNum); return; }
+      if (ev.target.closest('.rv-shape')) { close(); if (window.PoetryViz) PoetryViz.open(currentBook + '/' + currentChapterNum); return; }   // a song in a story opens as its lines (PoetryViz.open)
       if ((b = ev.target.closest('[data-vt]')) && V) {
         var h = (V.get().vtabs || []).slice(), i = h.indexOf(b.dataset.vt);
         if (i >= 0) h.splice(i, 1); else if (h.length < 3) h.push(b.dataset.vt);
