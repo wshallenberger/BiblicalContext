@@ -182,7 +182,7 @@ function chapterPinEl(ctx) {
   if (!src) return null;
   const el = document.createElement('div'); el.className = 'pm-wrap ov-pinwrap';
   const kc = (MAP_KINDS[kind] || MAP_KINDS.art).color;
-  el.innerHTML = `<div class="pm ov-pin" style="--kc:${kc}"><img src="${escHtml(src)}" alt="" decoding="async" draggable="false">${KIND_SVG[kind] ? `<span class="pm-k">${KIND_SVG[kind]}</span>` : ''}</div>`;
+  el.innerHTML = `<div class="pm ov-pin" style="--kc:${kc}"><img data-src="${escHtml(src)}" alt="" decoding="async" draggable="false">${KIND_SVG[kind] ? `<span class="pm-k">${KIND_SVG[kind]}</span>` : ''}</div>`;
   mapImgRetry(el);
   return el;
 }
@@ -4722,6 +4722,7 @@ let MAPIMG = {};         // data/map-images.json: key -> {k: art|now|dig, f: Com
 let mapKind = 'all';     // legend toggle: prefer art / now / dig photos on the markers
 const mapMarkers = new Map(); // marker key -> {m, el}
 const MAP_KINDS = { art: { label: 'Art', color: '#8C4646' }, now: { label: 'Today', color: '#3f7a6b' }, dig: { label: 'Archaeology', color: '#b0702f' } };
+const mkK = k => (MAP_KINDS[k] ? k : 'art');   // r184: a photo with an unknown kind counts as art (an unknown kind used to stop the pins from drawing)
 const KIND_SVG = {
   art: '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6a6.4 6.4 0 1 0 0 12.8c1.2 0 1.6-.8 1.1-1.6-.5-.8-.1-1.9 1-1.9H12a2.4 2.4 0 0 0 2.4-2.4C14.4 4.5 11.6 1.6 8 1.6z" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="5" cy="7.2" r="1.05" fill="currentColor"/><circle cx="8" cy="4.9" r="1.05" fill="currentColor"/><circle cx="11" cy="6.6" r="1.05" fill="currentColor"/></svg>',
   now: '<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.6" y="4.6" width="12.8" height="8.8" rx="2" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="8" cy="9" r="2.4" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M5.6 4.6l.9-2h3l.9 2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>',
@@ -5108,52 +5109,50 @@ function renderPlaceLabels() {
 function mkThumb(img, w) {
   return mapImgUrl(img, w).replace(/width=\d+/, 'width=' + wmW(w));
 }
-// Picture cache for the map pins. Wikimedia throttles bursts of requests, so the pin photos are fetched a few at a
-// time right after the map opens, and a pin that fails keeps trying instead of going blank.
+// Picture cache for the map pins: photos known to load, and photos that never did
 const mapImgOk = new Set(), mapImgBad = new Set();
-let mapPreloadStarted = false;
-function mapPreloadHeroes() {
-  if (mapPreloadStarted || !EVENTS) return;
-  mapPreloadStarted = true;
-  const urls = [], seen = new Set();
-  EVENTS.forEach(e => { mapImgs(e).slice(0, 3).forEach(h => { [120, 100].forEach(w => { const u = mkThumb(h, w); if (!seen.has(u)) { seen.add(u); urls.push(u); } }); }); });
-  // heroes first: the first photo of every event goes to the front of the queue
-  const first = new Set(EVENTS.map(e => { const h = mapImgs(e)[0]; return h ? mkThumb(h, 120) : null; }).filter(Boolean));
-  urls.sort((a, b) => (first.has(b) ? 1 : 0) - (first.has(a) ? 1 : 0));
-  let busy = 0, idx = 0;
-  const pump = () => {
-    while (busy < 4 && idx < urls.length) {
-      const u = urls[idx++]; if (mapImgOk.has(u)) continue;
-      busy++;
-      const im = new Image(); let tries = 0;
-      const done = ok => { if (ok) mapImgOk.add(u); else mapImgBad.add(u); busy--; pump(); };
-      im.onload = () => done(true);
-      im.onerror = () => { if (++tries < 3) setTimeout(() => { im.src = u; }, 900 * tries); else done(false); };
-      im.src = u;
-    }
-  };
-  pump();
-}
 // the best photo for a group of events: one already loaded, else one not known to be broken
 function mapPickHero(evList) {
   const hs = evList.map(e => mapHero(e)).filter(Boolean);
   return hs.find(h => mapImgOk.has(mkThumb(h, 120))) || hs.find(h => !mapImgBad.has(mkThumb(h, 120))) || hs[0] || null;
 }
-// a pin photo that fails to load tries again a couple of times before it gives up
+// r184: pin photos load through one queue, three at a time, and only for pins on screen. Wikimedia turns away bursts of
+// requests, so a photo that fails waits and tries again (up to 3 times) and the whole queue pauses for a moment.
+const mapImgQ = []; let mapImgBusy = 0, mapImgPause = 0, mapImgT = 0;
+function mapImgPump() {
+  clearTimeout(mapImgT); mapImgT = 0;
+  const wait = mapImgPause - Date.now();
+  if (wait > 0) { mapImgT = setTimeout(mapImgPump, wait); return; }
+  while (mapImgBusy < 3 && mapImgQ.length) {
+    const job = mapImgQ.shift(), im = job.im;
+    if (!im.isConnected || im.dataset.state === 'ok') continue;            // its pin has gone, or it already loaded
+    if (job.at > Date.now()) { mapImgQ.push(job); if (!mapImgT) mapImgT = setTimeout(mapImgPump, 400); if (mapImgQ.every(j => j.at > Date.now())) break; continue; }
+    mapImgBusy++;
+    const u = im.dataset.src; let fin = false;
+    const end = ok => {
+      if (fin) return; fin = true; mapImgBusy--;
+      if (ok) { mapImgOk.add(u); im.dataset.state = 'ok'; im.classList.add('ok'); }
+      else if (job.n < 3) { job.n++; job.at = Date.now() + 1500 * job.n; mapImgQ.push(job); mapImgPause = Date.now() + 1200; im.removeAttribute('src'); }
+      else { mapImgBad.add(u); im.remove(); }
+      mapImgPump();
+    };
+    im.onload = () => end(true); im.onerror = () => end(false);
+    setTimeout(() => end(im.complete && im.naturalWidth > 0), 15000);     // a request that hangs does not block the queue
+    im.src = u;
+  }
+}
 function mapImgRetry(root) {
-  root.querySelectorAll('img').forEach(im => {
-    let n = 0;
-    im.addEventListener('error', () => {
-      if (++n <= 3 && im.isConnected !== false) { const u = im.getAttribute('src'); setTimeout(() => { if (im.parentNode) im.src = u; }, 1000 * n); }
-      else { mapImgBad.add(im.getAttribute('src')); im.remove(); }
-    });
-    im.addEventListener('load', () => { mapImgOk.add(im.getAttribute('src')); im.classList.add('ok'); });
-    if (im.complete && im.naturalWidth) im.classList.add('ok');
+  root.querySelectorAll('img[data-src]').forEach(im => {
+    const u = im.dataset.src;
+    if (mapImgBad.has(u)) { im.remove(); return; }
+    if (mapImgOk.has(u)) { im.src = u; im.dataset.state = 'ok'; im.classList.add('ok'); return; }   // already in the browser's cache
+    mapImgQ.push({ im, n: 0, at: 0 });
   });
+  if (!mapImgT) mapImgT = setTimeout(mapImgPump, 0);
 }
 function markerHTML(g, hero, hub) {
   const lead = g[0].e, n = g.length;
-  const kcol = hero ? MAP_KINDS[hero.k].color : '#8a6d0b';
+  const kcol = hero ? MAP_KINDS[mkK(hero.k)].color : '#8a6d0b';
   const bcol = MAP_BOOK_COLORS[evPrimaryBook(lead)] || '#8a6d0b';
   const label = hub ? hub.name + ' · ' + n : (n > 1 ? n + ' events' : lead.t);
   // one number per pin: a single stop shows its stop number (in a story); a group shows how many events it holds
@@ -5168,11 +5167,11 @@ function markerHTML(g, hero, hub) {
   if (n > 1) {
     const seen = new Set([hero && (hero.f || hero.u)]), extra = [];
     g.slice(1).forEach(x => { const h = mapHero(x.e); const id = h && (h.f || h.u); if (h && !seen.has(id) && extra.length < 2) { seen.add(id); extra.push(h); } });
-    back = extra.map((h, k) => `<span class="pm-back b${k + 1}"><img src="${escHtml(mkThumb(h, 100))}" alt="" decoding="async" draggable="false"></span>`).join('');
+    back = extra.map((h, k) => `<span class="pm-back b${k + 1}"><img data-src="${escHtml(mkThumb(h, 100))}" alt="" decoding="async" draggable="false"></span>`).join('');
   }
   return `${back}<div class="pm${n > 1 ? ' cl' : ''}${hub ? ' hub' : ''}${lead.chapterPin ? ' cp' : ''}" style="--kc:${kcol};--bc:${bcol}" title="${escHtml(label)}">
-    ${hero ? `<img src="${escHtml(mkThumb(hero, 120))}" alt="" decoding="async" draggable="false">` : ''}
-    ${hero ? `<span class="pm-k">${KIND_SVG[hero.k]}</span>` : ''}
+    ${hero ? `<img data-src="${escHtml(mkThumb(hero, 120))}" alt="" decoding="async" draggable="false">` : ''}
+    ${hero ? `<span class="pm-k">${KIND_SVG[mkK(hero.k)]}</span>` : ''}
     ${cnt ? `<span class="pm-n">${cnt}</span>` : ''}
     ${no ? `<span class="pm-no">${no}</span>` : ''}
     <span class="pm-lab${hub ? ' hub' : ''}">${escHtml(hub ? hub.name : label)}</span></div>`;
@@ -5182,7 +5181,9 @@ function renderMarkers() {
   if (mapWalk) { renderWalkMarkers(); return; }
   const z = mapMain.getZoom(), small = false;
   const R = 72; // px: how close two pins may be before they merge (the same at every zoom, so photos stay up when you zoom out)
-  const evs = mapShown.map(e => ({ e, p: mapMain.project([e.ln, e.la]) })).sort((a, b) => a.e.i - b.e.i);
+  // r184: only events on screen, or just off it, get pins (the map used to keep hundreds of photo pins, most of them out of sight)
+  const cv = mapMain.getContainer(), W = cv.clientWidth, H = cv.clientHeight, M = 140;
+  const evs = mapShown.map(e => ({ e, p: mapMain.project([e.ln, e.la]) })).filter(a => a.p.x > -M && a.p.x < W + M && a.p.y > -M && a.p.y < H + M).sort((a, b) => a.e.i - b.e.i);
   // items: a hub (a place that always stays in one piece) or a single event
   const byHub = {}, items = [];
   evs.forEach(a => { const h = mapHubOf(a.e); if (h) (byHub[h.id] = byHub[h.id] || []).push(a); });
@@ -5429,7 +5430,6 @@ function buildMainMap(style) {
       try { mapMain.setLayoutProperty(layer.id, 'visibility', 'none'); } catch (e) {}
     });
     mapMainReady = true;
-    setTimeout(mapPreloadHeroes, 300);
     fetch('data/regions.json').then(r => (r.ok ? r.json() : null)).then(d => { if (d && mapMain) { try { addRegionLayers(d); } catch (e) { /* borders optional */ } } }).catch(() => {});
     applyMapFilters(true);
     mapMain.on('moveend', renderMarkers);
@@ -5444,7 +5444,7 @@ function setMapSel(id) {
   mapMarkers.forEach(rec => rec.el.classList.toggle('sel', id != null && rec.ids.includes(id)));
 }
 
-const kindBadge = k => `<span class="mc-kind" style="--kc:${MAP_KINDS[k].color}">${KIND_SVG[k]}${MAP_KINDS[k].label}</span>`;
+const kindBadge = k => { k = mkK(k); return `<span class="mc-kind" style="--kc:${MAP_KINDS[k].color}">${KIND_SVG[k]}${MAP_KINDS[k].label}</span>`; };
 function galleryHTML(e) {
   const imgs = mapImgs(e);
   if (!imgs.length) return '';
@@ -5618,8 +5618,8 @@ function renderWalkMarkers() {
     const wrap = document.createElement('div');
     wrap.className = 'pm-wrap ' + (cur ? 'wcur' : 'wdot') + (mapPins === 'dots' || !cur ? ' dots' : '');
     if (cur && mapPins === 'photos' && hero) {
-      const kcol = MAP_KINDS[hero.k].color;
-      wrap.innerHTML = `<div class="pm" style="--kc:${kcol};--bc:${bcol}" title="${escHtml(e.t)}"><img src="${escHtml(mkThumb(hero, 120))}" alt="" decoding="async" draggable="false"><span class="pm-k">${KIND_SVG[hero.k]}</span><span class="pm-no">${no}</span><span class="pm-lab">${escHtml(e.t)}</span></div>`;
+      const kcol = MAP_KINDS[mkK(hero.k)].color;
+      wrap.innerHTML = `<div class="pm" style="--kc:${kcol};--bc:${bcol}" title="${escHtml(e.t)}"><img data-src="${escHtml(mkThumb(hero, 120))}" alt="" decoding="async" draggable="false"><span class="pm-k">${KIND_SVG[mkK(hero.k)]}</span><span class="pm-no">${no}</span><span class="pm-lab">${escHtml(e.t)}</span></div>`;
     } else if (cur) wrap.innerHTML = `<div class="pd" style="--bc:${bcol}" title="${escHtml(e.t)}">${no}</div><span class="pm-lab">${escHtml(e.t)}</span>`;
     else wrap.innerHTML = `<div class="pd sm" style="--bc:${bcol}" title="${escHtml(e.t)}">${no}</div>`;
     mapImgRetry(wrap);
