@@ -5,7 +5,7 @@
  *   - Data (chapters, commentary, timeline, ...) is served from the phone's saved copy first and refreshed in the background.
  *   - ESV and NLT text (/api/...) is NEVER saved: the publishers do not allow it, so those versions need a connection.
  */
-const VER = 'r188';
+const VER = 'r189';
 const SHELL = 'vi-shell-' + VER;
 const DATA = 'vi-data';                     // chapters and pictures; survives updates; this is what "Download for offline use" fills
 const CDN = ['fonts.googleapis.com', 'fonts.gstatic.com', 'unpkg.com'];
@@ -13,13 +13,30 @@ const SHELL_FILES = ['./', 'index.html', 'books.js', 'bcpick.js', 'app.js', 'set
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png', 'images/brand/logo.png', 'images/brand/logo-dark.png', 'images/brand/logo-tour.webp',
   'data/translations/registry.json', 'data/manifest.json'];
 
+// The old address (dailybutter.netlify.app) now forwards to dailybutter.app, but a browser that opened the app there keeps
+// starting the copy it saved, so it never sees the move. On that address this worker deletes the saved copy, removes itself
+// and sends each open page to the same spot on dailybutter.app. netlify.toml lets sw.js through on the old address for this.
+const MOVED = self.location.hostname === 'dailybutter.netlify.app';
+if (MOVED) {
+  self.addEventListener('install', () => self.skipWaiting());
+  self.addEventListener('activate', e => e.waitUntil((async () => {
+    for (const k of await caches.keys()) await caches.delete(k);
+    await self.clients.claim();
+    const open = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+    await self.registration.unregister();
+    await Promise.all(open.map(c => { const u = new URL(c.url); return c.navigate('https://dailybutter.app' + u.pathname + u.search + u.hash).catch(() => {}); }));
+  })()));
+}
+
 self.addEventListener('install', e => {
+  if (MOVED) return;
   e.waitUntil((async () => {
     const c = await caches.open(SHELL);
     await Promise.all(SHELL_FILES.map(u => c.add(new Request(u, { cache: 'reload' })).catch(() => {})));
   })());
 });
 self.addEventListener('activate', e => {
+  if (MOVED) return;
   e.waitUntil((async () => {
     const keys = await caches.keys();
     await Promise.all(keys.filter(k => k.indexOf('vi-shell-') === 0 && k !== SHELL).map(k => caches.delete(k)));
@@ -71,6 +88,7 @@ async function staleWhileRevalidate(req) {
 }
 
 self.addEventListener('fetch', e => {
+  if (MOVED) return;
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);

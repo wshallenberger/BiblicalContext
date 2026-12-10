@@ -2,6 +2,14 @@
 [functions]
   directory = "netlify/functions"
 
+# On the old address sw.js is still served (not forwarded), so a browser that saved the app there picks up the
+# worker that clears the old copy and moves it to dailybutter.app. Must stay above the forwarding rule.
+[[redirects]]
+  from = "https://dailybutter.netlify.app/sw.js"
+  to = "/sw.js"
+  status = 200
+  force = true
+
 # The old address forwards to the real one (deploy previews have their own addresses and are not affected)
 [[redirects]]
   from = "https://dailybutter.netlify.app/*"
