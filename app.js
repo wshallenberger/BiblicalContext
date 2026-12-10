@@ -5726,14 +5726,6 @@ document.getElementById('mapListX').addEventListener('click', () => { document.g
 // ---------- Init ----------
 // ---------- First-run guide (welcome popup, 10 steps, optional map guide) ----------
 const TOUR_KEY = 'vi_tour_done';
-const TOUR_PREV = {
-  verse: '<div class="tp tp-v"><small>LUKE 2:2</small><p>“This was the first census to take place while Quirinius was governor of Syria.”</p><div class="tp-chips"><span><b>αὕτη</b>This</span><span><b>ἀπογραφὴ</b>registration</span><span><b>πρώτη</b>first</span><span><b>ἐγένετο</b>took place</span></div><div class="tp-cms"><div><b>C.S. Lewis</b>Laments how commercial Christmas has become and calls hearts back to the plain…</div><div><b>John Piper</b>God uses even mighty rulers and global events to advance His purposes…</div></div></div>',
-  dive: '<div class="tp tp-d"><div class="tp-tabs"><i class="on">Overview</i><i>Setting &amp; History</i><i>Translation</i><i>Commentary</i></div><div class="tp-sum"><b>SUMMARY</b>A decree from Caesar Augustus sends Joseph and Mary to Bethlehem, where Jesus is born and laid in a manger.</div><div class="tp-grid"><div><b>SETTING</b><u></u>Nazareth to Bethlehem, Judea</div><div><b>HISTORY</b>Roman rule: Augustus rules the Mediterranean world</div><div><b>CUSTOMS</b>“The inn”: Luke’s word can mean a guest room</div><div><b>TRANSLATIONS</b>εὐαγγελίζω – Good news</div></div></div>',
-  map: '<svg viewBox="0 0 300 170" class="tp-svg" aria-hidden="true"><rect width="300" height="170" fill="#ece4cf"/><path d="M0 0H92C104 30 88 52 96 84C102 112 90 140 100 170H0Z" fill="#c4d8da"/><path d="M118 0H178L186 52L176 108L190 170H108L116 96L108 40Z" fill="#e4dcc0" opacity=".9"/><path d="M96 38L186 30M100 98L190 108" stroke="#a9805a" stroke-width="1.2" stroke-dasharray="4 3" fill="none"/><path d="M130 118C138 92 150 70 160 46L170 30" stroke="#8a6d0b" stroke-width="2" stroke-dasharray="1 4" stroke-linecap="round" fill="none"/><g><circle cx="168" cy="30" r="10" fill="#e8685f" stroke="#fff" stroke-width="2"/><circle cx="150" cy="62" r="10" fill="#e8685f" stroke="#fff" stroke-width="2"/><circle cx="134" cy="122" r="10" fill="#e8685f" stroke="#fff" stroke-width="2"/><circle cx="148" cy="96" r="7" fill="#e8685f" stroke="#fff" stroke-width="2"/></g><g font-family="IBM Plex Sans,sans-serif" font-size="9" fill="#fff"><rect x="178" y="24" width="54" height="15" rx="7.5" fill="#2b2a26" opacity=".85"/><text x="205" y="34.5" text-anchor="middle">Capernaum</text><rect x="160" y="56" width="44" height="15" rx="7.5" fill="#2b2a26" opacity=".85"/><text x="182" y="66.5" text-anchor="middle">Nazareth</text><rect x="146" y="130" width="46" height="15" rx="7.5" fill="#2b2a26" opacity=".85"/><text x="169" y="140.5" text-anchor="middle">Jerusalem</text></g></svg>',
-  time: '<svg viewBox="0 0 300 170" class="tp-svg" aria-hidden="true"><rect width="300" height="170" fill="#f4efe3"/><g font-family="IBM Plex Sans,sans-serif" font-size="8.5"><text x="10" y="14" fill="#8a6d0b" letter-spacing="1.4">TIMELINE</text><line x1="10" y1="52" x2="290" y2="52" stroke="#8a6d0b" stroke-width="1.5"/><g fill="#8a6d0b"><circle cx="32" cy="52" r="4"/><circle cx="92" cy="52" r="4"/><circle cx="152" cy="52" r="4"/><circle cx="212" cy="52" r="4"/><circle cx="268" cy="52" r="4"/></g><g fill="#fffaf0" stroke="#d8cfb6"><rect x="12" y="22" width="40" height="18" rx="5"/><rect x="72" y="62" width="40" height="18" rx="5"/><rect x="132" y="22" width="40" height="18" rx="5"/><rect x="192" y="62" width="40" height="18" rx="5"/><rect x="248" y="22" width="40" height="18" rx="5"/></g><g fill="#4a4538" text-anchor="middle"><text x="32" y="34">Creation</text><text x="92" y="74">Exodus</text><text x="152" y="34">Kings</text><text x="212" y="74">Jesus</text><text x="268" y="34">Church</text></g><text x="10" y="100" fill="#8a6d0b" letter-spacing="1.4">CONNECTIONS</text></g><g fill="#d8cfb6"><rect x="10" y="150" width="34" height="14" rx="3"/><rect x="50" y="150" width="44" height="14" rx="3"/><rect x="100" y="150" width="30" height="14" rx="3"/><rect x="136" y="150" width="60" height="14" rx="3"/><rect x="202" y="150" width="40" height="14" rx="3"/><rect x="248" y="150" width="42" height="14" rx="3"/></g><g fill="none" stroke-width="1.6" stroke-linecap="round"><path d="M27 150C40 90 110 90 118 150" stroke="#8c4646"/><path d="M72 150C90 108 200 108 222 150" stroke="#7b5a8a"/><path d="M165 150C180 100 250 100 268 150" stroke="#8c4646"/><path d="M118 150C140 118 170 118 180 150" stroke="#3f7a6b"/></g></svg>'
-};
-// The pictures in step 1 are built in (so no extra files are needed on the site).
-const TOUR_IMG = {};
 const TOUR_ICO = {
   read: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>',
   study: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 3 2.5 8 12 13l9.5-5L12 3Z"/><path d="M2.5 12.5 12 17.5l9.5-5"/><path d="M2.5 17 12 22l9.5-5" opacity=".55"/></svg>',
@@ -5741,14 +5733,15 @@ const TOUR_ICO = {
   home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 11.5 12 3.5l9.5 8"/><path d="M5.5 10v10.5h13V10"/><path d="M10 20.5v-5.5h4v5.5"/></svg>'
 };
 const TOUR_RES = [
-  { k: 'read', op: '50% 15%', im: [['g_read', 640, 408]], alt: 'The Verse Inspector open on a verse', t: 'Read', h: 'Read the Word',
-    d: 'Here you’ll find reading plans, specific topics, and a detailed look at Scripture through the Verse Inspector.' },
-  { k: 'study', op: '50% 30%', im: [['g_study', 640, 408]], alt: 'The Chapter Deep Dive', t: 'Study', h: 'Study the Word',
-    d: 'Deep dive into the context and setting of the Word. View commentary from various pastors and authors. Compare Gospel parallels or various translations side by side. View the indexed glossary.' },
-  { k: 'vis', op: '50% 45%', im: [['g_vis', 640, 408]], alt: 'The Map', t: 'Visualize', h: 'Visualize the Word',
-    d: 'View timelines, maps, and the many connections of the Word.' },
-  { k: 'home', op: '50% 40%', im: [['g_home', 640, 408]], alt: 'The Bible Clock on Home', t: 'Home', h: 'Make it your own',
-    d: 'A fully customizable spot: the Bible Clock or a verse of the day, continue reading, “Learn something new,” and blocks you can change with the pencil.' }
+  { k: 'read', t: 'Read', h: 'Read the Word', f: ['Reading plans and topics',
+    'The Verse Inspector: commentary, the original Greek and Hebrew, versions side by side, and the glossary',
+    'Highlight colors and favorites', 'Reading options: layout, colors for kinds of writing, the Poetry Guide, text size'] },
+  { k: 'study', t: 'Study', h: 'Study the Word', f: ['Chapter Deep Dive: summary, setting, history, customs, translations and art',
+    'Commentary from pastors and authors', 'Gospel parallels side by side', 'Compare translations', 'The indexed glossary'] },
+  { k: 'vis', t: 'Visualize', h: 'Visualize the Word', f: ['Timeline: the big eras, or every moment', 'Year by Year and the Family Tree',
+    'Map: places with photos, filters and journeys', 'Connections: how the books point to each other', 'More: Word Heatmap and Size It Up'] },
+  { k: 'home', t: 'Home', h: 'Make it your own', f: ['The Bible Clock or a verse of the day', 'Continue reading and your reading plan',
+    'Learn something new', 'Change the blocks with the pencil'] }
 ];
 const tourMfOpen = (sel, only) => {
   try {
@@ -5839,7 +5832,6 @@ function tourInstallText() {
   return t + '<span class="tnote">Replay this guide anytime from <b>More → Settings</b>. Steps to install are also in <b>More → Install &amp; offline</b>.</span>';
 }
 // If a guide picture is missing, fall back to the small drawn preview.
-function tourImgFail(img, k) { const box = img.closest('.tprev'); if (box && TOUR_PREV[k] && !box.dataset.fb) { box.dataset.fb = '1'; box.innerHTML = TOUR_PREV[k]; } }
 
 function tourMaybeStart() {
   let done = false;
@@ -5912,10 +5904,10 @@ function tourRender() {
     else if (s.install && window.ViApp && ViApp.canInstall && ViApp.canInstall()) foot = '<div class="tfoot"><button type="button" class="tskip" data-a="finish">Not now</button><button type="button" class="tgo" data-a="install">Install</button></div>';
     else if (s.install) foot = '<div class="tfoot"><button type="button" class="tgo" data-a="finish">Finish</button></div>';
     else foot = `<div class="tfoot"><button type="button" class="tskip" data-a="skip">Skip guide</button><button type="button" class="tgo" data-a="${s.finish ? 'finish' : 'next'}">${s.finish ? 'Finish' : (s.next || 'Next')}</button></div>`;
-    const pk = tour.peek == null ? 0 : tour.peek, cr = TOUR_RES[pk];
+    const pk = tour.peek == null ? 0 : tour.peek;
     const list = s.res ? '<p class="tnote">Tap each one to see what you can do there</p><div class="tres">' + TOUR_RES.map((r, k) =>
       `<button type="button" class="tic${k === pk ? ' on' : ''}" data-a="peek" data-i="${k}" aria-pressed="${k === pk}">${TOUR_ICO[r.k]}<span>${r.t}</span></button>`).join('') + '</div>' +
-      `<div class="tresx" key="${cr.k}"><div class="tprev" style="--op:${cr.op || '50% 0%'}">${cr.im.map(([f, w, h]) => `<img src="${TOUR_IMG[f] || 'images/guide/' + f + '.jpg'}" width="${w}" height="${h}" alt="${cr.alt}" onerror="tourImgFail(this,'${cr.k}')">`).join('')}</div><p>${cr.h ? `<b class="tresh">${cr.h}</b>` : ''}${cr.d}</p></div>` : '';
+      `<div class="tresw">${TOUR_RES.map((r, k) => `<div class="tresx${k === pk ? '' : ' off'}"${k === pk ? '' : ' aria-hidden="true"'}><b class="tresh">${r.h}</b><ul class="tfeat">${r.f.map(x => `<li>${x}</li>`).join('')}</ul></div>`).join('')}</div>` : '';
     const minBtn = s.col ? '<button type="button" class="tmin" data-a="min" aria-label="Collapse this tip">&minus;</button>' : '';
     html = `${minBtn}<h3>${s.t}</h3><div class="tbody">${typeof s.b === 'function' ? s.b() : s.b}</div>${list}${foot}${tourDots(s)}`;
   }
