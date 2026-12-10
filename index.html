@@ -4755,6 +4755,18 @@
   .gk-body p{ margin:0 0 6px; } .gk-body b{ font-weight:600; }
   .gk-dot{ display:inline-block; width:9px; height:9px; border-radius:3px; background:var(--gk); margin-right:7px; vertical-align:0; }
   .gk-note{ color:var(--parchment-dim); font-size:11.5px; margin-top:8px !important; }
+  /* r186 guide: the four places as round buttons, like the ones at the bottom of the screen */
+  #tour .tres{ gap:4px; justify-content:space-around; }
+  #tour .tic{ flex:0 0 auto; width:68px; padding:0; border:0 !important; background:none !important; gap:5px; color:var(--parchment-dim); }
+  #tour .tic svg{ box-sizing:border-box; width:50px; height:50px; padding:13px; border-radius:50%; border:1px solid rgba(138,109,11,.22); background:rgba(138,109,11,.05); transition:background .25s, border-color .25s, box-shadow .25s; }
+  #tour .tic span{ font-size:11px; }
+  #tour .tic.on{ color:var(--parchment); }
+  #tour .tic.on svg{ border-color:rgba(138,109,11,.6); background:rgba(138,109,11,.16); box-shadow:0 0 0 3px rgba(138,109,11,.12); }
+  #tour .tresh{ display:block; font:700 15px/1.3 'Literata',serif; color:var(--parchment); margin-bottom:3px; }
+  #tour .tglows{ position:absolute; inset:0; pointer-events:none; }
+  #tour .tglow{ border-width:2px; box-shadow:0 0 0 4px rgba(255,236,170,.35), 0 0 24px rgba(212,170,40,.55); }
+  #tour .tcard.res .tres ~ .tresx .tprev{ height:clamp(96px,20vh,170px); }
+  @media (orientation:landscape) and (max-height:520px){ #tour .tic{ width:auto; flex-direction:column; } #tour .tic svg{ width:38px; height:38px; padding:9px; } }
 </style>
 </head>
 <body>

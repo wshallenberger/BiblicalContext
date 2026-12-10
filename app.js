@@ -2183,7 +2183,7 @@ let topicOpen = {};        // which groups are open on the A Time for Everything
 const TOPIC_COL = { hard: '#8c4646', good: '#b8860b', topic: '#4d5f8f' };
 
 function navSet(title, back) { navHeaderTitle.textContent = title; navBackBtn.style.visibility = back ? 'visible' : 'hidden'; navBackBtn.style.display = back ? '' : 'none'; const f = document.getElementById('navFindTop'); if (f) f.hidden = title !== 'Read'; }
-function navOpenPicker(anchor) { BCPick.open({ full: true, anchor, slug: currentBook, chapter: currentChapterNum, onPick: async (b, n) => { currentBook = b; currentChapterNum = n; await loadChapter(); goToScreen('read'); } }); }
+function navOpenPicker(anchor) { BCPick.open({ full: true, anchor, slug: currentBook, chapter: currentChapterNum, onPick: async (b, n) => { currentBook = b; currentChapterNum = n; await loadChapter(); goToScreen('read'); } }); tourNote('bcpick'); }
 (function () { const f = document.getElementById('navFindTop'); if (f) f.addEventListener('click', () => navOpenPicker(f)); })();
 function navRef(r) { const b = manifest.books.find(x => x.slug === r[0]); return (b ? b.name : r[0]) + ' ' + r[1] + ':' + r[2] + (r[3] > r[2] ? '–' + r[3] : ''); }
 
@@ -5741,14 +5741,14 @@ const TOUR_ICO = {
   home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 11.5 12 3.5l9.5 8"/><path d="M5.5 10v10.5h13V10"/><path d="M10 20.5v-5.5h4v5.5"/></svg>'
 };
 const TOUR_RES = [
-  { k: 'read', op: '50% 12%', im: [['g_read', 640, 408]], alt: 'The Verse Inspector open on a verse', t: 'Read', 
-    d: 'Read the Bible, then tap any verse to open it up.<span class="tex">Try: compare translations · see the original Hebrew and Greek word by word · read commentary · follow a reading plan</span>' },
-  { k: 'study', op: '50% 4%', im: [['g_study', 640, 408]], alt: 'The Chapter Deep Dive', t: 'Study',
-    d: 'Put a chapter or a story in context.<span class="tex">Try: a Chapter Deep Dive for setting, history and customs · Compare Scripture: Gospel parallels, Bible versions and any two passages side by side · Commentary: learn from pastors, authors, teachers and early church writers · the Glossary: a library of people, places, parables, Greek words and more</span>' },
-  { k: 'vis', op: '50% 0%', im: [['g_vis', 640, 408]], alt: 'The Timeline', t: 'Visualize',
-    d: 'See the Bible, not just read it.<span class="tex">Try: the Timeline · the Map · Connections between books · the family tree of Jesus</span>' },
-  { k: 'home', op: '50% 0%', im: [['g_home', 640, 408]], alt: 'The Home screen', t: 'Home',
-    d: 'A fully customizable spot to make your own.<span class="tex">Try: the Bible Clock, or switch it to a verse of the day · continue reading · swipe “Learn something new” sideways · change the blocks with the pencil</span>' }
+  { k: 'read', op: '50% 12%', im: [['g_read', 640, 408]], alt: 'The Verse Inspector open on a verse', t: 'Read', h: 'Read the Word',
+    d: 'Here you’ll find reading plans, specific topics, and a detailed look at Scripture through the Verse Inspector.' },
+  { k: 'study', op: '50% 4%', im: [['g_study', 640, 408]], alt: 'The Chapter Deep Dive', t: 'Study', h: 'Study the Word',
+    d: 'Deep dive into the context and setting of the Word. View commentary from various pastors and authors. Compare Gospel parallels or various translations side by side. View the indexed glossary.' },
+  { k: 'vis', op: '50% 0%', im: [['g_vis', 640, 408]], alt: 'The Timeline', t: 'Visualize', h: 'Visualize the Word',
+    d: 'View timelines, maps, and the many connections of the Word.' },
+  { k: 'home', op: '50% 0%', im: [['g_home', 640, 408]], alt: 'The Home screen', t: 'Home', h: 'Make it your own',
+    d: 'A fully customizable spot: the Bible Clock or a verse of the day, continue reading, “Learn something new,” and blocks you can change with the pencil.' }
 ];
 const tourMfOpen = (sel, only) => {
   try {
@@ -5761,29 +5761,33 @@ const tourMfOpen = (sel, only) => {
     }
   } catch (e) {}
 };
+// r186: the round buttons are shown (lit up) on the first card itself; then Read, its book-and-chapter picker, a verse, the Inspector, the Deep Dive, Visualize
+const TOUR_NAV = ['#navBtnBook', '#navBtnStudy', '.nav-btn-center', '#navBtnVisualize', '#navBtnMore'];
 const TOUR_MAIN = [
   { kind: 'welcome', cls: 'twelc' },
-  { n: 1, t: 'What this app is for', res: true, pos: 'center',
-    b: 'Four places to start, whatever you are looking for:' },
-  { n: 2, t: 'The five round buttons', target: ['#navBtnBook', '#navBtnStudy', '.nav-btn-center', '#navBtnVisualize', '#navBtnMore'], pos: 'above', next: 'Next', cls: 'five',
-    b: '<ul><li><b>Read</b> is the Bible text, with your reading plans.</li><li><b>Study</b> puts a chapter or a story in context.</li><li><b>Home</b> is a fully customizable spot to make your own.</li><li><b>Visualize</b> shows the Bible as a timeline, a map, connections and a family tree.</li><li><b>More</b> holds Music, Settings and this guide.</li></ul>' },
-  { n: 3, t: 'Try Read', target: '#navBtnBook', pos: 'above', wait: 'screen:booknav', auto: () => goToScreen('booknav'),
-    b: 'Tap <b>Read</b> to choose what to read.' },
-  { n: 4, t: 'Pick a book, then a chapter', target: '#screen-booknav', pos: 'bottom', col: true, hint: 'Pick a book, then a chapter', wait: 'screen:read', auto: () => goToScreen('read'),
-    b: 'Tap any book, then any chapter.' },
-  { n: 5, t: 'Tap a verse', target: '#screen-read', pos: 'bottom', col: true, hint: 'Tap any verse', wait: 'sheet', auto: () => openSummary(1),
-    b: 'Tap any verse to open its info.' },
-  { n: 6, t: 'Verse Inspector', target: '#sheet', pos: 'top', fit: true, sm: true, col: true, explore: true, wait: 'screen:deepdive', hint: 'Explore, then tap Chapter Deep Dive',
-    b: 'Explore the words, translations and commentary here, then tap <b>Chapter Deep Dive</b> when you are finished.' },
-  { n: 7, t: 'Chapter Overview', target: ['#screen-deepdive', '#navBtnVisualize'], pos: 'dock', sm: true, col: true, explore: true, wait: 'screen:timeline', hint: 'Scroll around, then tap Visualize below',
-    b: 'The setting, the history around it, and customs a modern reader might miss.<span class="tnote">When you are ready, tap <b>Visualize</b> below.</span>' },
+  { n: 1, t: 'What this app is for', res: true, target: TOUR_NAV, pos: 'above', fit: true,
+    b: 'Four places to start, found in the round buttons below:' },
+  { n: 2, t: 'Try Read', target: '#navBtnBook', pos: 'above', wait: 'screen:booknav', auto: () => goToScreen('booknav'),
+    b: 'Tap <b>Read</b> to continue.' },
+  { n: 3, t: 'Read', target: '#navFindTop', pos: 'below', wait: 'bcpick', hint: 'Tap the drop-down at the top',
+    auto: () => navOpenPicker(document.getElementById('navFindTop')),
+    b: 'Here you can view your reading plans, read passages for a specific theme or feeling, or read the Word like normal.<span class="tnote">Tap the drop-down at the top to continue.</span>' },
+  { n: 4, t: 'Pick a book and chapter', target: '#bcp .bcp-panel', pos: 'bottom', sm: true, wait: 'screen:read', hint: 'Pick a book and chapter',
+    auto: () => { try { BCPick.close(); } catch (e) {} goToScreen('read'); },
+    b: 'Tap a book, then a chapter.' },
+  { n: 5, t: 'Read the Word', target: '#screen-read', pos: 'bottom', col: true, hint: 'Tap any verse', wait: 'sheet', auto: () => openSummary(1),
+    b: 'Here you can read the Word like normal. Tap any verse to open the <b>Verse Inspector</b>.' },
+  { n: 6, t: 'Verse Inspector', target: '#sheet', glow: '#sheet .sx-tabs', pos: 'top', fit: true, sm: true, col: true, explore: true, wait: 'screen:deepdive', hint: 'Explore, then tap Chapter Deep Dive',
+    b: '<ul class="tbul"><li><b>Commentary</b>: what pastors and authors say about this verse</li><li><b>Greek</b> or <b>Hebrew</b>: the original words, one by one</li><li><b>Compare Versions</b>: the verse in other translations</li><li><b>Glossary</b>: people, places and words in this verse</li></ul>Tap <b>Chapter Deep Dive</b> to continue.' },
+  { n: 7, t: 'Chapter Deep Dive', target: ['#screen-deepdive', '#navBtnVisualize'], pos: 'dock', sm: true, col: true, explore: true, wait: 'screen:timeline', hint: 'Scroll around, then tap Visualize below',
+    b: 'Study the setting, history, customs, archaeology and other context of any Bible chapter.<span class="tnote">When you are ready, tap <b>Visualize</b> below.</span>' },
   { n: 8, t: 'Visualize', target: '.screen.active .hubseg', pos: 'below', wait: 'screen:map', auto: () => goToScreen('map'),
-    b: '<ul class="tbul"><li><b>Timeline</b>: the whole Bible in order</li><li><b>Map</b>: where it happened</li><li><b>Connections</b>: how the books link up</li><li><b>Family tree</b>: the ancestors of Jesus</li></ul>Tap <b>Map</b> to continue.' },
+    b: '<ul class="tbul"><li><b>Timeline</b>: the whole Bible in order, year by year, and the family tree</li><li><b>Map</b>: where it happened</li><li><b>Connections</b>: how the books link up</li><li><b>More</b>: word heatmaps and Hebrew poetry</li></ul>Tap <b>Map</b> to continue.' },
   { n: 9, t: 'Want a guide for using the map?', ask: true, pos: 'center',
     enter: () => { try { mapFiltOpen(false); } catch (e) {} },
     b: 'Learn how to explore places, follow a story, and use the filters.' },
   { n: 10, t: 'Try the other tabs', target: '.screen.active .hubseg', pos: 'below', sm: true, col: true, free: true, explore: true, finish: true, hint: 'Try the tabs, then Finish',
-    b: 'Timeline, Connections and the Family tree are one tap away at the top. Look around, then tap <b>Finish</b>.' }
+    b: 'Timeline, Connections and More are one tap away at the top. Look around, then tap <b>Finish</b>.' }
 ];
 const TOUR_MAP = [
   { m: 1, t: 'Explore the map', pos: 'right', side: true, col: true, free: true, explore: true, next: 'Next', hint: 'Try the map, then tap Next',
@@ -5820,7 +5824,12 @@ function tourMaybeStart() {
   try { done = !!localStorage.getItem(TOUR_KEY); } catch (e) {}
   if (done) return;
   if (navigator.webdriver && !/[?&]tour=1/.test(location.search)) return;
-  setTimeout(() => { if (!tour) tourStart(); }, 700);
+  // r186: fetch the logo first, so the welcome card never shows without it (wait at most 2.5 s)
+  const lg = new Image(); let go = false;
+  const start = () => { if (go) return; go = true; if (!tour) tourStart(); };
+  lg.onload = lg.onerror = () => setTimeout(start, 250);
+  lg.src = 'images/brand/logo-tour.webp';
+  setTimeout(start, 2500);
 }
 function tourMarkDone() { try { localStorage.setItem(TOUR_KEY, '1'); } catch (e) {} }
 
@@ -5831,7 +5840,7 @@ function tourStart() {
   const phone = document.querySelector('.phone');
   const el = document.createElement('div');
   el.id = 'tour';
-  el.innerHTML = '<div class="tdim"></div><div class="tblk"></div><div class="tholes"></div><div class="tcard" role="dialog" aria-live="polite"></div>';
+  el.innerHTML = '<div class="tdim"></div><div class="tblk"></div><div class="tholes"></div><div class="tglows"></div><div class="tcard" role="dialog" aria-live="polite"></div>';
   phone.appendChild(el);
   tour = { el, list: TOUR_MAIN.slice(), i: -1, timer: setInterval(tourPlace, 250), cur: null, min: false, peek: null, holes: 0 };
   tourGo(0);
@@ -5861,7 +5870,7 @@ function tourNote(key) {
 }
 function tourDots(s) {
   if (s.kind === 'welcome') return '';
-  const total = s.m ? TOUR_MAP.length : 10, at = s.m || s.n;
+  const total = s.m ? TOUR_MAP.length : TOUR_MAIN.filter(x => x.n).length, at = s.m || s.n;
   return '<div class="tdots">' + Array.from({ length: total }, (_, k) => `<i${k < at ? ' class="on"' : ''}></i>`).join('') + '</div>';
 }
 function tourRender() {
@@ -5869,7 +5878,7 @@ function tourRender() {
   card.className = 'tcard' + (tour.min ? ' min' : '') + (s.res ? ' res' : '') + (s.sm ? ' sm' : '') + (s.side ? ' side' : '') + (s.cls ? ' ' + s.cls : '');
   let html;
   if (s.kind === 'welcome') {
-    html = '<p class="tk">WELCOME TO DAILY BUTTER</p><img class="tlogo" src="images/brand/logo.png" width="560" height="346" alt="Daily Butter: to add on to your daily bread"><p class="twel">God provides us with our daily bread. This Bible study companion is here to help you Read, Study and Visualize the Word in a way that draws you closer to Him.</p><h3 class="twq">Want a quick tour?</h3><p class="tsub">The tour takes about two minutes.</p><div class="tfoot"><button type="button" class="tskip" data-a="skip">Not now</button><button type="button" class="tgo" data-a="next">Yes, show me around</button></div>';
+    html = '<p class="tk">WELCOME TO DAILY BUTTER</p><img class="tlogo" src="images/brand/logo-tour.webp" width="460" height="284" alt="Daily Butter: to add on to your daily bread" decoding="sync"><p class="twel">God provides us with our daily bread. This Bible study companion is here to help you Read, Study and Visualize the Word in a way that draws you closer to Him.</p><h3 class="twq">Want a quick tour?</h3><p class="tsub">The tour takes about two minutes.</p><div class="tfoot"><button type="button" class="tskip" data-a="skip">Not now</button><button type="button" class="tgo" data-a="next">Yes, show me around</button></div>';
   } else if (tour.min) {
     const nx = s.next || s.finish ? `<button type="button" class="tgo sm" data-a="${s.finish ? 'finish' : 'next'}">${s.finish ? 'Finish' : (s.next === 'Continue the tour' ? 'Continue' : 'Next')}</button>` : '';
     html = `<div class="tpillrow"><button type="button" class="tpill" data-a="expand">${s.side ? 'Map guide' : (s.hint || s.t)}</button>${nx}</div>`;
@@ -5882,7 +5891,7 @@ function tourRender() {
     const pk = tour.peek == null ? 0 : tour.peek, cr = TOUR_RES[pk];
     const list = s.res ? '<p class="tnote">Tap each one to see what you can do there</p><div class="tres">' + TOUR_RES.map((r, k) =>
       `<button type="button" class="tic${k === pk ? ' on' : ''}" data-a="peek" data-i="${k}" aria-pressed="${k === pk}">${TOUR_ICO[r.k]}<span>${r.t}</span></button>`).join('') + '</div>' +
-      `<div class="tresx" key="${cr.k}"><div class="tprev" style="--op:${cr.op || '50% 0%'}">${cr.im.map(([f, w, h]) => `<img src="${TOUR_IMG[f] || 'images/guide/' + f + '.jpg'}" width="${w}" height="${h}" alt="${cr.alt}" onerror="tourImgFail(this,'${cr.k}')">`).join('')}</div><p>${cr.d}</p></div>` : '';
+      `<div class="tresx" key="${cr.k}"><div class="tprev" style="--op:${cr.op || '50% 0%'}">${cr.im.map(([f, w, h]) => `<img src="${TOUR_IMG[f] || 'images/guide/' + f + '.jpg'}" width="${w}" height="${h}" alt="${cr.alt}" onerror="tourImgFail(this,'${cr.k}')">`).join('')}</div><p>${cr.h ? `<b class="tresh">${cr.h}</b>` : ''}${cr.d}</p></div>` : '';
     const minBtn = s.col ? '<button type="button" class="tmin" data-a="min" aria-label="Collapse this tip">&minus;</button>' : '';
     html = `${minBtn}<h3>${s.t}</h3><div class="tbody">${s.b}</div>${list}${foot}${tourDots(s)}`;
   }
@@ -5979,6 +5988,12 @@ function tourPlace() {
     hb.display = interactive ? 'none' : '';
     [hb, rg].forEach(st => { st.left = o.x + 'px'; st.top = o.y + 'px'; st.width = o.w + 'px'; st.height = o.h + 'px'; st.borderRadius = o.r + 'px'; });
   });
+  // r186: extra light on part of a highlighted area (the Verse Inspector's tabs)
+  {
+    const gb = el.querySelector('.tglows'), gs = (s.glow ? [].concat(s.glow) : []).map(q => tourHoleOf(q, pr)).filter(Boolean);
+    if (gb.children.length !== gs.length) gb.innerHTML = gs.map(() => '<div class="tring tglow"></div>').join('');
+    gs.forEach((o, k) => { const st = gb.children[k].style; st.left = o.x + 'px'; st.top = o.y + 'px'; st.width = o.w + 'px'; st.height = o.h + 'px'; st.borderRadius = Math.min(o.r, 12) + 'px'; });
+  }
   // the card
   const cardEl = el.querySelector('.tcard'), c = cardEl.style;
   // while the highlighted thing is not on screen yet (a screen is changing), keep the tip out of sight instead of letting it jump
