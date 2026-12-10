@@ -148,5 +148,5 @@
     watchUpdates();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
-  window.ViApp = { download: download, installed: isStandalone };
+  window.ViApp = { download: download, installed: isStandalone, ios: isIOS, canInstall: function () { return !!deferred; }, install: installNow };
 })();

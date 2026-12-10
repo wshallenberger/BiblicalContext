@@ -40,7 +40,7 @@
     ['left', 'Continue Reading', 'Jump back into the chapter you were reading.', 'half'],
     ['plan', 'Current reading plan', 'The next day of the plan you are on.', 'half'],
     ['discover', 'Learn something new', 'A feed of interesting things: Hebrew poetry, history, customs, archaeology, paintings and places.', 'full'],
-    ['saves', 'Saved verses', 'Your latest favorites, bookmarks and highlights.', 'full'],
+    ['saves', 'Saved verses', 'Your latest favorites and highlights.', 'full'],
     ['study', 'Keep studying', 'Pick up a chapter study or a Gospel story.', 'full'],
     ['tools', 'Quick tools', 'Shortcuts to search, the map, the timeline and more.', 'full']
   ];
@@ -598,7 +598,7 @@
     saves: function () {
       var el = $('hmSaves'); if (!el) return;
       var items = []; try { items = Saved.recent(3); } catch (e) {}
-      if (!items.length) { el.innerHTML = '<p class="hm-sub">Tap any verse, then the star, bookmark or highlight, and it will be kept here.</p>'; return; }
+      if (!items.length) { el.innerHTML = '<p class="hm-sub">Tap any verse, then the star or a highlight colour, and it will be kept here.</p>'; return; }
       el.innerHTML = items.map(function (s) {
         return '<button type="button" class="hm-row hm-vs" data-hm="verse" data-b="' + esc(s.b) + '" data-c="' + s.c + '" data-v="' + s.v + '"><b>' + esc(s.ref) + '</b>' + (s.t ? '<i>' + esc(s.t) + '</i>' : '') + '<em>›</em></button>';
       }).join('');

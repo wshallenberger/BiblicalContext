@@ -23,6 +23,10 @@
     if (mem) return mem;
     try { mem = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { mem = {}; }
     if (typeof mem !== 'object' || Array.isArray(mem)) mem = {};
+    // r187: bookmarks and favorites are one thing now (Favorite); a bookmarked verse becomes a favorite
+    var moved = false;
+    Object.keys(mem).forEach(function (k) { var r = mem[k]; if (r && r.b) { if (!r.f) r.f = r.b; r.b = 0; moved = true; tidy(k); } });
+    if (moved) { try { localStorage.setItem(KEY, JSON.stringify(mem)); } catch (e) {} }
     return mem;
   }
   function save() {
@@ -90,11 +94,23 @@
     var w = $('sxDotsW');
     var cues = function () { w.classList.toggle('can-l', dots.scrollLeft > 4); w.classList.toggle('can-r', dots.scrollLeft < dots.scrollWidth - dots.clientWidth - 4); };
     dots.addEventListener('scroll', cues, { passive: true });
-    $('svDotsR').addEventListener('click', function () { dots.scrollBy({ left: 74, behavior: 'smooth' }); });
-    $('svDotsL').addEventListener('click', function () { dots.scrollBy({ left: -74, behavior: 'smooth' }); });
+    // r187: no arrows. On a computer the colours scroll with the mouse wheel, or by dragging them sideways
+    dots.addEventListener('wheel', function (ev) {
+      if (dots.scrollWidth <= dots.clientWidth) return;
+      var d = Math.abs(ev.deltaX) > Math.abs(ev.deltaY) ? ev.deltaX : ev.deltaY;
+      if (!d) return; ev.preventDefault(); dots.scrollLeft += d;
+    }, { passive: false });
+    var drag = null;
+    dots.addEventListener('pointerdown', function (ev) { if (ev.pointerType !== 'mouse' || ev.button !== 0) return; drag = { x: ev.clientX, s: dots.scrollLeft, moved: false }; });
+    window.addEventListener('pointermove', function (ev) {
+      if (!drag) return; var dx = ev.clientX - drag.x;
+      if (!drag.moved && Math.abs(dx) > 4) { drag.moved = true; dots.classList.add('drag'); }
+      if (drag.moved) dots.scrollLeft = drag.s - dx;
+    });
+    window.addEventListener('pointerup', function () { if (drag && drag.moved) { dots._noClick = true; setTimeout(function () { dots._noClick = false; }, 0); } drag = null; dots.classList.remove('drag'); });
     dots._cues = cues;
     ctl.addEventListener('click', function (ev) {
-      var t = ev.target.closest('button'); if (!t || !sheetCtx) return;
+      var t = ev.target.closest('button'); if (!t || !sheetCtx || $('svDots')._noClick) return;
       var s = sheetCtx, r = rec(keyOf(s.b, s.c, s.v));
       if (t.dataset.c) setFlag(s.b, s.c, s.v, s.t, 'c', r && r.c === Number(t.dataset.c) ? 0 : Number(t.dataset.c));
       else if (t.dataset.w) setFlag(s.b, s.c, s.v, s.t, t.dataset.w, r && r[t.dataset.w] ? 0 : 1);
@@ -140,9 +156,8 @@
   function moreLine() {
     var n = counts(), bits = [];
     if (n.fav) bits.push(n.fav + (n.fav === 1 ? ' favorite' : ' favorites'));
-    if (n.bm) bits.push(n.bm + (n.bm === 1 ? ' bookmark' : ' bookmarks'));
     if (n.hl) bits.push(n.hl + (n.hl === 1 ? ' highlight' : ' highlights'));
-    return bits.length ? bits.join(', ') + '.' : 'Highlights, bookmarks and favorites you save from any verse.';
+    return bits.length ? bits.join(', ') + '.' : 'Highlights and favorites you save from any verse.';
   }
   function chip(k) { var p = k.split(':'); return '<button type="button" class="lib-chip here" data-lib="ref" data-b="' + esc(p[0]) + '" data-c="' + esc(p[1]) + '" data-v="' + esc(p[2]) + '">' + esc(refOf(k)) + '</button>'; }
   function card(k, r) {
@@ -203,7 +218,7 @@
       if (!/^[a-z0-9-]+:\d+:\d+$/.test(k)) return;
       var s = j.data[k], r = all[k] || (all[k] = { c: 0, b: 0, f: 0, t: '', ts: 0 });
       var c = Number(s.c) || 0; if (c >= 1 && c <= COLORS.length && (s.ts || 0) >= (r.ts || 0)) r.c = c;
-      if (s.b) r.b = Math.max(r.b || 0, Number(s.b) || 1);
+      if (s.b) r.f = Math.max(r.f || 0, Number(s.b) || 1);     // an old bookmark comes back as a favorite
       if (s.f) r.f = Math.max(r.f || 0, Number(s.f) || 1);
       if (!r.t && typeof s.t === 'string') r.t = s.t.slice(0, 1200);
       r.ts = Math.max(r.ts || 0, Number(s.ts) || 0); tidy(k); n++;

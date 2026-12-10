@@ -5741,13 +5741,13 @@ const TOUR_ICO = {
   home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 11.5 12 3.5l9.5 8"/><path d="M5.5 10v10.5h13V10"/><path d="M10 20.5v-5.5h4v5.5"/></svg>'
 };
 const TOUR_RES = [
-  { k: 'read', op: '50% 12%', im: [['g_read', 640, 408]], alt: 'The Verse Inspector open on a verse', t: 'Read', h: 'Read the Word',
+  { k: 'read', op: '50% 15%', im: [['g_read', 640, 408]], alt: 'The Verse Inspector open on a verse', t: 'Read', h: 'Read the Word',
     d: 'Here you’ll find reading plans, specific topics, and a detailed look at Scripture through the Verse Inspector.' },
-  { k: 'study', op: '50% 4%', im: [['g_study', 640, 408]], alt: 'The Chapter Deep Dive', t: 'Study', h: 'Study the Word',
+  { k: 'study', op: '50% 30%', im: [['g_study', 640, 408]], alt: 'The Chapter Deep Dive', t: 'Study', h: 'Study the Word',
     d: 'Deep dive into the context and setting of the Word. View commentary from various pastors and authors. Compare Gospel parallels or various translations side by side. View the indexed glossary.' },
-  { k: 'vis', op: '50% 0%', im: [['g_vis', 640, 408]], alt: 'The Timeline', t: 'Visualize', h: 'Visualize the Word',
+  { k: 'vis', op: '50% 45%', im: [['g_vis', 640, 408]], alt: 'The Map', t: 'Visualize', h: 'Visualize the Word',
     d: 'View timelines, maps, and the many connections of the Word.' },
-  { k: 'home', op: '50% 0%', im: [['g_home', 640, 408]], alt: 'The Home screen', t: 'Home', h: 'Make it your own',
+  { k: 'home', op: '50% 40%', im: [['g_home', 640, 408]], alt: 'The Bible Clock on Home', t: 'Home', h: 'Make it your own',
     d: 'A fully customizable spot: the Bible Clock or a verse of the day, continue reading, “Learn something new,” and blocks you can change with the pencil.' }
 ];
 const tourMfOpen = (sel, only) => {
@@ -5775,19 +5775,23 @@ const TOUR_MAIN = [
   { n: 4, t: 'Pick a book and chapter', target: '#bcp .bcp-panel', pos: 'bottom', sm: true, wait: 'screen:read', hint: 'Pick a book and chapter',
     auto: () => { try { BCPick.close(); } catch (e) {} goToScreen('read'); },
     b: 'Tap a book, then a chapter.' },
-  { n: 5, t: 'Read the Word', target: '#screen-read', pos: 'bottom', col: true, hint: 'Tap any verse', wait: 'sheet', auto: () => openSummary(1),
+  { n: 5, t: 'Make it yours', target: ['#rdView', '#rdViewMenu'], pos: 'dock', sm: true, col: true, tryit: true, hint: 'Try a setting, then tap Next',
+    enter: () => tourReadMenu(true), leave: () => tourReadMenu(false),
+    b: 'The lines button holds your reading options: the <b>Reader’s</b> layout, colors for <b>kinds of writing</b>, the <b>Poetry Guide</b>, and text size. Try one.' },
+  { n: 6, t: 'Read the Word', target: '#screen-read', pos: 'bottom', col: true, hint: 'Tap any verse', wait: 'sheet', auto: () => openSummary(1),
     b: 'Here you can read the Word like normal. Tap any verse to open the <b>Verse Inspector</b>.' },
-  { n: 6, t: 'Verse Inspector', target: '#sheet', glow: '#sheet .sx-tabs', pos: 'top', fit: true, sm: true, col: true, explore: true, wait: 'screen:deepdive', hint: 'Explore, then tap Chapter Deep Dive',
+  { n: 7, t: 'Verse Inspector', target: '#sheet', glow: '#sheet .sx-tabs', pos: 'top', fit: true, sm: true, col: true, explore: true, wait: 'screen:deepdive', hint: 'Explore, then tap Chapter Deep Dive',
     b: '<ul class="tbul"><li><b>Commentary</b>: what pastors and authors say about this verse</li><li><b>Greek</b> or <b>Hebrew</b>: the original words, one by one</li><li><b>Compare Versions</b>: the verse in other translations</li><li><b>Glossary</b>: people, places and words in this verse</li></ul>Tap <b>Chapter Deep Dive</b> to continue.' },
-  { n: 7, t: 'Chapter Deep Dive', target: ['#screen-deepdive', '#navBtnVisualize'], pos: 'dock', sm: true, col: true, explore: true, wait: 'screen:timeline', hint: 'Scroll around, then tap Visualize below',
+  { n: 8, t: 'Chapter Deep Dive', target: ['#screen-deepdive', '#navBtnVisualize'], pos: 'dock', sm: true, col: true, explore: true, wait: 'screen:timeline', hint: 'Scroll around, then tap Visualize below',
     b: 'Study the setting, history, customs, archaeology and other context of any Bible chapter.<span class="tnote">When you are ready, tap <b>Visualize</b> below.</span>' },
-  { n: 8, t: 'Visualize', target: '.screen.active .hubseg', pos: 'below', wait: 'screen:map', auto: () => goToScreen('map'),
+  { n: 9, t: 'Visualize', target: '.screen.active .hubseg', pos: 'below', wait: 'screen:map', auto: () => goToScreen('map'),
     b: '<ul class="tbul"><li><b>Timeline</b>: the whole Bible in order, year by year, and the family tree</li><li><b>Map</b>: where it happened</li><li><b>Connections</b>: how the books link up</li><li><b>More</b>: word heatmaps and Hebrew poetry</li></ul>Tap <b>Map</b> to continue.' },
-  { n: 9, t: 'Want a guide for using the map?', ask: true, pos: 'center',
+  { n: 10, t: 'Want a guide for using the map?', ask: true, pos: 'center',
     enter: () => { try { mapFiltOpen(false); } catch (e) {} },
     b: 'Learn how to explore places, follow a story, and use the filters.' },
-  { n: 10, t: 'Try the other tabs', target: '.screen.active .hubseg', pos: 'below', sm: true, col: true, free: true, explore: true, finish: true, hint: 'Try the tabs, then Finish',
-    b: 'Timeline, Connections and More are one tap away at the top. Look around, then tap <b>Finish</b>.' }
+  { n: 11, t: 'Try the other tabs', target: '.screen.active .hubseg', pos: 'below', sm: true, col: true, free: true, explore: true, next: 'Next', hint: 'Try the tabs, then Next',
+    b: 'Timeline, Connections and More are one tap away at the top. Look around, then tap <b>Next</b>.' },
+  { n: 12, t: 'Keep Daily Butter close', pos: 'center', finish: true, install: true, b: () => tourInstallText() }
 ];
 const TOUR_MAP = [
   { m: 1, t: 'Explore the map', pos: 'right', side: true, col: true, free: true, explore: true, next: 'Next', hint: 'Try the map, then tap Next',
@@ -5816,6 +5820,24 @@ const TOUR_MAP = [
     b: '<b>Reset</b> clears every filter and takes the map back to its starting view. <b>List</b> shows the same places as a list you can scroll and tap.' }
 ];
 let tour = null;
+// r187: open (or close) Read's reading-options menu for the guide, with the top bar fully shown
+function tourReadMenu(open) {
+  try {
+    const b = document.getElementById('rdView'), m = document.getElementById('rdViewMenu'); if (!b || !m) return;
+    if (open) { const rd = document.getElementById('reader'); if (rd) rd.scrollTop = 0; document.getElementById('screen-read').classList.remove('rd-compact'); setTimeout(() => { if (m.hidden) b.click(); }, 120); }
+    else if (!m.hidden) b.click();
+  } catch (e) {}
+}
+// the last card: how to put the app on the Home Screen on this device
+function tourInstallText() {
+  const A = window.ViApp || {}, keep = ' It opens like an app, full screen, and your saved verses and notes stay safe on this device.';
+  let t;
+  if (A.installed && A.installed()) t = 'Daily Butter is already on your Home Screen.' + keep;
+  else if (A.ios && A.ios()) t = 'Add it to your Home Screen: in Safari, tap the <b>Share</b> button (the square with an arrow), then <b>Add to Home Screen</b>.' + keep;
+  else if (A.canInstall && A.canInstall()) t = 'Add it to your Home Screen with the <b>Install</b> button below.' + keep;
+  else t = 'Add it to your Home Screen: open your browser’s menu (⋮), then <b>Add to Home screen</b> or <b>Install app</b>.' + keep;
+  return t + '<span class="tnote">Replay this guide anytime from <b>More → Settings</b>. Steps to install are also in <b>More → Install &amp; offline</b>.</span>';
+}
 // If a guide picture is missing, fall back to the small drawn preview.
 function tourImgFail(img, k) { const box = img.closest('.tprev'); if (box && TOUR_PREV[k] && !box.dataset.fb) { box.dataset.fb = '1'; box.innerHTML = TOUR_PREV[k]; } }
 
@@ -5887,13 +5909,15 @@ function tourRender() {
     if (s.ask) foot = '<div class="tfoot"><button type="button" class="tskip" data-a="nomap">No thanks</button><button type="button" class="tgo" data-a="yesmap">Yes, guide me</button></div>';
     else if (s.wait && s.col) foot = '<div class="tfoot"><button type="button" class="tskip" data-a="skip">Skip guide</button></div>';
     else if (s.wait) foot = '<div class="tfoot"><button type="button" class="tskip" data-a="skip">Skip guide</button><button type="button" class="tskip tdo" data-a="auto">Do it for me</button></div>';
+    else if (s.install && window.ViApp && ViApp.canInstall && ViApp.canInstall()) foot = '<div class="tfoot"><button type="button" class="tskip" data-a="finish">Not now</button><button type="button" class="tgo" data-a="install">Install</button></div>';
+    else if (s.install) foot = '<div class="tfoot"><button type="button" class="tgo" data-a="finish">Finish</button></div>';
     else foot = `<div class="tfoot"><button type="button" class="tskip" data-a="skip">Skip guide</button><button type="button" class="tgo" data-a="${s.finish ? 'finish' : 'next'}">${s.finish ? 'Finish' : (s.next || 'Next')}</button></div>`;
     const pk = tour.peek == null ? 0 : tour.peek, cr = TOUR_RES[pk];
     const list = s.res ? '<p class="tnote">Tap each one to see what you can do there</p><div class="tres">' + TOUR_RES.map((r, k) =>
       `<button type="button" class="tic${k === pk ? ' on' : ''}" data-a="peek" data-i="${k}" aria-pressed="${k === pk}">${TOUR_ICO[r.k]}<span>${r.t}</span></button>`).join('') + '</div>' +
       `<div class="tresx" key="${cr.k}"><div class="tprev" style="--op:${cr.op || '50% 0%'}">${cr.im.map(([f, w, h]) => `<img src="${TOUR_IMG[f] || 'images/guide/' + f + '.jpg'}" width="${w}" height="${h}" alt="${cr.alt}" onerror="tourImgFail(this,'${cr.k}')">`).join('')}</div><p>${cr.h ? `<b class="tresh">${cr.h}</b>` : ''}${cr.d}</p></div>` : '';
     const minBtn = s.col ? '<button type="button" class="tmin" data-a="min" aria-label="Collapse this tip">&minus;</button>' : '';
-    html = `${minBtn}<h3>${s.t}</h3><div class="tbody">${s.b}</div>${list}${foot}${tourDots(s)}`;
+    html = `${minBtn}<h3>${s.t}</h3><div class="tbody">${typeof s.b === 'function' ? s.b() : s.b}</div>${list}${foot}${tourDots(s)}`;
   }
   card.innerHTML = html;
   tourPlace();
@@ -5982,7 +6006,7 @@ function tourPlace() {
   // rings (and tap-blockers over the highlighted area when it is look-only)
   const box = el.querySelector('.tholes');
   if (tour.holes !== holes.length) { box.innerHTML = holes.map(() => '<div class="thb"></div><div class="tring"></div>').join(''); tour.holes = holes.length; }
-  const interactive = !!(s.wait || s.free);
+  const interactive = !!(s.wait || s.free || s.tryit);
   holes.forEach((o, k) => {
     const hb = box.children[k * 2].style, rg = box.children[k * 2 + 1].style;
     hb.display = interactive ? 'none' : '';
@@ -6039,6 +6063,7 @@ document.addEventListener('click', e => {
   if (act === 'skip') tourEnd(true);
   else if (act === 'next') tourGo(tour.i + 1);
   else if (act === 'finish') tourEnd(true);
+  else if (act === 'install') { try { ViApp.install(); } catch (er) {} tourEnd(true); }
   else if (act === 'auto') { try { s.auto(); } catch (er) {} }
   else if (act === 'yesmap') { tour.list.splice(tour.i + 1, 0, ...TOUR_MAP); tourGo(tour.i + 1); }
   else if (act === 'nomap') tourGo(tour.i + 1);
