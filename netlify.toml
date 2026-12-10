@@ -2,6 +2,13 @@
 [functions]
   directory = "netlify/functions"
 
+# The old address forwards to the real one (deploy previews have their own addresses and are not affected)
+[[redirects]]
+  from = "https://dailybutter.netlify.app/*"
+  to = "https://dailybutter.app/:splat"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/api/bible"
   to = "/.netlify/functions/bible"
