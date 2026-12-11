@@ -356,9 +356,10 @@
         '</div></details>' +
         '<div class="rv-row"><span>Style</span>' + seg('theme', [['light', 'Light'], ['dark', 'Dark'], ['auto', 'Auto']]) + '</div>' +
         '<div class="rv-row"><span>Jesus’ words <span class="wj">in red</span></span>' + seg('redletter', [['on', 'On'], ['off', 'Off']]) + '</div>' +
-        '<div class="rv-row"><span>Glossary highlights</span>' + seg('gloss', [['always', 'Always'], ['on', 'On'], ['off', 'Off']]) + '</div>' +
+        '<div class="rv-row"><span>Glossary highlights</span>' + seg('gloss', [['always', 'Always on'], ['off', 'Off']]) + '</div>' +
         '<details class="rv-text rv-vi" id="rvVi"><summary><b>Verse inspector</b><i id="rvViSum"></i></summary><div class="rv-tx">' +
-          '<div class="rv-vtabs">' + [['cm', 'Commentary'], ['gr', 'Greek / Hebrew'], ['cp', 'Compare versions'], ['gl', 'Glossary']].map(function (t) { return '<button type="button" data-vt="' + t[0] + '">' + t[1] + '</button>'; }).join('') + '</div>' +
+          '<div class="rv-vtabs">' + (function () { var N = { cm: 'Commentary', gr: 'Greek / Hebrew', cp: 'Compare versions', gl: 'Glossary' }, o = ['cm', 'gr', 'cp', 'gl']; try { o = ViSettings.get().vorder || o; } catch (e) {} return o.map(function (k) { return [k, N[k]]; }); })().map(function (t) { return '<button type="button" data-vt="' + t[0] + '">' + t[1] + '</button>'; }).join('') + '</div>' +
+          '<button type="button" class="rv-golink" data-goto="order">Change their order ›</button>' +
           '<button type="button" class="rv-golink" data-goto="voices">Commentary voices and favorites ›</button>' +
         '</div></details>' +
         '<button type="button" class="rv-all">All settings ›</button>';
@@ -376,6 +377,7 @@
         if (i >= 0) h.splice(i, 1); else if (h.length < 3) h.push(b.dataset.vt);
         V.set('vtabs', h); paintMenu(); return;
       }
+      if (ev.target.closest('[data-goto="order"]') && V) { close(); V.openAt('stVi'); return; }
       if (ev.target.closest('[data-goto="voices"]') && V) { close(); V.openAt('stVoicesSec', 'fav'); return; }
       if (ev.target.closest('.rv-all')) { close(); if (typeof goToScreen === 'function') goToScreen('settings'); }
     });
@@ -388,6 +390,11 @@
     document.addEventListener('click', function (ev) { if (!m.hidden && !ev.target.closest('#rdViewMenu') && !ev.target.closest('#rdView')) close(); });
   }
 
+  // r191: the menu's inspector sections follow the order chosen in Settings
+  document.addEventListener('vi-vtabs', function () {
+    var box = document.querySelector('#rdViewMenu .rv-vtabs'); if (!box) return;
+    try { (ViSettings.get().vorder || []).forEach(function (k) { var b = box.querySelector('[data-vt="' + k + '"]'); if (b) box.appendChild(b); }); } catch (e) {}
+  });
   // a change of layout or guide redraws the chapter on screen
   document.addEventListener('vi-layout', function () {
     if (typeof currentBook === 'undefined' || !currentBook || typeof currentChapterData === 'undefined' || !currentChapterData) return;

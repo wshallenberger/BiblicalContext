@@ -5,7 +5,7 @@
 (function () {
   'use strict';
   var KEY = 'vi_set';
-  var DEF = { theme: 'light', font: 'literata', size: 1, lh: 'normal', vnums: 'on', redletter: 'on', resetpos: 'on', navhide: 'on', layout: 'verses', poetry: 'on', genre: 'off', gloss: 'on', vtabs: [], fav: [], hide: [] };
+  var DEF = { theme: 'light', font: 'literata', size: 1, lh: 'normal', vnums: 'on', redletter: 'on', resetpos: 'on', navhide: 'on', layout: 'verses', poetry: 'on', genre: 'off', gloss: 'off', vorder: ['cm', 'gr', 'cp', 'gl'], vtabs: [], fav: [], hide: [] };
   var VOICES = [
     { id: 'piper', name: 'John Piper' }, { id: 'keller', name: 'Tim Keller' }, { id: 'guzik', name: 'David Guzik' },
     { id: 'henry', name: 'Matthew Henry' }, { id: 'spurgeon', name: 'Charles Spurgeon' }, { id: 'lewis', name: 'C.S. Lewis' },
@@ -38,7 +38,8 @@
       size: typeof o.size === 'number' && o.size >= 0 && o.size < SIZES.length ? Math.round(o.size) : DEF.size,
       lh: LH[o.lh] ? o.lh : DEF.lh,
       vnums: 'on',                                         // Reader's layout is the way to read without numbers
-      gloss: o.gloss === 'off' || o.gloss === 'always' ? o.gloss : 'on',
+      gloss: o.gloss === 'always' ? 'always' : 'off',     // r191: Always on (marked on the reading page) or Off; in the inspector the marks follow its Glossary section
+      vorder: (function (v) { var all = ['cm', 'gr', 'cp', 'gl']; return Array.isArray(v) && v.length === 4 && all.every(function (t) { return v.indexOf(t) >= 0; }) ? v.slice() : all; })(o.vorder),
       fav: Array.isArray(o.fav) ? o.fav.filter(function (x) { return typeof x === 'string'; }).slice(0, 30) : [],
       vtabs: Array.isArray(o.vtabs) ? o.vtabs.filter(function (x) { return ['cm', 'gr', 'cp', 'gl'].indexOf(x) >= 0; }).slice(0, 3) : [],
       redletter: o.redletter === 'off' ? 'off' : 'on',
@@ -70,12 +71,21 @@
     root.style.setProperty('--read-lh', String(LH[st.lh]));
     document.body.classList.toggle('no-vnums', st.vnums === 'off');
     document.body.classList.toggle('no-rl', st.redletter === 'off');
-    document.body.classList.toggle('no-gx', st.gloss === 'off');
+    document.body.classList.toggle('no-gx', st.vtabs.indexOf('gl') >= 0);   // the inspector's marks go with its Glossary section
+    orderTabs();
     ['cm', 'gr', 'cp', 'gl'].forEach(function (t) { document.body.classList.toggle('no-sx-' + t, st.vtabs.indexOf(t) >= 0); });
     document.body.classList.toggle('no-navhide', st.navhide === 'off');
     document.body.classList.toggle('rd-mode', st.layout === 'reader');
     document.body.classList.toggle('pg-on', st.poetry === 'on');
     if (st.navhide === 'off') { var phn = document.querySelector('.phone'); if (phn) phn.classList.remove('nav-dock'); }
+  }
+  // r191: the verse inspector's sections in the reader's order (Settings > Verse inspector)
+  function orderTabs() {
+    var tabs = document.querySelector('#sxMain .sx-tabs');
+    if (tabs) st.vorder.forEach(function (t) { var b = tabs.querySelector('button[data-p="' + t + '"]'); if (b) tabs.appendChild(b); });
+    var rows = document.getElementById('stVtabs');
+    if (rows) st.vorder.forEach(function (t, i) { var r = rows.querySelector('.st-vt[data-row="' + t + '"]'); if (!r) return; rows.appendChild(r);
+      var u = r.querySelector('[data-mv="-1"]'), d = r.querySelector('[data-mv="1"]'); if (u) u.disabled = i === 0; if (d) d.disabled = i === 3; });
   }
   function paint() {
     var w = document.getElementById('stWrap'); if (!w) return;
@@ -100,13 +110,16 @@
     var was = st[k]; st[k] = v; save(); apply(); paint();
     if ((k === 'layout' || k === 'poetry' || k === 'genre') && was !== v) try { document.dispatchEvent(new CustomEvent('vi-layout', { detail: { key: k } })); } catch (e) {}
     if (k === 'gloss' && was !== v) try { document.dispatchEvent(new CustomEvent('vi-gloss')); } catch (e) {}
-    if (k === 'vtabs') try { document.dispatchEvent(new CustomEvent('vi-vtabs')); } catch (e) {}
+    if (k === 'vtabs' || k === 'vorder') try { document.dispatchEvent(new CustomEvent('vi-vtabs')); } catch (e) {}
   }
 
   var voiceMode = 'show';                               // what a tap on a voice does: show/hide, or favorite
   function build() {
     var vt = document.getElementById('stVtabs');
     if (vt) vt.addEventListener('click', function (ev) {
+      var mv = ev.target.closest('button[data-mv]');
+      if (mv) { var o = st.vorder.slice(), t = mv.closest('.st-vt').dataset.row, i = o.indexOf(t), j = i + Number(mv.dataset.mv);
+        if (j < 0 || j > 3) return; o.splice(i, 1); o.splice(j, 0, t); set('vorder', o); return; }
       var b = ev.target.closest('button[data-t]'); if (!b) return;
       var h = st.vtabs.slice(), i = h.indexOf(b.dataset.t);
       if (i >= 0) h.splice(i, 1); else { if (h.length >= 3) { var n = document.getElementById('stVtabsNote'); if (n) { n.hidden = false; clearTimeout(n._t); n._t = setTimeout(function () { n.hidden = true; }, 2600); } return; } h.push(b.dataset.t); }
@@ -141,7 +154,7 @@
     });
     document.getElementById('stSmaller').onclick = function () { if (st.size > 0) set('size', st.size - 1); };
     document.getElementById('stBigger').onclick = function () { if (st.size < SIZES.length - 1) set('size', st.size + 1); };
-    document.getElementById('stReset').onclick = function () { st = { theme: DEF.theme, font: DEF.font, size: 1, lh: DEF.lh, vnums: DEF.vnums, redletter: DEF.redletter, resetpos: DEF.resetpos, navhide: DEF.navhide, layout: DEF.layout, poetry: DEF.poetry, pgv: 2, genre: DEF.genre, gloss: DEF.gloss, vtabs: [], fav: [], hide: [] }; save(); apply(); paint(); try { document.dispatchEvent(new CustomEvent('vi-layout', { detail: { key: 'reset' } })); } catch (e) {} };
+    document.getElementById('stReset').onclick = function () { st = { theme: DEF.theme, font: DEF.font, size: 1, lh: DEF.lh, vnums: DEF.vnums, redletter: DEF.redletter, resetpos: DEF.resetpos, navhide: DEF.navhide, layout: DEF.layout, poetry: DEF.poetry, pgv: 2, genre: DEF.genre, gloss: DEF.gloss, vorder: DEF.vorder.slice(), vtabs: [], fav: [], hide: [] }; save(); apply(); paint(); try { document.dispatchEvent(new CustomEvent('vi-layout', { detail: { key: 'reset' } })); } catch (e) {} };
     var scr = document.getElementById('screen-settings');
     if (scr && typeof MutationObserver !== 'undefined') new MutationObserver(function () { if (scr.classList.contains('active')) loadFonts(); }).observe(scr, { attributes: true, attributeFilter: ['class'] });
     if (window.matchMedia) {

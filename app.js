@@ -3186,8 +3186,8 @@ function sxTab(p) {
   sxFade();
 }
 // the first section the reader keeps on (Settings > Verse inspector)
-function sxFirst() { let h = []; try { h = ViSettings.get().vtabs || []; } catch (e) { /* defaults */ } return ['cm', 'gr', 'cp', 'gl'].find(t => h.indexOf(t) < 0) || 'cm'; }
-document.addEventListener('vi-vtabs', () => { const on = document.querySelector('#sxMain .sx-tabs button.on'); let h = []; try { h = ViSettings.get().vtabs || []; } catch (e) { /* defaults */ } if (!on || h.indexOf(on.dataset.p) >= 0) sxTab(sxFirst()); });
+function sxFirst() { let h = []; try { h = ViSettings.get().vtabs || []; } catch (e) { /* defaults */ } let o = ['cm', 'gr', 'cp', 'gl']; try { o = ViSettings.get().vorder || o; } catch (e) { /* defaults */ } return o.find(t => h.indexOf(t) < 0) || 'cm'; }
+document.addEventListener('vi-vtabs', () => { const on = document.querySelector('#sxMain .sx-tabs button.on'); let h = []; try { h = ViSettings.get().vtabs || []; } catch (e) { /* defaults */ } if (!on || h.indexOf(on.dataset.p) >= 0 || !document.getElementById('sheet').classList.contains('open')) sxTab(sxFirst()); });
 function sxReset() {
   sheet.scrollTop = 0;
   sxTab(sxFirst());

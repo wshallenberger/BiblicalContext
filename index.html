@@ -4775,6 +4775,15 @@
   #tour .tfeat{ list-style:none; margin:0 auto; padding:0; max-width:340px; text-align:left; }
   #tour .tfeat li{ position:relative; padding:3px 0 3px 16px; font-size:13.5px; line-height:1.4; }
   #tour .tfeat li::before{ content:''; position:absolute; left:3px; top:.72em; width:6px; height:6px; border-radius:50%; background:#c9a227; }
+  /* r191: verse inspector sections in a list the reader can reorder */
+  .st-vtabs{ grid-template-columns:1fr; gap:7px; }
+  .st-vt{ display:flex; align-items:stretch; gap:6px; }
+  .st-vt > button[data-t]{ flex:1; min-width:0; }
+  .st-mv{ display:flex; flex-direction:column; gap:4px; flex:none; }
+  .st-mv button{ flex:1; width:38px; min-height:24px; display:grid; place-items:center; border:1px solid var(--line); border-radius:9px; background:none; color:var(--parchment); cursor:pointer; padding:0; }
+  .st-mv button svg{ width:16px; height:16px; }
+  .st-mv button:disabled{ opacity:.3; cursor:default; }
+  .st-mv button:not(:disabled):active{ background:rgba(var(--gold-rgb),.12); }
 </style>
 </head>
 <body>
@@ -5363,9 +5372,9 @@
             <div class="st-seg" data-key="layout" role="group" aria-label="Layout"><button type="button" data-v="verses">Verses</button><button type="button" data-v="reader">Reader&rsquo;s</button></div>
           </div>
           <div class="st-row"><span class="st-l">Glossary highlights</span>
-            <div class="st-seg" data-key="gloss" role="group" aria-label="Glossary highlights"><button type="button" data-v="always">Always</button><button type="button" data-v="on">On</button><button type="button" data-v="off">Off</button></div>
+            <div class="st-seg" data-key="gloss" role="group" aria-label="Glossary highlights"><button type="button" data-v="always">Always on</button><button type="button" data-v="off">Off</button></div>
           </div>
-          <p class="st-hint">Always: words with a Glossary entry are marked on the reading page too. On: only in the verse inspector. Off: no marks (the Glossary tab stays).</p>
+          <p class="st-hint">Always on: words with a Glossary entry are marked on the reading page. In the verse inspector the marks show while its Glossary section is on.</p>
           <div class="st-row"><span class="st-l"><span class="wj">Words of Jesus</span> in red</span>
             <div class="st-seg" data-key="redletter" role="group" aria-label="Words of Jesus in red"><button type="button" data-v="on">On</button><button type="button" data-v="off">Off</button></div>
           </div>
@@ -5373,13 +5382,13 @@
         </section>
 
         <section class="st-card st-fold">
-          <details id="stVi"><summary><h3>Verse inspector</h3><i>What shows when you tap a verse</i></summary>
-          <p class="st-hint st-top">Tap to turn a section on or off. Keep only the ones you use; at least one stays on.</p>
+          <details id="stVi"><summary><h3>Verse inspector</h3><i>What shows when you tap a verse, and in what order</i></summary>
+          <p class="st-hint st-top">Tap a section to turn it on or off; at least one stays on. Use the arrows to change their order in the inspector.</p>
           <div class="st-vtabs" id="stVtabs" role="group" aria-label="Verse inspector sections">
-            <button type="button" data-t="cm"><b>Commentary</b><span>What teachers through the centuries said</span></button>
-            <button type="button" data-t="gr"><b>Greek / Hebrew</b><span>Each word in the original language</span></button>
-            <button type="button" data-t="cp"><b>Compare versions</b><span>The verse in other Bibles</span></button>
-            <button type="button" data-t="gl"><b>Glossary</b><span>People, places and words in the verse</span></button>
+            <div class="st-vt" data-row="cm"><button type="button" data-t="cm"><b>Commentary</b><span>What teachers through the centuries said</span></button><div class="st-mv"><button type="button" data-mv="-1" aria-label="Move Commentary up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg></button><button type="button" data-mv="1" aria-label="Move Commentary down"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button></div></div>
+            <div class="st-vt" data-row="gr"><button type="button" data-t="gr"><b>Greek / Hebrew</b><span>Each word in the original language</span></button><div class="st-mv"><button type="button" data-mv="-1" aria-label="Move Greek / Hebrew up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg></button><button type="button" data-mv="1" aria-label="Move Greek / Hebrew down"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button></div></div>
+            <div class="st-vt" data-row="cp"><button type="button" data-t="cp"><b>Compare versions</b><span>The verse in other Bibles</span></button><div class="st-mv"><button type="button" data-mv="-1" aria-label="Move Compare versions up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg></button><button type="button" data-mv="1" aria-label="Move Compare versions down"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button></div></div>
+            <div class="st-vt" data-row="gl"><button type="button" data-t="gl"><b>Glossary</b><span>People, places and words in the verse</span></button><div class="st-mv"><button type="button" data-mv="-1" aria-label="Move Glossary up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg></button><button type="button" data-mv="1" aria-label="Move Glossary down"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button></div></div>
           </div>
           <p class="st-hint" id="stVtabsNote" hidden>At least one section stays on.</p>
           </details>
