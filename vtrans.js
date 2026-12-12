@@ -216,7 +216,12 @@
     if (ev) ev.stopPropagation();
     var m = $('vtMenu'), b = $('vtOpen'); if (!m) return;
     if (!m.hidden) { menuClose(); return; }
-    drawMenu(); m.hidden = false; b.setAttribute('aria-expanded', 'true');
+    drawMenu(); m.style.marginLeft = ''; m.hidden = false; b.setAttribute('aria-expanded', 'true');
+    // r192: keep the whole list on screen (in Read the button sits on the left, so the list opens to the right)
+    var r = m.getBoundingClientRect(), W = window.innerWidth, d = 0;
+    if (r.right > W - 10) d = W - 10 - r.right;
+    if (r.left + d < 10) d = 10 - r.left;
+    if (d) m.style.marginLeft = d + 'px';
   }
   function open() { toggleMenu(); }
 
