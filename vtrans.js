@@ -193,6 +193,7 @@
     var c = curId();
     m.innerHTML = list.map(function (d) { return '<button type="button" role="option" class="' + (d.id === c ? 'on' : '') + '" aria-selected="' + (d.id === c) + '" data-id="' + esc(d.id) + '"><b>' + esc(d.abbr) + '</b><span>' + esc(d.name) + '</span></button>'; }).join('');
     m.hidden = false; b.setAttribute('aria-expanded', 'true');
+    if (window.GoldBar) { if (!m._gb) m._gb = GoldBar.attach(m); m._gb.update(); }
   }
   function wireSheetMenu() {
     var b = $('sxVerBtn'), m = $('sxVerMenu'); if (!b || !m || b._w) return; b._w = true;
@@ -217,6 +218,7 @@
     var m = $('vtMenu'), b = $('vtOpen'); if (!m) return;
     if (!m.hidden) { menuClose(); return; }
     drawMenu(); m.style.marginLeft = ''; m.hidden = false; b.setAttribute('aria-expanded', 'true');
+    if (window.GoldBar) { if (!m._gb) m._gb = GoldBar.attach(m); m._gb.update(); }
     // r192: keep the whole list on screen (in Read the button sits on the left, so the list opens to the right)
     var r = m.getBoundingClientRect(), W = window.innerWidth, d = 0;
     if (r.right > W - 10) d = W - 10 - r.right;

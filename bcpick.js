@@ -1,3 +1,42 @@
+// r193: GoldBar — the gold scroll marker used by the book/chapter picker and the version lists.
+// It shows where you are in a list, and it can be dragged with a mouse or a finger (or clicked and held) to scroll.
+// host given: the marker lives in that non-scrolling box; otherwise it lives inside the list and follows its scroll.
+window.GoldBar = (function () {
+  function attach(sc, o) {
+    o = o || {};
+    var host = o.host || null, th = o.thumb || document.createElement('i'), drag = null;
+    if (!o.thumb) { th.className = 'gbar'; th.setAttribute('aria-hidden', 'true'); }
+    function geo() { return { over: sc.scrollHeight - sc.clientHeight, room: sc.clientHeight - th.offsetHeight - 6 }; }
+    function upd() {
+      if (host) { if (th.parentNode !== host) host.appendChild(th); }
+      else if (th.parentNode !== sc) sc.appendChild(th);
+      var g = geo();
+      if (g.over <= 4 || g.room < 20) { th.classList.remove('on'); return; }
+      var y = 3 + g.room * Math.min(1, Math.max(0, sc.scrollTop / g.over));
+      th.style.top = (host ? sc.offsetTop + y : sc.scrollTop + y) + 'px';
+      if (host) th.style.right = (host.clientWidth - sc.offsetLeft - sc.offsetWidth + 3) + 'px';
+      th.classList.add('on');
+    }
+    sc.addEventListener('scroll', upd, { passive: true });
+    th.addEventListener('pointerdown', function (e) {
+      if (e.button > 0) return;
+      e.preventDefault(); e.stopPropagation();
+      var g = geo(); drag = { y: e.clientY, s: sc.scrollTop, k: g.over / Math.max(1, g.room) };
+      try { th.setPointerCapture(e.pointerId); } catch (x) {}
+      th.classList.add('drag');
+    });
+    th.addEventListener('pointermove', function (e) { if (!drag) return; e.preventDefault(); sc.scrollTop = drag.s + (e.clientY - drag.y) * drag.k; });
+    function end() { if (!drag) return; drag = null; th.classList.remove('drag'); }
+    th.addEventListener('pointerup', end); th.addEventListener('pointercancel', end); th.addEventListener('lostpointercapture', end);
+    ['click', 'touchstart', 'mousedown'].forEach(function (t) { th.addEventListener(t, function (e) { e.stopPropagation(); }, { passive: true }); });
+    if (window.MutationObserver) new MutationObserver(function () { requestAnimationFrame(upd); }).observe(sc, { childList: true });
+    if (window.ResizeObserver) new ResizeObserver(function () { upd(); }).observe(sc);
+    upd();
+    return { update: upd };
+  }
+  return { attach: attach };
+})();
+
 /* Round 88: one drop-down for choosing a book and a chapter, used everywhere a passage is picked.
    Type to search ("gal", "1 cor", "john 3"), tap a book to see its chapters in the same panel, tap a chapter to go.
    BCPick.open({ anchor, slug, chapter, onPick(slug, chapter), onClose }) ; BCPick.close() ; BCPick.label(slug, chapter) */
@@ -44,14 +83,8 @@
     return { list: out.map(function (x) { return x.b; }), ch: p.ch };
   }
 
-  function mark() {     // the small gold marker that shows where you are in the list (the scroll bar itself is hidden)
-    if (!pos || !body) return;
-    var over = body.scrollHeight - body.clientHeight;
-    if (over <= 4) { pos.classList.remove('on'); return; }
-    var room = body.clientHeight - pos.offsetHeight - 6;
-    pos.style.top = (3 + room * Math.min(1, Math.max(0, body.scrollTop / over))) + 'px';
-    pos.classList.add('on');
-  }
+  var bar = null;
+  function mark() { if (bar) bar.update(); }     // the gold marker: where you are in the list, and a handle to drag (GoldBar above)
   function build() {
     if (root) return;
     var phone = document.querySelector('.phone') || document.body;
@@ -64,7 +97,7 @@
       '<div class="bcp-wrap"><div class="bcp-body" role="listbox"></div><i class="bcp-pos" aria-hidden="true"></i></div></div>';
     phone.appendChild(root);
     panel = root.querySelector('.bcp-panel'); input = root.querySelector('.bcp-q'); body = root.querySelector('.bcp-body'); crumb = root.querySelector('.bcp-crumb'); pos = root.querySelector('.bcp-pos');
-    body.addEventListener('scroll', mark, { passive: true });
+    bar = GoldBar.attach(body, { host: root.querySelector('.bcp-wrap'), thumb: pos });
     root.querySelector('.bcp-scrim').addEventListener('click', close);
     root.querySelector('.bcp-x').addEventListener('click', close);
     root.querySelector('.bcp-back').addEventListener('click', function () { st.view = 'books'; st.book = null; draw(); });

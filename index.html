@@ -4786,6 +4786,16 @@
   .st-mv button:not(:disabled):active{ background:rgba(var(--gold-rgb),.12); }
   /* r192: in Read the version button sits on the left, so its list opens down and to the right */
   #screen-read .rd-top .vt-menu{ left:0; right:auto; transform-origin:top left; }
+  /* r193: the gold scroll marker (GoldBar in bcpick.js): shows where you are, and drags with a mouse or a finger */
+  .gbar, .bcp-pos{ position:absolute; right:3px; top:0; width:8px; height:32px; border-radius:8px; background:linear-gradient(180deg,#f6e9bd,#cfa84e); border:1px solid #fff7dc; box-shadow:0 0 0 1px rgba(var(--gold-rgb),.55), 0 1px 3px rgba(0,0,0,.25);
+    pointer-events:none; opacity:0; transition:opacity .15s, width .15s, transform .15s; touch-action:none; cursor:grab; z-index:3; display:block; }
+  .gbar.on, .bcp-pos.on{ opacity:.95; pointer-events:auto; }
+  .gbar::before, .bcp-pos::before{ content:''; position:absolute; inset:-8px -6px -8px -12px; }   /* a bigger target for a finger */
+  .gbar:hover, .bcp-pos:hover, .gbar.drag, .bcp-pos.drag{ width:10px; transform:translateX(1px); opacity:1; }
+  .gbar.drag, .bcp-pos.drag{ cursor:grabbing; }
+  .vt-menu, .sx-vmenu{ scrollbar-width:none; }
+  .vt-menu::-webkit-scrollbar, .sx-vmenu::-webkit-scrollbar{ display:none; width:0; }
+  .vt-menu .vt-opt{ padding-right:22px; }
 </style>
 </head>
 <body>
