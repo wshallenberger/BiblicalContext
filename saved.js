@@ -203,7 +203,8 @@
   function toast(t) { var e = $('svTool'); if (e) { e.textContent = t; clearTimeout(toast._t); toast._t = setTimeout(function () { e.textContent = ''; }, 5000); } }
   function download() {
     try {
-      var data = JSON.stringify({ app: 'forever-bible-saved', v: 1, saved: new Date().toISOString(), data: load() }, null, 1);
+      var extra = {}; try { if (window.Notes) extra.notebook = Notes.dump(); if (typeof notesLoad === 'function') extra.notes = notesLoad(); } catch (e) {}
+      var data = JSON.stringify({ app: 'forever-bible-saved', v: 1, saved: new Date().toISOString(), data: load(), notebook: extra.notebook, notes: extra.notes }, null, 1);
       var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([data], { type: 'application/json' }));
       a.download = 'forever-bible-saved-' + new Date().toISOString().slice(0, 10) + '.json';
       document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
@@ -214,6 +215,8 @@
     var j; try { j = JSON.parse(txt); } catch (e) { return -1; }
     if (!j || j.app !== 'forever-bible-saved' || !j.data || typeof j.data !== 'object') return -1;
     var all = load(), n = 0;
+    try { if (j.notebook && window.Notes) n += Notes.merge(j.notebook); } catch (e) {}
+    try { if (j.notes && typeof notesRestore === 'function') n += Math.max(0, notesRestore(JSON.stringify({ notes: j.notes }))); } catch (e) {}
     Object.keys(j.data).forEach(function (k) {
       if (!/^[a-z0-9-]+:\d+:\d+$/.test(k)) return;
       var s = j.data[k], r = all[k] || (all[k] = { c: 0, b: 0, f: 0, t: '', ts: 0 });
@@ -251,7 +254,7 @@
     $('svFile').addEventListener('change', function (ev) {
       var f = ev.target.files && ev.target.files[0]; if (!f) return;
       var rd = new FileReader();
-      rd.onload = function () { var n = restore(String(rd.result || '')); toast(n < 0 ? 'That file is not a Saved backup.' : 'Restored ' + n + ' saved verse' + (n === 1 ? '' : 's') + '.'); if (n >= 0) { render(); decorate(); } };
+      rd.onload = function () { var n = restore(String(rd.result || '')); toast(n < 0 ? 'That file is not a Saved backup.' : 'Restored ' + n + ' item' + (n === 1 ? '' : 's') + '.'); if (n >= 0) { render(); decorate(); } };
       rd.readAsText(f); ev.target.value = '';
     });
   }

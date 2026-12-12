@@ -824,6 +824,7 @@ function goToScreen(name) {
   if (name === 'home') { try { Home.render(); } catch (e) { /* ignore */ } }
   if (name === 'homecust') { try { Home.renderCust(); } catch (e) { /* ignore */ } }
   if (name === 'saved') { try { Saved.render(); } catch (e) { /* ignore */ } }
+  if (name === 'notes') { try { Notes.render(); } catch (e) { /* ignore */ } }
   if (name === 'plans') { try { Plans.render(); } catch (e) { /* ignore */ } }
   if (name === 'search') { try { Search.render(); } catch (e) { /* ignore */ } }
   if (name === 'parallels') { try { if (prevScreen === 'more') Par.reset(); } catch (e) { /* ignore */ } try { Cmp.show(); } catch (e) { try { Par.render(); } catch (e2) { /* ignore */ } } }
@@ -3219,6 +3220,7 @@ function openSummary(verseNum) {
   sheetVerseText.innerHTML = rlHtml(currentBook, currentChapterNum, verseNum, verseEntry.text, true);
   try { if (window.VT) VT.onSheet(currentBook, currentChapterNum, verseNum, verseEntry.text); } catch (e) { /* versions are optional */ }
   try { if (window.Saved) Saved.onSheet(currentBook, currentChapterNum, verseNum, verseEntry.text); } catch (e) { /* saved verses are optional */ }
+  try { if (window.Notes) Notes.onSheet(currentBook, currentChapterNum, verseNum); } catch (e) { /* notes are optional */ }
   try { if (window.Par) Par.mark(currentBook, currentChapterNum, verseNum); } catch (e) { /* parallels are optional */ }
   try { if (window.GV) GV.onSheet(currentBook, currentChapterNum, verseNum); } catch (e) { /* the glossary is optional */ }
   try {

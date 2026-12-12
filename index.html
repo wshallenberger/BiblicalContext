@@ -4884,6 +4884,66 @@
   html.tab-side .phone.split-sheet .sheet.sx{ left:var(--sxl); width:var(--sxw); right:auto; border-left:0; transform:translateY(14px); opacity:0; visibility:hidden;
     transition:opacity .22s ease, transform .3s cubic-bezier(.2,.8,.25,1), visibility 0s linear .3s; }
   html.tab-side .phone.split-sheet .sheet.sx.open{ transform:none; opacity:1; visibility:visible; transition:opacity .22s ease, transform .3s cubic-bezier(.2,.8,.25,1), visibility 0s; }
+  /* ---------- r197: Notes (notes.js) ---------- */
+  .nt-lead{ margin:2px 0 14px; font:14px/1.55 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); }
+  .nt-lead.sm{ font-size:13px; margin-bottom:10px; }
+  .nt-bar{ display:flex; gap:10px; align-items:center; margin-bottom:14px; flex-wrap:wrap; }
+  .nt-new{ display:inline-flex; align-items:center; gap:6px; padding:10px 16px; border:0; border-radius:999px; background:var(--gold); color:#fff; font:600 14px 'IBM Plex Sans',sans-serif; cursor:pointer; box-shadow:0 4px 12px -6px rgba(var(--gold-rgb),.8); }
+  .nt-new svg{ width:17px; height:17px; }
+  .nt-search{ flex:1; min-width:180px; display:flex; align-items:center; gap:8px; padding:8px 12px; border:1px solid var(--line); border-radius:999px; background:var(--ink-raised); color:var(--parchment-dim); }
+  .nt-search svg{ width:16px; height:16px; flex:none; }
+  .nt-search input{ flex:1; min-width:0; border:0; background:none; outline:none; font:14px 'IBM Plex Sans',sans-serif; color:var(--parchment); }
+  .nt-list{ display:flex; flex-direction:column; gap:9px; }
+  .nt-card{ display:grid; grid-template-columns:1fr auto; gap:3px 10px; text-align:left; padding:13px 15px; border:1px solid var(--line); border-radius:14px; background:var(--ink-raised); cursor:pointer; color:var(--parchment); }
+  .nt-card b{ font:600 16px/1.3 'Literata',serif; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .nt-card i{ font:normal 12px 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); align-self:center; }
+  .nt-card .nt-snip{ grid-column:1/-1; font:13.5px/1.45 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .nt-card .nt-refs{ grid-column:1/-1; display:flex; align-items:center; gap:5px; font:600 12px 'IBM Plex Sans',sans-serif; color:var(--gold); }
+  .nt-card .nt-refs svg{ width:13px; height:13px; flex:none; }
+  .nt-card.old{ background:none; border-style:dashed; }
+  .nt-sec{ margin:24px 0 2px; font:600 10.5px 'IBM Plex Mono',monospace; letter-spacing:.12em; text-transform:uppercase; color:var(--gold); }
+  .nt-empty{ display:flex; gap:12px; align-items:flex-start; padding:18px; border:1px dashed var(--line); border-radius:14px; color:var(--parchment-dim); font:14px/1.5 'IBM Plex Sans',sans-serif; }
+  .nt-empty svg{ width:26px; height:26px; flex:none; color:var(--gold); }
+  .nt-empty p{ margin:0; }
+  .nt-warn{ color:#9b2c2c; font:13px 'IBM Plex Sans',sans-serif; }
+  .nt-foot{ margin:22px 0 0; font:12.5px/1.5 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); }
+  .nt-ehead{ display:flex; align-items:center; gap:10px; margin-bottom:10px; }
+  .nt-back{ border:0; background:none; padding:4px 0; color:var(--gold); font:600 15px 'IBM Plex Sans',sans-serif; cursor:pointer; }
+  .nt-st{ flex:1; text-align:center; font:12px 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); }
+  .nt-del{ border:1px solid var(--line); border-radius:999px; background:none; padding:6px 12px; color:var(--parchment-dim); font:500 12.5px 'IBM Plex Sans',sans-serif; cursor:pointer; }
+  .nt-del[data-sure]{ color:#9b2c2c; border-color:#9b2c2c; }
+  .nt-title{ width:100%; border:0; background:none; outline:none; padding:4px 0; font:600 24px/1.25 'Literata',serif; color:var(--parchment); }
+  .nt-title::placeholder{ color:var(--parchment-dim); opacity:.6; }
+  .nt-meta{ margin:0 0 12px; font:12px 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); }
+  .nt-links{ padding:11px 12px; border:1px solid var(--line); border-radius:14px; background:var(--ink-raised); margin-bottom:12px; }
+  .nt-lh{ display:flex; align-items:center; gap:6px; margin:0 0 8px; font:600 10.5px 'IBM Plex Mono',monospace; letter-spacing:.1em; text-transform:uppercase; color:var(--gold); }
+  .nt-lh svg{ width:14px; height:14px; }
+  .nt-chips{ display:flex; flex-wrap:wrap; gap:6px; margin-bottom:8px; }
+  .nt-none{ font:13px 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); }
+  .nt-chip{ display:inline-flex; align-items:center; border:1px solid rgba(var(--gold-rgb),.55); border-radius:999px; background:rgba(var(--gold-rgb),.1); overflow:hidden; }
+  .nt-chip button{ border:0; background:none; padding:5px 10px; font:600 13px 'IBM Plex Sans',sans-serif; color:var(--gold); cursor:pointer; }
+  .nt-chip .nt-x{ padding:5px 9px 5px 2px; font-weight:400; font-size:16px; line-height:1; color:var(--parchment-dim); }
+  .nt-add{ display:flex; gap:6px; }
+  .nt-add input{ flex:1; min-width:0; padding:8px 11px; border:1px solid var(--line); border-radius:10px; background:var(--ink); color:var(--parchment); font:14px 'IBM Plex Sans',sans-serif; outline:none; }
+  .nt-add input.bad{ border-color:#9b2c2c; }
+  .nt-add button{ padding:8px 14px; border:1px solid var(--gold); border-radius:10px; background:none; color:var(--gold); font:600 13.5px 'IBM Plex Sans',sans-serif; cursor:pointer; }
+  .nt-sugg{ display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin-top:8px; }
+  .nt-sugg span{ font:12.5px 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); }
+  .nt-sugg button{ border:1px dashed rgba(var(--gold-rgb),.7); border-radius:999px; background:none; padding:4px 10px; color:var(--gold); font:500 12.5px 'IBM Plex Sans',sans-serif; cursor:pointer; }
+  .nt-sugg button.all{ border-style:solid; font-weight:600; }
+  .nt-body{ display:block; width:100%; min-height:260px; resize:none; overflow:hidden; padding:14px 15px; border:1px solid var(--line); border-radius:14px; background:var(--ink-raised); color:var(--parchment); outline:none; font:16px/1.65 'Literata',serif; }
+  .nt-body:focus, .nt-title:focus + .nt-meta{ border-color:rgba(var(--gold-rgb),.7); }
+  .nt-tools{ display:flex; gap:8px; margin:10px 0 0; }
+  .nt-tools button{ border:1px solid var(--line); border-radius:999px; background:none; padding:7px 13px; color:var(--parchment); font:500 13px 'IBM Plex Sans',sans-serif; cursor:pointer; }
+  /* in the Verse Inspector */
+  .sx-ib.sx-note.has{ color:var(--gold); border-color:rgba(var(--gold-rgb),.7); }
+  .sx-notes{ margin:0 0 10px; padding:9px 11px; border:1px solid var(--line); border-radius:14px; background:rgba(var(--gold-rgb),.06); }
+  .sx-notes[hidden]{ display:none; }
+  .sxn-h{ margin:0 0 6px; font:600 10px 'IBM Plex Mono',monospace; letter-spacing:.12em; text-transform:uppercase; color:var(--gold); }
+  .sxn-card{ display:block; width:100%; text-align:left; padding:7px 9px; margin-top:5px; border:1px solid var(--line); border-radius:10px; background:var(--ink-raised); cursor:pointer; color:var(--parchment); }
+  .sxn-card b{ display:block; font:600 13.5px 'Literata',serif; }
+  .sxn-card span{ display:block; font:12.5px/1.4 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .sxn-more{ margin-top:6px; border:0; background:none; padding:0; color:var(--gold); font:600 12.5px 'IBM Plex Sans',sans-serif; cursor:pointer; }
 </style>
 </head>
 <body>
@@ -5232,6 +5292,10 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4V3Z"/></svg>
             <span class="more-t"><b>Saved verses</b><i>Favorites and highlights.</i></span><em>›</em>
           </button>
+          <button type="button" class="more-row" data-screen="notes">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h10l4 4v12H5z"/><path d="M15 4v4h4M8 12h8M8 16h6"/></svg>
+            <span class="more-t"><b>Notes</b><i>Sermon notes, study notes and notes on verses.</i></span><em>›</em>
+          </button>
           <button type="button" class="more-row" data-screen="music">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>
             <span class="more-t"><b>Music</b><i>Worship, Sabbath and study music. Links only.</i></span><em>›</em>
@@ -5242,7 +5306,7 @@
           </button>
           <button type="button" class="more-row" data-hm="backup">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5"/><path d="M4 18v2h16v-2"/></svg>
-            <span class="more-t"><b>Backup and restore</b><i>Download your saved verses to keep them safe, or restore them on another device.</i></span><em>›</em>
+            <span class="more-t"><b>Backup and restore</b><i>Download your saved verses and notes to keep them safe, or restore them on another device.</i></span><em>›</em>
           </button>
           <button type="button" class="more-row" data-screen="install">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M12 7.5v7M9 11.5l3 3 3-3M10.5 18.5h3"/></svg>
@@ -5400,6 +5464,9 @@
       </div>
     </div>
 
+    <!-- NOTES (notes.js) -->
+    <div class="screen" id="screen-notes"><div class="st-wrap nt-wrap" id="ntWrap"></div></div>
+
     <div class="screen" id="screen-saved">
       <div class="st-wrap" id="svWrap">
         <button type="button" class="mu-back" id="svBack">‹ Home</button>
@@ -5414,7 +5481,7 @@
         <section class="st-card">
           <h3>Backup</h3>
           <p class="st-hint" id="svStore" hidden>This browser is not letting the app save. Anything you add will be lost when you close it. Download a backup to keep it.</p>
-          <p class="st-hint">Your saved verses live only on this device. Download a backup file to keep them safe or to move them to another device, then restore it there. Restoring adds to what is already saved.</p>
+          <p class="st-hint">Your saved verses and notes live only on this device. Download a backup file to keep them safe or to move them to another device, then restore it there. Restoring adds to what is already saved.</p>
           <div class="sd-tools"><button type="button" class="lib-btn alt" id="svDown">Download backup</button><label class="lib-btn alt sd-file">Restore backup<input type="file" accept=".json,application/json" id="svFile"></label><span class="st-hint" id="svTool" role="status"></span></div>
         </section>
       </div>
@@ -5535,6 +5602,7 @@
         <div class="sx-dots" id="svDots" role="group" aria-label="Highlight colour (swipe for more)"></div>
       </div>
       <div class="sx-btns" id="svBtns">
+        <button type="button" class="sx-ib sx-note" id="sxNoteBtn" aria-label="Write a note on this verse" title="Write a note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/></svg></button>
         <button type="button" class="sx-ib" data-w="f" aria-pressed="false" aria-label="Favorite" title="Favorite"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg></button>
       </div>
     </div>
@@ -5556,6 +5624,7 @@
 
     <div class="sheet-learn" id="sheetGrid" hidden></div>
 
+    <div class="sx-notes" id="sxNotes" hidden></div>
     <div class="sx-foot" id="sxFoot">
       <button type="button" class="sx-par" id="sxPar" hidden></button>
       <button type="button" class="sx-poem" id="sxPoem" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 6h14M8 10h11M5 14h14M8 18h11"/></svg><span><b>Hebrew poetry</b></span><em>›</em></button>
@@ -5597,6 +5666,7 @@
 <script src="settings.js"></script>
 <script src="music.js"></script>
 <script src="saved.js"></script>
+<script src="notes.js"></script>
 <script src="plans.js"></script>
 <script src="search.js"></script>
 <script src="parallels.js"></script>
