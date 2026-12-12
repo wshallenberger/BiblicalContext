@@ -31,6 +31,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=Noto+Serif+Hebrew:wght@400;500&display=swap" rel="stylesheet">
 <link rel="preconnect" href="https://unpkg.com">
 <meta name="color-scheme" content="light dark">
+<script>/* r195: tablet view (iPad and other touch tablets): html.tab, and html.tab-side when it is wide enough for the study panel beside the text */
+(function(){var d=document.documentElement;function f(){var w=window.innerWidth,h=window.innerHeight,touch=(window.matchMedia&&matchMedia("(pointer:coarse)").matches)||navigator.maxTouchPoints>1,ipad=/iPad/.test(navigator.userAgent)||(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1);var tab=(touch||ipad)&&Math.min(w,h)>=600&&w>=700;d.classList.toggle("tab",tab);d.classList.toggle("tab-side",tab&&w>=900&&w>h);}f();window.addEventListener("resize",f);window.addEventListener("orientationchange",function(){setTimeout(f,120);});})();</script>
 <script>(function(){var t="light";try{var o=JSON.parse(localStorage.getItem("vi_set")||"{}");t=o.theme||"light";if(t==="auto")t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}catch(e){}document.documentElement.setAttribute("data-theme",t==="dark"?"dark":"light");})();</script>
 <style>
   :root{
@@ -4803,6 +4805,40 @@
   @media (max-width:389px){ .hs-tab{ font-size:10.5px; letter-spacing:.03em; } }
   @media (max-width:359px){ .hs-tab{ font-size:9.5px; letter-spacing:.02em; } }
   @media (orientation:landscape) and (max-height:520px){ .hs-tab{ font-size:10.5px; } }
+  /* ---------- r195: the app fills the screen on phones and tablets, pinned to the screen (iOS 26 then treats the top bar as a real bar and stops blurring it) ---------- */
+  @media (max-width:480px), (orientation:landscape) and (max-height:520px){
+    .phone{ position:fixed; inset:0; width:auto; height:auto; }
+  }
+  html.tab body{ padding:0; }
+  html.tab .phone{ position:fixed; inset:0; width:auto; height:auto; max-width:none; max-height:none; border-radius:0; box-shadow:none; }
+  /* ---------- r195: tablet view ----------
+     html.tab (set by the script at the top): the app fills the screen and each page reads as a centred column.
+     html.tab-side (a tablet held sideways): tapping a verse opens the Verse Inspector as a panel beside the text. */
+  html.tab{ --tcol:760px; --tside:min(460px, 40vw); }
+  html.tab .screen:not(#screen-genealogy):not(#screen-parallels):not(#screen-poetry) .st-wrap,
+  html.tab .dh-scroll{ padding-left:max(18px, calc((100% - var(--tcol)) / 2)); padding-right:max(18px, calc((100% - var(--tcol)) / 2)); }
+  html.tab #screen-home .st-wrap, html.tab #screen-homecust .st-wrap{ max-width:none; margin:0; padding-left:max(18px, calc((100% - 880px) / 2)); padding-right:max(18px, calc((100% - 880px) / 2)); }
+  html.tab .hubseg{ padding-left:max(10px, calc((100% - var(--tcol)) / 2)); padding-right:max(2px, calc((100% - var(--tcol)) / 2)); }
+  html.tab .folder-content{ padding-left:max(12px, calc((100% - 1000px) / 2)); padding-right:max(12px, calc((100% - 1000px) / 2)); }
+  html.tab #screen-deepdive .folder-tabs-wrap, html.tab #screen-deepdive .dd-head{ max-width:1000px; margin-left:auto; margin-right:auto; }
+  html.tab .reader{ padding-left:max(24px, calc((100% - 700px) / 2)); padding-right:max(24px, calc((100% - 700px) / 2)); transition:padding .32s cubic-bezier(.2,.8,.25,1); }
+  html.tab #screen-read .quick-nav{ padding-left:max(14px, calc((100% - 760px) / 2)); padding-right:max(14px, calc((100% - 760px) / 2)); transition:padding .32s cubic-bezier(.2,.8,.25,1); }
+  html.tab .verse{ font-size:calc(1em + 1px); }
+  /* upright tablet: the Verse Inspector still rises from the bottom, as wide as the reading column */
+  html.tab:not(.tab-side) .sheet.sx{ left:max(0px, calc((100% - 760px) / 2)); right:max(0px, calc((100% - 760px) / 2)); max-height:78%; }
+  /* sideways tablet: the Verse Inspector is a panel on the right; the text moves over and stays readable and tappable */
+  html.tab-side #backdrop{ display:none; }
+  html.tab-side .sheet.sx{ left:auto; right:0; top:0; bottom:0; width:var(--tside); max-height:none; border-radius:0; border:0; border-left:1px solid var(--line);
+    padding:14px 18px calc(var(--navh, 80px) + 10px); display:flex; flex-direction:column; transform:translateX(102%); box-shadow:-14px 0 34px rgba(var(--shadow-rgb),.10); }
+  html.tab-side .sheet.sx.open{ transform:none; }
+  html.tab-side .sheet.sx .sheet-handle{ display:none; }
+  html.tab-side .sheet.sx #sxMain, html.tab-side .sheet.sx .sx-block.sx-main{ flex:1 1 auto; height:auto; min-height:220px; }
+  .sx-close{ display:none; }
+  html.tab-side .sheet.sx .sx-close{ display:grid; place-items:center; position:absolute; top:10px; right:12px; z-index:5; width:32px; height:32px; border-radius:50%; border:1px solid var(--line); background:var(--ink-raised); color:var(--parchment-dim); font:400 20px/1 'IBM Plex Sans',sans-serif; cursor:pointer; }
+  html.tab-side .sheet.sx .sx-top{ padding-right:40px; }
+  html.tab-side .phone.side-open .reader{ padding-left:max(24px, calc((100% - var(--tside) - 640px) / 2)); padding-right:calc(var(--tside) + max(24px, calc((100% - var(--tside) - 640px) / 2))); }
+  html.tab-side .phone.side-open #screen-read .quick-nav{ padding-right:calc(var(--tside) + 14px); }
+  html.tab-side .phone.side-open .bottom-nav{ right:var(--tside); }
 </style>
 </head>
 <body>
@@ -5442,6 +5478,7 @@
   <div class="sheet-backdrop" id="backdrop"></div>
   <div class="sheet sx" id="sheet">
     <div class="sheet-handle"></div>
+    <button type="button" class="sx-close" id="sxClose" aria-label="Close the verse inspector">&times;</button>
     <div class="sx-top" id="sxTop">
     <p class="sheet-ref" id="sheetRef"></p>
     <div class="sx-ctl" id="sxCtl">

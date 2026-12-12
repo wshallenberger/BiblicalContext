@@ -793,6 +793,7 @@ function leaveScreen(prev) {
 }
 function goToScreen(name) {
   const prevScreen = currentScreen;
+  if (name !== 'read' && typeof sheet !== 'undefined' && sheet && sheet.classList.contains('open')) { try { closeSheet(); } catch (e) { /* ignore */ } }   // r195: the verse panel belongs to Read
   if (prevScreen && prevScreen !== name) { try { leaveScreen(prevScreen); } catch (e) { /* ignore */ } }
   currentScreen = name;
   const morphing = tlApplyWide();
@@ -3233,6 +3234,7 @@ function openSummary(verseNum) {
   sxReset();
   backdrop.classList.add('open');
   sheet.classList.add('open');
+  { const ph = document.querySelector('.phone'); if (ph) ph.classList.add('side-open'); }   // r195: on a sideways tablet the text makes room for the panel
   fitSheet();
   setTimeout(sxMeasureAll, 80);
   tourNote('sheet');
@@ -3277,6 +3279,7 @@ function revealIn(el) {
 function closeSheet() {
   backdrop.classList.remove('open');
   sheet.classList.remove('open');
+  { const ph = document.querySelector('.phone'); if (ph) ph.classList.remove('side-open'); }
   sheet.style.transform = ''; sheet.style.transition = '';
   document.querySelectorAll('#verseList .verse.active').forEach(v => v.classList.remove('active'));
   const vm = document.getElementById('sxVerMenu'); if (vm) vm.hidden = true;
@@ -3285,13 +3288,15 @@ function closeSheet() {
 backdrop.addEventListener('click', closeSheet);
 // Tap the very top of the sheet (the grab bar) to close it; drag the sheet down to close it.
 sheet.addEventListener('click', ev => {
+  if (ev.target.closest('#sxClose')) { closeSheet(); return; }
+  if (document.documentElement.classList.contains('tab-side')) return;     // r195: the side panel closes with its × button
   const r = sheet.getBoundingClientRect();
   if (ev.clientY - r.top < 34) closeSheet();
 });
 (function () {
   let y0 = 0, x0 = 0, t0 = 0, drag = false, ok = false, dy = 0;
   sheet.addEventListener('touchstart', ev => {
-    if (ev.touches.length !== 1) { ok = false; return; }
+    if (ev.touches.length !== 1 || document.documentElement.classList.contains('tab-side')) { ok = false; return; }
     const t = ev.touches[0], r = sheet.getBoundingClientRect();
     y0 = t.clientY; x0 = t.clientX; t0 = Date.now(); drag = false; dy = 0;
     ok = (t.clientY - r.top < 44) || sheet.scrollTop <= 0;
