@@ -1,0 +1,210 @@
+/* r196: Split view for a sideways tablet and a computer.
+ * One view full screen, or two views side by side: any view on either side, a divider to drag, swap sides,
+ * and quick widths. The side you last touched is "in front": the round buttons at the bottom change that side.
+ * Saved in localStorage 'vi_split'. Only offered where html.tab-side is set (see the script at the top of index.html). */
+(function () {
+  'use strict';
+  var KEY = 'vi_split';
+  var VIEWS = [
+    ['read', 'Read'], ['deepdive', 'Chapter Deep Dive'], ['notes', 'Notes'], ['commentary', 'Commentary'], ['parallels', 'Compare'],
+    ['glossary', 'Glossary'], ['map', 'Map'], ['timeline', 'Timeline'], ['genealogy', 'Family Tree'], ['poetry', 'Hebrew poetry'],
+    ['heatmap', 'Words'], ['divehome', 'Study'], ['home', 'Home'], ['saved', 'Saved'], ['plans', 'Reading plans'], ['search', 'Search'], ['settings', 'Settings']
+  ];
+  var S = { on: false, l: 'read', r: 'deepdive', f: 'l', ratio: 0.55 };
+  try { var o = JSON.parse(localStorage.getItem(KEY) || '{}'); for (var k in o) if (k in S) S[k] = o[k]; } catch (e) {}
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+
+  var root = document.documentElement, ph = document.querySelector('.phone'), area = document.querySelector('.screen-area');
+  if (!ph || !area) return;
+  function $(id) { return document.getElementById(id); }
+  function can() { return root.classList.contains('tab-side'); }
+  function has(name) { return !!$('screen-' + name) && VIEWS.some(function (v) { return v[0] === name; }); }
+  function other(p) { return p === 'l' ? 'r' : 'l'; }
+  function label(name) { for (var i = 0; i < VIEWS.length; i++) if (VIEWS[i][0] === name) return VIEWS[i][1]; return name; }
+  function isOn() { return S.on && can(); }
+
+  // the divider between the two sides
+  var div = document.createElement('div');
+  div.className = 'split-div'; div.setAttribute('role', 'separator'); div.setAttribute('aria-label', 'Drag to change the widths');
+  div.innerHTML = '<i></i>';
+  area.appendChild(div);
+
+  // the layout button (bottom right) and its menu
+  var btn = document.createElement('button');
+  btn.type = 'button'; btn.className = 'split-btn'; btn.id = 'splitBtn'; btn.setAttribute('aria-label', 'Layout: full screen or side by side'); btn.setAttribute('aria-expanded', 'false');
+  btn.innerHTML = '<i class="nav-glass" aria-hidden="true"></i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><path d="M12 5v14"/></svg>';
+  var menu = document.createElement('div');
+  menu.className = 'split-menu'; menu.id = 'splitMenu'; menu.hidden = true; menu.setAttribute('role', 'dialog'); menu.setAttribute('aria-label', 'Layout');
+  ph.appendChild(btn); ph.appendChild(menu);
+
+  function opts(sel) {
+    return VIEWS.filter(function (v) { return $('screen-' + v[0]); }).map(function (v) {
+      return '<option value="' + v[0] + '"' + (v[0] === sel ? ' selected' : '') + '>' + v[1] + '</option>';
+    }).join('');
+  }
+  function drawMenu() {
+    var on = S.on;
+    menu.innerHTML =
+      '<p class="sm-h">Layout</p>' +
+      '<div class="sm-seg"><button type="button" data-lay="full" class="' + (on ? '' : 'on') + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="5" width="16" height="14" rx="2.5"/></svg>Full screen</button>' +
+      '<button type="button" data-lay="split" class="' + (on ? 'on' : '') + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><path d="M12 5v14"/></svg>Side by side</button></div>' +
+      (on ?
+        '<label class="sm-row"><span>Left</span><select data-side="l">' + opts(S.l) + '</select></label>' +
+        '<label class="sm-row"><span>Right</span><select data-side="r">' + opts(S.r) + '</select></label>' +
+        '<div class="sm-row"><span>Widths</span><div class="sm-w">' +
+          [[0.34, '⅓ · ⅔'], [0.5, '½ · ½'], [0.66, '⅔ · ⅓']].map(function (w) { return '<button type="button" data-w="' + w[0] + '" class="' + (Math.abs(S.ratio - w[0]) < 0.03 ? 'on' : '') + '">' + w[1] + '</button>'; }).join('') +
+        '</div></div>' +
+        '<button type="button" class="sm-swap" data-swap>⇄ Swap sides</button>' +
+        '<p class="sm-note">Drag the line between the sides to fine-tune. The round buttons below change the side you last touched (gold line on top).</p>'
+        : '<p class="sm-note">Side by side shows two views at once, like Read beside the Chapter Deep Dive or your Notes.</p>');
+  }
+  function openMenu(show) {
+    if (show == null) show = menu.hidden;
+    if (show) drawMenu();
+    menu.hidden = !show; btn.setAttribute('aria-expanded', show ? 'true' : 'false');
+  }
+  btn.addEventListener('click', function (e) { e.stopPropagation(); openMenu(); });
+  document.addEventListener('click', function (e) { if (!menu.hidden && !e.target.closest('#splitMenu, #splitBtn')) openMenu(false); });
+  menu.addEventListener('click', function (e) {
+    var b;
+    if ((b = e.target.closest('[data-lay]'))) { setOn(b.dataset.lay === 'split'); drawMenu(); return; }
+    if ((b = e.target.closest('[data-w]'))) { S.ratio = Number(b.dataset.w); save(); apply(); drawMenu(); return; }
+    if (e.target.closest('[data-swap]')) { var t = S.l; S.l = S.r; S.r = t; S.f = other(S.f); save(); apply(); drawMenu(); return; }
+  });
+  menu.addEventListener('change', function (e) {
+    var s = e.target.closest('select[data-side]'); if (!s) return;
+    show(s.dataset.side, s.value); drawMenu();
+  });
+
+  // show a view on one side (and bring that side to the front)
+  function show(side, name) {
+    if (!has(name)) return;
+    if (S[other(side)] === name) { S[other(side)] = S[side]; }     // the same view can't be on both sides: they trade places
+    S.f = side; save();
+    goTo(name);
+  }
+
+  // ---------- going to a screen while side by side ----------
+  var origGo = window.goToScreen;
+  function goTo(name) {
+    if (!isOn()) return origGo(name);
+    if (!has(name)) {       // a page that isn't a view of its own (More, Install, Customize Home...) opens in the side in front
+      origGo(name); S[S.f] = name; apply(); return;
+    }
+    if (S[other(S.f)] === name) S.f = other(S.f);                  // already showing on the other side: bring that side forward
+    S[S.f] = name; save();
+    origGo(name);
+    apply();
+  }
+  window.goToScreen = goTo;
+
+  function setOn(on) {
+    S.on = !!on;
+    if (S.on) {
+      var cur = (typeof currentScreen !== 'undefined' && currentScreen) || 'read';
+      if (has(cur)) { S.l = cur; if (S.r === cur) S.r = cur === 'read' ? 'deepdive' : 'read'; }
+      if (!has(S.r)) S.r = S.l === 'read' ? 'deepdive' : 'read';
+      S.f = 'l';
+      if (S.r === 'deepdive' || S.l === 'deepdive') { try { renderDeepDive(); } catch (e) {} }
+      if (S.r === 'notes' || S.l === 'notes') { try { if (window.Notes) Notes.render(); } catch (e) {} }
+    }
+    save(); apply();
+    if (S.on) renderSide(S.r);
+  }
+
+  // draw a screen that is on show but not in front (its own goToScreen code isn't run for it)
+  function renderSide(name) {
+    try {
+      if (name === 'deepdive') renderDeepDive();
+      else if (name === 'divehome') renderDiveHome();
+      else if (name === 'commentary') Cm.render();
+      else if (name === 'glossary') Gl.render();
+      else if (name === 'home') Home.render();
+      else if (name === 'saved') Saved.render();
+      else if (name === 'plans') Plans.render();
+      else if (name === 'search') Search.render();
+      else if (name === 'genealogy') Gen.render();
+      else if (name === 'poetry') PoetryViz.render();
+      else if (name === 'timeline') renderTimeline();
+      else if (name === 'map') showMapScreen(false);
+      else if (name === 'parallels') { try { Cmp.show(); } catch (e) { Par.render(); } }
+      else if (name === 'notes' && window.Notes) Notes.render();
+    } catch (e) { /* a view that isn't ready yet draws itself when it is opened */ }
+  }
+
+  // ---------- drawing the two sides ----------
+  function apply() {
+    var on = isOn();
+    ph.classList.toggle('split', on);
+    root.classList.toggle('split-ok', can());
+    btn.hidden = !can();
+    if (!can() && !menu.hidden) openMenu(false);
+    ph.style.setProperty('--split', String(Math.max(0.25, Math.min(0.75, S.ratio))));
+    Array.prototype.forEach.call(area.querySelectorAll('.screen'), function (s) {
+      var n = s.id.replace('screen-', '');
+      s.classList.toggle('pane-l', on && n === S.l);
+      s.classList.toggle('pane-r', on && n === S.r);
+      s.classList.toggle('pane-front', on && n === S[S.f]);
+    });
+    placeSheet();
+    clearTimeout(apply._t); apply._t = setTimeout(function () { window.dispatchEvent(new Event('resize')); try { if (window.mapMain) mapMain.resize(); } catch (e) {} }, 60);
+  }
+
+  // the Verse Inspector opens over the side that isn't the reader, so the text stays in view
+  function placeSheet() {
+    var sh = $('sheet'); if (!sh) return;
+    if (!isOn() || (S.l !== 'read' && S.r !== 'read')) { ph.classList.remove('split-sheet'); return; }
+    var readSide = S.l === 'read' ? 'l' : 'r', pane = $('screen-' + S[other(readSide)]);
+    if (!pane) return;
+    var a = ph.getBoundingClientRect(), r = pane.getBoundingClientRect();
+    ph.style.setProperty('--sxl', (r.left - a.left) + 'px');
+    ph.style.setProperty('--sxw', r.width + 'px');
+    ph.classList.add('split-sheet');
+  }
+
+  // touching a side brings it to the front (the round buttons then change that side)
+  area.addEventListener('pointerdown', function (e) {
+    if (!isOn()) return;
+    var s = e.target.closest('.screen'); if (!s) return;
+    var n = s.id.replace('screen-', ''), side = n === S.l ? 'l' : n === S.r ? 'r' : null;
+    if (!side || side === S.f) return;
+    S.f = side; save();
+    try { leaveScreen(currentScreen); } catch (x) {}
+    currentScreen = n;
+    Array.prototype.forEach.call(area.querySelectorAll('.screen'), function (x) { x.classList.toggle('active', x === s); });
+    try { navReserve(n); } catch (x) {}
+    try { Home.go(n, n); } catch (x) {}
+    document.querySelectorAll('.nav-btn, .nav-btn-center button').forEach(function (b) { b.classList.toggle('active', !!window.Home && b.dataset.nav === Home.group(n)); });
+    try { tlApplyWide(); } catch (x) {}
+    apply();
+  }, true);
+
+  // dragging the divider
+  var drag = null;
+  div.addEventListener('pointerdown', function (e) {
+    e.preventDefault(); drag = { a: area.getBoundingClientRect() };
+    try { div.setPointerCapture(e.pointerId); } catch (x) {}
+    div.classList.add('drag'); ph.classList.add('split-dragging');
+  });
+  div.addEventListener('pointermove', function (e) {
+    if (!drag) return;
+    S.ratio = Math.max(0.25, Math.min(0.75, (e.clientX - drag.a.left) / drag.a.width));
+    ph.style.setProperty('--split', String(S.ratio));
+    placeSheet();
+  });
+  function endDrag() { if (!drag) return; drag = null; div.classList.remove('drag'); ph.classList.remove('split-dragging'); save(); apply(); }
+  div.addEventListener('pointerup', endDrag); div.addEventListener('pointercancel', endDrag); div.addEventListener('lostpointercapture', endDrag);
+  div.addEventListener('dblclick', function () { S.ratio = 0.5; save(); apply(); });
+
+  // a new chapter in the reader also updates a Chapter Deep Dive shown beside it
+  document.addEventListener('vi-chapter', function () {
+    if (!isOn()) return;
+    var dd = S.l === 'deepdive' || S.r === 'deepdive';
+    if (dd && currentScreen !== 'deepdive') { try { renderDeepDive(); } catch (e) {} }
+  });
+
+  window.addEventListener('resize', function () { clearTimeout(window._splitR); window._splitR = setTimeout(function () { apply(); }, 120); });
+  window.Split = { on: isOn, set: setOn, show: show, state: function () { return S; }, views: VIEWS };
+  // start once the app has opened its first screen
+  setTimeout(function () { apply(); if (isOn()) { renderSide(S.l === currentScreen ? S.r : S.l); } }, 600);
+})();

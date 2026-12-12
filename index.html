@@ -32,7 +32,7 @@
 <link rel="preconnect" href="https://unpkg.com">
 <meta name="color-scheme" content="light dark">
 <script>/* r195: tablet view (iPad and other touch tablets): html.tab, and html.tab-side when it is wide enough for the study panel beside the text */
-(function(){var d=document.documentElement;function f(){var w=window.innerWidth,h=window.innerHeight,touch=(window.matchMedia&&matchMedia("(pointer:coarse)").matches)||navigator.maxTouchPoints>1,ipad=/iPad/.test(navigator.userAgent)||(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1);var tab=(touch||ipad)&&Math.min(w,h)>=600&&w>=700;d.classList.toggle("tab",tab);d.classList.toggle("tab-side",tab&&w>=900&&w>h);}f();window.addEventListener("resize",f);window.addEventListener("orientationchange",function(){setTimeout(f,120);});})();</script>
+(function(){var d=document.documentElement;function f(){var w=window.innerWidth,h=window.innerHeight,touch=(window.matchMedia&&matchMedia("(pointer:coarse)").matches)||navigator.maxTouchPoints>1,ipad=/iPad/.test(navigator.userAgent)||(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1);var desk=!touch&&!ipad&&w>=1000&&h>=600;var tab=((touch||ipad)&&Math.min(w,h)>=600&&w>=700)||desk;d.classList.toggle("tab",tab);d.classList.toggle("desk",desk);d.classList.toggle("tab-side",tab&&w>=900&&w>h);}f();window.addEventListener("resize",f);window.addEventListener("orientationchange",function(){setTimeout(f,120);});})();</script>
 <script>(function(){var t="light";try{var o=JSON.parse(localStorage.getItem("vi_set")||"{}");t=o.theme||"light";if(t==="auto")t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}catch(e){}document.documentElement.setAttribute("data-theme",t==="dark"?"dark":"light");})();</script>
 <style>
   :root{
@@ -4839,6 +4839,51 @@
   html.tab-side .phone.side-open .reader{ padding-left:max(24px, calc((100% - var(--tside) - 640px) / 2)); padding-right:calc(var(--tside) + max(24px, calc((100% - var(--tside) - 640px) / 2))); }
   html.tab-side .phone.side-open #screen-read .quick-nav{ padding-right:calc(var(--tside) + 14px); }
   html.tab-side .phone.side-open .bottom-nav{ right:var(--tside); }
+  /* ---------- r196: split view (split.js): one view full screen, or two side by side ---------- */
+  .split-btn, .split-div, .split-menu{ display:none; }
+  html.split-ok .split-btn{ display:grid; place-items:center; position:absolute; right:18px; bottom:calc(var(--pb, 14px) + env(safe-area-inset-bottom,0px)); z-index:9; width:var(--cs, 52px); height:var(--cs, 52px);
+    border-radius:50%; border:1px solid rgba(var(--gold-rgb),.55); color:var(--parchment); cursor:pointer; padding:0;
+    background:linear-gradient(180deg,rgba(255,255,255,.66),rgba(255,251,238,.46)), rgba(var(--gold-rgb),.14); -webkit-backdrop-filter:blur(20px) saturate(1.6); backdrop-filter:blur(20px) saturate(1.6);
+    box-shadow:0 4px 14px -6px rgba(var(--shadow-rgb),.55), inset 0 1px 0 rgba(255,255,255,.7); }
+  html[data-theme="dark"].split-ok .split-btn{ background:linear-gradient(180deg,rgba(255,255,255,.30),rgba(255,255,255,.15)), rgba(var(--gold-rgb),.20); }
+  html.split-ok .split-btn .nav-glass{ display:none; }
+  html.split-ok .split-btn svg{ width:22px; height:22px; }
+  html.split-ok .phone.split .split-btn{ color:var(--gold); border-color:var(--gold); }
+  html.split-ok .split-menu:not([hidden]){ display:block; position:absolute; right:14px; bottom:calc(var(--cs, 52px) + var(--pb, 14px) + 14px); z-index:30; width:300px; padding:14px 16px 12px;
+    background:var(--ink-raised); border:1px solid var(--line); border-radius:18px; box-shadow:0 18px 44px -12px rgba(var(--shadow-rgb),.4); }
+  .split-menu .sm-h{ margin:0 0 8px; font:600 10.5px 'IBM Plex Mono',monospace; letter-spacing:.12em; text-transform:uppercase; color:var(--gold); }
+  .split-menu .sm-seg{ display:grid; grid-template-columns:1fr 1fr; gap:6px; margin-bottom:10px; }
+  .split-menu .sm-seg button{ display:flex; flex-direction:column; align-items:center; gap:4px; padding:9px 6px; border:1px solid var(--line); border-radius:12px; background:none; color:var(--parchment); font:500 12.5px 'IBM Plex Sans',sans-serif; cursor:pointer; }
+  .split-menu .sm-seg button svg{ width:26px; height:26px; }
+  .split-menu .sm-seg button.on{ border-color:var(--gold); background:rgba(var(--gold-rgb),.12); color:var(--gold); font-weight:600; }
+  .split-menu .sm-row{ display:flex; align-items:center; gap:10px; margin:8px 0; font:500 13px 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); }
+  .split-menu .sm-row > span{ width:48px; flex:none; }
+  .split-menu select{ flex:1; min-width:0; padding:7px 8px; border:1px solid var(--line); border-radius:10px; background:var(--ink); color:var(--parchment); font:500 13.5px 'IBM Plex Sans',sans-serif; }
+  .split-menu .sm-w{ flex:1; display:flex; gap:5px; }
+  .split-menu .sm-w button{ flex:1; padding:6px 0; border:1px solid var(--line); border-radius:9px; background:none; color:var(--parchment); font:500 12px 'IBM Plex Sans',sans-serif; cursor:pointer; }
+  .split-menu .sm-w button.on{ border-color:var(--gold); color:var(--gold); background:rgba(var(--gold-rgb),.1); }
+  .split-menu .sm-swap{ width:100%; margin:4px 0 2px; padding:8px; border:1px solid var(--line); border-radius:10px; background:none; color:var(--parchment); font:600 12.5px 'IBM Plex Sans',sans-serif; cursor:pointer; }
+  .split-menu .sm-note{ margin:8px 0 0; font:12px/1.45 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); }
+  .phone.split .screen-area{ flex-direction:row; }
+  .phone.split .screen{ position:relative; }
+  .phone.split .screen.pane-l, .phone.split .screen.pane-r{ display:flex; min-width:0; }
+  .phone.split .screen.pane-l{ order:1; flex:0 0 calc(var(--split, .5) * 100% - 6px); }
+  .phone.split .split-div{ display:block; order:2; flex:0 0 12px; position:relative; cursor:col-resize; touch-action:none; z-index:7; }
+  .phone.split .split-div::before{ content:''; position:absolute; top:0; bottom:0; left:50%; width:1px; transform:translateX(-50%); background:var(--line); }
+  .phone.split .split-div i{ position:absolute; top:50%; left:50%; width:6px; height:46px; border-radius:6px; transform:translate(-50%,-50%); background:linear-gradient(180deg,#f6e9bd,#cfa84e); border:1px solid #fff7dc; box-shadow:0 0 0 1px rgba(var(--gold-rgb),.5); transition:width .15s, height .15s; }
+  .phone.split .split-div:hover i, .phone.split .split-div.drag i{ width:8px; height:64px; }
+  .phone.split .split-div::after{ content:''; position:absolute; inset:0 -8px; }
+  .phone.split .screen.pane-r{ order:3; flex:1 1 0; }
+  .phone.split .screen.pane-front::after{ content:''; position:absolute; left:0; right:0; top:0; height:2px; background:var(--gold); z-index:20; pointer-events:none; }
+  .phone.split-dragging{ user-select:none; cursor:col-resize; }
+  .phone.split-dragging iframe, .phone.split-dragging canvas{ pointer-events:none; }
+  /* side by side: the reader keeps its own column; the Verse Inspector covers the other side */
+  html.tab-side .phone.split.side-open .reader{ padding-left:max(20px, calc((100% - 700px) / 2)); padding-right:max(20px, calc((100% - 700px) / 2)); }
+  html.tab-side .phone.split.side-open #screen-read .quick-nav{ padding-left:max(14px, calc((100% - 760px) / 2)); padding-right:max(14px, calc((100% - 760px) / 2)); }
+  html.tab-side .phone.split.side-open .bottom-nav{ right:0; }
+  html.tab-side .phone.split-sheet .sheet.sx{ left:var(--sxl); width:var(--sxw); right:auto; border-left:0; transform:translateY(14px); opacity:0; visibility:hidden;
+    transition:opacity .22s ease, transform .3s cubic-bezier(.2,.8,.25,1), visibility 0s linear .3s; }
+  html.tab-side .phone.split-sheet .sheet.sx.open{ transform:none; opacity:1; visibility:visible; transition:opacity .22s ease, transform .3s cubic-bezier(.2,.8,.25,1), visibility 0s; }
 </style>
 </head>
 <body>
@@ -5567,5 +5612,6 @@
 <script src="home.js"></script>
 <script src="pwa.js"></script>
 <script src="app.js"></script>
+<script src="split.js"></script>
 </body>
 </html>

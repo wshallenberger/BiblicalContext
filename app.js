@@ -1977,7 +1977,7 @@ function tlApplyWide() {
     const flip = () => { ph.classList.toggle('wide', on); };
     // On a computer the frame morphs between phone and wide. The browser animates snapshots of the two frames (a view
     // transition), so nothing is laid out again while it moves; the new layout is drawn once, at its final size.
-    const desk = window.innerWidth >= 700 && !window.matchMedia('(orientation:landscape) and (max-height:520px)').matches;
+    const desk = window.innerWidth >= 700 && !window.matchMedia('(orientation:landscape) and (max-height:520px)').matches && !document.documentElement.classList.contains('tab');
     const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (morphReady && desk && !calm && document.startViewTransition) {
       const root = document.documentElement, n = ++morphN;
@@ -2474,6 +2474,7 @@ async function loadChapter() {
 
   renderChapter();
   syncQuickNav();
+  try { document.dispatchEvent(new CustomEvent('vi-chapter')); } catch (e) { /* ignore */ }
   try {
     localStorage.setItem('foreverBiblePos', JSON.stringify({ book: currentBook, chapter: currentChapterNum }));
   } catch (e) { /* ignore */ }
