@@ -225,6 +225,8 @@
     (e.t || []).forEach(function (p) { body += '<p class="gl-p">' + esc(p) + '</p>'; });
     if (e.f && e.f.length) body += '<dl class="gl-facts">' + e.f.map(function (x) { return '<div><dt>' + esc(x[0]) + '</dt><dd>' + esc(x[1]) + '</dd></div>'; }).join('') + '</dl>';
     body += '</div>';
+    if (e.s === 'wstudy') body += '<div class="ws" id="wsBox"><p class="gl-sub">Opening the word study…</p></div>';
+    else if (e.w && BY['ws-' + e.w]) { var wx = BY['ws-' + e.w]; body += '<button type="button" class="ws-card" data-gl="entry" data-id="' + esc(wx.i) + '"><span class="ws-ck">Word study</span><b>' + esc(wx.n) + '</b><span class="ws-cu">' + esc(wx.u) + '</span><i aria-hidden="true">›</i></button>'; }
     var meta = '<div class="gl-meta">';
     if (e.r && e.r.length) meta += '<h3 class="gl-sec first">Where it appears</h3><div class="gl-refs">' + refChips(e) + '</div>';
     else if (e.c && e.c.length) meta += '<h3 class="gl-sec first">Appears in</h3><div class="gl-refs">' + chapChips(e) + '</div>';
@@ -237,6 +239,7 @@
     if (e.v) acts += '<button type="button" class="gl-act" data-gl="voice" data-k="' + e.v + '">Read this voice in Commentary</button>';
     if (acts) meta += '<div class="gl-acts">' + acts + '</div>';
     meta += '</div>';
+    if (meta === '<div class="gl-meta"></div>') meta = '';
     h += body + meta;
     var rel = (e.l || []).map(function (i) { return BY[i]; }).filter(Boolean);
     if (rel.length) h += '<h3 class="gl-sec">Related</h3><div class="gl-rel">' + rel.map(function (x) {
@@ -245,7 +248,58 @@
     h += '<div class="gl-foot"><button type="button" class="gl-act alt" data-gl="shelf" data-k="' + e.s + '">More in ' + esc(s.n) + '</button>' +
       (e.g ? '<button type="button" class="gl-act alt" data-gl="shelfgrp" data-k="' + e.s + '" data-g="' + esc(e.g) + '">More: ' + esc(e.g) + '</button>' : '') + '</div></article>';
     $('glMain').innerHTML = h;
+    if (e.s === 'wstudy') wsFill(e.i.slice(3));
   }
+
+  // ---------- word studies: every Hebrew and Greek word behind one English word ----------
+  var WS = {}, wsNow = null;
+  function wsLoad(id) {
+    if (!WS[id]) WS[id] = fetch('data/wordstudy/' + id + '.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+    return WS[id];
+  }
+  function fmtN(x) { return Number(x).toLocaleString('en-US'); }
+  function strongs(s) { return s.charAt(0) + String(parseInt(s.slice(1), 10)); }
+  function wsDefs(w) {
+    var out = '', inSub = false;
+    w.d.forEach(function (line) {
+      var m = /^(\d+)([a-z]?)\)\s*(.*)$/.exec(line), sub = !!(m && m[2]), t = m ? m[3] : line;
+      t = t.replace(/^\((Qal|Niphal|Piel|Pual|Hiphil|Hophal|Hithpael|Polel|Pilel|Hithpolel|Poel|Pulal|Hishtaphel|Polal|Pilpel|Hithpalpel)\)\s*/, '').trim();
+      if (!t) return;
+      out += '<li' + (sub ? ' class="sub"' : '') + '>' + esc(t) + '</li>';
+    });
+    return out ? '<ul class="ws-d">' + out + '</ul>' : '';
+  }
+  function wsWord(w, i) {
+    var he = w.lang === 'he', top = w.top.map(function (x) { return Bk.name(x[0]) + ' ' + x[1]; }).join(' · ');
+    var h = '<div class="ws-w"><div class="ws-hd"><span class="ws-l" lang="' + (he ? 'he' : 'grc') + '"' + (he ? ' dir="rtl"' : '') + '>' + esc(w.l) + '</span>' +
+      '<span class="ws-t">' + esc(w.t) + '</span><span class="ws-g">' + esc(w.g) + '</span></div>' +
+      '<p class="ws-m">' + esc(w.p) + ' · Strong\u2019s ' + strongs(w.s) + ' · used ' + fmtN(w.n) + (w.n === 1 ? ' time' : ' times') + ' in ' + w.nb + (w.nb === 1 ? ' book' : ' books') + '</p>' + wsDefs(w);
+    if (w.sn && w.sn.length) h += '<p class="ws-k">Senses</p><div class="ws-sn">' + w.sn.slice(0, 8).map(function (x) { return '<span>' + esc(x[0]) + ' <b>' + fmtN(x[1]) + '</b></span>'; }).join('') + '</div>';
+    h += '<details class="ws-where" data-i="' + i + '"><summary><span>Where it appears</span><em>' + esc(top) + '</em></summary><div class="ws-bks"></div></details></div>';
+    return h;
+  }
+  function wsFill(id) {
+    wsLoad(id).then(function (d) {
+      var box = $('wsBox'); if (!box || st.id !== 'ws-' + id) return;
+      if (!d) { box.innerHTML = '<p class="gl-none">This word study could not be loaded. Check your connection and open it again.</p>'; return; }
+      wsNow = d;
+      var h = '';
+      [['he', 'Old Testament', 'Hebrew'], ['gr', 'New Testament', 'Greek']].forEach(function (L) {
+        var ws = []; d.words.forEach(function (w, i) { if (w.lang === L[0]) ws.push([w, i]); });
+        if (!ws.length) return;
+        h += '<h3 class="ws-lang"><b>' + L[2] + '</b> · ' + L[1] + '<span>' + ws.length + (ws.length === 1 ? ' word' : ' words') + '</span></h3>' + ws.map(function (x) { return wsWord(x[0], x[1]); }).join('');
+      });
+      box.innerHTML = h + '<p class="ws-src">' + esc(d.src) + '</p>';
+    });
+  }
+  document.addEventListener('toggle', function (ev) {
+    var dt = ev.target; if (!dt || !dt.classList || !dt.classList.contains('ws-where') || !dt.open || !wsNow) return;
+    var bx = dt.querySelector('.ws-bks'); if (!bx || bx.childNodes.length) return;
+    var w = wsNow.words[Number(dt.dataset.i)];
+    bx.innerHTML = Object.keys(w.r).map(function (b) {
+      return '<div class="ws-bk"><button type="button" data-gl="wsbk" data-i="' + dt.dataset.i + '" data-b="' + b + '"><span>' + esc(Bk.name(b)) + '</span><b>' + w.r[b].length + '</b></button><div class="ws-vs"></div></div>';
+    }).join('');
+  }, true);
 
   // ---------- render ----------
   function render() {
@@ -325,6 +379,13 @@
     var b = ev.target && ev.target.closest ? ev.target.closest('#screen-glossary [data-gl]') : null; if (!b) return;
     var a = b.dataset.gl;
     if (a === 'back') back();
+    else if (a === 'wsbk') {
+      var vs = b.nextElementSibling, wd = wsNow && wsNow.words[Number(b.dataset.i)], bk = b.dataset.b;
+      if (!vs || !wd) return;
+      if (vs.childNodes.length) { vs.innerHTML = ''; b.classList.remove('on'); return; }
+      b.classList.add('on');
+      vs.innerHTML = wd.r[bk].map(function (cv) { var p = cv.split(':'); return '<button type="button" class="gl-ref" data-gl="verse" data-b="' + bk + '" data-c="' + p[0] + '" data-v="' + p[1] + '">' + cv + '</button>'; }).join('');
+    }
     else if (a === 'refsmore') { var rf = b.closest('.gl-refs'); if (rf) rf.classList.add('all'); b.remove(); }
     else if (a === 'shelf') go({ view: 'shelf', shelf: b.dataset.k });
     else if (a === 'shelfgrp') go({ view: 'shelf', shelf: b.dataset.k, grp: b.dataset.g });

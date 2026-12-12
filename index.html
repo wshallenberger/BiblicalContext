@@ -3516,6 +3516,43 @@
   .gl-body .gl-p{ margin:0 0 16px; font:15px/1.7 'Literata',serif; color:var(--parchment); }
   .gl-body .gl-p:first-child{ font-size:16px; }
   .gl-body .gl-facts{ margin:22px 0 4px; }
+  /* word studies */
+  .ws-card{ display:grid; grid-template-columns:1fr auto; align-items:center; gap:2px 12px; width:100%; margin:16px 0 6px; padding:12px 14px; text-align:left; border:1px solid rgba(var(--gold-rgb),.45); border-radius:14px; background:rgba(var(--gold-rgb),.08); color:var(--parchment); cursor:pointer; }
+  .ws-card .ws-ck{ grid-column:1; font:600 9.5px 'IBM Plex Mono',monospace; letter-spacing:.12em; text-transform:uppercase; color:var(--gold); }
+  .ws-card b{ grid-column:1; font:600 16px/1.3 'Literata',serif; }
+  .ws-card .ws-cu{ grid-column:1; font:12.5px/1.45 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); }
+  .ws-card i{ grid-column:2; grid-row:1 / span 3; font-style:normal; font-size:22px; color:var(--gold); }
+  .ws{ margin:6px 0 4px; }
+  .ws-lang{ display:flex; align-items:baseline; gap:6px; margin:22px 0 10px; padding-bottom:6px; border-bottom:1px solid var(--line); font:500 12px 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); }
+  .ws-lang b{ font:600 16px 'Literata',serif; color:var(--parchment); }
+  .ws-lang span{ margin-left:auto; font:600 10px 'IBM Plex Mono',monospace; letter-spacing:.08em; text-transform:uppercase; }
+  .ws-w{ margin:0 0 12px; padding:14px 14px 4px; border:1px solid var(--line); border-radius:14px; background:var(--ink-raised); }
+  .ws-hd{ display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 10px; }
+  .ws-l{ font:500 24px/1.2 'Literata','SBL Hebrew','Times New Roman',serif; color:var(--gold); }
+  .ws-t{ font:italic 600 17px 'Literata',serif; color:var(--parchment); }
+  .ws-g{ font:13.5px 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); }
+  .ws-m{ margin:6px 0 8px; font:600 10.5px/1.5 'IBM Plex Mono',monospace; letter-spacing:.04em; color:var(--parchment-dim); }
+  .ws-d{ margin:0 0 8px; padding:0 0 0 18px; font:14px/1.5 'IBM Plex Sans',sans-serif; color:var(--parchment); }
+  .ws-d li{ margin:2px 0; }
+  .ws-d li.sub{ margin-left:14px; font-size:13px; color:var(--parchment-dim); list-style:circle; }
+  .ws-k{ margin:10px 0 5px; font:600 9.5px 'IBM Plex Mono',monospace; letter-spacing:.12em; text-transform:uppercase; color:var(--parchment-dim); }
+  .ws-sn{ display:flex; flex-wrap:wrap; gap:6px; margin-bottom:8px; }
+  .ws-sn span{ padding:3px 9px; border:1px solid var(--line); border-radius:999px; font:12.5px 'IBM Plex Sans',sans-serif; color:var(--parchment); }
+  .ws-sn b{ font-weight:600; color:var(--gold); }
+  .ws-where{ margin:4px -14px 0; border-top:1px solid var(--line); }
+  .ws-where summary{ display:flex; flex-wrap:wrap; align-items:baseline; gap:2px 10px; padding:10px 14px; cursor:pointer; list-style:none; font:600 12.5px 'IBM Plex Sans',sans-serif; color:var(--gold); }
+  .ws-where summary::-webkit-details-marker{ display:none; }
+  .ws-where summary::after{ content:'›'; margin-left:auto; transition:transform .2s; }
+  .ws-where[open] summary::after{ transform:rotate(90deg); }
+  .ws-where summary em{ order:3; flex-basis:100%; font:400 11.5px 'IBM Plex Sans',sans-serif; font-style:normal; color:var(--parchment-dim); }
+  .ws-bks{ padding:0 14px 10px; }
+  .ws-bk > button{ display:flex; width:100%; justify-content:space-between; padding:8px 2px; border:0; border-top:1px solid var(--line); background:none; color:var(--parchment); font:13.5px 'IBM Plex Sans',sans-serif; cursor:pointer; }
+  .ws-bk > button b{ font:600 11px 'IBM Plex Mono',monospace; color:var(--parchment-dim); }
+  .ws-bk > button.on{ color:var(--gold); }
+  .ws-vs{ display:flex; flex-wrap:wrap; gap:6px; }
+  .ws-vs:not(:empty){ padding:2px 0 10px; }
+  .ws-vs .gl-ref{ padding:4px 9px; font-size:11.5px; }
+  .ws-src{ margin:14px 0 0; font:11px/1.5 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); }
   /* Round 67: no bar. Five glass circles float over the screens. At the top of a screen they are a little bigger, further apart, with their names underneath; anywhere else they shrink and huddle in the middle (the names fade out). The same rules drive both states, so the change is one smooth animation. */
   .phone{ --navh:calc(68px + env(safe-area-inset-bottom,0px)); --cs:min(52px,16vw); --ci:20px; --cg:8px; --im:10px; --pb:14px; }
   .phone.nav-dock{ --cs:36px; --ci:18px; --cg:5px; --im:9px; --pb:8px; }
