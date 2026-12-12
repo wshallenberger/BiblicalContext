@@ -4796,6 +4796,13 @@
   .vt-menu, .sx-vmenu{ scrollbar-width:none; }
   .vt-menu::-webkit-scrollbar, .sx-vmenu::-webkit-scrollbar{ display:none; width:0; }
   .vt-menu .vt-opt{ padding-right:22px; }
+  /* r194: Study and Visualize top tabs bigger and darker, so they read sharp on a phone (9.5px light text looked soft on iPhone) */
+  .hs-tab{ font-size:11px; letter-spacing:.05em; font-weight:600; color:color-mix(in srgb, var(--parchment) 55%, var(--parchment-dim)); -webkit-font-smoothing:antialiased; text-rendering:geometricPrecision; }
+  .hs-tab.on{ color:var(--gold); }
+  .hs-search{ color:color-mix(in srgb, var(--parchment) 55%, var(--parchment-dim)); }
+  @media (max-width:389px){ .hs-tab{ font-size:10.5px; letter-spacing:.03em; } }
+  @media (max-width:359px){ .hs-tab{ font-size:9.5px; letter-spacing:.02em; } }
+  @media (orientation:landscape) and (max-height:520px){ .hs-tab{ font-size:10.5px; } }
 </style>
 </head>
 <body>
