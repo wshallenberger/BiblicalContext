@@ -4876,8 +4876,8 @@
   html.tab-side .phone.side-open .reader{ padding-left:max(24px, calc((100% - var(--tside) - 640px) / 2)); padding-right:calc(var(--tside) + max(24px, calc((100% - var(--tside) - 640px) / 2))); }
   html.tab-side .phone.side-open #screen-read .quick-nav{ padding-right:calc(var(--tside) + 14px); }
   html.tab-side .phone.side-open .bottom-nav{ right:var(--tside); }
-  /* ---------- r202: on a computer the app is a centred column, about the middle two-thirds of the screen ---------- */
-  html.desk{ --dw:max(66vw, min(100vw, 960px)); --tside:min(460px, calc(var(--dw) * .4)); }
+  /* ---------- r202/r205: on a computer the app is a centred column, the middle 80% of the screen ---------- */
+  html.desk{ --dw:max(80vw, min(100vw, 960px)); --tside:min(460px, calc(var(--dw) * .4)); }
   html.desk body{ background:var(--page); }
   html.desk .phone{ left:calc((100vw - var(--dw)) / 2); right:calc((100vw - var(--dw)) / 2); border-left:1px solid var(--line); border-right:1px solid var(--line); }
   /* ---------- r196: split view (split.js): one view full screen, or two side by side ---------- */
@@ -4893,6 +4893,13 @@
   html.split-ok .phone.split .split-btn{ color:var(--gold); border-color:var(--gold); }
   html.split-ok .split-menu:not([hidden]){ display:block; position:absolute; right:14px; bottom:calc(var(--cs, 52px) + var(--pb, 14px) + 22px); z-index:30; width:300px; padding:14px 16px 12px;
     background:var(--ink-raised); border:1px solid var(--line); border-radius:18px; box-shadow:0 18px 44px -12px rgba(var(--shadow-rgb),.4); }
+  html.split-ok.zoomed .screen-area, html.split-ok.zoomed .sheet.sx > *{ zoom:var(--uz, 1); }
+  .split-menu .sm-h2{ margin-top:14px; padding-top:12px; border-top:1px solid var(--line); }
+  .split-menu .sm-zoom{ display:flex; align-items:center; gap:8px; }
+  .split-menu .sm-zoom button{ width:40px; height:36px; border:1px solid var(--line); border-radius:10px; background:none; color:var(--parchment); font:500 20px/1 'IBM Plex Sans',sans-serif; cursor:pointer; }
+  .split-menu .sm-zoom b{ min-width:52px; text-align:center; font:600 14px 'IBM Plex Sans',sans-serif; color:var(--parchment); }
+  .split-menu .sm-zoom .sm-zr{ width:auto; margin-left:auto; padding:0 12px; font-size:12.5px; color:var(--gold); }
+  .split-menu .sm-zoom .sm-zr:disabled{ color:var(--parchment-dim); opacity:.5; cursor:default; }
   .split-menu .sm-h{ margin:0 0 8px; font:600 10.5px 'IBM Plex Mono',monospace; letter-spacing:.12em; text-transform:uppercase; color:var(--gold); }
   .split-menu .sm-seg{ display:grid; grid-template-columns:1fr 1fr; gap:6px; margin-bottom:10px; }
   .split-menu .sm-seg button{ display:flex; flex-direction:column; align-items:center; gap:4px; padding:9px 6px; border:1px solid var(--line); border-radius:12px; background:none; color:var(--parchment); font:500 12.5px 'IBM Plex Sans',sans-serif; cursor:pointer; }

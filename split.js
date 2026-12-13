@@ -42,6 +42,16 @@
       return '<option value="' + v[0] + '"' + (v[0] === sel ? ' selected' : '') + '>' + v[1] + '</option>';
     }).join('');
   }
+  // r205: zoom the whole page content (not the round buttons) for anyone who wants it bigger or smaller
+  var ZL = [0.8, 0.9, 1, 1.1, 1.25, 1.4, 1.5], Z = 1;
+  try { var zq = Number(localStorage.getItem('vi_zoom')); if (ZL.indexOf(zq) >= 0) Z = zq; } catch (e) {}
+  function zoomApply() { document.documentElement.style.setProperty('--uz', String(Z)); document.documentElement.classList.toggle('zoomed', Z !== 1); }
+  function zoomStep(d) {
+    var i = ZL.indexOf(Z); Z = d === 0 ? 1 : ZL[Math.max(0, Math.min(ZL.length - 1, i + d))];
+    try { localStorage.setItem('vi_zoom', String(Z)); } catch (e) {}
+    zoomApply(); try { window.dispatchEvent(new Event('resize')); } catch (e) {}
+  }
+  zoomApply();
   function drawMenu() {
     var on = S.on;
     menu.innerHTML =
@@ -56,7 +66,9 @@
         '</div></div>' +
         '<button type="button" class="sm-swap" data-swap>⇄ Swap sides</button>' +
         '<p class="sm-note">Drag the line between the sides to fine-tune. The round buttons below change the side you last touched (gold line on top).</p>'
-        : '<p class="sm-note">Side by side shows two views at once, like Read beside the Chapter Deep Dive or your Notes.</p>');
+        : '<p class="sm-note">Side by side shows two views at once, like Read beside the Chapter Deep Dive or your Notes.</p>') +
+      '<p class="sm-h sm-h2">Zoom</p><div class="sm-zoom"><button type="button" data-z="-1" aria-label="Zoom out">\u2212</button><b aria-live="polite">' + Math.round(Z * 100) + '%</b><button type="button" data-z="1" aria-label="Zoom in">+</button>' +
+      '<button type="button" class="sm-zr" data-z="0"' + (Z === 1 ? ' disabled' : '') + '>Reset</button></div>';
   }
   function openMenu(show) {
     if (show == null) show = menu.hidden;
@@ -66,9 +78,11 @@
   btn.addEventListener('click', function (e) { e.stopPropagation(); openMenu(); });
   document.addEventListener('click', function (e) { if (!menu.hidden && !e.target.closest('#splitMenu, #splitBtn')) openMenu(false); });
   menu.addEventListener('click', function (e) {
+    e.stopPropagation(); // the menu redraws itself, so the outside-click check below would see a detached button
     var b;
     if ((b = e.target.closest('[data-lay]'))) { setOn(b.dataset.lay === 'split'); drawMenu(); return; }
     if ((b = e.target.closest('[data-w]'))) { S.ratio = Number(b.dataset.w); save(); apply(); drawMenu(); return; }
+    if ((b = e.target.closest('[data-z]'))) { zoomStep(Number(b.dataset.z)); drawMenu(); return; }
     if (e.target.closest('[data-swap]')) { var t = S.l; S.l = S.r; S.r = t; S.f = other(S.f); save(); apply(); drawMenu(); return; }
   });
   menu.addEventListener('change', function (e) {
