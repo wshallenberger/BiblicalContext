@@ -4972,6 +4972,40 @@
   .nt-body:focus, .nt-title:focus + .nt-meta{ border-color:rgba(var(--gold-rgb),.7); }
   .nt-tools{ display:flex; gap:8px; margin:10px 0 0; }
   .nt-tools button{ border:1px solid var(--line); border-radius:999px; background:none; padding:7px 13px; color:var(--parchment); font:500 13px 'IBM Plex Sans',sans-serif; cursor:pointer; }
+  /* r199: templates and "Keep open" */
+  .nt-pin{ display:inline-flex; align-items:center; gap:5px; border:1px solid var(--line); border-radius:999px; background:none; padding:6px 11px; color:var(--parchment); font:500 12.5px 'IBM Plex Sans',sans-serif; cursor:pointer; }
+  .nt-pin svg{ width:14px; height:14px; }
+  .nt-pin.on{ border-color:var(--gold); background:rgba(var(--gold-rgb),.12); color:var(--gold); font-weight:600; }
+  .nt-kept{ display:inline-flex; align-items:center; gap:3px; margin-right:6px; font-style:normal; font-weight:600; color:var(--gold); }
+  .nt-kept svg{ width:12px; height:12px; }
+  .nt-card.pinned{ border-color:rgba(var(--gold-rgb),.6); }
+  .nt-tplink{ display:block; margin:16px 0 0; border:0; background:none; padding:4px 0; color:var(--gold); font:600 13.5px 'IBM Plex Sans',sans-serif; cursor:pointer; }
+  .nt-pinhelp{ margin:12px 0 0; font:12.5px/1.5 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); }
+  .nt-pend{ margin-top:10px; padding-top:10px; border-top:1px dashed var(--line); }
+  .nt-ph{ margin:0 0 7px; font:600 10px 'IBM Plex Mono',monospace; letter-spacing:.1em; text-transform:uppercase; color:var(--parchment-dim); }
+  .nt-pe{ margin:0; font:12.5px/1.45 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); }
+  .nt-pends{ display:flex; flex-wrap:wrap; gap:6px; }
+  .nt-pc{ display:inline-flex; align-items:center; border:1px dashed rgba(var(--gold-rgb),.6); border-radius:999px; opacity:.72; overflow:hidden; }
+  .nt-pc button{ border:0; background:none; cursor:pointer; font:500 13px 'IBM Plex Sans',sans-serif; color:var(--parchment); }
+  .nt-pc .lb{ padding:5px 4px 5px 11px; }
+  .nt-pc .ok{ padding:5px 7px; color:var(--gold); font-weight:700; font-size:14px; }
+  .nt-pc .no{ padding:5px 10px 5px 3px; color:var(--parchment-dim); font-size:16px; line-height:1; }
+  .nt-pc:hover, .nt-pc:focus-within{ opacity:1; }
+  .nt-fl{ display:block; margin:6px 0 10px; font:600 10.5px 'IBM Plex Mono',monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--parchment-dim); }
+  .nt-fl input{ display:block; width:100%; margin-top:5px; padding:9px 11px; border:1px solid var(--line); border-radius:10px; background:var(--ink-raised); color:var(--parchment); font:15px 'IBM Plex Sans',sans-serif; letter-spacing:0; text-transform:none; outline:none; }
+  .nt-chk{ display:flex; gap:9px; align-items:flex-start; margin:0 0 12px; font:13.5px/1.45 'IBM Plex Sans',sans-serif; color:var(--parchment); }
+  .nt-chk input{ margin-top:3px; width:17px; height:17px; accent-color:var(--gold); flex:none; }
+  .nt-pill{ position:absolute; left:50%; transform:translateX(-50%); z-index:7; display:flex; align-items:center; max-width:min(330px, calc(100% - 40px)); border:1px solid rgba(var(--gold-rgb),.55); border-radius:999px;
+    background:color-mix(in srgb, var(--ink-raised) 86%, transparent); -webkit-backdrop-filter:blur(14px) saturate(1.4); backdrop-filter:blur(14px) saturate(1.4); box-shadow:0 8px 22px -12px rgba(0,0,0,.45); }
+  .nt-pill[hidden]{ display:none; }
+  .nt-pill button{ border:0; background:none; cursor:pointer; color:var(--parchment); }
+  .nt-pill .go{ display:flex; align-items:center; gap:7px; min-width:0; padding:8px 4px 8px 13px; font:600 13px 'IBM Plex Sans',sans-serif; }
+  .nt-pill .go svg{ width:16px; height:16px; flex:none; color:var(--gold); }
+  .nt-pill .t{ min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .nt-pill .n{ flex:none; padding:1px 7px; border-radius:999px; background:var(--gold); color:#fff; font:700 11px 'IBM Plex Sans',sans-serif; }
+  .nt-pill .n[hidden]{ display:none; }
+  .nt-pill .x{ padding:8px 12px 8px 6px; font-size:17px; line-height:1; color:var(--parchment-dim); }
+  .verse.nt-hl{ background:rgba(var(--gold-rgb),.13); border-radius:6px; box-shadow:0 0 0 4px rgba(var(--gold-rgb),.13); }
   /* in the Verse Inspector */
   .sx-ib.sx-note.has{ color:var(--gold); border-color:rgba(var(--gold-rgb),.7); }
   .sx-notes{ margin:0 0 10px; padding:9px 11px; border:1px solid var(--line); border-radius:14px; background:rgba(var(--gold-rgb),.06); }

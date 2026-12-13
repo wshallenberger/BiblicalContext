@@ -8,7 +8,7 @@
 (function () {
   'use strict';
   var KEY = 'vi_notebook_v1';
-  var mem = null, ok = true, view = 'list', cur = null, q = '', saveT = null, sheetCtx = null;
+  var mem = null, ok = true, view = 'list', cur = null, q = '', saveT = null, sheetCtx = null, curT = null, born = Date.now();
   function $(id) { return document.getElementById(id); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
 
@@ -64,21 +64,30 @@
     var r = p[2].split('-'), a = Number(r[0]), z = Number(r[1] || r[0]);
     return v >= a && v <= z;
   }
-  function openRef(ref) {
-    var p = String(ref).split(':'), v = p[2] ? parseInt(p[2], 10) : 1;
-    try { openPassage(p[0], Number(p[1]), v); } catch (e) {}
+  function openRef(ref) {      // opens Read there; a verse or range stays lightly highlighted until the chapter changes
+    var p = String(ref).split(':'), r = p[2] ? p[2].split('-') : null, a = r ? parseInt(r[0], 10) : 1, z = r ? parseInt(r[1] || r[0], 10) : 0;
+    try {
+      var go = openPassage(p[0], Number(p[1]), a);
+      if (r) Promise.resolve(go).then(function () { setTimeout(function () {
+        clearHl();
+        for (var v = a; v <= z; v++) { var el = document.querySelector('#verseList .verse[data-verse="' + v + '"]'); if (el) el.classList.add('nt-hl'); }
+      }, 120); });
+    } catch (e) {}
   }
+  function clearHl() { Array.prototype.forEach.call(document.querySelectorAll('#verseList .verse.nt-hl'), function (el) { el.classList.remove('nt-hl'); }); }
 
   // ---------- notes ----------
-  function create(refs, title) {
-    var n = { id: newId(), title: title || '', body: '', refs: refs || [], created: Date.now(), ts: Date.now() };
+  function create(refs, title, body, tpl) {
+    var n = { id: newId(), title: title || '', body: body || '', refs: refs || [], created: Date.now(), ts: Date.now() };
+    if (tpl) n.tpl = tpl;
     load().notes.unshift(n); persist();
     return n;
   }
   function touch(n) { n.ts = Date.now(); }
-  function remove(id) { var l = load().notes; for (var i = 0; i < l.length; i++) if (l[i].id === id) { l.splice(i, 1); break; } persist(); }
+  function remove(id) { var m = load(), l = m.notes; for (var i = 0; i < l.length; i++) if (l[i].id === id) { l.splice(i, 1); break; } if (m.pin === id) unpinQuiet(); persist(); pill(); }
   function sorted() {
-    return load().notes.slice().sort(function (a, b) { return (b.ts || 0) - (a.ts || 0); });
+    var pid = load().pin;
+    return load().notes.slice().sort(function (a, b) { return (b.id === pid) - (a.id === pid) || (b.ts || 0) - (a.ts || 0); });
   }
   function dateOf(ts) {
     try {
@@ -88,7 +97,8 @@
     } catch (e) { return ''; }
   }
   function snippet(n, len) { var t = String(n.body || '').replace(/\s+/g, ' ').trim(); return t.length > len ? t.slice(0, len - 1) + '…' : t; }
-  function titleOf(n) { var t = String(n.title || '').trim(); if (t) return t; var b = String(n.body || '').trim().split('\n')[0]; return b ? (b.length > 60 ? b.slice(0, 59) + '…' : b) : 'Untitled note'; }
+  function titleOf(n) { var t = String(n.title || '').trim(); if (t) return t;
+    var tp = n.tpl && tplById(n.tpl); if (tp) { try { return (tp.name || 'Note') + ' · ' + new Date(n.created).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' }); } catch (e) {} } var b = String(n.body || '').trim().split('\n')[0]; return b ? (b.length > 60 ? b.slice(0, 59) + '…' : b) : 'Untitled note'; }
 
   // ---------- the older chapter and verse notes ----------
   function oldNotes() {
@@ -97,6 +107,108 @@
       .sort(function (a, b) { var x = a.split(':'), y = b.split(':'); return Bk.order(x[0]) - Bk.order(y[0]) || Number(x[1]) - Number(y[1]); })
       .map(function (k) { return { k: k, r: all[k] }; });
   }
+
+  // ---------- templates ----------
+  // Built-in templates can be edited or hidden; your own can be added. '{date}' becomes today's date.
+  var BUILTIN = [
+    { id: 'sermon', name: 'Sermon', title: '', pin: true, body: 'Date: {date}\nLocation: \nSpeaker: \nMain passage: \n\nMain points\n1. \n2. \n3. \n\nTakeaway\n' },
+    { id: 'study', name: 'Bible study', title: '', pin: true, body: 'Date: {date}\nPassage: \n\nWhat it says\n\nWhat it means\n\nHow it applies\n\nQuestions\n' }
+  ];
+  function tplList() {
+    var m = load(), own = Array.isArray(m.tpls) ? m.tpls : [], hide = Array.isArray(m.tplHide) ? m.tplHide : [], out = [];
+    BUILTIN.forEach(function (b) { if (hide.indexOf(b.id) >= 0) return; var o = null; own.forEach(function (t) { if (t.id === b.id) o = t; }); out.push(Object.assign({}, b, o || {}, { builtin: true, edited: !!o })); });
+    own.forEach(function (t) { if (!BUILTIN.some(function (b) { return b.id === t.id; })) out.push(Object.assign({}, t)); });
+    return out;
+  }
+  function tplById(id) { var l = tplList(); for (var i = 0; i < l.length; i++) if (l[i].id === id) return l[i]; return null; }
+  function tplSave(t) {     // stores your version of a template (a built-in one too)
+    var m = load(); if (!Array.isArray(m.tpls)) m.tpls = [];
+    var rec = { id: t.id, name: String(t.name || '').slice(0, 80), title: String(t.title || '').slice(0, 200), body: String(t.body || '').slice(0, 20000), pin: !!t.pin, ts: Date.now() };
+    for (var i = 0; i < m.tpls.length; i++) if (m.tpls[i].id === t.id) { m.tpls[i] = rec; persist(); return; }
+    m.tpls.push(rec); persist();
+  }
+  function tplRemove(id) {
+    var m = load(); m.tpls = (m.tpls || []).filter(function (t) { return t.id !== id; });
+    if (BUILTIN.some(function (b) { return b.id === id; })) { m.tplHide = (m.tplHide || []).filter(function (x) { return x !== id; }); m.tplHide.push(id); }
+    persist();
+  }
+  function tplReset(id) { var m = load(); m.tpls = (m.tpls || []).filter(function (t) { return t.id !== id; }); m.tplHide = (m.tplHide || []).filter(function (x) { return x !== id; }); persist(); }
+  function today() { try { return new Date().toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' }); } catch (e) { return new Date().toDateString(); } }
+  function fill(s) { return String(s || '').replace(/\{date\}/g, today()); }
+  function fromTpl(id) {
+    var t = id && tplById(id), n = t ? create([], fill(t.title), fill(t.body), t.id) : create([]);
+    if (t && t.pin) pin(n.id);
+    return n;
+  }
+
+  // ---------- "Keep open": one note follows you while you read ----------
+  // Verses you open in Read show up faded in that note; tap ✓ to link one, × to skip it.
+  function pinned() { var m = load(); return m.pin && byId(m.pin) ? byId(m.pin) : null; }
+  function pin(id) { var m = load(); m.pin = id; m.sug = []; m.dis = []; m.pinAt = Date.now(); persist(); pill(); }
+  function unpinQuiet() { var m = load(); m.pin = null; m.sug = []; m.dis = []; }
+  function unpin() { unpinQuiet(); persist(); pill(); }
+  function suggest(ref) {
+    var n = pinned(); if (!n) return;
+    var m = load(); m.sug = m.sug || []; m.dis = m.dis || [];
+    if ((n.refs || []).indexOf(ref) >= 0 || m.dis.indexOf(ref) >= 0) return;
+    var p = ref.split(':');
+    if (p[2] && (n.refs || []).some(function (r) { return covers(r, p[0], p[1], Number(p[2])); })) return;   // already covered by a link
+    if (!p[2] && (n.refs || []).some(function (r) { return r.indexOf(ref + ':') === 0; })) return;              // a verse from this chapter is linked
+    if (p[2]) m.sug = m.sug.filter(function (r) { return r !== p[0] + ':' + p[1]; });   // a verse replaces its chapter
+    else if (m.sug.some(function (r) { return r.indexOf(ref + ':') === 0; })) return;  // already have a verse from it
+    m.sug = [ref].concat(m.sug.filter(function (r) { return r !== ref; })).slice(0, 12);
+    persist(); pill(); paintPend();
+  }
+  function pendHTML(n) {
+    var m = load(), list = (m.sug || []).filter(function (r) { return (n.refs || []).indexOf(r) < 0; });
+    return '<div class="nt-pend" id="ntPend"><p class="nt-ph">From your reading</p>' +
+      (list.length ? '<div class="nt-pends">' + list.map(function (r) {
+        return '<span class="nt-pc"><button type="button" class="lb" data-open="' + esc(r) + '">' + esc(refLabel(r)) + '</button><button type="button" class="ok" data-ok="' + esc(r) + '" aria-label="Add ' + esc(refLabel(r)) + '">✓</button><button type="button" class="no" data-no="' + esc(r) + '" aria-label="Skip ' + esc(refLabel(r)) + '">×</button></span>';
+      }).join('') + '</div>' : '<p class="nt-pe">Chapters and verses you open in Read will show up here. Tap ✓ to add one to this note.</p>') + '</div>';
+  }
+  function paintPend() {
+    var d = $('ntPend'), n = cur && byId(cur); if (!d || !n || n.id !== load().pin) return;
+    d.outerHTML = pendHTML(n);
+  }
+  var ICON_PIN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h6l-1 6 4 3v2H6v-2l4-3z"/><path d="M12 15v6"/></svg>';
+  function notesShowing() {
+    var el = $('screen-notes'); if (!el) return false;
+    try { if (window.Split && Split.on()) { var S = Split.state(); if (S.l === 'notes' || S.r === 'notes') return true; } } catch (e) {}
+    return typeof currentScreen !== 'undefined' && currentScreen === 'notes';
+  }
+  function pill() {
+    var b = $('ntPill'), n = pinned(); if (!b) return;
+    if (!n || notesShowing()) { b.hidden = true; return; }
+    var k = (load().sug || []).filter(function (r) { return (n.refs || []).indexOf(r) < 0; }).length;
+    b.querySelector('.t').textContent = titleOf(n);
+    var c = b.querySelector('.n'); c.textContent = k ? '+' + k : ''; c.hidden = !k;
+    b.setAttribute('aria-label', 'Open your note ' + titleOf(n) + (k ? ', ' + k + ' verses to add' : ''));
+    b.hidden = false; placePill();
+  }
+  function placePill() {
+    var b = $('ntPill'), ph = document.querySelector('.phone'), nav = document.querySelector('.bottom-nav .nav-btn') || document.querySelector('.bottom-nav');
+    if (!b || !ph || !nav) return;
+    var pr = ph.getBoundingClientRect(), nr = nav.getBoundingClientRect();
+    b.style.bottom = Math.max(70, Math.round(pr.bottom - nr.top + 10)) + 'px';
+  }
+  function makePill() {
+    if ($('ntPill')) return;
+    var ph = document.querySelector('.phone'); if (!ph) return;
+    var b = document.createElement('div'); b.id = 'ntPill'; b.className = 'nt-pill'; b.hidden = true;
+    b.innerHTML = '<button type="button" class="go">' + ICON.note + '<span class="t"></span><b class="n" hidden></b></button><button type="button" class="x" aria-label="Stop keeping this note open">×</button>';
+    ph.appendChild(b);
+    b.querySelector('.go').addEventListener('click', function () { var n = pinned(); if (n) goNotes(n.id); });
+    b.querySelector('.x').addEventListener('click', function () { unpin(); });
+    window.addEventListener('resize', function () { if (!b.hidden) placePill(); });
+    var sc = $('screen-notes');
+    if (sc && window.MutationObserver) new MutationObserver(function () { pill(); }).observe(sc, { attributes: true, attributeFilter: ['class'] });
+    document.addEventListener('click', function (e) { if (e.target.closest('.nav-btn, .split-menu, .more-row, [data-screen]')) setTimeout(pill, 60); }, true);
+  }
+  document.addEventListener('vi-chapter', function () {
+    clearHl();
+    if (Date.now() - born < 2500) return;     // the chapter the app reopens at start-up is not something you just looked up
+    try { if (currentBook && currentChapterNum) suggest(currentBook + ':' + currentChapterNum); } catch (e) {}
+  });
 
   // ---------- the Notes screen ----------
   var ICON = {
@@ -117,7 +229,8 @@
       '<div class="nt-bar"><button type="button" class="nt-new" data-new>' + ICON.plus + 'New note</button>' +
       (all.length > 3 ? '<label class="nt-search">' + ICON.search + '<input type="search" id="ntQ" placeholder="Search your notes" value="' + esc(q) + '"></label>' : '') + '</div>' +
       (list.length ? '<div class="nt-list">' + list.map(function (n) {
-        return '<button type="button" class="nt-card" data-id="' + n.id + '"><b>' + esc(titleOf(n)) + '</b><i>' + esc(dateOf(n.ts)) + '</i>' +
+        var tp = n.tpl && tplById(n.tpl), pn = n.id === load().pin;
+        return '<button type="button" class="nt-card' + (pn ? ' pinned' : '') + '" data-id="' + n.id + '"><b>' + esc(titleOf(n)) + '</b><i>' + (pn ? '<em class="nt-kept">' + ICON_PIN + 'Kept open</em>' : '') + esc((tp ? tp.name + ' · ' : '') + dateOf(n.ts)) + '</i>' +
           (snippet(n, 140) && String(n.title || '').trim() ? '<span class="nt-snip">' + esc(snippet(n, 140)) + '</span>' : '') +
           ((n.refs || []).length ? '<span class="nt-refs">' + ICON.link + esc(sortRefs(n.refs).slice(0, 4).map(refLabel).join(' · ') + (n.refs.length > 4 ? ' +' + (n.refs.length - 4) : '')) + '</span>' : '') + '</button>';
       }).join('') + '</div>'
@@ -129,22 +242,53 @@
         return '<button type="button" class="nt-card old" data-old="' + esc(o.k) + '"><b>' + esc(bookName(p[0]) + ' ' + p[1]) + '</b><i>' + esc(bits.join(', ')) + '</i><span class="nt-snip">' + esc(snip.length > 120 ? snip.slice(0, 119) + '…' : snip) + '</span></button>';
       }).join('') + '</div>' : '') +
       (ok ? '' : '<p class="nt-warn">This browser is not letting the app save right now, so new notes may be lost. Download a backup from Saved.</p>') +
+      '<button type="button" class="nt-tplink" data-tpls>Note templates ›</button>' +
       '<p class="nt-foot">Notes stay on this device. To keep them safe or move them, use More › Backup and restore.</p>';
   }
   function editHTML(n) {
     var found = findRefs(n.body).filter(function (r) { return (n.refs || []).indexOf(r) < 0; });
-    var here = hereRefs().filter(function (r) { return (n.refs || []).indexOf(r) < 0; });
+    var pn = n.id === load().pin;
+    var here = pn ? [] : hereRefs().filter(function (r) { return (n.refs || []).indexOf(r) < 0; });
     return '<div class="nt-ehead"><button type="button" class="nt-back" data-back>‹ Notes</button><span class="nt-st" id="ntSt">' + (ok ? 'Saved' : 'Not saved') + '</span>' +
+      '<button type="button" class="nt-pin' + (pn ? ' on' : '') + '" data-pin aria-pressed="' + pn + '">' + ICON_PIN + (pn ? 'Kept open' : 'Keep open') + '</button>' +
       '<button type="button" class="nt-del" data-del>Delete</button></div>' +
       '<input class="nt-title" id="ntTitle" placeholder="Title" value="' + esc(n.title) + '" aria-label="Title">' +
       '<p class="nt-meta">' + esc('Started ' + dateOf(n.created) + (n.ts !== n.created ? ' · edited ' + dateOf(n.ts) : '')) + '</p>' +
       '<div class="nt-links"><p class="nt-lh">' + ICON.link + 'Linked verses</p><div class="nt-chips" id="ntChips">' + (chips(n.refs, true) || '<span class="nt-none">None yet</span>') + '</div>' +
         '<div class="nt-add"><input id="ntRef" placeholder="Add a verse, e.g. John 3:16 or Acts 2:38-41" aria-label="Add a verse" autocomplete="off"><button type="button" data-addref>Link</button></div>' +
+        (pn ? pendHTML(n) : '') +
         (here.length ? '<div class="nt-sugg">' + here.map(function (r) { return '<button type="button" data-link="' + esc(r) + '">+ ' + esc(refLabel(r)) + '</button>'; }).join('') + '</div>' : '') +
         (found.length ? '<div class="nt-sugg found"><span>In your note:</span>' + found.map(function (r) { return '<button type="button" data-link="' + esc(r) + '">+ ' + esc(refLabel(r)) + '</button>'; }).join('') + (found.length > 1 ? '<button type="button" class="all" data-linkall>Link all</button>' : '') + '</div>' : '') +
       '</div>' +
       '<textarea class="nt-body" id="ntBody" placeholder="Write here. Verse references you type, like Romans 2:4, can be linked with one tap." aria-label="Note">' + esc(n.body) + '</textarea>' +
-      '<div class="nt-tools"><button type="button" data-copy>Copy as text</button></div>';
+      '<div class="nt-tools"><button type="button" data-copy>Copy as text</button><button type="button" data-astpl>Save as a template</button></div>' +
+      (pn ? '' : '<p class="nt-pinhelp">Tap <b>Keep open</b> while you follow along in a sermon or study. A button to get back here stays on screen, and verses you open in Read show up here to add.</p>');
+  }
+
+  // template chooser and editor
+  function newHTML() {
+    var l = tplList();
+    return '<div class="nt-ehead"><button type="button" class="nt-back" data-back>‹ Notes</button></div><h2 class="st-title">New note</h2>' +
+      '<div class="nt-list"><button type="button" class="nt-card" data-from=""><b>Blank note</b></button>' +
+      l.map(function (t) { return '<button type="button" class="nt-card" data-from="' + esc(t.id) + '"><b>' + esc(t.name || 'Untitled template') + '</b>' + (t.pin ? '<i><em class="nt-kept">' + ICON_PIN + 'Kept open</em></i>' : '') + '<span class="nt-snip">' + esc(fill(t.body).replace(/\s*\n\s*/g, ' · ').replace(/ · $/, '').slice(0, 140)) + '</span></button>'; }).join('') +
+      '</div><button type="button" class="nt-tplink" data-tpls>Edit templates ›</button>';
+  }
+  function tplsHTML() {
+    var l = tplList(), hid = (load().tplHide || []).length;
+    return '<div class="nt-ehead"><button type="button" class="nt-back" data-back>‹ Notes</button></div><h2 class="st-title">Note templates</h2>' +
+      '<p class="nt-lead">A template is a ready-made start for a note. Write <b>{date}</b> where today\u2019s date should go.</p>' +
+      '<div class="nt-bar"><button type="button" class="nt-new" data-newtpl>' + ICON.plus + 'New template</button></div>' +
+      '<div class="nt-list">' + l.map(function (t) { return '<button type="button" class="nt-card" data-tpl="' + esc(t.id) + '"><b>' + esc(t.name || 'Untitled template') + '</b><i>' + (t.builtin ? (t.edited ? 'Built in · edited' : 'Built in') : 'Yours') + '</i><span class="nt-snip">' + esc(String(t.body).replace(/\s*\n\s*/g, ' · ').slice(0, 120)) + '</span></button>'; }).join('') + '</div>' +
+      (hid ? '<button type="button" class="nt-tplink" data-unhide>Bring back the built-in templates</button>' : '');
+  }
+  function tplHTML(t) {
+    return '<div class="nt-ehead"><button type="button" class="nt-back" data-back>‹ Templates</button><span class="nt-st" id="ntSt">Saved</span>' +
+      (t.builtin && t.edited ? '<button type="button" class="nt-del" data-treset>Reset</button>' : '') + '<button type="button" class="nt-del" data-tdel>' + (t.builtin ? 'Hide' : 'Delete') + '</button></div>' +
+      '<input class="nt-title" id="tpName" placeholder="Template name" value="' + esc(t.name) + '" aria-label="Template name">' +
+      '<label class="nt-fl">Note title <input id="tpTitle" placeholder="Leave blank to type one each time" value="' + esc(t.title) + '"></label>' +
+      '<label class="nt-chk"><input type="checkbox" id="tpPin"' + (t.pin ? ' checked' : '') + '> Keep new notes from this template open, so verses you read show up in them</label>' +
+      '<textarea class="nt-body" id="tpBody" aria-label="Template text">' + esc(t.body) + '</textarea>' +
+      '<p class="nt-pinhelp"><b>{date}</b> becomes the date the note is started, like ' + esc(today()) + '.</p>';
   }
   function hereRefs() {     // what the reader has open right now
     var out = [];
@@ -157,13 +301,28 @@
   function render() {
     var w = $('ntWrap'); if (!w) return;
     if (view === 'edit' && cur && byId(cur)) { w.innerHTML = editHTML(byId(cur)); grow(); }
+    else if (view === 'new') w.innerHTML = newHTML();
+    else if (view === 'tpls') w.innerHTML = tplsHTML();
+    else if (view === 'tpl' && curT && tplById(curT)) { w.innerHTML = tplHTML(tplById(curT)); grow('tpBody'); }
     else { view = 'list'; cur = null; w.innerHTML = listHTML(); }
+    pill();
   }
-  function grow() { var t = $('ntBody'); if (!t) return; t.style.height = 'auto'; t.style.height = Math.max(260, t.scrollHeight + 4) + 'px'; }
+  function grow(id) { var t = $(id || 'ntBody'); if (!t) return; t.style.height = 'auto'; t.style.height = Math.max(260, t.scrollHeight + 4) + 'px'; }
   function open(id) { view = 'edit'; cur = id; render(); var w = $('ntWrap'); if (w) w.scrollTop = 0; }
   function closeEdit() {
     var n = cur && byId(cur); if (n && isEmpty(n)) remove(n.id);
     view = 'list'; cur = null; render();
+  }
+  function go(v) { view = v; render(); var w = $('ntWrap'); if (w) w.scrollTop = 0; }
+  var tplT = null;
+  function tplSaveSoon() {
+    status('Saving…'); clearTimeout(tplT);
+    tplT = setTimeout(tplSaveNow, 400);
+  }
+  function tplSaveNow() {
+    clearTimeout(tplT); tplT = null; if (!curT) return;
+    var nm = $('tpName'), ti = $('tpTitle'), bo = $('tpBody'), pi = $('tpPin'); if (!nm) return;
+    tplSave({ id: curT, name: nm.value, title: ti.value, body: bo.value, pin: pi.checked }); status(ok ? 'Saved' : 'Not saved');
   }
   function status(t) { var s = $('ntSt'); if (s) s.textContent = t; }
   function saveSoon() {
@@ -190,6 +349,7 @@
   }
   function link(n, refs) {
     refs.forEach(function (r) { if ((n.refs || (n.refs = [])).indexOf(r) < 0) n.refs.push(r); });
+    if (n.id === load().pin) { var m = load(); m.sug = (m.sug || []).filter(function (r) { return refs.indexOf(r) < 0; }); setTimeout(function () { paintPend(); pill(); }, 0); }
     touch(n); persist();
     var c = $('ntChips'); if (c) c.innerHTML = chips(n.refs, true) || '<span class="nt-none">None yet</span>';
     Array.prototype.forEach.call(document.querySelectorAll('#ntWrap [data-link]'), function (b) { if (n.refs.indexOf(b.dataset.link) >= 0) b.remove(); });
@@ -207,7 +367,22 @@
     var w = $('ntWrap'); if (!w || w._w) return; w._w = true;
     w.addEventListener('click', function (e) {
       var b;
-      if (e.target.closest('[data-new]')) { var n = create([]); open(n.id); setTimeout(function () { var t = $('ntTitle'); if (t) t.focus(); }, 50); return; }
+      if (e.target.closest('[data-new]')) { go('new'); return; }
+      if ((b = e.target.closest('[data-from]'))) { var nn = fromTpl(b.dataset.from); open(nn.id); setTimeout(function () { var t = $('ntTitle'); if (t && !t.value) t.focus(); }, 50); return; }
+      if (e.target.closest('[data-tpls]')) { go('tpls'); return; }
+      if (e.target.closest('[data-newtpl]')) { curT = 'tp' + Date.now().toString(36); tplSave({ id: curT, name: '', title: '', body: 'Date: {date}\n\n', pin: false }); go('tpl'); setTimeout(function () { var t = $('tpName'); if (t) t.focus(); }, 50); return; }
+      if ((b = e.target.closest('[data-tpl]'))) { curT = b.dataset.tpl; go('tpl'); return; }
+      if (e.target.closest('[data-unhide]')) { load().tplHide = []; persist(); render(); return; }
+      if (view === 'tpl') {
+        if (e.target.closest('[data-back]')) { if (tplT) tplSaveNow(); var tt = tplById(curT); if (tt && !String(tt.name).trim() && !tt.builtin) tplRemove(curT); curT = null; go('tpls'); return; }
+        if (e.target.closest('[data-treset]')) { tplReset(curT); render(); return; }
+        if ((b = e.target.closest('[data-tdel]'))) {
+          if (!b.dataset.sure) { b.dataset.sure = '1'; b.textContent = 'Tap again'; setTimeout(function () { if (b.isConnected) { delete b.dataset.sure; b.textContent = tplById(curT) && tplById(curT).builtin ? 'Hide' : 'Delete'; } }, 3000); return; }
+          clearTimeout(tplT); tplT = null; tplRemove(curT); curT = null; go('tpls'); return;
+        }
+        return;
+      }
+      if ((view === 'new' || view === 'tpls') && e.target.closest('[data-back]')) { go('list'); return; }
       if ((b = e.target.closest('.nt-card[data-id]'))) { open(b.dataset.id); return; }
       if ((b = e.target.closest('.nt-card[data-old]'))) { var p = b.dataset.old.split(':'); try { openChapterTab(p[0], Number(p[1]), 'notes'); } catch (x) {} return; }
       if (e.target.closest('[data-back]')) { if (saveT) saveNow(); closeEdit(); return; }
@@ -215,6 +390,7 @@
         if (!b.dataset.sure) { b.dataset.sure = '1'; b.textContent = 'Tap again to delete'; setTimeout(function () { if (b.isConnected) { delete b.dataset.sure; b.textContent = 'Delete'; } }, 3000); return; }
         clearTimeout(saveT); saveT = null; remove(cur); view = 'list'; cur = null; render(); paintSheet(); return;
       }
+      if (e.target.closest('[data-pin]')) { var pn2 = cur && byId(cur); if (!pn2) return; if (load().pin === pn2.id) unpin(); else pin(pn2.id); render(); return; }
       var n2 = cur && byId(cur);
       if ((b = e.target.closest('[data-open]'))) { if (saveT) saveNow(); openRef(b.dataset.open); return; }
       if (!n2) return;
@@ -222,14 +398,25 @@
       if ((b = e.target.closest('[data-link]'))) { link(n2, [b.dataset.link]); return; }
       if (e.target.closest('[data-linkall]')) { link(n2, findRefs(n2.body)); return; }
       if (e.target.closest('[data-addref]')) { addTyped(n2); return; }
+      if ((b = e.target.closest('[data-ok]'))) { link(n2, [b.dataset.ok]); var m3 = load(); m3.sug = (m3.sug || []).filter(function (r) { return r !== b.dataset.ok; }); persist(); paintPend(); return; }
+      if ((b = e.target.closest('[data-no]'))) { var m4 = load(); m4.sug = (m4.sug || []).filter(function (r) { return r !== b.dataset.no; }); (m4.dis = m4.dis || []).push(b.dataset.no); persist(); paintPend(); return; }
+      if (e.target.closest('[data-astpl]')) {
+        if (saveT) saveNow();
+        curT = 'tp' + Date.now().toString(36);
+        tplSave({ id: curT, name: titleOf(n2) === 'Untitled note' ? 'My template' : titleOf(n2), title: '', body: String(n2.body || '').replace(new RegExp(today().replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'g'), '{date}'), pin: load().pin === n2.id });
+        cur = null; go('tpl'); return;
+      }
       if ((b = e.target.closest('[data-copy]'))) { if (saveT) saveNow(); copy(asText(n2)).then(function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy as text'; }, 1600); }); return; }
     });
     w.addEventListener('input', function (e) {
       if (e.target.id === 'ntQ') { q = e.target.value; var pos = e.target.selectionStart; render(); var i = $('ntQ'); if (i) { i.focus(); try { i.setSelectionRange(pos, pos); } catch (x) {} } return; }
       if (e.target.id === 'ntBody') grow();
       if (e.target.id === 'ntBody' || e.target.id === 'ntTitle') saveSoon();
+      if (e.target.id === 'tpBody') grow('tpBody');
+      if (/^tp(Name|Title|Body|Pin)$/.test(e.target.id)) tplSaveSoon();
       if (e.target.id === 'ntRef') e.target.classList.remove('bad');
     });
+    w.addEventListener('change', function (e) { if (e.target.id === 'tpPin') tplSaveSoon(); });
     w.addEventListener('keydown', function (e) { if (e.target.id === 'ntRef' && e.key === 'Enter') { e.preventDefault(); var n = cur && byId(cur); if (n) addTyped(n); } });
   }
   function addTyped(n) {
@@ -238,10 +425,10 @@
     if (!refs.length) { i.classList.add('bad'); i.focus(); return; }
     link(n, refs); i.value = '';
   }
-  window.addEventListener('pagehide', function () { if (saveT) saveNow(); });
+  window.addEventListener('pagehide', function () { if (saveT) saveNow(); if (tplT) tplSaveNow(); });
 
   // ---------- the Verse Inspector ----------
-  function onSheet(b, c, v) { sheetCtx = { b: b, c: Number(c), v: Number(v) }; paintSheet(); }
+  function onSheet(b, c, v) { sheetCtx = { b: b, c: Number(c), v: Number(v) }; paintSheet(); suggest(b + ':' + Number(c) + ':' + Number(v)); }
   function paintSheet() {
     var box = $('sxNotes'); if (!box || !sheetCtx) return;
     var s = sheetCtx, mine = sorted().filter(function (n) { return (n.refs || []).some(function (r) { return covers(r, s.b, s.c, s.v); }); });
@@ -287,10 +474,14 @@
       var h = byId(String(x.id)), clean = { id: String(x.id), title: String(x.title || '').slice(0, 300), body: String(x.body || '').slice(0, 200000), refs: Array.isArray(x.refs) ? x.refs.filter(function (r) { return /^[a-z0-9-]+:\d+(:\d+(-\d+)?)?$/.test(r); }) : [], created: Number(x.created) || Date.now(), ts: Number(x.ts) || Date.now() };
       if (!h) { l.push(clean); n++; } else if (clean.ts > (h.ts || 0)) { Object.assign(h, clean); n++; }
     });
+    if (Array.isArray(src.tpls)) {
+      var m = load(); if (!Array.isArray(m.tpls)) m.tpls = [];
+      src.tpls.forEach(function (t) { if (t && t.id && !m.tpls.some(function (x) { return x.id === String(t.id); })) { m.tpls.push({ id: String(t.id), name: String(t.name || '').slice(0, 80), title: String(t.title || '').slice(0, 200), body: String(t.body || '').slice(0, 20000), pin: !!t.pin, ts: Number(t.ts) || Date.now() }); n++; } });
+    }
     persist(); return n;
   }
 
-  function init() { wire(); moreLine(); }
+  function init() { wire(); moreLine(); makePill(); setTimeout(pill, 900); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
-  window.Notes = { render: function () { wire(); render(); }, onSheet: onSheet, open: goNotes, dump: dump, merge: merge, findRefs: findRefs, count: function () { return load().notes.length; } };
+  window.Notes = { pill: pill, render: function () { wire(); render(); }, onSheet: onSheet, open: goNotes, dump: dump, merge: merge, findRefs: findRefs, count: function () { return load().notes.length; } };
 })();
