@@ -3082,6 +3082,7 @@ async function renderSheetCommentary(verseNum) {
   const ents = cmForVerse(data, verseNum);
   if (!ents || !ents.length) {
     box.innerHTML = '<p class="sx-empty">No commentary is written for this exact verse yet. Open the Chapter Deep Dive for the notes on the whole chapter.</p>';
+    try { if (window.Boreham) Boreham.sheet(box, currentBook, currentChapterNum, verseNum, () => seq === cmSeq); } catch (e) { /* Boreham is optional */ }
     return;
   }
   box.innerHTML = '<div class="cm-body"></div>';
@@ -3089,6 +3090,7 @@ async function renderSheetCommentary(verseNum) {
   // the verse card shows four voices; Study > Commentary has every voice on this verse
   box.insertAdjacentHTML('beforeend', `<button type="button" class="cm-all-btn" data-cmall="${verseNum}">More commentary on ${escHtml(currentChapterData.book === 'Psalms' ? 'Psalm' : currentChapterData.book)} ${currentChapterNum}:${verseNum} ›</button>`);
   cmFit();
+  try { if (window.Boreham) Boreham.sheet(box, currentBook, currentChapterNum, verseNum, () => seq === cmSeq); } catch (e) { /* Boreham is optional */ }
 }
 document.addEventListener('click', ev => {
   const p = ev.target.closest && ev.target.closest('#sxPoem');

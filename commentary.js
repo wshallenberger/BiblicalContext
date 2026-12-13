@@ -26,6 +26,7 @@
     { k: 'begg', g: 'p', n: 'Alistair Begg', r: 'Pastor, Parkside Church, and Truth for Life', m: 'AB', pv: 'Scottish-born pastor of Parkside Church in Ohio and the voice of Truth for Life, known for clear, verse-by-verse Bible teaching.', bio: 'Scottish-born pastor of Parkside Church in Cleveland, Ohio, and the teacher on the Truth for Life radio program. Known for clear, steady preaching through whole books of the Bible. Here: sermons matched to Gospel passages, with a link to each one.' },
     { k: 'mitchell', g: 'p', n: 'Philip Anthony Mitchell', r: 'Pastor, 2819 Church', m: 'PM', pv: 'Pastor of 2819 Church. Sermons on Gospel passages, found through the church’s YouTube channel.', bio: 'Pastor of 2819 Church. Here: sermons on Gospel passages. The link searches the church’s YouTube channel for the message.' },
     { k: 'lakepointe', g: 'p', n: 'Josh Howerton', r: 'Pastor, Lakepointe Church', m: 'JH', pv: 'Pastor of Lakepointe Church in the Dallas area of Texas. Sermons on Gospel and Acts passages, found through the church’s YouTube channel.', bio: 'Pastor of Lakepointe Church in the Dallas area of Texas. Here: sermons on Gospel and Acts passages. The link searches the church’s YouTube channel.' },
+    { k: 'boreham', g: 'p', n: 'F. W. Boreham', r: 'Baptist preacher (1871–1959)', m: 'FB', pv: 'Texts That Made History: 111 true and fictional lives, each changed by one Bible verse. With free audio for most of them.', bio: '' },
     { k: 'lewis', g: 'a', n: 'C.S. Lewis', r: 'Author and scholar (1898–1963)', m: 'CL', pv: 'Oxford and Cambridge literature scholar who wrote Mere Christianity and the Chronicles of Narnia. Notes on where his books touch the Gospels.', bio: 'Literature scholar at Oxford and Cambridge and author of Mere Christianity and The Chronicles of Narnia. Here: short notes, in our own words, on where his books touch a Gospel passage.' },
     { k: 'henry', g: 'a', n: 'Matthew Henry', r: 'Minister and commentator (1662–1714)', m: 'MH', pv: 'English Presbyterian minister whose Exposition became one of the most-read commentaries in history. Public-domain excerpts.', bio: 'An English Presbyterian minister whose Exposition of the Old and New Testaments became one of the most widely read commentaries in history. Here: excerpts from the public-domain Concise Commentary, with a link to the full text.' },
     { k: 'stott', g: 'a', n: 'John Stott', r: 'Pastor and author (1921–2011)', m: 'JS', pv: 'Longtime rector of All Souls Church in London and author of Basic Christianity and The Cross of Christ. Known for careful, readable Bible exposition.', bio: 'Longtime rector of All Souls Church, Langham Place, in London, and author of Basic Christianity, The Cross of Christ and The Message of the Sermon on the Mount. Known for careful, readable exposition. Here: short pointers, in our own words, to the chapters or sections of his books that cover Gospel passages and parts of Romans, Galatians and Ephesians, with a link to each book.' },
@@ -136,7 +137,7 @@
     fillVerses();
     if (st.b && st.c) { renderResults(); return; }
     loadLib().then(function (v) {
-      Array.prototype.forEach.call(document.querySelectorAll('[data-count]'), function (el) { var o = v[el.dataset.count]; el.textContent = o ? plural(o.n) : ''; });
+      Array.prototype.forEach.call(document.querySelectorAll('[data-count]'), function (el) { var o = v[el.dataset.count]; el.textContent = el.dataset.count === 'boreham' ? '111 stories' : o ? plural(o.n) : ''; });
     });
   }
 
@@ -145,6 +146,7 @@
     setBack(true);
     var v = VBY[st.k]; if (!v) { st.view = 'home'; return renderHome(); }
     var main = $('cmMain');
+    if (v.k === 'boreham' && window.Boreham) { Boreham.page(main); return; }     // his stories are listed by person and verse, not chapter by chapter
     main.innerHTML = '<header class="cmx-vh"><span class="cmx-mono big cmx-g' + v.g + '">' + esc(v.m) + '</span><div><h2 class="cmx-h sm">' + esc(v.n) + '</h2><p class="cmx-role">' + esc(v.r) + '</p></div></header><p class="cmx-bio">' + esc(v.bio) + '</p><p class="cmx-load">Gathering the library…</p>';
     loadLib().then(function (L) {
       if (st.view !== 'voice' || st.k !== v.k) return;

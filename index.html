@@ -4972,6 +4972,31 @@
   .nt-body:focus, .nt-title:focus + .nt-meta{ border-color:rgba(var(--gold-rgb),.7); }
   .nt-tools{ display:flex; gap:8px; margin:10px 0 0; }
   .nt-tools button{ border:1px solid var(--line); border-radius:999px; background:none; padding:7px 13px; color:var(--parchment); font:500 13px 'IBM Plex Sans',sans-serif; cursor:pointer; }
+  /* r201: F. W. Boreham, Texts That Made History (boreham.js) */
+  .bh-wrap{ margin:10px 0 4px; }
+  .bh-card{ padding:11px 12px; border:1px solid rgba(var(--gold-rgb),.45); border-radius:14px; background:rgba(var(--gold-rgb),.07); }
+  .bh-card + .bh-card{ margin-top:8px; }
+  .bh-k{ display:flex; align-items:center; gap:5px; margin:0 0 4px; font:600 9.5px 'IBM Plex Mono',monospace; letter-spacing:.1em; text-transform:uppercase; color:var(--gold); }
+  .bh-k svg{ width:13px; height:13px; flex:none; }
+  .bh-t{ display:block; font:600 15.5px/1.3 'Literata',serif; color:var(--parchment); }
+  .bh-w, .bh-v, .bh-also{ margin:2px 0 0; font:12.5px/1.45 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); }
+  .bh-v{ font-size:11.5px; }
+  .bh-acts{ display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
+  .bh-btn{ display:inline-flex; align-items:center; gap:5px; padding:6px 11px; border:1px solid var(--line); border-radius:999px; background:var(--ink-raised); color:var(--parchment); font:600 12px 'IBM Plex Sans',sans-serif; text-decoration:none; cursor:pointer; }
+  .bh-btn svg{ width:13px; height:13px; color:var(--gold); }
+  .bh-audio{ width:100%; height:36px; margin-top:2px; }
+  .bh-all{ display:block; margin:8px 0 0; padding:0; border:0; background:none; color:var(--gold); font:600 12px 'IBM Plex Sans',sans-serif; cursor:pointer; }
+  .bh-q{ width:100%; box-sizing:border-box; margin:10px 0 4px; padding:10px 12px; border:1px solid var(--line); border-radius:12px; background:var(--ink-raised); color:var(--parchment); font:15px 'IBM Plex Sans',sans-serif; outline:none; }
+  .bh-sec{ margin:18px 0 6px; font:600 11px 'IBM Plex Mono',monospace; letter-spacing:.1em; text-transform:uppercase; color:var(--gold); }
+  .bh-sec span{ color:var(--parchment-dim); font-weight:500; }
+  .bh-row{ padding:11px 0; border-top:1px solid var(--line); }
+  .bh-rt{ display:flex; align-items:baseline; justify-content:space-between; gap:10px; }
+  .bh-rt b{ font:600 15px/1.3 'Literata',serif; color:var(--parchment); }
+  .bh-ref{ flex:none; border:0; background:none; padding:0; color:var(--gold); font:600 12.5px 'IBM Plex Sans',sans-serif; cursor:pointer; text-decoration:underline; text-underline-offset:3px; }
+  .bh-ref.off{ color:var(--parchment-dim); text-decoration:none; cursor:default; font-weight:500; }
+  .bh-row > p{ margin:3px 0 0; font:12.5px/1.45 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); }
+  .bh-row .bh-acts{ margin-top:7px; }
+  .bh-src{ margin:20px 0 8px; font:11.5px/1.5 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); }
   /* r200: drawings in notes (ink.js) */
   .nt-addink{ display:flex; flex-wrap:wrap; align-items:center; gap:2px 8px; width:100%; margin:10px 0 0; padding:11px 14px; border:1px dashed rgba(var(--gold-rgb),.6); border-radius:14px; background:none; color:var(--gold); font:600 14px 'IBM Plex Sans',sans-serif; text-align:left; cursor:pointer; }
   .nt-addink svg{ width:18px; height:18px; }
@@ -5767,6 +5792,7 @@
 <script src="settings.js"></script>
 <script src="music.js"></script>
 <script src="saved.js"></script>
+<script src="boreham.js"></script>
 <script src="ink.js"></script>
 <script src="notes.js"></script>
 <script src="plans.js"></script>
