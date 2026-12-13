@@ -111,7 +111,7 @@
   // ---------- templates ----------
   // Built-in templates can be edited or hidden; your own can be added. '{date}' becomes today's date.
   var BUILTIN = [
-    { id: 'sermon', name: 'Sermon', title: '', pin: true, body: 'Date: {date}\nLocation: \nSpeaker: \nMain passage: \n\nMain points\n1. \n2. \n3. \n\nTakeaway\n' },
+    { id: 'sermon', name: 'Sermon', title: '', pin: true, body: 'Date: {date}\nLocation: \nSpeaker: \n\n' },
     { id: 'study', name: 'Bible study', title: '', pin: true, body: 'Date: {date}\nPassage: \n\nWhat it says\n\nWhat it means\n\nHow it applies\n\nQuestions\n' }
   ];
   function tplList() {
