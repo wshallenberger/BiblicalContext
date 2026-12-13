@@ -17,6 +17,20 @@
   status = 301
   force = true
 
+# Firebase sign-in pages served from our own address, so Google sign-in also works inside the app saved to an iPhone
+# or iPad Home Screen (Safari blocks the third-party storage the firebaseapp.com pages would otherwise need).
+[[redirects]]
+  from = "/__/auth/*"
+  to = "https://dailybutterapp.firebaseapp.com/__/auth/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/__/firebase/*"
+  to = "https://dailybutterapp.firebaseapp.com/__/firebase/:splat"
+  status = 200
+  force = true
+
 [[redirects]]
   from = "/api/bible"
   to = "/.netlify/functions/bible"

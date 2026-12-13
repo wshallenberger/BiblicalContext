@@ -4977,6 +4977,25 @@
   .nt-body:focus, .nt-title:focus + .nt-meta{ border-color:rgba(var(--gold-rgb),.7); }
   .nt-tools{ display:flex; gap:8px; margin:10px 0 0; }
   .nt-tools button{ border:1px solid var(--line); border-radius:999px; background:none; padding:7px 13px; color:var(--parchment); font:500 13px 'IBM Plex Sans',sans-serif; cursor:pointer; }
+  /* r203: Account and sync (sync.js) */
+  .ac-card h3{ margin-bottom:6px; }
+  .ac-google{ display:flex; align-items:center; justify-content:center; gap:10px; width:100%; margin:10px 0 4px; padding:12px 14px; border:1px solid var(--line); border-radius:12px; background:#fff; color:#1f1f1f; font:600 15px 'IBM Plex Sans',sans-serif; cursor:pointer; }
+  html[data-theme="dark"] .ac-google{ background:#f2f2f2; }
+  .ac-google svg{ width:20px; height:20px; }
+  .ac-or{ margin:12px 0 6px; font:12px 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); text-align:center; }
+  .ac-mail{ display:flex; gap:8px; }
+  .ac-mail input{ flex:1; min-width:0; padding:10px 12px; border:1px solid var(--line); border-radius:12px; background:var(--ink-raised); color:var(--parchment); font:15px 'IBM Plex Sans',sans-serif; outline:none; }
+  .ac-who{ display:flex; align-items:center; gap:12px; margin:6px 0 8px; }
+  .ac-av{ display:grid; place-items:center; flex:none; width:42px; height:42px; border-radius:50%; background:rgba(var(--gold-rgb),.16); color:var(--gold); font:600 18px 'Literata',serif; }
+  .ac-who b{ display:block; font:600 15px 'IBM Plex Sans',sans-serif; color:var(--parchment); }
+  .ac-who i{ display:block; font:normal 12.5px 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); }
+  .ac-st{ margin:4px 0 8px; font:600 12.5px 'IBM Plex Sans',sans-serif; color:var(--verdigris, #4a6a5a); }
+  .ac-st.ac-error{ color:#b0352b; font-weight:500; }
+  .ac-st.ac-offline, .ac-st.ac-starting, .ac-st.ac-syncing{ color:var(--parchment-dim); }
+  .ac-btns{ display:flex; flex-wrap:wrap; gap:8px; margin:10px 0 6px; }
+  .ac-del.sure{ border-color:#b0352b; color:#b0352b; }
+  .ac-small{ font-size:11.5px; }
+  .ac-small a{ color:var(--gold); }
   /* r201: F. W. Boreham, Texts That Made History (boreham.js) */
   .bh-wrap{ margin:10px 0 4px; }
   .bh-card{ padding:11px 12px; border:1px solid rgba(var(--gold-rgb),.45); border-radius:14px; background:rgba(var(--gold-rgb),.07); }
@@ -5419,6 +5438,10 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>
             <span class="more-t"><b>Customize Home</b><i>Choose which cards Home shows and put them in your order.</i></span><em>›</em>
           </button>
+          <button type="button" class="more-row" data-ac-open>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+            <span class="more-t"><b>Account</b><i id="acMoreLine">Sign in to keep your notes and highlights on every device.</i></span><em>›</em>
+          </button>
           <button type="button" class="more-row" data-screen="saved">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4V3Z"/></svg>
             <span class="more-t"><b>Saved verses</b><i>Favorites and highlights.</i></span><em>›</em>
@@ -5636,6 +5659,8 @@
         <button type="button" class="mu-back" data-screen="more">‹ More</button>
         <h2 class="st-title">Settings</h2>
 
+        <section class="st-card ac-card" id="acCard" aria-live="polite"></section>
+
         <section class="st-card">
           <h3>Appearance</h3>
           <div class="st-row"><span class="st-l">Theme</span>
@@ -5797,6 +5822,7 @@
 <script src="settings.js"></script>
 <script src="music.js"></script>
 <script src="saved.js"></script>
+<script src="sync.js"></script>
 <script src="boreham.js"></script>
 <script src="ink.js"></script>
 <script src="notes.js"></script>

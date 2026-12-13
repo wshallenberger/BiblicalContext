@@ -4066,6 +4066,7 @@ function notesLoad() {
   if (typeof notesMem !== 'object' || Array.isArray(notesMem)) notesMem = {};
   return notesMem;
 }
+function notesReload() { notesMem = null; try { updateNotesTile(); } catch (e) { /* optional */ } }     // sync.js: notes arrived from another device
 function notesSave() { try { localStorage.setItem(NOTES_KEY, JSON.stringify(notesMem)); notesStorageOk = true; } catch (e) { notesStorageOk = false; } updateNotesTile(); }
 function noteRec(key, create) {
   const all = notesLoad();

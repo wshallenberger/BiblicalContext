@@ -222,7 +222,8 @@
         return { id: act.id, title: act.title, day: d, total: act.days.length, done: doneCount(act), label: dayLabel(act.days[d - 1]) };
       });
     },
-    go: function (id, day) { var p = getPlan(id); if (p) openDay(p, Number(day) || nextDay(p) || 1); }
+    go: function (id, day) { var p = getPlan(id); if (p) openDay(p, Number(day) || nextDay(p) || 1); },
+    reload: function () { mem = null; try { var s = $('screen-plans'); if (s && s.classList.contains('active')) render(); } catch (e) {} }     // sync.js
   };
   window.Plans = api;
 })();

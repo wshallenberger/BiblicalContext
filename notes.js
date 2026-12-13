@@ -505,5 +505,12 @@
 
   function init() { wire(); moreLine(); makePill(); setTimeout(pill, 900); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
-  window.Notes = { pill: pill, render: function () { wire(); render(); }, onSheet: onSheet, open: goNotes, dump: dump, merge: merge, findRefs: findRefs, count: function () { return load().notes.length; } };
+  // sync.js: notes changed on another device. Read them again; redraw unless someone is typing here.
+  function reload() {
+    mem = null;
+    var w = $('ntWrap'), a = document.activeElement, typing = w && a && w.contains(a) && /^(INPUT|TEXTAREA)$/.test(a.tagName);
+    try { var s = $('screen-notes'); if (s && s.classList.contains('active') && !typing) { if (view === 'edit' && cur && !byId(cur)) { view = 'list'; cur = null; } render(); } } catch (e) {}
+    try { pill(); } catch (e) {} try { paintSheet(); } catch (e) {}
+  }
+  window.Notes = { pill: pill, reload: reload, render: function () { wire(); render(); }, onSheet: onSheet, open: goNotes, dump: dump, merge: merge, findRefs: findRefs, count: function () { return load().notes.length; } };
 })();

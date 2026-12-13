@@ -266,5 +266,7 @@
     ks.sort(function (a, b) { return (all[b].ts || 0) - (all[a].ts || 0); });
     return ks.slice(0, n).map(function (k) { var p = k.split(':'), r = all[k]; return { b: p[0], c: Number(p[1]), v: Number(p[2]), t: r.t || '', ref: refOf(k), f: r.f, bm: r.b, hl: r.c }; });
   }
-  window.Saved = { recent: recent, decorate: decorate, onSheet: onSheet, render: function () { wire(); render(); }, counts: counts, _restore: restore };
+  // sync.js: the stored list changed on another device; read it again and redraw what is showing
+  function reload() { mem = null; try { var s = $('screen-saved'); if (s && s.classList.contains('active')) render(); } catch (e) {} try { decorate(); } catch (e) {} try { moreRow(); } catch (e) {} }
+  window.Saved = { recent: recent, decorate: decorate, onSheet: onSheet, render: function () { wire(); render(); }, counts: counts, reload: reload, _restore: restore };
 })();

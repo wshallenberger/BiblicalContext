@@ -5,11 +5,11 @@
  *   - Data (chapters, commentary, timeline, ...) is served from the phone's saved copy first and refreshed in the background.
  *   - ESV and NLT text (/api/...) is NEVER saved: the publishers do not allow it, so those versions need a connection.
  */
-const VER = 'r202';
+const VER = 'r203';
 const SHELL = 'vi-shell-' + VER;
 const DATA = 'vi-data';                     // chapters and pictures; survives updates; this is what "Download for offline use" fills
 const CDN = ['fonts.googleapis.com', 'fonts.gstatic.com', 'unpkg.com'];
-const SHELL_FILES = ['./', 'index.html', 'books.js', 'bcpick.js', 'app.js', 'settings.js', 'music.js', 'saved.js', 'boreham.js', 'ink.js', 'notes.js', 'plans.js', 'search.js', 'parallels.js', 'compare.js', 'genealogy.js', 'viz.js', 'rmode.js', 'poetryviz.js', 'journeys.js', 'commentary.js', 'glossary.js', 'glossverse.js', 'home.js', 'split.js', 'vtrans.js', 'translations.js', 'pwa.js', 'manifest.webmanifest',
+const SHELL_FILES = ['./', 'index.html', 'books.js', 'bcpick.js', 'app.js', 'settings.js', 'music.js', 'saved.js', 'sync.js', 'boreham.js', 'ink.js', 'notes.js', 'plans.js', 'search.js', 'parallels.js', 'compare.js', 'genealogy.js', 'viz.js', 'rmode.js', 'poetryviz.js', 'journeys.js', 'commentary.js', 'glossary.js', 'glossverse.js', 'home.js', 'split.js', 'vtrans.js', 'translations.js', 'pwa.js', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png', 'images/brand/logo.png', 'images/brand/logo-dark.png', 'images/brand/logo-tour.webp',
   'data/translations/registry.json', 'data/manifest.json'];
 
@@ -94,7 +94,7 @@ self.addEventListener('fetch', e => {
   const url = new URL(req.url);
   if (url.origin === self.location.origin) {
     const p = url.pathname;
-    if (p.indexOf('/api/') === 0 || p.indexOf('/.netlify/') === 0) return;        // licensed Bible text: network only, never saved
+    if (p.indexOf('/api/') === 0 || p.indexOf('/.netlify/') === 0 || p.indexOf('/__/') === 0) return;     // /__/: Firebase sign-in pages, never saved        // licensed Bible text: network only, never saved
     if (req.headers.has('range')) return;
     if (req.cache === 'reload' || req.cache === 'no-store') {
       if (/\.(json|jpg|jpeg|png|webp|svg)$/.test(p) && p.indexOf('registry.json') < 0 && p.indexOf('offline-files.json') < 0) { e.respondWith(freshAndStore(req)); }

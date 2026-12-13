@@ -36,13 +36,16 @@
     } catch (e) { fromLS(); fin(); }
     setTimeout(fin, 2500);
   });
-  function put(d) {
-    d.ts = Date.now(); cache[d.id] = d;
+  function put(d, quiet) {
+    if (!quiet) d.ts = Date.now();
+    cache[d.id] = d;
+    if (!quiet) try { if (window.Ink && Ink.onChange) Ink.onChange(d.id); } catch (e) {}
     return idb(function (s) { return s.put(d); }).then(function () { try { localStorage.removeItem(LSK + d.id); } catch (e) {} return true; })
       .catch(function () { try { localStorage.setItem(LSK + d.id, JSON.stringify(d)); return true; } catch (e) { return false; } });
   }
-  function del(id) {
+  function del(id, quiet) {
     delete cache[id];
+    if (!quiet) try { if (window.Ink && Ink.onChange) Ink.onChange(id); } catch (e) {}
     try { localStorage.removeItem(LSK + id); } catch (e) {}
     return idb(function (s) { return s.delete(id); }).catch(function () {});
   }
@@ -236,5 +239,7 @@
     });
     return n;
   }
-  window.Ink = { ready: ready, create: create, remove: del, mountAll: mountAll, count: count, dump: dump, merge: merge, has: function (i) { return !!cache[i]; } };
+  // sync.js: apply a drawing that arrived from another device (null = removed there), without counting it as a local change
+  function apply(id, d) { if (d) { d.id = id; return put(d, true); } return del(id, true); }
+  window.Ink = { ready: ready, create: create, remove: del, mountAll: mountAll, count: count, dump: dump, merge: merge, apply: apply, onChange: null, has: function (i) { return !!cache[i]; } };
 })();
