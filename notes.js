@@ -22,7 +22,7 @@
   function persist() { try { localStorage.setItem(KEY, JSON.stringify(mem)); ok = true; } catch (e) { ok = false; } moreLine(); }
   function newId() { return 'nb' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6); }
   function byId(id) { var l = load().notes; for (var i = 0; i < l.length; i++) if (l[i].id === id) return l[i]; return null; }
-  function isEmpty(n) { return !String(n.title || '').trim() && !String(n.body || '').trim() && !(n.refs || []).length; }
+  function isEmpty(n) { return !String(n.title || '').trim() && !String(n.body || '').trim() && !(n.refs || []).length && !(n.ink || []).length; }
 
   // ---------- references ----------
   function bookName(slug) { try { return Bk.name(slug); } catch (e) { return slug; } }
@@ -84,7 +84,7 @@
     return n;
   }
   function touch(n) { n.ts = Date.now(); }
-  function remove(id) { var m = load(), l = m.notes; for (var i = 0; i < l.length; i++) if (l[i].id === id) { l.splice(i, 1); break; } if (m.pin === id) unpinQuiet(); persist(); pill(); }
+  function remove(id) { var m = load(), l = m.notes; for (var i = 0; i < l.length; i++) if (l[i].id === id) { (l[i].ink || []).forEach(function (k) { if (window.Ink) Ink.remove(k); }); l.splice(i, 1); break; } if (m.pin === id) unpinQuiet(); persist(); pill(); }
   function sorted() {
     var pid = load().pin;
     return load().notes.slice().sort(function (a, b) { return (b.id === pid) - (a.id === pid) || (b.ts || 0) - (a.ts || 0); });
@@ -232,6 +232,7 @@
         var tp = n.tpl && tplById(n.tpl), pn = n.id === load().pin;
         return '<button type="button" class="nt-card' + (pn ? ' pinned' : '') + '" data-id="' + n.id + '"><b>' + esc(titleOf(n)) + '</b><i>' + (pn ? '<em class="nt-kept">' + ICON_PIN + 'Kept open</em>' : '') + esc((tp ? tp.name + ' · ' : '') + dateOf(n.ts)) + '</i>' +
           (snippet(n, 140) && String(n.title || '').trim() ? '<span class="nt-snip">' + esc(snippet(n, 140)) + '</span>' : '') +
+          (inkCount(n) ? '<span class="nt-inkt">' + ICON_INK + (inkCount(n) === 1 ? '1 drawing' : inkCount(n) + ' drawings') + '</span>' : '') +
           ((n.refs || []).length ? '<span class="nt-refs">' + ICON.link + esc(sortRefs(n.refs).slice(0, 4).map(refLabel).join(' · ') + (n.refs.length > 4 ? ' +' + (n.refs.length - 4) : '')) + '</span>' : '') + '</button>';
       }).join('') + '</div>'
         : '<div class="nt-empty">' + ICON.note + '<p>' + (ql ? 'No notes match “' + esc(q) + '”.' : 'No notes yet. Tap <b>New note</b> to start one, or tap the pencil on any verse to write a note about it.') + '</p></div>') +
@@ -245,6 +246,8 @@
       '<button type="button" class="nt-tplink" data-tpls>Note templates ›</button>' +
       '<p class="nt-foot">Notes stay on this device. To keep them safe or move them, use More › Backup and restore.</p>';
   }
+  var ICON_INK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/><path d="M13 20h7"/></svg>';
+  function inkCount(n) { return (n.ink || []).length; }
   function editHTML(n) {
     var found = findRefs(n.body).filter(function (r) { return (n.refs || []).indexOf(r) < 0; });
     var pn = n.id === load().pin;
@@ -261,6 +264,8 @@
         (found.length ? '<div class="nt-sugg found"><span>In your note:</span>' + found.map(function (r) { return '<button type="button" data-link="' + esc(r) + '">+ ' + esc(refLabel(r)) + '</button>'; }).join('') + (found.length > 1 ? '<button type="button" class="all" data-linkall>Link all</button>' : '') + '</div>' : '') +
       '</div>' +
       '<textarea class="nt-body" id="ntBody" placeholder="Write here. Verse references you type, like Romans 2:4, can be linked with one tap." aria-label="Note">' + esc(n.body) + '</textarea>' +
+      (n.ink || []).map(function (id) { return '<div class="ink" data-ink="' + esc(id) + '"></div>'; }).join('') +
+      '<button type="button" class="nt-addink" data-addink>' + ICON_INK + ((n.ink || []).length ? 'Add another drawing' : 'Add a drawing') + '<span>Handwriting stays as you wrote it</span></button>' +
       '<div class="nt-tools"><button type="button" data-copy>Copy as text</button><button type="button" data-astpl>Save as a template</button></div>' +
       (pn ? '' : '<p class="nt-pinhelp">Tap <b>Keep open</b> while you follow along in a sermon or study. A button to get back here stays on screen, and verses you open in Read show up here to add.</p>');
   }
@@ -300,7 +305,7 @@
   }
   function render() {
     var w = $('ntWrap'); if (!w) return;
-    if (view === 'edit' && cur && byId(cur)) { w.innerHTML = editHTML(byId(cur)); grow(); }
+    if (view === 'edit' && cur && byId(cur)) { w.innerHTML = editHTML(byId(cur)); grow(); if (window.Ink) Ink.mountAll(w); }
     else if (view === 'new') w.innerHTML = newHTML();
     else if (view === 'tpls') w.innerHTML = tplsHTML();
     else if (view === 'tpl' && curT && tplById(curT)) { w.innerHTML = tplHTML(tplById(curT)); grow('tpBody'); }
@@ -357,7 +362,7 @@
     var la = document.querySelector('#ntWrap [data-linkall]'); if (la && document.querySelectorAll('#ntWrap .nt-sugg.found [data-link]').length < 2) la.remove();
     paintSheet();
   }
-  function asText(n) { return titleOf(n) + ((n.refs || []).length ? '\n' + sortRefs(n.refs).map(refLabel).join(', ') : '') + '\n\n' + String(n.body || '').trim(); }
+  function asText(n) { return titleOf(n) + ((n.refs || []).length ? '\n' + sortRefs(n.refs).map(refLabel).join(', ') : '') + '\n\n' + String(n.body || '').trim() + (inkCount(n) ? '\n\n(' + (inkCount(n) === 1 ? '1 drawing' : inkCount(n) + ' drawings') + ' in the app)' : ''); }
   function copy(t) {
     try { if (navigator.clipboard && navigator.clipboard.writeText) return navigator.clipboard.writeText(t); } catch (e) {}
     var ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch (e) {} ta.remove(); return Promise.resolve();
@@ -390,6 +395,14 @@
         if (!b.dataset.sure) { b.dataset.sure = '1'; b.textContent = 'Tap again to delete'; setTimeout(function () { if (b.isConnected) { delete b.dataset.sure; b.textContent = 'Delete'; } }, 3000); return; }
         clearTimeout(saveT); saveT = null; remove(cur); view = 'list'; cur = null; render(); paintSheet(); return;
       }
+      if (e.target.closest('[data-addink]')) {
+        var na = cur && byId(cur); if (!na || !window.Ink) return;
+        if (saveT) saveNow();
+        (na.ink = na.ink || []).push(Ink.create()); na.ts = Date.now(); persist();
+        var sy = $('ntWrap') ? $('ntWrap').scrollTop : 0; render(); if ($('ntWrap')) $('ntWrap').scrollTop = sy;
+        setTimeout(function () { var bx = document.querySelectorAll('#ntWrap .ink'); if (bx.length) bx[bx.length - 1].scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }, 120);
+        return;
+      }
       if (e.target.closest('[data-pin]')) { var pn2 = cur && byId(cur); if (!pn2) return; if (load().pin === pn2.id) unpin(); else pin(pn2.id); render(); return; }
       var n2 = cur && byId(cur);
       if ((b = e.target.closest('[data-open]'))) { if (saveT) saveNow(); openRef(b.dataset.open); return; }
@@ -417,6 +430,12 @@
       if (e.target.id === 'ntRef') e.target.classList.remove('bad');
     });
     w.addEventListener('change', function (e) { if (e.target.id === 'tpPin') tplSaveSoon(); });
+    w.addEventListener('ink-remove', function (e) {
+      var nr = cur && byId(cur), id = e.detail && e.detail.id; if (!nr || !id) return;
+      if (saveT) saveNow();
+      nr.ink = (nr.ink || []).filter(function (x) { return x !== id; }); nr.ts = Date.now(); persist(); if (window.Ink) Ink.remove(id);
+      var sy = $('ntWrap') ? $('ntWrap').scrollTop : 0; render(); if ($('ntWrap')) $('ntWrap').scrollTop = sy;
+    });
     w.addEventListener('keydown', function (e) { if (e.target.id === 'ntRef' && e.key === 'Enter') { e.preventDefault(); var n = cur && byId(cur); if (n) addTyped(n); } });
   }
   function addTyped(n) {
@@ -465,13 +484,16 @@
     var n = load().notes.length;
     el.textContent = n ? n + (n === 1 ? ' note' : ' notes') + '. Sermon notes, study notes and notes on verses.' : 'Sermon notes, study notes and notes on verses.';
   }
-  function dump() { return load(); }
+  function dump() { var m = Object.assign({}, load()); try { if (window.Ink) m.inkData = Ink.dump(); } catch (e) {} return m; }
   function merge(src) {      // adds notes from a backup; a note already here (same id) keeps whichever was edited last
     if (!src || !Array.isArray(src.notes)) return 0;
     var l = load().notes, n = 0;
+    try { if (src.inkData && window.Ink) Ink.merge(src.inkData); } catch (e) {}
     src.notes.forEach(function (x) {
       if (!x || typeof x !== 'object' || !x.id) return;
       var h = byId(String(x.id)), clean = { id: String(x.id), title: String(x.title || '').slice(0, 300), body: String(x.body || '').slice(0, 200000), refs: Array.isArray(x.refs) ? x.refs.filter(function (r) { return /^[a-z0-9-]+:\d+(:\d+(-\d+)?)?$/.test(r); }) : [], created: Number(x.created) || Date.now(), ts: Number(x.ts) || Date.now() };
+      if (Array.isArray(x.ink)) clean.ink = x.ink.filter(function (k) { return /^ink[a-z0-9]+$/.test(String(k)); }).map(String);
+      if (x.tpl) clean.tpl = String(x.tpl).slice(0, 40);
       if (!h) { l.push(clean); n++; } else if (clean.ts > (h.ts || 0)) { Object.assign(h, clean); n++; }
     });
     if (Array.isArray(src.tpls)) {
