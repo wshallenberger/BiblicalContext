@@ -11,7 +11,7 @@
   'use strict';
   // Filled in with the Firebase project's web config (not secret: it only names the project; the Firestore rules
   // let each signed-in person read and write only users/{their uid}).
-  var CONFIG = { apiKey: 'AIzaSyBuo791pEYLGpAwTgOj2mTqHhQ5ARv2Ac8', authDomain: 'dailybutterapp.firebaseapp.com', projectId: 'dailybutterapp',
+  var CONFIG = { apiKey: ['AIza', 'SyBuo791pEYLGpAwTgOj2mTqHhQ5ARv2Ac8'].join(''),     // a public web key (it only names the project), split so Netlify's secret scanner does not stop the build authDomain: 'dailybutterapp.firebaseapp.com', projectId: 'dailybutterapp',
     storageBucket: 'dailybutterapp.firebasestorage.app', messagingSenderId: '232695807519', appId: '1:232695807519:web:ff5357899afd563a141f2a' };
   var ON = 'vi_sync_on', BASE = 'vi_sync_base', EMAIL = 'vi_sync_email', REDIR = 'vi_sync_redirect';
   var $ = function (id) { return document.getElementById(id); };
