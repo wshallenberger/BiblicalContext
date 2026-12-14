@@ -58,6 +58,22 @@
     }
     return out;
   }
+  // r210: every reference written in the note is linked. Only ones written with a capital (John 3:16, not 'mark 2')
+  // and on one line count, so ordinary words don't turn into links.
+  function refSpans(text) {
+    var re = refRe(), out = [], m, t = String(text || ''); re.lastIndex = 0;
+    while ((m = re.exec(t))) {
+      var lead = m[0].search(/[A-Za-z0-9]/), first = m[0].charAt(lead);
+      if (/\n/.test(m[0].slice(lead))) { re.lastIndex = m.index + lead + 1; continue; }
+      if (!/[A-Z0-9]/.test(first)) continue;
+      var sl = slugFor(m[1]); if (!sl) continue;
+      var c = Number(m[2]); if (!c || c > (Bk.chapters(sl) || 150)) continue;
+      var k = sl + ':' + c + (m[3] ? ':' + Number(m[3]) + (m[4] && Number(m[4]) > Number(m[3]) ? '-' + Number(m[4]) : '') : '');
+      out.push({ s: m.index + lead, e: m.index + m[0].length, k: k });
+    }
+    return out;
+  }
+  function bodyRefs(text) { var o = []; refSpans(text).forEach(function (x) { if (o.indexOf(x.k) < 0) o.push(x.k); }); return o; }
   function covers(ref, b, c, v) {      // does a link cover this verse? (a whole-chapter link counts too)
     var p = String(ref).split(':'); if (p[0] !== b || Number(p[1]) !== Number(c)) return false;
     if (!p[2]) return true;
@@ -166,10 +182,7 @@
         return '<span class="nt-pc"><button type="button" class="lb" data-open="' + esc(r) + '">' + esc(refLabel(r)) + '</button><button type="button" class="ok" data-ok="' + esc(r) + '" aria-label="Add ' + esc(refLabel(r)) + '">✓</button><button type="button" class="no" data-no="' + esc(r) + '" aria-label="Skip ' + esc(refLabel(r)) + '">×</button></span>';
       }).join('') + '</div>' : '<p class="nt-pe">Chapters and verses you open in Read will show up here. Tap ✓ to add one to this note.</p>') + '</div>';
   }
-  function paintPend() {
-    var d = $('ntPend'), n = cur && byId(cur); if (!d || !n || n.id !== load().pin) return;
-    d.outerHTML = pendHTML(n);
-  }
+  function paintPend() { var n = cur && byId(cur); if (n && n.id === load().pin) paintBody(); }
   var ICON_PIN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h6l-1 6 4 3v2H6v-2l4-3z"/><path d="M12 15v6"/></svg>';
   function notesShowing() {
     var el = $('screen-notes'); if (!el) return false;
@@ -249,25 +262,19 @@
   var ICON_INK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/><path d="M13 20h7"/></svg>';
   function inkCount(n) { return (n.ink || []).length; }
   function editHTML(n) {
-    var found = findRefs(n.body).filter(function (r) { return (n.refs || []).indexOf(r) < 0; });
     var pn = n.id === load().pin;
-    var here = pn ? [] : hereRefs().filter(function (r) { return (n.refs || []).indexOf(r) < 0; });
     return '<div class="nt-ehead"><button type="button" class="nt-back" data-back>‹ Notes</button><span class="nt-st" id="ntSt">' + (ok ? 'Saved' : 'Not saved') + '</span>' +
       '<button type="button" class="nt-pin' + (pn ? ' on' : '') + '" data-pin aria-pressed="' + pn + '">' + ICON_PIN + (pn ? 'Kept open' : 'Keep open') + '</button>' +
       '<button type="button" class="nt-del" data-del>Delete</button></div>' +
       '<input class="nt-title" id="ntTitle" placeholder="Title" value="' + esc(n.title) + '" aria-label="Title">' +
       '<p class="nt-meta">' + esc('Started ' + dateOf(n.created) + (n.ts !== n.created ? ' · edited ' + dateOf(n.ts) : '')) + '</p>' +
-      '<div class="nt-links"><p class="nt-lh">' + ICON.link + 'Linked verses</p><div class="nt-chips" id="ntChips">' + (chips(n.refs, true) || '<span class="nt-none">None yet</span>') + '</div>' +
-        '<div class="nt-add"><input id="ntRef" placeholder="Add a verse, e.g. John 3:16 or Acts 2:38-41" aria-label="Add a verse" autocomplete="off"><button type="button" data-addref>Link</button></div>' +
-        (pn ? pendHTML(n) : '') +
-        (here.length ? '<div class="nt-sugg">' + here.map(function (r) { return '<button type="button" data-link="' + esc(r) + '">+ ' + esc(refLabel(r)) + '</button>'; }).join('') + '</div>' : '') +
-        (found.length ? '<div class="nt-sugg found"><span>In your note:</span>' + found.map(function (r) { return '<button type="button" data-link="' + esc(r) + '">+ ' + esc(refLabel(r)) + '</button>'; }).join('') + (found.length > 1 ? '<button type="button" class="all" data-linkall>Link all</button>' : '') + '</div>' : '') +
-      '</div>' +
-      '<textarea class="nt-body" id="ntBody" placeholder="Write here. Verse references you type, like Romans 2:4, can be linked with one tap." aria-label="Note">' + esc(n.body) + '</textarea>' +
+      '<div class="nt-bw" id="ntBw"><div class="nt-mir" id="ntMir" aria-hidden="true"></div>' +
+        '<textarea class="nt-body" id="ntBody" placeholder="Write here. Any verse you write, like Romans 2:4, is linked to this note." aria-label="Note">' + esc(n.body) + '</textarea>' +
+        '<div class="nt-ghost" id="ntGhost" hidden></div></div>' +
       (n.ink || []).map(function (id) { return '<div class="ink" data-ink="' + esc(id) + '"></div>'; }).join('') +
       '<button type="button" class="nt-addink" data-addink>' + ICON_INK + ((n.ink || []).length ? 'Add another drawing' : 'Add a drawing') + '<span>Handwriting stays as you wrote it</span></button>' +
       '<div class="nt-tools"><button type="button" data-copy>Copy as text</button><button type="button" data-astpl>Save as a template</button></div>' +
-      (pn ? '' : '<p class="nt-pinhelp">Tap <b>Keep open</b> while you follow along in a sermon or study. A button to get back here stays on screen, and verses you open in Read show up here to add.</p>');
+      (pn ? '' : '<p class="nt-pinhelp">Tap <b>Keep open</b> while you follow along in a sermon or study. A button to get back here stays on screen, and verses you open in Read show up faded in it. Tap one to add it.</p>');
   }
 
   // template chooser and editor
@@ -305,12 +312,73 @@
   }
   function render() {
     var w = $('ntWrap'); if (!w) return;
-    if (view === 'edit' && cur && byId(cur)) { w.innerHTML = editHTML(byId(cur)); grow(); if (window.Ink) Ink.mountAll(w); }
+    if (view === 'edit' && cur && byId(cur)) { migrate(byId(cur)); w.innerHTML = editHTML(byId(cur)); grow(); paintBody(); if (window.Ink) Ink.mountAll(w); }
     else if (view === 'new') w.innerHTML = newHTML();
     else if (view === 'tpls') w.innerHTML = tplsHTML();
     else if (view === 'tpl' && curT && tplById(curT)) { w.innerHTML = tplHTML(tplById(curT)); grow('tpBody'); }
     else { view = 'list'; cur = null; w.innerHTML = listHTML(); }
     pill();
+  }
+  // ---------- r210: verses live in the note text ----------
+  // Links made before r210 that the text doesn't mention are written at the end of the note once, so nothing is lost.
+  function migrate(n) {
+    var inText = bodyRefs(n.body), miss = (n.refs || []).filter(function (r) { return inText.indexOf(r) < 0; });
+    if (!miss.length) return;
+    var b = String(n.body || '');
+    n.body = (b.trim() ? b.replace(/\s*$/, '') + '\n\n' : '') + sortRefs(miss).map(refLabel).join(' · ') + '\n';
+    n.refs = bodyRefs(n.body); persist();
+  }
+  function syncRefs(n) {
+    var r = bodyRefs(n.body), same = r.length === (n.refs || []).length && r.every(function (x) { return n.refs.indexOf(x) >= 0; });
+    n.refs = r;
+    if (n.id === load().pin) { var m = load(); m.sug = (m.sug || []).filter(function (x) { return r.indexOf(x) < 0; }); }
+    if (!same) { try { paintSheet(); } catch (e) {} pill(); }
+  }
+  var skip = [], lastPos = null;
+  function ghostRefs(n) {     // faded verses to add: what you read while the note is kept open, otherwise what Read has open now
+    var have = bodyRefs(n.body), m = load();
+    var src = n.id === m.pin ? (m.sug || []) : hereRefs();
+    return src.filter(function (r) {
+      if (have.indexOf(r) >= 0 || skip.indexOf(r) >= 0) return false;
+      var p = r.split(':');
+      return !have.some(function (h) { return p[2] ? covers(h, p[0], p[1], Number(p[2])) : h.indexOf(r + ':') === 0; });
+    }).slice(0, 3);
+  }
+  function paintBody(typing) {     // while you type, only the highlights update; the faded verses come back when you pause
+    if (typing && typing.type) typing = false;
+    var t = $('ntBody'), mir = $('ntMir'), gh = $('ntGhost'), n = cur && byId(cur); if (!t || !mir || !n) return;
+    var txt = t.value, focused = document.activeElement === t;
+    var pos = focused ? t.selectionEnd : txt.length; if (focused) lastPos = pos;
+    var sp = refSpans(txt), h = '', at = 0, inRef = null;
+    sp.forEach(function (x) {
+      if (focused && pos >= x.s && pos <= x.e) inRef = x;
+      h += piece(at, x.s) + '<mark>' + piece(x.s, x.e) + '</mark>'; at = x.e;
+    });
+    h += piece(at, txt.length) + '\u200b';
+    function piece(a, b) {      // escaped text from a to b, with the caret marker dropped in where the cursor is
+      if (pos >= a && pos < b) return esc(txt.slice(a, pos)) + '<i class="nt-cm"></i>' + esc(txt.slice(pos, b));
+      if (pos === b && b === txt.length && a <= b) return esc(txt.slice(a, b)) + '<i class="nt-cm"></i>';
+      return esc(txt.slice(a, b));
+    }
+    mir.innerHTML = h;
+    var list = ghostRefs(n), bits = '';
+    if (inRef) bits += '<button type="button" class="ng-open" data-open="' + esc(inRef.k) + '">Open ' + esc(refLabel(inRef.k)) + ' \u203a</button>';
+    bits += list.map(function (r) { return '<span class="ng-s"><button type="button" class="ng-add" data-ins="' + esc(r) + '">+ ' + esc(refLabel(r)) + '</button><button type="button" class="ng-x" data-no="' + esc(r) + '" aria-label="Not this one">\u00d7</button></span>'; }).join('');
+    if (!bits || typing === true) { gh.hidden = true; gh.innerHTML = ''; return; }
+    gh.innerHTML = bits; gh.hidden = false;
+    var cm = mir.querySelector('.nt-cm'), lh = parseFloat(getComputedStyle(t).lineHeight) || 26;
+    var top = (cm ? cm.offsetTop : t.offsetHeight - 50) + lh + 2, w = $('ntBw').clientWidth, gw = gh.offsetWidth;
+    var left = Math.max(10, Math.min((cm ? cm.offsetLeft : 15) - 4, w - gw - 10));
+    gh.style.top = top + 'px'; gh.style.left = left + 'px';
+  }
+  function insertRef(r) {
+    var t = $('ntBody'), n = cur && byId(cur); if (!t || !n) return;
+    var v = t.value, p = lastPos == null ? v.length : Math.min(lastPos, v.length);
+    var before = v.slice(0, p), lab = refLabel(r);
+    var add = (before && !/\s$/.test(before) ? ' ' : '') + lab + (/^\s/.test(v.slice(p)) ? '' : ' ');
+    t.value = before + add + v.slice(p); lastPos = p + add.length;
+    try { t.focus({ preventScroll: true }); t.setSelectionRange(lastPos, lastPos); } catch (e) {}
+    grow(); saveNow(); paintBody();
   }
   function grow(id) { var t = $(id || 'ntBody'); if (!t) return; t.style.height = 'auto'; t.style.height = Math.max(260, t.scrollHeight + 4) + 'px'; }
   function open(id) { view = 'edit'; cur = id; render(); var w = $('ntWrap'); if (w) w.scrollTop = 0; }
@@ -339,8 +407,7 @@
     var n = cur && byId(cur); if (!n) return;
     var t = $('ntTitle'), b = $('ntBody');
     if (t) n.title = t.value; if (b) n.body = b.value;
-    touch(n); persist(); status(ok ? 'Saved' : 'Not saved');
-    refreshSugg(n);
+    syncRefs(n); touch(n); persist(); status(ok ? 'Saved' : 'Not saved');
   }
   function refreshSugg(n) {    // keep the "In your note" suggestions up to date without redrawing the text box
     var box = document.querySelector('#ntWrap .nt-links'); if (!box) return;
@@ -407,6 +474,13 @@
       var n2 = cur && byId(cur);
       if ((b = e.target.closest('[data-open]'))) { if (saveT) saveNow(); openRef(b.dataset.open); return; }
       if (!n2) return;
+      if ((b = e.target.closest('[data-ins]'))) { insertRef(b.dataset.ins); return; }
+      if ((b = e.target.closest('.nt-ghost [data-no]'))) {
+        var rn = b.dataset.no;
+        if (n2.id === load().pin) { var m5 = load(); m5.sug = (m5.sug || []).filter(function (r) { return r !== rn; }); (m5.dis = m5.dis || []).push(rn); persist(); pill(); } else skip.push(rn);
+        paintBody(); var tb = $('ntBody'); if (tb && lastPos != null && document.activeElement !== tb) { try { tb.focus({ preventScroll: true }); tb.setSelectionRange(lastPos, lastPos); } catch (x) {} }
+        return;
+      }
       if ((b = e.target.closest('[data-unlink]'))) { n2.refs = (n2.refs || []).filter(function (r) { return r !== b.dataset.unlink; }); touch(n2); persist(); var c = $('ntChips'); if (c) c.innerHTML = chips(n2.refs, true) || '<span class="nt-none">None yet</span>'; refreshSugg(n2); paintSheet(); return; }
       if ((b = e.target.closest('[data-link]'))) { link(n2, [b.dataset.link]); return; }
       if (e.target.closest('[data-linkall]')) { link(n2, findRefs(n2.body)); return; }
@@ -423,13 +497,19 @@
     });
     w.addEventListener('input', function (e) {
       if (e.target.id === 'ntQ') { q = e.target.value; var pos = e.target.selectionStart; render(); var i = $('ntQ'); if (i) { i.focus(); try { i.setSelectionRange(pos, pos); } catch (x) {} } return; }
-      if (e.target.id === 'ntBody') grow();
+      if (e.target.id === 'ntBody') { grow(); paintBody(true); clearTimeout(paintBody._t); paintBody._t = setTimeout(function () { paintBody._t = null; paintBody(); }, 700); }
       if (e.target.id === 'ntBody' || e.target.id === 'ntTitle') saveSoon();
       if (e.target.id === 'tpBody') grow('tpBody');
       if (/^tp(Name|Title|Body|Pin)$/.test(e.target.id)) tplSaveSoon();
       if (e.target.id === 'ntRef') e.target.classList.remove('bad');
     });
     w.addEventListener('change', function (e) { if (e.target.id === 'tpPin') tplSaveSoon(); });
+    // the faded verses follow the cursor; tapping one must not take the cursor out of the note
+    w.addEventListener('mousedown', function (e) { if (e.target.closest('.nt-ghost')) e.preventDefault(); });
+    w.addEventListener('focusin', function (e) { if (e.target.id === 'ntBody') paintBody(); });
+    w.addEventListener('focusout', function (e) { if (e.target.id === 'ntBody') setTimeout(function () { if (document.activeElement !== $('ntBody')) paintBody(); }, 180); });
+    document.addEventListener('selectionchange', function () { var t = $('ntBody'); if (t && document.activeElement === t && !paintBody._t) paintBody._t = setTimeout(function () { paintBody._t = null; paintBody(); }, 40); });
+    window.addEventListener('resize', function () { if ($('ntBody')) paintBody(); });
     w.addEventListener('ink-remove', function (e) {
       var nr = cur && byId(cur), id = e.detail && e.detail.id; if (!nr || !id) return;
       if (saveT) saveNow();
@@ -462,13 +542,13 @@
   }
   function newForVerse() {
     if (!sheetCtx) return;
-    var s = sheetCtx, n = create([s.b + ':' + s.c + ':' + s.v]);
-    goNotes(n.id);
+    var s = sheetCtx, k = s.b + ':' + s.c + ':' + s.v, n = create([k], '', refLabel(k) + '\n');
+    goNotes(n.id, true);
   }
-  function goNotes(id) {
+  function goNotes(id, fresh) {
     try { goToScreen('notes'); } catch (e) {}
     if (id) open(id); else { view = 'list'; render(); }
-    if (id) setTimeout(function () { var t = $('ntBody'); if (t && !String((byId(id) || {}).body || '').trim()) t.focus(); }, 80);
+    if (id) setTimeout(function () { var t = $('ntBody'); if (t && (fresh || !String((byId(id) || {}).body || '').trim())) { t.focus(); try { t.setSelectionRange(t.value.length, t.value.length); } catch (e) {} } }, 80);
   }
   document.addEventListener('click', function (e) {
     var b;

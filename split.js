@@ -58,7 +58,7 @@
       '<p class="sm-h">Layout</p>' +
       '<div class="sm-seg"><button type="button" data-lay="full" class="' + (on ? '' : 'on') + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="5" width="16" height="14" rx="2.5"/></svg>Full screen</button>' +
       '<button type="button" data-lay="split" class="' + (on ? 'on' : '') + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><path d="M12 5v14"/></svg>Side by side</button></div>' +
-      (on ? '<p class="sm-note">Drag the line between the sides to change their widths, and use each side’s own round buttons to change what it shows.</p>'
+      (on ? '<button type="button" class="sm-swap" data-swap>\u21c4 Swap sides</button><p class="sm-note">Drag the line between the sides to change their widths, and use each side’s own round buttons to change what it shows.</p>'
         : '<p class="sm-note">Side by side shows two views at once, like Read beside the Chapter Deep Dive or your Notes.</p>') +
       '<p class="sm-h sm-h2">Zoom</p><div class="sm-zoom"><button type="button" data-z="-1" aria-label="Zoom out">\u2212</button><b aria-live="polite">' + Math.round(Z * 100) + '%</b><button type="button" data-z="1" aria-label="Zoom in">+</button>' +
       '<button type="button" class="sm-zr" data-z="0"' + (Z === 1 ? ' disabled' : '') + '>Reset</button></div>';
@@ -76,7 +76,7 @@
     if ((b = e.target.closest('[data-lay]'))) { setOn(b.dataset.lay === 'split'); drawMenu(); return; }
     if ((b = e.target.closest('[data-w]'))) { S.ratio = Number(b.dataset.w); save(); apply(); drawMenu(); return; }
     if ((b = e.target.closest('[data-z]'))) { zoomStep(Number(b.dataset.z)); drawMenu(); return; }
-    if (e.target.closest('[data-swap]')) { var t = S.l; S.l = S.r; S.r = t; S.f = other(S.f); save(); apply(); drawMenu(); return; }
+    if (e.target.closest('[data-swap]')) { var t = S.l; S.l = S.r; S.r = t; S.f = other(S.f); if (sheetSide) sheetSide = other(sheetSide); save(); apply(); drawMenu(); return; }
   });
   menu.addEventListener('change', function (e) {
     var s = e.target.closest('select[data-side]'); if (!s) return;
@@ -158,17 +158,27 @@
     clearTimeout(apply._t); apply._t = setTimeout(function () { window.dispatchEvent(new Event('resize')); try { if (window.mapMain) mapMain.resize(); } catch (e) {} }, 60);
   }
 
-  // the Verse Inspector opens over the side that isn't the reader, so the text stays in view
+  // r210: the Verse Inspector opens over the side you are using (the one in front) and stays on that side while open
+  var sheetSide = null;
   function placeSheet() {
     var sh = $('sheet'); if (!sh) return;
-    if (!isOn() || (S.l !== 'read' && S.r !== 'read')) { ph.classList.remove('split-sheet'); return; }
-    var readSide = S.l === 'read' ? 'l' : 'r', pane = $('screen-' + S[other(readSide)]);
+    if (!isOn()) { ph.classList.remove('split-sheet'); sheetSide = null; return; }
+    if (!sh.classList.contains('open') || !sheetSide) sheetSide = S.f;
+    var pane = $('screen-' + S[sheetSide]);
     if (!pane) return;
     var a = ph.getBoundingClientRect(), r = pane.getBoundingClientRect();
     ph.style.setProperty('--sxl', (r.left - a.left) + 'px');
     ph.style.setProperty('--sxw', r.width + 'px');
     ph.classList.add('split-sheet');
   }
+  (function () {
+    var sh = $('sheet'); if (!sh || !window.MutationObserver) return;
+    var was = sh.classList.contains('open');
+    new MutationObserver(function () {
+      var o = sh.classList.contains('open'); if (o === was) return; was = o;
+      if (o) { sheetSide = null; placeSheet(); }
+    }).observe(sh, { attributes: true, attributeFilter: ['class'] });
+  })();
 
   // touching a side brings it to the front (its own round buttons and the Verse Inspector act on it)
   function front(side) {

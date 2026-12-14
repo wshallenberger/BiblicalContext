@@ -5046,6 +5046,21 @@
   .nt-sugg button.all{ border-style:solid; font-weight:600; }
   .nt-body{ display:block; width:100%; min-height:260px; resize:none; overflow:hidden; padding:14px 15px; border:1px solid var(--line); border-radius:14px; background:var(--ink-raised); color:var(--parchment); outline:none; font:16px/1.65 'Literata',serif; }
   .nt-body:focus, .nt-title:focus + .nt-meta{ border-color:rgba(var(--gold-rgb),.7); }
+  /* r210: verses are linked right in the note text (highlighted), and verses to add show faded under the cursor */
+  .nt-bw{ position:relative; }
+  .nt-bw .nt-body{ position:relative; z-index:1; background:transparent; padding-bottom:48px; white-space:pre-wrap; overflow-wrap:break-word; word-break:normal; }
+  .nt-mir{ position:absolute; inset:0; z-index:0; box-sizing:border-box; padding:14px 15px 48px; border:1px solid transparent; border-radius:14px; background:var(--ink-raised);
+    font:16px/1.65 'Literata',serif; color:transparent; white-space:pre-wrap; overflow-wrap:break-word; word-break:normal; overflow:hidden; pointer-events:none; }
+  .nt-mir mark{ color:transparent; background:rgba(var(--gold-rgb),.16); border-radius:4px; box-shadow:inset 0 -1.5px 0 rgba(var(--gold-rgb),.75); }
+  .nt-mir .nt-cm{ display:inline-block; width:0; height:1em; }
+  .nt-ghost{ position:absolute; z-index:2; display:flex; flex-wrap:nowrap; gap:6px; max-width:calc(100% - 20px); overflow-x:auto; scrollbar-width:none; padding:2px; animation:ngIn .18s ease; }
+  .nt-ghost::-webkit-scrollbar{ display:none; }
+  @keyframes ngIn{ from{ opacity:0; transform:translateY(-3px); } }
+  .nt-ghost .ng-s{ display:inline-flex; align-items:center; border:1px dashed rgba(var(--gold-rgb),.6); border-radius:999px; flex:none; background:var(--ink-raised); box-shadow:0 0 0 3px var(--ink-raised); }
+  .nt-ghost .ng-s > *{ opacity:.62; } .nt-ghost .ng-s:hover > *{ opacity:1; }
+    .nt-ghost .ng-add{ border:0; background:none; padding:4px 4px 4px 10px; color:var(--gold); font:500 13px 'IBM Plex Sans',sans-serif; cursor:pointer; }
+  .nt-ghost .ng-x{ border:0; background:none; padding:4px 9px 4px 4px; color:var(--parchment-dim); font:15px/1 'IBM Plex Sans',sans-serif; cursor:pointer; }
+  .nt-ghost .ng-open{ flex:none; border:1px solid rgba(var(--gold-rgb),.55); border-radius:999px; background:var(--ink-raised); box-shadow:0 0 0 3px var(--ink-raised); padding:4px 11px; color:var(--gold); font:600 12.5px 'IBM Plex Sans',sans-serif; cursor:pointer; }
   .nt-tools{ display:flex; gap:8px; margin:10px 0 0; }
   .nt-tools button{ border:1px solid var(--line); border-radius:999px; background:none; padding:7px 13px; color:var(--parchment); font:500 13px 'IBM Plex Sans',sans-serif; cursor:pointer; }
   /* r203: Account and sync (sync.js) */
