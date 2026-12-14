@@ -339,8 +339,8 @@
       try { ViSettings.loadFonts(); } catch (e) {}
       var F = (window.ViSettings && ViSettings.fonts) || [];
       m.innerHTML =
-        '<div class="rv-row"><span>Layout</span>' + seg('layout', [['verses', 'Verses'], ['reader', 'Reader’s']]) + '</div>' +
-        '<p class="rv-hint">Reader’s: no verse numbers, the text in paragraphs and poetry lines.</p>' +
+        '<div class="rv-row rv-col"><span>Layout</span>' + seg('layout', [['verses', 'Normal'], ['reader', 'Reader’s'], ['notes', 'Notetaker']]) + '</div>' +
+        '<p class="rv-hint">Reader’s: no verse numbers, the text in paragraphs and poetry lines. Notetaker: write your notes in the margin beside each verse.</p>' +
         '<div class="rv-row"><span>Kinds of writing</span>' + seg('genre', [['off', 'Off'], ['on', 'On']]) + '</div>' +
         '<p class="rv-hint">Colors each passage by its kind: story, poetry, speech, law, prophecy and more.</p>' +
         '<div class="rv-pg" id="rvPoetry" hidden><div class="rv-row"><span>Poetry guide</span>' + seg('poetry', [['off', 'Off'], ['on', 'On']]) + '</div>' +

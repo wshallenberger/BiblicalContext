@@ -45,7 +45,7 @@
       redletter: o.redletter === 'off' ? 'off' : 'on',
       resetpos: o.resetpos === 'off' ? 'off' : 'on',
       navhide: o.navhide === 'off' ? 'off' : 'on',
-      layout: o.layout === 'reader' ? 'reader' : 'verses',
+      layout: o.layout === 'reader' || o.layout === 'notes' ? o.layout : 'verses',   // r208: Normal (verses), Reader's, Notetaker
       poetry: o.pgv !== 2 ? 'on' : (o.poetry === 'off' ? 'off' : 'on'),   // r181: the guide's colours are on for everyone once, then the reader's choice
       pgv: 2,
       genre: o.genre === 'on' ? 'on' : 'off',          // r182: colours by kind of writing, off unless chosen
@@ -76,6 +76,7 @@
     ['cm', 'gr', 'cp', 'gl'].forEach(function (t) { document.body.classList.toggle('no-sx-' + t, st.vtabs.indexOf(t) >= 0); });
     document.body.classList.toggle('no-navhide', st.navhide === 'off');
     document.body.classList.toggle('rd-mode', st.layout === 'reader');
+    document.body.classList.toggle('rd-notes', st.layout === 'notes');
     document.body.classList.toggle('pg-on', st.poetry === 'on');
     if (st.navhide === 'off') { var phn = document.querySelector('.phone'); if (phn) phn.classList.remove('nav-dock'); }
   }

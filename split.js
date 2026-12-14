@@ -58,14 +58,7 @@
       '<p class="sm-h">Layout</p>' +
       '<div class="sm-seg"><button type="button" data-lay="full" class="' + (on ? '' : 'on') + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="5" width="16" height="14" rx="2.5"/></svg>Full screen</button>' +
       '<button type="button" data-lay="split" class="' + (on ? 'on' : '') + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><path d="M12 5v14"/></svg>Side by side</button></div>' +
-      (on ?
-        '<label class="sm-row"><span>Left</span><select data-side="l">' + opts(S.l) + '</select></label>' +
-        '<label class="sm-row"><span>Right</span><select data-side="r">' + opts(S.r) + '</select></label>' +
-        '<div class="sm-row"><span>Widths</span><div class="sm-w">' +
-          [[0.34, '⅓ · ⅔'], [0.5, '½ · ½'], [0.66, '⅔ · ⅓']].map(function (w) { return '<button type="button" data-w="' + w[0] + '" class="' + (Math.abs(S.ratio - w[0]) < 0.03 ? 'on' : '') + '">' + w[1] + '</button>'; }).join('') +
-        '</div></div>' +
-        '<button type="button" class="sm-swap" data-swap>⇄ Swap sides</button>' +
-        '<p class="sm-note">Drag the line between the sides to fine-tune. Each side has its own round buttons.</p>'
+      (on ? '<p class="sm-note">Drag the line between the sides to change their widths, and use each side’s own round buttons to change what it shows.</p>'
         : '<p class="sm-note">Side by side shows two views at once, like Read beside the Chapter Deep Dive or your Notes.</p>') +
       '<p class="sm-h sm-h2">Zoom</p><div class="sm-zoom"><button type="button" data-z="-1" aria-label="Zoom out">\u2212</button><b aria-live="polite">' + Math.round(Z * 100) + '%</b><button type="button" data-z="1" aria-label="Zoom in">+</button>' +
       '<button type="button" class="sm-zr" data-z="0"' + (Z === 1 ? ' disabled' : '') + '>Reset</button></div>';
@@ -107,6 +100,7 @@
     }
     if (S[other(S.f)] === name) S.f = other(S.f);                  // already showing on the other side: bring that side forward
     S[S.f] = name; save();
+    undock(S.f);
     origGo(name);
     apply();
   }
@@ -212,10 +206,19 @@
       front('r'); fwd = true; try { real.click(); } finally { fwd = false; }
     });
   }
+  // r208: each row shrinks and drops down with its own side's scrolling (app.js calls this instead of docking both)
+  function dockSide(t, on) {
+    if (!nav || !nav2 || !isOn()) return;
+    var sc = t && t.closest && t.closest('.screen'); if (!sc) return;
+    var n = sc.id.replace('screen-', ''), el = n === S.l ? nav : n === S.r ? nav2 : null; if (!el) return;
+    var keep = (window.NAV_RESERVE || []).indexOf(n) >= 0;               // map, timeline and word heatmap keep their row as it is
+    el.classList.toggle('nd', !!on && !keep);
+  }
+  function undock(side) { var el = side === 'l' ? nav : nav2; if (el) el.classList.remove('nd'); }
   // put each row under its own side, smaller when a side is narrow (the right row keeps clear of the layout button)
   function placeNavs() {
     if (!nav || !nav2) return;
-    if (!isOn()) { nav.style.left = nav.style.right = nav.style.transform = ''; return; }
+    if (!isOn()) { nav.style.left = nav.style.right = nav.style.transform = ''; nav.classList.remove('nd'); nav2.classList.remove('nd'); return; }
     var a = ph.getBoundingClientRect();
     [[nav, $('screen-' + S.l), 24], [nav2, $('screen-' + S.r), 170]].forEach(function (x) {
       var el = x[0], pane = x[1]; if (!pane) return;
@@ -254,7 +257,7 @@
   });
 
   window.addEventListener('resize', function () { clearTimeout(window._splitR); window._splitR = setTimeout(function () { apply(); }, 120); });
-  window.Split = { on: isOn, set: setOn, show: show, state: function () { return S; }, views: VIEWS };
+  window.Split = { on: isOn, set: setOn, show: show, dock: dockSide, state: function () { return S; }, views: VIEWS };
   // start once the app has opened its first screen
   setTimeout(function () { apply(); if (isOn()) { renderSide(S.l === currentScreen ? S.r : S.l); } }, 600);
 })();

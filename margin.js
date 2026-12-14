@@ -1,0 +1,74 @@
+/* margin.js — r208: the Notetaker layout. The chapter keeps its verse numbers, and the margin beside each verse holds
+ * your notes on that verse (the same verse notes as the Chapter Deep Dive's Notes tab, kept in vi_notes_v1 and synced).
+ * Wide reading area: a notes column beside the text. Narrow (phone, or one side of side by side): each verse's notes sit
+ * under it, and a small "Add a note" line opens a new one. */
+(function () {
+  'use strict';
+  function on() { try { return ViSettings.get().layout === 'notes'; } catch (e) { return false; } }
+  function key() { return currentBook + ':' + currentChapterNum; }
+  function grow(ta) { ta.style.height = 'auto'; ta.style.height = Math.max(ta.scrollHeight, 34) + 'px'; }
+  function field(n, rec) {
+    var ta = document.createElement('textarea');
+    ta.className = 'mn-ta'; ta.rows = 1; ta.value = rec ? rec.t : ''; ta.placeholder = 'Note on verse ' + n;
+    ta.setAttribute('aria-label', 'Your note on verse ' + n);
+    if (rec) ta.dataset.id = rec.id;
+    requestAnimationFrame(function () { grow(ta); });
+    return ta;
+  }
+  function addBtn(n) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'mn-add'; b.innerHTML = '<span aria-hidden="true">+</span> Add a note';
+    b.setAttribute('aria-label', 'Add a note on verse ' + n);
+    return b;
+  }
+  function apply() {
+    var list = document.getElementById('verseList'); if (!list) return;
+    Array.prototype.forEach.call(list.querySelectorAll('.mn'), function (x) { x.remove(); });
+    list.classList.toggle('mn-on', on());
+    if (!on() || typeof noteRec !== 'function') return;
+    var rec = noteRec(key(), false), by = {};
+    ((rec && rec.v) || []).forEach(function (x) { (by[x.n] = by[x.n] || []).push(x); });
+    Array.prototype.forEach.call(list.querySelectorAll('p.verse[data-verse]'), function (p) {
+      var n = Number(p.dataset.verse), cell = document.createElement('div'), mine = (by[n] || []).sort(function (a, b) { return a.ts - b.ts; });
+      cell.className = 'mn' + (mine.length ? '' : ' mn-empty'); cell.dataset.v = n;
+      mine.forEach(function (x) { cell.appendChild(field(n, x)); });
+      cell.appendChild(addBtn(n));
+      p.parentNode.insertBefore(cell, p.nextSibling);
+    });
+  }
+  // saving: a short pause after typing, and again when leaving the field
+  var timers = {};
+  function save(ta) {
+    var n = Number(ta.closest('.mn').dataset.v), k = key(), all = notesLoad(), r = noteRec(k, true), t = ta.value;
+    r.v = r.v || [];
+    var x = ta.dataset.id ? r.v.filter(function (y) { return y.id === ta.dataset.id; })[0] : null;
+    if (!t.trim()) { if (x) r.v.splice(r.v.indexOf(x), 1); delete ta.dataset.id; }
+    else if (x) { x.t = t; x.ts = Date.now(); }
+    else { x = { id: 'n' + Date.now() + Math.random().toString(36).slice(2, 6), n: n, t: t, ts: Date.now() }; r.v.push(x); ta.dataset.id = x.id; }
+    if (!(r.c && r.c.trim()) && !r.v.length) delete all[k];
+    notesSave();
+  }
+  document.addEventListener('input', function (ev) {
+    var ta = ev.target; if (!ta.classList || !ta.classList.contains('mn-ta')) return;
+    grow(ta);
+    var id = ta.dataset.id || ta; clearTimeout(timers[id]);
+    timers[id] = setTimeout(function () { save(ta); }, 400);
+  });
+  document.addEventListener('focusout', function (ev) {
+    var ta = ev.target; if (!ta.classList || !ta.classList.contains('mn-ta')) return;
+    save(ta);
+    if (!ta.value.trim()) {
+      var cell = ta.closest('.mn'); ta.remove();
+      if (cell && !cell.querySelector('.mn-ta')) cell.classList.add('mn-empty');
+    }
+  });
+  document.addEventListener('click', function (ev) {
+    var b = ev.target.closest && ev.target.closest('#verseList .mn-add, #verseList .mn-empty'); if (!b) return;
+    var cell = b.closest('.mn'); if (!cell || ev.target.closest('.mn-ta')) return;
+    var empty = cell.querySelector('.mn-ta:not([data-id])');
+    if (!empty) { empty = field(Number(cell.dataset.v)); cell.insertBefore(empty, cell.querySelector('.mn-add')); }
+    cell.classList.remove('mn-empty');
+    empty.focus();
+  });
+  window.MN = { apply: apply, on: on };
+})();

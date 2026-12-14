@@ -859,6 +859,11 @@ function navReserve(name) {
     if (t.closest('#hmFeed, .lc-vm, .sheet, .folder-tabs, #folderTabs, .vt-menu, .th-scroll')) return;
     if (t.scrollHeight - t.clientHeight < 90) return;                       // only real vertical scrollers
     const y = t.scrollTop;
+    if (ph.classList.contains('split') && window.Split && Split.dock) {     // r208: side by side, each row of circles follows its own side
+      ph.classList.remove('nav-dock');
+      if (!document.body.classList.contains('no-navhide')) { if (y > 30) Split.dock(t, true); else if (y <= 10) Split.dock(t, false); }
+      return;
+    }
     if (y > 30) dock(true); else if (y <= 10) dock(false);                  // off the top: small round icons; back at the top: the bar
   }, { capture: true, passive: true });
 })();
@@ -2508,6 +2513,7 @@ function renderChapter() {
   try { if (window.Plans) Plans.afterRender(currentBook, currentChapterNum); } catch (e) { /* plans are optional */ }
   try { if (window.RM) RM.after(currentBook, currentChapterNum); } catch (e) { /* the poetry guide is optional */ }
   try { if (window.GV) GV.onChapter(currentBook, currentChapterNum); } catch (e) { /* the glossary is optional */ }
+  try { if (window.MN) MN.apply(); } catch (e) { /* the Notetaker margin is optional */ }
 }
 
 // ---------- Summary sheet ----------
@@ -3263,9 +3269,9 @@ function revealIn(el) {
     while (p && !p.classList.contains('phone') && p !== document.body) {
       const oy = getComputedStyle(p).overflowY;
       if ((oy === 'auto' || oy === 'scroll') && p.scrollHeight > p.clientHeight + 1) {
-        const pr = p.getBoundingClientRect(), er = el.getBoundingClientRect();
+        const pr = p.getBoundingClientRect(), er = el.getBoundingClientRect(), pt = parseFloat(getComputedStyle(p).scrollPaddingTop) || 0;   // r208: Read's top bar floats over the text
         if (er.bottom > pr.bottom - 6) p.scrollBy({ top: er.bottom - pr.bottom + 12, behavior: 'smooth' });
-        else if (er.top < pr.top + 6) p.scrollBy({ top: er.top - pr.top - 12, behavior: 'smooth' });
+        else if (er.top < pr.top + pt + 6) p.scrollBy({ top: er.top - pr.top - pt - 12, behavior: 'smooth' });
         return;
       }
       p = p.parentElement;
@@ -6087,6 +6093,11 @@ init();
 (function () {
   const rd = document.getElementById('reader'), sc = document.getElementById('screen-read'); if (!rd || !sc) return;
   let on = false, raf = 0;
+  // r208: the bar floats over the text (frosted when scrolled); the text starts below the bar's full height
+  const top = sc.querySelector('.rd-top');
+  const meas = () => { if (!on && top && top.offsetHeight) sc.style.setProperty('--rdtop', top.offsetHeight + 'px'); };
+  try { new ResizeObserver(meas).observe(top); } catch (e) { window.addEventListener('resize', meas); }
+  meas();
   const set = v => {
     if (v === on) return;
     if (v) { const b = document.getElementById('rdView'); if (b && b.getAttribute('aria-expanded') === 'true') return; }   // never hide an open menu's button

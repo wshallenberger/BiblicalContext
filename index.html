@@ -528,6 +528,9 @@
   .bcp-c{ aspect-ratio:1; border-radius:9px; border:1px solid var(--line); background:var(--ink); color:var(--parchment); font:500 14px 'IBM Plex Sans',sans-serif; cursor:pointer; }
   .bcp-c.cur{ border-color:var(--gold); color:var(--gold); background:rgba(var(--gold-rgb),.12); }
   .bcp-c:disabled{ opacity:.3; cursor:default; }
+  /* r208: on a tablet or computer the chapter buttons stay small (about 50px) instead of six huge blocks across the screen */
+  html.tab .bcp-grid, html.tab .pick-grid{ grid-template-columns:repeat(auto-fill, minmax(50px, 1fr)); gap:6px; }
+  html.tab .bcp-c, html.tab .pick-ch{ border-radius:8px; font-size:15px; }
   /* the one passage button that replaces a pair of selects */
   .rd-pass{ flex:1 1 auto; min-width:0; display:flex; align-items:center; justify-content:space-between; gap:6px; background:var(--ink-raised); color:var(--parchment); border:1px solid var(--line); border-radius:8px; font:600 12.5px 'IBM Plex Sans',sans-serif; padding:7px 9px 7px 11px; cursor:pointer; text-align:left; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
   .rd-pass svg{ flex:none; width:12px; height:12px; color:var(--gold); }
@@ -4140,6 +4143,8 @@
   .rv-row{ margin:0 0 9px; }
   .rv-row > span{ font-weight:600; }
   .rv-col{ flex-direction:column; align-items:stretch; gap:6px; }
+  .rv-col > .rv-seg{ display:flex; }
+  .rv-col > .rv-seg button{ flex:1; }
   .rv-sep{ height:1px; background:var(--line); margin:4px -12px 12px; }
   .rv-pg{ background:rgba(var(--gold-rgb),.07); border:1px solid rgba(var(--gold-rgb),.25); border-radius:10px; padding:9px 10px 8px; margin:0 0 12px; }
   .rv-pg .rv-hint{ margin-bottom:8px; }
@@ -4296,6 +4301,34 @@
   .phone.nav-dock .bottom-nav > :nth-child(4){ transform:translate(calc(var(--st) * -1), var(--dy)) scale(.69); }
   .phone.nav-dock .bottom-nav > :nth-child(5){ transform:translate(calc(var(--st) * -2), var(--dy)) scale(.69); }
   .phone.nav-dock .bottom-nav .nav-btn svg, .phone.nav-dock .bottom-nav .nav-center-circle svg{ transform:translateY(6px) scale(1.3); }
+  /* r208: Notetaker layout (margin.js): notes beside each verse when the reading area is wide, under it when narrow */
+  body.rd-notes #reader{ container-type:inline-size; }
+  html.tab body.rd-notes .reader{ padding-left:max(24px, calc((100% - 1080px) / 2)); padding-right:max(24px, calc((100% - 1080px) / 2)); }
+  .mn{ margin:-4px 0 12px; }
+  .mn-ta{ display:block; width:100%; box-sizing:border-box; min-height:34px; margin:0 0 6px; padding:7px 10px; resize:none; overflow:hidden; border:1px solid rgba(var(--gold-rgb),.35); border-radius:10px; background:color-mix(in srgb, var(--gold) 7%, var(--ink-raised)); color:var(--parchment); font:14px/1.45 'IBM Plex Sans',sans-serif; }
+  .mn-ta:focus{ outline:none; border-color:var(--gold); box-shadow:0 0 0 3px rgba(var(--gold-rgb),.15); }
+  .mn-add{ display:inline-flex; align-items:center; gap:4px; padding:2px 6px; border:0; border-radius:8px; background:none; color:var(--gold); font:600 12px 'IBM Plex Sans',sans-serif; cursor:pointer; opacity:.55; }
+  .mn-add span{ font-size:15px; line-height:1; }
+  .mn-add:hover, .mn-add:focus-visible{ opacity:1; background:rgba(var(--gold-rgb),.1); }
+  .mn:not(.mn-empty) .mn-add{ opacity:.4; }
+  @container (min-width: 860px){
+    #verseList.mn-on{ display:grid; grid-template-columns:minmax(0, 1fr) minmax(230px, 300px); column-gap:34px; align-items:start; }
+    #verseList.mn-on > *{ grid-column:1; }
+    #verseList.mn-on > .mn{ grid-column:2; margin:0; padding:2px 0 8px 14px; border-left:1px dashed rgba(var(--gold-rgb),.28); align-self:stretch; }
+    #verseList.mn-on > .mn-empty .mn-add{ opacity:0; transition:opacity .15s ease; }
+    #verseList.mn-on > .mn-empty:hover .mn-add, #verseList.mn-on > .mn-empty .mn-add:focus-visible{ opacity:.8; }
+    #verseList.mn-on > .mn-empty{ cursor:text; }
+  }
+  /* r208: side by side, each row of circles docks with its own side (split.js puts .nd on the row) */
+  .phone.split .bottom-nav.nd > :nth-child(1){ transform:translate(calc(var(--st) * 2), var(--dy)) scale(.69); }
+  .phone.split .bottom-nav.nd > :nth-child(2){ transform:translate(var(--st), var(--dy)) scale(.69); }
+  .phone.split .bottom-nav.nd > :nth-child(3){ transform:translate(0, var(--dy)) scale(.69); }
+  .phone.split .bottom-nav.nd > :nth-child(4){ transform:translate(calc(var(--st) * -1), var(--dy)) scale(.69); }
+  .phone.split .bottom-nav.nd > :nth-child(5){ transform:translate(calc(var(--st) * -2), var(--dy)) scale(.69); }
+  .phone.split .bottom-nav.nd .nav-btn svg, .phone.split .bottom-nav.nd .nav-center-circle svg{ transform:translateY(6px) scale(1.3); }
+  .phone.split .bottom-nav.nd .nav-btn span, .phone.split .bottom-nav.nd .nav-btn-center span{ opacity:0; transition:opacity .12s ease; }
+  html .phone.split .bottom-nav.nd .nav-glass{ border-color:transparent; }
+  html .phone.split .bottom-nav.nd .nav-btn.active .nav-glass, html .phone.split .bottom-nav.nd .nav-btn-center:has(.active) .nav-glass{ border-color:rgba(var(--gold-rgb),.8); }
   .phone::after{ transition:opacity .25s ease, transform .45s cubic-bezier(.3,1.15,.4,1); }
   .phone.nav-dock::after{ transform:translateY(22px); }
   .hm-ck-sec{ width:100%; transform:scaleX(0); transform-origin:0 50%; transition:transform 1s linear; }
@@ -4752,6 +4785,16 @@
   #screen-read.rd-compact .rd-top .vt-menuwrap{ transform:translate(-14px,-1px) scale(.86); opacity:.7; }
   #screen-read.rd-compact .rd-top .rv-wrap, #screen-read.rd-compact .rd-top .rd-search{ opacity:0; transform:translateY(-14px) scale(.85); pointer-events:none; visibility:hidden; transition:transform .3s cubic-bezier(.2,.7,.2,1), opacity .22s ease, visibility 0s linear .3s; }
   @media (prefers-reduced-motion: reduce){ #screen-read .rd-top, #screen-read .rd-top > *{ transition:none !important; } }
+  /* r208: the top bar floats over the text. Scrolled, it turns see-through and frosted, and the passage and version stay fully readable */
+  #screen-read{ position:relative; }
+  #screen-read .rd-top{ position:absolute; top:0; left:0; right:0; z-index:6; background-color:var(--ink); }
+  #reader{ scroll-padding-top:var(--rdtop, 56px); }
+  #reader::before{ content:''; display:block; height:var(--rdtop, 56px); margin-top:-4px; }
+  #screen-read.rd-compact .rd-top{ background-color:color-mix(in srgb, var(--ink) 62%, transparent); -webkit-backdrop-filter:blur(14px) saturate(1.4); backdrop-filter:blur(14px) saturate(1.4); border-bottom-color:rgba(var(--gold-rgb),.18); box-shadow:0 6px 16px -14px rgba(var(--shadow-rgb),.6); }
+  #screen-read.rd-compact .rd-top .rd-passw, #screen-read.rd-compact .rd-top .vt-menuwrap{ opacity:1; }
+  /* the same frosted look for bars that stay stuck to the top while a page scrolls under them */
+  .gl-letters{ background-color:color-mix(in srgb, var(--ink) 70%, transparent); -webkit-backdrop-filter:blur(14px) saturate(1.4); backdrop-filter:blur(14px) saturate(1.4); }
+  .wk-bar, .ink-bar{ background-color:color-mix(in srgb, var(--ink-raised) 72%, transparent); -webkit-backdrop-filter:blur(14px) saturate(1.4); backdrop-filter:blur(14px) saturate(1.4); }
   /* r181: Prayers to Pray, each person's prayers fold away */
   details.pr-sec{ margin:0 0 10px; border:1px solid var(--line); border-radius:12px; background:var(--ink-raised); padding:0; }
   details.pr-sec > summary.pr-h{ list-style:none; cursor:pointer; position:relative; margin:0; padding:12px 40px 12px 14px; border-left:4px solid var(--c); border-radius:11px; -webkit-tap-highlight-color:transparent; }
@@ -5702,7 +5745,7 @@
             <div class="st-seg" data-key="lh" role="group" aria-label="Line spacing"><button type="button" data-v="tight">Tight</button><button type="button" data-v="normal">Normal</button><button type="button" data-v="roomy">Roomy</button></div>
           </div>
           <div class="st-row"><span class="st-l">Layout</span>
-            <div class="st-seg" data-key="layout" role="group" aria-label="Layout"><button type="button" data-v="verses">Verses</button><button type="button" data-v="reader">Reader&rsquo;s</button></div>
+            <div class="st-seg" data-key="layout" role="group" aria-label="Layout"><button type="button" data-v="verses">Normal</button><button type="button" data-v="reader">Reader&rsquo;s</button><button type="button" data-v="notes">Notetaker</button></div>
           </div>
           <div class="st-row"><span class="st-l">Glossary highlights</span>
             <div class="st-seg" data-key="gloss" role="group" aria-label="Glossary highlights"><button type="button" data-v="always">Always on</button><button type="button" data-v="off">Off</button></div>
@@ -5711,7 +5754,7 @@
           <div class="st-row"><span class="st-l"><span class="wj">Words of Jesus</span> in red</span>
             <div class="st-seg" data-key="redletter" role="group" aria-label="Words of Jesus in red"><button type="button" data-v="on">On</button><button type="button" data-v="off">Off</button></div>
           </div>
-          <p class="st-hint">Applies to the Bible text in Read and in the verse card. Red letters show in the BSB. Reader&rsquo;s layout drops the verse numbers and sets the text in paragraphs and poetry lines, like a book. On a poem with a guide, the view button above the chapter can color its structure.</p>
+          <p class="st-hint">Applies to the Bible text in Read and in the verse card. Red letters show in the BSB. Reader&rsquo;s layout drops the verse numbers and sets the text in paragraphs and poetry lines, like a book. Notetaker leaves room in the margin beside each verse for your own notes. On a poem with a guide, the view button above the chapter can color its structure.</p>
         </section>
 
         <section class="st-card st-fold">
@@ -5843,6 +5886,7 @@
 <script src="genealogy.js"></script>
 <script src="viz.js"></script>
 <script src="rmode.js"></script>
+<script src="margin.js"></script>
 <script src="poetryviz.js"></script>
 <script src="journeys.js"></script>
 <script src="commentary.js"></script>
