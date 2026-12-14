@@ -2184,7 +2184,7 @@
    "d": "c. 701 BC",
    "c": "a",
    "r": "2 Kings 18-19; Isaiah 36-37",
-   "sum": "King Hezekiah prays when Assyria surrounds Jerusalem, and the city is spared.",
+   "sum": "Sennacherib takes the fortified cities of Judah and sends his field commander to Jerusalem. King Hezekiah spreads the Assyrian letter before the LORD and prays, and the city is spared (Isaiah 36-37).",
    "bk": [
     [
      11,
@@ -2200,6 +2200,63 @@
      18,
      76,
      76
+    ]
+   ],
+   "ev": 820,
+   "go": [
+    "isaiah",
+    36,
+    1
+   ]
+  },
+  {
+   "id": "is_illness",
+   "s": "divided",
+   "z": 2,
+   "t": "Hezekiah’s illness and recovery",
+   "d": "c. 701 BC",
+   "c": "a",
+   "r": "Isaiah 38; 2 Kings 20",
+   "sum": "Hezekiah is told he will die, prays with tears, and is given fifteen more years, with the sign of the shadow going back on the stairway of Ahaz (Isaiah 38:5-8).",
+   "ev": 822,
+   "go": [
+    "isaiah",
+    38,
+    1
+   ],
+   "bk": [
+    [
+     22,
+     38,
+     38
+    ],
+    [
+     11,
+     20,
+     20
+    ]
+   ]
+  },
+  {
+   "id": "is_envoys",
+   "s": "divided",
+   "z": 2,
+   "t": "Envoys from Babylon",
+   "d": "c. 703-701 BC",
+   "c": "a",
+   "r": "Isaiah 39; 2 Kings 20",
+   "sum": "Merodach-baladan of Babylon sends envoys to Hezekiah, who shows them all his treasures. Isaiah foretells that everything will be carried off to Babylon (Isaiah 39:6).",
+   "ev": 823,
+   "go": [
+    "isaiah",
+    39,
+    1
+   ],
+   "bk": [
+    [
+     22,
+     39,
+     39
     ]
    ]
   },
@@ -2334,6 +2391,29 @@
      26,
      1,
      6
+    ]
+   ]
+  },
+  {
+   "id": "is_comfort",
+   "s": "exile",
+   "z": 2,
+   "t": "“Comfort, comfort My people”",
+   "d": "c. 550-539 BC (debated)",
+   "c": "a",
+   "r": "Isaiah 40-48",
+   "sum": "Isaiah 40-48 speaks to the exiles in Babylon: their time of service is over, God will make a highway home, and He names Cyrus as the one who will set them free. Many date these chapters near the end of the exile; others to Isaiah’s own day.",
+   "ev": 824,
+   "go": [
+    "isaiah",
+    40,
+    1
+   ],
+   "bk": [
+    [
+     22,
+     40,
+     48
     ]
    ]
   },
