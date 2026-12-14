@@ -4924,6 +4924,9 @@
   .phone.split .split-div::after{ content:''; position:absolute; inset:0 -8px; }
   .phone.split .screen.pane-r{ order:3; flex:1 1 0; }
   .phone.split .screen.pane-front::after{ content:''; position:absolute; left:0; right:0; top:0; height:2px; background:var(--gold); z-index:20; pointer-events:none; }
+  .phone .bottom-nav.nav-r{ display:none; }
+  .phone.split .bottom-nav.nav-r{ display:flex; }
+  .phone.split .bottom-nav{ transform-origin:50% 100%; }
   .phone.split-dragging{ user-select:none; cursor:col-resize; }
   .phone.split-dragging iframe, .phone.split-dragging canvas{ pointer-events:none; }
   /* side by side: the reader keeps its own column; the Verse Inspector covers the other side */

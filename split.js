@@ -1,6 +1,6 @@
 /* r196: Split view for a sideways tablet and a computer.
  * One view full screen, or two views side by side: any view on either side, a divider to drag, swap sides,
- * and quick widths. The side you last touched is "in front": the round buttons at the bottom change that side.
+ * and quick widths. Each side has its own round buttons (r206); the side you last touched is "in front" (gold line on top).
  * Saved in localStorage 'vi_split'. Only offered where html.tab-side is set (see the script at the top of index.html). */
 (function () {
   'use strict';
@@ -65,7 +65,7 @@
           [[0.34, '⅓ · ⅔'], [0.5, '½ · ½'], [0.66, '⅔ · ⅓']].map(function (w) { return '<button type="button" data-w="' + w[0] + '" class="' + (Math.abs(S.ratio - w[0]) < 0.03 ? 'on' : '') + '">' + w[1] + '</button>'; }).join('') +
         '</div></div>' +
         '<button type="button" class="sm-swap" data-swap>⇄ Swap sides</button>' +
-        '<p class="sm-note">Drag the line between the sides to fine-tune. The round buttons below change the side you last touched (gold line on top).</p>'
+        '<p class="sm-note">Drag the line between the sides to fine-tune. Each side has its own round buttons.</p>'
         : '<p class="sm-note">Side by side shows two views at once, like Read beside the Chapter Deep Dive or your Notes.</p>') +
       '<p class="sm-h sm-h2">Zoom</p><div class="sm-zoom"><button type="button" data-z="-1" aria-label="Zoom out">\u2212</button><b aria-live="polite">' + Math.round(Z * 100) + '%</b><button type="button" data-z="1" aria-label="Zoom in">+</button>' +
       '<button type="button" class="sm-zr" data-z="0"' + (Z === 1 ? ' disabled' : '') + '>Reset</button></div>';
@@ -160,7 +160,7 @@
       s.classList.toggle('pane-r', on && n === S.r);
       s.classList.toggle('pane-front', on && n === S[S.f]);
     });
-    placeSheet();
+    placeSheet(); placeNavs();
     clearTimeout(apply._t); apply._t = setTimeout(function () { window.dispatchEvent(new Event('resize')); try { if (window.mapMain) mapMain.resize(); } catch (e) {} }, 60);
   }
 
@@ -176,22 +176,58 @@
     ph.classList.add('split-sheet');
   }
 
-  // touching a side brings it to the front (the round buttons then change that side)
-  area.addEventListener('pointerdown', function (e) {
-    if (!isOn()) return;
-    var s = e.target.closest('.screen'); if (!s) return;
-    var n = s.id.replace('screen-', ''), side = n === S.l ? 'l' : n === S.r ? 'r' : null;
-    if (!side || side === S.f) return;
+  // touching a side brings it to the front (its own round buttons and the Verse Inspector act on it)
+  function front(side) {
+    if (!isOn() || side === S.f) return;
+    var n = S[side], s = $('screen-' + n); if (!s) return;
     S.f = side; save();
     try { leaveScreen(currentScreen); } catch (x) {}
     currentScreen = n;
     Array.prototype.forEach.call(area.querySelectorAll('.screen'), function (x) { x.classList.toggle('active', x === s); });
     try { navReserve(n); } catch (x) {}
     try { Home.go(n, n); } catch (x) {}
-    document.querySelectorAll('.nav-btn, .nav-btn-center button').forEach(function (b) { b.classList.toggle('active', !!window.Home && b.dataset.nav === Home.group(n)); });
     try { tlApplyWide(); } catch (x) {}
     apply();
+  }
+  area.addEventListener('pointerdown', function (e) {
+    if (!isOn()) return;
+    var s = e.target.closest('.screen'); if (!s) return;
+    var n = s.id.replace('screen-', ''), side = n === S.l ? 'l' : n === S.r ? 'r' : null;
+    if (side) front(side);
   }, true);
+
+  // r206: each side has its own round buttons. The left row is the app's own; the right row is a copy that
+  // brings its side to the front and then presses the same button on the real row.
+  var nav = document.querySelector('.bottom-nav'), nav2 = null, fwd = false;
+  if (nav) {
+    nav2 = nav.cloneNode(true);
+    nav2.classList.add('nav-r'); nav2.setAttribute('aria-label', 'Main, right side');
+    Array.prototype.forEach.call(nav2.querySelectorAll('[id]'), function (x) { x.removeAttribute('id'); });
+    nav.parentNode.insertBefore(nav2, nav.nextSibling);
+    nav.addEventListener('click', function (e) { if (!fwd && isOn() && e.target.closest('[data-nav]')) front('l'); }, true);
+    nav2.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-nav]'); if (!b) return;
+      e.preventDefault(); e.stopPropagation();
+      var real = nav.querySelector('[data-nav="' + b.dataset.nav + '"]'); if (!real) return;
+      front('r'); fwd = true; try { real.click(); } finally { fwd = false; }
+    });
+  }
+  // put each row under its own side, smaller when a side is narrow (the right row keeps clear of the layout button)
+  function placeNavs() {
+    if (!nav || !nav2) return;
+    if (!isOn()) { nav.style.left = nav.style.right = nav.style.transform = ''; return; }
+    var a = ph.getBoundingClientRect();
+    [[nav, $('screen-' + S.l), 24], [nav2, $('screen-' + S.r), 170]].forEach(function (x) {
+      var el = x[0], pane = x[1]; if (!pane) return;
+      var r = pane.getBoundingClientRect(), k = Math.min(1, Math.max(0.6, (r.width - x[2]) / 300));
+      el.style.left = (r.left - a.left) + 'px'; el.style.right = (a.right - r.right) + 'px';
+      el.style.transform = k < 1 ? 'scale(' + k.toFixed(3) + ')' : '';
+    });
+    var g = function (n) { try { return Home.group(n); } catch (e) { return n; } };
+    var gl = g(S.l), gr = g(S.r);
+    nav.querySelectorAll('[data-nav]').forEach(function (b) { b.classList.toggle('active', b.dataset.nav === gl); });
+    nav2.querySelectorAll('[data-nav]').forEach(function (b) { b.classList.toggle('active', b.dataset.nav === gr); });
+  }
 
   // dragging the divider
   var drag = null;
@@ -204,7 +240,7 @@
     if (!drag) return;
     S.ratio = Math.max(0.25, Math.min(0.75, (e.clientX - drag.a.left) / drag.a.width));
     ph.style.setProperty('--split', String(S.ratio));
-    placeSheet();
+    placeSheet(); placeNavs();
   });
   function endDrag() { if (!drag) return; drag = null; div.classList.remove('drag'); ph.classList.remove('split-dragging'); save(); apply(); }
   div.addEventListener('pointerup', endDrag); div.addEventListener('pointercancel', endDrag); div.addEventListener('lostpointercapture', endDrag);
