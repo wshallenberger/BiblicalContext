@@ -183,9 +183,11 @@
       }).join('') + '</div>' : '<p class="nt-pe">Chapters and verses you open in Read will show up here. Tap ✓ to add one to this note.</p>') + '</div>';
   }
   function paintPend() { var n = cur && byId(cur); if (n && n.id === load().pin) paintBody(); }
+  var ICON_GEAR = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>';
   var ICON_PIN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h6l-1 6 4 3v2H6v-2l4-3z"/><path d="M12 15v6"/></svg>';
   function notesShowing() {
     var el = $('screen-notes'); if (!el) return false;
+    try { if (window.NDock && NDock.visible()) return true; } catch (e) {}
     try { if (window.Split && Split.on()) { var S = Split.state(); if (S.l === 'notes' || S.r === 'notes') return true; } } catch (e) {}
     return typeof currentScreen !== 'undefined' && currentScreen === 'notes';
   }
@@ -265,6 +267,7 @@
     var pn = n.id === load().pin;
     return '<div class="nt-ehead"><button type="button" class="nt-back" data-back>‹ Notes</button><span class="nt-st" id="ntSt">' + (ok ? 'Saved' : 'Not saved') + '</span>' +
       '<button type="button" class="nt-pin' + (pn ? ' on' : '') + '" data-pin aria-pressed="' + pn + '">' + ICON_PIN + (pn ? 'Kept open' : 'Keep open') + '</button>' +
+      '<button type="button" class="nt-gear" data-ntstyle aria-label="Note font, size and color" title="Note font, size and color">' + ICON_GEAR + '</button>' +
       '<button type="button" class="nt-del" data-del>Delete</button></div>' +
       '<input class="nt-title" id="ntTitle" placeholder="Title" value="' + esc(n.title) + '" aria-label="Title">' +
       '<p class="nt-meta">' + esc('Started ' + dateOf(n.created) + (n.ts !== n.created ? ' · edited ' + dateOf(n.ts) : '')) + '</p>' +
@@ -462,14 +465,7 @@
         if (!b.dataset.sure) { b.dataset.sure = '1'; b.textContent = 'Tap again to delete'; setTimeout(function () { if (b.isConnected) { delete b.dataset.sure; b.textContent = 'Delete'; } }, 3000); return; }
         clearTimeout(saveT); saveT = null; remove(cur); view = 'list'; cur = null; render(); paintSheet(); return;
       }
-      if (e.target.closest('[data-addink]')) {
-        var na = cur && byId(cur); if (!na || !window.Ink) return;
-        if (saveT) saveNow();
-        (na.ink = na.ink || []).push(Ink.create()); na.ts = Date.now(); persist();
-        var sy = $('ntWrap') ? $('ntWrap').scrollTop : 0; render(); if ($('ntWrap')) $('ntWrap').scrollTop = sy;
-        setTimeout(function () { var bx = document.querySelectorAll('#ntWrap .ink'); if (bx.length) bx[bx.length - 1].scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }, 120);
-        return;
-      }
+      if (e.target.closest('[data-addink]')) { addInk(); return; }
       if (e.target.closest('[data-pin]')) { var pn2 = cur && byId(cur); if (!pn2) return; if (load().pin === pn2.id) unpin(); else pin(pn2.id); render(); return; }
       var n2 = cur && byId(cur);
       if ((b = e.target.closest('[data-open]'))) { if (saveT) saveNow(); openRef(b.dataset.open); return; }
@@ -518,6 +514,20 @@
     });
     w.addEventListener('keydown', function (e) { if (e.target.id === 'ntRef' && e.key === 'Enter') { e.preventDefault(); var n = cur && byId(cur); if (n) addTyped(n); } });
   }
+  function addInk() {      // a handwriting area at the end of the note open now (r215: the pen in the notes panel too)
+    var na = view === 'edit' && cur && byId(cur);
+    if (!na) { na = create([], '', ''); view = 'edit'; cur = na.id; }
+    if (!window.Ink) return;
+    if (saveT) saveNow();
+    (na.ink = na.ink || []).push(Ink.create()); na.ts = Date.now(); persist();
+    var sy = $('ntWrap') ? $('ntWrap').scrollTop : 0; render(); if ($('ntWrap')) $('ntWrap').scrollTop = sy;
+    setTimeout(function () { var bx = document.querySelectorAll('#ntWrap .ink'); if (bx.length) bx[bx.length - 1].scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }, 120);
+  }
+  // r215: the notes panel opens on the note you were working on, or the one you edited last
+  function dockOpen() {
+    if (!(view === 'edit' && cur && byId(cur))) { var l = sorted(); if (l.length) { view = 'edit'; cur = l[0].id; } else if (view === 'edit') view = 'list'; }
+    render();
+  }
   function addTyped(n) {
     var i = $('ntRef'); if (!i) return;
     var refs = findRefs(i.value);
@@ -546,7 +556,8 @@
     goNotes(n.id, true);
   }
   function goNotes(id, fresh) {
-    try { goToScreen('notes'); } catch (e) {}
+    var dock = false; try { dock = !!(window.NDock && NDock.usable() && currentScreen !== 'notes'); } catch (e) {}
+    if (dock) { if (saveT) saveNow(); NDock.show(); } else { try { goToScreen('notes'); } catch (e) {} }
     if (id) open(id); else { view = 'list'; render(); }
     if (id) setTimeout(function () { var t = $('ntBody'); if (t && (fresh || !String((byId(id) || {}).body || '').trim())) { t.focus(); try { t.setSelectionRange(t.value.length, t.value.length); } catch (e) {} } }, 80);
   }
@@ -589,8 +600,8 @@
   function reload() {
     mem = null;
     var w = $('ntWrap'), a = document.activeElement, typing = w && a && w.contains(a) && /^(INPUT|TEXTAREA)$/.test(a.tagName);
-    try { var s = $('screen-notes'); if (s && s.classList.contains('active') && !typing) { if (view === 'edit' && cur && !byId(cur)) { view = 'list'; cur = null; } render(); } } catch (e) {}
+    try { var s = $('screen-notes'); if (s && (s.classList.contains('active') || (window.NDock && NDock.visible())) && !typing) { if (view === 'edit' && cur && !byId(cur)) { view = 'list'; cur = null; } render(); } } catch (e) {}
     try { pill(); } catch (e) {} try { paintSheet(); } catch (e) {}
   }
-  window.Notes = { pill: pill, reload: reload, render: function () { wire(); render(); }, onSheet: onSheet, open: goNotes, dump: dump, merge: merge, findRefs: findRefs, count: function () { return load().notes.length; } };
+  window.Notes = { pill: pill, reload: reload, render: function () { wire(); render(); }, dockOpen: function () { wire(); dockOpen(); }, addInk: function () { wire(); addInk(); }, onSheet: onSheet, open: goNotes, dump: dump, merge: merge, findRefs: findRefs, count: function () { return load().notes.length; } };
 })();

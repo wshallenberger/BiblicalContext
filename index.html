@@ -28,7 +28,7 @@
 <meta name="twitter:description" content="Read the Bible and dive into the setting, history, original words and commentary behind every verse.">
 <meta name="twitter:image" content="https://dailybutter.app/icons/og-logo.png?v=4">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=Noto+Serif+Hebrew:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=Noto+Serif+Hebrew:wght@400;500&family=Patrick+Hand&family=Kalam:wght@400&family=Caveat:wght@500&display=swap" rel="stylesheet">
 <link rel="preconnect" href="https://unpkg.com">
 <meta name="color-scheme" content="light dark">
 <script>/* r195: tablet view (iPad and other touch tablets): html.tab, and html.tab-side when it is wide enough for the study panel beside the text */
@@ -4323,7 +4323,7 @@
   body.rd-notes #reader{ container-type:inline-size; }
   html.tab body.rd-notes .reader{ padding-left:max(24px, calc((100% - 1080px) / 2)); padding-right:max(24px, calc((100% - 1080px) / 2)); }
   .mn{ margin:-4px 0 12px; }
-  .mn-ta{ display:block; width:100%; box-sizing:border-box; min-height:34px; margin:0 0 6px; padding:7px 10px; resize:none; overflow:hidden; border:1px solid rgba(var(--gold-rgb),.35); border-radius:10px; background:color-mix(in srgb, var(--gold) 7%, var(--ink-raised)); color:var(--parchment); font:14px/1.45 'IBM Plex Sans',sans-serif; }
+  .mn-ta{ display:block; width:100%; box-sizing:border-box; min-height:34px; margin:0 0 6px; padding:7px 10px; resize:none; overflow:hidden; border:1px solid rgba(var(--gold-rgb),.35); border-radius:10px; background:color-mix(in srgb, var(--gold) 7%, var(--ink-raised)); color:var(--ntc, var(--parchment)); font:calc(var(--nts, 16px) - 2px)/var(--ntlh, 1.45) var(--ntf, 'IBM Plex Sans'),sans-serif; }
   .mn-ta:focus{ outline:none; border-color:var(--gold); box-shadow:0 0 0 3px rgba(var(--gold-rgb),.15); }
   .mn-add{ display:inline-flex; align-items:center; gap:4px; padding:2px 6px; border:0; border-radius:8px; background:none; color:var(--gold); font:600 12px 'IBM Plex Sans',sans-serif; cursor:pointer; opacity:.55; }
   .mn-add span{ font-size:15px; line-height:1; }
@@ -5025,7 +5025,7 @@
   .nt-st{ flex:1; text-align:center; font:12px 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); }
   .nt-del{ border:1px solid var(--line); border-radius:999px; background:none; padding:6px 12px; color:var(--parchment-dim); font:500 12.5px 'IBM Plex Sans',sans-serif; cursor:pointer; }
   .nt-del[data-sure]{ color:#9b2c2c; border-color:#9b2c2c; }
-  .nt-title{ width:100%; border:0; background:none; outline:none; padding:4px 0; font:600 24px/1.25 'Literata',serif; color:var(--parchment); }
+  .nt-title{ width:100%; border:0; background:none; outline:none; padding:4px 0; font:var(--nttw, 600) 24px/1.25 var(--ntf, 'Literata'),serif; color:var(--ntc, var(--parchment)); }
   .nt-title::placeholder{ color:var(--parchment-dim); opacity:.6; }
   .nt-meta{ margin:0 0 12px; font:12px 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); }
   .nt-links{ padding:11px 12px; border:1px solid var(--line); border-radius:14px; background:var(--ink-raised); margin-bottom:12px; }
@@ -5044,13 +5044,13 @@
   .nt-sugg span{ font:12.5px 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); }
   .nt-sugg button{ border:1px dashed rgba(var(--gold-rgb),.7); border-radius:999px; background:none; padding:4px 10px; color:var(--gold); font:500 12.5px 'IBM Plex Sans',sans-serif; cursor:pointer; }
   .nt-sugg button.all{ border-style:solid; font-weight:600; }
-  .nt-body{ display:block; width:100%; min-height:260px; resize:none; overflow:hidden; padding:14px 15px; border:1px solid var(--line); border-radius:14px; background:var(--ink-raised); color:var(--parchment); outline:none; font:16px/1.65 'Literata',serif; }
+  .nt-body{ display:block; width:100%; min-height:260px; resize:none; overflow:hidden; padding:14px 15px; border:1px solid var(--line); border-radius:14px; background:var(--ink-raised); color:var(--ntc, var(--parchment)); outline:none; font:var(--nts, 16px)/var(--ntlh, 1.65) var(--ntf, 'Literata'),serif; }
   .nt-body:focus, .nt-title:focus + .nt-meta{ border-color:rgba(var(--gold-rgb),.7); }
   /* r210: verses are linked right in the note text (highlighted), and verses to add show faded under the cursor */
   .nt-bw{ position:relative; }
   .nt-bw .nt-body{ position:relative; z-index:1; background:transparent; padding-bottom:48px; white-space:pre-wrap; overflow-wrap:break-word; word-break:normal; }
   .nt-mir{ position:absolute; inset:0; z-index:0; box-sizing:border-box; padding:14px 15px 48px; border:1px solid transparent; border-radius:14px; background:var(--ink-raised);
-    font:16px/1.65 'Literata',serif; color:transparent; white-space:pre-wrap; overflow-wrap:break-word; word-break:normal; overflow:hidden; pointer-events:none; }
+    font:var(--nts, 16px)/var(--ntlh, 1.65) var(--ntf, 'Literata'),serif; color:transparent; white-space:pre-wrap; overflow-wrap:break-word; word-break:normal; overflow:hidden; pointer-events:none; }
   .nt-mir mark{ color:transparent; background:rgba(var(--gold-rgb),.16); border-radius:4px; box-shadow:inset 0 -1.5px 0 rgba(var(--gold-rgb),.75); }
   .nt-mir .nt-cm{ display:inline-block; width:0; height:1em; }
   .nt-ghost{ position:absolute; z-index:2; display:flex; flex-wrap:nowrap; gap:6px; max-width:calc(100% - 20px); overflow-x:auto; scrollbar-width:none; padding:2px; animation:ngIn .18s ease; }
@@ -5180,6 +5180,79 @@
   .sxn-card b{ display:block; font:600 13.5px 'Literata',serif; }
   .sxn-card span{ display:block; font:12.5px/1.4 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
   .sxn-more{ margin-top:6px; border:0; background:none; padding:0; color:var(--gold); font:600 12.5px 'IBM Plex Sans',sans-serif; cursor:pointer; }
+
+  /* ---------- r215: the notes panel (notedock.js) ---------- */
+  :root{ --ntc-blue:#2f4a8a; --ntc-red:#8f3030; --ntc-green:#356645; --ntc-gold:var(--gold); }
+  html[data-theme="dark"]{ --ntc-blue:#9db2e6; --ntc-red:#e59a9a; --ntc-green:#97cfa5; }
+  .rd-notes{ flex:none; width:32px; height:30px; display:grid; place-items:center; margin-left:6px; padding:0; background:none; border:1px solid var(--line); border-radius:7px; color:var(--gold); cursor:pointer; transition:transform .3s cubic-bezier(.2,.7,.2,1), opacity .22s ease, background .2s; }
+  .rd-notes svg{ width:17px; height:17px; }
+  .rd-notes.on{ background:var(--gold); border-color:var(--gold); color:var(--on-gold, #fffaf0); }
+  #screen-read.rd-compact .rd-top .rd-notes{ transform:translateY(-1px) scale(.8); opacity:.7; }
+  .nd{ position:absolute; z-index:14; display:flex; flex-direction:column; background:var(--ink); color:var(--parchment); }
+  .nd[hidden]{ display:none; }
+  .nd-head{ flex:none; display:flex; align-items:center; gap:6px; padding:8px 10px 8px 14px; border-bottom:1px solid var(--line); }
+  .nd-t{ flex:1; font:600 15px 'IBM Plex Sans',sans-serif; color:var(--parchment); }
+  .nd-ib{ flex:none; width:32px; height:32px; display:grid; place-items:center; padding:0; border:1px solid var(--line); border-radius:8px; background:var(--ink-raised); color:var(--gold); cursor:pointer; }
+  .nd-ib svg{ width:18px; height:18px; }
+  .nd-ib[aria-expanded="true"]{ border-color:var(--gold); background:rgba(var(--gold-rgb),.14); }
+  .nd-x{ font:400 22px/1 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); }
+  .nd-keep{ display:flex; align-items:center; gap:6px; margin-right:4px; font:500 12px 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); cursor:pointer; user-select:none; }
+  .nd-keep input{ position:absolute; opacity:0; width:1px; height:1px; }
+  .nd-keep i{ position:relative; width:32px; height:18px; border-radius:9px; background:var(--line); transition:background .2s; }
+  .nd-keep i::after{ content:''; position:absolute; left:2px; top:2px; width:14px; height:14px; border-radius:50%; background:#fff; transition:transform .2s; box-shadow:0 1px 2px rgba(0,0,0,.2); }
+  .nd-keep input:checked + i{ background:var(--gold); }
+  .nd-keep input:checked + i::after{ transform:translateX(14px); }
+  .nd-keep input:focus-visible + i{ outline:2px solid var(--gold); outline-offset:2px; }
+  .nd-body{ flex:1; min-height:0; display:flex; flex-direction:column; }
+  .nd .nt-wrap{ flex:1; overflow-y:auto; padding:12px 14px 30px; }
+  .nd .nt-title{ font-size:20px; }
+  .nd .nt-pin, .nd .nt-pinhelp, .nd .nt-addink, .nd .nt-gear{ display:none; }
+  .nd .nt-ehead{ margin-bottom:4px; }
+  .nd-grip i, .nd-hgrip i{ display:block; border-radius:3px; background:rgba(var(--gold-rgb),.55); }
+  .nd-hgrip{ display:none; }
+  .phone.nd-drag, .phone.nd-drag *{ user-select:none !important; }
+  .phone.nd-drag .nd, .phone.nd-drag .screen-area, .phone.nd-drag .sheet.sx{ transition:none !important; }
+  /* beside the text (a sideways tablet, a computer) */
+  .phone.nd-side .nd{ top:0; right:0; bottom:0; width:var(--ndw); border-left:1px solid var(--line); }
+  .phone.nd-side .screen-area{ margin-right:var(--ndw); }
+  .phone.nd-side .bottom-nav{ right:var(--ndw); }
+  .phone.nd-side .nd-grip{ position:absolute; left:-7px; top:0; bottom:0; width:14px; z-index:3; display:grid; place-items:center; cursor:col-resize; touch-action:none; }
+  .phone.nd-side .nd-grip i{ width:5px; height:44px; }
+  html.tab-side .phone.nd-side.side-open .reader{ padding-left:max(24px, calc((100% - 700px) / 2)); padding-right:max(24px, calc((100% - 700px) / 2)); }
+  html.tab-side .phone.nd-side.side-open #screen-read .quick-nav{ padding-right:max(14px, calc((100% - 760px) / 2)); }
+  html.tab-side .phone.nd-side.side-open .bottom-nav{ right:var(--ndw); }
+  /* the Verse Inspector opens under the notes */
+  .phone.nd-side.side-open .nd{ bottom:auto; height:calc(var(--ndsp) * 100%); }
+  .phone.nd-side.side-open .nd-hgrip{ display:grid; place-items:center; position:absolute; left:0; right:0; bottom:-8px; height:16px; z-index:20; cursor:row-resize; touch-action:none; }
+  .phone.nd-side.side-open .nd-hgrip i{ width:44px; height:5px; }
+  html.tab-side .phone.nd-side .sheet.sx{ right:0; width:var(--ndw); top:calc(var(--ndsp) * 100%); border-top:1px solid var(--line); box-shadow:none; padding-bottom:16px; }
+  /* rising from the bottom (a phone, an upright tablet) */
+  .phone.nd-bottom .nd{ z-index:7; left:0; right:0; bottom:0; height:var(--ndh); border-top:1px solid var(--line); border-radius:18px 18px 0 0; box-shadow:0 -14px 34px rgba(var(--shadow-rgb),.16); }
+  html.tab:not(.tab-side) .phone.nd-bottom .nd{ left:max(0px, calc((100% - 760px) / 2)); right:max(0px, calc((100% - 760px) / 2)); }
+  .phone.nd-bottom .nd-grip{ flex:none; height:20px; display:grid; place-items:center; cursor:row-resize; touch-action:none; }
+  .phone.nd-bottom .nd-grip i{ width:44px; height:5px; }
+  .phone.nd-bottom .nd-head{ padding-top:0; }
+  .phone.nd-bottom .nd .nt-wrap{ padding-bottom:calc(var(--navh, 68px) + 34px); }
+  .phone.nd-bottom .reader, .phone.nd-bottom .screen-area .st-wrap{ padding-bottom:calc(var(--ndhpx, 360px) + 30px); }
+  @media (max-width:340px){ .nd-keep span{ display:none; } }
+  /* the font, size and color of your notes */
+  .nd-style{ position:absolute; z-index:40; width:min(300px, calc(100% - 16px)); box-sizing:border-box; padding:12px 14px 14px; border:1px solid var(--line); border-radius:14px; background:var(--ink-raised); box-shadow:0 14px 34px rgba(var(--shadow-rgb),.22); }
+  .nd-style[hidden]{ display:none; }
+  .nds-h{ margin:10px 0 6px; font:600 10.5px 'IBM Plex Mono',monospace; letter-spacing:.1em; text-transform:uppercase; color:var(--gold); }
+  .nds-h:first-child{ margin-top:0; }
+  .nds-h span{ float:right; color:var(--parchment-dim); }
+  .nds-fonts{ display:grid; grid-template-columns:1fr 1fr; gap:6px; }
+  .nds-fonts button{ padding:7px 6px; border:1px solid var(--line); border-radius:9px; background:var(--ink); color:var(--parchment); font-size:17px; cursor:pointer; }
+  .nds-fonts button.on{ border:2px solid var(--gold); background:rgba(var(--gold-rgb),.12); padding:6px 5px; }
+  .nds-size{ display:flex; align-items:center; gap:10px; color:var(--parchment-dim); }
+  .nds-size input{ flex:1; accent-color:var(--gold); }
+  .nds-cols{ display:flex; gap:10px; }
+  .nds-cols button{ width:30px; height:30px; padding:0; border:2px solid transparent; border-radius:50%; background:none; cursor:pointer; display:grid; place-items:center; }
+  .nds-cols button i{ width:22px; height:22px; border-radius:50%; border:1px solid var(--line); }
+  .nds-cols button.on{ border-color:var(--gold); }
+  .nds-eg{ margin:12px 0 0; padding:8px 10px; border:1px dashed var(--line); border-radius:10px; font-size:19px; line-height:1.4; }
+  .nt-gear{ flex:none; width:32px; height:30px; display:grid; place-items:center; padding:0; border:1px solid var(--line); border-radius:999px; background:none; color:var(--gold); cursor:pointer; }
+  .nt-gear svg{ width:16px; height:16px; }
 </style>
 </head>
 <body>
@@ -5929,5 +6002,6 @@
 <script src="pwa.js"></script>
 <script src="app.js"></script>
 <script src="split.js"></script>
+<script src="notedock.js"></script>
 </body>
 </html>
