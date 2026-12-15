@@ -2806,14 +2806,26 @@ const cmCache = {};
 const cmBookCache = {};
 let cmSeq = 0, cmTabSeq = 0, cmTabVerse = 1, cmTabKey = '';
 // One file per Gospel (data/mix/<book>.json, keyed by chapter); falls back to the older per-chapter files.
+// The second layer: more voices (Old Testament commentators, F. W. Boreham), one small file per chapter, listed in its index
+let cm2IndexP = null;
+function cm2Index() { return cm2IndexP || (cm2IndexP = fetch('data/mix2/index.json').then(r => (r.ok ? r.json() : {})).catch(() => { cm2IndexP = null; return {}; })); }
+function cm2Has(ix, slug, chap) { return Object.keys(ix || {}).some(k => ix[k] && ix[k].b && ix[k].b[slug] && ix[k].b[slug][String(chap)]); }
+function cmMerge(a, b) {
+  if (!b) return a; if (!a) return b;
+  const out = Object.assign({}, a);
+  Object.keys(b).forEach(v => { if (/^\d+$/.test(v)) out[v] = (Array.isArray(a[v]) ? a[v] : []).concat(b[v] || []); });
+  return out;
+}
 function loadCommentary(slug, chap) {
   const key = slug + '/' + chap;
   if (!(key in cmCache)) {
     if (!(slug in cmBookCache)) cmBookCache[slug] = fetch(`data/mix/${slug}.json`).then(r => (r.ok ? r.json() : null)).catch(() => null);
-    cmCache[key] = cmBookCache[slug].then(book => {
+    const first = cmBookCache[slug].then(book => {
       if (book && book[String(chap)]) return book[String(chap)];
       return fetch(`data/mix/${slug}/${chap}.json`).then(r => (r.ok ? r.json() : null)).catch(() => null);
     });
+    const second = cm2Index().then(ix => (cm2Has(ix, slug, chap) ? fetch(`data/mix2/${slug}/${chap}.json`).then(r => (r.ok ? r.json() : null)).catch(() => null) : null));
+    cmCache[key] = Promise.all([first, second]).then(([a, b]) => cmMerge(a, b));
   }
   return cmCache[key].then(r => sumP().then(() => cmFilter(r)));
 }
@@ -2841,6 +2853,11 @@ function cmVoiceKey(who, kind) {
   if (/Kramer|Expedition/.test(w)) return 'kramer';
   if (/Begg/.test(w)) return 'begg';
   if (/Stott/.test(w)) return 'stott';
+  if (/Keil/.test(w)) return 'keil';
+  if (/Jamieson|Fausset/.test(w)) return 'jfb';
+  if (/Clarke/.test(w)) return 'clarke';
+  if (/Calvin/.test(w)) return 'calvin';
+  if (/Boreham/.test(w)) return 'boreham';
   return '';
 }
 function cmHidden() { try { return (window.ViSettings && ViSettings.hidden) ? ViSettings.hidden() : []; } catch (e) { return []; } }
@@ -2849,10 +2866,12 @@ function cmFav() { try { return (window.ViSettings && ViSettings.get().fav) || [
 // Without favorites (and after them) this order leads: Piper, Begg, Henry, Barclay, MacArthur. Joel Kramer comes last:
 // his work is best for archaeology, and it is in the Glossary and the map.
 const CM_DEFAULT = ['piper', 'begg', 'henry', 'barclay', 'macarthur'];
+const CM_OT = ['jfb', 'spurgeon', 'clarke', 'keil', 'calvin'];      // Old Testament commentators, in the order the verse card prefers them
 function cmRankOf(e) {
   const k = cmVoiceKey(e[1], e[0]), f = cmFav().indexOf(k);
   if (f >= 0) return f;
   const d = CM_DEFAULT.indexOf(k); if (d >= 0) return 100 + d;
+  const o = CM_OT.indexOf(k); if (o >= 0) return 150 + o;
   if (k === 'kramer') return 900;
   return e[0] === 'e' ? 300 : 200;
 }
@@ -2872,7 +2891,7 @@ function cmForVerse(ch, v) {
     if (!here && !(sp && sp[0] <= v && v <= sp[1])) return;
     seen[id] = 1; pool.push({ e, here, w: sp ? sp[1] - sp[0] : (here ? 0 : 99) });
   }));
-  const words = e => !(e[7] !== 'c' && (e[1] === 'John Piper' || e[1] === 'Charles Spurgeon' || e[7] === 't')) || !!(SUM[e[4]] && SUM[e[4]].s);
+  const words = e => !(e[7] !== 'c' && e[7] !== 'x' && (e[1] === 'John Piper' || e[1] === 'Charles Spurgeon' || e[7] === 't')) || !!(SUM[e[4]] && SUM[e[4]].s);
   const best = {};
   pool.forEach(p => {
     const k = cmVoiceKey(p.e[1], p.e[0]) || p.e[1], b = best[k];
@@ -2903,6 +2922,8 @@ function cmLinkLabel(e) {
   if (/truthforlife/.test(u)) return 'Listen to the sermon ↗';
   if (/ivpress/.test(u)) return 'See the book ↗';
   if (/preceptaustin/.test(u)) return 'Read Spurgeon\'s commentary ↗';
+  if (/studylight/.test(u)) return 'Read the full commentary ↗';
+  if (/archive\.org/.test(u)) return 'Read the chapter ↗';
   if (/spurgeon/.test(u)) return 'Read the sermon ↗';
   if (/gospelinlife/.test(u)) return /book-of-the-bible/.test(u) ? 'See his sermons on this chapter ↗' : 'Listen or read on Gospel in Life ↗';
   if (/coe22\.com/.test(u)) return 'Watch the sermon ↗';
@@ -2995,7 +3016,7 @@ function drawCommentary(box, entries, openFirst, showCredit, cap, focus) {
   const rawSum = e => SUM[e[4]] || null;
   const sumOf = e => { const x = rawSum(e); return x && x.s ? x : null; };
   const who = e => { const x = rawSum(e); return escHtml(x && x.by ? x.by : (cmShort[e[1]] || e[1])); };
-  const isTitle = e => e[7] !== 'c' && (e[1] === 'John Piper' || e[1] === 'Charles Spurgeon' || e[7] === 't');
+  const isTitle = e => e[7] !== 'c' && e[7] !== 'x' && (e[1] === 'John Piper' || e[1] === 'Charles Spurgeon' || e[7] === 't');
   // A sermon or episode with only a title: say in a line what it is and which verses it covers
   const subOf = e => {
     if (!isTitle(e) || sumOf(e)) return '';
@@ -3017,7 +3038,8 @@ function drawCommentary(box, entries, openFirst, showCredit, cap, focus) {
     const e = list[i];
     const body = e[6] && e[0] === 'm' && /Guzik/.test(e[1]) ? `<p class="cm-dtitle">${escHtml(e[6])}</p><p>${escHtml(e[3])}</p>` : isTitle(e) ? `<p class="cm-dtitle">${escHtml(e[3])}</p>` + (sumOf(e) ? `<p>${escHtml(sumOf(e).s)}</p>` : '') + (linkBlurb(e, rawSum(e)) ? `<p class="${sumOf(e) ? 'cm-dsrc' : 'cm-dblurb'}">${escHtml(linkBlurb(e, rawSum(e)))}</p>` : '') : `<p>${escHtml(e[3])}</p>`;
     detail.innerHTML = `<div class="cm-dh ${e[0]}"><b>${who(e)}</b><span>${escHtml(e[2])}${e[5] ? ' · ' + escHtml(e[5]) : ''}</span></div>${body}` +
-      (e[4] ? `<a class="cm-link" href="${escHtml(e[4])}" target="_blank" rel="noopener">${cmLinkLabel(e)}</a>` : '');
+      (e[4] ? `<a class="cm-link" href="${escHtml(e[4])}" target="_blank" rel="noopener">${cmLinkLabel(e)}</a>` : '') +
+      (/^https:\/\//.test(e[8] || '') ? `<a class="cm-link" href="${escHtml(e[8])}" target="_blank" rel="noopener">Listen to the chapter (LibriVox) ↗</a>` : '');
     detail.style.display = '';
   };
   // Verse sheet: the tapped tile slides to the top-left and opens, the others fade away; tap it again to go back.
@@ -3088,7 +3110,6 @@ async function renderSheetCommentary(verseNum) {
   const ents = cmForVerse(data, verseNum);
   if (!ents || !ents.length) {
     box.innerHTML = '<p class="sx-empty">No commentary is written for this exact verse yet. Open the Chapter Deep Dive for the notes on the whole chapter.</p>';
-    try { if (window.Boreham) Boreham.sheet(box, currentBook, currentChapterNum, verseNum, () => seq === cmSeq); } catch (e) { /* Boreham is optional */ }
     return;
   }
   box.innerHTML = '<div class="cm-body"></div>';
@@ -3096,7 +3117,6 @@ async function renderSheetCommentary(verseNum) {
   // the verse card shows four voices; Study > Commentary has every voice on this verse
   box.insertAdjacentHTML('beforeend', `<button type="button" class="cm-all-btn" data-cmall="${verseNum}">More commentary on ${escHtml(currentChapterData.book === 'Psalms' ? 'Psalm' : currentChapterData.book)} ${currentChapterNum}:${verseNum} ›</button>`);
   cmFit();
-  try { if (window.Boreham) Boreham.sheet(box, currentBook, currentChapterNum, verseNum, () => seq === cmSeq); } catch (e) { /* Boreham is optional */ }
 }
 document.addEventListener('click', ev => {
   const p = ev.target.closest && ev.target.closest('#sxPoem');

@@ -26,7 +26,7 @@
     { k: 'begg', g: 'p', n: 'Alistair Begg', r: 'Pastor, Parkside Church, and Truth for Life', m: 'AB', pv: 'Scottish-born pastor of Parkside Church in Ohio and the voice of Truth for Life, known for clear, verse-by-verse Bible teaching.', bio: 'Scottish-born pastor of Parkside Church in Cleveland, Ohio, and the teacher on the Truth for Life radio program. Known for clear, steady preaching through whole books of the Bible. Here: sermons matched to Gospel passages, with a link to each one.' },
     { k: 'mitchell', g: 'p', n: 'Philip Anthony Mitchell', r: 'Pastor, 2819 Church', m: 'PM', pv: 'Pastor of 2819 Church. Sermons on Gospel passages, found through the church’s YouTube channel.', bio: 'Pastor of 2819 Church. Here: sermons on Gospel passages. The link searches the church’s YouTube channel for the message.' },
     { k: 'lakepointe', g: 'p', n: 'Josh Howerton', r: 'Pastor, Lakepointe Church', m: 'JH', pv: 'Pastor of Lakepointe Church in the Dallas area of Texas. Sermons on Gospel and Acts passages, found through the church’s YouTube channel.', bio: 'Pastor of Lakepointe Church in the Dallas area of Texas. Here: sermons on Gospel and Acts passages. The link searches the church’s YouTube channel.' },
-    { k: 'boreham', g: 'p', n: 'F. W. Boreham', r: 'Baptist preacher (1871–1959)', m: 'FB', pv: 'Texts That Made History: 111 true and fictional lives, each changed by one Bible verse. With free audio for most of them.', bio: '' },
+    { k: 'boreham', g: 'p', n: 'F. W. Boreham', r: 'Baptist preacher (1871–1959)', m: 'FB', pv: 'Texts That Made History: true and fictional lives, each changed by one Bible verse, with a line about each person and free audio for most.', bio: 'An English-born Baptist preacher who served churches in New Zealand and Australia and wrote about fifty books. In a long Sunday-evening series he told, one sermon at a time, how a single Bible verse changed a life: Luther’s, Bunyan’s, Lincoln’s, and even fictional ones like Robinson Crusoe’s. Here: the 111 chapters of his five books Texts That Made History (1920–1928), each on its verse, with a line about the person and free LibriVox recordings for three of the books.' },
     { k: 'lewis', g: 'a', n: 'C.S. Lewis', r: 'Author and scholar (1898–1963)', m: 'CL', pv: 'Oxford and Cambridge literature scholar who wrote Mere Christianity and the Chronicles of Narnia. Notes on where his books touch the Gospels.', bio: 'Literature scholar at Oxford and Cambridge and author of Mere Christianity and The Chronicles of Narnia. Here: short notes, in our own words, on where his books touch a Gospel passage.' },
     { k: 'henry', g: 'a', n: 'Matthew Henry', r: 'Minister and commentator (1662–1714)', m: 'MH', pv: 'English Presbyterian minister whose Exposition became one of the most-read commentaries in history. Public-domain excerpts.', bio: 'An English Presbyterian minister whose Exposition of the Old and New Testaments became one of the most widely read commentaries in history. Here: excerpts from the public-domain Concise Commentary, with a link to the full text.' },
     { k: 'stott', g: 'a', n: 'John Stott', r: 'Pastor and author (1921–2011)', m: 'JS', pv: 'Longtime rector of All Souls Church in London and author of Basic Christianity and The Cross of Christ. Known for careful, readable Bible exposition.', bio: 'Longtime rector of All Souls Church, Langham Place, in London, and author of Basic Christianity, The Cross of Christ and The Message of the Sermon on the Mount. Known for careful, readable exposition. Here: short pointers, in our own words, to the chapters or sections of his books that cover Gospel passages and parts of Romans, Galatians and Ephesians, with a link to each book.' },
@@ -38,6 +38,10 @@
     { k: 'bema', g: 't', n: 'Marty Solomon', r: 'BEMA Podcast', m: 'MS', pv: 'Teacher and host of the BEMA Podcast, who reads the Gospels and Paul’s letters in the Jewish world of the first century.', bio: 'Teacher and host of the BEMA Podcast, who reads the Gospels, Acts and Paul’s letters in the Jewish world of the first century. Here: episodes matched to passages, with a link to listen. BEMA gives no passage list, so the passage is our match from each episode’s title and description.' },
     { k: 'vanderlaan', g: 't', n: 'Ray Vander Laan', r: 'Teacher of Bible history', m: 'RV', pv: 'Teacher of biblical history and culture and founder of That the World May Know. Free articles on life in Jesus’ time.', bio: 'Teacher of the history and culture of the biblical world and founder of That the World May Know. Here: short summaries of his free articles on life in Jesus’ time and of his video lessons on Paul’s journeys.' },
     { k: 'kramer', g: 't', n: 'Joel Kramer', r: 'Expedition Bible', m: 'JK', pv: 'Teacher behind the Expedition Bible channel, exploring the archaeology and history around the Bible.', bio: 'The teacher behind the Expedition Bible YouTube channel, which looks at the archaeology and history around the Bible. Here: our own short notes on a find, with a link to his video or channel.' },
+    { k: 'jfb', g: 'a', n: 'Jamieson, Fausset & Brown', r: 'Commentary Critical and Explanatory (1871)', m: 'JF', pv: 'Three 19th-century British ministers whose one-volume commentary explains the Old Testament verse by verse, briefly and plainly.', bio: 'Robert Jamieson, Andrew Robert Fausset and David Brown were ministers in Scotland and Ireland. Their Commentary Critical and Explanatory on the Whole Bible (1871) became one of the most used one-volume commentaries: short notes on each verse, with the customs, places and Hebrew words that explain it. Here: their notes on the Old Testament books in this app, public domain.' },
+    { k: 'clarke', g: 'a', n: 'Adam Clarke', r: 'Methodist scholar (about 1760–1832)', m: 'AC', pv: 'Irish Methodist preacher and scholar whose commentary is full of languages, customs and travelers’ notes on the Bible lands.', bio: 'An Irish-born Methodist preacher, friend of John Wesley’s movement, who taught himself Hebrew, Greek and many other languages. He spent about forty years on his Commentary on the Bible (1810–1826), which is full of notes on words, ancient customs and what travelers had seen in the East. Here: his notes on the Old Testament books in this app, public domain.' },
+    { k: 'keil', g: 'a', n: 'Keil & Delitzsch', r: 'German Old Testament scholars (19th century)', m: 'KD', pv: 'Carl Friedrich Keil and Franz Delitzsch, Lutheran scholars whose detailed commentary on the Hebrew text is still in print.', bio: 'Carl Friedrich Keil (1807–1888) and Franz Delitzsch (1813–1890) were German Lutheran scholars. Their Biblical Commentary on the Old Testament (1861–1875) works through the Hebrew text passage by passage, with its history and geography, and is still widely used by pastors. Here: their commentary on the Old Testament books in this app, in the 19th-century English translation, public domain.' },
+    { k: 'calvin', g: 'a', n: 'John Calvin', r: 'Reformer of Geneva (1509–1564)', m: 'JC', pv: 'The French Reformer of Geneva, whose commentaries on Genesis, the Law, Joshua, the Psalms and Isaiah read the text plainly and practically.', bio: 'The French-born Reformer who led the church in Geneva and wrote the Institutes of the Christian Religion. His commentaries, written in Latin and translated in the 1840s and 1850s, explain the plain sense of the text and apply it to life. Here: his commentaries on Genesis, the books of the Law (his Harmony), Joshua, the Psalms and Isaiah, public domain.' },
     { k: 'early', g: 'e', n: 'Early church writers', r: 'Church fathers, 2nd to 13th centuries', m: 'EC', pv: 'Augustine, Chrysostom, Origen, Jerome, Ambrose and Bede, gathered in Thomas Aquinas’s Catena Aurea in the 13th century.', bio: 'Church fathers and medieval writers such as Augustine, Chrysostom, Origen, Jerome, Ambrose and Bede, whose comments on the Gospels were gathered in the Catena Aurea (Thomas Aquinas, 13th century). For Acts and Romans the excerpts come from their own homilies and commentaries, such as Chrysostom’s Homilies on Acts and on Romans, Origen’s Commentary on Romans and Bede’s Commentary on Acts. Here: excerpts in public-domain translations, with a link to the full text.' }
   ];
   var VBY = {}; VOICES.forEach(function (v) { VBY[v.k] = v; });
@@ -65,13 +69,26 @@
           });
         });
       });
-      lib = v; return v;
+      return fetch('data/mix2/index.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }).then(function (ix) {
+        Object.keys(ix || {}).forEach(function (k0) {
+          var k = k0 === 'spurgeon-tod' ? 'spurgeon' : k0, x = ix[k0], o = v[k] || (v[k] = { n: 0, u: {}, b: {} });
+          o.n += x.n; o.lazy = o.lazy || {};
+          Object.keys(x.b || {}).forEach(function (b) {
+            Object.keys(x.b[b]).forEach(function (ch) {
+              var bb = o.b[b] || (o.b[b] = {}), have = bb[ch] || (bb[ch] = []);
+              for (var i = 0; i < x.b[b][ch]; i++) have.push(null);     // filled when the chapter is opened
+              o.lazy[b + '|' + ch] = 1;
+            });
+          });
+        });
+        lib = v; return v;
+      });
     }));
   }
 
   function range(e) { var m = String(e[2] || '').match(/(vv?\.[^·]+)$/); return (e[5] && /^vv?\./.test(e[5]) ? e[5] : (m ? m[1].trim() : '')); }
   function firstVerse(rg) { var m = /(\d+)/.exec(rg || ''); return m ? Number(m[1]) : 0; }
-  function isTitleOnly(e) { return e[7] !== 'c' && (e[1] === 'John Piper' || e[1] === 'Charles Spurgeon' || e[7] === 't'); }
+  function isTitleOnly(e) { return e[7] !== 'c' && e[7] !== 'x' && (e[1] === 'John Piper' || e[1] === 'Charles Spurgeon' || e[7] === 't'); }
   var uid = 0;
   function itemHtml(it, b, c, who) {
     var e = it.e, sm = null; try { sm = SUM[e[4]] || null; } catch (x) {}
@@ -137,7 +154,7 @@
     fillVerses();
     if (st.b && st.c) { renderResults(); return; }
     loadLib().then(function (v) {
-      Array.prototype.forEach.call(document.querySelectorAll('[data-count]'), function (el) { var o = v[el.dataset.count]; el.textContent = el.dataset.count === 'boreham' ? '111 stories' : o ? plural(o.n) : ''; });
+      Array.prototype.forEach.call(document.querySelectorAll('[data-count]'), function (el) { var o = v[el.dataset.count]; el.textContent = o ? plural(o.n) : ''; });
     });
   }
 
@@ -146,7 +163,6 @@
     setBack(true);
     var v = VBY[st.k]; if (!v) { st.view = 'home'; return renderHome(); }
     var main = $('cmMain');
-    if (v.k === 'boreham' && window.Boreham) { Boreham.page(main); return; }     // his stories are listed by person and verse, not chapter by chapter
     main.innerHTML = '<header class="cmx-vh"><span class="cmx-mono big cmx-g' + v.g + '">' + esc(v.m) + '</span><div><h2 class="cmx-h sm">' + esc(v.n) + '</h2><p class="cmx-role">' + esc(v.r) + '</p></div></header><p class="cmx-bio">' + esc(v.bio) + '</p><p class="cmx-load">Gathering the library…</p>';
     loadLib().then(function (L) {
       if (st.view !== 'voice' || st.k !== v.k) return;
@@ -162,10 +178,28 @@
       var chs = Object.keys(o.b[st.gb]).map(Number).sort(function (a, b) { return a - b; });
       chs.forEach(function (c) {
         var key = st.gb + '|' + c, list = o.b[st.gb][c], open = !!st.more[key];
-        h += '<section class="cmx-ch"><button type="button" class="cmx-chh' + (open ? ' on' : '') + '" data-cm="ch" data-k="' + key + '"><span>' + esc(bookName(st.gb)) + ' ' + c + '</span><em>' + plural(list.length) + '</em><i>›</i></button><div class="cmx-chb" id="chb-' + key.replace('|', '-') + '"' + (open ? '' : ' hidden') + '>' + (open ? chBody(list, st.gb, c, v.k === 'early') : '') + '</div></section>';
+        h += '<section class="cmx-ch"><button type="button" class="cmx-chh' + (open ? ' on' : '') + '" data-cm="ch" data-k="' + key + '"><span>' + esc(bookName(st.gb)) + ' ' + c + '</span><em>' + plural(list.length) + '</em><i>›</i></button><div class="cmx-chb" id="chb-' + key.replace('|', '-') + '"' + (open ? '' : ' hidden') + '>' + (open && !(o.lazy && o.lazy[st.gb + '|' + c]) ? chBody(list, st.gb, c, v.k === 'early') : '') + '</div></section>';
       });
       main.innerHTML = h;
+      chs.forEach(function (c) { var key = st.gb + '|' + c, box = $('chb-' + key.replace('|', '-')); if (box && !box.hidden && !box.innerHTML) lazyFill(v.k, st.gb, String(c), box); });
     });
+  }
+  function lazyFill(k, b, c, box) {
+    var o = lib && lib[k]; if (!o || !o.lazy || !o.lazy[b + '|' + c]) return false;
+    box.innerHTML = '<p class="cmx-load">Loading…</p>';
+    loadCommentary(b, c).then(function (data) {
+      var items = [], seen = {};
+      Object.keys(data || {}).filter(function (x) { return /^\d+$/.test(x); }).sort(function (x, y) { return x - y; }).forEach(function (vk) {
+        (data[vk] || []).forEach(function (e) {
+          if (!Array.isArray(e) || cmVoiceKey(e[1], e[0]) !== k) return;
+          var id = e[1] + '|' + e[4] + '|' + e[2]; if (seen[id]) return; seen[id] = 1;
+          items.push({ e: e, v: Number(vk) });
+        });
+      });
+      o.b[b][c] = items; delete o.lazy[b + '|' + c];
+      box.innerHTML = chBody(items, b, c, k === 'early');
+    });
+    return true;
   }
   function chBody(list, b, c, early) {
     var out = '';
@@ -256,7 +290,7 @@
       var key = t.dataset.k, box = $('chb-' + key.replace('|', '-')), parts = key.split('|');
       if (!box) return;
       var on = box.hidden; box.hidden = !on; t.classList.toggle('on', on); st.more[key] = on ? 1 : 0;
-      if (on && !box.innerHTML && lib && lib[st.k] && lib[st.k].b[parts[0]]) box.innerHTML = chBody(lib[st.k].b[parts[0]][parts[1]] || [], parts[0], Number(parts[1]), st.k === 'early');
+      if (on && !box.innerHTML && lib && lib[st.k] && lib[st.k].b[parts[0]] && !lazyFill(st.k, parts[0], parts[1], box)) box.innerHTML = chBody(lib[st.k].b[parts[0]][parts[1]] || [], parts[0], Number(parts[1]), st.k === 'early');
     }
     else if (a === 'filter') { st.f = t.dataset.f; renderResults(); }
     else if (a === 'all') { st.more[t.dataset.k] = 1; renderResults(); }

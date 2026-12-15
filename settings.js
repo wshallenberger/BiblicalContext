@@ -13,6 +13,8 @@
     { id: 'mackie', name: 'Tim Mackie' }, { id: 'peterson', name: 'Jordan Peterson' },
     { id: 'barclay', name: 'William Barclay' }, { id: 'macarthur', name: 'John MacArthur' }, { id: 'mitchell', name: 'Philip Anthony Mitchell (2819 Church)' },
     { id: 'lakepointe', name: 'Lakepointe Church' }, { id: 'bema', name: 'Marty Solomon (BEMA)' }, { id: 'vanderlaan', name: 'Ray Vander Laan' }, { id: 'kramer', name: 'Joel Kramer (Expedition Bible)' },
+    { id: 'jfb', name: 'Jamieson, Fausset & Brown' }, { id: 'clarke', name: 'Adam Clarke' }, { id: 'keil', name: 'Keil & Delitzsch' }, { id: 'calvin', name: 'John Calvin' },
+    { id: 'boreham', name: 'F. W. Boreham' },
     { id: 'early', name: 'Early church writers' }
   ];
   var FONTS = [
