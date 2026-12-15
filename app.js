@@ -4495,7 +4495,7 @@ const MAP_TST = Bk.map(Bk.testament);
 let EVENTS = null, EV_BY_ID = {};
 let mapMain = null, mapMainReady = false, mapStyleFailed = false;
 let mapF = { tst: 'all', book: 'all', chapter: 'all', from: 1, to: 9999 };
-let mapMaxI = 1147;       // number of the last event (set when events load)
+let mapMaxI = 1191;       // number of the last event (set when events load)
 let mapStory = '';       // '' or a story id (see MAP_STORIES): draws the path and numbers the stops
 // a story is never carried over from an earlier visit: the map always opens with no filters
 // Stories follow one life through the events, in order. More can be added (Life of Paul comes with Acts).
@@ -4633,6 +4633,10 @@ const MAP_STORIES = [
     key: Array.from({ length: 1147 - 1140 }, (_, k) => 1141 + k),
     short: [1141, 1142, 1143, 1144, 1145, 1146, 1147],
     blurb: 'All 4 chapters. Ruth begins in Bethlehem, goes over to the land of Moab on the plateau east of the Dead Sea, and comes back along the road to Judah. The rest of the story stays in and around Bethlehem: the barley fields east of the town, traditionally placed at Beit Sahour, a threshing floor below it, and the town gate. Where in Moab the family lived, where Ruth and Orpah parted, and the places of the threshing floor and the gate are not known, and their pins are approximate. Numbers show the order of the book.' },
+  { id: 'samuel1', name: '1 Samuel', color: '#5a6e3a', ready: true, match: e => typeof e.i === 'number' && e.i > 1160 && e.i <= 1220 && !e.bg,
+    key: Array.from({ length: 1191 - 1160 }, (_, k) => 1161 + k),
+    short: [1161, 1163, 1164, 1165, 1166, 1167, 1168, 1170, 1171, 1174, 1175, 1176, 1177, 1180, 1181, 1182, 1184, 1185, 1187, 1188, 1190, 1191],
+    blurb: 'All 31 chapters. 1 Samuel begins at Shiloh in the hills of Ephraim, follows the captured ark to the Philistine cities and back to Beth-shemesh, and gathers Israel at Mizpah. Saul’s story runs through Benjamin, from Gibeah and Michmash to Jabesh-gilead across the Jordan and Gilgal near Jericho. David’s begins at Bethlehem and the Valley of Elah, then moves through his years on the run: Nob, Gath, the cave of Adullam, the wildernesses of Ziph and Maon, En-gedi, Carmel and Ziklag. It ends in the north, at Endor and on Mount Gilboa. Samuel’s Ramah, Naioth, Nob, Ziklag, Hachilah and Gilgal are not certainly located, and their pins are approximate. Numbers show the order of the book.' },
   { id: 'isaiah', name: 'Isaiah', color: '#6b4f7a', ready: true, match: e => typeof e.i === 'number' && e.i > 790 && e.i <= 850 && !e.bg,
     key: Array.from({ length: 838 - 790 }, (_, k) => 791 + k),
     short: [791, 792, 794, 795, 797, 798, 799, 800, 802, 804, 805, 807, 808, 809, 811, 813, 816, 818, 819, 820, 823, 824, 827, 829, 831, 833, 835, 837, 838],
@@ -4720,6 +4724,9 @@ const MAP_PERIODS = [
   { n: 'Judges: Gideon to Jephthah (6-12)', a: 1091, b: 1104 },
   { n: 'Judges: Samson and no king (13-21)', a: 1105, b: 1116 },
   { n: 'Ruth: from Moab to Bethlehem (1-4)', a: 1141, b: 1147 },
+  { n: '1 Samuel: Samuel, the ark and Ebenezer (1-7)', a: 1161, b: 1167 },
+  { n: '1 Samuel: Saul, the first king (8-15)', a: 1168, b: 1175 },
+  { n: '1 Samuel: David and Saul (16-31)', a: 1176, b: 1191 },
   { n: 'Isaiah: Judah, Immanuel and the King (1-12)', a: 791, b: 799 },
   { n: 'Isaiah: the burdens against the nations (13-23)', a: 800, b: 808 },
   { n: 'Isaiah: the apocalypse and the woes (24-30)', a: 809, b: 813 },
@@ -4888,7 +4895,7 @@ function mapRangeLabel() {
   if (bar) { bar.style.left = ((mapF.from - 1) / span * 100) + '%'; bar.style.right = (100 - (Math.min(mapF.to, mapMaxI) - 1) / span * 100) + '%'; }
 }
 const MAP_STORY_GROUPS = [
-  { k: 'ot', n: 'Old Testament', ids: ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 'joshua', 'judges', 'ruth', 'psalms', 'proverbs', 'ecclesiastes', 'isaiah'] },
+  { k: 'ot', n: 'Old Testament', ids: ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 'joshua', 'judges', 'ruth', 'samuel1', 'psalms', 'proverbs', 'ecclesiastes', 'isaiah'] },
   { k: 'jesus', n: 'Jesus and the early church', ids: ['jesus', 'acts', 'paul'] },
   { k: 'paul', n: 'Paul’s letters', ids: ['romans', '1cor', '2cor', 'gal', 'eph', 'phil', 'col', 'th1', 'th2', 'tim1', 'tim2', 'titus', 'philemon'] },
   { k: 'other', n: 'Hebrews to Revelation', ids: ['hebrews', 'james', '1peter', '2peter', '1john', '2john', '3john', 'jude', 'revelation'] }

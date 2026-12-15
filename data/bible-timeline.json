@@ -1595,6 +1595,29 @@
    ]
   },
   {
+   "id": "sa_hannah",
+   "s": "land",
+   "z": 2,
+   "t": "Hannah’s prayer; Samuel born",
+   "d": "c. 1100 BC",
+   "c": "a",
+   "r": "1 Samuel 1-2",
+   "sum": "Childless Hannah pours out her soul at Shiloh and vows her son to the LORD; she names him Samuel, “Because I have asked for him from the LORD” (1 Samuel 1:20).",
+   "ev": 1161,
+   "go": [
+    "1-samuel",
+    1,
+    1
+   ],
+   "bk": [
+    [
+     8,
+     1,
+     2
+    ]
+   ]
+  },
+  {
    "id": "samuel",
    "s": "land",
    "z": 2,
@@ -1614,6 +1637,12 @@
      99,
      99
     ]
+   ],
+   "ev": 1163,
+   "go": [
+    "1-samuel",
+    3,
+    1
    ]
   },
   {
@@ -1660,6 +1689,58 @@
      9,
      11
     ]
+   ],
+   "ev": 1170,
+   "go": [
+    "1-samuel",
+    10,
+    1
+   ]
+  },
+  {
+   "id": "sa_rejected",
+   "s": "kingdom",
+   "z": 2,
+   "t": "Saul rejected",
+   "d": "c. 1040-1025 BC",
+   "c": "a",
+   "r": "1 Samuel 13-15",
+   "sum": "Saul offers the sacrifice without Samuel and spares Agag of Amalek. “Behold, obedience is better than sacrifice” (1 Samuel 15:22).",
+   "ev": 1175,
+   "go": [
+    "1-samuel",
+    15,
+    1
+   ],
+   "bk": [
+    [
+     8,
+     13,
+     15
+    ]
+   ]
+  },
+  {
+   "id": "sa_anointed",
+   "s": "kingdom",
+   "z": 2,
+   "t": "David anointed at Bethlehem",
+   "d": "c. 1025 BC",
+   "c": "a",
+   "r": "1 Samuel 16",
+   "sum": "Samuel anoints Jesse’s youngest son. “Man sees the outward appearance, but the LORD sees the heart” (1 Samuel 16:7).",
+   "ev": 1176,
+   "go": [
+    "1-samuel",
+    16,
+    1
+   ],
+   "bk": [
+    [
+     8,
+     16,
+     16
+    ]
    ]
   },
   {
@@ -1676,6 +1757,35 @@
      8,
      17,
      17
+    ]
+   ],
+   "ev": 1177,
+   "go": [
+    "1-samuel",
+    17,
+    1
+   ]
+  },
+  {
+   "id": "sa_jonathan",
+   "s": "kingdom",
+   "z": 3,
+   "t": "David and Jonathan",
+   "d": "c. 1020 BC",
+   "c": "a",
+   "r": "1 Samuel 18-20",
+   "sum": "Jonathan loves David as himself and makes a covenant with him, while Saul grows jealous and tries to kill David.",
+   "ev": 1180,
+   "go": [
+    "1-samuel",
+    20,
+    1
+   ],
+   "bk": [
+    [
+     8,
+     18,
+     20
     ]
    ]
   },
@@ -1765,6 +1875,29 @@
     ]
    ],
    "n": "Dates are approximate."
+  },
+  {
+   "id": "sa_gilboa",
+   "s": "kingdom",
+   "z": 2,
+   "t": "Saul dies on Mount Gilboa",
+   "d": "c. 1010 BC",
+   "c": "a",
+   "r": "1 Samuel 31",
+   "sum": "The Philistines defeat Israel on Mount Gilboa; Jonathan is killed and Saul falls on his own sword. “So Saul, his three sons, his armor-bearer, and all his men died together that same day” (1 Samuel 31:6).",
+   "ev": 1191,
+   "go": [
+    "1-samuel",
+    31,
+    1
+   ],
+   "bk": [
+    [
+     8,
+     31,
+     31
+    ]
+   ]
   },
   {
    "id": "david",
