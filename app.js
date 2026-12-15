@@ -4495,7 +4495,7 @@ const MAP_TST = Bk.map(Bk.testament);
 let EVENTS = null, EV_BY_ID = {};
 let mapMain = null, mapMainReady = false, mapStyleFailed = false;
 let mapF = { tst: 'all', book: 'all', chapter: 'all', from: 1, to: 9999 };
-let mapMaxI = 1191;       // number of the last event (set when events load)
+let mapMaxI = 1247;       // number of the last event (set when events load)
 let mapStory = '';       // '' or a story id (see MAP_STORIES): draws the path and numbers the stops
 // a story is never carried over from an earlier visit: the map always opens with no filters
 // Stories follow one life through the events, in order. More can be added (Life of Paul comes with Acts).
@@ -4637,6 +4637,10 @@ const MAP_STORIES = [
     key: Array.from({ length: 1191 - 1160 }, (_, k) => 1161 + k),
     short: [1161, 1163, 1164, 1165, 1166, 1167, 1168, 1170, 1171, 1174, 1175, 1176, 1177, 1180, 1181, 1182, 1184, 1185, 1187, 1188, 1190, 1191],
     blurb: 'All 31 chapters. 1 Samuel begins at Shiloh in the hills of Ephraim, follows the captured ark to the Philistine cities and back to Beth-shemesh, and gathers Israel at Mizpah. Saul’s story runs through Benjamin, from Gibeah and Michmash to Jabesh-gilead across the Jordan and Gilgal near Jericho. David’s begins at Bethlehem and the Valley of Elah, then moves through his years on the run: Nob, Gath, the cave of Adullam, the wildernesses of Ziph and Maon, En-gedi, Carmel and Ziklag. It ends in the north, at Endor and on Mount Gilboa. Samuel’s Ramah, Naioth, Nob, Ziklag, Hachilah and Gilgal are not certainly located, and their pins are approximate. Numbers show the order of the book.' },
+  { id: 'samuel2', name: '2 Samuel', color: '#6e5a3a', ready: true, match: e => typeof e.i === 'number' && e.i > 1220 && e.i <= 1280 && !e.bg,
+    key: Array.from({ length: 1247 - 1220 }, (_, k) => 1221 + k),
+    short: [1221, 1222, 1223, 1224, 1226, 1227, 1228, 1229, 1230, 1231, 1232, 1233, 1235, 1237, 1238, 1239, 1240, 1241, 1242, 1243, 1244, 1246, 1247],
+    blurb: 'All 24 chapters. 2 Samuel begins at Ziklag and Hebron, where David reigns over Judah while Saul’s son rules from Mahanaim across the Jordan; the two sides meet at the pool of Gibeon. Then David takes Jerusalem, brings the ark from Kiriath-jearim, and fights from Moab and Edom to Damascus and Rabbah of the Ammonites. In Absalom’s revolt the king flees over the Kidron and the Mount of Olives to Mahanaim, and the battle is fought in the forest of Ephraim in Gilead. The book ends at Abel-beth-maacah in the far north, Gibeah, Bethlehem and the threshing floor in Jerusalem. Ziklag, Mahanaim, Baal-hazor, Bahurim and the forest of Ephraim are not certainly located, and their pins are approximate. Numbers show the order of the book.' },
   { id: 'isaiah', name: 'Isaiah', color: '#6b4f7a', ready: true, match: e => typeof e.i === 'number' && e.i > 790 && e.i <= 850 && !e.bg,
     key: Array.from({ length: 838 - 790 }, (_, k) => 791 + k),
     short: [791, 792, 794, 795, 797, 798, 799, 800, 802, 804, 805, 807, 808, 809, 811, 813, 816, 818, 819, 820, 823, 824, 827, 829, 831, 833, 835, 837, 838],
@@ -4727,6 +4731,10 @@ const MAP_PERIODS = [
   { n: '1 Samuel: Samuel, the ark and Ebenezer (1-7)', a: 1161, b: 1167 },
   { n: '1 Samuel: Saul, the first king (8-15)', a: 1168, b: 1175 },
   { n: '1 Samuel: David and Saul (16-31)', a: 1176, b: 1191 },
+  { n: '2 Samuel: David king at Hebron (1-4)', a: 1221, b: 1225 },
+  { n: '2 Samuel: Jerusalem and the covenant (5-10)', a: 1226, b: 1231 },
+  { n: '2 Samuel: the sword in David’s house (11-20)', a: 1232, b: 1243 },
+  { n: '2 Samuel: closing records (21-24)', a: 1244, b: 1247 },
   { n: 'Isaiah: Judah, Immanuel and the King (1-12)', a: 791, b: 799 },
   { n: 'Isaiah: the burdens against the nations (13-23)', a: 800, b: 808 },
   { n: 'Isaiah: the apocalypse and the woes (24-30)', a: 809, b: 813 },
@@ -4895,7 +4903,7 @@ function mapRangeLabel() {
   if (bar) { bar.style.left = ((mapF.from - 1) / span * 100) + '%'; bar.style.right = (100 - (Math.min(mapF.to, mapMaxI) - 1) / span * 100) + '%'; }
 }
 const MAP_STORY_GROUPS = [
-  { k: 'ot', n: 'Old Testament', ids: ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 'joshua', 'judges', 'ruth', 'samuel1', 'psalms', 'proverbs', 'ecclesiastes', 'isaiah'] },
+  { k: 'ot', n: 'Old Testament', ids: ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 'joshua', 'judges', 'ruth', 'samuel1', 'samuel2', 'psalms', 'proverbs', 'ecclesiastes', 'isaiah'] },
   { k: 'jesus', n: 'Jesus and the early church', ids: ['jesus', 'acts', 'paul'] },
   { k: 'paul', n: 'Paul’s letters', ids: ['romans', '1cor', '2cor', 'gal', 'eph', 'phil', 'col', 'th1', 'th2', 'tim1', 'tim2', 'titus', 'philemon'] },
   { k: 'other', n: 'Hebrews to Revelation', ids: ['hebrews', 'james', '1peter', '2peter', '1john', '2john', '3john', 'jude', 'revelation'] }

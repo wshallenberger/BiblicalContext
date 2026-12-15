@@ -1914,6 +1914,58 @@
      2,
      5
     ]
+   ],
+   "ev": 1222,
+   "go": [
+    "2-samuel",
+    2,
+    1
+   ]
+  },
+  {
+   "id": "sb_jerusalem",
+   "s": "kingdom",
+   "z": 2,
+   "t": "David takes Jerusalem",
+   "d": "c. 1003 BC",
+   "c": "a",
+   "r": "2 Samuel 5",
+   "sum": "Anointed king over all Israel, David captures the Jebusite fortress. “Nevertheless, David captured the fortress of Zion (that is, the City of David)” (2 Samuel 5:7).",
+   "ev": 1226,
+   "go": [
+    "2-samuel",
+    5,
+    1
+   ],
+   "bk": [
+    [
+     9,
+     5,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "sb_ark",
+   "s": "kingdom",
+   "z": 2,
+   "t": "The ark comes to Jerusalem",
+   "d": "c. 1000 BC",
+   "c": "a",
+   "r": "2 Samuel 6",
+   "sum": "David brings the ark of God into the City of David with sacrifices and joy. “And David, wearing a linen ephod, danced with all his might before the LORD” (2 Samuel 6:14).",
+   "ev": 1227,
+   "go": [
+    "2-samuel",
+    6,
+    1
+   ],
+   "bk": [
+    [
+     9,
+     6,
+     6
+    ]
    ]
   },
   {
@@ -2023,6 +2075,12 @@
      7,
      7
     ]
+   ],
+   "ev": 1228,
+   "go": [
+    "2-samuel",
+    7,
+    1
    ]
   },
   {
@@ -2051,6 +2109,29 @@
     "psalms",
     1,
     1
+   ]
+  },
+  {
+   "id": "sb_araunah",
+   "s": "kingdom",
+   "z": 3,
+   "t": "The threshing floor of Araunah",
+   "d": "c. 975 BC",
+   "c": "a",
+   "r": "2 Samuel 24",
+   "sum": "After David’s census, a plague is stopped at the threshing floor of Araunah, which David buys for an altar, the future site of the temple. “I will not offer to the LORD my God burnt offerings that cost me nothing” (2 Samuel 24:24).",
+   "ev": 1247,
+   "go": [
+    "2-samuel",
+    24,
+    1
+   ],
+   "bk": [
+    [
+     9,
+     24,
+     24
+    ]
    ]
   },
   {

@@ -23424,5 +23424,636 @@
    "sa_bruegel",
    "sa_gilboa"
   ]
+ },
+ {
+  "i": 1221,
+  "t": "David hears of Saul’s death",
+  "p": "Ziklag",
+  "la": 31.383,
+  "ln": 34.667,
+  "r": [
+   [
+    "2-samuel",
+    1,
+    1,
+    1,
+    27
+   ]
+  ],
+  "rs": "2Sam1:1-27",
+  "s": "An Amalekite brings Saul’s crown and claims to have killed him; David mourns and sings his lament. \"'Your glory, O Israel, lies slain on your heights. How the mighty have fallen!\"",
+  "n": "Ziklag’s site is debated: Tel Sera’, Tel Halif and Khirbet al-Ra’i are proposed. The pin stands at Tel Sera’.",
+  "im": [
+   "sb_bruamalekite",
+   "sb_gilboa"
+  ]
+ },
+ {
+  "i": 1222,
+  "t": "David anointed king of Judah",
+  "p": "Hebron",
+  "la": 31.5246,
+  "ln": 35.103,
+  "r": [
+   [
+    "2-samuel",
+    2,
+    1,
+    2,
+    11
+   ]
+  ],
+  "rs": "2Sam2:1-11",
+  "s": "\"Then the men of Judah came to Hebron, and there they anointed David king over the house of Judah.\" Abner makes Ish-bosheth king over Israel at Mahanaim.",
+  "n": "Ancient Hebron is Tel Rumeida, the hill west of the old city of Hebron.",
+  "im": [
+   "sb_schnorrking",
+   "sb_hebron"
+  ]
+ },
+ {
+  "i": 1223,
+  "t": "The battle at the pool of Gibeon",
+  "p": "The pool of Gibeon",
+  "la": 31.8476,
+  "ln": 35.1846,
+  "r": [
+   [
+    "2-samuel",
+    2,
+    12,
+    2,
+    32
+   ]
+  ],
+  "rs": "2Sam2:12-32",
+  "s": "Twelve men from each side fight by the pool, and in the battle Abner kills Joab’s brother Asahel. \"Must the sword devour forever?\"",
+  "n": "Gibeon is el-Jib, 9 km north of Jerusalem, where a great rock-cut pool was excavated in 1956.",
+  "im": [
+   "sb_dorecombat",
+   "sb_bruasahel",
+   "sb_gibeon"
+  ]
+ },
+ {
+  "i": 1224,
+  "t": "Abner joins David and is murdered",
+  "p": "Hebron",
+  "la": 31.524,
+  "ln": 35.104,
+  "r": [
+   [
+    "2-samuel",
+    3,
+    1,
+    3,
+    39
+   ]
+  ],
+  "rs": "2Sam3:1-39",
+  "s": "Abner brings Israel over to David, but Joab stabs him in the gate of Hebron to avenge Asahel, and David mourns him publicly. \"Now the war between the house of Saul and the house of David was protracted.\"",
+  "n": "Ancient Hebron is Tel Rumeida, the hill west of the old city of Hebron.",
+  "im": [
+   "sb_joababner",
+   "sb_hebron"
+  ]
+ },
+ {
+  "i": 1225,
+  "t": "Ish-bosheth murdered",
+  "p": "Mahanaim",
+  "la": 32.19,
+  "ln": 35.67,
+  "r": [
+   [
+    "2-samuel",
+    4,
+    1,
+    4,
+    12
+   ]
+  ],
+  "rs": "2Sam4:1-12",
+  "s": "Two of his captains kill Ish-bosheth in his bed and bring his head to Hebron; David has them executed.",
+  "n": "Mahanaim lay east of the Jordan near the Jabbok; Tell edh-Dhahab el-Gharbi is the usual proposal. The pin is approximate.",
+  "im": [
+   "sb_bruishbosheth",
+   "sb_hebron2"
+  ]
+ },
+ {
+  "i": 1226,
+  "t": "David king of all Israel; Zion captured",
+  "p": "Jerusalem",
+  "la": 31.7735,
+  "ln": 35.2357,
+  "r": [
+   [
+    "2-samuel",
+    5,
+    1,
+    5,
+    16
+   ]
+  ],
+  "rs": "2Sam5:1-16",
+  "s": "All the tribes anoint David at Hebron, and he takes the Jebusite stronghold. \"Nevertheless, David captured the fortress of Zion (that is, the City of David).\"",
+  "n": "The City of David is the narrow ridge south of the Temple Mount, above the Gihon spring.",
+  "im": [
+   "sb_zionstatue",
+   "sb_shaft"
+  ]
+ },
+ {
+  "i": 1227,
+  "t": "The ark comes to the City of David",
+  "p": "From Kiriath-jearim to Jerusalem",
+  "la": 31.774,
+  "ln": 35.236,
+  "r": [
+   [
+    "2-samuel",
+    6,
+    1,
+    6,
+    23
+   ]
+  ],
+  "rs": "2Sam6:1-23",
+  "s": "Uzzah dies when he touches the ark; three months later David brings it up with joy. \"And David, wearing a linen ephod, danced with all his might before the LORD.\"",
+  "n": "Baale-judah is Kiriath-jearim, on the hill of Deir el-Azar above Abu Ghosh, west of Jerusalem.",
+  "im": [
+   "sb_brudance",
+   "sb_bruuzzah",
+   "sb_tissotmichal",
+   "sb_schnorrark",
+   "sb_cityofdavid"
+  ]
+ },
+ {
+  "i": 1228,
+  "t": "God’s covenant with David",
+  "p": "David’s palace in Jerusalem",
+  "la": 31.7752,
+  "ln": 35.2358,
+  "r": [
+   [
+    "2-samuel",
+    7,
+    1,
+    7,
+    29
+   ]
+  ],
+  "rs": "2Sam7:1-29",
+  "s": "David wants to build a house for the LORD; God promises to build David a house. \"Your house and kingdom will endure forever before Me, and your throne will be established forever.'\"",
+  "n": "The City of David is the narrow ridge south of the Temple Mount, above the Gihon spring.",
+  "im": [
+   "sb_grebber",
+   "sb_teldan"
+  ]
+ },
+ {
+  "i": 1229,
+  "t": "David’s victories",
+  "p": "Moab, Aram and Edom",
+  "la": 31.45,
+  "ln": 35.75,
+  "r": [
+   [
+    "2-samuel",
+    8,
+    1,
+    8,
+    18
+   ]
+  ],
+  "rs": "2Sam8:1-18",
+  "s": "David defeats the Philistines, Moab, Zobah, Damascus and Edom. \"So the LORD made David victorious wherever he went.\"",
+  "n": "Moab lay on the plateau east of the Dead Sea; the pin is general.",
+  "im": [
+   "sb_brumoabites",
+   "sb_mesha"
+  ]
+ },
+ {
+  "i": 1230,
+  "t": "Mephibosheth at the king’s table",
+  "p": "Jerusalem",
+  "la": 31.776,
+  "ln": 35.2355,
+  "r": [
+   [
+    "2-samuel",
+    9,
+    1,
+    9,
+    13
+   ]
+  ],
+  "rs": "2Sam9:1-13",
+  "s": "David looks for anyone left of Saul’s house and finds Jonathan’s lame son. \"'Do not be afraid,' said David, 'for surely I will show you kindness for the sake of your father Jonathan.\"",
+  "n": "The City of David is the narrow ridge south of the Temple Mount, above the Gihon spring.",
+  "im": [
+   "sb_morganmephibosheth",
+   "sb_lss"
+  ]
+ },
+ {
+  "i": 1231,
+  "t": "War with Ammon and Aram",
+  "p": "Rabbah of the Ammonites",
+  "la": 31.954,
+  "ln": 35.934,
+  "r": [
+   [
+    "2-samuel",
+    10,
+    1,
+    10,
+    19
+   ]
+  ],
+  "rs": "2Sam10:1-19",
+  "s": "Hanun shames David’s envoys; Joab and Abishai defeat the Ammonites and their Aramean allies. \"Be strong and let us fight bravely for our people and for the cities of our God. May the LORD do what is good in His sight.'\"",
+  "n": "Rabbah of the Ammonites is the Citadel hill in Amman, the capital of Jordan.",
+  "im": [
+   "sb_doreammonites",
+   "sb_ammonite"
+  ]
+ },
+ {
+  "i": 1232,
+  "t": "David and Bathsheba",
+  "p": "Jerusalem and the siege of Rabbah",
+  "la": 31.7728,
+  "ln": 35.2353,
+  "r": [
+   [
+    "2-samuel",
+    11,
+    1,
+    11,
+    27
+   ]
+  ],
+  "rs": "2Sam11:1-27",
+  "s": "David takes Bathsheba and sends her husband Uriah to die at Rabbah. \"the thing that David had done was evil in the sight of the LORD.\"",
+  "n": "The City of David is the narrow ridge south of the Temple Mount, above the Gihon spring.",
+  "im": [
+   "sb_lastman",
+   "sb_brumourns",
+   "sb_amman"
+  ]
+ },
+ {
+  "i": 1233,
+  "t": "Nathan: You are that man",
+  "p": "Jerusalem",
+  "la": 31.7748,
+  "ln": 35.2362,
+  "r": [
+   [
+    "2-samuel",
+    12,
+    1,
+    12,
+    25
+   ]
+  ],
+  "rs": "2Sam12:1-25",
+  "s": "Nathan’s parable of the ewe lamb leads David to condemn himself. \"I have sinned against the LORD.\" The child dies, and Solomon is born.",
+  "n": "The City of David is the narrow ridge south of the Temple Mount, above the Gihon spring.",
+  "im": [
+   "sb_siberdt",
+   "sb_tissotnathan",
+   "sb_schnorrchild"
+  ]
+ },
+ {
+  "i": 1234,
+  "t": "Rabbah captured",
+  "p": "Rabbah of the Ammonites",
+  "la": 31.956,
+  "ln": 35.936,
+  "r": [
+   [
+    "2-samuel",
+    12,
+    26,
+    12,
+    31
+   ]
+  ],
+  "rs": "2Sam12:26-31",
+  "s": "\"So David assembled all the troops and went to Rabbah; and he fought against it and captured it.\"",
+  "n": "Rabbah of the Ammonites is the Citadel hill in Amman, the capital of Jordan.",
+  "im": [
+   "sb_doreammonites",
+   "sb_amman2"
+  ]
+ },
+ {
+  "i": 1235,
+  "t": "Amnon, Tamar and Absalom’s revenge",
+  "p": "Baal-hazor",
+  "la": 31.98,
+  "ln": 35.29,
+  "r": [
+   [
+    "2-samuel",
+    13,
+    1,
+    13,
+    39
+   ]
+  ],
+  "rs": "2Sam13:1-39",
+  "s": "Amnon wrongs his sister Tamar; two years later Absalom has him killed at the sheep-shearing and flees to Geshur. \"David mourned for his son every day.\"",
+  "n": "Baal-hazor is usually placed at Jebel Asur, the high hill northeast of Bethel. The pin is approximate.",
+  "im": [
+   "sb_brutamar",
+   "sb_bruamnon",
+   "sb_flock"
+  ]
+ },
+ {
+  "i": 1236,
+  "t": "The wise woman of Tekoa",
+  "p": "Tekoa",
+  "la": 31.637,
+  "ln": 35.215,
+  "r": [
+   [
+    "2-samuel",
+    14,
+    1,
+    14,
+    33
+   ]
+  ],
+  "rs": "2Sam14:1-33",
+  "s": "Joab sends a wise woman from Tekoa to persuade David to bring Absalom home. \"For surely we will die and be like water poured out on the ground, which cannot be recovered.\"",
+  "n": "Tekoa is Khirbet Tequ, on the edge of the Judean wilderness south of Bethlehem.",
+  "im": [
+   "sb_bruabsalom",
+   "sb_tekoa"
+  ]
+ },
+ {
+  "i": 1237,
+  "t": "Absalom’s revolt; David flees",
+  "p": "The Kidron and the Mount of Olives",
+  "la": 31.778,
+  "ln": 35.244,
+  "r": [
+   [
+    "2-samuel",
+    15,
+    1,
+    15,
+    37
+   ]
+  ],
+  "rs": "2Sam15:1-37",
+  "s": "Absalom proclaims himself king at Hebron, and David leaves Jerusalem. \"But David continued up the Mount of Olives, weeping as he went up. His head was covered, and he was walking barefoot.\"",
+  "n": "The Mount of Olives rises east of Jerusalem across the Kidron valley; the road to the Jordan ran over it.",
+  "im": [
+   "sb_bruquits",
+   "sb_kidron"
+  ]
+ },
+ {
+  "i": 1238,
+  "t": "Shimei curses David",
+  "p": "Bahurim",
+  "la": 31.79,
+  "ln": 35.26,
+  "r": [
+   [
+    "2-samuel",
+    16,
+    1,
+    16,
+    14
+   ]
+  ],
+  "rs": "2Sam16:1-14",
+  "s": "Shimei of Saul’s house curses David and throws stones, but David will not let Abishai kill him. \"Perhaps the LORD will see my affliction and repay me with good for the cursing I receive today.'\"",
+  "n": "Bahurim was a Benjamite village east of the Mount of Olives, probably Ras et-Tmim. The pin is approximate.",
+  "im": [
+   "sb_schnorrshimei",
+   "sb_olives"
+  ]
+ },
+ {
+  "i": 1239,
+  "t": "Hushai defeats Ahithophel’s counsel",
+  "p": "The Jordan and Mahanaim",
+  "la": 31.84,
+  "ln": 35.55,
+  "r": [
+   [
+    "2-samuel",
+    17,
+    1,
+    17,
+    29
+   ]
+  ],
+  "rs": "2Sam17:1-29",
+  "s": "Absalom takes Hushai’s advice over Ahithophel’s, and David crosses the Jordan in the night. \"Then Absalom and all the men of Israel said, 'The advice of Hushai the Archite is better than that of Ahithophel.'\"",
+  "n": "The Jordan was crossed at shallow fords near Jericho and Gilgal; the pin is approximate.",
+  "im": [
+   "sb_harding",
+   "sb_jordan"
+  ]
+ },
+ {
+  "i": 1240,
+  "t": "Absalom dies in the forest of Ephraim",
+  "p": "The forest of Ephraim",
+  "la": 32.3,
+  "ln": 35.72,
+  "r": [
+   [
+    "2-samuel",
+    18,
+    1,
+    18,
+    18
+   ]
+  ],
+  "rs": "2Sam18:1-18",
+  "s": "Absalom’s army is routed; caught by his head in an oak, he is killed by Joab. \"that day the forest devoured more people than the sword.\"",
+  "n": "The forest of Ephraim was wooded hill country in Gilead, east of the Jordan; its place is not known. The pin is approximate.",
+  "im": [
+   "sb_doreabsalom",
+   "sb_schnorrabsalom",
+   "sb_forest"
+  ]
+ },
+ {
+  "i": 1241,
+  "t": "O my son Absalom",
+  "p": "Mahanaim",
+  "la": 32.195,
+  "ln": 35.665,
+  "r": [
+   [
+    "2-samuel",
+    18,
+    19,
+    18,
+    33
+   ]
+  ],
+  "rs": "2Sam18:19-33",
+  "s": "The runners bring the news, and David weeps in the room over the gate. \"O my son Absalom! My son, my son Absalom!\"",
+  "n": "Mahanaim lay east of the Jordan near the Jabbok; Tell edh-Dhahab el-Gharbi is the usual proposal. The pin is approximate.",
+  "im": [
+   "sb_brumessenger",
+   "sb_doremourns"
+  ]
+ },
+ {
+  "i": 1242,
+  "t": "David returns across the Jordan",
+  "p": "The Jordan and Gilgal",
+  "la": 31.85,
+  "ln": 35.48,
+  "r": [
+   [
+    "2-samuel",
+    19,
+    1,
+    19,
+    43
+   ]
+  ],
+  "rs": "2Sam19:1-43",
+  "s": "Judah brings the king back; he spares Shimei, hears Mephibosheth and honors Barzillai.",
+  "n": "The Jordan was crossed at shallow fords near Jericho and Gilgal; the pin is approximate.",
+  "im": [
+   "sb_doremourns",
+   "sb_jordan1891"
+  ]
+ },
+ {
+  "i": 1243,
+  "t": "Sheba’s revolt and the wise woman of Abel",
+  "p": "Abel-beth-maacah",
+  "la": 33.256,
+  "ln": 35.58,
+  "r": [
+   [
+    "2-samuel",
+    20,
+    1,
+    20,
+    26
+   ]
+  ],
+  "rs": "2Sam20:1-26",
+  "s": "Joab kills Amasa and besieges Sheba in Abel, until a wise woman’s counsel ends the revolt. \"I am among the peaceable and faithful in Israel\"",
+  "n": "Abel-beth-maacah is Tel Abel Beth Maacah (Abil el-Qamh), in the far north near Dan.",
+  "im": [
+   "sb_amasa",
+   "sb_bruwives",
+   "sb_abel"
+  ]
+ },
+ {
+  "i": 1244,
+  "t": "The Gibeonites and Rizpah",
+  "p": "Gibeah of Saul",
+  "la": 31.823,
+  "ln": 35.231,
+  "r": [
+   [
+    "2-samuel",
+    21,
+    1,
+    21,
+    14
+   ]
+  ],
+  "rs": "2Sam21:1-14",
+  "s": "A famine for Saul’s broken oath; seven of his sons die, and Rizpah guards their bodies until the rain. \"And Rizpah the daughter of Aiah took sackcloth and spread it out for herself on a rock.\"",
+  "n": "Gibeah of Saul is usually identified with Tell el-Ful, just north of Jerusalem.",
+  "im": [
+   "sb_becker",
+   "sb_brurizpah",
+   "sb_eljib"
+  ]
+ },
+ {
+  "i": 1245,
+  "t": "The giants of Gath",
+  "p": "Gob and Gath",
+  "la": 31.7,
+  "ln": 34.847,
+  "r": [
+   [
+    "2-samuel",
+    21,
+    15,
+    21,
+    22
+   ]
+  ],
+  "rs": "2Sam21:15-22",
+  "s": "Abishai saves David from Ishbi-benob, and David’s men kill four descendants of Rapha. \"So these four descendants of Rapha in Gath fell at the hands of David and his servants.\"",
+  "n": "Gath is Tell es-Safi on the edge of the Philistine plain; Gob is not located.",
+  "im": [
+   "sb_doreabishai"
+  ]
+ },
+ {
+  "i": 1246,
+  "t": "Water from the well of Bethlehem",
+  "p": "Bethlehem",
+  "la": 31.7054,
+  "ln": 35.2024,
+  "r": [
+   [
+    "2-samuel",
+    23,
+    13,
+    23,
+    17
+   ]
+  ],
+  "rs": "2Sam23:13-17",
+  "s": "Three mighty men break through the Philistine camp for water, and David pours it out to the LORD. \"saying, 'Far be it from me, O LORD, to do this! Is this not the blood of the men who risked their lives?'\"",
+  "n": "Bethlehem lay on a ridge about 9 km south of Jerusalem.",
+  "im": [
+   "sb_vongroote",
+   "sb_bethlehem"
+  ]
+ },
+ {
+  "i": 1247,
+  "t": "The threshing floor of Araunah",
+  "p": "Jerusalem",
+  "la": 31.7781,
+  "ln": 35.2354,
+  "r": [
+   [
+    "2-samuel",
+    24,
+    1,
+    24,
+    25
+   ]
+  ],
+  "rs": "2Sam24:1-25",
+  "s": "After the census a plague strikes Israel, and the angel stops at the threshing floor. \"'No,' replied the king, 'I insist on paying a price, for I will not offer to the LORD my God burnt offerings that cost me nothing.'\"",
+  "n": "Araunah’s threshing floor is traditionally the rock of the Temple Mount, north of the City of David (2 Chronicles 3:1).",
+  "im": [
+   "sb_schnorraltar",
+   "sb_hole",
+   "sb_templemount"
+  ]
  }
 ]
