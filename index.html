@@ -5253,6 +5253,25 @@
   .nds-eg{ margin:12px 0 0; padding:8px 10px; border:1px dashed var(--line); border-radius:10px; font-size:19px; line-height:1.4; }
   .nt-gear{ flex:none; width:32px; height:30px; display:grid; place-items:center; padding:0; border:1px solid var(--line); border-radius:999px; background:none; color:var(--gold); cursor:pointer; }
   .nt-gear svg{ width:16px; height:16px; }
+
+  /* ---------- r216: Report a problem (feedback.js) ---------- */
+  .fb-wrap{ max-width:640px; }
+  html.tab .screen .st-wrap.fb-wrap{ max-width:none; }
+  .fb-kinds{ display:flex; flex-wrap:wrap; gap:8px; margin:4px 0 16px; }
+  .fb-kind{ padding:8px 14px; border:1px solid var(--line); border-radius:999px; background:var(--ink-raised); color:var(--parchment); font:500 14px 'IBM Plex Sans',sans-serif; cursor:pointer; }
+  .fb-kind.on{ border-color:var(--gold); background:rgba(var(--gold-rgb),.14); color:var(--gold); font-weight:600; }
+  .fb-l{ display:block; margin:0 0 6px; font:600 13.5px 'IBM Plex Sans',sans-serif; color:var(--parchment); }
+  .fb-l span{ font-weight:400; color:var(--parchment-dim); }
+  .fb-ta, .fb-in{ display:block; width:100%; box-sizing:border-box; margin:0 0 14px; padding:11px 13px; border:1px solid var(--line); border-radius:12px; background:var(--ink-raised); color:var(--parchment); font:15px/1.5 'IBM Plex Sans',sans-serif; outline:none; }
+  .fb-ta{ resize:vertical; min-height:130px; }
+  .fb-ta:focus, .fb-in:focus{ border-color:var(--gold); }
+  .fb-chk{ display:flex; gap:8px; align-items:flex-start; margin:0 0 14px; font:13.5px/1.45 'IBM Plex Sans',sans-serif; color:var(--parchment); }
+  .fb-chk input{ margin-top:3px; accent-color:var(--gold); }
+  .fb-chk i{ font-style:normal; color:var(--parchment-dim); }
+  .fb-err{ margin:0 0 12px; color:#9b2c2c; font:13.5px 'IBM Plex Sans',sans-serif; }
+  .fb-send{ padding:11px 26px; border:0; border-radius:999px; background:var(--gold); color:var(--on-gold, #fffaf0); font:600 15px 'IBM Plex Sans',sans-serif; cursor:pointer; }
+  .fb-send:disabled{ opacity:.6; }
+  .fb-done{ margin:16px 0 0; padding:12px 14px; border:1px solid rgba(var(--gold-rgb),.5); border-radius:12px; background:rgba(var(--gold-rgb),.1); font:14px/1.5 'IBM Plex Sans',sans-serif; color:var(--parchment); }
 </style>
 </head>
 <body>
@@ -5626,6 +5645,10 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M12 7.5v7M9 11.5l3 3 3-3M10.5 18.5h3"/></svg>
             <span class="more-t"><b>Install the app</b><i>Add Daily Butter to your home screen, and save it to read offline.</i></span><em>›</em>
           </button>
+          <button type="button" class="more-row" data-screen="feedback">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M12 8v3.5M12 13.6h.01"/></svg>
+            <span class="more-t"><b>Report a problem</b><i>Something not working, a mistake, or an idea. It comes straight to us.</i></span><em>›</em>
+          </button>
           <button type="button" class="more-row" data-screen="settings">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
             <span class="more-t"><b>Settings</b><i>Look, reading and commentary voices.</i></span><em>›</em>
@@ -5634,6 +5657,10 @@
          <div class="more-brand"><img class="mb-light" src="images/brand/logo.png" loading="lazy" decoding="async" width="560" height="346" alt="Daily Butter: to add on to your daily bread"><img class="mb-dark" src="images/brand/logo-dark.png" loading="lazy" decoding="async" width="560" height="346" alt="Daily Butter: to add on to your daily bread"></div>
        </div>
      </div>
+
+     <div class="screen" id="screen-feedback"><div class="st-wrap fb-wrap" id="fbWrap"></div></div>
+     <!-- r216: Netlify finds this form when the site is published; feedback.js sends to it -->
+     <form name="feedback" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="kind"><textarea name="message"></textarea><input name="email"><input name="where"><input name="device"><input name="version"><input name="sent"><input name="bot-field"></form>
 
      <div class="screen" id="screen-install">
       <div class="st-wrap" id="inWrap">
@@ -6003,5 +6030,6 @@
 <script src="app.js"></script>
 <script src="split.js"></script>
 <script src="notedock.js"></script>
+<script src="feedback.js"></script>
 </body>
 </html>
