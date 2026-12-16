@@ -3617,6 +3617,18 @@
   #screen-booknav .nav-find{ padding:22px 18px; font:700 17px 'IBM Plex Sans',sans-serif; border-radius:14px; border-color:rgba(var(--gold-rgb),.55); }
   #screen-booknav .nav-find svg{ width:18px; height:18px; }
   #screen-booknav :is(.nav-top-find, .nav-find) span{ font-weight:400; font-style:italic; color:var(--parchment-dim);}
+  /* r219: Read start page — centered picker with a Continue chip under it */
+  .nav-header.nav-hub{ flex-direction:column; align-items:center; gap:9px; padding:14px 16px 12px; }
+  .nav-header.nav-hub .nav-header-title, .nav-header.nav-hub .nav-back-btn{ display:none; }
+  #screen-booknav .nav-header.nav-hub .nav-top-find{ margin:0; width:100%; max-width:560px; justify-content:center; gap:10px; }
+  .nav-cont{ display:inline-flex; align-items:center; gap:7px; max-width:100%; padding:6px 13px 6px 10px; border-radius:999px; cursor:pointer; font:600 12.5px 'IBM Plex Sans',sans-serif; color:#9a3b33; background:rgba(178,72,64,.12); border:1px solid rgba(178,72,64,.32); }
+  .nav-cont[hidden]{ display:none; }
+  .nav-cont svg{ width:15px; height:15px; flex:none; }
+  .nav-cont span{ overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .nav-cont b{ font-weight:700; }
+  html[data-theme="dark"] .nav-cont{ color:#ec9488; background:rgba(222,110,98,.16); border-color:rgba(222,110,98,.4); }
+  .rq-grid.rq-two{ grid-template-columns:repeat(2,1fr); }
+  .rq-two .rq-t{ min-height:92px; }
   /* Continue Reading is a warm red now, so it does not blend with the gold-tinted circles */
   .hm-m-left{ background:linear-gradient(160deg, rgba(178,72,64,.20), rgba(178,72,64,.06)); border-color:rgba(178,72,64,.38); }
   .hm-m-left .hm-mi, .hm-m-left em{ color:#b24840; }
@@ -5335,6 +5347,7 @@
         </button>
         <div class="nav-header-title" id="navHeaderTitle">Books</div>
         <button type="button" class="rd-pass nav-top-find" id="navFindTop" aria-haspopup="dialog" aria-expanded="false" aria-label="Choose a book and chapter"><span>Book and chapter</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
+        <button type="button" class="nav-cont" id="navCont" data-hm="read" hidden></button>
       </div>
       <div class="nav-list" id="navBookList"><div class="rq" id="rdQuick" hidden></div><div id="navBody"></div></div>
       <div class="nav-chapter-grid" id="navChapterGrid" style="display:none;"></div>

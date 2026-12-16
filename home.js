@@ -164,6 +164,7 @@
   // ---------- Read: plan and saved shortcuts above the book list ----------
   function readQuick(on) {
     var q = $('rdQuick'); if (!q) return;
+    var nc = $('navCont'); if (nc) nc.hidden = !on;
     q.hidden = !on; if (!on) return;
     var saved = 0; try { var n = Saved.counts(); saved = n.fav + n.bm + n.hl; } catch (e) {}
     var I = {
@@ -176,10 +177,10 @@
     }
     function paint(t) {
       var p = pos(), nm = bookName(p.b);
-      var cont = tile('rq-t1', KICON.scripture, 'Continue Reading', nm + ' ' + p.c, 'data-hm="read" data-b="' + esc(p.b) + '" data-c="' + p.c + '"');
+      if (nc) { nc.dataset.b = p.b; nc.dataset.c = p.c; nc.setAttribute('aria-label', 'Continue reading ' + nm + ' ' + p.c); nc.innerHTML = KICON.scripture + '<span>Continue <b>' + esc(nm + ' ' + p.c) + '</b></span>'; }
       var pl = t ? tile('rq-t2', I.plans, 'Reading Plans', 'Day ' + t.day + ' · ' + t.title, 'data-hmgo="plans"')
                  : tile('rq-t2', I.plans, 'Reading Plans', 'Browse and start one', 'data-hmgo="plans"');
-      q.innerHTML = '<div class="rq-grid">' + cont + pl +
+      q.innerHTML = '<div class="rq-grid rq-two">' + pl +
         tile('rq-t3', I.saved, 'Saved scriptures', saved ? saved + ' saved' : 'Favorites and highlights', 'data-hmgo="saved"') + '</div>';
     }
     paint(null);

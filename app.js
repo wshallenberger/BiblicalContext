@@ -2189,7 +2189,7 @@ function renderPrayers(body) {
 let topicOpen = {};        // which groups are open on the A Time for Everything page (all closed at first)
 const TOPIC_COL = { hard: '#8c4646', good: '#b8860b', topic: '#4d5f8f' };
 
-function navSet(title, back) { navHeaderTitle.textContent = title; navBackBtn.style.visibility = back ? 'visible' : 'hidden'; navBackBtn.style.display = back ? '' : 'none'; const f = document.getElementById('navFindTop'); if (f) f.hidden = title !== 'Read'; }
+function navSet(title, back) { navHeaderTitle.textContent = title; navBackBtn.style.visibility = back ? 'visible' : 'hidden'; navBackBtn.style.display = back ? '' : 'none'; const f = document.getElementById('navFindTop'); if (f) f.hidden = title !== 'Read'; navHeaderTitle.parentElement.classList.toggle('nav-hub', title === 'Read'); }
 function navOpenPicker(anchor) { BCPick.open({ full: true, anchor, slug: currentBook, chapter: currentChapterNum, onPick: async (b, n) => { currentBook = b; currentChapterNum = n; await loadChapter(); goToScreen('read'); } }); tourNote('bcpick'); }
 (function () { const f = document.getElementById('navFindTop'); if (f) f.addEventListener('click', () => navOpenPicker(f)); })();
 function navRef(r) { const b = manifest.books.find(x => x.slug === r[0]); return (b ? b.name : r[0]) + ' ' + r[1] + ':' + r[2] + (r[3] > r[2] ? '–' + r[3] : ''); }
