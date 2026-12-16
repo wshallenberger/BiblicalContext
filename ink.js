@@ -49,7 +49,7 @@
     try { localStorage.removeItem(LSK + id); } catch (e) {}
     return idb(function (s) { return s.delete(id); }).catch(function () {});
   }
-  function create() { var d = { id: 'ink' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5), w: W, h: 700, s: [] }; put(d); return d.id; }
+  function create(h) { var d = { id: 'ink' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5), w: W, h: h == null ? 700 : h, s: [] }; put(d); return d.id; }
 
   // ---------- drawing ----------
   var COL = { k: null, r: '#b0352b', b: '#2f5f95', g: '#b8860b', y: '#e0b100' };
@@ -224,6 +224,119 @@
     if (window.ResizeObserver) { var lastW = pad.clientWidth; new ResizeObserver(function () { if (pad.clientWidth && Math.abs(pad.clientWidth - lastW) > 1) { lastW = pad.clientWidth; size(); } }).observe(pad); }
     status(d.s.length ? 'Saved' : (penSeen ? 'Write with your Pencil. A finger scrolls.' : 'Write or draw here.'));
   }
+
+  // ---------- r217: handwriting on the note itself ----------
+  // The note's page (.nt-page) gets a see-through canvas over the typed text. Writing mode on: a pen or finger writes
+  // anywhere on the note (two fingers scroll; once a Pencil has been used, one finger scrolls) and there is room below
+  // the text to keep writing. Writing mode off: the handwriting still shows and the text can be typed as usual.
+  function layer(page, id, barBox) {
+    var d = cache[id]; if (!d || !page) return null;
+    var pad = page.querySelector('.nt-handpad'), cv = pad && pad.querySelector('canvas'); if (!cv) return null;
+    var ctx = cv.getContext('2d'), k = 1, dpr = 1, live = null, pid = null, undo = [], redo = [], saveT = null, erased = null, writing = false;
+    var touches = {}, two = false, scroller = null, lastY = 0, oneScroll = false;
+    function bottom() { var m = 0; d.s.forEach(function (st) { for (var j = 1; j < st.p.length; j += 3) if (st.p[j] > m) m = st.p[j]; }); return m; }
+    function room() {        // the page is as tall as the text, the handwriting, and (while writing) some room below
+      var bw = page.querySelector('.nt-bw'), th = bw ? bw.offsetHeight : 0, cw = page.clientWidth || 300, kk = cw / W, ib = bottom() * kk;
+      var want = writing ? Math.max(th, ib) + Math.max(220, Math.round(window.innerHeight * 0.35)) : (d.s.length ? Math.max(th, ib + 24) : 0);
+      page.style.minHeight = want ? want + 'px' : '';
+    }
+    function size() {
+      room();
+      var cw = page.clientWidth || 300, ch = page.clientHeight || 100; dpr = Math.min(window.devicePixelRatio || 1, 3); k = cw / W;
+      if (cv.width !== Math.round(cw * dpr) || cv.height !== Math.round(ch * dpr)) { cv.width = Math.round(cw * dpr); cv.height = Math.round(ch * dpr); }
+      cv.style.width = cw + 'px'; cv.style.height = ch + 'px';
+      draw();
+    }
+    function draw() {
+      ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, cv.width, cv.height); ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      d.s.forEach(function (st) { drawStroke(ctx, st, k, page); });
+      if (live && live.t !== 'er') drawStroke(ctx, live, k, page);
+    }
+    function status(t) { var s = barBox && barBox.querySelector('.ink-st'); if (s) s.textContent = t; }
+    function saveSoon() { status('Saving…'); clearTimeout(saveT); d.h = bottom(); saveT = setTimeout(function () { put(d).then(function (ok) { status(ok ? 'Saved' : 'Not saved: storage is full'); }); }, 350); }
+    function pt(e) { var r = cv.getBoundingClientRect(); return [Math.round((e.clientX - r.left) / k), Math.round((e.clientY - r.top) / k), e.pointerType === 'pen' ? Math.max(0, Math.min(9, Math.round((e.pressure || 0.5) * 9))) : 5]; }
+    function hit(x, y) {
+      var R = 14, hits = [];
+      d.s.forEach(function (st, i) { var p = st.p, rr = R + segW(st, 5) / 2; for (var j = 0; j < p.length; j += 3) { var dx = p[j] - x, dy = p[j + 1] - y; if (dx * dx + dy * dy < rr * rr) { hits.push(i); return; } } });
+      return hits;
+    }
+    function eraseAt(x, y) { var h = hit(x, y); if (!h.length) return; for (var i = h.length - 1; i >= 0; i--) { erased.push([h[i], d.s[h[i]]]); d.s.splice(h[i], 1); } draw(); }
+    function avgY() { var t = 0, n = 0; for (var q in touches) { t += touches[q]; n++; } return n ? t / n : 0; }
+    cv.addEventListener('pointerdown', function (e) {
+      if (!writing) return;
+      if (e.pointerType === 'pen' && !penSeen) { penSeen = true; try { localStorage.setItem('vi_ink_pen', '1'); } catch (x) {} }
+      if (e.pointerType === 'touch') {
+        touches[e.pointerId] = e.clientY;
+        if (Object.keys(touches).length >= 2) {            // two fingers scroll; a stroke the first finger started is dropped
+          two = true; if (live && live.t !== 'er') { live = null; draw(); } pid = null; scroller = scrollParent(page); lastY = avgY(); return;
+        }
+        if (penSeen) { oneScroll = true; scroller = scrollParent(page); lastY = e.clientY; try { cv.setPointerCapture(e.pointerId); } catch (x) {} return; }
+      }
+      if (pid !== null || (e.button > 0)) return;
+      e.preventDefault(); pid = e.pointerId; try { cv.setPointerCapture(pid); } catch (x) {}
+      var p = pt(e);
+      if (tool.t === 'er') { live = { t: 'er' }; erased = []; eraseAt(p[0], p[1]); return; }
+      live = { t: tool.t, c: tool.c, z: tool.z, p: p }; draw();
+    });
+    cv.addEventListener('pointermove', function (e) {
+      if (e.pointerType === 'touch' && e.pointerId in touches) {
+        touches[e.pointerId] = e.clientY;
+        if (two || oneScroll) { var y = two ? avgY() : e.clientY; if (scroller) scroller.scrollTop -= y - lastY; lastY = y; return; }
+      }
+      if (e.pointerId !== pid || !live) return;
+      e.preventDefault();
+      var evs = e.getCoalescedEvents ? e.getCoalescedEvents() : [e]; if (!evs.length) evs = [e];
+      evs.forEach(function (ev) {
+        var p = pt(ev);
+        if (live.t === 'er') { eraseAt(p[0], p[1]); return; }
+        var L = live.p.length; if (Math.abs(live.p[L - 3] - p[0]) + Math.abs(live.p[L - 2] - p[1]) < 2) return;
+        live.p.push(p[0], p[1], p[2]);
+      });
+      if (live.t !== 'er') draw();
+    });
+    function end(e) {
+      if (e.pointerType === 'touch') { delete touches[e.pointerId]; if (!Object.keys(touches).length) { two = false; oneScroll = false; scroller = null; } }
+      if (e.pointerId !== pid) return;
+      pid = null; if (!live) return;
+      if (live.t === 'er') { if (erased.length) { undo.push({ del: erased }); redo = []; saveSoon(); } live = null; erased = null; return; }
+      var st = live; live = null;
+      d.s.push(st); undo.push({ add: st }); redo = [];
+      size(); saveSoon();
+    }
+    cv.addEventListener('pointerup', end); cv.addEventListener('pointercancel', end);
+    function bar() {
+      if (!barBox) return;
+      barBox.innerHTML = barHTML() + '<div class="ink-foot"><button type="button" class="ic" data-iu aria-label="Undo">' + ICONS.un + '</button><button type="button" class="ic" data-ir aria-label="Redo">' + ICONS.re + '</button>' +
+        '<span class="ink-st">' + (penSeen ? 'Write with your Pencil. A finger scrolls.' : 'Write anywhere on the note. Two fingers scroll.') + '</span><button type="button" class="ink-done" data-idone>Done</button></div>';
+    }
+    if (barBox) barBox.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      if (b.dataset.it) { tool.t = b.dataset.it; saveTool(); paintBars(); return; }
+      if (b.dataset.ic) { tool.c = b.dataset.ic; if (tool.t === 'er') tool.t = 'pen'; saveTool(); paintBars(); return; }
+      if (b.hasAttribute('data-iz')) { tool.z = { s: 'm', m: 'l', l: 's' }[tool.z] || 'm'; if (tool.t === 'er') tool.t = 'pen'; saveTool(); paintBars(); return; }
+      if (b.hasAttribute('data-iu')) {
+        var u = undo.pop(); if (!u) return;
+        if (u.add) { var i = d.s.lastIndexOf(u.add); if (i >= 0) d.s.splice(i, 1); }
+        else u.del.slice().reverse().forEach(function (x) { d.s.splice(x[0], 0, x[1]); });
+        redo.push(u); size(); saveSoon(); return;
+      }
+      if (b.hasAttribute('data-ir')) {
+        var r = redo.pop(); if (!r) return;
+        if (r.add) d.s.push(r.add); else r.del.forEach(function (x) { var j = d.s.indexOf(x[1]); if (j >= 0) d.s.splice(j, 1); });
+        undo.push(r); size(); saveSoon(); return;
+      }
+      if (b.hasAttribute('data-idone')) page.dispatchEvent(new CustomEvent('hand-done', { bubbles: true }));
+    });
+    function setWriting(on) {
+      writing = !!on; page.classList.toggle('writing', writing);
+      if (barBox) { barBox.hidden = !writing; if (writing) bar(); }
+      var ta = page.querySelector('textarea'); if (ta) { ta.readOnly = writing; if (writing) ta.blur(); }
+      size();
+    }
+    if (window.ResizeObserver) { var lw = 0, lh = 0; new ResizeObserver(function () { var bw = page.querySelector('.nt-bw'); var w = page.clientWidth, h = bw ? bw.offsetHeight : 0; if (Math.abs(w - lw) > 1 || Math.abs(h - lh) > 1) { lw = w; lh = h; size(); } }).observe(page.querySelector('.nt-bw') || page); }
+    size();
+    return { setWriting: setWriting, empty: function () { return !d.s.length; }, redraw: size };
+  }
   function mountAll(root) {
     ready.then(function () { Array.prototype.forEach.call((root || document).querySelectorAll('.ink[data-ink]'), function (b) { if (!b.dataset.on) { b.dataset.on = '1'; mount(b); } }); });
   }
@@ -241,5 +354,5 @@
   }
   // sync.js: apply a drawing that arrived from another device (null = removed there), without counting it as a local change
   function apply(id, d) { if (d) { d.id = id; return put(d, true); } return del(id, true); }
-  window.Ink = { ready: ready, create: create, remove: del, mountAll: mountAll, count: count, dump: dump, merge: merge, apply: apply, onChange: null, has: function (i) { return !!cache[i]; } };
+  window.Ink = { ready: ready, create: create, layer: layer, remove: del, mountAll: mountAll, count: count, dump: dump, merge: merge, apply: apply, onChange: null, has: function (i) { return !!cache[i]; } };
 })();

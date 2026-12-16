@@ -5272,6 +5272,26 @@
   .fb-send{ padding:11px 26px; border:0; border-radius:999px; background:var(--gold); color:var(--on-gold, #fffaf0); font:600 15px 'IBM Plex Sans',sans-serif; cursor:pointer; }
   .fb-send:disabled{ opacity:.6; }
   .fb-done{ margin:16px 0 0; padding:12px 14px; border:1px solid rgba(var(--gold-rgb),.5); border-radius:12px; background:rgba(var(--gold-rgb),.1); font:14px/1.5 'IBM Plex Sans',sans-serif; color:var(--parchment); }
+
+  /* ---------- r217: handwriting on the note itself ---------- */
+  .nt-page{ position:relative; }
+  .nt-handpad{ position:absolute; left:0; top:0; right:0; bottom:0; z-index:2; pointer-events:none; }
+  .nt-handpad canvas{ display:block; }
+  .nt-page.writing .nt-handpad{ pointer-events:auto; touch-action:none; cursor:crosshair; }
+  .nt-page.writing{ border-radius:14px; box-shadow:0 0 0 2px rgba(var(--gold-rgb),.35); background:repeating-linear-gradient(to bottom, transparent 0, transparent 35px, rgba(var(--gold-rgb),.09) 35px, rgba(var(--gold-rgb),.09) 36px); }
+  .nt-page.writing .nt-body{ caret-color:transparent; }
+  .nt-handbar{ position:sticky; top:0; z-index:6; margin:0 0 8px; border:1px solid var(--line); border-radius:14px; overflow:hidden; background:var(--ink-raised); box-shadow:0 6px 18px rgba(var(--shadow-rgb),.12); }
+  .nt-handbar[hidden]{ display:none; }
+  .nt-handbar .ink-bar{ position:static; border-bottom:1px solid var(--line); }
+  .nt-handbar .ink-foot{ border-top:0; }
+  .nt-handbar .ink-st{ font:12px 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); }
+  .ink-done{ flex:none; padding:6px 16px; border:0; border-radius:999px; background:var(--gold); color:var(--on-gold, #fffaf0); font:600 13px 'IBM Plex Sans',sans-serif; cursor:pointer; }
+  .nt-handbtn{ flex:none; width:32px; height:30px; display:grid; place-items:center; padding:0; border:1px solid var(--line); border-radius:999px; background:none; color:var(--gold); cursor:pointer; }
+  .nt-handbtn svg{ width:17px; height:17px; }
+  .nt-handbtn.on, #ndInk.on{ background:var(--gold); border-color:var(--gold); color:var(--on-gold, #fffaf0); }
+  .nd .nt-handbtn{ display:none; }
+  .nt-newbtm{ display:flex; align-items:center; justify-content:center; gap:6px; width:100%; margin:18px 0 0; padding:12px 14px; border:1px dashed rgba(var(--gold-rgb),.6); border-radius:14px; background:none; color:var(--gold); font:600 14px 'IBM Plex Sans',sans-serif; cursor:pointer; }
+  .nt-newbtm svg{ width:16px; height:16px; }
 </style>
 </head>
 <body>
@@ -5945,7 +5965,6 @@
         <div class="sx-dots" id="svDots" role="group" aria-label="Highlight colour (swipe for more)"></div>
       </div>
       <div class="sx-btns" id="svBtns">
-        <button type="button" class="sx-ib sx-note" id="sxNoteBtn" aria-label="Write a note on this verse" title="Write a note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/></svg></button>
         <button type="button" class="sx-ib" data-w="f" aria-pressed="false" aria-label="Favorite" title="Favorite"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg></button>
       </div>
     </div>
