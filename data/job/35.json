@@ -1,0 +1,240 @@
+{
+ "book": "Job",
+ "chapter": 35,
+ "title": "Elihu and the Songs in the Night",
+ "translation": "BSB",
+ "verses": [
+  {
+   "num": 1,
+   "text": "And Elihu went on to say:"
+  },
+  {
+   "num": 2,
+   "text": "\"Do you think this is just? You say, 'I am more righteous than God.'"
+  },
+  {
+   "num": 3,
+   "text": "For you ask, 'What does it profit me, and what benefit do I gain apart from sin?'"
+  },
+  {
+   "num": 4,
+   "text": "I will reply to you and to your friends as well."
+  },
+  {
+   "num": 5,
+   "text": "Look to the heavens and see; gaze at the clouds high above you."
+  },
+  {
+   "num": 6,
+   "text": "If you sin, what do you accomplish against Him? If you multiply your transgressions, what do you do to Him?"
+  },
+  {
+   "num": 7,
+   "text": "If you are righteous, what do you give Him, or what does He receive from your hand?"
+  },
+  {
+   "num": 8,
+   "text": "Your wickedness affects only a man like yourself, and your righteousness only a son of man."
+  },
+  {
+   "num": 9,
+   "text": "Men cry out under great oppression; they plead for relief from the arm of the mighty."
+  },
+  {
+   "num": 10,
+   "text": "But no one asks, 'Where is God my Maker, who gives us songs in the night,"
+  },
+  {
+   "num": 11,
+   "text": "who teaches us more than the beasts of the earth and makes us wiser than the birds of the air?'"
+  },
+  {
+   "num": 12,
+   "text": "There they cry out, but He does not answer, because of the pride of evil men."
+  },
+  {
+   "num": 13,
+   "text": "Surely God does not listen to empty pleas, and the Almighty does not take note of it."
+  },
+  {
+   "num": 14,
+   "text": "How much less, then, when you say that you do not see Him, that your case is before Him and you must wait for Him,"
+  },
+  {
+   "num": 15,
+   "text": "and further, that in His anger He has not punished or taken much notice of folly!"
+  },
+  {
+   "num": 16,
+   "text": "So Job opens his mouth in vain and multiplies words without knowledge.\""
+  }
+ ],
+ "context": {
+  "author": "Not named. Jewish tradition (Talmud, Bava Batra 14b-15a) credits Moses; others suggest Job himself, Solomon’s time, or a poet of the exile. The story is set in the age of the patriarchs, outside Israel, but the writer knows Israel’s God by his name, the LORD.",
+  "genre": "Poetry: the speeches of the young man Elihu (Job 32-37)",
+  "audience": "Readers who wonder what suffering may teach, and how God speaks",
+  "mapLabel": "THE LAND OF UZ",
+  "setting": "Elihu takes up Job’s complaint that righteousness does not profit him (vv.2-3). “Look to the heavens and see” (v.5): God is far above. “If you sin, what do you accomplish against Him?… If you are righteous, what do you give Him?” (vv.6-7). Human sin and goodness affect people, not God’s well-being (v.8). People cry out under oppression, “but no one asks, ‘Where is God my Maker, who gives us songs in the night, who teaches us more than the beasts of the earth?’” (vv.9-11). They want relief, not God Himself, and so their empty cries go unanswered (vv.12-13). How much less will God answer Job when he says he cannot see Him (v.14). Elihu concludes that Job “multiplies words without knowledge” (v.16).",
+  "custom": "Night was the time of danger and fear in the ancient world, before streetlights, when people barred their doors. “Songs in the night” were praises sung in the dark, as in Psalm 42:8 and Psalm 77:6. Clouds and the high heavens were pictures of God’s distance from human affairs.",
+  "timelineImmediate": "Chapter 36 continues Elihu’s last speech: God teaches people through affliction, and His greatness is seen in the rain and storm.",
+  "timelineBible": "Paul and Silas sang hymns at midnight in the prison at Philippi (Acts 16:25), a picture of “songs in the night.” Elihu’s point that God gains nothing from our goodness is echoed in Luke 17:10, “We are unworthy servants; we have only done our duty” (Luke 17:10), and in “Who has first given to God, that God should repay him?” (Romans 11:35).",
+  "translation": [
+   {
+    "english": "profit",
+    "greek": "סָכַן (sakan)",
+    "verseRef": "v.3",
+    "meaning": "To benefit, be of use. What profit is there in righteousness? Eliphaz used the same word (22:2).",
+    "gloss": "Benefit",
+    "strongs": "H5532",
+    "lang": "Hebrew"
+   },
+   {
+    "english": "Maker",
+    "greek": "עָשָׂה (asah)",
+    "verseRef": "v.10",
+    "meaning": "To make, do. God “my Maker” (literally “my Makers,” a plural of majesty).",
+    "gloss": "Make",
+    "strongs": "H6213",
+    "lang": "Hebrew"
+   },
+   {
+    "english": "songs",
+    "greek": "זָמִיר (zamir)",
+    "verseRef": "v.10",
+    "meaning": "A song, a psalm of praise. God gives songs in the night.",
+    "gloss": "Song",
+    "strongs": "H2158",
+    "lang": "Hebrew"
+   }
+  ],
+  "gospelParallels": [
+   {
+    "ref": "Acts 16:25",
+    "note": "At midnight Paul and Silas were praying and singing hymns to God."
+   },
+   {
+    "ref": "Romans 11:35",
+    "note": "Who has first given to God, that God should repay him?"
+   },
+   {
+    "ref": "Luke 17:10",
+    "note": "We are unworthy servants; we have only done our duty."
+   }
+  ],
+  "otBackground": [
+   {
+    "ref": "Psalm 42:8",
+    "note": "At night His song is with me, a prayer to the God of my life."
+   },
+   {
+    "ref": "Psalm 77:6",
+    "note": "I remembered my song in the night."
+   },
+   {
+    "ref": "Psalm 16:2",
+    "note": "Apart from You I have no good thing."
+   }
+  ],
+  "mapCoords": {
+   "lat": 30.45,
+   "lng": 35.6,
+   "zoom": 6,
+   "placeName": "The land of Uz"
+  },
+  "overview": {
+   "summary": "Elihu argues that a man’s goodness or sin does not benefit or harm God, that the oppressed cry for relief but do not seek God their Maker who gives songs in the night, and that Job speaks without knowledge.",
+   "settingLine": "Clouds high above, and songs in the dark.",
+   "placeName": "The land of Uz",
+   "history": [
+    {
+     "h": "Night",
+     "t": "A time of danger behind barred doors."
+    },
+    {
+     "h": "Oppression",
+     "t": "The cry of the weak under the mighty."
+    }
+   ],
+   "customs": [
+    {
+     "h": "Night songs",
+     "t": "Praise sung in the dark watches."
+    },
+    {
+     "h": "Looking up",
+     "t": "The heavens as a picture of God’s greatness."
+    }
+   ],
+   "archaeology": [
+    {
+     "h": "Lamps and night watches",
+     "t": "Nights were divided into watches kept by guards."
+    },
+    {
+     "h": "Hymns",
+     "t": "Ancient hymns to gods were sung at night and dawn."
+    }
+   ],
+   "discussion": "Elihu says people cry out for relief but no one asks, “Where is God my Maker, who gives us songs in the night?” (v.10). Do I want God, or only His help?",
+   "book": "The book of Job · 42 chapters. A blameless man loses everything, argues with his friends about why, and meets God in the whirlwind.",
+   "author": "Unknown (tradition: Moses)",
+   "genre": "Poetic speeches",
+   "audience": "Anyone who listens for God",
+   "refNotes": {
+    "Psalm 42:8": "His song at night",
+    "Psalm 77:6": "My song in the night",
+    "Psalm 16:2": "No good apart from You"
+   },
+   "peoplePlaces": [
+    {
+     "n": "Elihu",
+     "d": "Answers Job’s complaint"
+    },
+    {
+     "n": "The oppressed",
+     "d": "Cry out for relief"
+    },
+    {
+     "n": "God my Maker",
+     "d": "Gives songs in the night"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "v.1-8",
+     "label": "What do you give Him?"
+    },
+    {
+     "when": "v.9-13",
+     "label": "Songs in the night"
+    },
+    {
+     "when": "v.14-16",
+     "label": "Words without knowledge"
+    }
+   ]
+  },
+  "biblePlaces": [
+   {
+    "name": "The land of Uz (location uncertain: Edom or northern Arabia)",
+    "lat": 30.45,
+    "lng": 35.6,
+    "verses": [],
+    "slug": "uz"
+   }
+  ],
+  "biblePlacesCredit": "Place positions are approximate.",
+  "biblePlacesRadius": 0.8,
+  "sparkNotes": "Do you think this is just? You say, 'I am more righteous than God.' For you ask, 'What does it profit me, and what benefit do I gain apart from sin?' Look to the heavens and see; gaze at the clouds high above you. If you sin, what do you accomplish against Him? If you multiply your transgressions, what do you do to Him? If you are righteous, what do you give Him, or what does He receive from your hand? Men cry out under great oppression; they plead for relief from the arm of the mighty. But no one asks, 'Where is God my Maker, who gives us songs in the night, who teaches us more than the beasts of the earth and makes us wiser than the birds of the air?' How much less, then, when you say that you do not see Him, that your case is before Him and you must wait for Him, So Job opens his mouth in vain and multiplies words without knowledge.",
+  "historicalImage": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Blake_-_Book_of_Job,_Plate_12,_The_Wrath_of_Elihu_-_B1978.43.1514_-_Yale_Center_for_British_Art.jpg",
+   "caption": "The Wrath of Elihu, by William Blake (1825, Plate 12). The young Elihu speaks under the night sky: “I am young in years, while you are old” (Job 32:6).",
+   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 12, Yale Center for British Art, public domain / Wikimedia Commons"
+  },
+  "currentImage": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Pleiades_-_Messier_45_-_Seven_Sisters.jpg",
+   "caption": "The Pleiades star cluster. “Can you bind the chains of the Pleiades or loosen the belt of Orion?” (Job 38:31).",
+   "credit": "Photo: Thedarksideobservatory, CC BY-SA 4.0 / Wikimedia Commons"
+  }
+ }
+}

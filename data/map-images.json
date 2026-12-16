@@ -4584,6 +4584,174 @@
   "2-samuel:24": [
    "sb_schnorraltar",
    "sb_templemount"
+  ],
+  "job:1": [
+   "jb_b_throne",
+   "jb_wadi_rum"
+  ],
+  "job:2": [
+   "jb_latour",
+   "jb_edom"
+  ],
+  "job:3": [
+   "jb_b_despair",
+   "jb_deadsea"
+  ],
+  "job:4": [
+   "jb_b_eliphaz",
+   "jb_bozrah"
+  ],
+  "job:5": [
+   "jb_decamps",
+   "jb_papyrus"
+  ],
+  "job:6": [
+   "jb_b_comforters",
+   "jb_wadi_rum"
+  ],
+  "job:7": [
+   "jb_b_dreams",
+   "jb_loom"
+  ],
+  "job:8": [
+   "jb_zahrtmann",
+   "jb_papyrus"
+  ],
+  "job:9": [
+   "jb_b_rebuked",
+   "jb_orion"
+  ],
+  "job:10": [
+   "jb_bonnat",
+   "jb_deadsea"
+  ],
+  "job:11": [
+   "jb_repin",
+   "jb_tent"
+  ],
+  "job:12": [
+   "jb_b_rebuked",
+   "jb_lion"
+  ],
+  "job:13": [
+   "jb_durer",
+   "jb_siq"
+  ],
+  "job:14": [
+   "jb_b_family",
+   "jb_hermon"
+  ],
+  "job:15": [
+   "jb_decamps",
+   "jb_edom_old"
+  ],
+  "job:16": [
+   "jb_b_comforters",
+   "jb_tent"
+  ],
+  "job:17": [
+   "jb_ribera",
+   "jb_deadsea"
+  ],
+  "job:18": [
+   "jb_zahrtmann",
+   "jb_siq"
+  ],
+  "job:19": [
+   "jb_b_christ",
+   "jb_siq"
+  ],
+  "job:20": [
+   "jb_decamps",
+   "jb_bozrah"
+  ],
+  "job:21": [
+   "jb_zahrtmann",
+   "jb_tent"
+  ],
+  "job:22": [
+   "jb_decamps",
+   "jb_edom"
+  ],
+  "job:23": [
+   "jb_bonnat",
+   "jb_timna"
+  ],
+  "job:24": [
+   "jb_seghers",
+   "jb_onager"
+  ],
+  "job:25": [
+   "jb_zahrtmann",
+   "jb_orion"
+  ],
+  "job:26": [
+   "jb_b_stars",
+   "jb_moab"
+  ],
+  "job:27": [
+   "jb_seghers",
+   "jb_edom_old"
+  ],
+  "job:28": [
+   "jb_leningrad",
+   "jb_timna_mine"
+  ],
+  "job:29": [
+   "jb_b_family",
+   "jb_gate"
+  ],
+  "job:30": [
+   "jb_ribera",
+   "jb_ostrich"
+  ],
+  "job:31": [
+   "jb_b_sacrifice",
+   "jb_tent"
+  ],
+  "job:32": [
+   "jb_b_elihu",
+   "jb_tent"
+  ],
+  "job:33": [
+   "jb_b_dreams",
+   "jb_moab"
+  ],
+  "job:34": [
+   "jb_b_elihu",
+   "jb_lion"
+  ],
+  "job:35": [
+   "jb_b_elihu",
+   "jb_pleiades"
+  ],
+  "job:36": [
+   "jb_b_elihu",
+   "jb_ugarit"
+  ],
+  "job:37": [
+   "jb_b_whirlwind",
+   "jb_hermon"
+  ],
+  "job:38": [
+   "jb_b_stars",
+   "jb_pleiades"
+  ],
+  "job:39": [
+   "jb_b_whirlwind",
+   "jb_ibex"
+  ],
+  "job:40": [
+   "jb_b_behemoth",
+   "jb_hippo"
+  ],
+  "job:41": [
+   "jb_dore_leviathan",
+   "jb_croc"
+  ],
+  "job:42": [
+   "jb_b_restored",
+   "jb_salalah"
   ]
  },
  "ac_ascmat": {
@@ -15247,5 +15415,461 @@
   "n": "The Temple Mount from the south ",
   "d": "The Temple Mount from the south (2013), the hill above the City of David. Here, by tradition, was the threshing floor of Araunah, which David bought; Solomon later built the temple on “Mount Moriah…on the threshing floor of Ornan the Jebusite” (2 Chronicles 3:1).",
   "a": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "jb_b_family": {
+  "k": "art",
+  "f": "William_Blake_-_Book_of_Job,_Plate_1,_Job_and_His_Family_-_B1978.43.1503_-_Yale_Center_for_British_Art.jpg",
+  "c": "Job and His Family, by William Blake (Illustrations of the Book of Job, 1825, Plate 1). Job and his wife pray under a great tree with their children around them, their flocks resting and instruments hanging unused. Blake wrote around it: “Our Father which art in Heaven.”",
+  "n": "Job and His Family",
+  "d": "Job and His Family, by William Blake (Illustrations of the Book of Job, 1825, Plate 1). Job and his wife pray under a great tree with their children around them, their flocks resting and instruments hanging unused. Blake wrote around it: “Our Father which art in Heaven.”",
+  "a": "William Blake, Illustrations of the Book of Job (1825), Plate 1, Yale Center for British Art, public domain / Wikimedia Commons"
+ },
+ "jb_b_throne": {
+  "k": "art",
+  "f": "William_Blake_-_Book_of_Job,_Plate_2,_Satan_before_the_Throne_of_God_-_B1978.43.1504_-_Yale_Center_for_British_Art.jpg",
+  "c": "Satan before the Throne of God, by William Blake (1825, Plate 2). Above, the sons of God stand before the LORD and the accuser comes among them; below, Job’s household reads the Scriptures (Job 1:6-12).",
+  "n": "Satan before the Throne of God",
+  "d": "Satan before the Throne of God, by William Blake (1825, Plate 2). Above, the sons of God stand before the LORD and the accuser comes among them; below, Job’s household reads the Scriptures (Job 1:6-12).",
+  "a": "William Blake, Illustrations of the Book of Job (1825), Plate 2, Yale Center for British Art, public domain / Wikimedia Commons"
+ },
+ "jb_b_sons": {
+  "k": "art",
+  "f": "William_Blake_-_Book_of_Job,_Plate_3,_Jacob's_Sons_and_Daughters_Overwhelmed_by_Satan_-_B1978.43.1505_-_Yale_Center_for_British_Art.jpg",
+  "c": "Job’s Sons and Daughters Overwhelmed by Satan, by William Blake (1825, Plate 3; the museum’s title misnames them “Jacob’s”). The house falls on the feast of Job’s children (Job 1:18-19).",
+  "n": "Job’s Sons and Daughters Overwhelmed by Satan",
+  "d": "Job’s Sons and Daughters Overwhelmed by Satan, by William Blake (1825, Plate 3; the museum’s title misnames them “Jacob’s”). The house falls on the feast of Job’s children (Job 1:18-19).",
+  "a": "William Blake, Illustrations of the Book of Job (1825), Plate 3, Yale Center for British Art, public domain / Wikimedia Commons"
+ },
+ "jb_b_messengers": {
+  "k": "art",
+  "f": "William_Blake_-_Book_of_Job,_Plate_4,_The_Messengers_Tell_Job_of_His_Misfortunes_-_B1978.43.1506_-_Yale_Center_for_British_Art.jpg",
+  "c": "The Messengers Tell Job of His Misfortunes, by William Blake (1825, Plate 4). “While he was still speaking, another messenger came” (Job 1:16-18).",
+  "n": "The Messengers Tell Job of His Misfortunes",
+  "d": "The Messengers Tell Job of His Misfortunes, by William Blake (1825, Plate 4). “While he was still speaking, another messenger came” (Job 1:16-18).",
+  "a": "William Blake, Illustrations of the Book of Job (1825), Plate 4, Yale Center for British Art, public domain / Wikimedia Commons"
+ },
+ "jb_b_forth": {
+  "k": "art",
+  "f": "William_Blake_-_Book_of_Job,_Plate_5,_Satan_Going_Forth_from_the_Presence_of_the_Lord_and_Job's_Charity_-_B1978.43.1507_-_Yale_Center_for_British_Art.jpg",
+  "c": "Satan Going Forth from the Presence of the LORD, and Job’s Charity, by William Blake (1825, Plate 5). Below, Job and his wife still give bread to a beggar.",
+  "n": "Satan Going Forth from the Presence of the LORD",
+  "d": "Satan Going Forth from the Presence of the LORD, and Job’s Charity, by William Blake (1825, Plate 5). Below, Job and his wife still give bread to a beggar.",
+  "a": "William Blake, Illustrations of the Book of Job (1825), Plate 5, Yale Center for British Art, public domain / Wikimedia Commons"
+ },
+ "jb_b_boils": {
+  "k": "art",
+  "f": "William_Blake_-_Book_of_Job,_Plate_6,_Satan_Smiting_Job_with_Boils_-_B1978.43.1508_-_Yale_Center_for_British_Art.jpg",
+  "c": "Satan Smiting Job with Boils, by William Blake (1825, Plate 6). Job’s wife kneels weeping at his feet (Job 2:7-8).",
+  "n": "Satan Smiting Job with Boils",
+  "d": "Satan Smiting Job with Boils, by William Blake (1825, Plate 6). Job’s wife kneels weeping at his feet (Job 2:7-8).",
+  "a": "William Blake, Illustrations of the Book of Job (1825), Plate 6, Yale Center for British Art, public domain / Wikimedia Commons"
+ },
+ "jb_b_comforters": {
+  "k": "art",
+  "f": "William_Blake_-_Book_of_Job,_Plate_7,_Job's_Comforters_-_B1978.43.1509_-_Yale_Center_for_British_Art.jpg",
+  "c": "Job’s Comforters, by William Blake (1825, Plate 7). The three friends arrive and raise their hands in grief: “no one spoke a word to him because they saw how intense his suffering was” (Job 2:13).",
+  "n": "Job’s Comforters",
+  "d": "Job’s Comforters, by William Blake (1825, Plate 7). The three friends arrive and raise their hands in grief: “no one spoke a word to him because they saw how intense his suffering was” (Job 2:13).",
+  "a": "William Blake, Illustrations of the Book of Job (1825), Plate 7, Yale Center for British Art, public domain / Wikimedia Commons"
+ },
+ "jb_b_despair": {
+  "k": "art",
+  "f": "William_Blake_-_Book_of_Job,_Plate_8,_Job's_Despair_-_B1978.43.1510_-_Yale_Center_for_British_Art.jpg",
+  "c": "Job’s Despair, by William Blake (1825, Plate 8). Job lifts his arms and curses the day he was born while his wife and friends bow their heads (Job 3).",
+  "n": "Job’s Despair",
+  "d": "Job’s Despair, by William Blake (1825, Plate 8). Job lifts his arms and curses the day he was born while his wife and friends bow their heads (Job 3).",
+  "a": "William Blake, Illustrations of the Book of Job (1825), Plate 8, Yale Center for British Art, public domain / Wikimedia Commons"
+ },
+ "jb_b_eliphaz": {
+  "k": "art",
+  "f": "William_Blake_-_Book_of_Job,_Plate_9,_The_Vision_of_Eliphaz_-_B1978.43.1511_-_Yale_Center_for_British_Art.jpg",
+  "c": "The Vision of Eliphaz, by William Blake (1825, Plate 9). Eliphaz describes a spirit gliding past his face in the night (Job 4:12-17).",
+  "n": "The Vision of Eliphaz",
+  "d": "The Vision of Eliphaz, by William Blake (1825, Plate 9). Eliphaz describes a spirit gliding past his face in the night (Job 4:12-17).",
+  "a": "William Blake, Illustrations of the Book of Job (1825), Plate 9, Yale Center for British Art, public domain / Wikimedia Commons"
+ },
+ "jb_b_rebuked": {
+  "k": "art",
+  "f": "William_Blake_-_Book_of_Job,_Plate_10,_Job_Rebuked_by_His_Friends_-_B1978.43.1512_-_Yale_Center_for_British_Art.jpg",
+  "c": "Job Rebuked by His Friends, by William Blake (1825, Plate 10). The three friends point at Job: “The just upright man is laughed to scorn” (Job 12:4, KJV, written in the border).",
+  "n": "Job Rebuked by His Friends",
+  "d": "Job Rebuked by His Friends, by William Blake (1825, Plate 10). The three friends point at Job: “The just upright man is laughed to scorn” (Job 12:4, KJV, written in the border).",
+  "a": "William Blake, Illustrations of the Book of Job (1825), Plate 10, Yale Center for British Art, public domain / Wikimedia Commons"
+ },
+ "jb_b_dreams": {
+  "k": "art",
+  "f": "William_Blake_-_Book_of_Job,_Plate_11,_Job's_Evil_Dreams_-_B1978.43.1513_-_Yale_Center_for_British_Art.jpg",
+  "c": "Job’s Evil Dreams, by William Blake (1825, Plate 11). “You frighten me with dreams and terrify me with visions” (Job 7:14).",
+  "n": "Job’s Evil Dreams",
+  "d": "Job’s Evil Dreams, by William Blake (1825, Plate 11). “You frighten me with dreams and terrify me with visions” (Job 7:14).",
+  "a": "William Blake, Illustrations of the Book of Job (1825), Plate 11, Yale Center for British Art, public domain / Wikimedia Commons"
+ },
+ "jb_b_elihu": {
+  "k": "art",
+  "f": "William_Blake_-_Book_of_Job,_Plate_12,_The_Wrath_of_Elihu_-_B1978.43.1514_-_Yale_Center_for_British_Art.jpg",
+  "c": "The Wrath of Elihu, by William Blake (1825, Plate 12). The young Elihu speaks under the night sky: “I am young in years, while you are old” (Job 32:6).",
+  "n": "The Wrath of Elihu",
+  "d": "The Wrath of Elihu, by William Blake (1825, Plate 12). The young Elihu speaks under the night sky: “I am young in years, while you are old” (Job 32:6).",
+  "a": "William Blake, Illustrations of the Book of Job (1825), Plate 12, Yale Center for British Art, public domain / Wikimedia Commons"
+ },
+ "jb_b_whirlwind": {
+  "k": "art",
+  "f": "William_Blake_-_Book_of_Job,_Plate_13,_The_Lord_Answering_Job_out_of_the_Whirlwind_-_B1978.43.1515_-_Yale_Center_for_British_Art.jpg",
+  "c": "The LORD Answering Job out of the Whirlwind, by William Blake (1825, Plate 13). “Then the LORD answered Job out of the whirlwind” (Job 38:1).",
+  "n": "The LORD Answering Job out of the Whirlwind",
+  "d": "The LORD Answering Job out of the Whirlwind, by William Blake (1825, Plate 13). “Then the LORD answered Job out of the whirlwind” (Job 38:1).",
+  "a": "William Blake, Illustrations of the Book of Job (1825), Plate 13, Yale Center for British Art, public domain / Wikimedia Commons"
+ },
+ "jb_b_stars": {
+  "k": "art",
+  "f": "William_Blake_-_Book_of_Job,_Plate_14,_When_the_Morning_Stars_Sang_Together_-_B1978.43.1516_-_Yale_Center_for_British_Art.jpg",
+  "c": "When the Morning Stars Sang Together, by William Blake (1825, Plate 14). God shows Job the creation, “while the morning stars sang together and all the sons of God shouted for joy” (Job 38:7).",
+  "n": "When the Morning Stars Sang Together",
+  "d": "When the Morning Stars Sang Together, by William Blake (1825, Plate 14). God shows Job the creation, “while the morning stars sang together and all the sons of God shouted for joy” (Job 38:7).",
+  "a": "William Blake, Illustrations of the Book of Job (1825), Plate 14, Yale Center for British Art, public domain / Wikimedia Commons"
+ },
+ "jb_b_behemoth": {
+  "k": "art",
+  "f": "William_Blake_-_Book_of_Job,_Plate_15,_Behemoth_and_Leviathan_-_B1978.43.1517_-_Yale_Center_for_British_Art.jpg",
+  "c": "Behemoth and Leviathan, by William Blake (1825, Plate 15). God points Job to the two great beasts of land and sea (Job 40:15-41:34).",
+  "n": "Behemoth and Leviathan",
+  "d": "Behemoth and Leviathan, by William Blake (1825, Plate 15). God points Job to the two great beasts of land and sea (Job 40:15-41:34).",
+  "a": "William Blake, Illustrations of the Book of Job (1825), Plate 15, Yale Center for British Art, public domain / Wikimedia Commons"
+ },
+ "jb_b_fall": {
+  "k": "art",
+  "f": "William_Blake_-_Book_of_Job,_Plate_16,_The_Fall_of_Satan_-_B1978.43.1518_-_Yale_Center_for_British_Art.jpg",
+  "c": "The Fall of Satan, by William Blake (1825, Plate 16). Blake shows the accuser cast down as God vindicates Job.",
+  "n": "The Fall of Satan",
+  "d": "The Fall of Satan, by William Blake (1825, Plate 16). Blake shows the accuser cast down as God vindicates Job.",
+  "a": "William Blake, Illustrations of the Book of Job (1825), Plate 16, Yale Center for British Art, public domain / Wikimedia Commons"
+ },
+ "jb_b_christ": {
+  "k": "art",
+  "f": "William_Blake_-_Book_of_Job,_Plate_17,_The_Vision_of_Christ_-_B1978.43.1519_-_Yale_Center_for_British_Art.jpg",
+  "c": "The Vision of Christ, by William Blake (1825, Plate 17). Blake pictures Job’s words, “My ears had heard of You, but now my eyes have seen You” (Job 42:5), as a vision of God in the form of Christ.",
+  "n": "The Vision of Christ",
+  "d": "The Vision of Christ, by William Blake (1825, Plate 17). Blake pictures Job’s words, “My ears had heard of You, but now my eyes have seen You” (Job 42:5), as a vision of God in the form of Christ.",
+  "a": "William Blake, Illustrations of the Book of Job (1825), Plate 17, Yale Center for British Art, public domain / Wikimedia Commons"
+ },
+ "jb_b_sacrifice": {
+  "k": "art",
+  "f": "William_Blake_-_Book_of_Job,_Plate_18,_Job's_Sacrifice_-_B1978.43.1520_-_Yale_Center_for_British_Art.jpg",
+  "c": "Job’s Sacrifice, by William Blake (1825, Plate 18). Job offers burnt offerings and prays for his friends (Job 42:8-10).",
+  "n": "Job’s Sacrifice",
+  "d": "Job’s Sacrifice, by William Blake (1825, Plate 18). Job offers burnt offerings and prays for his friends (Job 42:8-10).",
+  "a": "William Blake, Illustrations of the Book of Job (1825), Plate 18, Yale Center for British Art, public domain / Wikimedia Commons"
+ },
+ "jb_b_money": {
+  "k": "art",
+  "f": "William_Blake_-_Book_of_Job,_Plate_19,_Every_One_also_Gave_Him_a_Piece_of_Money_-_B1978.43.1521_-_Yale_Center_for_British_Art.jpg",
+  "c": "Every One also Gave Him a Piece of Money, by William Blake (1825, Plate 19). Job’s family and friends comfort him, “and each one gave him a piece of silver and a gold ring” (Job 42:11).",
+  "n": "Every One also Gave Him a Piece of Money",
+  "d": "Every One also Gave Him a Piece of Money, by William Blake (1825, Plate 19). Job’s family and friends comfort him, “and each one gave him a piece of silver and a gold ring” (Job 42:11).",
+  "a": "William Blake, Illustrations of the Book of Job (1825), Plate 19, Yale Center for British Art, public domain / Wikimedia Commons"
+ },
+ "jb_b_daughters": {
+  "k": "art",
+  "f": "William_Blake_-_Book_of_Job,_Plate_20,_Job_and_His_Daughters_-_B1978.43.1522_-_Yale_Center_for_British_Art.jpg",
+  "c": "Job and His Daughters, by William Blake (1825, Plate 20). Job tells his three daughters, Jemimah, Keziah and Keren-happuch, the story of his trials (Job 42:13-15).",
+  "n": "Job and His Daughters",
+  "d": "Job and His Daughters, by William Blake (1825, Plate 20). Job tells his three daughters, Jemimah, Keziah and Keren-happuch, the story of his trials (Job 42:13-15).",
+  "a": "William Blake, Illustrations of the Book of Job (1825), Plate 20, Yale Center for British Art, public domain / Wikimedia Commons"
+ },
+ "jb_b_restored": {
+  "k": "art",
+  "f": "William_Blake_-_Book_of_Job,_Plate_21,_Job_and_His_Family_Restored_to_Prosperity_-_B1978.43.1523_-_Yale_Center_for_British_Art.jpg",
+  "c": "Job and His Family Restored to Prosperity, by William Blake (1825, Plate 21). The instruments that hung on the tree in Plate 1 are now played: “So the LORD blessed Job’s latter days more than his first” (Job 42:12).",
+  "n": "Job and His Family Restored to Prosperity",
+  "d": "Job and His Family Restored to Prosperity, by William Blake (1825, Plate 21). The instruments that hung on the tree in Plate 1 are now played: “So the LORD blessed Job’s latter days more than his first” (Job 42:12).",
+  "a": "William Blake, Illustrations of the Book of Job (1825), Plate 21, Yale Center for British Art, public domain / Wikimedia Commons"
+ },
+ "jb_repin": {
+  "k": "art",
+  "f": "Job_and_his_friends.jpg",
+  "c": "Job and His Friends, by Ilya Repin (1869, Russian Museum). Job sits on the ground under the open sky while his friends watch in silence (Job 2:11-13).",
+  "n": "Job and His Friends",
+  "d": "Job and His Friends, by Ilya Repin (1869, Russian Museum). Job sits on the ground under the open sky while his friends watch in silence (Job 2:11-13).",
+  "a": "Ilya Repin (1869), public domain / Wikimedia Commons"
+ },
+ "jb_bonnat": {
+  "k": "art",
+  "f": "Léon_Bonnat_-_Job.jpg",
+  "c": "Job, by Léon Bonnat (1880, Musée Bonnat-Helleu, Bayonne). The old man stripped of everything lifts his face and hands to heaven.",
+  "n": "Job",
+  "d": "Job, by Léon Bonnat (1880, Musée Bonnat-Helleu, Bayonne). The old man stripped of everything lifts his face and hands to heaven.",
+  "a": "Léon Bonnat (1880), public domain / Wikimedia Commons"
+ },
+ "jb_latour": {
+  "k": "art",
+  "f": "Georges_de_La_Tour_-_Job_Mocked_by_his_Wife_-_WGA12340.jpg",
+  "c": "Job Mocked by His Wife, by Georges de La Tour (1630s, Musée départemental d’art ancien et contemporain, Épinal). By candlelight his wife bends over him: “Do you still retain your integrity?” (Job 2:9).",
+  "n": "Job Mocked by His Wife",
+  "d": "Job Mocked by His Wife, by Georges de La Tour (1630s, Musée départemental d’art ancien et contemporain, Épinal). By candlelight his wife bends over him: “Do you still retain your integrity?” (Job 2:9).",
+  "a": "Georges de La Tour (1630s), public domain / Wikimedia Commons"
+ },
+ "jb_durer": {
+  "k": "art",
+  "f": "Albrecht_Dürer_-_Job_and_His_Wife_-_WGA6951.jpg",
+  "c": "Job and His Wife, by Albrecht Dürer (about 1504, Städel Museum, Frankfurt), a panel of the Jabach Altarpiece. His wife pours water over Job as he sits on the ash heap.",
+  "n": "Job and His Wife",
+  "d": "Job and His Wife, by Albrecht Dürer (about 1504, Städel Museum, Frankfurt), a panel of the Jabach Altarpiece. His wife pours water over Job as he sits on the ash heap.",
+  "a": "Albrecht Dürer (about 1504), public domain / Wikimedia Commons"
+ },
+ "jb_ribera": {
+  "k": "art",
+  "f": "José_de_Ribera_-_Job_on_the_Ash_Heap_(ca._1630).jpg",
+  "c": "Job on the Ash Heap, by Jusepe de Ribera (about 1630). “Job took a piece of broken pottery to scrape himself as he sat among the ashes” (Job 2:8).",
+  "n": "Job on the Ash Heap",
+  "d": "Job on the Ash Heap, by Jusepe de Ribera (about 1630). “Job took a piece of broken pottery to scrape himself as he sat among the ashes” (Job 2:8).",
+  "a": "Jusepe de Ribera (about 1630), public domain / Wikimedia Commons"
+ },
+ "jb_seghers": {
+  "k": "art",
+  "f": "Gerard_Seghers_-_The_Patient_Job_-_WGA21132.jpg",
+  "c": "The Patient Job, by Gerard Seghers (first half of the 17th century). James calls Job’s endurance an example: “You have heard of Job’s perseverance” (James 5:11).",
+  "n": "The Patient Job",
+  "d": "The Patient Job, by Gerard Seghers (first half of the 17th century). James calls Job’s endurance an example: “You have heard of Job’s perseverance” (James 5:11).",
+  "a": "Gerard Seghers (17th century), public domain / Wikimedia Commons"
+ },
+ "jb_zahrtmann": {
+  "k": "art",
+  "f": "Kristian_Zahrtmann_-_Job_and_His_Friends_-_KMS1661_-_Statens_Museum_for_Kunst.jpg",
+  "c": "Job and His Friends, by Kristian Zahrtmann (1887, Statens Museum for Kunst, Copenhagen). The friends argue while Job sits apart in his pain.",
+  "n": "Job and His Friends",
+  "d": "Job and His Friends, by Kristian Zahrtmann (1887, Statens Museum for Kunst, Copenhagen). The friends argue while Job sits apart in his pain.",
+  "a": "Kristian Zahrtmann (1887), public domain / Wikimedia Commons"
+ },
+ "jb_decamps": {
+  "k": "art",
+  "f": "Alexandre-Gabriel_Decamps_-_Job_and_His_Friends_-_39.48_-_Minneapolis_Institute_of_Arts.jpg",
+  "c": "Job and His Friends, by Alexandre-Gabriel Decamps (about 1852, Minneapolis Institute of Art). The friends lean in to press their case on the man on the ground.",
+  "n": "Job and His Friends",
+  "d": "Job and His Friends, by Alexandre-Gabriel Decamps (about 1852, Minneapolis Institute of Art). The friends lean in to press their case on the man on the ground.",
+  "a": "Alexandre-Gabriel Decamps (about 1852), public domain / Wikimedia Commons"
+ },
+ "jb_dore_leviathan": {
+  "k": "art",
+  "f": "Destruction_of_Leviathan.png",
+  "c": "The Destruction of Leviathan, by Gustave Doré (1865). The sea monster of Job 41 and Isaiah 27:1, which only God can master.",
+  "n": "The Destruction of Leviathan",
+  "d": "The Destruction of Leviathan, by Gustave Doré (1865). The sea monster of Job 41 and Isaiah 27:1, which only God can master.",
+  "a": "Gustave Doré (1865), public domain / Wikimedia Commons"
+ },
+ "jb_ludlul": {
+  "k": "art",
+  "f": "Ludlul_bel_nemeqi_Ninive.jpg",
+  "c": "A tablet of Ludlul bēl nēmeqi, “I will praise the lord of wisdom,” from the library of Ashurbanipal at Nineveh (7th century BC copy). The Babylonian poem of a righteous sufferer is often compared with Job.",
+  "n": "A tablet of Ludlul bēl nēmeqi",
+  "d": "A tablet of Ludlul bēl nēmeqi, “I will praise the lord of wisdom,” from the library of Ashurbanipal at Nineveh (7th century BC copy). The Babylonian poem of a righteous sufferer is often compared with Job.",
+  "a": "Photo: Zunkir, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "jb_leningrad": {
+  "k": "art",
+  "f": "Leningrad_Codex_Folio_397a.jpg",
+  "c": "The opening of Job (1:1-21) in the Leningrad Codex (about 1008-1010), the oldest complete Hebrew Bible. The poetry of Job is written in a special two-column layout in the manuscript tradition.",
+  "n": "The opening of Job (1:1-21) in the Leningrad Codex (about 10",
+  "d": "The opening of Job (1:1-21) in the Leningrad Codex (about 1008-1010), the oldest complete Hebrew Bible. The poetry of Job is written in a special two-column layout in the manuscript tradition.",
+  "a": "Leningrad Codex (about 1008-1010), public domain / Wikimedia Commons"
+ },
+ "jb_wadi_rum": {
+  "k": "now",
+  "f": "Wadi_rum_desert.jpg",
+  "c": "The desert of Wadi Rum in southern Jordan, on the edge of ancient Edom. Job’s land of Uz is often placed in Edom or northern Arabia, “the East” (Job 1:3).",
+  "n": "The desert of Wadi Rum in southern Jordan, on the edge of an",
+  "d": "The desert of Wadi Rum in southern Jordan, on the edge of ancient Edom. Job’s land of Uz is often placed in Edom or northern Arabia, “the East” (Job 1:3).",
+  "a": "Photo: Peter Chisholm, CC0 / Wikimedia Commons"
+ },
+ "jb_edom": {
+  "k": "now",
+  "f": "Edom_mtns.JPG",
+  "c": "The mountains of Edom seen from the Dead Sea. Lamentations 4:21 speaks of “O Daughter of Edom, who dwells in the land of Uz,” and Eliphaz came from Teman, an Edomite town (Job 2:11).",
+  "n": "The mountains of Edom seen from the Dead Sea",
+  "d": "The mountains of Edom seen from the Dead Sea. Lamentations 4:21 speaks of “O Daughter of Edom, who dwells in the land of Uz,” and Eliphaz came from Teman, an Edomite town (Job 2:11).",
+  "a": "Photo: Felagund, CC BY-SA 3.0 / Wikimedia Commons"
+ },
+ "jb_edom_old": {
+  "k": "now",
+  "f": "Petra_in_Transjordan._Mountains_of_Edom_and_the_'Arabah_Plain_LOC_matpc.01688.jpg",
+  "c": "The mountains of Edom and the Arabah plain from Petra, about 1900 (Matson Photograph Collection, Library of Congress).",
+  "n": "The mountains of Edom and the Arabah plain from Petra, about",
+  "d": "The mountains of Edom and the Arabah plain from Petra, about 1900 (Matson Photograph Collection, Library of Congress).",
+  "a": "Matson Photograph Collection, Library of Congress, public domain / Wikimedia Commons"
+ },
+ "jb_bozrah": {
+  "k": "now",
+  "f": "Bozrah_(1).jpg",
+  "c": "Buseirah in Jordan, ancient Bozrah, the capital of Edom. The region of Teman, home of Eliphaz, lay in Edom (Job 2:11).",
+  "n": "Buseirah in Jordan, ancient Bozrah, the capital of Edom",
+  "d": "Buseirah in Jordan, ancient Bozrah, the capital of Edom. The region of Teman, home of Eliphaz, lay in Edom (Job 2:11).",
+  "a": "Photo: Bashar Tabbah, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "jb_siq": {
+  "k": "now",
+  "f": "Al-Siq,_Petra,_Jordan5.jpg",
+  "c": "The Siq, the narrow gorge into Petra in the mountains of Edom. “He has blocked my way so I cannot pass” (Job 19:8).",
+  "n": "The Siq, the narrow gorge into Petra in the mountains of Edo",
+  "d": "The Siq, the narrow gorge into Petra in the mountains of Edom. “He has blocked my way so I cannot pass” (Job 19:8).",
+  "a": "Photo: Diego Delso, CC BY-SA 3.0 / Wikimedia Commons"
+ },
+ "jb_tent": {
+  "k": "now",
+  "f": "Bedouin_life_in_Trans-Jordan._Guests_in_the_sheik's_tent_LOC_matpc.15659.jpg",
+  "c": "Guests in a sheikh’s tent in Transjordan, about 1920 (Matson Photograph Collection). Job was a great man of the East whose tent was open to strangers (Job 31:32).",
+  "n": "Guests in a sheikh’s tent in Transjordan, about 1920",
+  "d": "Guests in a sheikh’s tent in Transjordan, about 1920 (Matson Photograph Collection). Job was a great man of the East whose tent was open to strangers (Job 31:32).",
+  "a": "Matson Photograph Collection, Library of Congress, public domain / Wikimedia Commons"
+ },
+ "jb_loom": {
+  "k": "now",
+  "f": "Ta'amirah_Bedouin_ground_loom_for_weaving_goat-hair_tents_near_Artas,_Palestine_(1925–1931).jpg",
+  "c": "A Bedouin ground loom weaving goat-hair tent cloth near Artas, 1925-1931 (Hilma Granqvist). “My days are swifter than a weaver’s shuttle” (Job 7:6).",
+  "n": "A Bedouin ground loom weaving goat-hair tent cloth near Arta",
+  "d": "A Bedouin ground loom weaving goat-hair tent cloth near Artas, 1925-1931 (Hilma Granqvist). “My days are swifter than a weaver’s shuttle” (Job 7:6).",
+  "a": "Hilma Granqvist (1925-1931), public domain / Wikimedia Commons"
+ },
+ "jb_gate": {
+  "k": "now",
+  "f": "Tel-dan-israelite-gate-a.JPG",
+  "c": "The Israelite city gate at Tel Dan. Elders sat at the gate to judge; Job remembers taking his seat “in the public square” by the gate, where young men stepped aside for him (Job 29:7-8).",
+  "n": "The Israelite city gate at Tel Dan",
+  "d": "The Israelite city gate at Tel Dan. Elders sat at the gate to judge; Job remembers taking his seat “in the public square” by the gate, where young men stepped aside for him (Job 29:7-8).",
+  "a": "Photo: Mboesch, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "jb_timna": {
+  "k": "dig",
+  "f": "Timna_Timna-Tal_Kupferminen_05.JPG",
+  "c": "Ancient copper mines in the Timna Valley, Negev, near Edom. Job 28 describes miners who cut shafts “far from human habitation” to bring ore to light.",
+  "n": "Ancient copper mines in the Timna Valley, Negev, near Edom",
+  "d": "Ancient copper mines in the Timna Valley, Negev, near Edom. Job 28 describes miners who cut shafts “far from human habitation” to bring ore to light.",
+  "a": "Photo: Zairon, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "jb_timna_mine": {
+  "k": "dig",
+  "f": "TimnaChalcolithicMine.JPG",
+  "c": "An ancient mine shaft in Timna Park. “Man puts an end to the darkness; he probes the farthest recesses for ore” (Job 28:3).",
+  "n": "An ancient mine shaft in Timna Park",
+  "d": "An ancient mine shaft in Timna Park. “Man puts an end to the darkness; he probes the farthest recesses for ore” (Job 28:3).",
+  "a": "Photo: Wilson44691, public domain / Wikimedia Commons"
+ },
+ "jb_onager": {
+  "k": "now",
+  "f": "Onagers_Negev_Mountains_1.jpg",
+  "c": "Onagers, wild donkeys, in the Negev mountains. “Who set the wild donkey free?… He scorns the tumult of the city” (Job 39:5-7).",
+  "n": "Onagers, wild donkeys, in the Negev mountains",
+  "d": "Onagers, wild donkeys, in the Negev mountains. “Who set the wild donkey free?… He scorns the tumult of the city” (Job 39:5-7).",
+  "a": "Photo: Gideon Pisanty, CC BY 3.0 / Wikimedia Commons"
+ },
+ "jb_ibex": {
+  "k": "now",
+  "f": "Nubian_Ibex_(Capra_nubiana)_in_the_Ein_Gedi_Nature_Reserve,_Judean_Desert.jpg",
+  "c": "A Nubian ibex at Ein Gedi. “Do you know when mountain goats give birth?” (Job 39:1).",
+  "n": "A Nubian ibex at Ein Gedi",
+  "d": "A Nubian ibex at Ein Gedi. “Do you know when mountain goats give birth?” (Job 39:1).",
+  "a": "Photo: Noemi Alzayadi, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "jb_ostrich": {
+  "k": "now",
+  "f": "Struthio_camelus_portrait_Whipsnade_Zoo.jpg",
+  "c": "An ostrich. The ostrich of Job 39:13-18 leaves her eggs in the sand, yet “laughs at the horse and its rider.” The Arabian ostrich lived in these deserts until the 20th century.",
+  "n": "An ostrich",
+  "d": "An ostrich. The ostrich of Job 39:13-18 leaves her eggs in the sand, yet “laughs at the horse and its rider.” The Arabian ostrich lived in these deserts until the 20th century.",
+  "a": "Photo: William Warby, CC BY 2.0 / Wikimedia Commons"
+ },
+ "jb_hippo": {
+  "k": "now",
+  "f": "Hippopotamus_amphibius_Whipsnade_Zoo.jpg",
+  "c": "Hippopotamuses. Many readers think Behemoth, who “lies under the lotus plants, hidden among the reeds” (Job 40:21), is the hippopotamus, then found in the Nile.",
+  "n": "Hippopotamuses",
+  "d": "Hippopotamuses. Many readers think Behemoth, who “lies under the lotus plants, hidden among the reeds” (Job 40:21), is the hippopotamus, then found in the Nile.",
+  "a": "Photo: William Warby, CC BY 2.0 / Wikimedia Commons"
+ },
+ "jb_croc": {
+  "k": "now",
+  "f": "Nile_crocodile_head.jpg",
+  "c": "A Nile crocodile. Leviathan’s rows of scales and terrible teeth (Job 41:14-15) have reminded many readers of the crocodile, though the poem also gives it the fire of a dragon.",
+  "n": "A Nile crocodile",
+  "d": "A Nile crocodile. Leviathan’s rows of scales and terrible teeth (Job 41:14-15) have reminded many readers of the crocodile, though the poem also gives it the fire of a dragon.",
+  "a": "Photo: Leigh Bedford, CC BY 2.0 / Wikimedia Commons"
+ },
+ "jb_pleiades": {
+  "k": "now",
+  "f": "The_Pleiades_-_Messier_45_-_Seven_Sisters.jpg",
+  "c": "The Pleiades star cluster. “Can you bind the chains of the Pleiades or loosen the belt of Orion?” (Job 38:31).",
+  "n": "The Pleiades star cluster",
+  "d": "The Pleiades star cluster. “Can you bind the chains of the Pleiades or loosen the belt of Orion?” (Job 38:31).",
+  "a": "Photo: Thedarksideobservatory, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "jb_orion": {
+  "k": "now",
+  "f": "Orion_Head_to_Toe.jpg",
+  "c": "The constellation Orion. God “is the Maker of the Bear and Orion, of the Pleiades and the constellations of the south” (Job 9:9).",
+  "n": "The constellation Orion",
+  "d": "The constellation Orion. God “is the Maker of the Bear and Orion, of the Pleiades and the constellations of the south” (Job 9:9).",
+  "a": "Photo: Rogelio Bernal Andreo, CC BY-SA 3.0 / Wikimedia Commons"
+ },
+ "jb_hermon": {
+  "k": "now",
+  "f": "Snow_in_mount_hermon,_Golan_Heights.jpg",
+  "c": "Snow on Mount Hermon. “Have you entered the storehouses of snow?” (Job 38:22).",
+  "n": "Snow on Mount Hermon",
+  "d": "Snow on Mount Hermon. “Have you entered the storehouses of snow?” (Job 38:22).",
+  "a": "Photo: Someone35, CC BY-SA 3.0 / Wikimedia Commons"
+ },
+ "jb_vulture": {
+  "k": "now",
+  "f": "Griffon_vulture_at_Gamla_nature_reserve.jpg",
+  "c": "A griffon vulture at Gamla. “Does the eagle soar at your command and make his nest on high?… where the slain are, there he is” (Job 39:27-30).",
+  "n": "A griffon vulture at Gamla",
+  "d": "A griffon vulture at Gamla. “Does the eagle soar at your command and make his nest on high?… where the slain are, there he is” (Job 39:27-30).",
+  "a": "Photo: MinoZig, CC0 / Wikimedia Commons"
+ },
+ "jb_papyrus": {
+  "k": "now",
+  "f": "Hula_Papyrus.JPG",
+  "c": "Papyrus in the Hula Valley. “Does papyrus grow where there is no marsh?… they dry up quicker than grass” (Job 8:11-12).",
+  "n": "Papyrus in the Hula Valley",
+  "d": "Papyrus in the Hula Valley. “Does papyrus grow where there is no marsh?… they dry up quicker than grass” (Job 8:11-12).",
+  "a": "Photo: Amnon_s, CC BY-SA 3.0 / Wikimedia Commons"
+ },
+ "jb_lion": {
+  "k": "now",
+  "f": "Portrait_of_an_Asiatic_lion_at_Gir_National_Park_02.jpg",
+  "c": "An Asiatic lion, the kind once found from Arabia to India. “Can you hunt the prey for a lioness?” (Job 38:39).",
+  "n": "An Asiatic lion, the kind once found from Arabia to India",
+  "d": "An Asiatic lion, the kind once found from Arabia to India. “Can you hunt the prey for a lioness?” (Job 38:39).",
+  "a": "Photo: Rohit Sharma, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "jb_deadsea": {
+  "k": "now",
+  "f": "Dead_Sea_shore.jpg",
+  "c": "The Dead Sea shore between Ein Bokek and Neve Zohar. “I have become like dust and ashes” (Job 30:19).",
+  "n": "The Dead Sea shore between Ein Bokek and Neve Zohar",
+  "d": "The Dead Sea shore between Ein Bokek and Neve Zohar. “I have become like dust and ashes” (Job 30:19).",
+  "a": "Photo: Tiia Monto, CC BY-SA 3.0 / Wikimedia Commons"
+ },
+ "jb_moab": {
+  "k": "now",
+  "f": "Moab_Mountains_sunrise.jpg",
+  "c": "Sunrise over the mountains east of the Dead Sea. “In your days, have you commanded the morning or assigned the dawn its place?” (Job 38:12).",
+  "n": "Sunrise over the mountains east of the Dead Sea",
+  "d": "Sunrise over the mountains east of the Dead Sea. “In your days, have you commanded the morning or assigned the dawn its place?” (Job 38:12).",
+  "a": "Photo: רדיומן, CC0 / Wikimedia Commons"
+ },
+ "jb_salalah": {
+  "k": "now",
+  "f": "Job's_Tomb2.jpg",
+  "c": "The Tomb of Job near Salalah, Oman, one of several places that tradition links with Job. The Bible says only that he lived in “the land of Uz” (Job 1:1).",
+  "n": "The Tomb of Job near Salalah, Oman, one of several places th",
+  "d": "The Tomb of Job near Salalah, Oman, one of several places that tradition links with Job. The Bible says only that he lived in “the land of Uz” (Job 1:1).",
+  "a": "Photo: 9591353082 at English Wikipedia, CC BY 2.5 / Wikimedia Commons"
+ },
+ "jb_ugarit": {
+  "k": "dig",
+  "f": "Baal_thunderbolt_Louvre_AO15775.jpg",
+  "c": "The Baal with Thunderbolt stele from Ugarit (Louvre, about 1400-1200 BC). Ugaritic poems tell of Baal’s battle with Lotan, the sea serpent; in Job the storm and the sea monster answer to God alone (Job 26:12-13; 41:1).",
+  "n": "The Baal with Thunderbolt stele from Ugarit",
+  "d": "The Baal with Thunderbolt stele from Ugarit (Louvre, about 1400-1200 BC). Ugaritic poems tell of Baal’s battle with Lotan, the sea serpent; in Job the storm and the sea monster answer to God alone (Job 26:12-13; 41:1).",
+  "a": "Photo: Jastrow, public domain / Wikimedia Commons"
  }
 }

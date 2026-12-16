@@ -1,0 +1,276 @@
+{
+ "book": "Job",
+ "chapter": 12,
+ "title": "Ask the Animals",
+ "translation": "BSB",
+ "verses": [
+  {
+   "num": 1,
+   "text": "Then Job answered:"
+  },
+  {
+   "num": 2,
+   "text": "\"Truly then you are the people with whom wisdom itself will die!"
+  },
+  {
+   "num": 3,
+   "text": "But I also have a mind; I am not inferior to you. Who does not know such things as these?"
+  },
+  {
+   "num": 4,
+   "text": "I am a laughingstock to my friends, though I called on God, and He answered. The righteous and upright man is a laughingstock."
+  },
+  {
+   "num": 5,
+   "text": "The one at ease scorns misfortune as the fate of those whose feet are slipping."
+  },
+  {
+   "num": 6,
+   "text": "The tents of robbers are safe, and those who provoke God are secure— those who carry their god in their hands."
+  },
+  {
+   "num": 7,
+   "text": "But ask the animals, and they will instruct you; ask the birds of the air, and they will tell you."
+  },
+  {
+   "num": 8,
+   "text": "Or speak to the earth, and it will teach you; let the fish of the sea inform you."
+  },
+  {
+   "num": 9,
+   "text": "Which of all these does not know that the hand of the LORD has done this?"
+  },
+  {
+   "num": 10,
+   "text": "The life of every living thing is in His hand, as well as the breath of all mankind."
+  },
+  {
+   "num": 11,
+   "text": "Does not the ear test words as the tongue tastes its food?"
+  },
+  {
+   "num": 12,
+   "text": "Wisdom is found with the elderly, and understanding comes with long life."
+  },
+  {
+   "num": 13,
+   "text": "Wisdom and strength belong to God; counsel and understanding are His."
+  },
+  {
+   "num": 14,
+   "text": "What He tears down cannot be rebuilt; the man He imprisons cannot be released."
+  },
+  {
+   "num": 15,
+   "text": "If He holds back the waters, they dry up, and if He releases them, they overwhelm the land."
+  },
+  {
+   "num": 16,
+   "text": "True wisdom and power belong to Him. The deceived and the deceiver are His."
+  },
+  {
+   "num": 17,
+   "text": "He leads counselors away barefoot and makes fools of judges."
+  },
+  {
+   "num": 18,
+   "text": "He loosens the bonds placed by kings and fastens a belt around their waists."
+  },
+  {
+   "num": 19,
+   "text": "He leads priests away barefoot and overthrows the established."
+  },
+  {
+   "num": 20,
+   "text": "He deprives the trusted of speech and takes away the discernment of elders."
+  },
+  {
+   "num": 21,
+   "text": "He pours out contempt on nobles and disarms the mighty."
+  },
+  {
+   "num": 22,
+   "text": "He reveals the deep things of darkness and brings deep shadows into light."
+  },
+  {
+   "num": 23,
+   "text": "He makes nations great and destroys them; He enlarges nations, then disperses them."
+  },
+  {
+   "num": 24,
+   "text": "He deprives the earth's leaders of reason and makes them wander in a trackless wasteland."
+  },
+  {
+   "num": 25,
+   "text": "They grope in the darkness without light; He makes them stagger like drunkards."
+  }
+ ],
+ "context": {
+  "author": "Not named. Jewish tradition (Talmud, Bava Batra 14b-15a) credits Moses; others suggest Job himself, Solomon’s time, or a poet of the exile. The story is set in the age of the patriarchs, outside Israel, but the writer knows Israel’s God by his name, the LORD.",
+  "genre": "Poetry: the debate between Job and his three friends, in three rounds of speeches (Job 3-27)",
+  "audience": "Readers who know the easy answers to suffering, and the friends who give them",
+  "mapLabel": "UZ AND THE FRIENDS’ HOMELANDS",
+  "setting": "Job answers all three with biting sarcasm: “Truly then you are the people with whom wisdom itself will die!” (v.2). He knows what they know (v.3). He has become a laughingstock, while “the tents of robbers are safe” (vv.4-6). Then Job gives his own hymn to God’s power: “Ask the animals, and they will instruct you; ask the birds of the air, and they will tell you… Which of all these does not know that the hand of the LORD has done this? The life of every living thing is in His hand” (vv.7-10). “Wisdom and strength belong to God” (v.13). But Job’s picture of God’s power is dark: He tears down, leads counselors and priests away barefoot, makes judges fools, deprives leaders of reason and makes them stagger like drunkards (vv.14-25).",
+  "custom": "Captives were led away barefoot and stripped, a picture of total humiliation (Isaiah 20:4). Elders, counselors, judges and priests were the pillars of ancient society; Job says God can overturn them all. “Those who carry their god in their hands” (v.6) may mean those who trust in their own strength or in idols they carry.",
+  "timelineImmediate": "Chapter 13 continues Job’s speech: he calls his friends worthless physicians and turns to argue his case before God.",
+  "timelineBible": "Verse 9 is the only place in the poetic dialogue where the name “the LORD” (Yahweh) appears; elsewhere the speakers say God, the Almighty, or Eloah. Jesus also told His hearers to look at the birds and the lilies to learn of God’s care (Matthew 6:26-29). Paul says God’s power is clearly seen in what He has made (Romans 1:20).",
+  "translation": [
+   {
+    "english": "laughingstock",
+    "greek": "שְׂחֹק (sechoq)",
+    "verseRef": "v.4",
+    "meaning": "Laughter, a joke, an object of mockery. The upright man has become a joke.",
+    "gloss": "Mockery",
+    "strongs": "H7814",
+    "lang": "Hebrew"
+   },
+   {
+    "english": "breath",
+    "greek": "רוּחַ (ruach)",
+    "verseRef": "v.10",
+    "meaning": "Breath, spirit. The breath of all mankind is in God’s hand.",
+    "gloss": "Breath",
+    "strongs": "H7307",
+    "lang": "Hebrew"
+   },
+   {
+    "english": "counsel",
+    "greek": "עֵצָה (etsah)",
+    "verseRef": "v.13",
+    "meaning": "Counsel, advice, plan. Counsel and understanding belong to God.",
+    "gloss": "Counsel",
+    "strongs": "H6098",
+    "lang": "Hebrew"
+   }
+  ],
+  "gospelParallels": [
+   {
+    "ref": "Matthew 6:26-29",
+    "note": "Look at the birds of the air… consider the lilies."
+   },
+   {
+    "ref": "Romans 1:20",
+    "note": "His eternal power and divine nature have been clearly seen."
+   },
+   {
+    "ref": "Acts 17:25",
+    "note": "He Himself gives everyone life and breath."
+   }
+  ],
+  "otBackground": [
+   {
+    "ref": "Psalm 104:27-30",
+    "note": "All creatures look to You; You take away their breath and they die."
+   },
+   {
+    "ref": "Daniel 2:21",
+    "note": "He removes kings and establishes them."
+   },
+   {
+    "ref": "Isaiah 40:23",
+    "note": "He brings princes to nothing."
+   }
+  ],
+  "mapCoords": {
+   "lat": 30.45,
+   "lng": 35.6,
+   "zoom": 6,
+   "placeName": "The land of Uz"
+  },
+  "overview": {
+   "summary": "Job mocks his friends’ wisdom, says even the animals know God’s hand is behind everything, and describes God’s power to overturn counselors, judges, priests, kings and nations.",
+   "settingLine": "Wisdom learned from the animals.",
+   "placeName": "The land of Uz",
+   "history": [
+    {
+     "h": "Captives",
+     "t": "Led away barefoot and stripped."
+    },
+    {
+     "h": "Elders and judges",
+     "t": "Leaders whom God can overturn."
+    }
+   ],
+   "customs": [
+    {
+     "h": "A belt around the waist",
+     "t": "Kings wore sashes; captives were bound."
+    },
+    {
+     "h": "Robbers’ tents",
+     "t": "Desert raiders lived secure."
+    }
+   ],
+   "archaeology": [
+    {
+     "h": "Assyrian reliefs",
+     "t": "Show captives led barefoot from conquered cities."
+    },
+    {
+     "h": "The divine name",
+     "t": "Yahweh appears only once in the poetic dialogue (12:9)."
+    }
+   ],
+   "discussion": "“Ask the animals, and they will instruct you” (v.7). What has creation taught me about God when words failed?",
+   "book": "The book of Job · 42 chapters. A blameless man loses everything, argues with his friends about why, and meets God in the whirlwind.",
+   "author": "Unknown (tradition: Moses)",
+   "genre": "Poetic dialogue",
+   "audience": "Sufferers and their friends",
+   "refNotes": {
+    "Psalm 104:27-30": "All creatures look to You",
+    "Daniel 2:21": "He removes kings",
+    "Isaiah 40:23": "Princes to nothing"
+   },
+   "peoplePlaces": [
+    {
+     "n": "Job",
+     "d": "Answers all three"
+    },
+    {
+     "n": "The animals and birds",
+     "d": "Witnesses to God"
+    },
+    {
+     "n": "Counselors, judges, priests",
+     "d": "Overturned by God"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "v.1-6",
+     "label": "Wisdom will die with you"
+    },
+    {
+     "when": "v.7-12",
+     "label": "Ask the animals"
+    },
+    {
+     "when": "v.13-25",
+     "label": "God’s power over rulers"
+    }
+   ]
+  },
+  "biblePlaces": [
+   {
+    "name": "The land of Uz (location uncertain: Edom or northern Arabia)",
+    "lat": 30.45,
+    "lng": 35.6,
+    "verses": [],
+    "slug": "uz"
+   }
+  ],
+  "biblePlacesCredit": "Place positions are approximate.",
+  "biblePlacesRadius": 0.8,
+  "sparkNotes": "Truly then you are the people with whom wisdom itself will die! But I also have a mind; I am not inferior to you. Who does not know such things as these? I am a laughingstock to my friends, though I called on God, and He answered. The righteous and upright man is a laughingstock. But ask the animals, and they will instruct you; ask the birds of the air, and they will tell you. Which of all these does not know that the hand of the LORD has done this? The life of every living thing is in His hand, as well as the breath of all mankind. Wisdom and strength belong to God; counsel and understanding are His. True wisdom and power belong to Him. The deceived and the deceiver are His. He reveals the deep things of darkness and brings deep shadows into light.",
+  "historicalImage": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Blake_-_Book_of_Job,_Plate_10,_Job_Rebuked_by_His_Friends_-_B1978.43.1512_-_Yale_Center_for_British_Art.jpg",
+   "caption": "Job Rebuked by His Friends, by William Blake (1825, Plate 10). The three friends point at Job: “The just upright man is laughed to scorn” (Job 12:4, KJV, written in the border).",
+   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 10, Yale Center for British Art, public domain / Wikimedia Commons"
+  },
+  "currentImage": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_an_Asiatic_lion_at_Gir_National_Park_02.jpg",
+   "caption": "An Asiatic lion, the kind once found from Arabia to India. “Can you hunt the prey for a lioness?” (Job 38:39).",
+   "credit": "Photo: Rohit Sharma, CC BY-SA 4.0 / Wikimedia Commons"
+  }
+ }
+}

@@ -819,6 +819,30 @@
    ]
   },
   {
+   "id": "jb_job",
+   "s": "patriarchs",
+   "z": 2,
+   "t": "Job of Uz",
+   "d": "Patriarchal age (date unknown)",
+   "c": "a",
+   "r": "Job 1-42",
+   "sum": "“There was a man in the land of Uz whose name was Job” (Job 1:1). He loses everything, argues with his friends, meets God in the whirlwind and is restored.",
+   "ev": 724,
+   "go": [
+    "job",
+    1,
+    1
+   ],
+   "bk": [
+    [
+     17,
+     1,
+     42
+    ]
+   ],
+   "n": "The story is set in the age of the patriarchs: wealth in flocks, the father offering sacrifices, a long life. When the book was written is unknown; suggestions range from Moses to the exile."
+  },
+  {
    "id": "slavery",
    "s": "exodus",
    "z": 2,

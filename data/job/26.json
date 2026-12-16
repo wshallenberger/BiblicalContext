@@ -1,0 +1,232 @@
+{
+ "book": "Job",
+ "chapter": 26,
+ "title": "The Fringes of His Ways",
+ "translation": "BSB",
+ "verses": [
+  {
+   "num": 1,
+   "text": "Then Job answered:"
+  },
+  {
+   "num": 2,
+   "text": "\"How you have helped the powerless and saved the arm that is feeble!"
+  },
+  {
+   "num": 3,
+   "text": "How you have counseled the unwise and provided fully sound insight!"
+  },
+  {
+   "num": 4,
+   "text": "To whom have you uttered these words? And whose spirit spoke through you?"
+  },
+  {
+   "num": 5,
+   "text": "The dead tremble— those beneath the waters and those who dwell in them."
+  },
+  {
+   "num": 6,
+   "text": "Sheol is naked before God, and Abaddon has no covering."
+  },
+  {
+   "num": 7,
+   "text": "He stretches out the north over empty space; He hangs the earth upon nothing."
+  },
+  {
+   "num": 8,
+   "text": "He wraps up the waters in His clouds, yet the clouds do not burst under their own weight."
+  },
+  {
+   "num": 9,
+   "text": "He covers the face of the full moon, spreading over it His cloud."
+  },
+  {
+   "num": 10,
+   "text": "He has inscribed a horizon on the face of the waters at the boundary between light and darkness."
+  },
+  {
+   "num": 11,
+   "text": "The foundations of heaven quake, astounded at His rebuke."
+  },
+  {
+   "num": 12,
+   "text": "By His power He stirred the sea; by His understanding He shattered Rahab."
+  },
+  {
+   "num": 13,
+   "text": "By His breath the skies were cleared; His hand pierced the fleeing serpent."
+  },
+  {
+   "num": 14,
+   "text": "Indeed, these are but the fringes of His ways; how faint is the whisper we hear of Him! Who then can understand the thunder of His power?\""
+  }
+ ],
+ "context": {
+  "author": "Not named. Jewish tradition (Talmud, Bava Batra 14b-15a) credits Moses; others suggest Job himself, Solomon’s time, or a poet of the exile. The story is set in the age of the patriarchs, outside Israel, but the writer knows Israel’s God by his name, the LORD.",
+  "genre": "Poetry: the debate between Job and his three friends, in three rounds of speeches (Job 3-27)",
+  "audience": "Readers who know the easy answers to suffering, and the friends who give them",
+  "mapLabel": "UZ AND THE FRIENDS’ HOMELANDS",
+  "setting": "Job answers Bildad with sarcasm: “How you have helped the powerless… How you have counseled the unwise!” (vv.2-3). Then he outdoes Bildad’s hymn. The dead tremble before God; “Sheol is naked before God” (vv.5-6). “He stretches out the north over empty space; He hangs the earth upon nothing” (v.7). He wraps the waters in clouds that do not burst (v.8), covers the full moon, and draws a horizon on the face of the waters “at the boundary between light and darkness” (v.10). By His power He stirred the sea and “shattered Rahab… His hand pierced the fleeing serpent” (vv.12-13). And all this is only the edge: “these are but the fringes of His ways; how faint is the whisper we hear of Him! Who then can understand the thunder of His power?” (v.14).",
+  "custom": "Ancient peoples pictured the world as a disk with a dome above, set on pillars over the waters. Job’s picture of the earth hung on nothing is remarkable. The horizon (v.10) is drawn like a circle with a compass on the waters (Proverbs 8:27). Rahab and the fleeing serpent are names for the sea monster that ancient myths said the gods had to defeat; here God simply crushes it.",
+  "timelineImmediate": "In chapter 27 Job swears by God that he will hold on to his integrity, and describes the end of the wicked.",
+  "timelineBible": "“The north” (tsaphon) was also the name of a sacred mountain of the Canaanite gods; Job says God stretches it over empty space. Isaiah uses the same imagery of God piercing the serpent Leviathan (Isaiah 27:1) and cutting Rahab to pieces (Isaiah 51:9). Paul calls God’s ways untraceable (Romans 11:33).",
+  "translation": [
+   {
+    "english": "empty space",
+    "greek": "תֹּהוּ (tohu)",
+    "verseRef": "v.7",
+    "meaning": "Emptiness, formlessness, the “formless” of Genesis 1:2. God stretches the north over the void.",
+    "gloss": "Void",
+    "strongs": "H8414",
+    "lang": "Hebrew"
+   },
+   {
+    "english": "hangs",
+    "greek": "תָּלָה (talah)",
+    "verseRef": "v.7",
+    "meaning": "To hang, suspend. God hangs the earth “upon nothing” (beli-mah, literally “without anything”).",
+    "gloss": "Hang",
+    "strongs": "H8518",
+    "lang": "Hebrew"
+   },
+   {
+    "english": "fringes",
+    "greek": "קָצָה (qatsah)",
+    "verseRef": "v.14",
+    "meaning": "The ends, edges, outskirts. All we see of God’s works is the edge of His ways.",
+    "gloss": "Edges",
+    "strongs": "H7098",
+    "lang": "Hebrew"
+   }
+  ],
+  "gospelParallels": [
+   {
+    "ref": "Romans 11:33",
+    "note": "How unsearchable His judgments, and untraceable His ways!"
+   },
+   {
+    "ref": "Colossians 1:16-17",
+    "note": "In Him all things hold together."
+   },
+   {
+    "ref": "Hebrews 1:3",
+    "note": "He upholds all things by His powerful word."
+   }
+  ],
+  "otBackground": [
+   {
+    "ref": "Isaiah 27:1",
+    "note": "The LORD will punish Leviathan the fleeing serpent."
+   },
+   {
+    "ref": "Proverbs 8:27",
+    "note": "He inscribed a circle on the face of the deep."
+   },
+   {
+    "ref": "Psalm 104:2-3",
+    "note": "He stretches out the heavens like a tent."
+   }
+  ],
+  "mapCoords": {
+   "lat": 30.45,
+   "lng": 35.6,
+   "zoom": 6,
+   "placeName": "The land of Uz"
+  },
+  "overview": {
+   "summary": "Job mocks Bildad’s help, then praises God who hangs the earth on nothing, binds the waters in clouds, conquers the sea monster, and whose works are only the fringes of His ways.",
+   "settingLine": "The earth hung on nothing.",
+   "placeName": "The land of Uz",
+   "history": [
+    {
+     "h": "Ancient cosmology",
+     "t": "The world was pictured as a disk over the waters."
+    },
+    {
+     "h": "Zaphon",
+     "t": "The north, the mountain of the Canaanite gods."
+    }
+   ],
+   "customs": [
+    {
+     "h": "The horizon",
+     "t": "A circle drawn on the waters."
+    },
+    {
+     "h": "Rahab",
+     "t": "A name for the sea monster."
+    }
+   ],
+   "archaeology": [
+    {
+     "h": "Ugarit",
+     "t": "Baal’s palace on Mount Zaphon and his fight with the sea god Yam."
+    },
+    {
+     "h": "Babylonian world map",
+     "t": "A clay map from Babylon shows the earth as a disk ringed by water."
+    }
+   ],
+   "discussion": "“These are but the fringes of His ways” (v.14). What small glimpses of God’s greatness do I see, and what might they tell me about what I cannot see?",
+   "book": "The book of Job · 42 chapters. A blameless man loses everything, argues with his friends about why, and meets God in the whirlwind.",
+   "author": "Unknown (tradition: Moses)",
+   "genre": "Poetic dialogue",
+   "audience": "Sufferers and their friends",
+   "refNotes": {
+    "Isaiah 27:1": "Leviathan the serpent",
+    "Proverbs 8:27": "A circle on the deep",
+    "Psalm 104:2-3": "Heavens like a tent"
+   },
+   "peoplePlaces": [
+    {
+     "n": "Job",
+     "d": "Answers Bildad"
+    },
+    {
+     "n": "God",
+     "d": "Hangs the earth on nothing"
+    },
+    {
+     "n": "Rahab, the fleeing serpent",
+     "d": "Crushed by God"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "v.1-4",
+     "label": "How you have helped!"
+    },
+    {
+     "when": "v.5-10",
+     "label": "Earth on nothing"
+    },
+    {
+     "when": "v.11-14",
+     "label": "The fringes of His ways"
+    }
+   ]
+  },
+  "biblePlaces": [
+   {
+    "name": "The land of Uz (location uncertain: Edom or northern Arabia)",
+    "lat": 30.45,
+    "lng": 35.6,
+    "verses": [],
+    "slug": "uz"
+   }
+  ],
+  "biblePlacesCredit": "Place positions are approximate.",
+  "biblePlacesRadius": 0.8,
+  "sparkNotes": "How you have helped the powerless and saved the arm that is feeble! To whom have you uttered these words? And whose spirit spoke through you? Sheol is naked before God, and Abaddon has no covering. He stretches out the north over empty space; He hangs the earth upon nothing. He wraps up the waters in His clouds, yet the clouds do not burst under their own weight. He has inscribed a horizon on the face of the waters at the boundary between light and darkness. By His power He stirred the sea; by His understanding He shattered Rahab. By His breath the skies were cleared; His hand pierced the fleeing serpent. Indeed, these are but the fringes of His ways; how faint is the whisper we hear of Him! Who then can understand the thunder of His power?",
+  "historicalImage": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Blake_-_Book_of_Job,_Plate_14,_When_the_Morning_Stars_Sang_Together_-_B1978.43.1516_-_Yale_Center_for_British_Art.jpg",
+   "caption": "When the Morning Stars Sang Together, by William Blake (1825, Plate 14). God shows Job the creation, “while the morning stars sang together and all the sons of God shouted for joy” (Job 38:7).",
+   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 14, Yale Center for British Art, public domain / Wikimedia Commons"
+  },
+  "currentImage": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moab_Mountains_sunrise.jpg",
+   "caption": "Sunrise over the mountains east of the Dead Sea. “In your days, have you commanded the morning or assigned the dawn its place?” (Job 38:12).",
+   "credit": "Photo: רדיומן, CC0 / Wikimedia Commons"
+  }
+ }
+}

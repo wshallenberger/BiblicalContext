@@ -1,0 +1,265 @@
+{
+ "book": "Job",
+ "chapter": 11,
+ "title": "Zophar on the Deep Things of God",
+ "translation": "BSB",
+ "verses": [
+  {
+   "num": 1,
+   "text": "Then Zophar the Naamathite replied:"
+  },
+  {
+   "num": 2,
+   "text": "\"Should this stream of words go unanswered and such a speaker be vindicated?"
+  },
+  {
+   "num": 3,
+   "text": "Should your babbling put others to silence? Will you scoff without rebuke?"
+  },
+  {
+   "num": 4,
+   "text": "You have said, 'My doctrine is sound, and I am pure in Your sight.'"
+  },
+  {
+   "num": 5,
+   "text": "But if only God would speak and open His lips against you,"
+  },
+  {
+   "num": 6,
+   "text": "and disclose to you the secrets of wisdom, for true wisdom has two sides. Know then that God exacts from you less than your iniquity deserves."
+  },
+  {
+   "num": 7,
+   "text": "Can you fathom the deep things of God or discover the limits of the Almighty?"
+  },
+  {
+   "num": 8,
+   "text": "They are higher than the heavens—what can you do? They are deeper than Sheol—what can you know?"
+  },
+  {
+   "num": 9,
+   "text": "Their measure is longer than the earth and wider than the sea."
+  },
+  {
+   "num": 10,
+   "text": "If He comes along to imprison you, or convenes a court, who can stop Him?"
+  },
+  {
+   "num": 11,
+   "text": "Surely He knows the deceit of men. If He sees iniquity, does He not take note?"
+  },
+  {
+   "num": 12,
+   "text": "But a witless man can no more become wise than the colt of a wild donkey can be born a man!"
+  },
+  {
+   "num": 13,
+   "text": "As for you, if you direct your heart and lift up your hands to Him,"
+  },
+  {
+   "num": 14,
+   "text": "if you put away the iniquity in your hand, and allow no injustice to dwell in your tents,"
+  },
+  {
+   "num": 15,
+   "text": "then indeed you will lift up your face without shame; you will stand firm and unafraid."
+  },
+  {
+   "num": 16,
+   "text": "For you will forget your misery, recalling it only as waters gone by."
+  },
+  {
+   "num": 17,
+   "text": "Your life will be brighter than noonday; its darkness will be like the morning."
+  },
+  {
+   "num": 18,
+   "text": "You will be secure, because there is hope, and you will look around and lie down in safety."
+  },
+  {
+   "num": 19,
+   "text": "You will lie down without fear, and many will court your favor."
+  },
+  {
+   "num": 20,
+   "text": "But the eyes of the wicked will fail, and escape will elude them; they will hope for their last breath.\""
+  }
+ ],
+ "context": {
+  "author": "Not named. Jewish tradition (Talmud, Bava Batra 14b-15a) credits Moses; others suggest Job himself, Solomon’s time, or a poet of the exile. The story is set in the age of the patriarchs, outside Israel, but the writer knows Israel’s God by his name, the LORD.",
+  "genre": "Poetry: the debate between Job and his three friends, in three rounds of speeches (Job 3-27)",
+  "audience": "Readers who know the easy answers to suffering, and the friends who give them",
+  "mapLabel": "UZ AND THE FRIENDS’ HOMELANDS",
+  "setting": "Zophar the Naamathite is the harshest of the three. Job’s words are a stream of babbling (vv.2-3). Job claims to be pure, but if only God would speak, “God exacts from you less than your iniquity deserves” (vv.4-6). Then a true and beautiful passage about God’s greatness: “Can you fathom the deep things of God or discover the limits of the Almighty? They are higher than the heavens… deeper than Sheol… longer than the earth and wider than the sea” (vv.7-9). He insults Job as a witless man who can no more become wise than a wild donkey’s colt can be born a man (v.12). If Job repents, his life “will be brighter than noonday” (vv.13-19).",
+  "custom": "Lifting up the hands (v.13) was the posture of prayer. “Your tents” (v.14) speaks of Job as a herdsman chief living in tents, as the patriarchs did. The four directions in vv.8-9, heaven and Sheol, earth and sea, were a way of saying ‘all of reality.’",
+  "timelineImmediate": "In chapter 12 Job answers with sarcasm: wisdom will die with you! Then he describes God’s power in his own words.",
+  "timelineBible": "Zophar’s words about God’s unsearchable depth are echoed by Paul: “O, the depth of the riches of the wisdom and knowledge of God! How unsearchable are His judgments” (Romans 11:33). God Himself will later show Job the heights and depths of creation (Job 38). The problem is not what Zophar says about God, but his certainty that Job deserves even worse.",
+  "translation": [
+   {
+    "english": "fathom",
+    "greek": "חֵקֶר (cheqer)",
+    "verseRef": "v.7",
+    "meaning": "Searching, the depths reached by searching. Can anyone search out God?",
+    "gloss": "Search, depth",
+    "strongs": "H2714",
+    "lang": "Hebrew"
+   },
+   {
+    "english": "limits",
+    "greek": "תַּכְלִית (takhlit)",
+    "verseRef": "v.7",
+    "meaning": "Limit, the furthest end. God has no edge that man can reach.",
+    "gloss": "Limit, end",
+    "strongs": "H8503",
+    "lang": "Hebrew"
+   },
+   {
+    "english": "hope",
+    "greek": "תִּקְוָה (tiqvah)",
+    "verseRef": "v.18",
+    "meaning": "Hope, also “a cord” (Joshua 2:18). Zophar offers hope if Job repents; Job says his days end “without hope” (7:6).",
+    "gloss": "Hope",
+    "strongs": "H8615",
+    "lang": "Hebrew"
+   }
+  ],
+  "gospelParallels": [
+   {
+    "ref": "Romans 11:33",
+    "note": "O, the depth of the riches of the wisdom and knowledge of God!"
+   },
+   {
+    "ref": "Ephesians 3:18-19",
+    "note": "The breadth and length and height and depth of the love of Christ."
+   },
+   {
+    "ref": "1 Corinthians 2:10",
+    "note": "The Spirit searches the deep things of God."
+   }
+  ],
+  "otBackground": [
+   {
+    "ref": "Psalm 139:7-10",
+    "note": "If I ascend to heaven or make my bed in Sheol, You are there."
+   },
+   {
+    "ref": "Isaiah 55:9",
+    "note": "As the heavens are higher than the earth, so are My ways."
+   },
+   {
+    "ref": "Ezra 9:13",
+    "note": "You have punished us less than our iniquities deserve."
+   }
+  ],
+  "mapCoords": {
+   "lat": 30.45,
+   "lng": 35.6,
+   "zoom": 6,
+   "placeName": "The land of Uz (location uncertain: Edom or northern Arabia)"
+  },
+  "overview": {
+   "summary": "Zophar rebukes Job’s claims of innocence, says God punishes him less than he deserves, praises God’s unsearchable wisdom, and promises a bright life if Job repents.",
+   "settingLine": "The third friend speaks, the sharpest of all.",
+   "placeName": "The land of Uz (location uncertain: Edom or northern Arabia)",
+   "history": [
+    {
+     "h": "Naamah",
+     "t": "Zophar’s home; its location is unknown."
+    },
+    {
+     "h": "Tent dwellers",
+     "t": "Chiefs of the East lived in large tent camps."
+    }
+   ],
+   "customs": [
+    {
+     "h": "Lifted hands",
+     "t": "The posture of prayer."
+    },
+    {
+     "h": "Heaven, Sheol, earth, sea",
+     "t": "A way of saying “everything.”"
+    }
+   ],
+   "archaeology": [
+    {
+     "h": "Bedouin tents",
+     "t": "Black goat-hair tents still house herding families in the region."
+    },
+    {
+     "h": "Wild donkeys",
+     "t": "Onagers lived wild in the deserts of the Near East."
+    }
+   ],
+   "discussion": "Zophar speaks truly of God’s depths (vv.7-9) but falsely about Job (v.6). How can I hold big truths about God without using them as weapons?",
+   "book": "The book of Job · 42 chapters. A blameless man loses everything, argues with his friends about why, and meets God in the whirlwind.",
+   "author": "Unknown (tradition: Moses)",
+   "genre": "Poetic dialogue",
+   "audience": "Sufferers and their friends",
+   "refNotes": {
+    "Psalm 139:7-10": "Heaven and Sheol",
+    "Isaiah 55:9": "My ways are higher",
+    "Ezra 9:13": "Less than we deserve"
+   },
+   "peoplePlaces": [
+    {
+     "n": "Zophar the Naamathite",
+     "d": "Third friend"
+    },
+    {
+     "n": "Job",
+     "d": "Called a babbler"
+    },
+    {
+     "n": "The Almighty",
+     "d": "Beyond searching out"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "v.1-6",
+     "label": "You deserve worse"
+    },
+    {
+     "when": "v.7-12",
+     "label": "The depths of God"
+    },
+    {
+     "when": "v.13-20",
+     "label": "Repent and be restored"
+    }
+   ]
+  },
+  "biblePlaces": [
+   {
+    "name": "Naamah (home of Zophar; location unknown, perhaps in northern Arabia)",
+    "lat": 29.9,
+    "lng": 37.8,
+    "verses": [
+     1
+    ],
+    "slug": "arabia"
+   },
+   {
+    "name": "The land of Uz (location uncertain: Edom or northern Arabia)",
+    "lat": 30.45,
+    "lng": 35.6,
+    "verses": [],
+    "slug": "uz"
+   }
+  ],
+  "biblePlacesCredit": "Place positions are approximate.",
+  "biblePlacesRadius": 0.8,
+  "sparkNotes": "You have said, 'My doctrine is sound, and I am pure in Your sight.' and disclose to you the secrets of wisdom, for true wisdom has two sides. Know then that God exacts from you less than your iniquity deserves. Can you fathom the deep things of God or discover the limits of the Almighty? They are higher than the heavens—what can you do? They are deeper than Sheol—what can you know? As for you, if you direct your heart and lift up your hands to Him, if you put away the iniquity in your hand, and allow no injustice to dwell in your tents, then indeed you will lift up your face without shame; you will stand firm and unafraid. Your life will be brighter than noonday; its darkness will be like the morning. You will be secure, because there is hope, and you will look around and lie down in safety.",
+  "historicalImage": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Job_and_his_friends.jpg",
+   "caption": "Job and His Friends, by Ilya Repin (1869, Russian Museum). Job sits on the ground under the open sky while his friends watch in silence (Job 2:11-13).",
+   "credit": "Ilya Repin (1869), public domain / Wikimedia Commons"
+  },
+  "currentImage": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bedouin_life_in_Trans-Jordan._Guests_in_the_sheik%27s_tent_LOC_matpc.15659.jpg",
+   "caption": "Guests in a sheikh’s tent in Transjordan, about 1920 (Matson Photograph Collection). Job was a great man of the East whose tent was open to strangers (Job 31:32).",
+   "credit": "Matson Photograph Collection, Library of Congress, public domain / Wikimedia Commons"
+  }
+ }
+}

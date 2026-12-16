@@ -4625,6 +4625,10 @@ const MAP_STORIES = [
     key: Array.from({ length: 723 - 668 }, (_, k) => 669 + k),
     short: [669, 671, 675, 676, 679, 680, 681, 685, 686, 690, 693, 694, 697, 700, 704, 705, 710, 714, 717, 719, 722, 723],
     blurb: 'All 50 chapters, from creation to the death of Joseph in Egypt. Genesis 1-11 names few places that can be found: the rivers of Eden, the mountains of Ararat, Babel in Shinar, and Ur. Those pins are judgment calls, and the notes say why. From chapter 12 the story follows Abraham, Isaac and Jacob on the ground: Haran, Shechem, Bethel, Egypt, Mamre and Hebron, Gerar, Beersheba, Moriah, the Jabbok and Dothan, and ends with Joseph and his family in Egypt. Numbers show the order of the book.' },
+  { id: 'job', name: 'Job', color: '#7a5f4e', ready: true, match: e => typeof e.i === 'number' && e.i > 723 && e.i <= 730 && !e.bg,
+    key: [724, 725, 726, 727, 728, 729],
+    short: [724, 726, 728, 729],
+    blurb: 'All 42 chapters, set in “the land of Uz” in the age of the patriarchs. Uz is not certainly located: Lamentations 4:21 links it with Edom, and Eliphaz came from Teman in Edom, so the pins stand in the hills of Edom, with one at the Timna mines for the poem on wisdom (Job 28). Numbers show the order of the book.' },
   { id: 'exodus', name: 'Exodus', color: '#8a5a3c', ready: true, match: e => typeof e.i === 'number' && e.i > 730 && e.i <= 790 && !e.bg,
     key: Array.from({ length: 760 - 730 }, (_, k) => 731 + k),
     short: [731, 732, 734, 736, 737, 741, 742, 743, 744, 745, 746, 748, 749, 751, 752, 755, 757, 760],
@@ -4729,6 +4733,7 @@ const MAP_PERIODS = [
   { n: 'Genesis: Abraham (12-25)', a: 681, b: 697 },
   { n: 'Genesis: Jacob (26-36)', a: 698, b: 709 },
   { n: 'Genesis: Joseph (37-50)', a: 710, b: 723 },
+  { n: 'Job (1-42)', a: 724, b: 729 },
   { n: 'Exodus: out of Egypt (1-13)', a: 731, b: 742 },
   { n: 'Exodus: to Sinai (14-20)', a: 743, b: 749 },
   { n: 'Exodus: covenant, calf and tabernacle (21-40)', a: 750, b: 760 },
@@ -4923,7 +4928,7 @@ function mapRangeLabel() {
   if (bar) { bar.style.left = ((mapF.from - 1) / span * 100) + '%'; bar.style.right = (100 - (Math.min(mapF.to, mapMaxI) - 1) / span * 100) + '%'; }
 }
 const MAP_STORY_GROUPS = [
-  { k: 'ot', n: 'Old Testament', ids: ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 'joshua', 'judges', 'ruth', 'samuel1', 'samuel2', 'psalms', 'proverbs', 'ecclesiastes', 'isaiah'] },
+  { k: 'ot', n: 'Old Testament', ids: ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 'joshua', 'judges', 'ruth', 'samuel1', 'samuel2', 'job', 'psalms', 'proverbs', 'ecclesiastes', 'isaiah'] },
   { k: 'jesus', n: 'Jesus and the early church', ids: ['jesus', 'acts', 'paul'] },
   { k: 'paul', n: 'Paul’s letters', ids: ['romans', '1cor', '2cor', 'gal', 'eph', 'phil', 'col', 'th1', 'th2', 'tim1', 'tim2', 'titus', 'philemon'] },
   { k: 'other', n: 'Hebrews to Revelation', ids: ['hebrews', 'james', '1peter', '2peter', '1john', '2john', '3john', 'jude', 'revelation'] }

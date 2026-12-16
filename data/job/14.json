@@ -1,0 +1,268 @@
+{
+ "book": "Job",
+ "chapter": 14,
+ "title": "If a Man Dies, Will He Live Again?",
+ "translation": "BSB",
+ "verses": [
+  {
+   "num": 1,
+   "text": "\"Man, who is born of woman, is short of days and full of trouble."
+  },
+  {
+   "num": 2,
+   "text": "Like a flower, he comes forth, then withers away; like a fleeting shadow, he does not endure."
+  },
+  {
+   "num": 3,
+   "text": "Do You open Your eyes to one like this? Will You bring him into judgment before You?"
+  },
+  {
+   "num": 4,
+   "text": "Who can bring out clean from unclean? No one!"
+  },
+  {
+   "num": 5,
+   "text": "Since his days are determined and the number of his months is with You, and since You have set limits that he cannot exceed,"
+  },
+  {
+   "num": 6,
+   "text": "look away from him and let him rest, so he can enjoy his day as a hired hand."
+  },
+  {
+   "num": 7,
+   "text": "For there is hope for a tree: If it is cut down, it will sprout again, and its tender shoots will not fail."
+  },
+  {
+   "num": 8,
+   "text": "If its roots grow old in the ground and its stump dies in the soil,"
+  },
+  {
+   "num": 9,
+   "text": "at the scent of water it will bud and put forth twigs like a sapling."
+  },
+  {
+   "num": 10,
+   "text": "But a man dies and is laid low; he breathes his last, and where is he?"
+  },
+  {
+   "num": 11,
+   "text": "As water disappears from the sea and a river becomes parched and dry,"
+  },
+  {
+   "num": 12,
+   "text": "so a man lies down and does not rise. Until the heavens are no more, he will not be awakened or roused from sleep."
+  },
+  {
+   "num": 13,
+   "text": "If only You would hide me in Sheol and conceal me until Your anger has passed! If only You would appoint a time for me and then remember me!"
+  },
+  {
+   "num": 14,
+   "text": "When a man dies, will he live again? All the days of my hard service I will wait, until my renewal comes."
+  },
+  {
+   "num": 15,
+   "text": "You will call, and I will answer; You will desire the work of Your hands."
+  },
+  {
+   "num": 16,
+   "text": "For then You would count my steps, but would not keep track of my sin."
+  },
+  {
+   "num": 17,
+   "text": "My transgression would be sealed in a bag, and You would cover over my iniquity."
+  },
+  {
+   "num": 18,
+   "text": "But as a mountain erodes and crumbles and a rock is dislodged from its place,"
+  },
+  {
+   "num": 19,
+   "text": "as water wears away the stones and torrents wash away the soil, so You destroy a man's hope."
+  },
+  {
+   "num": 20,
+   "text": "You forever overpower him, and he passes on; You change his countenance and send him away."
+  },
+  {
+   "num": 21,
+   "text": "If his sons receive honor, he does not know it; if they are brought low, he is unaware."
+  },
+  {
+   "num": 22,
+   "text": "He feels only the pain of his own body and mourns only for himself.\""
+  }
+ ],
+ "context": {
+  "author": "Not named. Jewish tradition (Talmud, Bava Batra 14b-15a) credits Moses; others suggest Job himself, Solomon’s time, or a poet of the exile. The story is set in the age of the patriarchs, outside Israel, but the writer knows Israel’s God by his name, the LORD.",
+  "genre": "Poetry: the debate between Job and his three friends, in three rounds of speeches (Job 3-27)",
+  "audience": "Readers who know the easy answers to suffering, and the friends who give them",
+  "mapLabel": "UZ AND THE FRIENDS’ HOMELANDS",
+  "setting": "Job’s first speech ends with a meditation on death. “Man, who is born of woman, is short of days and full of trouble. Like a flower, he comes forth, then withers away” (vv.1-2). God has set his limits, so let him rest like a hired hand (vv.5-6). “There is hope for a tree”: cut down, at the scent of water it sprouts again (vv.7-9). “But a man dies and is laid low… where is he?” (v.10). Then a flash of hope: “If only You would hide me in Sheol and conceal me until Your anger has passed!… When a man dies, will he live again? All the days of my hard service I will wait, until my renewal comes. You will call, and I will answer” (vv.13-15). But the hope fades: as water wears away stones, “so You destroy a man’s hope” (v.19).",
+  "custom": "Olive and terebinth trees cut to the ground often sprout new shoots from the stump, a familiar sight in the hill country. A sealed bag (v.17) held money or documents; sealing it meant the matter was closed. “Hard service” (v.14) is the word for military service or forced labor, waiting to be relieved.",
+  "timelineImmediate": "In chapter 15 Eliphaz begins the second round of speeches, now harsher: Job’s own mouth condemns him.",
+  "timelineBible": "Isaiah uses the image of a stump that sprouts for the Messiah: “A shoot will spring up from the stump of Jesse” (Isaiah 11:1). Jesus answers Job’s question: “I am the resurrection and the life. Whoever believes in Me will live, even though he dies” (John 11:25). Paul speaks of the trumpet when the dead will be raised (1 Corinthians 15:52), and Jesus of the hour when the dead will hear His voice (John 5:28-29).",
+  "translation": [
+   {
+    "english": "withers",
+    "greek": "מָלַל (namal)",
+    "verseRef": "v.2",
+    "meaning": "To be cut off, wither. Man is like a flower that fades.",
+    "gloss": "Wither",
+    "strongs": "H5243",
+    "lang": "Hebrew"
+   },
+   {
+    "english": "sprout again",
+    "greek": "חָלַף (chalaph)",
+    "verseRef": "v.7",
+    "meaning": "To pass on, change, sprout anew. The same root gives “renewal” in v.14.",
+    "gloss": "Sprout, renew",
+    "strongs": "H2498",
+    "lang": "Hebrew"
+   },
+   {
+    "english": "renewal",
+    "greek": "חֲלִיפָה (chaliphah)",
+    "verseRef": "v.14",
+    "meaning": "A change, relief, as when soldiers are relieved from duty. Job waits for his change to come.",
+    "gloss": "Change, relief",
+    "strongs": "H2487",
+    "lang": "Hebrew"
+   }
+  ],
+  "gospelParallels": [
+   {
+    "ref": "John 11:25",
+    "note": "I am the resurrection and the life."
+   },
+   {
+    "ref": "John 5:28-29",
+    "note": "All who are in their graves will hear His voice and come out."
+   },
+   {
+    "ref": "1 Peter 1:24-25",
+    "note": "All flesh is like grass… but the word of the Lord stands forever."
+   }
+  ],
+  "otBackground": [
+   {
+    "ref": "Isaiah 11:1",
+    "note": "A shoot from the stump of Jesse."
+   },
+   {
+    "ref": "Psalm 103:15-16",
+    "note": "As for man, his days are like grass; he blooms like a flower."
+   },
+   {
+    "ref": "Daniel 12:2",
+    "note": "Many who sleep in the dust will awake."
+   }
+  ],
+  "mapCoords": {
+   "lat": 30.45,
+   "lng": 35.6,
+   "zoom": 6,
+   "placeName": "The land of Uz"
+  },
+  "overview": {
+   "summary": "Job says human life is short and full of trouble; a tree can sprout again but a man dies and is gone, yet he wonders whether God might hide him in Sheol and call him back to life.",
+   "settingLine": "A stump, a flower, and the question of death.",
+   "placeName": "The land of Uz",
+   "history": [
+    {
+     "h": "Ancient views of death",
+     "t": "Most nations pictured a shadowy underworld with no return."
+    },
+    {
+     "h": "Hard service",
+     "t": "Soldiers waited for relief from duty."
+    }
+   ],
+   "customs": [
+    {
+     "h": "Sealed bags",
+     "t": "Money or records were sealed in bags."
+    },
+    {
+     "h": "Sprouting stumps",
+     "t": "Olive trees regrow from their roots."
+    }
+   ],
+   "archaeology": [
+    {
+     "h": "Ancient olive trees",
+     "t": "Some living olive trees in Israel sprout from roots centuries old."
+    },
+    {
+     "h": "Tomb benches",
+     "t": "Rock-cut tombs had benches where the dead were laid down."
+    }
+   ],
+   "discussion": "Job asks, “When a man dies, will he live again?” (v.14). How does Jesus’ resurrection answer the question Job could only wonder about?",
+   "book": "The book of Job · 42 chapters. A blameless man loses everything, argues with his friends about why, and meets God in the whirlwind.",
+   "author": "Unknown (tradition: Moses)",
+   "genre": "Poetic dialogue",
+   "audience": "Sufferers and their friends",
+   "refNotes": {
+    "Isaiah 11:1": "Shoot from the stump",
+    "Psalm 103:15-16": "Like a flower",
+    "Daniel 12:2": "Those who sleep will awake"
+   },
+   "peoplePlaces": [
+    {
+     "n": "Job",
+     "d": "Wonders about life after death"
+    },
+    {
+     "n": "Man born of woman",
+     "d": "Short of days"
+    },
+    {
+     "n": "A tree",
+     "d": "Has hope of sprouting again"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "v.1-6",
+     "label": "Short of days"
+    },
+    {
+     "when": "v.7-12",
+     "label": "Hope for a tree"
+    },
+    {
+     "when": "v.13-17",
+     "label": "Will he live again?"
+    },
+    {
+     "when": "v.18-22",
+     "label": "Hope worn away"
+    }
+   ]
+  },
+  "biblePlaces": [
+   {
+    "name": "The land of Uz (location uncertain: Edom or northern Arabia)",
+    "lat": 30.45,
+    "lng": 35.6,
+    "verses": [],
+    "slug": "uz"
+   }
+  ],
+  "biblePlacesCredit": "Place positions are approximate.",
+  "biblePlacesRadius": 0.8,
+  "sparkNotes": "Man, who is born of woman, is short of days and full of trouble. Like a flower, he comes forth, then withers away; like a fleeting shadow, he does not endure. Since his days are determined and the number of his months is with You, and since You have set limits that he cannot exceed, For there is hope for a tree: If it is cut down, it will sprout again, and its tender shoots will not fail. But a man dies and is laid low; he breathes his last, and where is he? so a man lies down and does not rise. Until the heavens are no more, he will not be awakened or roused from sleep. If only You would hide me in Sheol and conceal me until Your anger has passed! If only You would appoint a time for me and then remember me! When a man dies, will he live again? All the days of my hard service I will wait, until my renewal comes. You will call, and I will answer; You will desire the work of Your hands. as water wears away the stones and torrents wash away the soil, so You destroy a man's hope.",
+  "historicalImage": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Blake_-_Book_of_Job,_Plate_1,_Job_and_His_Family_-_B1978.43.1503_-_Yale_Center_for_British_Art.jpg",
+   "caption": "Job and His Family, by William Blake (Illustrations of the Book of Job, 1825, Plate 1). Job and his wife pray under a great tree with their children around them, their flocks resting and instruments hanging unused. Blake wrote around it: “Our Father which art in Heaven.”",
+   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 1, Yale Center for British Art, public domain / Wikimedia Commons"
+  },
+  "currentImage": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Snow_in_mount_hermon,_Golan_Heights.jpg",
+   "caption": "Snow on Mount Hermon. “Have you entered the storehouses of snow?” (Job 38:22).",
+   "credit": "Photo: Someone35, CC BY-SA 3.0 / Wikimedia Commons"
+  }
+ }
+}
