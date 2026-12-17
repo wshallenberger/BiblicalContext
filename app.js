@@ -6255,3 +6255,56 @@ init();
   const start = () => setTimeout(() => (window.requestIdleCallback ? requestIdleCallback(go, { timeout: 4000 }) : go()), 4000);
   if (document.readyState === 'complete') start(); else window.addEventListener('load', start, { once: true });
 })();
+
+// r227: Read's landing page carries the reading tools in its top bar (reading view, search, notes): the same buttons as in
+// Read's own top bar, moved across while the landing page shows and moved back for the text. And on a computer or iPad a
+// soft, pressed-in label names the section in the top-left corner: Read, Study or Visualize (Home and More have none).
+(function () {
+  const hdr = document.querySelector('#screen-booknav .nav-header'), top = document.querySelector('#screen-read .rd-top');
+  if (!hdr || !top) return;
+  const tools = document.createElement('div'); tools.className = 'nav-tools'; hdr.appendChild(tools);
+  const parts = () => [top.querySelector('.rv-wrap') || tools.querySelector('.rv-wrap'), document.querySelector('[data-search].rd-search'), document.getElementById('rdNotes')].filter(Boolean);
+  let where = 'read';
+  function toolsTo(w) {
+    if (w === where) return;
+    const p = parts(); if (p.length < 2) return;
+    const m = document.getElementById('rdViewMenu'); if (m && !m.hidden) { const b = document.getElementById('rdView'); if (b) b.click(); }
+    if (w === 'nav') p.forEach(x => tools.appendChild(x));
+    else { const pen = document.getElementById('rdPen'); p.forEach(x => { if (x.id === 'rdNotes') top.appendChild(x); else top.insertBefore(x, pen); }); }
+    where = w;
+  }
+  function sync() { toolsTo(currentScreen === 'booknav' && hdr.classList.contains('nav-hub') ? 'nav' : 'read'); }
+
+  const mark = document.createElement('div'); mark.id = 'secMark'; mark.setAttribute('aria-hidden', 'true'); mark.hidden = true; document.body.appendChild(mark);
+  const NAMES = { read: 'Read', study: 'Study', visualize: 'Visualize' };
+  function place() {
+    const d = document.documentElement; let g = null;
+    try { g = window.Home ? Home.group(currentScreen) : null; } catch (e) {}
+    const txt = d.classList.contains('tab') && currentScreen !== 'home' ? NAMES[g] : '';
+    if (!txt) { mark.hidden = true; return; }
+    mark.textContent = txt; mark.hidden = false; mark.style.visibility = 'hidden';
+    const ph = document.querySelector('.phone'), scr = document.getElementById('screen-' + currentScreen);
+    if (!ph || !scr) { mark.hidden = true; return; }
+    const bar = [...scr.children].find(c => c.offsetHeight > 20 && getComputedStyle(c).display !== 'none');
+    const pr = ph.getBoundingClientRect(), br = bar ? bar.getBoundingClientRect() : { top: pr.top, height: 56 };
+    const mw = mark.offsetWidth, mh = mark.offsetHeight, inMargin = pr.left >= mw + 56;
+    const x = inMargin ? 28 : pr.left + 20, y = Math.max(8, br.top + Math.min(br.height, 64) / 2 - mh / 2);
+    mark.style.left = x + 'px'; mark.style.top = y + 'px';
+    let hit = false;
+    if (!inMargin && bar) {     // over the page itself: only where the top bar has nothing at that spot
+      const R = { l: x - 8, r: x + mw + 8, t: y - 4, b: y + mh + 4 };
+      bar.querySelectorAll('button, a, input, select, [role="tab"], .nav-top-find, h1, h2').forEach(el => {
+        if (hit || !el.offsetWidth) return; const r = el.getBoundingClientRect();
+        if (r.left < R.r && r.right > R.l && r.top < R.b && r.bottom > R.t) hit = true;
+      });
+    }
+    mark.hidden = hit; mark.style.visibility = '';
+  }
+  let t = 0; const later = () => { clearTimeout(t); place(); t = setTimeout(place, 380); };
+  const _go = goToScreen;
+  goToScreen = function () { const r = _go.apply(this, arguments); try { sync(); later(); } catch (e) {} return r; };
+  const _ns = navSet;
+  navSet = function () { const r = _ns.apply(this, arguments); try { sync(); } catch (e) {} return r; };
+  window.addEventListener('resize', later);
+  sync(); later();
+})();

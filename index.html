@@ -3639,8 +3639,22 @@
   #screen-booknav .nav-header.nav-hub .nav-top-find svg{ width:19px; height:19px; color:var(--gold); }
   .nav-cont{ display:inline-flex; align-items:center; gap:7px; max-width:100%; padding:6px 13px 6px 10px; border-radius:999px; cursor:pointer; font:600 12.5px 'IBM Plex Sans',sans-serif; color:#9a3b33; background:rgba(178,72,64,.12); border:1px solid rgba(178,72,64,.32); }
   .nav-cont[hidden]{ display:none; }
+  /* r227: Read's landing page: the search field in the middle, the reading tools (view, search, notes) on the right */
+  .nav-header.nav-hub{ flex-direction:row; position:relative; }
+  .nav-hub .nav-tools{ display:flex; align-items:center; gap:6px; flex:none; }
+  .nav-header:not(.nav-hub) .nav-tools{ display:none; }
+  .nav-tools > *{ margin-left:0 !important; }
+  .nav-tools .rd-view, .nav-tools .rd-search, .nav-tools .rd-notes{ width:36px; height:34px; }
+  html.tab .nav-hub .nav-tools{ position:absolute; right:20px; top:50%; transform:translateY(-50%); }
+  html.tab #screen-booknav .nav-header.nav-hub .nav-top-find{ max-width:min(560px, calc(100% - 300px)); margin:0 auto; }
+  #screen-booknav .nav-header.nav-hub .nav-top-find{ flex:1 1 auto; min-width:0; }
+  /* r227: the section's name, pressed softly into the top-left corner (computer and iPad) */
+  #secMark{ position:fixed; z-index:8; pointer-events:none; font:600 12.5px/1 'IBM Plex Sans',sans-serif; letter-spacing:.32em; text-transform:uppercase;
+    color:rgba(var(--shadow-rgb, 60,50,20),.24); text-shadow:0 1px 0 rgba(255,255,255,.7), 0 -1px 0 rgba(var(--shadow-rgb, 60,50,20),.10); transition:opacity .25s ease; }
+  html[data-theme="dark"] #secMark{ color:rgba(255,255,255,.16); text-shadow:0 -1px 0 rgba(0,0,0,.65), 0 1px 0 rgba(255,255,255,.05); }
+  #secMark[hidden]{ display:none; }
   /* r226: the Continue chip sits just under the header line, centered, on every screen size */
-  .nav-list > .nav-cont{ display:flex; width:fit-content; margin:14px auto 2px; }
+  .nav-list > .nav-cont{ display:flex; width:fit-content; margin:9px auto 7px; }   /* r227: even space above and below */
   .nav-list > .nav-cont[hidden]{ display:none; }
   .nav-cont svg{ width:15px; height:15px; flex:none; }
   .nav-cont span{ overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
@@ -4996,6 +5010,16 @@
   html.tab-side .phone.side-open .reader{ padding-left:max(24px, calc((100% - var(--tside) - 640px) / 2)); padding-right:calc(var(--tside) + max(24px, calc((100% - var(--tside) - 640px) / 2))); }
   html.tab-side .phone.side-open #screen-read .quick-nav{ padding-right:calc(var(--tside) + 14px); }
   html.tab-side .phone.side-open .bottom-nav{ right:var(--tside); }
+  /* r227: computer and sideways iPad: the Verse Inspector sits against the right edge of the screen, in its right third, and its
+     content rests in the middle of the panel (a little above centre) instead of hanging from the top. The text moves into the left two-thirds. */
+  html.tab-side:not(.vwide):has(.phone.side-open:not(.split):not(.nd-side)){ --dw:100vw; --tside:clamp(380px, 33.34vw, 600px); }
+  html.tab-side:not(.vwide):has(.phone.side-open:not(.split):not(.nd-side)) .phone{ border-left:0; border-right:0; }
+  html.tab-side .phone:not(.split):not(.nd-side) .sheet.sx{ padding-left:max(22px, calc((var(--tside) - 520px) / 2)); padding-right:max(22px, calc((var(--tside) - 520px) / 2)); }
+  html.tab-side .phone:not(.split):not(.nd-side) .sheet.sx::before, html.tab-side .phone:not(.split):not(.nd-side) .sheet.sx::after{ content:''; flex:1 1 0; min-height:0; }
+  html.tab-side .phone:not(.split):not(.nd-side) .sheet.sx::after{ flex-grow:1.35; }
+  html.tab-side .phone:not(.split):not(.nd-side) .sheet.sx #sxMain{ flex:0 1 auto; height:min(54vh, 580px); min-height:220px; }
+  html.tab-side .phone.side-open:not(.split):not(.nd-side) #screen-read .quick-nav{ padding-left:max(14px, calc((100% - var(--tside) - 640px) / 2 - 10px)); }
+  html.tab-side .sheet.sx .sx-top .sx-close{ top:50%; right:0; transform:translateY(-50%); }
   /* ---------- r202/r205: on a computer the app is a centred column, the middle 80% of the screen ---------- */
   html.desk{ --dw:max(80vw, min(100vw, 960px)); --tside:min(460px, calc(var(--dw) * .4)); }
   /* r220: computer and iPad: the middle 60% of the screen (never under 820px); Visualize screens and split view stay wide */
@@ -6019,8 +6043,8 @@
   <div class="sheet-backdrop" id="backdrop"></div>
   <div class="sheet sx" id="sheet">
     <div class="sheet-handle"></div>
-    <button type="button" class="sx-close" id="sxClose" aria-label="Close the verse inspector">&times;</button>
     <div class="sx-top" id="sxTop">
+    <button type="button" class="sx-close" id="sxClose" aria-label="Close the verse inspector">&times;</button>
     <p class="sheet-ref" id="sheetRef"></p>
     <div class="sx-ctl" id="sxCtl">
       <div class="sx-ver">
