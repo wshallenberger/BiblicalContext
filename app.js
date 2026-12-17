@@ -1977,10 +1977,13 @@ let morphReady = false, morphN = 0;
 function tlApplyWide() {
   const ph = document.querySelector('.phone'); if (!ph) return;
   const on = isWideEnv() && (currentScreen === 'timeline' || currentScreen === 'map' || currentScreen === 'parallels' || currentScreen === 'genealogy' || currentScreen === 'heatmap' || currentScreen === 'poetry');
+  // r220: on a computer or iPad the app is a narrower column; Visualize screens get the wide frame
+  const root = document.documentElement, vw = on || currentScreen === 'vizmore' || currentScreen === 'sizeup';
+  const setV = () => root.classList.toggle('vwide', vw);
   let started = false;
   if (isWideNow() !== on) {
     ph._wide = on;
-    const flip = () => { ph.classList.toggle('wide', on); };
+    const flip = () => { ph.classList.toggle('wide', on); setV(); };
     // On a computer the frame morphs between phone and wide. The browser animates snapshots of the two frames (a view
     // transition), so nothing is laid out again while it moves; the new layout is drawn once, at its final size.
     const desk = window.innerWidth >= 700 && !window.matchMedia('(orientation:landscape) and (max-height:520px)').matches && !document.documentElement.classList.contains('tab');
@@ -1991,12 +1994,18 @@ function tlApplyWide() {
       let t = null;
       try { t = document.startViewTransition(flip); } catch (e) { flip(); }
       const done = () => { if (n === morphN) root.classList.remove('vt-morph'); };
-      if (t) t.finished.then(done, done); else done();
+      if (t) { t.ready.catch(() => {}); t.updateCallbackDone.catch(() => {}); t.finished.then(done, done); } else done();
       started = true;
     } else {
       flip();
       if (morphReady && desk && !calm) { ph.classList.remove('ph-morph'); void ph.offsetWidth; ph.classList.add('ph-morph'); clearTimeout(tlApplyWide.t); tlApplyWide.t = setTimeout(() => ph.classList.remove('ph-morph'), 300); }
     }
+  }
+  else if (root.classList.contains('vwide') !== vw) {
+    if (morphReady && root.classList.contains('desk') && document.startViewTransition && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      root.classList.add('vt-morph'); const n = ++morphN, done = () => { if (n === morphN) root.classList.remove('vt-morph'); };
+      try { const t = document.startViewTransition(setV); t.ready.catch(() => {}); t.updateCallbackDone.catch(() => {}); t.finished.then(done, done); started = true; } catch (e) { setV(); done(); }
+    } else setV();
   }
   morphReady = true;
   rotHint();
@@ -2232,7 +2241,6 @@ function renderBookNav() {
       <button type="button" class="hub-card hub-pray" data-step="prayers"><span class="hub-ic">${HUB_ICON.pray}</span><span class="hub-tx"><b>Prayers to Pray</b><span>The Lord’s Prayer, the Psalms and prayers of the church, for morning, night, meals and hard days.</span></span><span class="hub-go">›</span></button>
       <h2 class="hub-sec">Read the Word</h2>
       <p class="hub-sub">${escHtml(booksHeld().charAt(0).toUpperCase() + booksHeld().slice(1))}</p>
-      <button type="button" class="rd-pass nav-find" id="navFind" aria-haspopup="dialog" aria-expanded="false"><span>Find a book and chapter</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
       <div class="dh-groups">${groups}</div>`;
     return;
   }

@@ -3621,6 +3621,9 @@
   .nav-header.nav-hub{ flex-direction:column; align-items:center; gap:9px; padding:14px 16px 12px; }
   .nav-header.nav-hub .nav-header-title, .nav-header.nav-hub .nav-back-btn{ display:none; }
   #screen-booknav .nav-header.nav-hub .nav-top-find{ margin:0; width:100%; max-width:560px; justify-content:center; gap:10px; }
+  #screen-booknav .nav-header.nav-hub .nav-top-find{ padding:14px 16px; }
+  #screen-booknav .nav-header.nav-hub .nav-top-find span{ font:700 16.5px 'IBM Plex Sans',sans-serif; font-style:normal; letter-spacing:.12em; text-transform:uppercase; color:var(--parchment); }
+  #screen-booknav .nav-header.nav-hub .nav-top-find svg{ width:18px; height:18px; color:var(--gold); }
   .nav-cont{ display:inline-flex; align-items:center; gap:7px; max-width:100%; padding:6px 13px 6px 10px; border-radius:999px; cursor:pointer; font:600 12.5px 'IBM Plex Sans',sans-serif; color:#9a3b33; background:rgba(178,72,64,.12); border:1px solid rgba(178,72,64,.32); }
   .nav-cont[hidden]{ display:none; }
   .nav-cont svg{ width:15px; height:15px; flex:none; }
@@ -4951,6 +4954,13 @@
   html.tab-side .phone.side-open .bottom-nav{ right:var(--tside); }
   /* ---------- r202/r205: on a computer the app is a centred column, the middle 80% of the screen ---------- */
   html.desk{ --dw:max(80vw, min(100vw, 960px)); --tside:min(460px, calc(var(--dw) * .4)); }
+  /* r220: computer and iPad: the middle 60% of the screen (never under 820px); Visualize screens and split view stay wide */
+  html.tab{ --dw:max(60vw, min(100vw, 820px)); --tside:min(460px, calc(var(--dw) * .4)); }
+  html.tab.vwide, html.tab:has(.phone.split){ --dw:100vw; }
+  html.desk.vwide, html.desk:has(.phone.split){ --dw:max(80vw, min(100vw, 960px)); }
+  html.tab .phone{ left:calc((100vw - var(--dw)) / 2); right:calc((100vw - var(--dw)) / 2); }
+  html.tab:not(.vwide) .phone{ border-left:1px solid var(--line); border-right:1px solid var(--line); }
+  html.tab:not(.desk).vwide .phone, html.tab:not(.desk):has(.phone.split) .phone{ border-left:0; border-right:0; }
   html.desk body{ background:var(--page); }
   html.desk .phone{ left:calc((100vw - var(--dw)) / 2); right:calc((100vw - var(--dw)) / 2); border-left:1px solid var(--line); border-right:1px solid var(--line); }
   /* ---------- r196: split view (split.js): one view full screen, or two side by side ---------- */
