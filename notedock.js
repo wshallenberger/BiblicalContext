@@ -6,12 +6,15 @@
  *  - Beside the text, drag the line between them to change the widths; the Verse Inspector opens under the notes,
  *    and the line between those two drags too. On a phone, drag the bar at the top to make the panel taller or shorter.
  *  - The pen adds handwriting to the note; the gear sets the font, size and color of your notes (all of them).
+ * r225: tap the bar at the top of the panel (or the word Notes) to close it; touching the Bible text while typing a note
+ * puts the keyboard away so the text scrolls again; the notes start closed each time the app opens.
  * Saved in localStorage 'vi_ndock' { open, keep, w, sp, h } and 'vi_ntstyle' { f, s, c }. Not offered in split view. */
 (function () {
   'use strict';
   var KEY = 'vi_ndock', SKEY = 'vi_ntstyle';
   var S = { open: false, keep: true, w: 0.38, sp: 0.52, h: 0.5 };
   try { var o = JSON.parse(localStorage.getItem(KEY) || '{}'); for (var k in o) if (k in S) S[k] = o[k]; } catch (e) {}
+  S.open = false;     // r225: the notes do not open by themselves when the app starts again; the pencil brings them back
   function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
   var root = document.documentElement, ph = document.querySelector('.phone');
   if (!ph) return;
@@ -146,6 +149,22 @@
     if (S.open && shown) hide(); else show();
   });
   $('ndClose').addEventListener('click', hide);
+  // r225: a tap on the top of the panel (the word Notes, or the empty part of the bar) closes it too
+  nd.querySelector('.nd-head').addEventListener('click', function (e) { if (e.target === this || e.target.closest('.nd-t')) hide(); });
+
+  // r225: touching the Bible text while a note is being typed puts the keyboard away, so the text can be scrolled
+  // (on a phone the keyboard holds the focus and the page underneath stops scrolling until it goes)
+  function typing() { var a = document.activeElement; return !!(a && nd.contains(a) && (a.matches('input, textarea, select') || a.isContentEditable)); }
+  document.addEventListener('touchstart', function (e) {
+    if (!shown || !typing() || nd.contains(e.target) || (sm && sm.contains(e.target))) return;
+    try { document.activeElement.blur(); } catch (x) {}
+  }, { passive: true, capture: true });
+  nd.addEventListener('focusout', function () {
+    setTimeout(function () {       // the phone may have pushed the whole page up for the keyboard: put it back
+      if (typing()) return;
+      try { if (window.scrollY) window.scrollTo(0, 0); var se = document.scrollingElement; if (se && se.scrollTop) se.scrollTop = 0; } catch (x) {}
+    }, 60);
+  });
   $('ndKeep').addEventListener('change', function () { S.keep = this.checked; save(); sync(); });
   $('ndInk').addEventListener('click', function () { try { Notes.addInk(); } catch (e) {} });
   $('ndGear').addEventListener('click', function (e) { e.stopPropagation(); if (!sm.hidden && smFrom === this) closeStyle(); else openStyle(this); });
@@ -163,20 +182,37 @@
   document.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('.split-menu, .split-btn')) setTimeout(sync, 80); });
 
   // ---------- dragging: the width (beside the text), the share with the Verse Inspector, the height (phone) ----------
-  function drag(el, onMove) {
-    var on = false;
+  // after a tap closes the panel, the click that follows must not land on the verse that was underneath
+  function eatClick() {
+    var t0 = Date.now();
+    function eat(ev) { document.removeEventListener('click', eat, true); if (Date.now() - t0 < 600) { ev.preventDefault(); ev.stopPropagation(); } }
+    document.addEventListener('click', eat, true);
+    setTimeout(function () { document.removeEventListener('click', eat, true); }, 650);
+  }
+  function drag(el, onMove, onTap) {
+    var on = false, x0 = 0, y0 = 0, moved = false;
     el.addEventListener('pointerdown', function (e) {
-      on = true; el.setPointerCapture(e.pointerId); ph.classList.add('nd-drag'); e.preventDefault();
+      on = true; moved = false; x0 = e.clientX; y0 = e.clientY;
+      try { el.setPointerCapture(e.pointerId); } catch (x) {} ph.classList.add('nd-drag'); e.preventDefault();
     });
-    el.addEventListener('pointermove', function (e) { if (on) onMove(e, ph.getBoundingClientRect()); });
-    function end() { if (!on) return; on = false; ph.classList.remove('nd-drag'); save(); try { window.dispatchEvent(new Event('resize')); } catch (x) {} }
+    el.addEventListener('pointermove', function (e) {
+      if (!on) return;
+      if (!moved && Math.abs(e.clientX - x0) + Math.abs(e.clientY - y0) < 6) return;     // a tap, not a drag (yet)
+      moved = true; onMove(e, ph.getBoundingClientRect());
+    });
+    function end(e) {
+      if (!on) return; on = false; ph.classList.remove('nd-drag');
+      if (!moved && e && e.type === 'pointerup' && onTap) { eatClick(); onTap(); return; }
+      save(); try { window.dispatchEvent(new Event('resize')); } catch (x) {}
+    }
     el.addEventListener('pointerup', end); el.addEventListener('pointercancel', end);
+    el.addEventListener('lostpointercapture', function () { if (on) { on = false; ph.classList.remove('nd-drag'); } });
   }
   drag($('ndGrip'), function (e, r) {
     if (side()) S.w = Math.max(0.22, Math.min(0.7, (r.right - e.clientX) / r.width));
     else S.h = Math.max(0.24, Math.min(0.86, (r.bottom - e.clientY) / r.height));
     layout();
-  });
+  }, function () { if (!side()) hide(); });       // on a phone, a tap on the bar closes the notes
   drag($('ndHGrip'), function (e, r) { S.sp = Math.max(0.22, Math.min(0.8, (e.clientY - r.top) / r.height)); layout(); });
   // a double tap on the line puts it back in the middle
   $('ndGrip').addEventListener('dblclick', function () { if (side()) S.w = 0.38; else S.h = 0.5; save(); layout(); });

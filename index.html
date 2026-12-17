@@ -5244,7 +5244,7 @@
   .nd{ position:absolute; z-index:14; display:flex; flex-direction:column; background:var(--ink); color:var(--parchment); }
   .nd[hidden]{ display:none; }
   .nd-head{ flex:none; display:flex; align-items:center; gap:6px; padding:8px 10px 8px 14px; border-bottom:1px solid var(--line); }
-  .nd-t{ flex:1; font:600 15px 'IBM Plex Sans',sans-serif; color:var(--parchment); }
+  .nd-t{ flex:1; font:600 15px 'IBM Plex Sans',sans-serif; color:var(--parchment); cursor:pointer; user-select:none; -webkit-user-select:none; }
   .nd-ib{ flex:none; width:32px; height:32px; display:grid; place-items:center; padding:0; border:1px solid var(--line); border-radius:8px; background:var(--ink-raised); color:var(--gold); cursor:pointer; }
   .nd-ib svg{ width:18px; height:18px; }
   .nd-ib[aria-expanded="true"]{ border-color:var(--gold); background:rgba(var(--gold-rgb),.14); }
@@ -5282,7 +5282,7 @@
   /* rising from the bottom (a phone, an upright tablet) */
   .phone.nd-bottom .nd{ z-index:7; left:0; right:0; bottom:0; height:var(--ndh); border-top:1px solid var(--line); border-radius:18px 18px 0 0; box-shadow:0 -14px 34px rgba(var(--shadow-rgb),.16); }
   html.tab:not(.tab-side) .phone.nd-bottom .nd{ left:max(0px, calc((100% - 760px) / 2)); right:max(0px, calc((100% - 760px) / 2)); }
-  .phone.nd-bottom .nd-grip{ flex:none; height:20px; display:grid; place-items:center; cursor:row-resize; touch-action:none; }
+  .phone.nd-bottom .nd-grip{ flex:none; height:26px; display:grid; place-items:center; cursor:row-resize; touch-action:none; }
   .phone.nd-bottom .nd-grip i{ width:44px; height:5px; }
   .phone.nd-bottom .nd-head{ padding-top:0; }
   .phone.nd-bottom .nd .nt-wrap{ padding-bottom:calc(var(--navh, 68px) + 34px); }
