@@ -4724,6 +4724,14 @@ const MAP_STORIES = [
     key: Array.from({ length: 1247 - 1220 }, (_, k) => 1221 + k),
     short: [1221, 1222, 1223, 1224, 1226, 1227, 1228, 1229, 1230, 1231, 1232, 1233, 1235, 1237, 1238, 1239, 1240, 1241, 1242, 1243, 1244, 1246, 1247],
     blurb: 'All 24 chapters. 2 Samuel begins at Ziklag and Hebron, where David reigns over Judah while Saul’s son rules from Mahanaim across the Jordan; the two sides meet at the pool of Gibeon. Then David takes Jerusalem, brings the ark from Kiriath-jearim, and fights from Moab and Edom to Damascus and Rabbah of the Ammonites. In Absalom’s revolt the king flees over the Kidron and the Mount of Olives to Mahanaim, and the battle is fought in the forest of Ephraim in Gilead. The book ends at Abel-beth-maacah in the far north, Gibeah, Bethlehem and the threshing floor in Jerusalem. Ziklag, Mahanaim, Baal-hazor, Bahurim and the forest of Ephraim are not certainly located, and their pins are approximate. Numbers show the order of the book.' },
+  { id: 'kings1', name: '1 Kings', color: '#7b5a2e', ready: true, match: e => typeof e.i === 'number' && e.i > 1280 && e.i <= 1310 && !e.bg,
+    key: Array.from({ length: 1302 - 1280 }, (_, k) => 1281 + k),
+    short: [1281, 1283, 1285, 1286, 1288, 1290, 1291, 1292, 1293, 1294, 1296, 1297, 1298, 1299, 1301, 1302],
+    blurb: 'All 22 chapters. 1 Kings opens at the Gihon spring below Jerusalem, where Solomon is anointed, and at Gibeon, where he asks for wisdom. Cedar comes down from Lebanon through Tyre for the temple, and Solomon fortifies Hazor, Megiddo and Gezer. After the kingdom splits at Shechem, Jeroboam sets his calves at Bethel and Dan, and Israel’s capital moves from Tirzah to Omri’s new city of Samaria. Elijah’s story runs from the brook Kerith to Zarephath on the Phoenician coast, Mount Carmel and the brook Kishon, Jezreel, and south to Horeb in Sinai. The book ends at Aphek and Ramoth-gilead across the Jordan. Aphek, Ramoth-gilead and Horeb are not certainly located, and their pins are approximate. Numbers show the order of the book.' },
+  { id: 'kings2', name: '2 Kings', color: '#5e4a6e', ready: true, match: e => typeof e.i === 'number' && e.i > 1310 && e.i <= 1340 && !e.bg,
+    key: Array.from({ length: 1335 - 1310 }, (_, k) => 1311 + k),
+    short: [1311, 1312, 1314, 1315, 1316, 1317, 1319, 1320, 1321, 1327, 1328, 1329, 1330, 1332, 1333, 1335],
+    blurb: 'All 25 chapters. 2 Kings follows Elijah and Elisha from Samaria and Bethel to Jericho and across the Jordan, then Elisha’s circuit at Gilgal, Shunem below Mount Carmel, and Dothan, where the hills fill with chariots of fire. Naaman comes from Damascus to wash in the Jordan; Israel and Judah fight Moab at Kir-hareseth and Edom at Sela. Jehu drives from Ramoth-gilead to Jezreel. Assyria takes Samaria and settles foreigners in its towns, and Sennacherib besieges Lachish and threatens Jerusalem. Hezekiah’s tunnel brings the Gihon spring into the city. Josiah dies at Megiddo, and the story ends with the fall of Jerusalem, Zedekiah taken to Riblah, and the exiles in Babylon. Kir-hareseth and Sela are not certainly located, and their pins and the Jordan crossing are approximate. Numbers show the order of the book.' },
   { id: 'isaiah', name: 'Isaiah', color: '#6b4f7a', ready: true, match: e => typeof e.i === 'number' && e.i > 790 && e.i <= 850 && !e.bg,
     key: Array.from({ length: 838 - 790 }, (_, k) => 791 + k),
     short: [791, 792, 794, 795, 797, 798, 799, 800, 802, 804, 805, 807, 808, 809, 811, 813, 816, 818, 819, 820, 823, 824, 827, 829, 831, 833, 835, 837, 838],
@@ -4819,6 +4827,12 @@ const MAP_PERIODS = [
   { n: '2 Samuel: Jerusalem and the covenant (5-10)', a: 1226, b: 1231 },
   { n: '2 Samuel: the sword in David’s house (11-20)', a: 1232, b: 1243 },
   { n: '2 Samuel: closing records (21-24)', a: 1244, b: 1247 },
+  { n: '1 Kings: Solomon and the temple (1-11)', a: 1281, b: 1291 },
+  { n: '1 Kings: the kingdom divided (12-16)', a: 1292, b: 1296 },
+  { n: '1 Kings: Elijah and Ahab (17-22)', a: 1297, b: 1302 },
+  { n: '2 Kings: Elijah taken up, Elisha’s works (1-8)', a: 1311, b: 1318 },
+  { n: '2 Kings: Jehu to the fall of Samaria (9-17)', a: 1319, b: 1327 },
+  { n: '2 Kings: Judah alone, to the exile (18-25)', a: 1328, b: 1335 },
   { n: 'Isaiah: Judah, Immanuel and the King (1-12)', a: 791, b: 799 },
   { n: 'Isaiah: the burdens against the nations (13-23)', a: 800, b: 808 },
   { n: 'Isaiah: the apocalypse and the woes (24-30)', a: 809, b: 813 },
@@ -4987,7 +5001,7 @@ function mapRangeLabel() {
   if (bar) { bar.style.left = ((mapF.from - 1) / span * 100) + '%'; bar.style.right = (100 - (Math.min(mapF.to, mapMaxI) - 1) / span * 100) + '%'; }
 }
 const MAP_STORY_GROUPS = [
-  { k: 'ot', n: 'Old Testament', ids: ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 'joshua', 'judges', 'ruth', 'samuel1', 'samuel2', 'job', 'psalms', 'proverbs', 'ecclesiastes', 'isaiah'] },
+  { k: 'ot', n: 'Old Testament', ids: ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 'joshua', 'judges', 'ruth', 'samuel1', 'samuel2', 'kings1', 'kings2', 'job', 'psalms', 'proverbs', 'ecclesiastes', 'isaiah'] },
   { k: 'jesus', n: 'Jesus and the early church', ids: ['jesus', 'acts', 'paul'] },
   { k: 'paul', n: 'Paul’s letters', ids: ['romans', '1cor', '2cor', 'gal', 'eph', 'phil', 'col', 'th1', 'th2', 'tim1', 'tim2', 'titus', 'philemon'] },
   { k: 'other', n: 'Hebrews to Revelation', ids: ['hebrews', 'james', '1peter', '2peter', '1john', '2john', '3john', 'jude', 'revelation'] }

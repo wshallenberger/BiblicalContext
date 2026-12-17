@@ -2159,6 +2159,29 @@
    ]
   },
   {
+   "id": "ka_wisdom",
+   "s": "kingdom",
+   "z": 3,
+   "t": "Solomon asks for wisdom",
+   "d": "c. 970 BC",
+   "c": "a",
+   "r": "1 Kings 3",
+   "sum": "At Gibeon God tells the young king to ask for whatever he wants, and Solomon asks for “an understanding heart to judge Your people and to discern between good and evil” (1 Kings 3:9).",
+   "ev": 1283,
+   "go": [
+    "1-kings",
+    3,
+    1
+   ],
+   "bk": [
+    [
+     10,
+     3,
+     3
+    ]
+   ]
+  },
+  {
    "id": "solomon",
    "s": "kingdom",
    "z": 1,
@@ -2178,6 +2201,12 @@
      72,
      72
     ]
+   ],
+   "ev": 1286,
+   "go": [
+    "1-kings",
+    6,
+    1
    ]
   },
   {
@@ -2243,6 +2272,35 @@
      12,
      12
     ]
+   ],
+   "ev": 1292,
+   "go": [
+    "1-kings",
+    12,
+    1
+   ]
+  },
+  {
+   "id": "ka_omri",
+   "s": "divided",
+   "z": 3,
+   "t": "Omri builds Samaria",
+   "d": "c. 880 BC",
+   "c": "a",
+   "r": "1 Kings 16",
+   "sum": "Omri buys the hill of Samaria and builds Israel’s new capital; his son Ahab marries Jezebel and brings Baal worship into Israel (1 Kings 16:24-33).",
+   "ev": 1296,
+   "go": [
+    "1-kings",
+    16,
+    1
+   ],
+   "bk": [
+    [
+     10,
+     16,
+     16
+    ]
    ]
   },
   {
@@ -2259,6 +2317,58 @@
      10,
      17,
      19
+    ]
+   ],
+   "ev": 1298,
+   "go": [
+    "1-kings",
+    18,
+    1
+   ]
+  },
+  {
+   "id": "kb_elisha",
+   "s": "divided",
+   "z": 2,
+   "t": "Elijah taken up; Elisha’s ministry",
+   "d": "c. 850-800 BC",
+   "c": "a",
+   "r": "2 Kings 2-8",
+   "sum": "Elijah is taken to heaven in a whirlwind, and Elisha receives his cloak; his miracles bring life to widows, a Shunammite family and Naaman the Aramean.",
+   "ev": 1312,
+   "go": [
+    "2-kings",
+    2,
+    1
+   ],
+   "bk": [
+    [
+     11,
+     2,
+     8
+    ]
+   ]
+  },
+  {
+   "id": "kb_jehu",
+   "s": "divided",
+   "z": 3,
+   "t": "Jehu’s revolt",
+   "d": "841 BC",
+   "c": "a",
+   "r": "2 Kings 9-10",
+   "sum": "Anointed by Elisha’s messenger, Jehu kills Joram and Jezebel and wipes out Ahab’s house and the worship of Baal; the Black Obelisk shows him bowing to Assyria.",
+   "ev": 1319,
+   "go": [
+    "2-kings",
+    9,
+    1
+   ],
+   "bk": [
+    [
+     11,
+     9,
+     10
     ]
    ]
   },
@@ -2366,6 +2476,12 @@
      17,
      17
     ]
+   ],
+   "ev": 1327,
+   "go": [
+    "2-kings",
+    17,
+    1
    ]
   },
   {
@@ -2566,6 +2682,12 @@
      22,
      23
     ]
+   ],
+   "ev": 1332,
+   "go": [
+    "2-kings",
+    22,
+    1
    ]
   },
   {
@@ -2618,6 +2740,29 @@
    ]
   },
   {
+   "id": "kb_597",
+   "s": "divided",
+   "z": 3,
+   "t": "Jehoiachin taken to Babylon",
+   "d": "597 BC",
+   "c": "f",
+   "r": "2 Kings 24",
+   "sum": "Nebuchadnezzar captures Jerusalem and carries King Jehoiachin, the temple treasures and ten thousand leading people to Babylon (2 Kings 24:10-16).",
+   "ev": 1334,
+   "go": [
+    "2-kings",
+    24,
+    1
+   ],
+   "bk": [
+    [
+     11,
+     24,
+     24
+    ]
+   ]
+  },
+  {
    "id": "fall586",
    "s": "exile",
    "z": 1,
@@ -2642,6 +2787,12 @@
      79,
      79
     ]
+   ],
+   "ev": 1335,
+   "go": [
+    "2-kings",
+    25,
+    1
    ]
   },
   {
