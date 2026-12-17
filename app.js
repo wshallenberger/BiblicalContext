@@ -788,6 +788,7 @@ function leaveScreen(prev) {
   if (prev === 'read') { const r = document.getElementById('reader'); readLast = { b: currentBook, c: currentChapterNum, y: r ? r.scrollTop : 0 }; }
   if (prev === 'booknav') { navOpen = {}; topicOpen = {}; }
   if (prev === 'divehome') dhOpen = {};
+  if (prev === 'timeline' && tlViewMode === 'threads') tlThAway = true;
   const el = document.getElementById('screen-' + prev);
   if (el) el.querySelectorAll('details[open]:not([data-def])').forEach(d => { d.open = false; });
 }
@@ -1109,7 +1110,9 @@ function tlSetView(v) {
   if (v !== 'threads' && v !== 'lanes') v = 'line';
   if (v === tlViewMode && tlBuilt) return;
   tlLastFocus = tlCurrentFocus();
+  if (tlViewMode === 'threads' && v !== 'threads') tlThAway = true;
   tlViewMode = v;
+  if (v === 'threads') tlThArrive();
   if (v === 'threads') { tlZ.threads = 1; tlSave('vi_tl_zoom5', JSON.stringify(tlZ)); } // the books always open fitted to the width of the screen
   tlClose();
   if (v === 'threads') { const tv = tlEl('tlView'); if (tv) tv.scrollLeft = 0; } // Connections opens at Genesis, not wherever the timeline was scrolled
@@ -1344,6 +1347,18 @@ function tlLitBooks(e) {
 
 // ----- Threads view: one still line of all 66 books. Each layer is a set of arcs from the book that is quoted to the book that quotes it -----
 let tlOn = ['prophecy'], tlThOpen = [], tlRB = null, tlRP = null;
+// r223: Connections starts fresh (the instructions and examples) each time you come back to it, unless "Keep layers" is on.
+// tlGrow: layers just switched on, whose arcs draw themselves in.
+let tlThAway = true, tlThKeep = false, tlGrow = new Set();
+try { tlThKeep = localStorage.getItem('vi_tl_keep') === '1'; } catch (e) { /* private mode */ }
+function tlThArrive() {
+  if (!tlThAway) return;
+  tlThAway = false;
+  if (tlThKeep) return;
+  tlOn = []; tlThOpen = []; tlRB = null; tlRP = null;
+  try { tlRefsClose(); } catch (e) { /* nothing open */ }
+  tlSave('vi_tl_on', '[]');
+}
 try {
   const o = JSON.parse(localStorage.getItem('vi_tl_on') || 'null');
   if (Array.isArray(o)) tlOn = o;
@@ -1380,7 +1395,7 @@ function tlThreadBarDraw() {
     return `<button type="button" class="th-gt${isOpen ? ' open' : ''}${k ? ' has' : ''}" data-ov="*grp:${g.id}" aria-expanded="${isOpen}">${escHtml(g.name)}${k ? `<u>${k}</u>` : ''}<em>${isOpen ? '&#9652;' : '&#9662;'}</em></button>`;
   }).join('');
   const top = tlEl('tlThreadTop');
-  top.innerHTML = `<div class="th-gtabs">${tabs}<button type="button" class="th-clear" data-ov="*none"${sel.length ? '' : ' disabled'}>Clear all</button></div>`;
+  top.innerHTML = `<div class="th-gtabs">${tabs}<button type="button" class="th-clear" data-ov="*none"${sel.length ? '' : ' disabled'}>Clear all</button>${sel.length || tlThKeep ? `<button type="button" class="th-keep${tlThKeep ? ' on' : ''}" data-keep aria-pressed="${tlThKeep}" title="Keep these layers on when you leave Connections"><i></i>Keep after leaving</button>` : ''}</div>`;
   bar.innerHTML = ((open.length ? '<div class="th-scroll">' + open.map(g => {
       const list = refs.filter(o => o.g === g.id); if (!list.length) return '';
       const k = list.filter(o => tlOn.includes(o.id)).length;
@@ -1420,6 +1435,9 @@ function tlDrawThreads(anchor, ax) {
   const op = Math.max(.32, Math.min(.82, 1.15 - total / 320)), bw = total > 400 ? .8 : 1.05;
   const maxH = Math.max(40, A - 30);
   let arcs = '', hits = '', dots = '';
+  // r223: a layer just switched on draws its arcs in, from the quoted book toward the book that quotes it (short ones first)
+  const calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const growN = calm ? 0 : merged.filter(q => tlGrow.has(q.ov.id)).length, growIdx = { n: 0 };
   merged.forEach(q => {
     const xa = cx(q.a), xb = cx(q.b), dx = xb - xa, rx = dx / 2;
     let ry = maxH * Math.pow(dx / span, .72);
@@ -1427,10 +1445,12 @@ function tlDrawThreads(anchor, ax) {
     ry = Math.min(ry, maxH + 12);
     const sw = (bw + Math.min(2.6, Math.log2(q.n) * .85)).toFixed(2), y = A - 1;
     const d = `M${xa.toFixed(1)} ${y}A${rx.toFixed(1)} ${ry.toFixed(1)} 0 0 1 ${xb.toFixed(1)} ${y}`;
-    arcs += `<path class="ar" d="${d}" data-a="${q.a}" data-b="${q.b}" stroke="${q.ov.color}" stroke-width="${sw}" style="opacity:${op}"/>`;
+    const gr = growN && tlGrow.has(q.ov.id), fwd = q.fw >= q.n - q.fw;
+    const gd = gr ? `;--d:${(Math.min(.32, (growN - 1 - growIdx.n++) / Math.max(1, growN) * .32)).toFixed(3)}s` : '';
+    arcs += `<path class="ar${gr ? ' grow' + (fwd ? '' : ' rev') + (growN > 260 ? ' lite' : '') : ''}" pathLength="1" d="${d}" data-a="${q.a}" data-b="${q.b}" stroke="${q.ov.color}" stroke-width="${sw}" style="opacity:${op}${gd}"/>`;
     hits += `<path class="hit" d="${d}" data-a="${q.a}" data-b="${q.b}"/>`;
     const sx = q.fw >= q.n - q.fw ? xa : xb;
-    dots += `<circle class="sd" cx="${sx.toFixed(1)}" cy="${y}" r="2.6" fill="${q.ov.color}" data-a="${q.a}" data-b="${q.b}"/>`;
+    dots += `<circle class="sd${gr ? ' grow' : ''}"${gd ? ` style="${gd.slice(1)}"` : ''} cx="${sx.toFixed(1)}" cy="${y}" r="2.6" fill="${q.ov.color}" data-a="${q.a}" data-b="${q.b}"/>`;
   });
   // the line itself: one coloured stretch per group of books
   let line = '';
@@ -1461,6 +1481,7 @@ function tlDrawThreads(anchor, ax) {
   track.classList.remove('tl-lo', 'hitmode');
   track.dataset.level = 'threads';
   track.innerHTML = html;
+  tlGrow.clear();
   if (anchor != null) view.scrollLeft = Math.max(0, anchor * W - (ax != null ? ax : view.clientWidth / 2));
   else if (anchor === undefined) view.scrollLeft = Math.min(view.scrollLeft, Math.max(0, W - view.clientWidth));
   tlThreadsStyle();
@@ -1509,8 +1530,9 @@ function tlToggleOv(id) {
   }
   if (id[0] === '*') {
     const g = id.split(':')[1], ids = TL.refs.filter(o => !g || o.g === g).map(o => o.id);
+    if (id.indexOf('*all') === 0) ids.forEach(x => { if (!tlOn.includes(x)) tlGrow.add(x); });
     tlOn = id.indexOf('*all') === 0 ? Array.from(new Set(tlOn.concat(ids))) : tlOn.filter(x => ids.indexOf(x) < 0);
-  } else { const k = tlOn.indexOf(id); if (k >= 0) tlOn.splice(k, 1); else tlOn.push(id); }
+  } else { const k = tlOn.indexOf(id); if (k >= 0) tlOn.splice(k, 1); else { tlOn.push(id); tlGrow.add(id); } }
   tlSave('vi_tl_on', JSON.stringify(tlOn));
   tlDrawThreads();
   if (tlRB != null || tlRP) tlRefsPanel();
@@ -2040,6 +2062,7 @@ function tlWire() {
   const hint = tlEl('tlHint');
   if (hint) hint.querySelector('button').addEventListener('click', () => { hint.hidden = true; tlSave('vi_tl_hint', '2'); });
   ['tlThreadBar', 'tlThreadTop'].forEach(id => tlEl(id).addEventListener('click', ev => {
+    if (ev.target.closest('[data-keep]')) { tlThKeep = !tlThKeep; tlSave('vi_tl_keep', tlThKeep ? '1' : '0'); tlThreadBarDraw(); return; }
     const c = ev.target.closest('[data-ov]');
     if (c) tlToggleOv(c.dataset.ov);
   }));
@@ -2103,6 +2126,7 @@ async function renderTimeline() {
   if (hint) { let seen = false; try { seen = localStorage.getItem('vi_tl_hint') === '2'; } catch (e) {} hint.hidden = seen; }
   if (!TL.eras) tlLv = 1;
   if (!TL.refs && tlViewMode === 'threads') tlViewMode = 'line';
+  if (tlViewMode === 'threads') tlThArrive();
   if (!TL.lanes && tlViewMode === 'lanes') tlViewMode = 'line';
   let focusId = null;
   if (tlFocusPending) {
@@ -2512,7 +2536,7 @@ function renderChapter() {
     supEl.textContent = num;
     p.appendChild(supEl);
     p.appendChild(rlFragment(currentBook, currentChapterNum, num, text));
-    p.addEventListener('click', () => openSummary(num));
+    p.addEventListener('click', () => { if (sheet.classList.contains('open') && p.classList.contains('active')) { closeSheet(); return; } openSummary(num); });   // r223: tap the open verse again to close
     verseListEl.appendChild(p);
   });
   }
@@ -3273,7 +3297,7 @@ function openSummary(verseNum) {
   sxReset();
   backdrop.classList.add('open');
   sheet.classList.add('open');
-  { const ph = document.querySelector('.phone'); if (ph) ph.classList.add('side-open'); }   // r195: on a sideways tablet the text makes room for the panel
+  rdSide(true);   // r195: on a sideways tablet the text makes room for the panel
   fitSheet();
   setTimeout(sxMeasureAll, 80);
   tourNote('sheet');
@@ -3315,10 +3339,37 @@ function revealIn(el) {
 })();
 
 // One way to close the verse sheet: it also clears the highlighted verse.
+// r223: on a computer or sideways iPad the text makes room for the Verse Inspector without jiggling.
+// The reading column used to animate its padding, which re-wrapped every line on every frame. Now the text
+// fades out briefly, takes its new width once, keeps the same verse at the same height, and fades back in.
+let rdSideN = 0;
+function rdSide(on) {
+  const ph = document.querySelector('.phone'), rd = document.getElementById('reader');
+  if (!ph || ph.classList.contains('side-open') === on) return;
+  const calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!rd || calm || currentScreen !== 'read' || !document.documentElement.classList.contains('tab-side') || ph.classList.contains('split') || ph.classList.contains('nd-side')) {
+    ph.classList.toggle('side-open', on); return;
+  }
+  const n = ++rdSideN, top = rd.getBoundingClientRect().top;
+  let a = rd.querySelector('.verse.active');
+  const seen = v => { const r = v.getBoundingClientRect(); return r.bottom > top + 40 && r.top < top + rd.clientHeight - 40; };
+  if (!a || !seen(a)) a = [...rd.querySelectorAll('.verse')].find(v => v.getBoundingClientRect().bottom > top + 40) || null;
+  rd.classList.add('rd-swap'); rd.classList.add('rd-out');
+  setTimeout(() => {
+    if (n !== rdSideN) return;
+    const y0 = a ? a.getBoundingClientRect().top : 0;
+    ph.classList.toggle('side-open', on);
+    if (a) rd.scrollTop += a.getBoundingClientRect().top - y0;
+    rd.style.setProperty('--rdx', on ? '-14px' : '14px');
+    rd.classList.remove('rd-out'); rd.classList.add('rd-in');
+    requestAnimationFrame(() => requestAnimationFrame(() => { if (n === rdSideN) rd.classList.remove('rd-in'); }));
+    setTimeout(() => { if (n === rdSideN) rd.classList.remove('rd-swap'); }, 320);
+  }, 110);
+}
 function closeSheet() {
   backdrop.classList.remove('open');
   sheet.classList.remove('open');
-  { const ph = document.querySelector('.phone'); if (ph) ph.classList.remove('side-open'); }
+  rdSide(false);
   sheet.style.transform = ''; sheet.style.transition = '';
   document.querySelectorAll('#verseList .verse.active').forEach(v => v.classList.remove('active'));
   const vm = document.getElementById('sxVerMenu'); if (vm) vm.hidden = true;
@@ -5253,7 +5304,7 @@ function renderMarkers() {
   if (!mapMain || !mapMainReady) return;
   if (mapWalk) { renderWalkMarkers(); return; }
   const z = mapMain.getZoom(), small = false;
-  const R = 72; // px: how close two pins may be before they merge (the same at every zoom, so photos stay up when you zoom out)
+  const R = 96; // px (r223: was 72): how close two pins may be before they merge (the same at every zoom, so photos stay up when you zoom out)
   // r184: only events on screen, or just off it, get pins (the map used to keep hundreds of photo pins, most of them out of sight)
   const cv = mapMain.getContainer(), W = cv.clientWidth, H = cv.clientHeight, M = 140;
   const evs = mapShown.map(e => ({ e, p: mapMain.project([e.ln, e.la]) })).filter(a => a.p.x > -M && a.p.x < W + M && a.p.y > -M && a.p.y < H + M).sort((a, b) => a.e.i - b.e.i);
@@ -6160,4 +6211,33 @@ init();
     if (raf) return;
     raf = requestAnimationFrame(() => { raf = 0; const y = rd.scrollTop; if (y > 28) set(true); else if (y < 6) set(false); });
   }, { passive: true });
+})();
+
+// r223: warm up the pictures the Timeline and the Map show first (data/warm.json, made by build/warm.py), so those
+// screens show their photos straight away. It starts a few seconds after the app has settled, fetches one small
+// thumbnail at a time, skips phones in Low Data Mode or on a very slow connection, pauses while the Timeline or Map
+// is open (they load their own), and runs at most once every couple of days (the browser keeps the pictures).
+(function () {
+  const go = () => {
+    try { const c = navigator.connection; if (c && (c.saveData || /2g$/.test(c.effectiveType || ''))) return; } catch (e) { /* no connection info */ }
+    let last = 0; try { last = Number(localStorage.getItem('vi_warm_t')) || 0; } catch (e) { /* private mode */ }
+    if (Date.now() - last < 2 * 864e5) return;
+    fetch('data/warm.json').then(r => (r.ok ? r.json() : null)).then(w => {
+      if (!w) return;
+      const set = (document.documentElement.classList.contains('tab') ? w.wide : w.phone) || w.phone || {};
+      const list = [...(set.timeline || []), ...(set.map || [])];
+      let k = 0;
+      const next = () => {
+        if (k >= list.length) { try { localStorage.setItem('vi_warm_t', String(Date.now())); } catch (e) { /* private mode */ } return; }
+        if (currentScreen === 'timeline' || currentScreen === 'map') { setTimeout(next, 4000); return; }
+        const im = new Image(); im.decoding = 'async'; try { im.fetchPriority = 'low'; } catch (e) { /* older browsers */ }
+        let done = false; const fin = () => { if (done) return; done = true; setTimeout(next, 350); };
+        im.onload = fin; im.onerror = fin; setTimeout(fin, 10000);
+        im.src = list[k++];
+      };
+      next();
+    }).catch(() => { /* no list, no warm-up */ });
+  };
+  const start = () => setTimeout(() => (window.requestIdleCallback ? requestIdleCallback(go, { timeout: 4000 }) : go()), 4000);
+  if (document.readyState === 'complete') start(); else window.addEventListener('load', start, { once: true });
 })();

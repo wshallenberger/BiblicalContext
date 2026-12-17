@@ -1872,6 +1872,16 @@
   .bk-svg .ar{ fill:none; stroke-linecap:round; transition:opacity .15s; }
   .bk-svg .ar.dim{ opacity:.07 !important; }
   .bk-svg .ar.hot{ opacity:.95 !important; stroke-width:2.4; }
+  /* r223: a layer just switched on draws its arcs in (shortest first, about half a second) */
+  @keyframes arcGrow{ from{ stroke-dashoffset:1; } to{ stroke-dashoffset:0; } }
+  @keyframes arcGrowR{ from{ stroke-dashoffset:-1; } to{ stroke-dashoffset:0; } }
+  @keyframes arcFade{ from{ opacity:0; } }
+  @keyframes sdPop{ from{ opacity:0; transform:scale(.2); } }
+  .bk-svg .ar.grow{ stroke-dasharray:1 1; animation:arcGrow .55s cubic-bezier(.3,.7,.25,1) var(--d, 0s) both; }
+  .bk-svg .ar.grow.rev{ animation-name:arcGrowR; }
+  .bk-svg .ar.grow.lite{ stroke-dasharray:none; animation:arcFade .35s ease-out var(--d, 0s) both; }
+  .bk-svg .sd.grow{ transform-box:fill-box; transform-origin:center; animation:sdPop .3s cubic-bezier(.3,1.4,.5,1) calc(var(--d, 0s) + .3s) both; }
+  @media (prefers-reduced-motion: reduce){ .bk-svg .ar.grow, .bk-svg .sd.grow{ animation:none; } }
   .bk-svg .hit{ fill:none; stroke:transparent; stroke-width:11; pointer-events:stroke; cursor:pointer; }
   .bk-svg .sd{ display:none; }
   .bk-svg.few .sd,.bk-svg .sd.hot{ display:inline; }
@@ -1995,10 +2005,10 @@
     .map-card{ left:auto; right:10px; width:min(46%,390px); top:8px; bottom:calc(var(--dock-h,60px) + 14px); max-height:none; }
     .map-wrap:has(.map-card:not([hidden])) .map-dock{ right:calc(min(46%,390px) + 20px); }
   }
-  .th-empty{ position:absolute; left:0; right:0; top:30%; z-index:2; margin:0 auto; max-width:min(560px,88%); text-align:center; font:400 16px/1.55 'Literata',serif; color:var(--parchment-dim); opacity:.72; pointer-events:none; text-wrap:balance; }
+  .th-empty{ position:absolute; left:0; right:0; top:30%; z-index:2; margin:0 auto; max-width:min(590px,88%); text-align:center; font:400 16.8px/1.55 'Literata',serif; color:var(--parchment-dim); opacity:.72; pointer-events:none; text-wrap:balance; }
   .th-empty[hidden]{ display:none; }
   .tl-main{ position:relative; }
-  @container tls (max-width:420px){ .th-empty{ font-size:15px; top:26%; } }
+  @container tls (max-width:420px){ .th-empty{ font-size:15.75px; top:26%; } }
   .mf-walk{ display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
   .mf-walk:empty{ display:none; }
   .mf-walk button{ background:var(--gold); color:var(--on-gold); border:0; border-radius:999px; padding:6px 12px; font:600 11px 'IBM Plex Sans',sans-serif; cursor:pointer; }
@@ -2245,7 +2255,7 @@
 
   /* Round 21: on a sideways phone the Connections starter message sits high, clear of the books */
   @media (orientation:landscape) and (max-height:520px){
-    .th-empty{ top:4px; font-size:12.5px; line-height:1.4; max-width:min(520px,80%); }
+    .th-empty{ top:4px; font-size:13.1px; line-height:1.4; max-width:min(545px,80%); }
   }
 
   /* ---------- Round 23: Timeline | Year by Year, Connections on its own, a calmer header, and the Year by Year lanes ---------- */
@@ -4094,10 +4104,15 @@
   .pg-how-i p{ margin:4px 0 0; font-size:13px; line-height:1.5; color:var(--parchment); }
 
   /* r149: Connections: starter layers, side by side */
+  .th-keep{ display:inline-flex; align-items:center; gap:6px; margin-left:6px; padding:4px 9px; border-radius:999px; border:1px solid var(--line); background:none; color:var(--parchment-dim); font:500 11.5px 'IBM Plex Sans',sans-serif; cursor:pointer; white-space:nowrap; }
+  .th-keep i{ width:12px; height:12px; border-radius:3px; border:1.5px solid rgba(var(--gold-rgb),.7); display:grid; place-items:center; }
+  .th-keep.on{ color:var(--parchment); border-color:rgba(var(--gold-rgb),.55); background:rgba(var(--gold-rgb),.10); }
+  .th-keep.on i{ background:var(--gold); border-color:var(--gold); }
+  .th-keep.on i::after{ content:''; width:6px; height:3px; border:solid var(--ink); border-width:0 0 1.6px 1.6px; transform:translateY(-1px) rotate(-45deg); }
   .th-starts{ display:flex; flex-wrap:wrap; justify-content:center; gap:6px; margin-top:12px; pointer-events:auto; }
   .th-empty:has(.th-starts){ opacity:1; }
-  .th-starts b{ width:100%; font:600 10.5px 'IBM Plex Mono',monospace; letter-spacing:.06em; text-transform:uppercase; color:var(--gold); }
-  .th-start{ display:inline-flex; align-items:center; gap:6px; font:500 12.5px 'IBM Plex Sans',sans-serif; padding:6px 11px; border-radius:999px; border:1px solid var(--line); background:var(--ink-raised); color:var(--parchment); cursor:pointer; }
+  .th-starts b{ width:100%; font:600 11px 'IBM Plex Mono',monospace; letter-spacing:.06em; text-transform:uppercase; color:var(--gold); }
+  .th-start{ display:inline-flex; align-items:center; gap:6px; font:500 13.1px 'IBM Plex Sans',sans-serif; padding:6px 11px; border-radius:999px; border:1px solid var(--line); background:var(--ink-raised); color:var(--parchment); cursor:pointer; }
   .th-start i{ width:9px; height:9px; border-radius:50%; background:var(--c); }
   .rf-sbs{ display:inline-block; margin:4px 0 0; font:600 11px 'IBM Plex Sans',sans-serif; color:var(--gold); background:rgba(var(--gold-rgb),.1); border:1px solid rgba(var(--gold-rgb),.35); border-radius:999px; padding:3px 9px; cursor:pointer; }
 
@@ -4828,7 +4843,7 @@
   #screen-read .rd-top{ position:absolute; top:0; left:0; right:0; z-index:6; background-color:var(--ink); }
   #reader{ scroll-padding-top:var(--rdtop, 56px); }
   #reader::before{ content:''; display:block; height:var(--rdtop, 56px); margin-top:-4px; }
-  #screen-read.rd-compact .rd-top{ background-color:color-mix(in srgb, var(--ink) 62%, transparent); -webkit-backdrop-filter:blur(14px) saturate(1.4); backdrop-filter:blur(14px) saturate(1.4); border-bottom-color:rgba(var(--gold-rgb),.18); box-shadow:0 6px 16px -14px rgba(var(--shadow-rgb),.6); }
+  #screen-read.rd-compact .rd-top{ background-color:color-mix(in srgb, var(--ink) 62%, transparent); -webkit-backdrop-filter:blur(14px) saturate(1.4); backdrop-filter:blur(14px) saturate(1.4); border-bottom-color:transparent; box-shadow:none; }   /* r223: no dividing line while scrolling */
   #screen-read.rd-compact .rd-top .rd-passw, #screen-read.rd-compact .rd-top .vt-menuwrap{ opacity:1; }
   /* the same frosted look for bars that stay stuck to the top while a page scrolls under them */
   .gl-letters{ background-color:color-mix(in srgb, var(--ink) 70%, transparent); -webkit-backdrop-filter:blur(14px) saturate(1.4); backdrop-filter:blur(14px) saturate(1.4); }
@@ -4954,6 +4969,17 @@
   .sx-close{ display:none; }
   html.tab-side .sheet.sx .sx-close{ display:grid; place-items:center; position:absolute; top:10px; right:12px; z-index:5; width:32px; height:32px; border-radius:50%; border:1px solid var(--line); background:var(--ink-raised); color:var(--parchment-dim); font:400 20px/1 'IBM Plex Sans',sans-serif; cursor:pointer; }
   html.tab-side .sheet.sx .sx-top{ padding-right:40px; }
+  /* r223: the text moves over in one step (fade), not by re-wrapping on every frame */
+  html.tab-side .reader.rd-swap{ transition:opacity .2s ease, transform .26s cubic-bezier(.2,.8,.25,1); }
+  html.tab-side .reader.rd-swap.rd-out{ opacity:0; transition:opacity .1s ease-out; }
+  html.tab-side .reader.rd-swap.rd-in{ opacity:0; transform:translateX(var(--rdx, 0)); transition:none; }
+  html.tab-side #screen-read .quick-nav{ transition:none; }
+  html.tab-side .bottom-nav{ transition:right .3s cubic-bezier(.2,.8,.25,1); }
+  /* r223: the Verse Inspector panel lines up on one even margin, left and right */
+  html.tab-side .sheet.sx{ padding-left:22px; padding-right:22px; }
+  html.tab-side .sheet.sx > .sheet-verse-text{ padding-left:2px; padding-right:2px; }
+  html.tab-side .sheet.sx .sx-close{ right:22px; top:12px; }
+  html.tab-side .sheet.sx .sx-top{ padding-right:44px; margin-left:0; margin-right:0; }
   html.tab-side .phone.side-open .reader{ padding-left:max(24px, calc((100% - var(--tside) - 640px) / 2)); padding-right:calc(var(--tside) + max(24px, calc((100% - var(--tside) - 640px) / 2))); }
   html.tab-side .phone.side-open #screen-read .quick-nav{ padding-right:calc(var(--tside) + 14px); }
   html.tab-side .phone.side-open .bottom-nav{ right:var(--tside); }
