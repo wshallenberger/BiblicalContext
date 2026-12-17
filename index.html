@@ -516,7 +516,9 @@
   .bcp.full .bcp-scrim{ display:none; }
   .bcp.full .bcp-panel{ left:0; right:0; top:0; bottom:0; max-height:none; border:0; border-radius:0; box-shadow:none; padding-top:env(safe-area-inset-top); animation:none; }
   .bcp.full .bcp-body{ padding-bottom:calc(18px + env(safe-area-inset-bottom)); }
-  .bcp-t{ margin:16px 2px 0; padding-bottom:4px; border-bottom:1px solid var(--line); font:600 11px 'IBM Plex Sans',sans-serif; letter-spacing:.04em; color:var(--parchment); }
+  .bcp-t{ margin:18px 2px 0; padding-bottom:5px; border-bottom:1px solid var(--line); font:600 15px 'Literata',serif; letter-spacing:.01em; color:var(--parchment); }
+  .bcp-cols{ display:grid; grid-template-columns:1fr 1fr; gap:0 26px; align-items:start; }
+  .bcp-col > .bcp-t:first-child{ margin-top:6px; }
   .bcp-t:first-child{ margin-top:4px; }
   .bcp-g{ margin:12px 2px 2px; font:600 9.5px 'IBM Plex Mono',monospace; letter-spacing:.12em; text-transform:uppercase; color:var(--gold); }
   .bcp-b{ display:flex; justify-content:space-between; align-items:baseline; width:100%; padding:11px 4px; background:none; border:0; border-bottom:1px solid var(--line); color:var(--parchment); font:16px 'Literata',serif; text-align:left; cursor:pointer; }
@@ -3621,9 +3623,10 @@
   .nav-header.nav-hub{ flex-direction:column; align-items:center; gap:9px; padding:14px 16px 12px; }
   .nav-header.nav-hub .nav-header-title, .nav-header.nav-hub .nav-back-btn{ display:none; }
   #screen-booknav .nav-header.nav-hub .nav-top-find{ margin:0; width:100%; max-width:560px; justify-content:center; gap:10px; }
-  #screen-booknav .nav-header.nav-hub .nav-top-find{ padding:14px 16px; }
-  #screen-booknav .nav-header.nav-hub .nav-top-find span{ font:italic 400 16.5px 'IBM Plex Sans',sans-serif; letter-spacing:.12em; text-transform:uppercase; color:var(--parchment-dim); }
-  #screen-booknav .nav-header.nav-hub .nav-top-find svg{ width:18px; height:18px; color:var(--gold); }
+  /* r222: the start-page picker looks like a search field (it opens the book and chapter picker, which has the search box) */
+  #screen-booknav .nav-header.nav-hub .nav-top-find{ padding:12px 18px; justify-content:flex-start; gap:11px; border-radius:999px; }
+  #screen-booknav .nav-header.nav-hub .nav-top-find span{ font:italic 400 16px 'IBM Plex Sans',sans-serif; letter-spacing:0; text-transform:none; color:var(--parchment-dim); }
+  #screen-booknav .nav-header.nav-hub .nav-top-find svg{ width:19px; height:19px; color:var(--gold); }
   .nav-cont{ display:inline-flex; align-items:center; gap:7px; max-width:100%; padding:6px 13px 6px 10px; border-radius:999px; cursor:pointer; font:600 12.5px 'IBM Plex Sans',sans-serif; color:#9a3b33; background:rgba(178,72,64,.12); border:1px solid rgba(178,72,64,.32); }
   .nav-cont[hidden]{ display:none; }
   .nav-cont svg{ width:15px; height:15px; flex:none; }
@@ -3861,6 +3864,8 @@
   .dh-g > summary em{ background:color-mix(in srgb, var(--c) 16%, transparent); border-radius:999px; padding:2px 7px; }
   .dh-g[open] > summary{ background:color-mix(in srgb, var(--c) 8%, transparent); }
   #readPassW, #screen-booknav .nav-top-find, #screen-booknav .nav-find{ border:2px solid var(--gold); box-shadow:0 0 0 3px rgba(var(--gold-rgb),.14); }
+  #screen-booknav .nav-header.nav-hub .nav-top-find{ border:1px solid rgba(var(--gold-rgb),.42); box-shadow:none; }
+  #screen-booknav .nav-header.nav-hub .nav-top-find:hover{ border-color:rgba(var(--gold-rgb),.75); }
   .sheet.sx{ --sx-h:192px; }
   @media (max-height:720px){ .sheet.sx{ --sx-h:160px; } }
   @media (max-height:520px) and (orientation:landscape){ .sheet.sx{ --sx-h:138px; } }
@@ -5356,7 +5361,7 @@
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 18l-6-6 6-6"/></svg>
         </button>
         <div class="nav-header-title" id="navHeaderTitle">Books</div>
-        <button type="button" class="rd-pass nav-top-find" id="navFindTop" aria-haspopup="dialog" aria-expanded="false" aria-label="Choose a book and chapter"><span>Book and chapter</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
+        <button type="button" class="rd-pass nav-top-find" id="navFindTop" aria-haspopup="dialog" aria-expanded="false" aria-label="Find a book or chapter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><span>Find a book or chapter</span></button>
         <button type="button" class="nav-cont" id="navCont" data-hm="read" hidden></button>
       </div>
       <div class="nav-list" id="navBookList"><div class="rq" id="rdQuick" hidden></div><div id="navBody"></div></div>

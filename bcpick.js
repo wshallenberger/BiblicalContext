@@ -156,13 +156,15 @@ window.GoldBar = (function () {
       return;
     }
     var seen = {}, tst = '', both = books().some(function (b) { return b.testament === 'Old'; }) && books().some(function (b) { return b.testament !== 'Old'; });
+    // r222: on a computer or iPad the two testaments sit side by side (one scroll)
+    var cols = both && document.documentElement.classList.contains('tab');
     books().forEach(function (b) {
       var g = group(b), t = b.testament === 'Old' ? 'Old Testament' : 'New Testament';
-      if (both && t !== tst) { tst = t; h += '<h4 class="bcp-t">' + t + '</h4>'; }
+      if (both && t !== tst) { h += (cols ? (tst ? '</div>' : '') + '<div class="bcp-col">' : '') + '<h4 class="bcp-t">' + t + '</h4>'; tst = t; }
       if (!seen[g]) { seen[g] = 1; h += '<h4 class="bcp-g">' + g + '</h4>'; }
       h += row(b, b.slug === cur);
     });
-    body.innerHTML = h;
+    body.innerHTML = cols ? '<div class="bcp-cols">' + h + '</div></div>' : h;
     body.scrollTop = 0;
   }
 
