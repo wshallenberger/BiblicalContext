@@ -6287,11 +6287,12 @@ init();
     if (!ph || !scr) { mark.hidden = true; return; }
     const bar = [...scr.children].find(c => c.offsetHeight > 20 && getComputedStyle(c).display !== 'none');
     const pr = ph.getBoundingClientRect(), br = bar ? bar.getBoundingClientRect() : { top: pr.top, height: 56 };
-    const mw = mark.offsetWidth, mh = mark.offsetHeight, inMargin = pr.left >= mw + 56;
-    const x = inMargin ? 28 : pr.left + 20, y = Math.max(8, br.top + Math.min(br.height, 64) / 2 - mh / 2);
+    // r228: always the same spot inside the page itself: its top-left corner, level with the top bar's tabs and pickers
+    const mw = mark.offsetWidth, mh = mark.offsetHeight;
+    const x = pr.left + 20, y = pr.top + 20 - mh / 2;
     mark.style.left = x + 'px'; mark.style.top = y + 'px';
     let hit = false;
-    if (!inMargin && bar) {     // over the page itself: only where the top bar has nothing at that spot
+    if (bar) {     // only where the top bar has nothing at that spot
       const R = { l: x - 8, r: x + mw + 8, t: y - 4, b: y + mh + 4 };
       bar.querySelectorAll('button, a, input, select, [role="tab"], .nav-top-find, h1, h2').forEach(el => {
         if (hit || !el.offsetWidth) return; const r = el.getBoundingClientRect();

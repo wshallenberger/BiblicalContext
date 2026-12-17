@@ -3649,7 +3649,7 @@
   html.tab #screen-booknav .nav-header.nav-hub .nav-top-find{ max-width:min(560px, calc(100% - 300px)); margin:0 auto; }
   #screen-booknav .nav-header.nav-hub .nav-top-find{ flex:1 1 auto; min-width:0; }
   /* r227: the section's name, pressed softly into the top-left corner (computer and iPad) */
-  #secMark{ position:fixed; z-index:8; pointer-events:none; font:600 12.5px/1 'IBM Plex Sans',sans-serif; letter-spacing:.32em; text-transform:uppercase;
+  #secMark{ position:fixed; z-index:13; pointer-events:none; font:600 12.5px/1 'IBM Plex Sans',sans-serif; letter-spacing:.32em; text-transform:uppercase;
     color:rgba(var(--shadow-rgb, 60,50,20),.24); text-shadow:0 1px 0 rgba(255,255,255,.7), 0 -1px 0 rgba(var(--shadow-rgb, 60,50,20),.10); transition:opacity .25s ease; }
   html[data-theme="dark"] #secMark{ color:rgba(255,255,255,.16); text-shadow:0 -1px 0 rgba(0,0,0,.65), 0 1px 0 rgba(255,255,255,.05); }
   #secMark[hidden]{ display:none; }
@@ -5017,6 +5017,10 @@
   html.tab-side .phone:not(.split):not(.nd-side) .sheet.sx{ padding-left:max(22px, calc((var(--tside) - 520px) / 2)); padding-right:max(22px, calc((var(--tside) - 520px) / 2)); }
   html.tab-side .phone:not(.split):not(.nd-side) .sheet.sx::before, html.tab-side .phone:not(.split):not(.nd-side) .sheet.sx::after{ content:''; flex:1 1 0; min-height:0; }
   html.tab-side .phone:not(.split):not(.nd-side) .sheet.sx::after{ flex-grow:1.35; }
+  /* r228: room on the left of the top bars for the section label, so it sits in the same spot on Read, Study and Visualize */
+  html.tab:not(.vwide) .hubseg{ padding-left:max(104px, calc((100% - var(--tcol)) / 2)); padding-right:max(104px, calc((100% - var(--tcol)) / 2)); }
+  html.tab #screen-read .quick-nav{ padding-left:max(104px, calc((100% - 760px) / 2)); }
+  html.tab-side .phone.side-open:not(.split):not(.nd-side) #screen-read .quick-nav{ padding-left:max(104px, calc((100% - var(--tside) - 640px) / 2 - 10px)); }
   html.tab-side .phone:not(.split):not(.nd-side) .sheet.sx #sxMain{ flex:0 1 auto; height:min(54vh, 580px); min-height:220px; }
   html.tab-side .phone.side-open:not(.split):not(.nd-side) #screen-read .quick-nav{ padding-left:max(14px, calc((100% - var(--tside) - 640px) / 2 - 10px)); }
   html.tab-side .sheet.sx .sx-top .sx-close{ top:50%; right:0; transform:translateY(-50%); }
