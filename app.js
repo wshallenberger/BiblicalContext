@@ -4787,6 +4787,10 @@ const MAP_STORIES = [
     key: [1541, 1542, 1543, 1544, 1545],
     short: [1541, 1542, 1543, 1544, 1545],
     blurb: 'All 5 chapters. The five laments mourn one city, so most pins stand in Jerusalem: the widowed city of chapter 1, the burned temple of chapter 2, and Mount Zion, “patrolled by foxes,” at the end. Chapter 4 is pinned at Bozrah in Edom, the brother nation that rejoiced at Jerusalem’s fall. Numbers show the order of the book.' },
+  { id: 'ezekiel', name: 'Ezekiel', color: '#3f6474', ready: true, match: e => typeof e.i === 'number' && e.i > 1550 && e.i <= 1600 && !e.bg,
+    key: Array.from({ length: 48 }, (_, k) => 1551 + k),
+    short: [1551, 1553, 1554, 1558, 1559, 1560, 1561, 1562, 1566, 1567, 1568, 1571, 1574, 1576, 1577, 1578, 1579, 1583, 1584, 1586, 1587, 1588, 1590, 1593, 1597, 1598],
+    blurb: 'All 48 chapters. Ezekiel lived among the exiles at Tel-abib by the River Kebar in Babylonia, so his call, his sign-acts and the news of Jerusalem’s fall are pinned there. His visions carry him to Jerusalem: the temple where he saw idolatry and the glory leave, and the Mount of Olives to the east. The oracles on the nations (25-32) stand on Rabbah, Tyre, Sidon and Egypt, and the hopeful chapters on the mountains of Israel, Mount Seir and the far north of Gog. The new temple, the river and the land (40-48) are pinned on the temple hill and at En-gedi on the Dead Sea. Numbers show the order of the book.' },
   { id: 'psalms', name: 'Psalms', color: '#4f6f8f', ready: true, match: e => typeof e.i === 'number' && e.i > 592 && e.i <= 668 && !e.bg,
     key: [593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643, 644, 645, 646, 647, 648, 649, 650, 651, 652, 653, 654, 655, 656, 657, 658, 659, 660, 661, 662, 663, 664, 665, 666, 667, 668],
     short: [593, 594, 597, 600, 602, 604, 607, 610, 611, 615, 617, 619, 621, 623, 625, 628, 630, 632, 636, 637, 640, 642, 645, 646, 649, 652, 654, 656, 657, 658, 661, 664, 666, 668],
@@ -4919,6 +4923,12 @@ const MAP_PERIODS = [
   { n: 'Jeremiah: the nations and Babylon (46-51)', a: 1526, b: 1531 },
   { n: 'Jeremiah: the fall retold (52)', a: 1532, b: 1532 },
   { n: 'Lamentations: Jerusalem mourned (1-5)', a: 1541, b: 1545 },
+  { n: 'Ezekiel: the call and the signs (1-7)', a: 1551, b: 1557 },
+  { n: 'Ezekiel: the glory leaves the temple (8-11)', a: 1558, b: 1561 },
+  { n: 'Ezekiel: judgment on Judah (12-24)', a: 1562, b: 1574 },
+  { n: 'Ezekiel: the nations (25-32)', a: 1575, b: 1582 },
+  { n: 'Ezekiel: watchman, shepherd and dry bones (33-39)', a: 1583, b: 1589 },
+  { n: 'Ezekiel: the new temple and the land (40-48)', a: 1590, b: 1598 },
   { n: 'Psalms: Book One, 1-20', a: 593, b: 598 },
   { n: 'Psalms: Book One, 21-40', a: 599, b: 605 },
   { n: 'Psalms: 41-60 (into Book Two)', a: 606, b: 617 },
@@ -5084,7 +5094,7 @@ function mapRangeLabel() {
   if (bar) { bar.style.left = ((mapF.from - 1) / span * 100) + '%'; bar.style.right = (100 - (Math.min(mapF.to, mapMaxI) - 1) / span * 100) + '%'; }
 }
 const MAP_STORY_GROUPS = [
-  { k: 'ot', n: 'Old Testament', ids: ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 'joshua', 'judges', 'ruth', 'samuel1', 'samuel2', 'kings1', 'kings2', 'chronicles1', 'chronicles2', 'ezra', 'nehemiah', 'esther', 'job', 'psalms', 'proverbs', 'ecclesiastes', 'songofsolomon', 'isaiah', 'jeremiah', 'lamentations'] },
+  { k: 'ot', n: 'Old Testament', ids: ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 'joshua', 'judges', 'ruth', 'samuel1', 'samuel2', 'kings1', 'kings2', 'chronicles1', 'chronicles2', 'ezra', 'nehemiah', 'esther', 'job', 'psalms', 'proverbs', 'ecclesiastes', 'songofsolomon', 'isaiah', 'jeremiah', 'lamentations', 'ezekiel'] },
   { k: 'jesus', n: 'Jesus and the early church', ids: ['jesus', 'acts', 'paul'] },
   { k: 'paul', n: 'Paul’s letters', ids: ['romans', '1cor', '2cor', 'gal', 'eph', 'phil', 'col', 'th1', 'th2', 'tim1', 'tim2', 'titus', 'philemon'] },
   { k: 'other', n: 'Hebrews to Revelation', ids: ['hebrews', 'james', '1peter', '2peter', '1john', '2john', '3john', 'jude', 'revelation'] }
