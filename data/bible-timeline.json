@@ -2221,6 +2221,11 @@
      10,
      3,
      3
+    ],
+    [
+     13,
+     1,
+     1
     ]
    ]
   },
@@ -2243,6 +2248,11 @@
      18,
      72,
      72
+    ],
+    [
+     13,
+     2,
+     4
     ]
    ],
    "ev": 1286,
@@ -2250,6 +2260,29 @@
     "1-kings",
     6,
     1
+   ]
+  },
+  {
+   "id": "cb_glory",
+   "s": "kingdom",
+   "z": 3,
+   "t": "Fire and glory fill the temple",
+   "d": "c. 959 BC",
+   "c": "a",
+   "r": "2 Chronicles 5-7",
+   "sum": "The ark is brought into the Most Holy Place, the singers praise with one voice, and the cloud of the LORD’s glory fills the house. After Solomon’s prayer, fire falls from heaven, and God promises, “if My people who are called by My name humble themselves and pray and seek My face and turn from their wicked ways, then I will hear from heaven, forgive their sin, and heal their land” (2 Chronicles 7:14).",
+   "ev": 1377,
+   "go": [
+    "2-chronicles",
+    7,
+    1
+   ],
+   "bk": [
+    [
+     13,
+     5,
+     7
+    ]
    ]
   },
   {
@@ -2314,6 +2347,11 @@
      10,
      12,
      12
+    ],
+    [
+     13,
+     10,
+     10
     ]
    ],
    "ev": 1292,
@@ -2321,6 +2359,52 @@
     "1-kings",
     12,
     1
+   ]
+  },
+  {
+   "id": "cb_shishak",
+   "s": "divided",
+   "z": 3,
+   "t": "Shishak plunders Jerusalem",
+   "d": "c. 925 BC",
+   "c": "a",
+   "r": "2 Chronicles 12",
+   "sum": "When Rehoboam forsakes the law, Pharaoh Shishak (Shoshenq I) invades Judah and takes the temple treasures. The leaders humble themselves and say, “The LORD is righteous” (2 Chronicles 12:6), and God spares Jerusalem from destruction.",
+   "ev": 1382,
+   "go": [
+    "2-chronicles",
+    12,
+    1
+   ],
+   "bk": [
+    [
+     13,
+     12,
+     12
+    ]
+   ]
+  },
+  {
+   "id": "cb_asa",
+   "s": "divided",
+   "z": 3,
+   "t": "Asa’s covenant to seek the LORD",
+   "d": "c. 896 BC",
+   "c": "a",
+   "r": "2 Chronicles 14-16",
+   "sum": "Asa cries to God against a vast army and wins, and after the prophet Azariah’s word, “If you seek Him, He will be found by you” (2 Chronicles 15:2), Judah swears a covenant to seek the LORD with all their heart. In later years Asa relies on Aram instead.",
+   "ev": 1385,
+   "go": [
+    "2-chronicles",
+    15,
+    1
+   ],
+   "bk": [
+    [
+     13,
+     14,
+     16
+    ]
    ]
   },
   {
@@ -2370,6 +2454,29 @@
    ]
   },
   {
+   "id": "cb_beracah",
+   "s": "divided",
+   "z": 3,
+   "t": "The battle belongs to God",
+   "d": "c. 850 BC",
+   "c": "a",
+   "r": "2 Chronicles 17-20",
+   "sum": "Jehoshaphat sends teachers of the law through Judah and appoints judges. When Moab, Ammon and Edom invade, he prays, “We do not know what to do, but our eyes are upon You” (2 Chronicles 20:12); singers go before the army and the invaders destroy one another.",
+   "ev": 1390,
+   "go": [
+    "2-chronicles",
+    20,
+    1
+   ],
+   "bk": [
+    [
+     13,
+     17,
+     20
+    ]
+   ]
+  },
+  {
    "id": "kb_elisha",
    "s": "divided",
    "z": 2,
@@ -2412,6 +2519,34 @@
      11,
      9,
      10
+    ],
+    [
+     13,
+     22,
+     22
+    ]
+   ]
+  },
+  {
+   "id": "cb_joash",
+   "s": "divided",
+   "z": 3,
+   "t": "Joash repairs the temple",
+   "d": "c. 835-796 BC",
+   "c": "a",
+   "r": "2 Chronicles 23-24",
+   "sum": "The boy Joash, hidden in the temple, is crowned by Jehoiada the priest, and Athaliah falls. Joash repairs the temple with a chest the people gladly fill, but after Jehoiada dies he turns away and has Zechariah son of Jehoiada stoned in the temple court.",
+   "ev": 1394,
+   "go": [
+    "2-chronicles",
+    24,
+    1
+   ],
+   "bk": [
+    [
+     13,
+     23,
+     24
     ]
    ]
   },
@@ -2451,6 +2586,29 @@
     "isaiah",
     1,
     1
+   ]
+  },
+  {
+   "id": "cb_uzziah",
+   "s": "divided",
+   "z": 3,
+   "t": "Uzziah’s strength and pride",
+   "d": "c. 792-740 BC",
+   "c": "a",
+   "r": "2 Chronicles 26",
+   "sum": "Uzziah prospers while he seeks God, building, farming and winning wars, “But when Uzziah grew powerful, his arrogance led to his own destruction” (2 Chronicles 26:16): he burns incense in the temple and is struck with leprosy.",
+   "ev": 1396,
+   "go": [
+    "2-chronicles",
+    26,
+    1
+   ],
+   "bk": [
+    [
+     13,
+     26,
+     26
+    ]
    ]
   },
   {
@@ -2501,6 +2659,11 @@
      11,
      16,
      16
+    ],
+    [
+     13,
+     28,
+     28
     ]
    ]
   },
@@ -2555,6 +2718,29 @@
     ]
    ],
    "n": "Psalm 80 names no date; the link is a common suggestion."
+  },
+  {
+   "id": "cb_passover",
+   "s": "divided",
+   "z": 3,
+   "t": "Hezekiah reopens the temple and keeps the Passover",
+   "d": "c. 715 BC",
+   "c": "a",
+   "r": "2 Chronicles 29-31",
+   "sum": "Hezekiah opens the temple doors his father shut, cleanses the house, restores the singers, and invites all Israel, north and south, to a Passover: “For the LORD your God is gracious and merciful; He will not turn His face away from you if you return to Him” (2 Chronicles 30:9).",
+   "ev": 1400,
+   "go": [
+    "2-chronicles",
+    30,
+    1
+   ],
+   "bk": [
+    [
+     13,
+     29,
+     31
+    ]
+   ]
   },
   {
    "id": "is_ashdod",
@@ -2626,6 +2812,11 @@
      18,
      76,
      76
+    ],
+    [
+     13,
+     32,
+     32
     ]
    ],
    "ev": 820,
@@ -2660,6 +2851,11 @@
      11,
      20,
      20
+    ],
+    [
+     13,
+     32,
+     32
     ]
    ]
   },
@@ -2683,6 +2879,11 @@
      22,
      39,
      39
+    ],
+    [
+     13,
+     32,
+     32
     ]
    ]
   },
@@ -2711,6 +2912,29 @@
    "n": "Agur (chapter 30) and King Lemuel (chapter 31) are not dated; their words were added to the book at an unknown time."
   },
   {
+   "id": "cb_manasseh",
+   "s": "divided",
+   "z": 3,
+   "t": "Manasseh humbles himself",
+   "d": "c. 697-642 BC",
+   "c": "a",
+   "r": "2 Chronicles 33",
+   "sum": "Judah’s longest-reigning king fills the temple with idols and sacrifices his sons, but when he is taken captive he humbles himself, and “the LORD received his plea and heard his petition” (2 Chronicles 33:13).",
+   "ev": 1403,
+   "go": [
+    "2-chronicles",
+    33,
+    1
+   ],
+   "bk": [
+    [
+     13,
+     33,
+     33
+    ]
+   ]
+  },
+  {
    "id": "josiah",
    "s": "divided",
    "z": 2,
@@ -2724,6 +2948,11 @@
      11,
      22,
      23
+    ],
+    [
+     13,
+     34,
+     34
     ]
    ],
    "ev": 1332,
@@ -2731,6 +2960,29 @@
     "2-kings",
     22,
     1
+   ]
+  },
+  {
+   "id": "cb_megiddo",
+   "s": "divided",
+   "z": 3,
+   "t": "Josiah’s Passover and death at Megiddo",
+   "d": "622-609 BC",
+   "c": "a",
+   "r": "2 Chronicles 35",
+   "sum": "Josiah keeps a Passover greater than any since Samuel. Years later he goes out against Pharaoh Neco at Megiddo, ignoring the warning that God was with Neco, and is killed; Jeremiah laments over him.",
+   "ev": 1405,
+   "go": [
+    "2-chronicles",
+    35,
+    1
+   ],
+   "bk": [
+    [
+     13,
+     35,
+     35
+    ]
    ]
   },
   {
@@ -2784,6 +3036,11 @@
      12,
      9,
      9
+    ],
+    [
+     13,
+     36,
+     36
     ]
    ]
   },
@@ -2807,6 +3064,11 @@
      11,
      24,
      24
+    ],
+    [
+     13,
+     36,
+     36
     ]
    ]
   },
@@ -2834,6 +3096,11 @@
      18,
      79,
      79
+    ],
+    [
+     13,
+     36,
+     36
     ]
    ],
    "ev": 1335,
@@ -2907,6 +3174,11 @@
      18,
      126,
      126
+    ],
+    [
+     13,
+     36,
+     36
     ]
    ]
   },

@@ -4749,6 +4749,10 @@ const MAP_STORIES = [
     key: Array.from({ length: 1369 - 1340 }, (_, k) => 1341 + k),
     short: [1341, 1342, 1345, 1346, 1349, 1350, 1351, 1352, 1353, 1355, 1357, 1361, 1362, 1368, 1369],
     blurb: 'All 29 chapters. The family lines of chapters 1-9 range from Edom and the Negev around Beersheba to Gilead east of the Jordan and Shechem in the hills of Ephraim, and end with the families who came home from Babylon to Jerusalem. Then the story moves from Saul’s death on Mount Gilboa to David’s anointing at Hebron and the capture of Jerusalem. The ark comes from Kiriath-jearim to the City of David; David defeats the Philistines in the Valley of Rephaim, the Arameans around Damascus, and the Ammonites at Medeba and Rabbah. The last chapters stay in Jerusalem, at Ornan’s threshing floor on the temple hill, where David prepares for the house of God. Edom, Gilead and the Valley of Rephaim are regions, and their pins are approximate. Numbers show the order of the book.' },
+  { id: 'chronicles2', name: '2 Chronicles', color: '#6b5a3e', ready: true, match: e => typeof e.i === 'number' && e.i > 1370 && e.i <= 1410 && !e.bg,
+    key: Array.from({ length: 1406 - 1370 }, (_, k) => 1371 + k),
+    short: [1371, 1372, 1373, 1375, 1377, 1379, 1380, 1382, 1385, 1390, 1394, 1399, 1400, 1402, 1403, 1404, 1405, 1406],
+    blurb: 'All 36 chapters. Solomon worships at Gibeon, sends to Tyre for cedar from Lebanon floated to Joppa, and builds the temple on Mount Moriah, with ships sailing from Ezion-geber on the Red Sea. At Shechem the kingdom splits, and the story follows the kings of Judah: Shishak comes up from Egypt, Abijah fights near Bethel, Asa wins at Mareshah, Jehoshaphat joins Ahab at Ramoth-gilead and sees the invaders destroyed near En-gedi. Jehu’s purge reaches Jezreel, Amaziah is beaten at Beth-shemesh, Jotham takes tribute from Rabbah, and Judah’s captives are returned to Jericho. Hezekiah stands firm against Assyria, Josiah falls at Megiddo, and Nebuchadnezzar carries the people to Babylon until Cyrus lets them go up again.' },
   { id: 'isaiah', name: 'Isaiah', color: '#6b4f7a', ready: true, match: e => typeof e.i === 'number' && e.i > 790 && e.i <= 850 && !e.bg,
     key: Array.from({ length: 838 - 790 }, (_, k) => 791 + k),
     short: [791, 792, 794, 795, 797, 798, 799, 800, 802, 804, 805, 807, 808, 809, 811, 813, 816, 818, 819, 820, 823, 824, 827, 829, 831, 833, 835, 837, 838],
@@ -4853,6 +4857,9 @@ const MAP_PERIODS = [
   { n: '1 Chronicles: the family of Israel (1-9)', a: 1341, b: 1349 },
   { n: '1 Chronicles: David, the ark and the covenant (10-21)', a: 1350, b: 1361 },
   { n: '1 Chronicles: preparing for the temple (22-29)', a: 1362, b: 1369 },
+  { n: '2 Chronicles: Solomon and the temple (1-9)', a: 1371, b: 1379 },
+  { n: '2 Chronicles: the kings of Judah (10-28)', a: 1380, b: 1398 },
+  { n: '2 Chronicles: reform, exile and return (29-36)', a: 1399, b: 1406 },
   { n: 'Isaiah: Judah, Immanuel and the King (1-12)', a: 791, b: 799 },
   { n: 'Isaiah: the burdens against the nations (13-23)', a: 800, b: 808 },
   { n: 'Isaiah: the apocalypse and the woes (24-30)', a: 809, b: 813 },
@@ -5021,7 +5028,7 @@ function mapRangeLabel() {
   if (bar) { bar.style.left = ((mapF.from - 1) / span * 100) + '%'; bar.style.right = (100 - (Math.min(mapF.to, mapMaxI) - 1) / span * 100) + '%'; }
 }
 const MAP_STORY_GROUPS = [
-  { k: 'ot', n: 'Old Testament', ids: ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 'joshua', 'judges', 'ruth', 'samuel1', 'samuel2', 'kings1', 'kings2', 'chronicles1', 'job', 'psalms', 'proverbs', 'ecclesiastes', 'isaiah'] },
+  { k: 'ot', n: 'Old Testament', ids: ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 'joshua', 'judges', 'ruth', 'samuel1', 'samuel2', 'kings1', 'kings2', 'chronicles1', 'chronicles2', 'job', 'psalms', 'proverbs', 'ecclesiastes', 'isaiah'] },
   { k: 'jesus', n: 'Jesus and the early church', ids: ['jesus', 'acts', 'paul'] },
   { k: 'paul', n: 'Paul’s letters', ids: ['romans', '1cor', '2cor', 'gal', 'eph', 'phil', 'col', 'th1', 'th2', 'tim1', 'tim2', 'titus', 'philemon'] },
   { k: 'other', n: 'Hebrews to Revelation', ids: ['hebrews', 'james', '1peter', '2peter', '1john', '2john', '3john', 'jude', 'revelation'] }
