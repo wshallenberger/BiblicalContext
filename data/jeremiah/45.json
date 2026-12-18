@@ -1,0 +1,202 @@
+{
+ "book": "Jeremiah",
+ "chapter": 45,
+ "title": "A Word for Baruch",
+ "translation": "BSB",
+ "verses": [
+  {
+   "num": 1,
+   "text": "This is the word that Jeremiah the prophet spoke to Baruch son of Neriah when he wrote these words on a scroll at the dictation of Jeremiah in the fourth year of Jehoiakim son of Josiah, king of Judah:"
+  },
+  {
+   "num": 2,
+   "text": "\"This is what the LORD, the God of Israel, says to you, Baruch:"
+  },
+  {
+   "num": 3,
+   "text": "You have said, 'Woe is me because the LORD has added sorrow to my pain! I am worn out with groaning and have found no rest.'\""
+  },
+  {
+   "num": 4,
+   "text": "Thus Jeremiah was to say to Baruch: \"This is what the LORD says: Throughout the land I will demolish what I have built and uproot what I have planted."
+  },
+  {
+   "num": 5,
+   "text": "But as for you, do you seek great things for yourself? Stop seeking! For I will bring disaster on every living creature, declares the LORD, but wherever you go, I will grant your life as a spoil of war.\""
+  }
+ ],
+ "context": {
+  "author": "“The words of Jeremiah son of Hilkiah, one of the priests in Anathoth” (1:1). Jeremiah dictated his messages to the scribe Baruch son of Neriah (36:4, 32), who probably also wrote the accounts of the prophet’s life. Chapter 52 is a historical appendix close to 2 Kings 25. The book is not arranged in date order.",
+  "genre": "Narrative: after the fall, in Judah and in Egypt (Jeremiah 40-45)",
+  "audience": "The remnant left in the land and those who fled to Egypt",
+  "mapLabel": "JUDAH AND EGYPT AFTER THE FALL",
+  "setting": "This short chapter is dated “in the fourth year of Jehoiakim” (v.1), when Baruch “wrote these words on a scroll at the dictation of Jeremiah” (v.1). God speaks to the scribe by name: “This is what the LORD, the God of Israel, says to you, Baruch” (v.2). He has heard him say, “Woe is me because the LORD has added sorrow to my pain! I am worn out with groaning and have found no rest” (v.3). God first sets Baruch’s trouble beside His own: “Throughout the land I will demolish what I have built and uproot what I have planted” (v.4). Then He speaks to the man’s ambition: “But as for you, do you seek great things for yourself? Stop seeking!” (v.5). And He gives him one promise: “wherever you go, I will grant your life as a spoil of war” (v.5).",
+  "custom": "The date is 605 BC, the year of the scroll in chapter 36, though the note is placed here, after Baruch has shared Jeremiah’s fate all the way to Egypt. Baruch came from a leading family: his brother Seraiah was a royal officer (51:59), and a trained scribe could expect a career at court. Writing Jeremiah’s scroll ended those prospects and nearly cost his life. A ‘spoil of war’ is what a soldier carries off from a lost battle; Baruch would keep his life and nothing else.",
+  "timelineImmediate": "Chapters 46-51 gather Jeremiah’s messages “about the nations” (Jeremiah 46:1).",
+  "timelineBible": "God notices the helper as well as the prophet, and answers his private complaint. He does not promise Baruch success; He tells him that this is no time to build a career, when God Himself is tearing down His own work. Jesus said, “seek first the kingdom of God and His righteousness” (Matthew 6:33), and that the Son of Man “did not come to be served, but to serve” (Mark 10:45). Baruch’s reward was his life and his part in a book that has outlasted every court of his day.",
+  "translation": [
+   {
+    "english": "seek",
+    "greek": "בָּקַשׁ (baqash)",
+    "verseRef": "v.5",
+    "meaning": "To seek, aim at, desire.",
+    "gloss": "To seek",
+    "strongs": "H1245",
+    "lang": "Hebrew"
+   },
+   {
+    "english": "great things",
+    "greek": "גַּל (gadol)",
+    "verseRef": "v.5",
+    "meaning": "Great, large, important.",
+    "gloss": "Great",
+    "strongs": "H1419",
+    "lang": "Hebrew"
+   },
+   {
+    "english": "life",
+    "greek": "נֶפֶשׁ (nephesh)",
+    "verseRef": "v.5",
+    "meaning": "Soul, life, the living self.",
+    "gloss": "Life",
+    "strongs": "H5315",
+    "lang": "Hebrew"
+   }
+  ],
+  "gospelParallels": [
+   {
+    "ref": "Matthew 6:31-34",
+    "note": "Seek first the kingdom."
+   },
+   {
+    "ref": "Mark 10:42-45",
+    "note": "Not to be served but to serve."
+   },
+   {
+    "ref": "Philippians 2:3-8",
+    "note": "Look to the interests of others."
+   }
+  ],
+  "otBackground": [
+   {
+    "ref": "Jeremiah 36:1-8",
+    "note": "Baruch writes the scroll."
+   },
+   {
+    "ref": "Jeremiah 36:26-32",
+    "note": "Baruch hunted, and the scroll rewritten."
+   },
+   {
+    "ref": "Psalm 131:1-3",
+    "note": "I do not concern myself with great matters."
+   }
+  ],
+  "mapCoords": {
+   "lat": 31.7735,
+   "lng": 35.2357,
+   "zoom": 6,
+   "placeName": "Jerusalem"
+  },
+  "overview": {
+   "summary": "In the year he wrote Jeremiah’s scroll, the scribe Baruch complains that God has added sorrow to his pain. God answers that He is uprooting what He Himself planted, tells Baruch not to seek great things for himself, and promises that he will escape with his life wherever he goes.",
+   "settingLine": "Jerusalem, in the fourth year of Jehoiakim, 605 BC.",
+   "placeName": "Jerusalem",
+   "history": [
+    {
+     "h": "The scroll of 605 BC",
+     "t": "Written by Baruch and burned by the king a year later."
+    },
+    {
+     "h": "Baruch’s family",
+     "t": "His brother Seraiah served Zedekiah as a senior officer."
+    }
+   ],
+   "customs": [
+    {
+     "h": "Scribes",
+     "t": "A learned profession leading to high office."
+    },
+    {
+     "h": "Laments",
+     "t": "Baruch’s ‘Woe is me’ is the language of the psalms of complaint."
+    },
+    {
+     "h": "Spoil of war",
+     "t": "What a survivor carries away."
+    }
+   ],
+   "archaeology": [
+    {
+     "h": "A disputed sealing",
+     "t": "A clay bulla reading ‘Berekhyahu son of Neriyahu the scribe’ appeared on the antiquities market in the 1970s; many scholars now doubt it is genuine."
+    },
+    {
+     "h": "Scribal tools",
+     "t": "Pens, ink palettes and knives are shown in Egyptian and Near Eastern art."
+    }
+   ],
+   "discussion": "“Do you seek great things for yourself?” (v.5). What ambitions of mine need to hear that question?",
+   "book": "The book of Jeremiah · 52 chapters. For forty years, from King Josiah to the fall of Jerusalem and after, Jeremiah warns Judah to turn back to God, weeps over the city’s ruin at the hands of Babylon, and promises a new covenant written on the heart.",
+   "author": "Jeremiah, with the scribe Baruch",
+   "genre": "Prophecy",
+   "audience": "Judah and Jerusalem, the exiles, and the nations",
+   "refNotes": {
+    "Jeremiah 36:1-8": "The occasion of this word",
+    "Psalm 131:1-3": "A heart not set on great things",
+    "Mark 10:42-45": "Greatness as service"
+   },
+   "peoplePlaces": [
+    {
+     "n": "Baruch son of Neriah",
+     "d": "Jeremiah’s scribe and companion"
+    },
+    {
+     "n": "Jeremiah",
+     "d": "Who gave him God’s word"
+    },
+    {
+     "n": "Jehoiakim",
+     "d": "King in the year of the scroll"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "v.1-3",
+     "label": "Baruch’s complaint"
+    },
+    {
+     "when": "v.4",
+     "label": "God’s own loss"
+    },
+    {
+     "when": "v.5",
+     "label": "Seek not great things; your life as a prize"
+    }
+   ]
+  },
+  "biblePlaces": [
+   {
+    "name": "Jerusalem",
+    "lat": 31.7735,
+    "lng": 35.2357,
+    "verses": [
+     1
+    ],
+    "slug": "jerusalem"
+   }
+  ],
+  "biblePlacesCredit": "Place positions are approximate.",
+  "biblePlacesRadius": 0.8,
+  "sparkNotes": "This is the word that Jeremiah the prophet spoke to Baruch son of Neriah when he wrote these words on a scroll at the dictation of Jeremiah in the fourth year of Jehoiakim son of Josiah, king of Judah: This is what the LORD, the God of Israel, says to you, Baruch: You have said, 'Woe is me because the LORD has added sorrow to my pain! I am worn out with groaning and have found no rest.' Thus Jeremiah was to say to Baruch: This is what the LORD says: Throughout the land I will demolish what I have built and uproot what I have planted. But as for you, do you seek great things for yourself? Stop seeking! For I will bring disaster on every living creature, declares the LORD, but wherever you go, I will grant your life as a spoil of war.",
+  "historicalImage": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/123.Baruch_Writes_Jeremiah%27s_Prophecies.jpg",
+   "caption": "Baruch Writes Jeremiah’s Prophecies, by Gustave Doré (1866). To the weary scribe God said, “But as for you, do you seek great things for yourself? Stop seeking!” (Jeremiah 45:5).",
+   "credit": "Gustave Doré (1866), public domain / Wikimedia Commons"
+  },
+  "currentImage": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BaruchBulla.jpg",
+   "caption": "A clay sealing that reads ‘belonging to Berekhyahu son of Neriyahu the scribe,’ with a fingerprint at its edge. It came from the antiquities market in the 1970s, not from an excavation, and many scholars now doubt that it is genuine. The Bible names the man himself: “Baruch son of Neriah” (Jeremiah 45:1).",
+   "credit": "Public domain / Wikimedia Commons"
+  }
+ }
+}

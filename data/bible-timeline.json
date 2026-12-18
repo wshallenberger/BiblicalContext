@@ -2976,6 +2976,11 @@
      13,
      34,
      34
+    ],
+    [
+     23,
+     1,
+     6
     ]
    ],
    "ev": 1332,
@@ -3009,6 +3014,52 @@
    ]
   },
   {
+   "id": "jr_temple",
+   "s": "divided",
+   "z": 3,
+   "t": "Jeremiah’s temple sermon and trial",
+   "d": "c. 609 BC",
+   "c": "a",
+   "r": "Jeremiah 7; 26",
+   "sum": "At the temple gate Jeremiah warns, “Do not trust in deceptive words, chanting: ‘This is the temple of the LORD’” (Jeremiah 7:4). Priests and prophets demand his death; officials acquit him, citing Micah (Jeremiah 26).",
+   "ev": 1506,
+   "go": [
+    "jeremiah",
+    26,
+    1
+   ],
+   "bk": [
+    [
+     23,
+     26,
+     26
+    ]
+   ]
+  },
+  {
+   "id": "jr_scroll",
+   "s": "divided",
+   "z": 3,
+   "t": "Jehoiakim burns the scroll",
+   "d": "605-604 BC",
+   "c": "a",
+   "r": "Jeremiah 36",
+   "sum": "Baruch writes Jeremiah’s messages on a scroll and reads it in the temple. The king cuts it up and burns it, column by column; God tells Jeremiah, “Take another scroll and rewrite on it the very words that were on the original scroll” (Jeremiah 36:28).",
+   "ev": 1516,
+   "go": [
+    "jeremiah",
+    36,
+    1
+   ],
+   "bk": [
+    [
+     23,
+     36,
+     36
+    ]
+   ]
+  },
+  {
    "id": "jeremiah",
    "s": "divided",
    "z": 2,
@@ -3020,9 +3071,15 @@
    "bk": [
     [
      23,
-     0,
-     0
+     1,
+     52
     ]
+   ],
+   "ev": 1481,
+   "go": [
+    "jeremiah",
+    1,
+    1
    ]
   },
   {
@@ -3064,6 +3121,11 @@
      13,
      36,
      36
+    ],
+    [
+     23,
+     29,
+     29
     ]
    ]
   },
@@ -3092,6 +3154,57 @@
      13,
      36,
      36
+    ],
+    [
+     23,
+     24,
+     24
+    ]
+   ]
+  },
+  {
+   "id": "jr_letter",
+   "s": "divided",
+   "z": 3,
+   "t": "Jeremiah’s letter to the exiles",
+   "d": "c. 597-594 BC",
+   "c": "a",
+   "r": "Jeremiah 29",
+   "sum": "Jeremiah writes to those taken to Babylon: build houses, plant gardens, pray for the city. “For I know the plans I have for you, declares the LORD, plans to prosper you and not to harm you, to give you a future and a hope” (Jeremiah 29:11).",
+   "ev": 1509,
+   "go": [
+    "jeremiah",
+    29,
+    1
+   ],
+   "bk": [
+    [
+     23,
+     27,
+     29
+    ]
+   ]
+  },
+  {
+   "id": "jr_covenant",
+   "s": "divided",
+   "z": 3,
+   "t": "The promise of a new covenant",
+   "d": "c. 588 BC",
+   "c": "a",
+   "r": "Jeremiah 30-33",
+   "sum": "With Jerusalem under siege and Jeremiah in prison, God promises restoration: “I will make a new covenant with the house of Israel and with the house of Judah” (Jeremiah 31:31). Jeremiah buys a field at Anathoth as a sign (Jeremiah 32).",
+   "ev": 1511,
+   "go": [
+    "jeremiah",
+    31,
+    1
+   ],
+   "bk": [
+    [
+     23,
+     30,
+     33
     ]
    ]
   },
@@ -3124,6 +3237,11 @@
      13,
      36,
      36
+    ],
+    [
+     23,
+     39,
+     39
     ]
    ],
    "ev": 1335,
@@ -3131,6 +3249,29 @@
     "2-kings",
     25,
     1
+   ]
+  },
+  {
+   "id": "jr_egypt",
+   "s": "exile",
+   "z": 3,
+   "t": "Gedaliah murdered; the remnant flees to Egypt",
+   "d": "586-585 BC",
+   "c": "a",
+   "r": "Jeremiah 40-44",
+   "sum": "Gedaliah, governor of those left in Judah, is assassinated at Mizpah. Against God’s word through Jeremiah, the survivors go down to Egypt and take the prophet with them: “they entered the land of Egypt because they did not obey the voice of the LORD” (Jeremiah 43:7).",
+   "ev": 1521,
+   "go": [
+    "jeremiah",
+    41,
+    1
+   ],
+   "bk": [
+    [
+     23,
+     40,
+     44
+    ]
    ]
   },
   {
