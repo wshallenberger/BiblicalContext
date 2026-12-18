@@ -75,15 +75,7 @@
       });
       box.appendChild(d);
     });
-    // keep reading: the next chapter is one tap away, so the chapter break is not a wall
-    var nx = typeof adjacentChapter === 'function' ? adjacentChapter(1) : null;
-    if (nx) {
-      var nm = nx.book; try { var mb = manifest.books.find(function (x) { return x.slug === nx.book; }); if (mb) nm = mb.name; } catch (e) {}
-      var k = document.createElement('button'); k.type = 'button'; k.className = 'rd-next';
-      k.innerHTML = '<span>Keep reading</span><b>' + esc(nm === 'Psalms' ? 'Psalm' : nm) + ' ' + nx.ch + '</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg>';
-      k.addEventListener('click', function () { if (typeof stepChapter === 'function') stepChapter(1); });
-      box.appendChild(k);
-    }
+    // r236: the button to the next chapter is added by app.js (addNextChapterBtn) for every layout
     return true;
   }
 

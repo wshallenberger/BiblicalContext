@@ -2540,6 +2540,7 @@ function renderChapter() {
     verseListEl.appendChild(p);
   });
   }
+  addNextChapterBtn();
   try { if (window.Saved) Saved.decorate(); } catch (e) { /* saved verses are optional */ }
   try { if (window.VT) VT.afterRender(currentBook, currentChapterNum); } catch (e) { /* versions are optional */ }
   try { if (window.Plans) Plans.afterRender(currentBook, currentChapterNum); } catch (e) { /* plans are optional */ }
@@ -3429,6 +3430,15 @@ sheet.addEventListener('click', ev => {
   sheet.addEventListener('touchcancel', end);
 })();
 
+// r236: the end of every chapter (any layout) has a button to the next one, so the chapter break is not a wall
+function addNextChapterBtn() {
+  const nx = adjacentChapter(1); if (!nx) return;
+  let nm = nx.book; try { const mb = manifest.books.find(x => x.slug === nx.book); if (mb) nm = mb.name; } catch (e) {}
+  const k = document.createElement('button'); k.type = 'button'; k.className = 'rd-next';
+  k.innerHTML = '<span>Next chapter</span><b>' + escHtml(nm === 'Psalms' ? 'Psalm' : nm) + ' ' + nx.ch + '</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg>';
+  k.addEventListener('click', e => { e.stopPropagation(); stepChapter(1); });
+  verseListEl.appendChild(k);
+}
 // Swipe the reader sideways to change chapter: swipe left = next chapter, swipe right = previous (crosses into the next or previous book).
 function adjacentChapter(dir) {
   if (!manifest) return null;

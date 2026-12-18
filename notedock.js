@@ -2,6 +2,7 @@
  * A pencil in Read's top bar opens your notes beside the text (a sideways tablet or a computer) or rising from the
  * bottom (a phone or an upright tablet). The same Notes editor is used (notes.js): its #ntWrap moves into the panel
  * while the panel shows and goes back to the Notes page when it hides.
+ *  - r236: in Study mode (study.js) the panel is always open in Read, above the Verse Inspector / Deep Dive pane.
  *  - Keep open (on by default): the panel stays while you go to Study or anywhere else. Off: it shows in Read only.
  *  - Beside the text, drag the line between them to change the widths; the Verse Inspector opens under the notes,
  *    and the line between those two drags too. On a phone, drag the bar at the top to make the panel taller or shorter.
@@ -104,7 +105,9 @@
 
   // ---------- showing and hiding ----------
   var home = null, homeNext = null, shown = false;
+  function studyOn() { try { return !!(window.Study && Study.active()); } catch (e) { return false; } }
   function wantShown() {
+    if (studyOn()) return true;                       // r236: Study mode keeps the notes open at the top right
     if (!S.open || !usable()) return false;
     var s = scr();
     if (s === 'notes') return false;                 // the Notes page has the notes itself
@@ -123,6 +126,7 @@
     ph.classList.toggle('nd-on', shown);
     ph.classList.toggle('nd-side', shown && sd);
     ph.classList.toggle('nd-bottom', shown && !sd);
+    if (shown && sd) ph.classList.remove('vi-glide');      // r236: the Verse Inspector's slide-left is undone, or the app stays off-centre with the notes open
     ph.style.setProperty('--ndw', Math.round(Math.max(0.22, Math.min(0.7, S.w)) * 1000) / 10 + '%');
     ph.style.setProperty('--ndsp', String(Math.max(0.22, Math.min(0.8, S.sp))));
     ph.style.setProperty('--ndh', Math.round(Math.max(0.24, Math.min(0.86, S.h)) * 1000) / 10 + '%');

@@ -31,7 +31,7 @@
 
   // the layout button (bottom right) and its menu
   var btn = document.createElement('button');
-  btn.type = 'button'; btn.className = 'split-btn'; btn.id = 'splitBtn'; btn.setAttribute('aria-label', 'Layout: full screen or side by side'); btn.setAttribute('aria-expanded', 'false');
+  btn.type = 'button'; btn.className = 'split-btn'; btn.id = 'splitBtn'; btn.setAttribute('aria-label', 'Layout: full screen, dual screen or study mode'); btn.setAttribute('aria-expanded', 'false');
   btn.innerHTML = '<i class="nav-glass" aria-hidden="true"></i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><path d="M12 5v14"/></svg>';
   var menu = document.createElement('div');
   menu.className = 'split-menu'; menu.id = 'splitMenu'; menu.hidden = true; menu.setAttribute('role', 'dialog'); menu.setAttribute('aria-label', 'Layout');
@@ -52,14 +52,22 @@
     zoomApply(); try { window.dispatchEvent(new Event('resize')); } catch (e) {}
   }
   zoomApply();
+  function studyOn() { try { return !!(window.Study && Study.on()); } catch (e) { return false; } }
   function drawMenu() {
-    var on = S.on;
+    var on = S.on, st = !on && studyOn();
+    var I = {
+      full: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="5" width="16" height="14" rx="2.5"/></svg>',
+      split: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><path d="M12 5v14"/></svg>',
+      study: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><path d="M12 5v14M12 12h8.5"/></svg>'
+    };
     menu.innerHTML =
       '<p class="sm-h">Layout</p>' +
-      '<div class="sm-seg"><button type="button" data-lay="full" class="' + (on ? '' : 'on') + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="5" width="16" height="14" rx="2.5"/></svg>Full screen</button>' +
-      '<button type="button" data-lay="split" class="' + (on ? 'on' : '') + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><path d="M12 5v14"/></svg>Side by side</button></div>' +
-      (on ? '<button type="button" class="sm-swap" data-swap>\u21c4 Swap sides</button><p class="sm-note">Drag the line between the sides to change their widths, and use each side’s own round buttons to change what it shows.</p>'
-        : '<p class="sm-note">Side by side shows two views at once, like Read beside the Chapter Deep Dive or your Notes.</p>') +
+      '<div class="sm-seg sm-seg3"><button type="button" data-lay="full" class="' + (on || st ? '' : 'on') + '">' + I.full + 'Full screen</button>' +
+      '<button type="button" data-lay="split" class="' + (on ? 'on' : '') + '">' + I.split + 'Dual screen</button>' +
+      '<button type="button" data-lay="study" class="' + (st ? 'on' : '') + '">' + I.study + 'Study mode</button></div>' +
+      (on ? '<button type="button" class="sm-swap" data-swap>\u21c4 Swap sides</button><p class="sm-note">Drag the line between the sides to change their widths, and use each side\u2019s own round buttons to change what it shows.</p>'
+        : st ? '<p class="sm-note">Read on the left, your notes at the top right, and the Verse Inspector or the chapter\u2019s Deep Dive under them. Drag the lines to change the sizes.</p>'
+        : '<p class="sm-note"><b>Dual screen</b> shows any two views side by side. <b>Study mode</b> keeps Read on the left with your notes and the Verse Inspector or Deep Dive on the right.</p>') +
       '<p class="sm-h sm-h2">Zoom</p><div class="sm-zoom"><button type="button" data-z="-1" aria-label="Zoom out">\u2212</button><b aria-live="polite">' + Math.round(Z * 100) + '%</b><button type="button" data-z="1" aria-label="Zoom in">+</button>' +
       '<button type="button" class="sm-zr" data-z="0"' + (Z === 1 ? ' disabled' : '') + '>Reset</button></div>';
   }
@@ -73,7 +81,12 @@
   menu.addEventListener('click', function (e) {
     e.stopPropagation(); // the menu redraws itself, so the outside-click check below would see a detached button
     var b;
-    if ((b = e.target.closest('[data-lay]'))) { setOn(b.dataset.lay === 'split'); drawMenu(); return; }
+    if ((b = e.target.closest('[data-lay]'))) {
+      var L = b.dataset.lay;
+      if (L === 'study') { if (S.on) setOn(false); try { Study.set(true); } catch (x) {} }
+      else { try { if (studyOn()) Study.set(false); } catch (x) {} setOn(L === 'split'); }
+      drawMenu(); return;
+    }
     if ((b = e.target.closest('[data-w]'))) { S.ratio = Number(b.dataset.w); save(); apply(); drawMenu(); return; }
     if ((b = e.target.closest('[data-z]'))) { zoomStep(Number(b.dataset.z)); drawMenu(); return; }
     if (e.target.closest('[data-swap]')) { var t = S.l; S.l = S.r; S.r = t; S.f = other(S.f); if (sheetSide) sheetSide = other(sheetSide); save(); apply(); drawMenu(); return; }
@@ -144,6 +157,7 @@
   function apply() {
     var on = isOn();
     ph.classList.toggle('split', on);
+    if (on) ph.classList.remove('vi-glide');                  // r236: undo the Verse Inspector's slide-left, or the app stays off-centre
     root.classList.toggle('split-ok', can());
     btn.hidden = !can();
     if (!can() && !menu.hidden) openMenu(false);

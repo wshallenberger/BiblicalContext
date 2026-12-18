@@ -372,6 +372,7 @@
     mir.innerHTML = h;
     var list = ghostRefs(n), bits = '';
     if (inRef) bits += '<button type="button" class="ng-open" data-open="' + esc(inRef.k) + '">Open ' + esc(refLabel(inRef.k)) + ' \u203a</button>';
+    if (inRef && vtextOk(inRef, txt)) bits += '<button type="button" class="ng-open ng-vt" data-vtext="' + esc(inRef.k) + '" data-at="' + inRef.e + '">+ Verse text</button>';
     bits += list.map(function (r) { return '<span class="ng-s"><button type="button" class="ng-add" data-ins="' + esc(r) + '">+ ' + esc(refLabel(r)) + '</button><button type="button" class="ng-x" data-no="' + esc(r) + '" aria-label="Not this one">\u00d7</button></span>'; }).join('');
     if (!bits || typing === true) { gh.hidden = true; gh.innerHTML = ''; return; }
     gh.innerHTML = bits; gh.hidden = false;
@@ -379,6 +380,28 @@
     var top = (cm ? cm.offsetTop : t.offsetHeight - 50) + lh + 2, w = $('ntBw').clientWidth, gw = gh.offsetWidth;
     var left = Math.max(10, Math.min((cm ? cm.offsetLeft : 15) - 4, w - gw - 10));
     gh.style.top = top + 'px'; gh.style.left = left + 'px';
+  }
+  // r236: "+ Verse text" next to a reference the cursor is in: the words of the verse (or a short range) go in under it
+  function vtextOk(x, txt) {
+    var p = String(x.k).split(':'); if (!p[2]) return false;                        // a whole chapter is too long
+    var ab = p[2].split('-'); if (ab[1] && Number(ab[1]) - Number(ab[0]) > 11) return false;
+    return !(vtextDone[x.k] && txt.slice(x.e).indexOf('\n' + vtextDone[x.k]) === 0);   // not again once the words are in
+  }
+  var vtextDone = {};
+  function addVerseText(k, at) {
+    var p = String(k).split(':'), ab = p[2].split('-'), a = Number(ab[0]), z = Number(ab[1] || ab[0]);
+    fetch('data/' + p[0] + '/' + p[1] + '.json').then(function (r) { return r.json(); }).then(function (d) {
+      var vs = (d.verses || []).filter(function (v) { return v.num >= a && v.num <= z; });
+      if (!vs.length) return;
+      var words = vs.map(function (v) { return (z > a ? v.num + ' ' : '') + String(v.text).trim(); }).join(' ');
+      var t = $('ntBody'), n = cur && byId(cur); if (!t || !n) return;
+      var val = t.value; at = Math.min(Number(at), val.length);
+      var after = val.slice(at), add = '\n' + words + (/^[ \t]*\n/.test(after) ? '' : '\n');
+      t.value = val.slice(0, at) + add + after.replace(/^[ \t]+/, ''); lastPos = at + add.length;   // the cursor goes to the line under the words
+      vtextDone[k] = words.slice(0, 20);
+      try { t.focus({ preventScroll: true }); t.setSelectionRange(lastPos, lastPos); } catch (e) {}
+      grow(); saveNow(); paintBody();
+    }).catch(function () { status('Could not load that verse'); });
   }
   function insertRef(r) {
     var t = $('ntBody'), n = cur && byId(cur); if (!t || !n) return;
@@ -477,6 +500,7 @@
       var n2 = cur && byId(cur);
       if ((b = e.target.closest('[data-open]'))) { if (saveT) saveNow(); openRef(b.dataset.open); return; }
       if (!n2) return;
+      if ((b = e.target.closest('[data-vtext]'))) { addVerseText(b.dataset.vtext, b.dataset.at); return; }
       if ((b = e.target.closest('[data-ins]'))) { insertRef(b.dataset.ins); return; }
       if ((b = e.target.closest('.nt-ghost [data-no]'))) {
         var rn = b.dataset.no;
