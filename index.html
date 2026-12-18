@@ -3649,7 +3649,7 @@
   html.tab #screen-booknav .nav-header.nav-hub .nav-top-find{ max-width:min(560px, calc(100% - 300px)); margin:0 auto; }
   #screen-booknav .nav-header.nav-hub .nav-top-find{ flex:1 1 auto; min-width:0; }
   /* r227: the section's name, pressed softly into the top-left corner (computer and iPad) */
-  #secMark{ position:fixed; z-index:13; pointer-events:none; font:600 12.5px/1 'IBM Plex Sans',sans-serif; letter-spacing:.32em; text-transform:uppercase;
+  #secMark{ position:absolute; z-index:13; pointer-events:none; font:600 12.5px/1 'IBM Plex Sans',sans-serif; letter-spacing:.32em; text-transform:uppercase;
     color:rgba(var(--shadow-rgb, 60,50,20),.24); text-shadow:0 1px 0 rgba(255,255,255,.7), 0 -1px 0 rgba(var(--shadow-rgb, 60,50,20),.10); transition:opacity .25s ease; }
   html[data-theme="dark"] #secMark{ color:rgba(255,255,255,.16); text-shadow:0 -1px 0 rgba(0,0,0,.65), 0 1px 0 rgba(255,255,255,.05); }
   #secMark[hidden]{ display:none; }
@@ -5007,22 +5007,25 @@
   html.tab-side .sheet.sx > .sheet-verse-text{ padding-left:2px; padding-right:2px; }
   html.tab-side .sheet.sx .sx-close{ right:22px; top:12px; }
   html.tab-side .sheet.sx .sx-top{ padding-right:44px; margin-left:0; margin-right:0; }
-  html.tab-side .phone.side-open .reader{ padding-left:max(24px, calc((100% - var(--tside) - 640px) / 2)); padding-right:calc(var(--tside) + max(24px, calc((100% - var(--tside) - 640px) / 2))); }
-  html.tab-side .phone.side-open #screen-read .quick-nav{ padding-right:calc(var(--tside) + 14px); }
-  html.tab-side .phone.side-open .bottom-nav{ right:var(--tside); }
+  html.tab-side .phone.side-open:not(.vi-glide) .reader{ padding-left:max(24px, calc((100% - var(--tside) - 640px) / 2)); padding-right:calc(var(--tside) + max(24px, calc((100% - var(--tside) - 640px) / 2))); }
+  html.tab-side .phone.side-open:not(.vi-glide) #screen-read .quick-nav{ padding-right:calc(var(--tside) + 14px); }
+  html.tab-side .phone.side-open:not(.vi-glide) .bottom-nav{ right:var(--tside); }
   /* r227: computer and sideways iPad: the Verse Inspector sits against the right edge of the screen, in its right third, and its
      content rests in the middle of the panel (a little above centre) instead of hanging from the top. The text moves into the left two-thirds. */
-  html.tab-side:not(.vwide):has(.phone.side-open:not(.split):not(.nd-side)){ --dw:100vw; --tside:clamp(380px, 33.34vw, 600px); }
-  html.tab-side:not(.vwide):has(.phone.side-open:not(.split):not(.nd-side)) .phone{ border-left:0; border-right:0; }
+  /* r229: gliding: the page slides left (no re-wrap, no fade) and the panel sits at the screen's right edge, outside the page */
+  html.tab-side .phone{ transition:transform .42s cubic-bezier(.2,.8,.25,1); }
+  html.tab-side .phone.vi-glide{ overflow:visible; clip-path:inset(0 calc(-1 * var(--vi-out, 0px) - 40px) 0 -40px); }
+  html.tab-side .phone.vi-glide.side-open{ transform:translateX(calc(-1 * var(--vi-shift, 0px))); }
+  html.tab-side .phone.vi-glide .sheet.sx{ --tside:var(--vi-w); right:calc(-1 * var(--vi-out, 0px)); width:var(--vi-w); transition:transform .42s cubic-bezier(.2,.8,.25,1); }
+  html.tab-side .phone.vi-glide.side-open #screen-read .quick-nav{ padding-right:max(14px, calc((100% - 760px) / 2), calc(var(--vi-cover, 0px) + 14px)); }
   html.tab-side .phone:not(.split):not(.nd-side) .sheet.sx{ padding-left:max(22px, calc((var(--tside) - 520px) / 2)); padding-right:max(22px, calc((var(--tside) - 520px) / 2)); }
   html.tab-side .phone:not(.split):not(.nd-side) .sheet.sx::before, html.tab-side .phone:not(.split):not(.nd-side) .sheet.sx::after{ content:''; flex:1 1 0; min-height:0; }
   html.tab-side .phone:not(.split):not(.nd-side) .sheet.sx::after{ flex-grow:1.35; }
   /* r228: room on the left of the top bars for the section label, so it sits in the same spot on Read, Study and Visualize */
   html.tab:not(.vwide) .hubseg{ padding-left:max(104px, calc((100% - var(--tcol)) / 2)); padding-right:max(104px, calc((100% - var(--tcol)) / 2)); }
   html.tab #screen-read .quick-nav{ padding-left:max(104px, calc((100% - 760px) / 2)); }
-  html.tab-side .phone.side-open:not(.split):not(.nd-side) #screen-read .quick-nav{ padding-left:max(104px, calc((100% - var(--tside) - 640px) / 2 - 10px)); }
+  html.tab-side .phone.side-open:not(.split):not(.nd-side):not(.vi-glide) #screen-read .quick-nav{ padding-left:max(104px, calc((100% - var(--tside) - 640px) / 2 - 10px)); }
   html.tab-side .phone:not(.split):not(.nd-side) .sheet.sx #sxMain{ flex:0 1 auto; height:min(54vh, 580px); min-height:220px; }
-  html.tab-side .phone.side-open:not(.split):not(.nd-side) #screen-read .quick-nav{ padding-left:max(14px, calc((100% - var(--tside) - 640px) / 2 - 10px)); }
   html.tab-side .sheet.sx .sx-top .sx-close{ top:50%; right:0; transform:translateY(-50%); }
   /* ---------- r202/r205: on a computer the app is a centred column, the middle 80% of the screen ---------- */
   html.desk{ --dw:max(80vw, min(100vw, 960px)); --tside:min(460px, calc(var(--dw) * .4)); }
@@ -5045,6 +5048,8 @@
   html.split-ok .split-btn .nav-glass{ display:none; }
   html.split-ok .split-btn svg{ width:26px; height:26px; }
   html.split-ok .split-btn{ width:calc(var(--cs, 52px) + 10px); height:calc(var(--cs, 52px) + 10px); right:16px; bottom:calc(var(--pb, 14px) - 5px + env(safe-area-inset-bottom,0px)); }
+  html.split-ok .phone.vi-glide .split-btn{ transition:right .42s cubic-bezier(.2,.8,.25,1); }
+  html.split-ok .phone.vi-glide.side-open .split-btn{ right:calc(var(--vi-cover, 0px) + 16px); }
   html.split-ok .phone.split .split-btn{ color:var(--gold); border-color:var(--gold); }
   html.split-ok .split-menu:not([hidden]){ display:block; position:absolute; right:14px; bottom:calc(var(--cs, 52px) + var(--pb, 14px) + 22px); z-index:30; width:300px; padding:14px 16px 12px;
     background:var(--ink-raised); border:1px solid var(--line); border-radius:18px; box-shadow:0 18px 44px -12px rgba(var(--shadow-rgb),.4); }

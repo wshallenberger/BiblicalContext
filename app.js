@@ -3346,25 +3346,38 @@ let rdSideN = 0;
 function rdSide(on) {
   const ph = document.querySelector('.phone'), rd = document.getElementById('reader');
   if (!ph || ph.classList.contains('side-open') === on) return;
-  const calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (!rd || calm || currentScreen !== 'read' || !document.documentElement.classList.contains('tab-side') || ph.classList.contains('split') || ph.classList.contains('nd-side')) {
-    ph.classList.toggle('side-open', on); return;
+  const d = document.documentElement;
+  // r229: on a computer or sideways iPad the whole page glides left just far enough, and the Verse Inspector slides in at
+  // the right edge of the screen. Nothing re-wraps and nothing fades: the text keeps its lines and its place.
+  clearTimeout(rdSideT);
+  if (on) {
+    const g = rdGlide(ph, rd);
+    if (g) {
+      ph.style.setProperty('--vi-shift', g.shift + 'px'); ph.style.setProperty('--vi-out', g.out + 'px');
+      ph.style.setProperty('--vi-cover', g.cover + 'px'); ph.style.setProperty('--vi-w', g.w + 'px');
+      ph.classList.add('vi-glide');
+    } else ph.classList.remove('vi-glide');
+    ph.classList.add('side-open');
+  } else {
+    ph.classList.remove('side-open');
+    if (ph.classList.contains('vi-glide')) rdSideT = setTimeout(() => { if (!ph.classList.contains('side-open')) ph.classList.remove('vi-glide'); }, 460);
   }
-  const n = ++rdSideN, top = rd.getBoundingClientRect().top;
-  let a = rd.querySelector('.verse.active');
-  const seen = v => { const r = v.getBoundingClientRect(); return r.bottom > top + 40 && r.top < top + rd.clientHeight - 40; };
-  if (!a || !seen(a)) a = [...rd.querySelectorAll('.verse')].find(v => v.getBoundingClientRect().bottom > top + 40) || null;
-  rd.classList.add('rd-swap'); rd.classList.add('rd-out');
-  setTimeout(() => {
-    if (n !== rdSideN) return;
-    const y0 = a ? a.getBoundingClientRect().top : 0;
-    ph.classList.toggle('side-open', on);
-    if (a) rd.scrollTop += a.getBoundingClientRect().top - y0;
-    rd.style.setProperty('--rdx', on ? '-14px' : '14px');
-    rd.classList.remove('rd-out'); rd.classList.add('rd-in');
-    requestAnimationFrame(() => requestAnimationFrame(() => { if (n === rdSideN) rd.classList.remove('rd-in'); }));
-    setTimeout(() => { if (n === rdSideN) rd.classList.remove('rd-swap'); }, 320);
-  }, 110);
+  try { if (window.secMarkPlace) secMarkPlace(); } catch (e) {}
+}
+let rdSideT = 0;
+function rdGlide(ph, rd) {
+  const d = document.documentElement;
+  if (!d.classList.contains('tab-side') || d.classList.contains('vwide') || ph.classList.contains('split') || ph.classList.contains('nd-side')) return null;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return null;
+  const vw = window.innerWidth, pr = ph.getBoundingClientRect(), margin = Math.max(0, pr.left);
+  const w = Math.round(Math.min(600, Math.max(380, vw / 3)));
+  let textR = pr.right - 64;
+  const col = currentScreen === 'read' && rd ? rd : document.querySelector('.screen.active .dh-scroll, .screen.active');
+  if (col) { const r = col.getBoundingClientRect(), cs = getComputedStyle(col); textR = r.right - parseFloat(cs.paddingRight || 0); }
+  const shift = Math.max(0, Math.ceil(textR + 28 - (vw - w)));
+  if (shift > margin + 1) return null;          // not enough room beside the page: the older way (the text makes room)
+  const out = Math.max(0, vw - (pr.right - shift));
+  return { shift, out, w, cover: Math.max(0, w - out) };
 }
 function closeSheet() {
   backdrop.classList.remove('open');
@@ -6275,7 +6288,7 @@ init();
   }
   function sync() { toolsTo(currentScreen === 'booknav' && hdr.classList.contains('nav-hub') ? 'nav' : 'read'); }
 
-  const mark = document.createElement('div'); mark.id = 'secMark'; mark.setAttribute('aria-hidden', 'true'); mark.hidden = true; document.body.appendChild(mark);
+  const mark = document.createElement('div'); mark.id = 'secMark'; mark.setAttribute('aria-hidden', 'true'); mark.hidden = true; (document.querySelector('.phone') || document.body).appendChild(mark);   // r229: inside the page, so it moves with it
   const NAMES = { read: 'Read', study: 'Study', visualize: 'Visualize' };
   function place() {
     const d = document.documentElement; let g = null;
@@ -6289,8 +6302,8 @@ init();
     const pr = ph.getBoundingClientRect(), br = bar ? bar.getBoundingClientRect() : { top: pr.top, height: 56 };
     // r228: always the same spot inside the page itself: its top-left corner, level with the top bar's tabs and pickers
     const mw = mark.offsetWidth, mh = mark.offsetHeight;
-    const x = pr.left + 20, y = pr.top + 20 - mh / 2;
-    mark.style.left = x + 'px'; mark.style.top = y + 'px';
+    mark.style.left = '20px'; mark.style.top = Math.round(20 - mh / 2) + 'px';
+    const mr = mark.getBoundingClientRect(), x = mr.left, y = mr.top;
     let hit = false;
     if (bar) {     // only where the top bar has nothing at that spot
       const R = { l: x - 8, r: x + mw + 8, t: y - 4, b: y + mh + 4 };
