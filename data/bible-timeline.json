@@ -3180,6 +3180,58 @@
      36,
      36
     ]
+   ],
+   "ev": 1411,
+   "go": [
+    "ezra",
+    1,
+    1
+   ]
+  },
+  {
+   "id": "ez_altar",
+   "s": "exile",
+   "z": 3,
+   "t": "The altar rebuilt and the foundation laid",
+   "d": "c. 537-536 BC",
+   "c": "a",
+   "r": "Ezra 3",
+   "sum": "Before any walls go up, the returned exiles rebuild the altar and keep the Feast of Tabernacles. When the temple’s foundation is laid, “the people could not distinguish the shouts of joy from the sound of weeping” (Ezra 3:13).",
+   "ev": 1413,
+   "go": [
+    "ezra",
+    3,
+    1
+   ],
+   "bk": [
+    [
+     14,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "ez_prophets",
+   "s": "exile",
+   "z": 3,
+   "t": "Haggai and Zechariah restart the work",
+   "d": "520 BC",
+   "c": "a",
+   "r": "Ezra 4-5",
+   "sum": "After opposition stops the building for years, the prophets Haggai and Zechariah speak in God’s name, and Zerubbabel and Jeshua begin again: “the eye of their God was on the elders of the Jews, so that they were not stopped” (Ezra 5:5).",
+   "ev": 1415,
+   "go": [
+    "ezra",
+    5,
+    1
+   ],
+   "bk": [
+    [
+     14,
+     4,
+     5
+    ]
    ]
   },
   {
@@ -3187,7 +3239,7 @@
    "s": "exile",
    "z": 2,
    "t": "The second Temple is finished",
-   "d": "516 BC",
+   "d": "515 BC",
    "c": "f",
    "r": "Ezra 3-6",
    "sum": "The returned exiles rebuild the Temple despite opposition.",
@@ -3197,6 +3249,12 @@
      3,
      6
     ]
+   ],
+   "ev": 1416,
+   "go": [
+    "ezra",
+    6,
+    1
    ]
   },
   {
@@ -3204,15 +3262,44 @@
    "s": "exile",
    "z": 2,
    "t": "Esther saves her people",
-   "d": "c. 480s BC",
+   "d": "483-473 BC",
    "c": "a",
-   "r": "Esther",
-   "sum": "Esther, a Jewish queen of Persia, stops a plot to destroy the Jews.",
+   "r": "Esther 1-10",
+   "sum": "In the reign of Xerxes, Esther, a Jewish orphan, becomes queen of Persia. When Haman plots to destroy the Jews, Mordecai tells her, “who knows if perhaps you have come to the kingdom for such a time as this?” (Esther 4:14), and she risks her life to save her people.",
    "bk": [
     [
      16,
      0,
      0
+    ]
+   ],
+   "ev": 1444,
+   "go": [
+    "esther",
+    4,
+    1
+   ]
+  },
+  {
+   "id": "et_purim",
+   "s": "exile",
+   "z": 3,
+   "t": "The first Purim",
+   "d": "473 BC",
+   "c": "a",
+   "r": "Esther 8-10",
+   "sum": "On the thirteenth of Adar, the day chosen by lot for their destruction, the Jews are delivered: “their plan was overturned” (Esther 9:1). Mordecai and Esther establish the yearly feast of Purim, “days of feasting and joy, of sending gifts to one another and to the poor” (Esther 9:22).",
+   "ev": 1449,
+   "go": [
+    "esther",
+    9,
+    1
+   ],
+   "bk": [
+    [
+     16,
+     8,
+     10
     ]
    ]
   },
@@ -3231,6 +3318,12 @@
      7,
      10
     ]
+   ],
+   "ev": 1417,
+   "go": [
+    "ezra",
+    7,
+    1
    ]
   },
   {
@@ -3264,7 +3357,7 @@
    "d": "445 BC",
    "c": "a",
    "r": "Nehemiah 1-6",
-   "sum": "Nehemiah leads the people to rebuild Jerusalem's walls in 52 days.",
+   "sum": "The king’s cupbearer hears that Jerusalem’s wall is broken down, prays, and is sent as governor. Through mockery, threats and plots the people build with a tool in one hand and a weapon in the other: “So the wall was completed in fifty-two days” (Nehemiah 6:15).",
    "bk": [
     [
      15,
@@ -3275,6 +3368,58 @@
      18,
      147,
      147
+    ]
+   ],
+   "ev": 1426,
+   "go": [
+    "nehemiah",
+    1,
+    1
+   ]
+  },
+  {
+   "id": "nh_law",
+   "s": "exile",
+   "z": 3,
+   "t": "Ezra reads the Law at the Water Gate",
+   "d": "445 BC",
+   "c": "a",
+   "r": "Nehemiah 8-10",
+   "sum": "In the seventh month Ezra reads the Book of the Law from daybreak to noon and the Levites explain it. The people weep, then feast: “the joy of the LORD is your strength” (Nehemiah 8:10). They keep the Feast of Tabernacles, confess their history, and sign a covenant.",
+   "ev": 1428,
+   "go": [
+    "nehemiah",
+    8,
+    1
+   ],
+   "bk": [
+    [
+     15,
+     8,
+     10
+    ]
+   ]
+  },
+  {
+   "id": "nh_dedication",
+   "s": "exile",
+   "z": 3,
+   "t": "The wall dedicated; Nehemiah’s last reforms",
+   "d": "c. 445-430 BC",
+   "c": "a",
+   "r": "Nehemiah 11-13",
+   "sum": "Jerusalem is repopulated and two choirs walk the wall in thanksgiving, “so that the joy of Jerusalem was heard from afar” (Nehemiah 12:43). Returning for a second term, Nehemiah clears Tobiah out of the temple, restores the tithes and guards the Sabbath.",
+   "ev": 1432,
+   "go": [
+    "nehemiah",
+    12,
+    1
+   ],
+   "bk": [
+    [
+     15,
+     11,
+     13
     ]
    ]
   },

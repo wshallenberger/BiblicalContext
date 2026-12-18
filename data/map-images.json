@@ -5200,6 +5200,138 @@
   "2-chronicles:36": [
    "cb_bruexile",
    "cb_chronicle"
+  ],
+  "ezra:1": [
+   "ez_dorecyrus",
+   "ez_cylinder"
+  ],
+  "ezra:2": [
+   "ez_vanloo",
+   "ez_ishtar"
+  ],
+  "ezra:3": [
+   "ez_dorerebuild",
+   "ez_cedars"
+  ],
+  "ezra:4": [
+   "ez_xerxes",
+   "ez_samaria"
+  ],
+  "ezra:5": [
+   "ez_audience",
+   "ez_steps"
+  ],
+  "ezra:6": [
+   "ez_dariusprint",
+   "ez_ecbatana"
+  ],
+  "ezra:7": [
+   "ez_doreartaxerxes",
+   "ez_artaxtomb"
+  ],
+  "ezra:8": [
+   "ez_amiatinus",
+   "ez_euphrates"
+  ],
+  "ezra:9": [
+   "ez_doreprayer",
+   "ez_templemount"
+  ],
+  "ezra:10": [
+   "ez_moses",
+   "ez_panorama"
+  ],
+  "nehemiah:1": [
+   "nh_archers",
+   "nh_susa"
+  ],
+  "nehemiah:2": [
+   "nh_dorenehemiah",
+   "nh_rhyton"
+  ],
+  "nehemiah:3": [
+   "nh_bruruins",
+   "nh_broadwall"
+  ],
+  "nehemiah:4": [
+   "nh_schnorrwall",
+   "nh_walls"
+  ],
+  "nehemiah:5": [
+   "nh_nippur",
+   "nh_wheat"
+  ],
+  "nehemiah:6": [
+   "nh_elephantine",
+   "nh_wallsnorth"
+  ],
+  "nehemiah:7": [
+   "nh_exile",
+   "nh_cityofdavid"
+  ],
+  "nehemiah:8": [
+   "nh_dorelaw",
+   "nh_sukkah"
+  ],
+  "nehemiah:9": [
+   "nh_moses",
+   "nh_sinai"
+  ],
+  "nehemiah:10": [
+   "nh_scroll",
+   "nh_torah"
+  ],
+  "nehemiah:11": [
+   "nh_dunggate",
+   "nh_panorama"
+  ],
+  "nehemiah:12": [
+   "nh_bruprocession",
+   "nh_templemount"
+  ],
+  "nehemiah:13": [
+   "nh_bruking",
+   "nh_night"
+  ],
+  "esther:1": [
+   "et_dorevashti",
+   "et_susa"
+  ],
+  "esther:2": [
+   "et_longesther",
+   "et_archers"
+  ],
+  "esther:3": [
+   "et_brugate",
+   "et_xerxes"
+  ],
+  "esther:4": [
+   "et_millais",
+   "et_megillah"
+  ],
+  "esther:5": [
+   "et_gentileschi",
+   "et_audience"
+  ],
+  "esther:6": [
+   "et_doremordecai",
+   "et_behistun"
+  ],
+  "esther:7": [
+   "et_rembrandtesther",
+   "et_rhyton"
+  ],
+  "esther:8": [
+   "et_brurobes",
+   "et_apadana"
+  ],
+  "esther:9": [
+   "et_gelderpurim",
+   "et_megillah1616"
+  ],
+  "esther:10": [
+   "et_lastman",
+   "et_esthertomb"
   ]
  },
  "ac_ascmat": {
@@ -18143,5 +18275,533 @@
   "n": "The Babylonian Chronicle for 605-594 BC ",
   "d": "The Babylonian Chronicle for 605-594 BC (British Museum), which records Nebuchadnezzar’s capture of Jerusalem in 597 BC. “In the spring, King Nebuchadnezzar summoned Jehoiachin and brought him to Babylon” (2 Chronicles 36:10).",
   "a": "Photo: Osama Shukir Muhammed Amin, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "ez_dorecyrus": {
+  "k": "art",
+  "f": "104.Cyrus_Restores_the_Vessels_of_the_Temple.jpg",
+  "c": "Cyrus Restores the Vessels of the Temple, by Gustave Doré (1866). “King Cyrus also brought out the articles belonging to the house of the LORD that Nebuchadnezzar had carried away from Jerusalem” (Ezra 1:7).",
+  "n": "Cyrus Restores the Vessels of the Temple",
+  "d": "Cyrus Restores the Vessels of the Temple, by Gustave Doré (1866). “King Cyrus also brought out the articles belonging to the house of the LORD that Nebuchadnezzar had carried away from Jerusalem” (Ezra 1:7).",
+  "a": "Gustave Doré (1866), public domain / Wikimedia Commons"
+ },
+ "ez_vanloo": {
+  "k": "art",
+  "f": "Zerubbabel_and_Cyrus_from_Jacob_van_Loo.jpg",
+  "c": "Zerubbabel shows Cyrus a plan of Jerusalem, by Jacob van Loo (17th century). Chapter 2 lists those who “came up from the captivity of the exiles” (Ezra 2:1), led by Zerubbabel and Jeshua.",
+  "n": "Zerubbabel shows Cyrus a plan of Jerusalem",
+  "d": "Zerubbabel shows Cyrus a plan of Jerusalem, by Jacob van Loo (17th century). Chapter 2 lists those who “came up from the captivity of the exiles” (Ezra 2:1), led by Zerubbabel and Jeshua.",
+  "a": "Jacob van Loo (17th century), public domain / Wikimedia Commons"
+ },
+ "ez_dorerebuild": {
+  "k": "art",
+  "f": "105.The_Rebuilding_of_the_Temple_Is_Begun.jpg",
+  "c": "The Rebuilding of the Temple Is Begun, by Gustave Doré (1866). “Then all the people gave a great shout of praise to the LORD, because the foundation of the house of the LORD had been laid” (Ezra 3:11).",
+  "n": "The Rebuilding of the Temple Is Begun",
+  "d": "The Rebuilding of the Temple Is Begun, by Gustave Doré (1866). “Then all the people gave a great shout of praise to the LORD, because the foundation of the house of the LORD had been laid” (Ezra 3:11).",
+  "a": "Gustave Doré (1866), public domain / Wikimedia Commons"
+ },
+ "ez_xerxes": {
+  "k": "dig",
+  "f": "Xerxes_I_at_the_Hadish_Palace_of_Xerxes.jpg",
+  "c": "Xerxes I on a doorway relief at Persepolis (5th century BC). The opposition to Judah ran through several reigns: “At the beginning of the reign of Xerxes, an accusation was lodged against the people of Judah and Jerusalem” (Ezra 4:6).",
+  "n": "Xerxes I on a doorway relief at Persepolis ",
+  "d": "Xerxes I on a doorway relief at Persepolis (5th century BC). The opposition to Judah ran through several reigns: “At the beginning of the reign of Xerxes, an accusation was lodged against the people of Judah and Jerusalem” (Ezra 4:6).",
+  "a": "Photo: Nick Taylor, CC BY 2.0 / Wikimedia Commons"
+ },
+ "ez_audience": {
+  "k": "dig",
+  "f": "Persepolis_-_Royal_audience_low-relief.jpg",
+  "c": "A royal audience on a relief from Persepolis, probably showing Darius I enthroned (about 500 BC). Tattenai’s report went up to this king: “a report was sent to Darius and written instructions about this matter were returned” (Ezra 5:5).",
+  "n": "A royal audience on a relief from Persepolis",
+  "d": "A royal audience on a relief from Persepolis, probably showing Darius I enthroned (about 500 BC). Tattenai’s report went up to this king: “a report was sent to Darius and written instructions about this matter were returned” (Ezra 5:5).",
+  "a": "Photo: Philippe Chavin, CC BY-SA 3.0 / Wikimedia Commons"
+ },
+ "ez_dariusprint": {
+  "k": "art",
+  "f": "Zerubbabel_voor_koning_Darius,_RP-P-1896-A-19368-2279.jpg",
+  "c": "Zerubbabel before King Darius, an etching by Jan Luyken for a Dutch edition of Josephus (1704, Rijksmuseum). Darius decreed, “Let the governor and elders of the Jews rebuild this house of God on its original site” (Ezra 6:7).",
+  "n": "Zerubbabel before King Darius",
+  "d": "Zerubbabel before King Darius, an etching by Jan Luyken for a Dutch edition of Josephus (1704, Rijksmuseum). Darius decreed, “Let the governor and elders of the Jews rebuild this house of God on its original site” (Ezra 6:7).",
+  "a": "Jan Luyken (1704), Rijksmuseum, Amsterdam, CC0 / Wikimedia Commons"
+ },
+ "ez_doreartaxerxes": {
+  "k": "art",
+  "f": "106.Artaxerxes_Grants_Freedom_to_the_Jews.jpg",
+  "c": "Artaxerxes Grants Freedom to the Jews, by Gustave Doré (1866). “The king had granted Ezra all his requests, for the hand of the LORD his God was upon him” (Ezra 7:6).",
+  "n": "Artaxerxes Grants Freedom to the Jews",
+  "d": "Artaxerxes Grants Freedom to the Jews, by Gustave Doré (1866). “The king had granted Ezra all his requests, for the hand of the LORD his God was upon him” (Ezra 7:6).",
+  "a": "Gustave Doré (1866), public domain / Wikimedia Commons"
+ },
+ "ez_amiatinus": {
+  "k": "dig",
+  "f": "CodxAmiatinusFolio5rEzra.jpg",
+  "c": "Ezra the scribe writing, from the Codex Amiatinus (before AD 716, Laurentian Library, Florence), the oldest complete Latin Bible. Ezra told the priests, “You are holy to the LORD, and these articles are holy” (Ezra 8:28).",
+  "n": "Ezra the scribe writing",
+  "d": "Ezra the scribe writing, from the Codex Amiatinus (before AD 716, Laurentian Library, Florence), the oldest complete Latin Bible. Ezra told the priests, “You are holy to the LORD, and these articles are holy” (Ezra 8:28).",
+  "a": "Codex Amiatinus (before 716), Biblioteca Medicea Laurenziana, Florence, public domain / Wikimedia Commons"
+ },
+ "ez_doreprayer": {
+  "k": "art",
+  "f": "107.Ezra_Kneels_in_Prayer.jpg",
+  "c": "Ezra Kneels in Prayer, by Gustave Doré (1866). “I fell on my knees, spread out my hands to the LORD my God” (Ezra 9:5).",
+  "n": "Ezra Kneels in Prayer",
+  "d": "Ezra Kneels in Prayer, by Gustave Doré (1866). “I fell on my knees, spread out my hands to the LORD my God” (Ezra 9:5).",
+  "a": "Gustave Doré (1866), public domain / Wikimedia Commons"
+ },
+ "ez_moses": {
+  "k": "art",
+  "f": "Rembrandt_-_Moses_with_the_Ten_Commandments_-_Google_Art_Project.jpg",
+  "c": "Moses with the Ten Commandments, by Rembrandt (1659, Gemäldegalerie, Berlin). Shecaniah said of the hard decision in chapter 10, “Let it be done according to the Law” (Ezra 10:3).",
+  "n": "Moses with the Ten Commandments",
+  "d": "Moses with the Ten Commandments, by Rembrandt (1659, Gemäldegalerie, Berlin). Shecaniah said of the hard decision in chapter 10, “Let it be done according to the Law” (Ezra 10:3).",
+  "a": "Rembrandt (1659), public domain / Wikimedia Commons"
+ },
+ "ez_cylinder": {
+  "k": "dig",
+  "f": "Cyrus_Cylinder_-_British_Museum_-_Joy_of_Museums.jpg",
+  "c": "The Cyrus Cylinder (about 539 BC, British Museum), a clay foundation text in which Cyrus says he returned gods and peoples to their homes. Ezra records his decree for Judah: “may he go to Jerusalem in Judah and build the house of the LORD” (Ezra 1:3).",
+  "n": "The Cyrus Cylinder ",
+  "d": "The Cyrus Cylinder (about 539 BC, British Museum), a clay foundation text in which Cyrus says he returned gods and peoples to their homes. Ezra records his decree for Judah: “may he go to Jerusalem in Judah and build the house of the LORD” (Ezra 1:3).",
+  "a": "Photo: Joyofmuseums, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "ez_ishtar": {
+  "k": "now",
+  "f": "Ishtar_Gate_at_Berlin_Museum.jpg",
+  "c": "The Ishtar Gate of Babylon, reconstructed in the Pergamon Museum, Berlin. The families of chapter 2 had been “carried away to Babylon by Nebuchadnezzar its king. They returned to Jerusalem and Judah, each to his own town” (Ezra 2:1).",
+  "n": "The Ishtar Gate of Babylon",
+  "d": "The Ishtar Gate of Babylon, reconstructed in the Pergamon Museum, Berlin. The families of chapter 2 had been “carried away to Babylon by Nebuchadnezzar its king. They returned to Jerusalem and Judah, each to his own town” (Ezra 2:1).",
+  "a": "Rictor Norton, CC BY 2.0 / Wikimedia Commons"
+ },
+ "ez_cedars": {
+  "k": "now",
+  "f": "Cedars_of_God_(Lebanon_cedar_forest),_Lebanon.jpg",
+  "c": "The Cedars of God in the Kadisha valley of Lebanon (2008). As for the first temple, the builders paid “the people of Sidon and Tyre to bring cedar logs from Lebanon to Joppa by sea” (Ezra 3:7).",
+  "n": "The Cedars of God in the Kadisha valley of Lebanon ",
+  "d": "The Cedars of God in the Kadisha valley of Lebanon (2008). As for the first temple, the builders paid “the people of Sidon and Tyre to bring cedar logs from Lebanon to Joppa by sea” (Ezra 3:7).",
+  "a": "Photo: Vyacheslav Argenberg, CC BY 4.0 / Wikimedia Commons"
+ },
+ "ez_samaria": {
+  "k": "now",
+  "f": "Drone_Aerial_View_of_the_Acropolis_and_Palace_Site_of_King_Omri_in_Samaria_Sebastia.jpg",
+  "c": "The hill of Samaria (Sebastia) from the air. The men who wrote against Jerusalem were peoples whom the Assyrians had “settled in the cities of Samaria and elsewhere west of the Euphrates” (Ezra 4:10).",
+  "n": "The hill of Samaria ",
+  "d": "The hill of Samaria (Sebastia) from the air. The men who wrote against Jerusalem were peoples whom the Assyrians had “settled in the cities of Samaria and elsewhere west of the Euphrates” (Ezra 4:10).",
+  "a": "Photo: Yong Woo Park, CC BY 4.0 / Wikimedia Commons"
+ },
+ "ez_steps": {
+  "k": "now",
+  "f": "Old_steps_that_led_to_the_Second_Temple,_and_now_to_The_Dome_of_the_Rock_(10805218213).jpg",
+  "c": "Steps on the Temple Mount in Jerusalem. “Then Zerubbabel son of Shealtiel and Jeshua son of Jozadak rose up and began to rebuild the house of God in Jerusalem” (Ezra 5:2).",
+  "n": "Steps on the Temple Mount in Jerusalem",
+  "d": "Steps on the Temple Mount in Jerusalem. “Then Zerubbabel son of Shealtiel and Jeshua son of Jozadak rose up and began to rebuild the house of God in Jerusalem” (Ezra 5:2).",
+  "a": "Photo: Jorge Láscar, CC BY 2.0 / Wikimedia Commons"
+ },
+ "ez_ecbatana": {
+  "k": "now",
+  "f": "Iran_-_Hamadan_-_Hegmataneh_-_(Ecbatana)_-_panoramio.jpg",
+  "c": "The mound of Hegmataneh in Hamadan, Iran, the site of ancient Ecbatana, summer capital of the Persian kings. “A scroll was found in the fortress of Ecbatana, in the province of Media” (Ezra 6:2).",
+  "n": "The mound of Hegmataneh in Hamadan",
+  "d": "The mound of Hegmataneh in Hamadan, Iran, the site of ancient Ecbatana, summer capital of the Persian kings. “A scroll was found in the fortress of Ecbatana, in the province of Media” (Ezra 6:2).",
+  "a": "Photo: Alireza Javaheri, CC BY 3.0 / Wikimedia Commons"
+ },
+ "ez_artaxtomb": {
+  "k": "now",
+  "f": "Tomb_of_Artaxerxes_I,_Naqsh-e_Rustam.jpg",
+  "c": "The rock-cut tomb of Artaxerxes I at Naqsh-e Rustam near Persepolis, Iran. His letter began, “Artaxerxes, king of kings. To Ezra the priest, the scribe of the Law of the God of heaven: Greetings” (Ezra 7:12).",
+  "n": "The rock-cut tomb of Artaxerxes I at Naqsh-e Rustam near Per",
+  "d": "The rock-cut tomb of Artaxerxes I at Naqsh-e Rustam near Persepolis, Iran. His letter began, “Artaxerxes, king of kings. To Ezra the priest, the scribe of the Law of the God of heaven: Greetings” (Ezra 7:12).",
+  "a": "Photo: Bernard Gagnon, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "ez_euphrates": {
+  "k": "now",
+  "f": "Euphrates_River_by_Dura-Europus,_Syria._(V)_(5532991132).jpg",
+  "c": "The Euphrates River in Syria. Ezra’s caravan gathered “at the canal that flows to Ahava” (Ezra 8:15) in Babylonia and then followed the river north-west, a journey of about four months.",
+  "n": "The Euphrates River in Syria",
+  "d": "The Euphrates River in Syria. Ezra’s caravan gathered “at the canal that flows to Ahava” (Ezra 8:15) in Babylonia and then followed the river north-west, a journey of about four months.",
+  "a": "Photo: Erik Hermans / ISAW, CC BY 2.0 / Wikimedia Commons"
+ },
+ "ez_templemount": {
+  "k": "now",
+  "f": "Temple_Mount_(Aerial_view,_2007)_01.jpg",
+  "c": "The Temple Mount in Jerusalem from the air. Ezra thanked God for “new life to rebuild the house of our God and repair its ruins” (Ezra 9:9).",
+  "n": "The Temple Mount in Jerusalem from the air",
+  "d": "The Temple Mount in Jerusalem from the air. Ezra thanked God for “new life to rebuild the house of our God and repair its ruins” (Ezra 9:9).",
+  "a": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "ez_panorama": {
+  "k": "now",
+  "f": "Jerusalem_panorama_early_twentieth_century.jpg",
+  "c": "Jerusalem in an early 20th-century panorama. In the ninth month “all the people sat in the square at the house of God, trembling regarding this matter and because of the heavy rain” (Ezra 10:9).",
+  "n": "Jerusalem in an early 20th-century panorama",
+  "d": "Jerusalem in an early 20th-century panorama. In the ninth month “all the people sat in the square at the house of God, trembling regarding this matter and because of the heavy rain” (Ezra 10:9).",
+  "a": "American Colony Photo Dept., public domain / Wikimedia Commons"
+ },
+ "nh_archers": {
+  "k": "dig",
+  "f": "Frieze_of_archers_from_the_palace_of_Darius_in_Susa_(Louvre).jpg",
+  "c": "The frieze of archers from the palace of Darius at Susa (about 510 BC, Louvre), glazed brick guards from the citadel where Nehemiah served. “In the month of Chislev, in the twentieth year, while I was in the citadel of Susa” (Nehemiah 1:1).",
+  "n": "The frieze of archers from the palace of Darius at Susa ",
+  "d": "The frieze of archers from the palace of Darius at Susa (about 510 BC, Louvre), glazed brick guards from the citadel where Nehemiah served. “In the month of Chislev, in the twentieth year, while I was in the citadel of Susa” (Nehemiah 1:1).",
+  "a": "Photo: Vania Teofilo, CC BY-SA 3.0 / Wikimedia Commons"
+ },
+ "nh_dorenehemiah": {
+  "k": "art",
+  "f": "108.Nehemiah_Views_the_Ruins_of_Jerusalem's_Walls.jpg",
+  "c": "Nehemiah Views the Ruins of Jerusalem’s Walls, by Gustave Doré (1866). “I inspected the walls of Jerusalem that had been broken down and the gates that had been destroyed by fire” (Nehemiah 2:13).",
+  "n": "Nehemiah Views the Ruins of Jerusalem’s Walls",
+  "d": "Nehemiah Views the Ruins of Jerusalem’s Walls, by Gustave Doré (1866). “I inspected the walls of Jerusalem that had been broken down and the gates that had been destroyed by fire” (Nehemiah 2:13).",
+  "a": "Gustave Doré (1866), public domain / Wikimedia Commons"
+ },
+ "nh_bruruins": {
+  "k": "art",
+  "f": "345.3_402_Néhémie_voit_les_ruines_de_Jérusalem_(Nehemiah_2_17)_•_invenit_James_Tissot_•_pinxit_Michel_Simonidy_•_excudit_Maurice_de_Brunoff_apud_Philip_de_Vere_•_praesentat_Phillip_Medhurst.jpg",
+  "c": "Nehemiah looks on the ruins of Jerusalem, after a design by James Tissot (printed 1904). “Come, let us rebuild the wall of Jerusalem, so that we will no longer be a disgrace” (Nehemiah 2:17); chapter 3 lists who built each part.",
+  "n": "Nehemiah looks on the ruins of Jerusalem",
+  "d": "Nehemiah looks on the ruins of Jerusalem, after a design by James Tissot (printed 1904). “Come, let us rebuild the wall of Jerusalem, so that we will no longer be a disgrace” (Nehemiah 2:17); chapter 3 lists who built each part.",
+  "a": "After a design by James Tissot, printed by M. de Brunoff (1904), Phillip Medhurst Collection, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "nh_schnorrwall": {
+  "k": "art",
+  "f": "Schnorr_von_Carolsfeld_Bibel_in_Bildern_1860_127.png",
+  "c": "Rebuilding the wall of Jerusalem, a woodcut by Julius Schnorr von Carolsfeld (1860). “The laborers who carried materials worked with one hand and held a weapon with the other” (Nehemiah 4:17).",
+  "n": "Rebuilding the wall of Jerusalem",
+  "d": "Rebuilding the wall of Jerusalem, a woodcut by Julius Schnorr von Carolsfeld (1860). “The laborers who carried materials worked with one hand and held a weapon with the other” (Nehemiah 4:17).",
+  "a": "Julius Schnorr von Carolsfeld (1860), public domain / Wikimedia Commons"
+ },
+ "nh_nippur": {
+  "k": "dig",
+  "f": "Cuneiform_Tablet,_Nippur.jpg",
+  "c": "A facsimile of a 5th-century BC cuneiform tablet from the Murashu archive at Nippur in Babylonia, a lease of land with a note in Aramaic (Museum of the Jewish People, Tel Aviv). Many Jewish exiles appear in this archive. Leases, loans and pledges of land were ordinary business; in Judah the poor cried, “We are mortgaging our fields, our vineyards, and our homes to get grain during the famine” (Nehemiah 5:3).",
+  "n": "A facsimile of a 5th-century BC cuneiform tablet from the Mu",
+  "d": "A facsimile of a 5th-century BC cuneiform tablet from the Murashu archive at Nippur in Babylonia, a lease of land with a note in Aramaic (Museum of the Jewish People, Tel Aviv). Many Jewish exiles appear in this archive. Leases, loans and pledges of land were ordinary business; in Judah the poor cried, “We are mortgaging our fields, our vineyards, and our homes to get grain during the famine” (Nehemiah 5:3).",
+  "a": "Photo: Sodabottle, CC BY-SA 3.0 / Wikimedia Commons"
+ },
+ "nh_elephantine": {
+  "k": "dig",
+  "f": "Papyrus_Berlin_13495_(recto).jpg",
+  "c": "An Aramaic letter of 407 BC from the Jewish colony at Elephantine in Egypt (Berlin P. 13495). It mentions the sons of ‘Sanballat governor of Samaria,’ the man who with Geshem sent to Nehemiah, “Come, let us meet together in one of the villages on the plain of Ono” (Nehemiah 6:2).",
+  "n": "An Aramaic letter of 407 BC from the Jewish colony at Elepha",
+  "d": "An Aramaic letter of 407 BC from the Jewish colony at Elephantine in Egypt (Berlin P. 13495). It mentions the sons of ‘Sanballat governor of Samaria,’ the man who with Geshem sent to Nehemiah, “Come, let us meet together in one of the villages on the plain of Ono” (Nehemiah 6:2).",
+  "a": "Ägyptisches Museum und Papyrussammlung, Berlin, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "nh_exile": {
+  "k": "art",
+  "f": "Eduard_Bendemann-_Die_trauernden_Juden_im_Exil_um_1832.jpg",
+  "c": "The Mourning Jews in Exile, by Eduard Bendemann (about 1832, Wallraf-Richartz-Museum, Cologne). Nehemiah found the register of “the people of the province who came up from the captivity of the exiles carried away to Babylon” (Nehemiah 7:6).",
+  "n": "The Mourning Jews in Exile",
+  "d": "The Mourning Jews in Exile, by Eduard Bendemann (about 1832, Wallraf-Richartz-Museum, Cologne). Nehemiah found the register of “the people of the province who came up from the captivity of the exiles carried away to Babylon” (Nehemiah 7:6).",
+  "a": "Eduard Bendemann (c. 1832), public domain / Wikimedia Commons"
+ },
+ "nh_dorelaw": {
+  "k": "art",
+  "f": "109.Ezra_Reads_the_Law_to_the_People.jpg",
+  "c": "Ezra Reads the Law to the People, by Gustave Doré (1866). “Ezra opened the book in full view of all the people, since he was standing above them all, and as he opened it, all the people stood up” (Nehemiah 8:5).",
+  "n": "Ezra Reads the Law to the People",
+  "d": "Ezra Reads the Law to the People, by Gustave Doré (1866). “Ezra opened the book in full view of all the people, since he was standing above them all, and as he opened it, all the people stood up” (Nehemiah 8:5).",
+  "a": "Gustave Doré (1866), public domain / Wikimedia Commons"
+ },
+ "nh_moses": {
+  "k": "art",
+  "f": "Rembrandt_-_Moses_with_the_Ten_Commandments_-_Google_Art_Project.jpg",
+  "c": "Moses with the Ten Commandments, by Rembrandt (1659, Gemäldegalerie, Berlin). The Levites prayed, “You came down on Mount Sinai and spoke with them from heaven. You gave them just ordinances, true laws, and good statutes and commandments” (Nehemiah 9:13).",
+  "n": "Moses with the Ten Commandments",
+  "d": "Moses with the Ten Commandments, by Rembrandt (1659, Gemäldegalerie, Berlin). The Levites prayed, “You came down on Mount Sinai and spoke with them from heaven. You gave them just ordinances, true laws, and good statutes and commandments” (Nehemiah 9:13).",
+  "a": "Rembrandt (1659), public domain / Wikimedia Commons"
+ },
+ "nh_scroll": {
+  "k": "dig",
+  "f": "The_Great_Isaiah_Scroll_MS_A_(1QIsa)_-_Google_Art_Project.jpg",
+  "c": "The Great Isaiah Scroll from Qumran (about 125-100 BC). The people bound themselves in writing “to follow the Law of God given through His servant Moses” (Nehemiah 10:29).",
+  "n": "The Great Isaiah Scroll from Qumran ",
+  "d": "The Great Isaiah Scroll from Qumran (about 125-100 BC). The people bound themselves in writing “to follow the Law of God given through His servant Moses” (Nehemiah 10:29).",
+  "a": "Wikimedia Commons"
+ },
+ "nh_dunggate": {
+  "k": "art",
+  "f": "Jerusalem-dung_gate.jpg",
+  "c": "The Dung Gate of Jerusalem in the 1940s (Matson Collection), on the south side of the city where its ancient namesake stood. “The rest of the people cast lots to bring one out of ten to live in the holy city of Jerusalem” (Nehemiah 11:1).",
+  "n": "The Dung Gate of Jerusalem in the 1940s ",
+  "d": "The Dung Gate of Jerusalem in the 1940s (Matson Collection), on the south side of the city where its ancient namesake stood. “The rest of the people cast lots to bring one out of ten to live in the holy city of Jerusalem” (Nehemiah 11:1).",
+  "a": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+ },
+ "nh_bruprocession": {
+  "k": "art",
+  "f": "La_procession_sur_les_murs_(Nehemiah_12_36)_•_invenit_James_Tissot_•_pinxit_Michel_Simonidy_•_excudit_Maurice_de_Brunoff_apud_Philip_de_Vere_•_praesentat_Phillip_Medhurst.jpg",
+  "c": "The procession on the walls, after a design by James Tissot (printed 1904). “Then I brought the leaders of Judah up on the wall, and I appointed two great thanksgiving choirs” (Nehemiah 12:31).",
+  "n": "The procession on the walls",
+  "d": "The procession on the walls, after a design by James Tissot (printed 1904). “Then I brought the leaders of Judah up on the wall, and I appointed two great thanksgiving choirs” (Nehemiah 12:31).",
+  "a": "After a design by James Tissot, printed by M. de Brunoff (1904), Phillip Medhurst Collection, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "nh_bruking": {
+  "k": "art",
+  "f": "Esdras_et_son_Roi_(Nehemiah_2_2)_•_invenit_James_Tissot_•_pinxit_Michel_Simonidy_•_excudit_Maurice_de_Brunoff_apud_Philip_de_Vere_•_praesentat_Phillip_Medhurst.jpg",
+  "c": "Nehemiah before the king, after a design by James Tissot (printed 1904). After twelve years as governor he went back to court: “I had returned to Artaxerxes king of Babylon in the thirty-second year of his reign. Some time later I obtained leave from the king” (Nehemiah 13:6).",
+  "n": "Nehemiah before the king",
+  "d": "Nehemiah before the king, after a design by James Tissot (printed 1904). After twelve years as governor he went back to court: “I had returned to Artaxerxes king of Babylon in the thirty-second year of his reign. Some time later I obtained leave from the king” (Nehemiah 13:6).",
+  "a": "After a design by James Tissot, printed by M. de Brunoff (1904), Phillip Medhurst Collection, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "nh_susa": {
+  "k": "now",
+  "f": "Shush_Castle_and_the_ruins_of_the_ancient_city_of_Susa_03.jpg",
+  "c": "The mound of ancient Susa in south-west Iran, with the castle built by French archaeologists in the 1890s. Susa was a winter capital of the Persian kings, where Nehemiah “was the cupbearer to the king” (Nehemiah 1:11).",
+  "n": "The mound of ancient Susa in south-west Iran",
+  "d": "The mound of ancient Susa in south-west Iran, with the castle built by French archaeologists in the 1890s. Susa was a winter capital of the Persian kings, where Nehemiah “was the cupbearer to the king” (Nehemiah 1:11).",
+  "a": "Photo: Ninaras, CC BY 4.0 / Wikimedia Commons"
+ },
+ "nh_rhyton": {
+  "k": "dig",
+  "f": "Achaemenid_Golden_Rhyton.jpg",
+  "c": "A gold drinking vessel (rhyton) of the Persian period. Nehemiah’s post put him at the king’s side: “when wine was set before him, I took the wine and gave it to the king” (Nehemiah 2:1).",
+  "n": "A gold drinking vessel ",
+  "d": "A gold drinking vessel (rhyton) of the Persian period. Nehemiah’s post put him at the king’s side: “when wine was set before him, I took the wine and gave it to the king” (Nehemiah 2:1).",
+  "a": "Photo: Nasser-sadeghi, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "nh_broadwall": {
+  "k": "now",
+  "f": "Hezekiah's_Broad_Wall_(3622125215).jpg",
+  "c": "The Broad Wall in Jerusalem’s Jewish Quarter, built in Hezekiah’s time. Nehemiah’s builders “fortified Jerusalem as far as the Broad Wall” (Nehemiah 3:8).",
+  "n": "The Broad Wall in Jerusalem’s Jewish Quarter",
+  "d": "The Broad Wall in Jerusalem’s Jewish Quarter, built in Hezekiah’s time. Nehemiah’s builders “fortified Jerusalem as far as the Broad Wall” (Nehemiah 3:8).",
+  "a": "Photo: Ian Scott, CC BY-SA 2.0 / Wikimedia Commons"
+ },
+ "nh_walls": {
+  "k": "now",
+  "f": "Old_City_Walls_and_Tower_of_David_in_Jerusalem_(2019)_03.jpg",
+  "c": "The walls of Jerusalem’s Old City near the Tower of David (2019). Today’s walls are Ottoman, from the 1500s, on a different line from Nehemiah’s, but they show what a walled city meant. “So we rebuilt the wall until all of it was joined together up to half its height, for the people had a mind to work” (Nehemiah 4:6).",
+  "n": "The walls of Jerusalem’s Old City near the Tower of David ",
+  "d": "The walls of Jerusalem’s Old City near the Tower of David (2019). Today’s walls are Ottoman, from the 1500s, on a different line from Nehemiah’s, but they show what a walled city meant. “So we rebuilt the wall until all of it was joined together up to half its height, for the people had a mind to work” (Nehemiah 4:6).",
+  "a": "Photo: Pudelek, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "nh_wheat": {
+  "k": "now",
+  "f": "PikiWiki_Israel_38200_Agriculture_in_Israel.JPG",
+  "c": "Ripe wheat in Israel. “We must get grain in order to eat and stay alive” (Nehemiah 5:2).",
+  "n": "Ripe wheat in Israel",
+  "d": "Ripe wheat in Israel. “We must get grain in order to eat and stay alive” (Nehemiah 5:2).",
+  "a": "Photo: Zachi Dvira, CC BY 2.5 / PikiWiki Israel / Wikimedia Commons"
+ },
+ "nh_wallsnorth": {
+  "k": "now",
+  "f": "Walls_of_Jerusalem_viewing_north.jpg",
+  "c": "Looking along the walls of Jerusalem’s Old City (2022). “So the wall was completed in fifty-two days, on the twenty-fifth of Elul” (Nehemiah 6:15).",
+  "n": "Looking along the walls of Jerusalem’s Old City ",
+  "d": "Looking along the walls of Jerusalem’s Old City (2022). “So the wall was completed in fifty-two days, on the twenty-fifth of Elul” (Nehemiah 6:15).",
+  "a": "Photo: DGtal, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "nh_cityofdavid": {
+  "k": "now",
+  "f": "The_10th_century_Stepped_Stone_Structure-ViewC_(3782447127).jpg",
+  "c": "The Stepped Stone Structure on the City of David, the oldest part of Jerusalem, where remains of a Persian-period wall have been found. “Now the city was large and spacious, but there were few people in it, and the houses had not yet been rebuilt” (Nehemiah 7:4).",
+  "n": "The Stepped Stone Structure on the City of David",
+  "d": "The Stepped Stone Structure on the City of David, the oldest part of Jerusalem, where remains of a Persian-period wall have been found. “Now the city was large and spacious, but there were few people in it, and the houses had not yet been rebuilt” (Nehemiah 7:4).",
+  "a": "Photo: Wikimedia Commons, CC BY-SA 2.0"
+ },
+ "nh_sukkah": {
+  "k": "now",
+  "f": "JerusalemSukka.JPG",
+  "c": "A sukkah (booth) on a rooftop in Jerusalem during the Feast of Tabernacles (2012). “And the people went out, brought back branches, and made booths on their own rooftops, in their courtyards” (Nehemiah 8:16).",
+  "n": "A sukkah ",
+  "d": "A sukkah (booth) on a rooftop in Jerusalem during the Feast of Tabernacles (2012). “And the people went out, brought back branches, and made booths on their own rooftops, in their courtyards” (Nehemiah 8:16).",
+  "a": "Photo: Gilabrand, CC BY-SA 3.0 / Wikimedia Commons"
+ },
+ "nh_sinai": {
+  "k": "now",
+  "f": "Mount_Moses.jpg",
+  "c": "The mountains of Sinai. “For forty years You sustained them in the wilderness, so that they lacked nothing” (Nehemiah 9:21).",
+  "n": "The mountains of Sinai",
+  "d": "The mountains of Sinai. “For forty years You sustained them in the wilderness, so that they lacked nothing” (Nehemiah 9:21).",
+  "a": "Wikimedia Commons"
+ },
+ "nh_torah": {
+  "k": "now",
+  "f": "Torah_scroll_reading_in_Western_Wall_plaza_Jerusalem_(1).jpg",
+  "c": "A Torah scroll being read at the Western Wall plaza in Jerusalem (2013). The people pledged to live by what was read: “Thus we will not neglect the house of our God” (Nehemiah 10:39).",
+  "n": "A Torah scroll being read at the Western Wall plaza in Jerus",
+  "d": "A Torah scroll being read at the Western Wall plaza in Jerusalem (2013). The people pledged to live by what was read: “Thus we will not neglect the house of our God” (Nehemiah 10:39).",
+  "a": "Photo: Radosław Botev, CC BY 3.0 PL / Wikimedia Commons"
+ },
+ "nh_panorama": {
+  "k": "now",
+  "f": "Jerusalem_panorama_early_twentieth_century.jpg",
+  "c": "Jerusalem in an early 20th-century panorama. “And the people blessed all the men who volunteered to live in Jerusalem” (Nehemiah 11:2).",
+  "n": "Jerusalem in an early 20th-century panorama",
+  "d": "Jerusalem in an early 20th-century panorama. “And the people blessed all the men who volunteered to live in Jerusalem” (Nehemiah 11:2).",
+  "a": "American Colony Photo Dept., public domain / Wikimedia Commons"
+ },
+ "nh_templemount": {
+  "k": "now",
+  "f": "Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
+  "c": "The Temple Mount from the south (2013). The two choirs met here: “The two thanksgiving choirs then stood in the house of God” (Nehemiah 12:40).",
+  "n": "The Temple Mount from the south ",
+  "d": "The Temple Mount from the south (2013). The two choirs met here: “The two thanksgiving choirs then stood in the house of God” (Nehemiah 12:40).",
+  "a": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "nh_night": {
+  "k": "now",
+  "f": "Jerusalem_from_Mount_Of_Olives_at_night.jpg",
+  "c": "Jerusalem at night from the Mount of Olives. “When the evening shadows began to fall on the gates of Jerusalem, just before the Sabbath, I ordered that the gates be shut” (Nehemiah 13:19).",
+  "n": "Jerusalem at night from the Mount of Olives",
+  "d": "Jerusalem at night from the Mount of Olives. “When the evening shadows began to fall on the gates of Jerusalem, just before the Sabbath, I ordered that the gates be shut” (Nehemiah 13:19).",
+  "a": "Photo: EvgeniT, CC BY-SA 3.0 / Wikimedia Commons"
+ },
+ "et_dorevashti": {
+  "k": "art",
+  "f": "114.Queen_Vashti_Refuses_to_Obey_Ahasuerus'_Command.jpg",
+  "c": "Queen Vashti Refuses to Obey Ahasuerus’ Command, by Gustave Doré (1866). Ahasuerus is the Hebrew form of the name Xerxes. “Queen Vashti, however, refused to come at the king’s command brought by his eunuchs” (Esther 1:12).",
+  "n": "Queen Vashti Refuses to Obey Ahasuerus’ Command",
+  "d": "Queen Vashti Refuses to Obey Ahasuerus’ Command, by Gustave Doré (1866). Ahasuerus is the Hebrew form of the name Xerxes. “Queen Vashti, however, refused to come at the king’s command brought by his eunuchs” (Esther 1:12).",
+  "a": "Gustave Doré (1866), public domain / Wikimedia Commons"
+ },
+ "et_longesther": {
+  "k": "art",
+  "f": "Edwin_Long_-_Queen_Esther_-_Google_Art_Project.jpg",
+  "c": "Queen Esther, by Edwin Long (1878, National Gallery of Victoria, Melbourne), imagined in a room with Persian glazed-brick walls. “So he placed the royal crown upon her head and made her queen in place of Vashti” (Esther 2:17).",
+  "n": "Queen Esther",
+  "d": "Queen Esther, by Edwin Long (1878, National Gallery of Victoria, Melbourne), imagined in a room with Persian glazed-brick walls. “So he placed the royal crown upon her head and made her queen in place of Vashti” (Esther 2:17).",
+  "a": "Edwin Long (1878), public domain / Wikimedia Commons"
+ },
+ "et_brugate": {
+  "k": "art",
+  "f": "Mardochée_(Esther_2_5)_•_invenit_James_Tissot_•_pinxit_Michel_Simonidy_•_excudit_Maurice_de_Brunoff_apud_Philip_de_Vere_•_praesentat_Phillip_Medhurst.jpg",
+  "c": "Mordecai, after a design by James Tissot (printed 1904). “But Mordecai would not bow down or pay homage” (Esther 3:2).",
+  "n": "Mordecai",
+  "d": "Mordecai, after a design by James Tissot (printed 1904). “But Mordecai would not bow down or pay homage” (Esther 3:2).",
+  "a": "After a design by James Tissot, printed by M. de Brunoff (1904), Phillip Medhurst Collection, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "et_millais": {
+  "k": "art",
+  "f": "Esthermillais.jpg",
+  "c": "Esther, by John Everett Millais (1865), preparing to go in to the king unsummoned. “After that, I will go to the king, even though it is against the law. And if I perish, I perish!” (Esther 4:16).",
+  "n": "Esther",
+  "d": "Esther, by John Everett Millais (1865), preparing to go in to the king unsummoned. “After that, I will go to the king, even though it is against the law. And if I perish, I perish!” (Esther 4:16).",
+  "a": "John Everett Millais (1865), public domain / Wikimedia Commons"
+ },
+ "et_gentileschi": {
+  "k": "art",
+  "f": "Gentileschi,_Artemisia_-_Esther_before_Ahasuerus_-_c._1628–1635.jpg",
+  "c": "Esther before Ahasuerus, by Artemisia Gentileschi (about 1628-35, Metropolitan Museum of Art, New York). The painter follows the longer Greek version, in which Esther faints; the Hebrew says, “As soon as the king saw Queen Esther standing in the court, she found favor in his sight” (Esther 5:2).",
+  "n": "Esther before Ahasuerus",
+  "d": "Esther before Ahasuerus, by Artemisia Gentileschi (about 1628-35, Metropolitan Museum of Art, New York). The painter follows the longer Greek version, in which Esther faints; the Hebrew says, “As soon as the king saw Queen Esther standing in the court, she found favor in his sight” (Esther 5:2).",
+  "a": "Artemisia Gentileschi (about 1628-35), public domain / Wikimedia Commons"
+ },
+ "et_doremordecai": {
+  "k": "art",
+  "f": "116.The_Triumph_of_Mordecai.jpg",
+  "c": "The Triumph of Mordecai, by Gustave Doré (1866). Haman “arrayed Mordecai, and paraded him through the city square, crying out before him, ‘This is what is done for the man whom the king is delighted to honor!’” (Esther 6:11).",
+  "n": "The Triumph of Mordecai",
+  "d": "The Triumph of Mordecai, by Gustave Doré (1866). Haman “arrayed Mordecai, and paraded him through the city square, crying out before him, ‘This is what is done for the man whom the king is delighted to honor!’” (Esther 6:11).",
+  "a": "Gustave Doré (1866), public domain / Wikimedia Commons"
+ },
+ "et_rembrandtesther": {
+  "k": "art",
+  "f": "Rembrandt_Harmensz_van_Rijn_-_Ahasuerus,_Haman_and_Esther_-_Google_Art_Project.jpg",
+  "c": "Ahasuerus, Haman and Esther, by Rembrandt (1660, Pushkin Museum, Moscow), the moment after Esther has spoken. “The adversary and enemy is this wicked man—Haman!” (Esther 7:6).",
+  "n": "Ahasuerus",
+  "d": "Ahasuerus, Haman and Esther, by Rembrandt (1660, Pushkin Museum, Moscow), the moment after Esther has spoken. “The adversary and enemy is this wicked man—Haman!” (Esther 7:6).",
+  "a": "Rembrandt (1660), public domain / Wikimedia Commons"
+ },
+ "et_brurobes": {
+  "k": "art",
+  "f": "Le_triomphe_de_Mardochée_(Esther_8_15)_•_invenit_James_Tissot_•_pinxit_Michel_Simonidy_•_excudit_Maurice_de_Brunoff_apud_Philip_de_Vere_•_praesentat_Phillip_Medhurst.jpg",
+  "c": "The triumph of Mordecai, after a design by James Tissot (printed 1904). “Mordecai went out from the presence of the king in royal garments of blue and white, with a large gold crown and a purple robe of fine linen” (Esther 8:15).",
+  "n": "The triumph of Mordecai",
+  "d": "The triumph of Mordecai, after a design by James Tissot (printed 1904). “Mordecai went out from the presence of the king in royal garments of blue and white, with a large gold crown and a purple robe of fine linen” (Esther 8:15).",
+  "a": "After a design by James Tissot, printed by M. de Brunoff (1904), Phillip Medhurst Collection, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "et_gelderpurim": {
+  "k": "art",
+  "f": "Aert_de_Gelder_-_Esther_y_Mardoqueo_escribiendo_la_primera_carta_del_Purim.jpg",
+  "c": "Esther and Mordecai Writing the First Purim Letter, by Aert de Gelder (1675, Museo Nacional de Bellas Artes, Buenos Aires). “So Queen Esther daughter of Abihail, along with Mordecai the Jew, wrote with full authority to confirm this second letter concerning Purim” (Esther 9:29).",
+  "n": "Esther and Mordecai Writing the First Purim Letter",
+  "d": "Esther and Mordecai Writing the First Purim Letter, by Aert de Gelder (1675, Museo Nacional de Bellas Artes, Buenos Aires). “So Queen Esther daughter of Abihail, along with Mordecai the Jew, wrote with full authority to confirm this second letter concerning Purim” (Esther 9:29).",
+  "a": "Aert de Gelder (1675), public domain / Wikimedia Commons"
+ },
+ "et_lastman": {
+  "k": "art",
+  "f": "Pieter_Pietersz._Lastman_-_The_Triumph_of_Mordechai.jpg",
+  "c": "The Triumph of Mordecai, by Pieter Lastman (1624, Rembrandt House Museum, Amsterdam). The book closes with his greatness: “Mordecai the Jew was second only to King Xerxes” (Esther 10:3).",
+  "n": "The Triumph of Mordecai",
+  "d": "The Triumph of Mordecai, by Pieter Lastman (1624, Rembrandt House Museum, Amsterdam). The book closes with his greatness: “Mordecai the Jew was second only to King Xerxes” (Esther 10:3).",
+  "a": "Pieter Lastman (1624), public domain / Wikimedia Commons"
+ },
+ "et_susa": {
+  "k": "now",
+  "f": "Shush_Castle_and_the_ruins_of_the_ancient_city_of_Susa_03.jpg",
+  "c": "The mound of ancient Susa in south-west Iran, with the castle built by French archaeologists in the 1890s. “In those days King Xerxes sat on his royal throne in the citadel of Susa” (Esther 1:2).",
+  "n": "The mound of ancient Susa in south-west Iran",
+  "d": "The mound of ancient Susa in south-west Iran, with the castle built by French archaeologists in the 1890s. “In those days King Xerxes sat on his royal throne in the citadel of Susa” (Esther 1:2).",
+  "a": "Photo: Ninaras, CC BY 4.0 / Wikimedia Commons"
+ },
+ "et_archers": {
+  "k": "dig",
+  "f": "Frieze_of_archers_from_the_palace_of_Darius_in_Susa_(Louvre).jpg",
+  "c": "The frieze of archers from the palace at Susa (about 510 BC, Louvre), glazed brick from the walls of the palace where Esther lived. “Esther was also taken to the palace and placed under the care of Hegai” (Esther 2:8).",
+  "n": "The frieze of archers from the palace at Susa ",
+  "d": "The frieze of archers from the palace at Susa (about 510 BC, Louvre), glazed brick from the walls of the palace where Esther lived. “Esther was also taken to the palace and placed under the care of Hegai” (Esther 2:8).",
+  "a": "Photo: Vania Teofilo, CC BY-SA 3.0 / Wikimedia Commons"
+ },
+ "et_xerxes": {
+  "k": "dig",
+  "f": "Xerxes_I_at_the_Hadish_Palace_of_Xerxes.jpg",
+  "c": "Xerxes I on a doorway relief at Persepolis (5th century BC), the king of the book of Esther. “So the king removed the signet ring from his finger and gave it to Haman” (Esther 3:10).",
+  "n": "Xerxes I on a doorway relief at Persepolis ",
+  "d": "Xerxes I on a doorway relief at Persepolis (5th century BC), the king of the book of Esther. “So the king removed the signet ring from his finger and gave it to Haman” (Esther 3:10).",
+  "a": "Photo: Nick Taylor, CC BY 2.0 / Wikimedia Commons"
+ },
+ "et_megillah": {
+  "k": "dig",
+  "f": "Book_of_Esther_JHM_Amsterdam_08112012_06.jpg",
+  "c": "An 18th-century parchment scroll of Esther (megillah) made for reading at Purim (Jewish Historical Museum, Amsterdam). Its best-known line: “And who knows if perhaps you have come to the kingdom for such a time as this?” (Esther 4:14).",
+  "n": "An 18th-century parchment scroll of Esther ",
+  "d": "An 18th-century parchment scroll of Esther (megillah) made for reading at Purim (Jewish Historical Museum, Amsterdam). Its best-known line: “And who knows if perhaps you have come to the kingdom for such a time as this?” (Esther 4:14).",
+  "a": "Photo: Vassil, CC0 / Wikimedia Commons"
+ },
+ "et_audience": {
+  "k": "dig",
+  "f": "Persepolis_-_Royal_audience_low-relief.jpg",
+  "c": "A royal audience on a relief from Persepolis (about 500 BC): the king sits enthroned holding his long scepter. “The king extended the gold scepter in his hand toward Esther, and she approached and touched the tip of the scepter” (Esther 5:2).",
+  "n": "A royal audience on a relief from Persepolis ",
+  "d": "A royal audience on a relief from Persepolis (about 500 BC): the king sits enthroned holding his long scepter. “The king extended the gold scepter in his hand toward Esther, and she approached and touched the tip of the scepter” (Esther 5:2).",
+  "a": "Photo: Philippe Chavin, CC BY-SA 3.0 / Wikimedia Commons"
+ },
+ "et_behistun": {
+  "k": "dig",
+  "f": "Behistun_inscription_reliefs.jpg",
+  "c": "The relief and inscription of Darius I at Behistun in Iran (about 520 BC), a royal record carved in three languages. Persian kings kept careful records: “he ordered the Book of Records, the Chronicles, to be brought in and read to him” (Esther 6:1).",
+  "n": "The relief and inscription of Darius I at Behistun in Iran ",
+  "d": "The relief and inscription of Darius I at Behistun in Iran (about 520 BC), a royal record carved in three languages. Persian kings kept careful records: “he ordered the Book of Records, the Chronicles, to be brought in and read to him” (Esther 6:1).",
+  "a": "Relief of Darius I at Behistun (about 520 BC), public domain / Wikimedia Commons"
+ },
+ "et_rhyton": {
+  "k": "dig",
+  "f": "Achaemenid_Golden_Rhyton.jpg",
+  "c": "A gold drinking vessel (rhyton) of the Persian period, the kind of tableware used at royal banquets. “As they drank their wine on that second day, the king asked once more, ‘Queen Esther, what is your petition?’” (Esther 7:2).",
+  "n": "A gold drinking vessel ",
+  "d": "A gold drinking vessel (rhyton) of the Persian period, the kind of tableware used at royal banquets. “As they drank their wine on that second day, the king asked once more, ‘Queen Esther, what is your petition?’” (Esther 7:2).",
+  "a": "Photo: Nasser-sadeghi, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "et_apadana": {
+  "k": "dig",
+  "f": "Persepolis_stairs_of_the_Apadana_relief.jpg",
+  "c": "Delegations of the empire’s peoples on the stairs of the Apadana at Persepolis (5th century BC). Mordecai’s letters went “to the satraps, governors, and princes of the 127 provinces from India to Cush” (Esther 8:9).",
+  "n": "Delegations of the empire’s peoples on the stairs of the Apa",
+  "d": "Delegations of the empire’s peoples on the stairs of the Apadana at Persepolis (5th century BC). Mordecai’s letters went “to the satraps, governors, and princes of the 127 provinces from India to Cush” (Esther 8:9).",
+  "a": "Photo: Phillip Maiwald, CC BY-SA 3.0 / Wikimedia Commons"
+ },
+ "et_megillah1616": {
+  "k": "dig",
+  "f": "Esther_Megillah_Italy_1616.jpg",
+  "c": "An illustrated Esther scroll from Italy (1616, National Library of Israel). “These days should be remembered and celebrated by every generation, family, province, and city” (Esther 9:28).",
+  "n": "An illustrated Esther scroll from Italy ",
+  "d": "An illustrated Esther scroll from Italy (1616, National Library of Israel). “These days should be remembered and celebrated by every generation, family, province, and city” (Esther 9:28).",
+  "a": "National Library of Israel, CC BY-SA 3.0 / Wikimedia Commons"
+ },
+ "et_esthertomb": {
+  "k": "now",
+  "f": "Tomb_of_Esther_and_Mordechai_exterior.jpg",
+  "c": "The shrine in Hamadan, Iran, traditionally called the tomb of Esther and Mordecai, a place of pilgrimage for Persian Jews. Mordecai is remembered as “seeking the good of his people and speaking peace to all his countrymen” (Esther 10:3).",
+  "n": "The shrine in Hamadan",
+  "d": "The shrine in Hamadan, Iran, traditionally called the tomb of Esther and Mordecai, a place of pilgrimage for Persian Jews. Mordecai is remembered as “seeking the good of his people and speaking peace to all his countrymen” (Esther 10:3).",
+  "a": "Photo: Nick Taylor, CC BY 2.0 / Wikimedia Commons"
  }
 }

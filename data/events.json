@@ -26769,5 +26769,764 @@
    "cb_bruexile",
    "cb_chronicle"
   ]
+ },
+ {
+  "i": 1411,
+  "t": "Cyrus Sends the Exiles Home",
+  "p": "Babylon",
+  "la": 32.536,
+  "ln": 44.421,
+  "r": [
+   [
+    "ezra",
+    1,
+    1,
+    1,
+    11
+   ]
+  ],
+  "rs": "Ezra1:1-11",
+  "s": "In his first year over Babylon, Cyrus king of Persia, stirred by the LORD, decrees that the Jews may return and rebuild the temple in Jerusalem; those whose spirits God stirs prepare to go, and Cyrus hands the temple vessels to Sheshbazzar, prince of Judah.",
+  "n": "Babylon lies on the Euphrates south of today’s Baghdad, in Iraq.",
+  "im": [
+   "ez_dorecyrus",
+   "ez_cylinder"
+  ]
+ },
+ {
+  "i": 1412,
+  "t": "The List of Those Who Returned",
+  "p": "Jerusalem",
+  "la": 31.7735,
+  "ln": 35.2357,
+  "r": [
+   [
+    "ezra",
+    2,
+    1,
+    2,
+    70
+   ]
+  ],
+  "rs": "Ezra2:1-70",
+  "s": "The families who came home from Babylon with Zerubbabel and Jeshua are listed by clan and town, with the priests, Levites, singers, gatekeepers and temple servants, 42,360 in all; those without records are set aside, and the leaders give freely for rebuilding the temple.",
+  "n": "Jerusalem after the exile was a small city on the ridge south of the Temple Mount.",
+  "im": [
+   "ez_vanloo",
+   "ez_ishtar"
+  ]
+ },
+ {
+  "i": 1413,
+  "t": "The Altar and the Foundation",
+  "p": "The house of God in Jerusalem",
+  "la": 31.7781,
+  "ln": 35.2354,
+  "r": [
+   [
+    "ezra",
+    3,
+    1,
+    3,
+    13
+   ]
+  ],
+  "rs": "Ezra3:1-13",
+  "s": "In the seventh month the returned exiles rebuild the altar, restore the daily sacrifices and keep the Feast of Tabernacles; in the second year they lay the temple’s foundation with trumpets, cymbals and song, and the shouts of joy mix with the weeping of those who remembered the first temple.",
+  "n": "The second temple stood on the site of Solomon’s, where the Temple Mount platform is today.",
+  "im": [
+   "ez_dorerebuild",
+   "ez_cedars"
+  ]
+ },
+ {
+  "i": 1414,
+  "t": "Opposition Stops the Work",
+  "p": "Jerusalem",
+  "la": 31.7735,
+  "ln": 35.2357,
+  "r": [
+   [
+    "ezra",
+    4,
+    1,
+    4,
+    24
+   ]
+  ],
+  "rs": "Ezra4:1-24",
+  "s": "Neighbours who offer to help build are refused, and then set out to discourage and frighten Judah; the chapter adds later letters of accusation to Xerxes and Artaxerxes about the city walls, and ends with the temple work stopped until the second year of Darius.",
+  "n": "Jerusalem after the exile was a small city on the ridge south of the Temple Mount.",
+  "im": [
+   "ez_xerxes",
+   "ez_samaria"
+  ]
+ },
+ {
+  "i": 1415,
+  "t": "The Prophets Stir the Builders",
+  "p": "The house of God in Jerusalem",
+  "la": 31.7781,
+  "ln": 35.2354,
+  "r": [
+   [
+    "ezra",
+    5,
+    1,
+    5,
+    17
+   ]
+  ],
+  "rs": "Ezra5:1-17",
+  "s": "Stirred by the prophets Haggai and Zechariah, Zerubbabel and Jeshua start building again; the governor Tattenai asks who authorized it and writes to Darius, quoting the elders’ account of the temple’s history and Cyrus’s decree, and God’s eye keeps the work from being stopped.",
+  "n": "The second temple stood on the site of Solomon’s, where the Temple Mount platform is today.",
+  "im": [
+   "ez_audience",
+   "ez_steps"
+  ]
+ },
+ {
+  "i": 1416,
+  "t": "The Temple Finished and Dedicated",
+  "p": "The house of God in Jerusalem",
+  "la": 31.7781,
+  "ln": 35.2354,
+  "r": [
+   [
+    "ezra",
+    6,
+    1,
+    6,
+    22
+   ]
+  ],
+  "rs": "Ezra6:1-22",
+  "s": "Cyrus’s decree is found at Ecbatana, and Darius orders the temple rebuilt at royal expense; helped by the preaching of Haggai and Zechariah, the elders finish it in the sixth year of Darius, dedicate it with joy and sacrifices for all twelve tribes, and keep the Passover.",
+  "n": "The second temple stood on the site of Solomon’s, where the Temple Mount platform is today.",
+  "im": [
+   "ez_dariusprint",
+   "ez_ecbatana"
+  ]
+ },
+ {
+  "i": 1417,
+  "t": "Ezra Comes to Jerusalem",
+  "p": "Babylon",
+  "la": 32.536,
+  "ln": 44.421,
+  "r": [
+   [
+    "ezra",
+    7,
+    1,
+    7,
+    28
+   ]
+  ],
+  "rs": "Ezra7:1-28",
+  "s": "In the seventh year of Artaxerxes, Ezra the priest and scribe, who had set his heart to study, practise and teach God’s Law, travels from Babylon to Jerusalem with a royal letter granting gold, supplies and authority to appoint judges and teach; he blesses God, whose hand was upon him.",
+  "n": "Babylon lies on the Euphrates south of today’s Baghdad, in Iraq.",
+  "im": [
+   "ez_doreartaxerxes",
+   "ez_artaxtomb"
+  ]
+ },
+ {
+  "i": 1418,
+  "t": "The Journey and the Treasure",
+  "p": "The Ahava Canal in Babylonia (location unknown)",
+  "la": 32.9,
+  "ln": 44.2,
+  "r": [
+   [
+    "ezra",
+    8,
+    1,
+    8,
+    36
+   ]
+  ],
+  "rs": "Ezra8:1-36",
+  "s": "Ezra gathers the returning families at the Ahava Canal, recruits Levites, and, ashamed to ask the king for soldiers after declaring God’s protection, proclaims a fast; God answers, the treasure is entrusted to priests and carried safely to Jerusalem, weighed, recorded, and followed by sacrifices.",
+  "n": "The Ahava Canal was in Babylonia; its location is unknown, and the pin is only a general marker.",
+  "im": [
+   "ez_amiatinus",
+   "ez_euphrates"
+  ]
+ },
+ {
+  "i": 1419,
+  "t": "Ezra’s Prayer of Confession",
+  "p": "The house of God in Jerusalem",
+  "la": 31.7781,
+  "ln": 35.2354,
+  "r": [
+   [
+    "ezra",
+    9,
+    1,
+    9,
+    15
+   ]
+  ],
+  "rs": "Ezra9:1-15",
+  "s": "Told that the people, led by their officials, have intermarried with the idolatrous peoples around them, Ezra tears his clothes and sits appalled; at the evening offering he kneels and confesses the nation’s guilt, marvelling at God’s grace in preserving a remnant and owning that no one can stand before Him.",
+  "n": "The second temple stood on the site of Solomon’s, where the Temple Mount platform is today.",
+  "im": [
+   "ez_doreprayer",
+   "ez_templemount"
+  ]
+ },
+ {
+  "i": 1420,
+  "t": "The People Repent",
+  "p": "The house of God in Jerusalem",
+  "la": 31.7781,
+  "ln": 35.2354,
+  "r": [
+   [
+    "ezra",
+    10,
+    1,
+    10,
+    44
+   ]
+  ],
+  "rs": "Ezra10:1-44",
+  "s": "As Ezra weeps before the temple, the people gather and weep too; Shecaniah declares there is still hope and urges a covenant, and in a rain-soaked assembly the people agree to separate from their foreign wives, with each case examined by local elders over three months.",
+  "n": "The second temple stood on the site of Solomon’s, where the Temple Mount platform is today.",
+  "im": [
+   "ez_moses",
+   "ez_panorama"
+  ]
+ },
+ {
+  "i": 1421,
+  "t": "Nehemiah Weeps and Prays",
+  "p": "The citadel of Susa",
+  "la": 32.19,
+  "ln": 48.25,
+  "r": [
+   [
+    "nehemiah",
+    1,
+    1,
+    1,
+    11
+   ]
+  ],
+  "rs": "Neh1:1-11",
+  "s": "In Susa, Nehemiah hears that Jerusalem’s wall is broken down and its people in disgrace; he weeps, fasts and prays for days, confessing Israel’s sin and his own, claiming God’s promise to gather His people, and asking for favour with the king he serves as cupbearer.",
+  "n": "Susa (Shush) lies in south-west Iran, east of the Tigris; it was a winter capital of the Persian kings.",
+  "im": [
+   "nh_archers",
+   "nh_susa"
+  ]
+ },
+ {
+  "i": 1422,
+  "t": "Sent to Rebuild",
+  "p": "The Valley Gate (approximate)",
+  "la": 31.7722,
+  "ln": 35.2335,
+  "r": [
+   [
+    "nehemiah",
+    2,
+    1,
+    2,
+    20
+   ]
+  ],
+  "rs": "Neh2:1-20",
+  "s": "When the king asks why he is sad, Nehemiah prays and asks to be sent to rebuild Jerusalem; the king grants letters, timber and an escort. In Jerusalem he inspects the ruined walls by night, then calls the people to rebuild, and answers the mockery of Sanballat, Tobiah and Geshem with trust in God.",
+  "n": "The Valley Gate was on the west side of the City of David; gate positions are approximate.",
+  "im": [
+   "nh_dorenehemiah",
+   "nh_rhyton"
+  ]
+ },
+ {
+  "i": 1423,
+  "t": "Everyone Builds a Section",
+  "p": "The Sheep Gate (approximate)",
+  "la": 31.7806,
+  "ln": 35.236,
+  "r": [
+   [
+    "nehemiah",
+    3,
+    1,
+    3,
+    32
+   ]
+  ],
+  "rs": "Neh3:1-32",
+  "s": "Section by section and gate by gate, the chapter records who rebuilt Jerusalem’s wall: priests, goldsmiths, perfumers, merchants, district rulers and their families, many working opposite their own houses, while the nobles of Tekoa refuse to help.",
+  "n": "The Sheep Gate was at the north-east corner near the temple; gate positions are approximate.",
+  "im": [
+   "nh_bruruins",
+   "nh_broadwall"
+  ]
+ },
+ {
+  "i": 1424,
+  "t": "Sword and Trowel",
+  "p": "Jerusalem",
+  "la": 31.7735,
+  "ln": 35.2357,
+  "r": [
+   [
+    "nehemiah",
+    4,
+    1,
+    4,
+    23
+   ]
+  ],
+  "rs": "Neh4:1-23",
+  "s": "Sanballat and Tobiah mock the builders and then plot an attack with the surrounding peoples; Nehemiah prays, posts guards, arms the families, and reminds them to remember the Lord. The people build with a tool in one hand and a weapon in the other, from dawn until the stars come out.",
+  "n": "Nehemiah’s Jerusalem was a small city on the eastern ridge, the City of David, with the temple to the north.",
+  "im": [
+   "nh_schnorrwall",
+   "nh_walls"
+  ]
+ },
+ {
+  "i": 1425,
+  "t": "Justice for the Poor",
+  "p": "Jerusalem",
+  "la": 31.7735,
+  "ln": 35.2357,
+  "r": [
+   [
+    "nehemiah",
+    5,
+    1,
+    5,
+    19
+   ]
+  ],
+  "rs": "Neh5:1-19",
+  "s": "In a famine, poor Jews cry out that they are mortgaging their land and selling their children to pay debts and taxes to richer Jews; Nehemiah rebukes the nobles, has them swear to restore the land and stop charging interest, and records that as governor he refused his own food allowance out of fear of God.",
+  "n": "Nehemiah’s Jerusalem was a small city on the eastern ridge, the City of David, with the temple to the north.",
+  "im": [
+   "nh_nippur",
+   "nh_wheat"
+  ]
+ },
+ {
+  "i": 1426,
+  "t": "The Wall Finished in Fifty-Two Days",
+  "p": "Jerusalem",
+  "la": 31.7735,
+  "ln": 35.2357,
+  "r": [
+   [
+    "nehemiah",
+    6,
+    1,
+    6,
+    19
+   ]
+  ],
+  "rs": "Neh6:1-19",
+  "s": "Nehemiah’s enemies try to lure him away, slander him with an open letter, and hire a prophet to frighten him into hiding in the temple; he refuses each time, prays for strength, and the wall is finished in fifty-two days, so that even the nations see it as God’s work, though some nobles stay tied to Tobiah.",
+  "n": "Nehemiah’s Jerusalem was a small city on the eastern ridge, the City of David, with the temple to the north.",
+  "im": [
+   "nh_elephantine",
+   "nh_wallsnorth"
+  ]
+ },
+ {
+  "i": 1427,
+  "t": "Guarding the City and Counting the People",
+  "p": "Jerusalem",
+  "la": 31.7735,
+  "ln": 35.2357,
+  "r": [
+   [
+    "nehemiah",
+    7,
+    1,
+    7,
+    73
+   ]
+  ],
+  "rs": "Neh7:1-73",
+  "s": "With the gates hung, Nehemiah appoints gatekeepers, singers and Levites, puts faithful men in charge with orders for guarding the gates, and, seeing how few live in the large city, takes up the register of the first returned exiles to enrol the people by family.",
+  "n": "Nehemiah’s Jerusalem was a small city on the eastern ridge, the City of David, with the temple to the north.",
+  "im": [
+   "nh_exile",
+   "nh_cityofdavid"
+  ]
+ },
+ {
+  "i": 1428,
+  "t": "Ezra Reads the Law",
+  "p": "The Water Gate (approximate)",
+  "la": 31.774,
+  "ln": 35.2362,
+  "r": [
+   [
+    "nehemiah",
+    8,
+    1,
+    8,
+    18
+   ]
+  ],
+  "rs": "Neh8:1-18",
+  "s": "At the people’s request Ezra reads the Law aloud from daybreak to noon while Levites explain it; the people weep, but Nehemiah and the Levites tell them to feast because the joy of the LORD is their strength, and they go on to keep the Feast of Tabernacles in booths with great rejoicing.",
+  "n": "The Water Gate was on the east side, above the Gihon spring; gate positions are approximate.",
+  "im": [
+   "nh_dorelaw",
+   "nh_sukkah"
+  ]
+ },
+ {
+  "i": 1429,
+  "t": "The Great Confession",
+  "p": "Jerusalem",
+  "la": 31.7735,
+  "ln": 35.2357,
+  "r": [
+   [
+    "nehemiah",
+    9,
+    1,
+    9,
+    38
+   ]
+  ],
+  "rs": "Neh9:1-38",
+  "s": "Fasting in sackcloth, the people read the Law and confess; the Levites lead a prayer retelling God’s faithfulness from creation and Abraham through the exodus, Sinai, the wilderness and the land, set against Israel’s repeated rebellion, admitting that God has been just and they are now slaves in their own land.",
+  "n": "Nehemiah’s Jerusalem was a small city on the eastern ridge, the City of David, with the temple to the north.",
+  "im": [
+   "nh_moses",
+   "nh_sinai"
+  ]
+ },
+ {
+  "i": 1430,
+  "t": "The Covenant Signed",
+  "p": "The house of God in Jerusalem",
+  "la": 31.7781,
+  "ln": 35.2354,
+  "r": [
+   [
+    "nehemiah",
+    10,
+    1,
+    10,
+    39
+   ]
+  ],
+  "rs": "Neh10:1-39",
+  "s": "Nehemiah, the priests, Levites, leaders and all the people who can understand seal a written covenant to follow God’s Law, promising not to intermarry with the peoples of the land, to keep the Sabbath and the seventh year, and to support the temple with a yearly tax, wood, firstfruits and tithes.",
+  "n": "The second temple stood where the Temple Mount platform is today.",
+  "im": [
+   "nh_scroll",
+   "nh_torah"
+  ]
+ },
+ {
+  "i": 1431,
+  "t": "Filling the Holy City",
+  "p": "Jerusalem",
+  "la": 31.7735,
+  "ln": 35.2357,
+  "r": [
+   [
+    "nehemiah",
+    11,
+    1,
+    11,
+    36
+   ]
+  ],
+  "rs": "Neh11:1-36",
+  "s": "To repopulate Jerusalem, the leaders settle there and one family in ten is chosen by lot to join them, while volunteers are blessed; the chapter lists the families of Judah and Benjamin, the priests, Levites, gatekeepers and singers in the city, and the towns where the rest of the people lived.",
+  "n": "Nehemiah’s Jerusalem was a small city on the eastern ridge, the City of David, with the temple to the north.",
+  "im": [
+   "nh_dunggate",
+   "nh_panorama"
+  ]
+ },
+ {
+  "i": 1432,
+  "t": "The Wall Dedicated with Joy",
+  "p": "The house of God in Jerusalem",
+  "la": 31.7781,
+  "ln": 35.2354,
+  "r": [
+   [
+    "nehemiah",
+    12,
+    1,
+    12,
+    47
+   ]
+  ],
+  "rs": "Neh12:1-47",
+  "s": "After lists of priests and Levites, the wall is dedicated: two great thanksgiving choirs walk the top of the wall in opposite directions and meet at the temple, great sacrifices are offered, and the joy of Jerusalem, men, women and children, is heard far away; stewards are appointed for the tithes.",
+  "n": "The second temple stood where the Temple Mount platform is today.",
+  "im": [
+   "nh_bruprocession",
+   "nh_templemount"
+  ]
+ },
+ {
+  "i": 1433,
+  "t": "Nehemiah’s Final Reforms",
+  "p": "Jerusalem",
+  "la": 31.7735,
+  "ln": 35.2357,
+  "r": [
+   [
+    "nehemiah",
+    13,
+    1,
+    13,
+    31
+   ]
+  ],
+  "rs": "Neh13:1-31",
+  "s": "Returning from the Persian court, Nehemiah finds Tobiah housed in a temple storeroom, the Levites unpaid, the Sabbath turned into a market day, and Jews, even in the high priest’s family, married to foreign women; he throws out Tobiah’s goods, restores the tithes, shuts the gates on the Sabbath, and rebukes the offenders, asking God to remember him.",
+  "n": "Nehemiah’s Jerusalem was a small city on the eastern ridge, the City of David, with the temple to the north.",
+  "im": [
+   "nh_bruking",
+   "nh_night"
+  ]
+ },
+ {
+  "i": 1441,
+  "t": "The King’s Feast and Vashti’s Refusal",
+  "p": "The citadel of Susa",
+  "la": 32.19,
+  "ln": 48.25,
+  "r": [
+   [
+    "esther",
+    1,
+    1,
+    1,
+    22
+   ]
+  ],
+  "rs": "Esth1:1-22",
+  "s": "King Xerxes displays his wealth for 180 days and feasts in Susa; when Queen Vashti refuses his drunken summons to show her beauty, he is furious, and on his advisers’ counsel he removes her by an unchangeable decree and orders every man to rule his own house.",
+  "n": "Susa (Shush) lies in south-west Iran; its palace mound has been excavated since the 1880s.",
+  "im": [
+   "et_dorevashti",
+   "et_susa"
+  ]
+ },
+ {
+  "i": 1442,
+  "t": "Esther Becomes Queen",
+  "p": "The royal palace at Susa",
+  "la": 32.192,
+  "ln": 48.248,
+  "r": [
+   [
+    "esther",
+    2,
+    1,
+    2,
+    23
+   ]
+  ],
+  "rs": "Esth2:1-23",
+  "s": "A search for a new queen brings Esther, a Jewish orphan raised by her cousin Mordecai, into the palace at Susa; keeping her people secret, she wins favour and is crowned queen, and Mordecai uncovers a plot against the king, which is recorded in the royal chronicles.",
+  "n": "The palace of Darius and Xerxes stood on the northern mound of Susa; positions within the site are approximate.",
+  "im": [
+   "et_longesther",
+   "et_archers"
+  ]
+ },
+ {
+  "i": 1443,
+  "t": "Haman’s Plot",
+  "p": "The king’s gate at Susa",
+  "la": 32.191,
+  "ln": 48.252,
+  "r": [
+   [
+    "esther",
+    3,
+    1,
+    3,
+    15
+   ]
+  ],
+  "rs": "Esth3:1-15",
+  "s": "Haman the Agagite is raised above all the princes, and when Mordecai the Jew will not bow to him, he resolves to destroy every Jew in the empire; he casts lots for the day, wins the king’s consent with a slander and a bribe, and sends out a decree of annihilation for the thirteenth of Adar.",
+  "n": "A monumental gatehouse stood east of the palace at Susa; the pin is approximate.",
+  "im": [
+   "et_brugate",
+   "et_xerxes"
+  ]
+ },
+ {
+  "i": 1444,
+  "t": "For Such a Time as This",
+  "p": "The king’s gate at Susa",
+  "la": 32.191,
+  "ln": 48.252,
+  "r": [
+   [
+    "esther",
+    4,
+    1,
+    4,
+    17
+   ]
+  ],
+  "rs": "Esth4:1-17",
+  "s": "Mordecai mourns in sackcloth at the king’s gate and sends Esther the decree, urging her to plead with the king; she answers that to go unsummoned means death, he replies that she may have become queen for such a time as this, and she calls a three-day fast and resolves to go: \"If I perish, I perish.\"",
+  "n": "A monumental gatehouse stood east of the palace at Susa; the pin is approximate.",
+  "im": [
+   "et_millais",
+   "et_megillah"
+  ]
+ },
+ {
+  "i": 1445,
+  "t": "Esther Before the King",
+  "p": "The royal palace at Susa",
+  "la": 32.192,
+  "ln": 48.248,
+  "r": [
+   [
+    "esther",
+    5,
+    1,
+    5,
+    14
+   ]
+  ],
+  "rs": "Esth5:1-14",
+  "s": "After the fast Esther enters the inner court; the king holds out his scepter and offers her up to half the kingdom, but she asks only that he and Haman come to a banquet, and then to a second. Haman leaves delighted, is enraged again by Mordecai at the gate, and on his wife’s advice builds a towering gallows for him.",
+  "n": "The palace of Darius and Xerxes stood on the northern mound of Susa; positions within the site are approximate.",
+  "im": [
+   "et_gentileschi",
+   "et_audience"
+  ]
+ },
+ {
+  "i": 1446,
+  "t": "The Sleepless Night",
+  "p": "The city of Susa",
+  "la": 32.187,
+  "ln": 48.256,
+  "r": [
+   [
+    "esther",
+    6,
+    1,
+    6,
+    14
+   ]
+  ],
+  "rs": "Esth6:1-14",
+  "s": "Unable to sleep, the king has the chronicles read and learns that Mordecai was never rewarded for saving his life; Haman, arriving to ask for Mordecai’s death, is asked how to honour a man and, thinking it is himself, describes royal honours, which he is then ordered to give to Mordecai. His wife foresees his fall.",
+  "n": "The city of Susa lay east of the royal citadel; the pin is approximate.",
+  "im": [
+   "et_doremordecai",
+   "et_behistun"
+  ]
+ },
+ {
+  "i": 1447,
+  "t": "Haman Unmasked",
+  "p": "The royal palace at Susa",
+  "la": 32.192,
+  "ln": 48.248,
+  "r": [
+   [
+    "esther",
+    7,
+    1,
+    7,
+    10
+   ]
+  ],
+  "rs": "Esth7:1-10",
+  "s": "At her second banquet Esther pleads for her own life and her people’s and names Haman as the enemy; the king storms out, returns to find Haman fallen on Esther’s couch, and orders him hanged on the gallows he had built for Mordecai.",
+  "n": "The palace of Darius and Xerxes stood on the northern mound of Susa; positions within the site are approximate.",
+  "im": [
+   "et_rembrandtesther",
+   "et_rhyton"
+  ]
+ },
+ {
+  "i": 1448,
+  "t": "A New Decree",
+  "p": "The citadel of Susa",
+  "la": 32.19,
+  "ln": 48.25,
+  "r": [
+   [
+    "esther",
+    8,
+    1,
+    8,
+    17
+   ]
+  ],
+  "rs": "Esth8:1-17",
+  "s": "Esther receives Haman’s estate and Mordecai the king’s ring, but the death decree cannot be revoked; at Esther’s tearful plea the king lets Mordecai write a second decree allowing the Jews to defend themselves, carried by swift couriers to all 127 provinces, and mourning turns to light, gladness, joy and honour.",
+  "n": "Susa (Shush) lies in south-west Iran; its palace mound has been excavated since the 1880s.",
+  "im": [
+   "et_brurobes",
+   "et_apadana"
+  ]
+ },
+ {
+  "i": 1449,
+  "t": "The Reversal and the Feast of Purim",
+  "p": "The citadel of Susa",
+  "la": 32.19,
+  "ln": 48.25,
+  "r": [
+   [
+    "esther",
+    9,
+    1,
+    9,
+    32
+   ]
+  ],
+  "rs": "Esth9:1-32",
+  "s": "On the day set for their destruction the Jews defend themselves and overcome their enemies, taking no plunder; Haman’s ten sons die. The days that follow become the yearly feast of Purim, days of feasting, joy, gifts to one another and to the poor, established by letters from Mordecai and Esther.",
+  "n": "Susa (Shush) lies in south-west Iran; its palace mound has been excavated since the 1880s.",
+  "im": [
+   "et_gelderpurim",
+   "et_megillah1616"
+  ]
+ },
+ {
+  "i": 1450,
+  "t": "The Greatness of Mordecai",
+  "p": "The citadel of Susa",
+  "la": 32.19,
+  "ln": 48.25,
+  "r": [
+   [
+    "esther",
+    10,
+    1,
+    10,
+    3
+   ]
+  ],
+  "rs": "Esth10:1-3",
+  "s": "The book closes with Xerxes’ empire going on as before and Mordecai the Jew second only to the king, honoured among his people, seeking their good and speaking peace to all his countrymen.",
+  "n": "Susa (Shush) lies in south-west Iran; its palace mound has been excavated since the 1880s.",
+  "im": [
+   "et_lastman",
+   "et_esthertomb"
+  ]
  }
 ]
