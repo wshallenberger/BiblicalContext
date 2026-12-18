@@ -6269,18 +6269,18 @@ init();
   if (document.readyState === 'complete') start(); else window.addEventListener('load', start, { once: true });
 })();
 
-// r227: Read's landing page carries the reading tools in its top bar (reading view, search, notes): the same buttons as in
+// r227: Read's landing page carries the reading tools in its top bar (reading view and search; r230: not notes): the same buttons as in
 // Read's own top bar, moved across while the landing page shows and moved back for the text. And on a computer or iPad a
 // soft, pressed-in label names the section in the top-left corner: Read, Study or Visualize (Home and More have none).
 (function () {
   const hdr = document.querySelector('#screen-booknav .nav-header'), top = document.querySelector('#screen-read .rd-top');
   if (!hdr || !top) return;
   const tools = document.createElement('div'); tools.className = 'nav-tools'; hdr.appendChild(tools);
-  const parts = () => [top.querySelector('.rv-wrap') || tools.querySelector('.rv-wrap'), document.querySelector('[data-search].rd-search'), document.getElementById('rdNotes')].filter(Boolean);
+  const parts = () => [top.querySelector('.rv-wrap') || tools.querySelector('.rv-wrap'), document.querySelector('[data-search].rd-search')].filter(Boolean);   // r230: no notes pencil on the landing page
   let where = 'read';
   function toolsTo(w) {
     if (w === where) return;
-    const p = parts(); if (p.length < 2) return;
+    const p = parts(); if (p.length < 1) return;
     const m = document.getElementById('rdViewMenu'); if (m && !m.hidden) { const b = document.getElementById('rdView'); if (b) b.click(); }
     if (w === 'nav') p.forEach(x => tools.appendChild(x));
     else { const pen = document.getElementById('rdPen'); p.forEach(x => { if (x.id === 'rdNotes') top.appendChild(x); else top.insertBefore(x, pen); }); }
