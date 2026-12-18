@@ -2589,11 +2589,6 @@
      0
     ],
     [
-     27,
-     0,
-     0
-    ],
-    [
      29,
      0,
      0
@@ -2602,6 +2597,11 @@
      32,
      0,
      0
+    ],
+    [
+     27,
+     1,
+     14
     ]
    ],
    "ev": 791,
@@ -2631,6 +2631,52 @@
      13,
      26,
      26
+    ]
+   ]
+  },
+  {
+   "id": "ho_marriage",
+   "s": "divided",
+   "z": 3,
+   "t": "Hosea marries Gomer",
+   "d": "c. 755 BC",
+   "c": "a",
+   "r": "Hosea 1-3",
+   "sum": "In the last years of Jeroboam II the LORD tells Hosea to marry Gomer, whose unfaithfulness pictures Israel’s. Their children are named Jezreel, Lo-ruhamah and Lo-ammi, yet God promises, “I will betroth you to Me forever” (Hosea 2:19).",
+   "ev": 1616,
+   "go": [
+    "hosea",
+    1,
+    1
+   ],
+   "bk": [
+    [
+     27,
+     1,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "ho_charges",
+   "s": "divided",
+   "z": 3,
+   "t": "The LORD’s case against Israel",
+   "d": "c. 750-735 BC",
+   "c": "a",
+   "r": "Hosea 4-7",
+   "sum": "As kings are murdered one after another in Samaria, Hosea brings God’s charge: “There is no truth, no loving devotion, and no knowledge of God in the land” (Hosea 4:1). Israel turns to the calves of Bethel and to foreign powers.",
+   "ev": 1619,
+   "go": [
+    "hosea",
+    4,
+    1
+   ],
+   "bk": [
+    [
+     27,
+     4,
+     7
     ]
    ]
   },
@@ -2691,6 +2737,52 @@
    ]
   },
   {
+   "id": "ho_calves",
+   "s": "divided",
+   "z": 3,
+   "t": "Sowing the wind",
+   "d": "c. 733-725 BC",
+   "c": "a",
+   "r": "Hosea 8-10",
+   "sum": "Israel’s kings run between Egypt and Assyria. “For they sow the wind, and they shall reap the whirlwind” (Hosea 8:7); the calf of Samaria will be carried away.",
+   "ev": 1623,
+   "go": [
+    "hosea",
+    8,
+    1
+   ],
+   "bk": [
+    [
+     27,
+     8,
+     10
+    ]
+   ]
+  },
+  {
+   "id": "ho_love",
+   "s": "divided",
+   "z": 3,
+   "t": "“How could I give you up?”",
+   "d": "c. 725 BC",
+   "c": "a",
+   "r": "Hosea 11-14",
+   "sum": "Before Samaria falls, God remembers calling Israel out of Egypt as a son and cries, “How could I give you up, O Ephraim?” (Hosea 11:8). The book ends with an invitation: “Return, O Israel, to the LORD your God” (Hosea 14:1).",
+   "ev": 1626,
+   "go": [
+    "hosea",
+    11,
+    1
+   ],
+   "bk": [
+    [
+     27,
+     11,
+     14
+    ]
+   ]
+  },
+  {
    "id": "assyria",
    "s": "divided",
    "z": 1,
@@ -2704,6 +2796,11 @@
      11,
      17,
      17
+    ],
+    [
+     27,
+     13,
+     13
     ]
    ],
    "ev": 1327,
@@ -3060,6 +3157,29 @@
    ]
   },
   {
+   "id": "dn_taken",
+   "s": "divided",
+   "z": 3,
+   "t": "Daniel and his friends taken to Babylon",
+   "d": "605 BC",
+   "c": "a",
+   "r": "Daniel 1-2",
+   "sum": "After Nebuchadnezzar besieged Jerusalem, young nobles of Judah were taken to Babylon. “But Daniel made up his mind that he would not defile himself with the king’s food or wine” (Daniel 1:8). God gave him the meaning of the king’s dream of a great statue.",
+   "ev": 1601,
+   "go": [
+    "daniel",
+    1,
+    1
+   ],
+   "bk": [
+    [
+     26,
+     1,
+     2
+    ]
+   ]
+  },
+  {
    "id": "jeremiah",
    "s": "divided",
    "z": 2,
@@ -3103,11 +3223,6 @@
      25
     ],
     [
-     26,
-     0,
-     0
-    ],
-    [
      18,
      137,
      137
@@ -3136,6 +3251,11 @@
      25,
      1,
      48
+    ],
+    [
+     26,
+     1,
+     12
     ]
    ]
   },
@@ -3484,6 +3604,52 @@
    ]
   },
   {
+   "id": "dn_tree",
+   "s": "exile",
+   "z": 3,
+   "t": "Nebuchadnezzar humbled",
+   "d": "Late in Nebuchadnezzar’s reign",
+   "c": "a",
+   "r": "Daniel 3-4",
+   "sum": "Daniel’s friends survive the fiery furnace, and the proud king is driven out to live like a beast until he confesses that “He is able to humble those who walk in pride” (Daniel 4:37).",
+   "ev": 1604,
+   "go": [
+    "daniel",
+    4,
+    1
+   ],
+   "bk": [
+    [
+     26,
+     3,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "dn_beasts",
+   "s": "exile",
+   "z": 3,
+   "t": "Daniel’s visions of the beasts and the Son of Man",
+   "d": "c. 553-551 BC",
+   "c": "a",
+   "r": "Daniel 7-8",
+   "sum": "In Belshazzar’s reign Daniel sees four beasts rise from the sea and “One like the Son of Man coming with the clouds of heaven” (Daniel 7:13), then a ram and a goat.",
+   "ev": 1607,
+   "go": [
+    "daniel",
+    7,
+    1
+   ],
+   "bk": [
+    [
+     26,
+     7,
+     8
+    ]
+   ]
+  },
+  {
    "id": "daniel",
    "s": "exile",
    "z": 2,
@@ -3496,7 +3662,7 @@
     [
      26,
      1,
-     6
+     12
     ]
    ]
   },
@@ -3520,6 +3686,52 @@
      22,
      40,
      48
+    ]
+   ]
+  },
+  {
+   "id": "dn_feast",
+   "s": "exile",
+   "z": 3,
+   "t": "The writing on the wall; Babylon falls",
+   "d": "539 BC",
+   "c": "a",
+   "r": "Daniel 5",
+   "sum": "At Belshazzar’s feast a hand writes on the wall; Daniel reads it: “TEKEL means that you have been weighed on the scales and found deficient” (Daniel 5:27). That night Babylon fell to the Medes and Persians.",
+   "ev": 1605,
+   "go": [
+    "daniel",
+    5,
+    1
+   ],
+   "bk": [
+    [
+     26,
+     5,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "dn_lions",
+   "s": "exile",
+   "z": 3,
+   "t": "Daniel in the lions’ den; the seventy weeks",
+   "d": "c. 539-538 BC",
+   "c": "a",
+   "r": "Daniel 6, 9",
+   "sum": "Under Darius the Mede, Daniel keeps praying towards Jerusalem and is thrown to the lions, but “My God sent His angel and shut the mouths of the lions” (Daniel 6:22). Reading Jeremiah, he prays for Jerusalem and Gabriel brings the prophecy of seventy weeks.",
+   "ev": 1606,
+   "go": [
+    "daniel",
+    6,
+    1
+   ],
+   "bk": [
+    [
+     26,
+     6,
+     9
     ]
    ]
   },
@@ -3559,6 +3771,29 @@
     "ezra",
     1,
     1
+   ]
+  },
+  {
+   "id": "dn_tigris",
+   "s": "exile",
+   "z": 3,
+   "t": "Daniel’s last vision by the Tigris",
+   "d": "c. 536 BC",
+   "c": "a",
+   "r": "Daniel 10-12",
+   "sum": "In the third year of Cyrus a man in linen tells Daniel of kings to come and of the end, when “many who sleep in the dust of the earth will awake” (Daniel 12:2).",
+   "ev": 1610,
+   "go": [
+    "daniel",
+    10,
+    1
+   ],
+   "bk": [
+    [
+     26,
+     10,
+     12
+    ]
    ]
   },
   {
