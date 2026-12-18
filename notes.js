@@ -357,8 +357,8 @@
     if (typing && typing.type) typing = false;
     var t = $('ntBody'), mir = $('ntMir'), gh = $('ntGhost'), n = cur && byId(cur); if (!t || !mir || !n) return;
     var txt = t.value, focused = document.activeElement === t;
-    var pos = focused ? t.selectionEnd : txt.length; if (focused) lastPos = pos;
-    var sp = refSpans(txt), h = '', at = 0, inRef = null;
+    var pos = focused ? t.selectionEnd : (lastPos == null ? txt.length : Math.min(lastPos, txt.length)); if (focused) lastPos = pos;
+    var sp = refSpans(txt), h = '', at = 0, inRef = null, near = nearRef(txt, pos, sp);
     sp.forEach(function (x) {
       if (focused && pos >= x.s && pos <= x.e) inRef = x;
       h += piece(at, x.s) + '<mark>' + piece(x.s, x.e) + '</mark>'; at = x.e;
@@ -372,43 +372,79 @@
     mir.innerHTML = h;
     var list = ghostRefs(n), bits = '';
     if (inRef) bits += '<button type="button" class="ng-open" data-open="' + esc(inRef.k) + '">Open ' + esc(refLabel(inRef.k)) + ' \u203a</button>';
-    if (inRef && vtextOk(inRef, txt)) bits += '<button type="button" class="ng-open ng-vt" data-vtext="' + esc(inRef.k) + '" data-at="' + inRef.e + '">+ Verse text</button>';
-    bits += list.map(function (r) { return '<span class="ng-s"><button type="button" class="ng-add" data-ins="' + esc(r) + '">+ ' + esc(refLabel(r)) + '</button><button type="button" class="ng-x" data-no="' + esc(r) + '" aria-label="Not this one">\u00d7</button></span>'; }).join('');
-    if (!bits || typing === true) { gh.hidden = true; gh.innerHTML = ''; return; }
-    gh.innerHTML = bits; gh.hidden = false;
+    if (near && vtextOk(near, txt)) bits += '<button type="button" class="ng-open ng-vt" data-vtext="' + esc(near.k) + '" data-at="' + near.e + '">+ Verse text</button>';
+    bits += list.map(function (r) { return '<span class="ng-s"><button type="button" class="ng-add" data-ins="' + esc(r) + '">+ ' + esc(refLabel(r)) + '</button>' + (String(r).split(':')[2] ? '<button type="button" class="ng-add ng-wt" data-inst="' + esc(r) + '" title="Add it with the words of the verse">+ text</button>' : '') + '<button type="button" class="ng-x" data-no="' + esc(r) + '" aria-label="Not this one">\u00d7</button></span>'; }).join('');
+    if (!bits || typing === true) { gh.hidden = true; gh.innerHTML = ''; gh._bits = ''; return; }
+    if (gh._bits !== bits) { gh.innerHTML = bits; gh._bits = bits; }      // r237: the same buttons stay, so a click that is being pressed still lands
+    gh.hidden = false;
     var cm = mir.querySelector('.nt-cm'), lh = parseFloat(getComputedStyle(t).lineHeight) || 26;
     var top = (cm ? cm.offsetTop : t.offsetHeight - 50) + lh + 2, w = $('ntBw').clientWidth, gw = gh.offsetWidth;
     var left = Math.max(10, Math.min((cm ? cm.offsetLeft : 15) - 4, w - gw - 10));
     gh.style.top = top + 'px'; gh.style.left = left + 'px';
   }
-  // r236: "+ Verse text" next to a reference the cursor is in: the words of the verse (or a short range) go in under it
-  function vtextOk(x, txt) {
-    var p = String(x.k).split(':'); if (!p[2]) return false;                        // a whole chapter is too long
-    var ab = p[2].split('-'); if (ab[1] && Number(ab[1]) - Number(ab[0]) > 11) return false;
-    return !(vtextDone[x.k] && txt.slice(x.e).indexOf('\n' + vtextDone[x.k]) === 0);   // not again once the words are in
+  // r236/r237: the words of a verse go into a note from "+ Verse text" (cursor in a reference, just after it on the same line,
+  // or on the empty line under it) or from "+ text" on a faded verse. A verse added just after another one from the same
+  // chapter joins it as a range (Romans 9:5 then 9:6 makes Romans 9:5-6); one added on a line of its own is written in full.
+  var vcache = {};
+  function chapterVerses(k, cb) {      // the BSB verses of a chapter, fetched once
+    var p = String(k).split(':'), ck = p[0] + ':' + p[1];
+    if (vcache[ck]) { cb(vcache[ck]); return; }
+    fetch('data/' + p[0] + '/' + p[1] + '.json').then(function (r) { return r.json(); }).then(function (d) { vcache[ck] = d.verses || []; cb(vcache[ck]); })
+      .catch(function () { status('Could not load that verse'); });
   }
-  var vtextDone = {};
+  function rangeOf(k) { var p = String(k).split(':'); if (!p[2]) return null; var ab = p[2].split('-'); return [Number(ab[0]), Number(ab[1] || ab[0])]; }
+  function wordsFor(k, vs) {
+    var r = rangeOf(k); if (!r) return '';
+    return vs.filter(function (v) { return v.num >= r[0] && v.num <= r[1]; })
+      .map(function (v) { return (r[1] > r[0] ? v.num + ' ' : '') + String(v.text).trim(); }).join(' ');
+  }
+  function nearRef(txt, pos, sp) {     // the reference the cursor is in, just after (same line), or on the empty line under
+    var i, x;
+    for (i = 0; i < sp.length; i++) { x = sp[i]; if (pos >= x.s && pos <= x.e) return x; }
+    for (i = sp.length - 1; i >= 0; i--) { x = sp[i]; if (x.e <= pos) { if (/^[ \t,;]*$/.test(txt.slice(x.e, pos))) return x; break; } }
+    var ls = txt.lastIndexOf('\n', pos - 1) + 1, le = txt.indexOf('\n', pos); if (le < 0) le = txt.length;
+    if (ls === 0 || /\S/.test(txt.slice(ls, le))) return null;
+    for (i = sp.length - 1; i >= 0; i--) { x = sp[i]; if (x.e <= ls - 1) return /^[ \t,;]*$/.test(txt.slice(x.e, ls - 1)) ? x : null; }
+    return null;
+  }
+  function vtextOk(x, txt) {
+    var r = rangeOf(x.k); if (!r || r[1] - r[0] > 11) return false;     // a whole chapter, or a long passage, is too much
+    var p = String(x.k).split(':'), vs = vcache[p[0] + ':' + p[1]];
+    if (!vs) { chapterVerses(x.k, function () {}); return true; }
+    var w = wordsFor(x.k, vs); if (!w) return false;
+    return txt.slice(x.e).replace(/^[ \t]*\n/, '').indexOf(w.slice(0, 40)) !== 0;   // not again once the words are under it
+  }
   function addVerseText(k, at) {
-    var p = String(k).split(':'), ab = p[2].split('-'), a = Number(ab[0]), z = Number(ab[1] || ab[0]);
-    fetch('data/' + p[0] + '/' + p[1] + '.json').then(function (r) { return r.json(); }).then(function (d) {
-      var vs = (d.verses || []).filter(function (v) { return v.num >= a && v.num <= z; });
-      if (!vs.length) return;
-      var words = vs.map(function (v) { return (z > a ? v.num + ' ' : '') + String(v.text).trim(); }).join(' ');
+    chapterVerses(k, function (vs) {
+      var words = wordsFor(k, vs); if (!words) return;
       var t = $('ntBody'), n = cur && byId(cur); if (!t || !n) return;
       var val = t.value; at = Math.min(Number(at), val.length);
-      var after = val.slice(at), add = '\n' + words + (/^[ \t]*\n/.test(after) ? '' : '\n');
-      t.value = val.slice(0, at) + add + after.replace(/^[ \t]+/, ''); lastPos = at + add.length;   // the cursor goes to the line under the words
-      vtextDone[k] = words.slice(0, 20);
+      var after = val.slice(at).replace(/^[ \t,;]+(?=\n|$)/, ''), add = '\n' + words + (/^\n/.test(after) ? '' : '\n');
+      after = after.replace(/^[ \t]+/, ''); t.value = val.slice(0, at) + add + after; lastPos = at + add.length + (/^\n/.test(after) ? 1 : 0);   // the cursor goes to the line under the words
       try { t.focus({ preventScroll: true }); t.setSelectionRange(lastPos, lastPos); } catch (e) {}
       grow(); saveNow(); paintBody();
-    }).catch(function () { status('Could not load that verse'); });
+    });
   }
-  function insertRef(r) {
+  function insertRef(r, withText) {
     var t = $('ntBody'), n = cur && byId(cur); if (!t || !n) return;
     var v = t.value, p = lastPos == null ? v.length : Math.min(lastPos, v.length);
-    var before = v.slice(0, p), lab = refLabel(r);
-    var add = (before && !/\s$/.test(before) ? ' ' : '') + lab + (/^\s/.test(v.slice(p)) ? '' : ' ');
-    t.value = before + add + v.slice(p); lastPos = p + add.length;
+    var sp = refSpans(v), prev = null, i;
+    for (i = sp.length - 1; i >= 0; i--) if (sp[i].e <= p) { if (/^[ \t,;]*$/.test(v.slice(sp[i].e, p))) prev = sp[i]; break; }
+    var a = rangeOf(r), pk = prev && String(prev.k).split(':'), rk = String(r).split(':'), b = prev && rangeOf(prev.k);
+    if (!withText && prev && a && b && pk[0] === rk[0] && pk[1] === rk[1] && a[0] <= b[1] + 1 && a[1] >= b[0] - 1) {
+      // just after a verse from the same chapter, and next to it: one range (Romans 9:5 + 9:6 = Romans 9:5-6)
+      var lo = Math.min(a[0], b[0]), hi = Math.max(a[1], b[1]), old = v.slice(prev.s, prev.e);
+      var m = old.match(/^([\s\S]*?\d+\s*[:.]\s*)\d+(?:\s*[-–]\s*\d+)?$/);
+      var rep = (m ? m[1] : refLabel(rk[0] + ':' + rk[1]) + ':') + lo + (hi > lo ? '-' + hi : '');
+      t.value = v.slice(0, prev.s) + rep + v.slice(prev.e); lastPos = p + rep.length - old.length;
+    } else {
+      var lab = refLabel(r), add, cut = prev && !withText ? prev.e : p;      // next to a reference: '; ' between them
+      var before = v.slice(0, cut), rest = v.slice(p);
+      if (withText) add = (before && !/\n\s*$/.test(before) ? '\n' : '') + lab;                  // a line of its own, words under it
+      else add = (prev ? '; ' : (before && !/\s$/.test(before) ? ' ' : '')) + lab + (/^\s/.test(rest) ? '' : ' ');
+      t.value = before + add + rest; lastPos = cut + add.length;
+      if (withText) { var e2 = lastPos; try { t.focus({ preventScroll: true }); } catch (x) {} grow(); saveNow(); addVerseText(r, e2); return; }
+    }
     try { t.focus({ preventScroll: true }); t.setSelectionRange(lastPos, lastPos); } catch (e) {}
     grow(); saveNow(); paintBody();
   }
@@ -470,6 +506,7 @@
 
   function wire() {
     var w = $('ntWrap'); if (!w || w._w) return; w._w = true;
+    w.addEventListener('mousedown', function (e) { if (e.target.closest && e.target.closest('.nt-ghost')) e.preventDefault(); });   // r237: keep the cursor in the note
     w.addEventListener('click', function (e) {
       var b;
       if (e.target.closest('[data-new]')) { if (view === 'edit') { if (writeId) handOff(); var ne = cur && byId(cur); if (ne && isEmpty(ne)) remove(ne.id); } go('new'); return; }
@@ -501,6 +538,7 @@
       if ((b = e.target.closest('[data-open]'))) { if (saveT) saveNow(); openRef(b.dataset.open); return; }
       if (!n2) return;
       if ((b = e.target.closest('[data-vtext]'))) { addVerseText(b.dataset.vtext, b.dataset.at); return; }
+      if ((b = e.target.closest('[data-inst]'))) { insertRef(b.dataset.inst, true); return; }
       if ((b = e.target.closest('[data-ins]'))) { insertRef(b.dataset.ins); return; }
       if ((b = e.target.closest('.nt-ghost [data-no]'))) {
         var rn = b.dataset.no;

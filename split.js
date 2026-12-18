@@ -37,6 +37,34 @@
   menu.className = 'split-menu'; menu.id = 'splitMenu'; menu.hidden = true; menu.setAttribute('role', 'dialog'); menu.setAttribute('aria-label', 'Layout');
   ph.appendChild(btn); ph.appendChild(menu);
 
+  // r237: on a computer with room beside the app, the layout button sits out in the right margin so it never covers
+  // the text; with no margin (an iPad, or a narrow window) it stays inside at the bottom right. While the Verse Inspector
+  // has slid in over the margin, the button steps aside (fades) until it closes.
+  function placeBtn() {
+    if (!can()) return;
+    var pr = ph.getBoundingClientRect(), m = window.innerWidth - pr.right, size = btn.offsetWidth || 62;
+    var glide = ph.classList.contains('vi-glide') && ph.classList.contains('side-open');
+    var out = m >= size + 20 || (glide && btn.parentNode === document.body);
+    if (out) {
+      if (btn.parentNode !== document.body) document.body.appendChild(btn);
+      if (!glide) btn.style.left = Math.round(pr.right + (m - size) / 2) + 'px';
+      btn.classList.add('lb-out');
+    } else {
+      if (btn.parentNode !== ph) ph.insertBefore(btn, menu);
+      btn.style.left = ''; btn.classList.remove('lb-out');
+    }
+    btn.classList.toggle('lb-hide', out && glide);
+    root.classList.toggle('lb-out', out);
+    btn.classList.toggle('lay-on', S.on || studyOn());
+  }
+  var placeT = 0;
+  function placeSoon() { clearTimeout(placeT); placeBtn(); placeT = setTimeout(placeBtn, 480); }   // again once a slide has finished
+  window.addEventListener('resize', placeSoon);
+  if (window.MutationObserver) {
+    new MutationObserver(placeSoon).observe(ph, { attributes: true, attributeFilter: ['class'] });
+    new MutationObserver(placeSoon).observe(root, { attributes: true, attributeFilter: ['class'] });
+  }
+
   function opts(sel) {
     return VIEWS.filter(function (v) { return $('screen-' + v[0]); }).map(function (v) {
       return '<option value="' + v[0] + '"' + (v[0] === sel ? ' selected' : '') + '>' + v[1] + '</option>';
@@ -168,7 +196,7 @@
       s.classList.toggle('pane-r', on && n === S.r);
       s.classList.toggle('pane-front', on && n === S[S.f]);
     });
-    placeSheet(); placeNavs();
+    placeSheet(); placeNavs(); placeSoon();
     clearTimeout(apply._t); apply._t = setTimeout(function () { window.dispatchEvent(new Event('resize')); try { if (window.mapMain) mapMain.resize(); } catch (e) {} }, 60);
   }
 

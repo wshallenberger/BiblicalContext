@@ -5050,7 +5050,11 @@
   html.split-ok .split-btn{ width:calc(var(--cs, 52px) + 10px); height:calc(var(--cs, 52px) + 10px); right:16px; bottom:calc(var(--pb, 14px) - 5px + env(safe-area-inset-bottom,0px)); }
   html.split-ok .phone.vi-glide .split-btn{ transition:right .42s cubic-bezier(.2,.8,.25,1); }
   html.split-ok .phone.vi-glide.side-open .split-btn{ right:calc(var(--vi-cover, 0px) + 16px); }
-  html.split-ok .phone.split .split-btn{ color:var(--gold); border-color:var(--gold); }
+  html.split-ok .phone.split .split-btn, html.split-ok .split-btn.lay-on{ color:var(--gold); border-color:var(--gold); }
+  /* r237: out in the right margin beside the app (split.js placeBtn) */
+  html.split-ok .split-btn.lb-out{ position:fixed; right:auto; z-index:20; transition:opacity .2s ease; }
+  html.split-ok .split-btn.lb-hide{ opacity:0; pointer-events:none; }
+  html.split-ok.lb-out .split-menu:not([hidden]){ right:14px; }
   html.split-ok .split-menu:not([hidden]){ display:block; position:absolute; right:14px; bottom:calc(var(--cs, 52px) + var(--pb, 14px) + 22px); z-index:30; width:300px; padding:14px 16px 12px;
     background:var(--ink-raised); border:1px solid var(--line); border-radius:18px; box-shadow:0 18px 44px -12px rgba(var(--shadow-rgb),.4); }
   html.split-ok.zoomed .screen-area, html.split-ok.zoomed .sheet.sx > *{ zoom:var(--uz, 1); }
@@ -5353,7 +5357,7 @@
   html.tab-side .phone.study.nd-side .sheet.sx{ top:calc(var(--ndsp) * 100% + 40px); border-top:0; border-radius:0; }
   .phone.study.st-dive .sheet.sx{ visibility:hidden; pointer-events:none; }
   html.split-ok .phone.study .split-btn{ right:calc(var(--ndw) + 16px); }
-  html.split-ok .phone.study .split-menu:not([hidden]){ right:calc(var(--ndw) + 14px); }
+  html.split-ok:not(.lb-out) .phone.study .split-menu:not([hidden]){ right:calc(var(--ndw) + 14px); }
   .split-menu .sm-seg.sm-seg3{ grid-template-columns:1fr 1fr 1fr; }
   .split-menu .sm-seg.sm-seg3 button{ font-size:12px; }
   .nd-style{ position:absolute; z-index:40; width:min(300px, calc(100% - 16px)); box-sizing:border-box; padding:12px 14px 14px; border:1px solid var(--line); border-radius:14px; background:var(--ink-raised); box-shadow:0 14px 34px rgba(var(--shadow-rgb),.22); }
