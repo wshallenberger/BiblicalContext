@@ -2334,6 +2334,29 @@
    "n": "Tradition places the book with Solomon. Many scholars date it after the exile, about 450-250 BC; a copy from Qumran dates to about 175-150 BC."
   },
   {
+   "id": "sg_song",
+   "s": "kingdom",
+   "z": 3,
+   "t": "The Song of Songs",
+   "d": "Traditionally c. 970-930 BC",
+   "c": "a",
+   "r": "Song of Solomon 1-8",
+   "sum": "“This is Solomon’s Song of Songs” (Song of Solomon 1:1): love poems of a bride and her beloved, ending, “love is as strong as death” (Song of Solomon 8:6). Tradition places the book with Solomon; the title can also mean ‘for’ or ‘about’ him, and many scholars date the collection later.",
+   "ev": 1461,
+   "go": [
+    "song-of-solomon",
+    1,
+    1
+   ],
+   "bk": [
+    [
+     21,
+     1,
+     8
+    ]
+   ]
+  },
+  {
    "id": "split",
    "s": "divided",
    "z": 1,

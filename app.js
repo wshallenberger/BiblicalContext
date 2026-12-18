@@ -4781,6 +4781,10 @@ const MAP_STORIES = [
     key: [588, 589, 590, 591, 592],
     short: [588, 589, 592],
     blurb: 'The Teacher, “the son of David, king in Jerusalem,” searches everything done under the sun. The book names no place but Jerusalem, so every pin stands there: on the City of David, and near the Temple Mount for the “house of God” (5:1). Numbers show the order of the book.' },
+  { id: 'songofsolomon', name: 'Song of Solomon', color: '#8a3e52', ready: true, match: e => typeof e.i === 'number' && e.i > 1460 && e.i <= 1470 && !e.bg,
+    key: Array.from({ length: 8 }, (_, k) => 1461 + k),
+    short: [1461, 1462, 1463, 1464, 1466, 1468],
+    blurb: 'All 8 chapters. The Song is poetry, not a journey, and most of its scenes name no place; those are pinned on Jerusalem, whose daughters the bride addresses. But its pictures range over the whole land: henna from En-gedi by the Dead Sea, a wildflower of the Sharon plain, the snows of Hermon, Tirzah in the northern hills and the head of Mount Carmel. Numbers show the order of the book.' },
 ];
 // number shown on a pin or list row: its place in the story that is switched on (the Gospel events keep their own numbers)
 function mapNo(e) {
@@ -4895,7 +4899,10 @@ const MAP_PERIODS = [
   { n: 'Psalms: 126-150 (to the end)', a: 658, b: 668 },
   { n: 'Proverbs: Solomon’s court and the words of the wise (1-24)', a: 580, b: 583 },
   { n: 'Proverbs: Hezekiah’s men, Agur and Lemuel (25-31)', a: 584, b: 587 },
-  { n: 'Ecclesiastes: the Teacher (1-12)', a: 588, b: 592 }
+  { n: 'Ecclesiastes: the Teacher (1-12)', a: 588, b: 592 },
+  { n: 'Song of Solomon: courtship (1-2)', a: 1461, b: 1462 },
+  { n: 'Song of Solomon: the wedding (3-4)', a: 1463, b: 1464 },
+  { n: 'Song of Solomon: love lost, found and sealed (5-8)', a: 1465, b: 1468 }
 ];
 let mapShown = [];       // events currently on the map (after filters)
 let mapSelId = null;
@@ -5048,7 +5055,7 @@ function mapRangeLabel() {
   if (bar) { bar.style.left = ((mapF.from - 1) / span * 100) + '%'; bar.style.right = (100 - (Math.min(mapF.to, mapMaxI) - 1) / span * 100) + '%'; }
 }
 const MAP_STORY_GROUPS = [
-  { k: 'ot', n: 'Old Testament', ids: ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 'joshua', 'judges', 'ruth', 'samuel1', 'samuel2', 'kings1', 'kings2', 'chronicles1', 'chronicles2', 'ezra', 'nehemiah', 'esther', 'job', 'psalms', 'proverbs', 'ecclesiastes', 'isaiah'] },
+  { k: 'ot', n: 'Old Testament', ids: ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 'joshua', 'judges', 'ruth', 'samuel1', 'samuel2', 'kings1', 'kings2', 'chronicles1', 'chronicles2', 'ezra', 'nehemiah', 'esther', 'job', 'psalms', 'proverbs', 'ecclesiastes', 'songofsolomon', 'isaiah'] },
   { k: 'jesus', n: 'Jesus and the early church', ids: ['jesus', 'acts', 'paul'] },
   { k: 'paul', n: 'Paul’s letters', ids: ['romans', '1cor', '2cor', 'gal', 'eph', 'phil', 'col', 'th1', 'th2', 'tim1', 'tim2', 'titus', 'philemon'] },
   { k: 'other', n: 'Hebrews to Revelation', ids: ['hebrews', 'james', '1peter', '2peter', '1john', '2john', '3john', 'jude', 'revelation'] }
