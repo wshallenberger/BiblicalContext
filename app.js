@@ -4783,6 +4783,10 @@ const MAP_STORIES = [
     key: Array.from({ length: 52 }, (_, k) => 1481 + k),
     short: [1481, 1487, 1491, 1493, 1498, 1499, 1500, 1504, 1506, 1509, 1511, 1512, 1516, 1518, 1519, 1520, 1521, 1523, 1524, 1526, 1528, 1529, 1530, 1531, 1532],
     blurb: 'All 52 chapters. Jeremiah spent almost his whole life in and around Jerusalem, so most pins stand there: at the temple gate where he preached, the Valley of Hinnom where he smashed the jar, and the court of the guard where he was held. Others mark his home at Anathoth, Ramah and Mizpah after the city fell, and Tahpanhes in Egypt, where he was taken. The oracles on the nations (46-51) are pinned on the land each one names, from Carchemish and the Philistine coast to Moab, Edom and Babylon. Numbers follow the order of the book, which is not the order of events.' },
+  { id: 'lamentations', name: 'Lamentations', color: '#5a5560', ready: true, match: e => typeof e.i === 'number' && e.i > 1540 && e.i <= 1550 && !e.bg,
+    key: [1541, 1542, 1543, 1544, 1545],
+    short: [1541, 1542, 1543, 1544, 1545],
+    blurb: 'All 5 chapters. The five laments mourn one city, so most pins stand in Jerusalem: the widowed city of chapter 1, the burned temple of chapter 2, and Mount Zion, “patrolled by foxes,” at the end. Chapter 4 is pinned at Bozrah in Edom, the brother nation that rejoiced at Jerusalem’s fall. Numbers show the order of the book.' },
   { id: 'psalms', name: 'Psalms', color: '#4f6f8f', ready: true, match: e => typeof e.i === 'number' && e.i > 592 && e.i <= 668 && !e.bg,
     key: [593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643, 644, 645, 646, 647, 648, 649, 650, 651, 652, 653, 654, 655, 656, 657, 658, 659, 660, 661, 662, 663, 664, 665, 666, 667, 668],
     short: [593, 594, 597, 600, 602, 604, 607, 610, 611, 615, 617, 619, 621, 623, 625, 628, 630, 632, 636, 637, 640, 642, 645, 646, 649, 652, 654, 656, 657, 658, 661, 664, 666, 668],
@@ -4914,6 +4918,7 @@ const MAP_PERIODS = [
   { n: 'Jeremiah: after the fall, to Egypt (40-45)', a: 1520, b: 1525 },
   { n: 'Jeremiah: the nations and Babylon (46-51)', a: 1526, b: 1531 },
   { n: 'Jeremiah: the fall retold (52)', a: 1532, b: 1532 },
+  { n: 'Lamentations: Jerusalem mourned (1-5)', a: 1541, b: 1545 },
   { n: 'Psalms: Book One, 1-20', a: 593, b: 598 },
   { n: 'Psalms: Book One, 21-40', a: 599, b: 605 },
   { n: 'Psalms: 41-60 (into Book Two)', a: 606, b: 617 },
@@ -5079,7 +5084,7 @@ function mapRangeLabel() {
   if (bar) { bar.style.left = ((mapF.from - 1) / span * 100) + '%'; bar.style.right = (100 - (Math.min(mapF.to, mapMaxI) - 1) / span * 100) + '%'; }
 }
 const MAP_STORY_GROUPS = [
-  { k: 'ot', n: 'Old Testament', ids: ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 'joshua', 'judges', 'ruth', 'samuel1', 'samuel2', 'kings1', 'kings2', 'chronicles1', 'chronicles2', 'ezra', 'nehemiah', 'esther', 'job', 'psalms', 'proverbs', 'ecclesiastes', 'songofsolomon', 'isaiah', 'jeremiah'] },
+  { k: 'ot', n: 'Old Testament', ids: ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 'joshua', 'judges', 'ruth', 'samuel1', 'samuel2', 'kings1', 'kings2', 'chronicles1', 'chronicles2', 'ezra', 'nehemiah', 'esther', 'job', 'psalms', 'proverbs', 'ecclesiastes', 'songofsolomon', 'isaiah', 'jeremiah', 'lamentations'] },
   { k: 'jesus', n: 'Jesus and the early church', ids: ['jesus', 'acts', 'paul'] },
   { k: 'paul', n: 'Paul’s letters', ids: ['romans', '1cor', '2cor', 'gal', 'eph', 'phil', 'col', 'th1', 'th2', 'tim1', 'tim2', 'titus', 'philemon'] },
   { k: 'other', n: 'Hebrews to Revelation', ids: ['hebrews', 'james', '1peter', '2peter', '1john', '2john', '3john', 'jude', 'revelation'] }
