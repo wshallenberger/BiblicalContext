@@ -1937,6 +1937,11 @@
      9,
      2,
      5
+    ],
+    [
+     12,
+     10,
+     12
     ]
    ],
    "ev": 1222,
@@ -1989,6 +1994,11 @@
      9,
      6,
      6
+    ],
+    [
+     12,
+     13,
+     16
     ]
    ]
   },
@@ -2098,6 +2108,11 @@
      9,
      7,
      7
+    ],
+    [
+     12,
+     17,
+     17
     ]
    ],
    "ev": 1228,
@@ -2155,6 +2170,34 @@
      9,
      24,
      24
+    ],
+    [
+     12,
+     21,
+     21
+    ]
+   ]
+  },
+  {
+   "id": "ca_prep",
+   "s": "kingdom",
+   "z": 3,
+   "t": "David prepares for the temple",
+   "d": "c. 975 BC",
+   "c": "a",
+   "r": "1 Chronicles 22-29",
+   "sum": "David chooses Ornan’s threshing floor as the site, gathers stone, cedar, bronze, gold and silver, organizes the priests, Levites, singers and gatekeepers, and hands Solomon the plans: “Be strong and courageous, and do it” (1 Chronicles 28:20).",
+   "ev": 1362,
+   "go": [
+    "1-chronicles",
+    22,
+    1
+   ],
+   "bk": [
+    [
+     12,
+     22,
+     29
     ]
    ]
   },
@@ -2736,6 +2779,11 @@
      18,
      137,
      137
+    ],
+    [
+     12,
+     9,
+     9
     ]
    ]
   },
@@ -2910,6 +2958,29 @@
      14,
      7,
      10
+    ]
+   ]
+  },
+  {
+   "id": "ca_written",
+   "s": "exile",
+   "z": 3,
+   "t": "Chronicles retells Israel’s story",
+   "d": "c. 450-350 BC",
+   "c": "a",
+   "r": "1 Chronicles 1-9",
+   "sum": "For the families back from Babylon, Chronicles traces God’s people from Adam to their own day and retells the reign of David and the kings of Judah around the temple: “If you seek Him, He will be found by you” (1 Chronicles 28:9).",
+   "ev": 1349,
+   "go": [
+    "1-chronicles",
+    9,
+    1
+   ],
+   "bk": [
+    [
+     12,
+     1,
+     9
     ]
    ]
   },

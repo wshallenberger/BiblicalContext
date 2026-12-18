@@ -4745,6 +4745,10 @@ const MAP_STORIES = [
     key: Array.from({ length: 1335 - 1310 }, (_, k) => 1311 + k),
     short: [1311, 1312, 1314, 1315, 1316, 1317, 1319, 1320, 1321, 1327, 1328, 1329, 1330, 1332, 1333, 1335],
     blurb: 'All 25 chapters. 2 Kings follows Elijah and Elisha from Samaria and Bethel to Jericho and across the Jordan, then Elisha’s circuit at Gilgal, Shunem below Mount Carmel, and Dothan, where the hills fill with chariots of fire. Naaman comes from Damascus to wash in the Jordan; Israel and Judah fight Moab at Kir-hareseth and Edom at Sela. Jehu drives from Ramoth-gilead to Jezreel. Assyria takes Samaria and settles foreigners in its towns, and Sennacherib besieges Lachish and threatens Jerusalem. Hezekiah’s tunnel brings the Gihon spring into the city. Josiah dies at Megiddo, and the story ends with the fall of Jerusalem, Zedekiah taken to Riblah, and the exiles in Babylon. Kir-hareseth and Sela are not certainly located, and their pins and the Jordan crossing are approximate. Numbers show the order of the book.' },
+  { id: 'chronicles1', name: '1 Chronicles', color: '#4f6b5a', ready: true, match: e => typeof e.i === 'number' && e.i > 1340 && e.i <= 1370 && !e.bg,
+    key: Array.from({ length: 1369 - 1340 }, (_, k) => 1341 + k),
+    short: [1341, 1342, 1345, 1346, 1349, 1350, 1351, 1352, 1353, 1355, 1357, 1361, 1362, 1368, 1369],
+    blurb: 'All 29 chapters. The family lines of chapters 1-9 range from Edom and the Negev around Beersheba to Gilead east of the Jordan and Shechem in the hills of Ephraim, and end with the families who came home from Babylon to Jerusalem. Then the story moves from Saul’s death on Mount Gilboa to David’s anointing at Hebron and the capture of Jerusalem. The ark comes from Kiriath-jearim to the City of David; David defeats the Philistines in the Valley of Rephaim, the Arameans around Damascus, and the Ammonites at Medeba and Rabbah. The last chapters stay in Jerusalem, at Ornan’s threshing floor on the temple hill, where David prepares for the house of God. Edom, Gilead and the Valley of Rephaim are regions, and their pins are approximate. Numbers show the order of the book.' },
   { id: 'isaiah', name: 'Isaiah', color: '#6b4f7a', ready: true, match: e => typeof e.i === 'number' && e.i > 790 && e.i <= 850 && !e.bg,
     key: Array.from({ length: 838 - 790 }, (_, k) => 791 + k),
     short: [791, 792, 794, 795, 797, 798, 799, 800, 802, 804, 805, 807, 808, 809, 811, 813, 816, 818, 819, 820, 823, 824, 827, 829, 831, 833, 835, 837, 838],
@@ -4846,6 +4850,9 @@ const MAP_PERIODS = [
   { n: '2 Kings: Elijah taken up, Elisha’s works (1-8)', a: 1311, b: 1318 },
   { n: '2 Kings: Jehu to the fall of Samaria (9-17)', a: 1319, b: 1327 },
   { n: '2 Kings: Judah alone, to the exile (18-25)', a: 1328, b: 1335 },
+  { n: '1 Chronicles: the family of Israel (1-9)', a: 1341, b: 1349 },
+  { n: '1 Chronicles: David, the ark and the covenant (10-21)', a: 1350, b: 1361 },
+  { n: '1 Chronicles: preparing for the temple (22-29)', a: 1362, b: 1369 },
   { n: 'Isaiah: Judah, Immanuel and the King (1-12)', a: 791, b: 799 },
   { n: 'Isaiah: the burdens against the nations (13-23)', a: 800, b: 808 },
   { n: 'Isaiah: the apocalypse and the woes (24-30)', a: 809, b: 813 },
@@ -5014,7 +5021,7 @@ function mapRangeLabel() {
   if (bar) { bar.style.left = ((mapF.from - 1) / span * 100) + '%'; bar.style.right = (100 - (Math.min(mapF.to, mapMaxI) - 1) / span * 100) + '%'; }
 }
 const MAP_STORY_GROUPS = [
-  { k: 'ot', n: 'Old Testament', ids: ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 'joshua', 'judges', 'ruth', 'samuel1', 'samuel2', 'kings1', 'kings2', 'job', 'psalms', 'proverbs', 'ecclesiastes', 'isaiah'] },
+  { k: 'ot', n: 'Old Testament', ids: ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 'joshua', 'judges', 'ruth', 'samuel1', 'samuel2', 'kings1', 'kings2', 'chronicles1', 'job', 'psalms', 'proverbs', 'ecclesiastes', 'isaiah'] },
   { k: 'jesus', n: 'Jesus and the early church', ids: ['jesus', 'acts', 'paul'] },
   { k: 'paul', n: 'Paul’s letters', ids: ['romans', '1cor', '2cor', 'gal', 'eph', 'phil', 'col', 'th1', 'th2', 'tim1', 'tim2', 'titus', 'philemon'] },
   { k: 'other', n: 'Hebrews to Revelation', ids: ['hebrews', 'james', '1peter', '2peter', '1john', '2john', '3john', 'jude', 'revelation'] }
