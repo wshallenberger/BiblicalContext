@@ -329,31 +329,37 @@
       "history": [
         {
           "h": "Lost Sheep",
-          "t": "The mission began with Israel's own towns before reaching beyond them."
+          "t": "The mission began with Israel's own towns before reaching beyond them.",
+          "src": "bsb-matthew-10"
         },
         {
           "h": "Persecution",
-          "t": "Synagogue courts could flog members, and Roman governors could try them."
+          "t": "Synagogue courts could flog members, and Roman governors could try them.",
+          "src": "tobd-Persecution"
         }
       ],
       "customs": [
         {
           "h": "No Extra Gear",
-          "t": "Traveling light made the Twelve depend on each town's hospitality."
+          "t": "Traveling light made the Twelve depend on each town's hospitality.",
+          "src": "bsb-matthew-10"
         },
         {
           "h": "Dust Off",
-          "t": "Shaking dust from the feet marked leaving non-Jewish land, so here it was a solemn warning."
+          "t": "Shaking dust from the feet marked leaving non-Jewish land, so here it was a solemn warning.",
+          "src": "wiki-Shaking_the_dust_from_the_feet"
         }
       ],
       "archaeology": [
         {
           "h": "Synagogues",
-          "t": "First-century synagogues at Gamla and Masada show where such courts met."
+          "t": "First-century synagogues at Gamla and Masada show where such courts met.",
+          "src": "wiki-Gamla"
         },
         {
           "h": "Small Coins",
-          "t": "Small bronze coins like the assarion are what Jesus says buys a sparrow."
+          "t": "Small bronze coins like the assarion are what Jesus says buys a sparrow.",
+          "src": "wiki-As_(Roman_coin)"
         }
       ],
       "discussion": "Jesus said He came \"not to bring peace, but a sword.\" What do you think He means?",
@@ -407,6 +413,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/View_from_the_Mount_of_Beatitudes,_2019_(04).jpg",
       "caption": "Present-day Galilee",
       "credit": "Photo: Bahnfrend / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "bsb-deuteronomy-25",
+      "author": "tobd-MatthewGospelof",
+      "audience": "tobd-MatthewGospelof",
+      "timelineImmediate": "bsb-matthew-10",
+      "timelineBible": "bsb-matthew-10",
+      "setting": "tobd-Galilee"
     }
   }
 }

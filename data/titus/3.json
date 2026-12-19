@@ -129,31 +129,37 @@
    "history": [
     {
      "h": "Nicopolis",
-     "t": "Augustus founded Nicopolis, the City of Victory, about 31-29 BC after his victory at Actium. Titus 3:12 asks Titus to come to Paul there because Paul has decided to winter there. Several cities were named Nicopolis, and the letter does not say which; the one in Epirus on the Ionian coast is the usual guess."
+     "t": "Augustus founded Nicopolis, the City of Victory, about 31-29 BC after his victory at Actium. Titus 3:12 asks Titus to come to Paul there because Paul has decided to winter there. Several cities were named Nicopolis, and the letter does not say which; the one in Epirus on the Ionian coast is the usual guess.",
+     "src": "tobd-Nicopolis"
     },
     {
      "h": "Zenas and Apollos",
-     "t": "Titus is told to equip Zenas the lawyer and Apollos so they have everything they need (3:13). Apollos is known from Acts 18:24-28 and 1 Corinthians 1:12; 3:4-6; 16:12. Zenas is named only here. The Greek word for lawyer could mean an expert in either Jewish or Roman law."
+     "t": "Titus is told to equip Zenas the lawyer and Apollos so they have everything they need (3:13). Apollos is known from Acts 18:24-28 and 1 Corinthians 1:12; 3:4-6; 16:12. Zenas is named only here. The Greek word for lawyer could mean an expert in either Jewish or Roman law.",
+     "src": "tobd-Zenas"
     }
    ],
    "customs": [
     {
      "h": "Washing",
-     "t": "Titus 3:5 says God saved us through “the washing of new birth and renewal by the Holy Spirit,” and not by the righteous deeds we had done. Many readers see baptism here, but the verse does not use the word, and some see the washing as the cleansing that comes with new birth."
+     "t": "Titus 3:5 says God saved us through “the washing of new birth and renewal by the Holy Spirit,” and not by the righteous deeds we had done. Many readers see baptism here, but the verse does not use the word, and some see the washing as the cleansing that comes with new birth.",
+     "src": "bsb-titus-3"
     },
     {
      "h": "Divisive Person",
-     "t": "Titus is to reject a divisive man after a first and second admonition (3:10). The Greek word hairetikos comes from a word meaning to choose, so it first meant someone who picks a party. The meaning “heretic” grew up later in church history."
+     "t": "Titus is to reject a divisive man after a first and second admonition (3:10). The Greek word hairetikos comes from a word meaning to choose, so it first meant someone who picks a party. The meaning “heretic” grew up later in church history.",
+     "src": "tobd-Heresy"
     }
    ],
    "archaeology": [
     {
      "h": "Nicopolis Ruins",
-     "t": "Long stretches of the city wall, a theater, an Odeion, an aqueduct and a stadium survive at Nicopolis near Preveza. Most of the city dates from its founding by Augustus, and the walls seen today are largely late Roman and Byzantine."
+     "t": "Long stretches of the city wall, a theater, an Odeion, an aqueduct and a stadium survive at Nicopolis near Preveza. Most of the city dates from its founding by Augustus, and the walls seen today are largely late Roman and Byzantine.",
+     "src": "wiki-Nicopolis"
     },
     {
      "h": "Actium Monument",
-     "t": "On the hill north of the city lies the base of Octavian’s victory monument for Actium. Its terrace wall has cuttings where the bronze rams of captured warships were fixed. Augustus built it to mark the victory over Antony and Cleopatra in 31 BC."
+     "t": "On the hill north of the city lies the base of Octavian’s victory monument for Actium. Its terrace wall has cuttings where the bronze rams of captured warships were fixed. Augustus built it to mark the victory over Antony and Cleopatra in 31 BC.",
+     "src": "wiki-Nicopolis"
     }
    ],
    "discussion": "Paul says we were once foolish and deceived. How does remembering where I started change how I treat others?",
@@ -232,6 +238,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nikopolis,_Roman_theatre_2.jpg",
    "caption": "The Roman theater at Nicopolis near Preveza in Epirus, western Greece, a city Augustus founded after his victory at Actium in 31 BC. Titus 3:12 asks Titus to come to Paul at Nicopolis. Several cities had that name, and the letter does not say which one Paul meant, but the one in Epirus is the usual guess.",
    "credit": "Photo: Vassiliki Feidopoulou, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "bsb-titus-3",
+   "author": "tobd-TitusLetterto",
+   "audience": "tobd-TitusLetterto",
+   "timelineImmediate": "bsb-titus-3",
+   "timelineBible": "bsb-titus-3",
+   "setting": "tobd-Nicopolis"
   }
  }
 }

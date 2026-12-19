@@ -141,11 +141,13 @@
       "history": [
         {
           "h": "The Critics",
-          "t": "Some said Paul’s letters were weighty but his presence and speech were contemptible."
+          "t": "Some said Paul’s letters were weighty but his presence and speech were contemptible.",
+          "src": "tobd-CorinthiansSecondLettertothe"
         },
         {
           "h": "The Boundary",
-          "t": "Paul insists his field of work includes Corinth, because he came there first."
+          "t": "Paul insists his field of work includes Corinth, because he came there first.",
+          "src": "tobd-CorinthiansSecondLettertothe"
         }
       ],
       "customs": [
@@ -155,17 +157,20 @@
         },
         {
           "h": "Commendation",
-          "t": "Visitors came with credentials, and Paul says that’s not the same as being commended by God."
+          "t": "Visitors came with credentials, and Paul says that’s not the same as being commended by God.",
+          "src": "tobd-CorinthiansSecondLettertothe"
         }
       ],
       "archaeology": [
         {
           "h": "Acrocorinth",
-          "t": "The fortress hill above Corinth, which served as a stronghold for centuries."
+          "t": "The fortress hill above Corinth, which served as a stronghold for centuries.",
+          "src": "wiki-Acrocorinth"
         },
         {
           "h": "Siege Ramps",
-          "t": "The Roman siege ramp at Masada is a famous example of ancient siege works."
+          "t": "The Roman siege ramp at Masada is a famous example of ancient siege works.",
+          "src": "wiki-Siege_of_Masada"
         }
       ],
       "discussion": "Paul takes “we take captive every thought to make it obedient to Christ.” What is one habit of thought I need to bring under Christ’s authority?",
@@ -233,6 +238,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Roman_siege_ramp_seen_from_the_hilltop,_Masada_(15444361849).jpg",
       "caption": "The Roman siege ramp at Masada, seen from the hilltop. Paul writes that his weapons \"have divine power to demolish strongholds\" (2 Corinthians 10:4). The siege was about AD 73, after Paul's death, but it shows how armies took a fortress.",
       "credit": "Photo: Carole Raddato, CC BY-SA 2.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "lex-abbott-smith",
+      "author": "tobd-CorinthiansSecondLettertothe",
+      "audience": "tobd-CorinthiansSecondLettertothe",
+      "timelineImmediate": "bsb-2-corinthians-10",
+      "timelineBible": "bsb-2-corinthians-10",
+      "setting": "tobd-Corinth"
     }
   }
 }

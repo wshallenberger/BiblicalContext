@@ -157,43 +157,52 @@
    "history": [
     {
      "h": "Noah and the Flood",
-     "t": "Genesis 6-8 says that Noah's family of eight went into the ark and came through the flood. Peter says that only eight souls were saved through water (3:20). Genesis 8:4 says the ark came to rest on the mountains of Ararat, the region the Assyrians called Urartu."
+     "t": "Genesis 6-8 says that Noah's family of eight went into the ark and came through the flood. Peter says that only eight souls were saved through water (3:20). Genesis 8:4 says the ark came to rest on the mountains of Ararat, the region the Assyrians called Urartu.",
+     "src": "tobd-Floodthe"
     },
     {
      "h": "The Spirits in Prison",
-     "t": "Peter says that Christ went and preached to the spirits in prison who disobeyed in the days of Noah (3:19-20). Readers hold three main views: that Christ preached through Noah to the people of his day (Augustine took this view); that Christ proclaimed his victory to fallen angels, linked to Genesis 6:1-4 and the Jewish book of 1 Enoch; or that Christ preached to the dead between his death and resurrection. Peter does not explain, and the passage is one of the hardest in the New Testament."
+     "t": "Peter says that Christ went and preached to the spirits in prison who disobeyed in the days of Noah (3:19-20). Readers hold three main views: that Christ preached through Noah to the people of his day (Augustine took this view); that Christ proclaimed his victory to fallen angels, linked to Genesis 6:1-4 and the Jewish book of 1 Enoch; or that Christ preached to the dead between his death and resurrection. Peter does not explain, and the passage is one of the hardest in the New Testament.",
+     "src": "tobd-SpiritsinPrison"
     },
     {
      "h": "Wives and Household Gods",
-     "t": "In the Roman world a household was expected to follow the gods of its head. Plutarch, in his advice to a bride and groom (chapter 19), says a wife ought to worship the gods her husband recognizes. A wife who turned to Christ while her husband did not was in a hard position, and Peter speaks to her case (3:1-2)."
+     "t": "In the Roman world a household was expected to follow the gods of its head. Plutarch, in his advice to a bride and groom (chapter 19), says a wife ought to worship the gods her husband recognizes. A wife who turned to Christ while her husband did not was in a hard position, and Peter speaks to her case (3:1-2).",
+     "src": "tobd-PeterFirstLetterof"
     }
    ],
    "customs": [
     {
      "h": "Hair and Gold",
-     "t": "Women of rank in the Flavian period (AD 69-96) wore tall curled and braided hairstyles built up with added hair, and gold jewelry and fine clothes showed wealth. Peter says a woman's beauty should not come from them but from within (3:3-4)."
+     "t": "Women of rank in the Flavian period (AD 69-96) wore tall curled and braided hairstyles built up with added hair, and gold jewelry and fine clothes showed wealth. Peter says a woman's beauty should not come from them but from within (3:3-4).",
+     "src": "tobd-JewelryJewels"
     },
     {
      "h": "A Defense",
-     "t": "The Greek word in 3:15 is apologia, the word for a defense given in answer to a charge or a question (Acts 22:1; 25:16). Peter ties it to a gentle and respectful tone."
+     "t": "The Greek word in 3:15 is apologia, the word for a defense given in answer to a charge or a question (Acts 22:1; 25:16). Peter ties it to a gentle and respectful tone.",
+     "src": "lex-abbott-smith"
     },
     {
      "h": "Baptism",
-     "t": "Jewish ritual washings were common, and John's baptism preceded Jesus' (Mark 1:4-5). Peter says baptism saves by the pledge of a clear conscience toward God through the resurrection of Jesus Christ, not by removing dirt from the body (3:21)."
+     "t": "Jewish ritual washings were common, and John's baptism preceded Jesus' (Mark 1:4-5). Peter says baptism saves by the pledge of a clear conscience toward God through the resurrection of Jesus Christ, not by removing dirt from the body (3:21).",
+     "src": "tobd-Baptism"
     }
    ],
    "archaeology": [
     {
      "h": "A Roman Woman's Portrait",
-     "t": "Portrait busts of women from the Flavian period show tall curled hairstyles. The bust in Munich is dated to about AD 80, a little after Peter wrote."
+     "t": "Portrait busts of women from the Flavian period show tall curled hairstyles. The bust in Munich is dated to about AD 80, a little after Peter wrote.",
+     "src": "wiki-Fayum_mummy_portraits"
     },
     {
      "h": "The Flood Tablet",
-     "t": "Tablet XI of the Epic of Gilgamesh, from the library of Ashurbanipal at Nineveh (7th century BC), tells of a man who builds a boat and saves his family and living creatures from a flood. Scholars compare it with Genesis 6-9 and debate how the stories are related. Peter does not refer to it."
+     "t": "Tablet XI of the Epic of Gilgamesh, from the library of Ashurbanipal at Nineveh (7th century BC), tells of a man who builds a boat and saves his family and living creatures from a flood. Scholars compare it with Genesis 6-9 and debate how the stories are related. Peter does not refer to it.",
+     "src": "wiki-Gilgamesh_flood_myth"
     },
     {
      "h": "The Dura-Europos Baptistery",
-     "t": "The house church at Dura-Europos in Syria, from the 3rd century, has the oldest known Christian baptistery. It is about two centuries after Peter, but it shows how the early church practiced baptism."
+     "t": "The house church at Dura-Europos in Syria, from the 3rd century, has the oldest known Christian baptistery. It is about two centuries after Peter, but it shows how the early church practiced baptism.",
+     "src": "wiki-Dura-Europos_church"
     }
    ],
    "discussion": "Peter says to always be ready to explain our hope “with gentleness and respect.” How would I answer if someone asked me today why I have hope?",
@@ -267,6 +276,13 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Ararat,_Two_volcanic_cones,_Ararat_Plain,_Armenia.jpg",
    "caption": "Mount Ararat, with Great and Little Ararat, seen across the Ararat plain in Armenia. Genesis 8:4 says the ark came to rest on the mountains of Ararat, the region the Assyrians called Urartu. The volcano now called Ararat is one traditional candidate, but the Bible names a range of mountains and not this peak.",
    "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PeterFirstLetterof",
+   "audience": "tobd-PeterFirstLetterof",
+   "timelineImmediate": "bsb-1-peter-3",
+   "timelineBible": "bsb-1-peter-3",
+   "setting": "tobd-PeterFirstLetterof"
   }
  }
 }

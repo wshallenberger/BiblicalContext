@@ -153,31 +153,37 @@
       "history": [
         {
           "h": "Tentmaking",
-          "t": "Acts 18:3 says Paul and Aquila made tents. Ancient tents were often of leather or goat-hair cloth, but the material of Paul’s tents is not stated."
+          "t": "Acts 18:3 says Paul and Aquila made tents. Ancient tents were often of leather or goat-hair cloth, but the material of Paul’s tents is not stated.",
+          "src": "tobd-Tentmaker"
         },
         {
           "h": "Roman Ambassadors",
-          "t": "Emperors sent legates to govern provinces and envoys to kings, speaking on the emperor’s behalf."
+          "t": "Emperors sent legates to govern provinces and envoys to kings, speaking on the emperor’s behalf.",
+          "src": "tobd-Ambassador"
         }
       ],
       "customs": [
         {
           "h": "Judgment Seat",
-          "t": "The Greek word is bēma, the raised platform on which a magistrate sat."
+          "t": "The Greek word is bēma, the raised platform on which a magistrate sat.",
+          "src": "tobd-JudgmentSeat"
         },
         {
           "h": "Down Payment",
-          "t": "The Spirit is the pledge of the full inheritance."
+          "t": "The Spirit is the pledge of the full inheritance.",
+          "src": "bsb-2-corinthians-5"
         }
       ],
       "archaeology": [
         {
           "h": "The Bema in Corinth",
-          "t": "The platform in Corinth’s forum, where Paul faced Gallio."
+          "t": "The platform in Corinth’s forum, where Paul faced Gallio.",
+          "src": "wiki-Ancient_Corinth"
         },
         {
           "h": "Tents",
-          "t": "Goat-hair tents are still used by Bedouin today."
+          "t": "Goat-hair tents are still used by Bedouin today.",
+          "src": "wiki-Tent"
         }
       ],
       "discussion": "Paul says the love of Christ compels him. What is the motive that most often drives my choices, and how does Christ’s love compare?",
@@ -247,6 +253,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/WadiRumTent.jpg",
       "caption": "A Bedouin camp at Wadi Rum in Jordan, with a tent of woven cloth. Paul compares the body to \"an earthly tent\" and the resurrection body to a building from God (2 Corinthians 5:1). Acts 18:3 says Paul and his friends made tents, but exactly what their tents were made of is not known.",
       "credit": "Photo: Niels Elgaard Larsen, CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Tentmaker",
+      "author": "tobd-CorinthiansSecondLettertothe",
+      "audience": "tobd-CorinthiansSecondLettertothe",
+      "timelineImmediate": "bsb-2-corinthians-5",
+      "timelineBible": "bsb-2-corinthians-5",
+      "setting": "tobd-Corinth"
     }
   }
 }

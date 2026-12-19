@@ -277,31 +277,37 @@
       "history": [
         {
           "h": "Annas",
-          "t": "Annas was the former high priest and the power behind Caiaphas."
+          "t": "Annas was the former high priest and the power behind Caiaphas.",
+          "src": "tobd-Annas"
         },
         {
           "h": "Roman Authority",
-          "t": "Only Rome could execute, so the leaders brought Jesus to Pilate."
+          "t": "Only Rome could execute, so the leaders brought Jesus to Pilate.",
+          "src": "tobd-PilatePontius"
         }
       ],
       "customs": [
         {
           "h": "Charcoal Fire",
-          "t": "People warmed themselves at night around fires of charcoal."
+          "t": "People warmed themselves at night around fires of charcoal.",
+          "src": "tobd-Coal"
         },
         {
           "h": "Passover",
-          "t": "The leaders avoided Pilate's headquarters so they would stay ritually clean."
+          "t": "The leaders avoided Pilate's headquarters so they would stay ritually clean.",
+          "src": "bsb-john-18"
         }
       ],
       "archaeology": [
         {
           "h": "Caiaphas' House",
-          "t": "Excavations on Mount Zion reveal large first-century homes of the priestly aristocracy."
+          "t": "Excavations on Mount Zion reveal large first-century homes of the priestly aristocracy.",
+          "src": "wiki-Church_of_Saint_Peter_in_Gallicantu"
         },
         {
           "h": "Antonia Fortress",
-          "t": "Roman soldiers were stationed in a fortress beside the temple."
+          "t": "Roman soldiers were stationed in a fortress beside the temple.",
+          "src": "wiki-Antonia_Fortress"
         }
       ],
       "discussion": "Pilate asked, \"What is truth?\" and left before an answer. Why do we sometimes ask questions we don't want answered?",
@@ -367,6 +373,14 @@
         "slug": "kidron"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-Annas",
+      "author": "tobd-JohnGospelof",
+      "audience": "tobd-JohnGospelof",
+      "timelineImmediate": "bsb-john-18",
+      "timelineBible": "bsb-john-18",
+      "setting": "tobd-Gethsemane"
+    }
   }
 }

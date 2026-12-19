@@ -339,31 +339,37 @@
       "history": [
         {
           "h": "Limits on Execution",
-          "t": "Under Rome the Jewish courts could not carry out executions, which sharpens the trap."
+          "t": "Under Rome the Jewish courts could not carry out executions, which sharpens the trap.",
+          "src": "tobd-CriminalLawandPunishment"
         },
         {
           "h": "Abraham's Children",
-          "t": "Descent from Abraham gave Jews a deep sense of security."
+          "t": "Descent from Abraham gave Jews a deep sense of security.",
+          "src": "tobd-Abraham"
         }
       ],
       "customs": [
         {
           "h": "Writing in Dust",
-          "t": "Jesus wrote on the ground, and John never says what."
+          "t": "Jesus wrote on the ground, and John never says what.",
+          "src": "wiki-Jesus_and_the_woman_taken_in_adultery"
         },
         {
           "h": "Lamp Stands",
-          "t": "Giant lamps in the Court of Women lit the temple during Tabernacles."
+          "t": "Giant lamps in the Court of Women lit the temple during Tabernacles.",
+          "src": "tobd-LampLampstand"
         }
       ],
       "archaeology": [
         {
           "h": "Southern Steps",
-          "t": "Broad steps on the temple platform's south side lead to the old Huldah Gates."
+          "t": "Broad steps on the temple platform's south side lead to the old Huldah Gates.",
+          "src": "wiki-Huldah_Gates"
         },
         {
           "h": "Temple Treasury",
-          "t": "Chambers along the Court of Women held the offering chests."
+          "t": "Chambers along the Court of Women held the offering chests.",
+          "src": "wiki-Second_Temple"
         }
       ],
       "discussion": "Jesus told the woman, \"Neither do I condemn you; go and sin no more.\" How do grace and truth fit together?",
@@ -429,6 +435,14 @@
         "slug": "mount-of-olives"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-CourtsandTrials",
+      "author": "tobd-JohnGospelof",
+      "audience": "tobd-JohnGospelof",
+      "timelineImmediate": "bsb-john-8",
+      "timelineBible": "bsb-john-8",
+      "setting": "tobd-JohnGospelof"
+    }
   }
 }

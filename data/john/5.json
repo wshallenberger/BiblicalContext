@@ -294,31 +294,37 @@
       "history": [
         {
           "h": "Pilgrim Feast",
-          "t": "An unnamed feast brought crowds to Jerusalem."
+          "t": "An unnamed feast brought crowds to Jerusalem.",
+          "src": "bsb-john-5"
         },
         {
           "h": "Sheep Gate",
-          "t": "The pool lay near the Sheep Gate, a busy entry where temple animals were brought."
+          "t": "The pool lay near the Sheep Gate, a busy entry where temple animals were brought.",
+          "src": "tobd-SheepGate"
         }
       ],
       "customs": [
         {
           "h": "Sabbath Law",
-          "t": "Carrying a mat on the Sabbath was counted as work."
+          "t": "Carrying a mat on the Sabbath was counted as work.",
+          "src": "tobd-Sabbath"
         },
         {
           "h": "Stirring Water",
-          "t": "Some believed an angel stirred the water to heal."
+          "t": "Some believed an angel stirred the water to heal.",
+          "src": "wiki-Pool_of_Bethesda"
         }
       ],
       "archaeology": [
         {
           "h": "Bethesda Pools",
-          "t": "Two large pools with colonnades were found near St. Anne's Church."
+          "t": "Two large pools with colonnades were found near St. Anne's Church.",
+          "src": "wiki-Pool_of_Bethesda"
         },
         {
           "h": "Healing Shrine",
-          "t": "Later Roman shrines to Asclepius stood nearby."
+          "t": "Later Roman shrines to Asclepius stood nearby.",
+          "src": "wiki-Pool_of_Bethesda"
         }
       ],
       "discussion": "Jesus asked, \"Do you want to be healed?\" Why might that be a harder question than it sounds?",
@@ -384,6 +390,14 @@
         "slug": "bethesda"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-Sabbath",
+      "author": "tobd-JohnGospelof",
+      "audience": "tobd-JohnGospelof",
+      "timelineImmediate": "bsb-john-5",
+      "timelineBible": "bsb-john-5",
+      "setting": "tobd-Jerusalem"
+    }
   }
 }

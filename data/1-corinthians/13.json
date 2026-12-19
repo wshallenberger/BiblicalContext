@@ -117,31 +117,37 @@
       "history": [
         {
           "h": "Corinth’s Bronze",
-          "t": "Corinthian bronze was a luxury product, and the city produced mirrors."
+          "t": "Corinthian bronze was a luxury product, and the city produced mirrors.",
+          "src": "tobd-Corinth"
         },
         {
           "h": "The Poem’s Setting",
-          "t": "It sits in a letter about quarrels and pride. Every line corrects something in Corinth."
+          "t": "It sits in a letter about quarrels and pride. Every line corrects something in Corinth.",
+          "src": "tobd-CorinthiansFirstLettertothe"
         }
       ],
       "customs": [
         {
           "h": "Mirrors",
-          "t": "Ancient mirrors were polished metal, so the image was blurred."
+          "t": "Ancient mirrors were polished metal, so the image was blurred.",
+          "src": "tobd-Mirror"
         },
         {
           "h": "Childhood Speech",
-          "t": "Paul compares himself to a child who has put away childish things."
+          "t": "Paul compares himself to a child who has put away childish things.",
+          "src": "bsb-1-corinthians-13"
         }
       ],
       "archaeology": [
         {
           "h": "Bronze Mirror",
-          "t": "Polished bronze mirrors have been found in graves and houses around Corinth."
+          "t": "Polished bronze mirrors have been found in graves and houses around Corinth.",
+          "src": "wiki-Bronze_mirror"
         },
         {
           "h": "Corinth Museum",
-          "t": "Contains bronze and pottery from the Roman city."
+          "t": "Contains bronze and pottery from the Roman city.",
+          "src": "wiki-Archaeological_Museum_of_Ancient_Corinth"
         }
       ],
       "discussion": "Paul’s description of love is long and concrete. Which line describes where I most need to grow?",
@@ -210,6 +216,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Greek_Bronze_Mirror_Box,_Corinth,_350-325_BC_(28221243421).jpg",
       "caption": "A Greek bronze mirror box from Corinth (350-325 BC), now in the Louvre. Corinth was known for its bronze, and metal mirrors gave only a dim image, as in \"now we see in a mirror dimly\" (1 Corinthians 13:12).",
       "credit": "Photo: Gary Todd, CC0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Corinth",
+      "author": "tobd-CorinthiansFirstLettertothe",
+      "audience": "tobd-CorinthiansFirstLettertothe",
+      "timelineImmediate": "bsb-1-corinthians-13",
+      "timelineBible": "bsb-1-corinthians-13",
+      "setting": "tobd-Corinth"
     }
   }
 }

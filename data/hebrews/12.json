@@ -185,31 +185,37 @@
    "history": [
     {
      "h": "Esau",
-     "t": "Esau sold his birthright for a meal (Genesis 25:29-34) and later found no way to change what he had done, though he sought the blessing with tears (12:16-17)."
+     "t": "Esau sold his birthright for a meal (Genesis 25:29-34) and later found no way to change what he had done, though he sought the blessing with tears (12:16-17).",
+     "src": "tobd-Esau"
     },
     {
      "h": "Sinai Terror",
-     "t": "At Sinai the people begged that no further word be spoken to them (Exodus 20:19; Deuteronomy 5:25), which Hebrews 12:19 recalls."
+     "t": "At Sinai the people begged that no further word be spoken to them (Exodus 20:19; Deuteronomy 5:25), which Hebrews 12:19 recalls.",
+     "src": "tobd-SinaSinai"
     }
    ],
    "customs": [
     {
      "h": "Races",
-     "t": "Greek foot races were run in a stadium before crowds. The writer pictures a runner who lays aside every weight, with a \"great cloud of witnesses\" around him."
+     "t": "Greek foot races were run in a stadium before crowds. The writer pictures a runner who lays aside every weight, with a \"great cloud of witnesses\" around him.",
+     "src": "wiki-Ancient_Olympic_Games"
     },
     {
      "h": "Discipline",
-     "t": "The word paideia means the whole upbringing of a child. A Roman father held legal authority over his children, and discipline was a sign that a child was accepted as his own (12:5-11)."
+     "t": "The word paideia means the whole upbringing of a child. A Roman father held legal authority over his children, and discipline was a sign that a child was accepted as his own (12:5-11).",
+     "src": "tobd-Discipline"
     }
    ],
    "archaeology": [
     {
      "h": "Greek Stadiums",
-     "t": "Stadiums have survived at Olympia, Delphi, Ephesus and other cities of the Greek world. Their long, narrow tracks with stone seats on the slopes are the setting the writer's picture of the race would have called to mind."
+     "t": "Stadiums have survived at Olympia, Delphi, Ephesus and other cities of the Greek world. Their long, narrow tracks with stone seats on the slopes are the setting the writer's picture of the race would have called to mind.",
+     "src": "wiki-Stadion_(running_race)"
     },
     {
      "h": "Mount Zion Today",
-     "t": "Today the name Mount Zion is given to the hill southwest of the Old City, where the Dormition Abbey stands. In the Bible Zion usually means the Temple hill or the city of David. In Hebrews 12:22 it means the heavenly city, not a place to visit."
+     "t": "Today the name Mount Zion is given to the hill southwest of the Old City, where the Dormition Abbey stands. In the Bible Zion usually means the Temple hill or the city of David. In Hebrews 12:22 it means the heavenly city, not a place to visit.",
+     "src": "wiki-Mount_Zion"
     }
    ],
    "discussion": "The writer says to throw off whatever hinders. What “weight” in my life slows me down even though it isn’t exactly sin?",
@@ -291,6 +297,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dormition_abbey_mount_zion_jerusalem.JPG",
    "caption": "Dormition Abbey on the hill in Jerusalem now called Mount Zion, southwest of the Old City. In the Bible, Zion usually means the Temple hill or the city of David. In Hebrews 12:22 it means the heavenly city of the living God, to which believers have already come.",
    "credit": "Photo: Michas11, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-WeightsandMeasures",
+   "author": "tobd-HebrewsLettertothe",
+   "audience": "tobd-HebrewsLettertothe",
+   "timelineImmediate": "bsb-hebrews-12",
+   "timelineBible": "bsb-hebrews-12",
+   "setting": "tobd-HebrewsLettertothe"
   }
  }
 }

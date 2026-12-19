@@ -153,31 +153,37 @@
       "history": [
         {
           "h": "Zeal Without Knowledge",
-          "t": "Many Jews were deeply devoted to God, as Paul himself had been (Acts 22:3)."
+          "t": "Many Jews were deeply devoted to God, as Paul himself had been (Acts 22:3).",
+          "src": "tobd-RomansLettertothe"
         },
         {
           "h": "Messengers",
-          "t": "Letters and news traveled with couriers. Paul sees every preacher as one who carries news."
+          "t": "Letters and news traveled with couriers. Paul sees every preacher as one who carries news.",
+          "src": "tobd-RomansLettertothe"
         }
       ],
       "customs": [
         {
           "h": "Confession",
-          "t": "Early Christians publicly said “Jesus is Lord,” which could cost them in a world of emperor worship."
+          "t": "Early Christians publicly said “Jesus is Lord,” which could cost them in a world of emperor worship.",
+          "src": "tobd-Confession"
         },
         {
           "h": "Beautiful Feet",
-          "t": "A runner arriving with news of victory was welcomed with joy."
+          "t": "A runner arriving with news of victory was welcomed with joy.",
+          "src": "bsb-romans-10"
         }
       ],
       "archaeology": [
         {
           "h": "Emperor Inscriptions",
-          "t": "Greek inscriptions called Augustus “savior” and “lord,” showing the claim Paul’s words challenged."
+          "t": "Greek inscriptions called Augustus “savior” and “lord,” showing the claim Paul’s words challenged.",
+          "src": "wiki-Roman_imperial_cult"
         },
         {
           "h": "Milestones",
-          "t": "Roman roads had milestones, a picture of the messages that moved along them."
+          "t": "Roman roads had milestones, a picture of the messages that moved along them.",
+          "src": "wiki-Milestone"
         }
       ],
       "discussion": "Paul asks how people will call on someone they haven’t heard of. Who told me the gospel, and who could I tell?",
@@ -239,6 +245,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Priene_Calendar_Inscription_I,_1-31.png",
       "caption": "The Priene inscription (about 9 BC), which calls the birthday of Augustus the beginning of the \"good news\" for the world. Paul uses the same word, gospel, for the news about Christ (Romans 1:1).",
       "credit": "Photo: Adolf Deissmann, public domain / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Lord",
+      "author": "tobd-RomansLettertothe",
+      "audience": "tobd-RomansLettertothe",
+      "timelineImmediate": "bsb-romans-10",
+      "timelineBible": "bsb-romans-10",
+      "setting": "tobd-RomeCityof"
     }
   }
 }

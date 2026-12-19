@@ -149,31 +149,37 @@
       "history": [
         {
           "h": "Roman Courts",
-          "t": "Judges were often corrupt, and the process favored the wealthy."
+          "t": "Judges were often corrupt, and the process favored the wealthy.",
+          "src": "tobd-CourtsandTrials"
         },
         {
           "h": "Slave Market",
-          "t": "Slaves were “bought at a price” in the market. Paul says Christ bought believers."
+          "t": "Slaves were “bought at a price” in the market. Paul says Christ bought believers.",
+          "src": "tobd-SlaveSlavery"
         }
       ],
       "customs": [
         {
           "h": "Slogans",
-          "t": "Corinthians seem to have said “Everything is permissible.” Paul quotes and qualifies it."
+          "t": "Corinthians seem to have said “Everything is permissible.” Paul quotes and qualifies it.",
+          "src": "tobd-CorinthiansFirstLettertothe"
         },
         {
           "h": "Food and Body",
-          "t": "Another slogan: “Food for the stomach and the stomach for food” Paul answers that the body is for the Lord."
+          "t": "Another slogan: “Food for the stomach and the stomach for food” Paul answers that the body is for the Lord.",
+          "src": "tobd-CorinthiansFirstLettertothe"
         }
       ],
       "archaeology": [
         {
           "h": "Basilica at Corinth",
-          "t": "Excavated law courts in the forum were the sort of place these lawsuits would be heard."
+          "t": "Excavated law courts in the forum were the sort of place these lawsuits would be heard.",
+          "src": "wiki-Ancient_Corinth"
         },
         {
           "h": "Slave-Sale Receipts",
-          "t": "Papyri record sales of slaves and the price paid, behind Paul’s “bought at a price.”"
+          "t": "Papyri record sales of slaves and the price paid, behind Paul’s “bought at a price.”",
+          "src": "wiki-Slavery_in_ancient_Rome"
         }
       ],
       "discussion": "Paul says “you are not your own.” What changes in how I treat my body, time, or money if I really believe I was bought and belong to God?",
@@ -243,6 +249,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ancient_Corinth_-_Bema.jpg",
       "caption": "The bema, a raised platform in Corinth's forum where officials judged cases, a likely setting for Paul's hearing before the proconsul Gallio (Acts 18:12-17).",
       "credit": "Photo: Ploync, CC BY 3.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-CourtsandTrials",
+      "author": "tobd-CorinthiansFirstLettertothe",
+      "audience": "tobd-CorinthiansFirstLettertothe",
+      "timelineImmediate": "bsb-1-corinthians-6",
+      "timelineBible": "bsb-1-corinthians-6",
+      "setting": "tobd-Corinth"
     }
   }
 }

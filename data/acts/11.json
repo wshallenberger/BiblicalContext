@@ -192,31 +192,37 @@
       "history": [
         {
           "h": "Antioch",
-          "t": "A great city on the Orontes river, home to a large Jewish community."
+          "t": "A great city on the Orontes river, home to a large Jewish community.",
+          "src": "tobd-AntiochofSyria"
         },
         {
           "h": "The Famine",
-          "t": "A food shortage under Emperor Claudius hit Judea hard."
+          "t": "A food shortage under Emperor Claudius hit Judea hard.",
+          "src": "tobd-Famine"
         }
       ],
       "customs": [
         {
           "h": "Circumcised Believers",
-          "t": "Jewish believers were wary of eating with uncircumcised Gentiles."
+          "t": "Jewish believers were wary of eating with uncircumcised Gentiles.",
+          "src": "tobd-Circumcision"
         },
         {
           "h": "Famine Relief",
-          "t": "Each disciple gave according to his ability, a model for later churches."
+          "t": "Each disciple gave according to his ability, a model for later churches.",
+          "src": "bsb-acts-11"
         }
       ],
       "archaeology": [
         {
           "h": "Antioch Mosaics",
-          "t": "Roman villas in Antioch yielded splendid floor mosaics."
+          "t": "Roman villas in Antioch yielded splendid floor mosaics.",
+          "src": "wiki-Antioch_mosaics"
         },
         {
           "h": "Colonnaded Street",
-          "t": "A long main street lined with columns ran through the city."
+          "t": "A long main street lined with columns ran through the city.",
+          "src": "wiki-Colonnade"
         }
       ],
       "discussion": "Barnabas saw the grace of God and was glad. What would change if we looked for grace first in places we had not expected it?",
@@ -319,6 +325,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antioch_on_the_Orontes,_Antakya,_Turkey_(35863345530).jpg",
       "caption": "Antakya, the modern city on ancient Antioch on the Orontes, where believers were first called Christians (Acts 11:26).",
       "credit": "Photo: Carole Raddato, CC BY-SA 2.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Christian",
+      "author": "tobd-ActsoftheApostlesBookofthe",
+      "audience": "tobd-ActsoftheApostlesBookofthe",
+      "timelineImmediate": "bsb-acts-11",
+      "timelineBible": "bsb-acts-11",
+      "setting": "tobd-ActsoftheApostlesBookofthe"
     }
   }
 }

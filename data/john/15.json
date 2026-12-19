@@ -199,31 +199,37 @@
       "history": [
         {
           "h": "Synagogue Pressure",
-          "t": "Followers of Jesus would soon face expulsion and hostility from rulers."
+          "t": "Followers of Jesus would soon face expulsion and hostility from rulers.",
+          "src": "tobd-Synagogue"
         },
         {
           "h": "Temple Vine",
-          "t": "A golden vine decorated the temple entrance, a well-known symbol of Israel."
+          "t": "A golden vine decorated the temple entrance, a well-known symbol of Israel.",
+          "src": "wiki-Second_Temple"
         }
       ],
       "customs": [
         {
           "h": "Pruning",
-          "t": "Vinedressers cut back branches in winter so the vine bears more."
+          "t": "Vinedressers cut back branches in winter so the vine bears more.",
+          "src": "tobd-VinesVineyard"
         },
         {
           "h": "Burning Branches",
-          "t": "Dead branches were gathered and burned as fuel."
+          "t": "Dead branches were gathered and burned as fuel.",
+          "src": "bsb-john-15"
         }
       ],
       "archaeology": [
         {
           "h": "Wine Presses",
-          "t": "Rock-cut presses and vats appear in vineyards across Judea."
+          "t": "Rock-cut presses and vats appear in vineyards across Judea.",
+          "src": "wiki-Winepress"
         },
         {
           "h": "Temple Vine",
-          "t": "A golden vine decorated the temple entrance, a symbol of Israel."
+          "t": "A golden vine decorated the temple entrance, a symbol of Israel.",
+          "src": "wiki-Second_Temple"
         }
       ],
       "discussion": "Jesus says, \"Apart from me you can do nothing.\" What does staying connected look like in daily life?",
@@ -277,6 +283,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
       "caption": "Present-day Jerusalem",
       "credit": "Photo: Godot13 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-VinesVineyard",
+      "author": "tobd-JohnGospelof",
+      "audience": "tobd-JohnGospelof",
+      "timelineImmediate": "bsb-john-15",
+      "timelineBible": "bsb-john-15",
+      "setting": "tobd-Jerusalem"
     }
   }
 }

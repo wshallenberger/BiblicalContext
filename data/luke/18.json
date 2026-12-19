@@ -341,31 +341,37 @@
       "history": [
         {
           "h": "Roman Taxes",
-          "t": "Tax collectors worked for Rome and were hated, as the one in the temple shows."
+          "t": "Tax collectors worked for Rome and were hated, as the one in the temple shows.",
+          "src": "tobd-TaxCollector"
         },
         {
           "h": "Jericho",
-          "t": "It lay about 15 miles from Jerusalem, the last stop before the long climb."
+          "t": "It lay about 15 miles from Jerusalem, the last stop before the long climb.",
+          "src": "tobd-Jericho"
         }
       ],
       "customs": [
         {
           "h": "Widows",
-          "t": "Widows had few legal protections, so a widow pleading with a judge was truly powerless."
+          "t": "Widows had few legal protections, so a widow pleading with a judge was truly powerless.",
+          "src": "tobd-Widow"
         },
         {
           "h": "Twice a Week",
-          "t": "Pharisees fasted Mondays and Thursdays and tithed carefully, so his claims were real."
+          "t": "Pharisees fasted Mondays and Thursdays and tithed carefully, so his claims were real.",
+          "src": "tobd-FastFasting"
         }
       ],
       "archaeology": [
         {
           "h": "Tell es-Sultan",
-          "t": "Ancient Jericho's mound is among the oldest cities known, but Jesus' Jericho lay nearby."
+          "t": "Ancient Jericho's mound is among the oldest cities known, but Jesus' Jericho lay nearby.",
+          "src": "wiki-Tell_es-Sultan"
         },
         {
           "h": "Herod's Palaces",
-          "t": "Herod's winter palaces near Jericho have been excavated, with pools and gardens."
+          "t": "Herod's winter palaces near Jericho have been excavated, with pools and gardens.",
+          "src": "wiki-Hasmonean_and_Herodian_royal_winter_palaces"
         }
       ],
       "discussion": "The Pharisee thanked God he wasn't like others. How do we avoid his trap without a new kind of pride?",
@@ -449,6 +455,14 @@
         "slug": "nazareth"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-FastFasting",
+      "author": "tobd-LukeGospelof",
+      "audience": "tobd-LukeGospelof",
+      "timelineImmediate": "bsb-luke-18",
+      "timelineBible": "bsb-luke-18",
+      "setting": "tobd-LukeGospelof"
+    }
   }
 }

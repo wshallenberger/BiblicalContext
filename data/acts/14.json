@@ -180,31 +180,37 @@
       "history": [
         {
           "h": "Lycaonia",
-          "t": "A rural region of central Anatolia with its own language and gods."
+          "t": "A rural region of central Anatolia with its own language and gods.",
+          "src": "tobd-Lycaonia"
         },
         {
           "h": "Roman Colony",
-          "t": "Lystra was a Roman colony, but many locals kept older customs."
+          "t": "Lystra was a Roman colony, but many locals kept older customs.",
+          "src": "tobd-Lystra"
         }
       ],
       "customs": [
         {
           "h": "Garlands and Oxen",
-          "t": "Priests offered sacrifices with garlands at the city gates."
+          "t": "Priests offered sacrifices with garlands at the city gates.",
+          "src": "bsb-acts-14"
         },
         {
           "h": "Tearing Clothes",
-          "t": "A sign of grief and horror at blasphemy, as in verse 14."
+          "t": "A sign of grief and horror at blasphemy, as in verse 14.",
+          "src": "tobd-Mourning"
         }
       ],
       "archaeology": [
         {
           "h": "Zeus and Hermes Stone",
-          "t": "A Greek dedication to Zeus and Hermes was found near Lystra in 1909."
+          "t": "A Greek dedication to Zeus and Hermes was found near Lystra in 1909.",
+          "src": "wiki-Lystra"
         },
         {
           "h": "Derbe",
-          "t": "The site was identified at Kerti Höyük by an inscription found in 1956."
+          "t": "The site was identified at Kerti Höyük by an inscription found in 1956.",
+          "src": "wiki-Derbe"
         }
       ],
       "discussion": "Paul spoke differently to people with no Bible background. How do we explain the good news to someone who has no framework for it?",
@@ -331,6 +337,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kilistra_lystra33.JPG",
       "caption": "Kilistra, a rock-cut Byzantine town near the site of ancient Lystra in Turkey.",
       "credit": "Photo: Dursunbal, CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Lystra",
+      "author": "tobd-ActsoftheApostlesBookofthe",
+      "audience": "tobd-ActsoftheApostlesBookofthe",
+      "timelineImmediate": "bsb-acts-14",
+      "timelineBible": "bsb-acts-14",
+      "setting": "tobd-Lystra"
     }
   }
 }

@@ -137,31 +137,37 @@
    "history": [
     {
      "h": "Antioch, Iconium, Lystra",
-     "t": "Paul reminds Timothy of the persecutions and sufferings he met at Antioch, Iconium and Lystra (3:11). Acts 13:50, 14:5 and 14:19 tell of them, and at Lystra Paul was stoned and dragged out of the city. Timothy came from that region (Acts 16:1-2)."
+     "t": "Paul reminds Timothy of the persecutions and sufferings he met at Antioch, Iconium and Lystra (3:11). Acts 13:50, 14:5 and 14:19 tell of them, and at Lystra Paul was stoned and dragged out of the city. Timothy came from that region (Acts 16:1-2).",
+     "src": "tobd-Iconium"
     },
     {
      "h": "Jannes and Jambres",
-     "t": "The Old Testament does not name Pharaoh's magicians (Exodus 7:11). Paul does, saying Jannes and Jambres opposed Moses (3:8). The names are found in Jewish writings outside the Bible, such as the Targums, and Origen says Paul took them from a book. Where Paul got them is not stated."
+     "t": "The Old Testament does not name Pharaoh's magicians (Exodus 7:11). Paul does, saying Jannes and Jambres opposed Moses (3:8). The names are found in Jewish writings outside the Bible, such as the Targums, and Origen says Paul took them from a book. Where Paul got them is not stated.",
+     "src": "tobd-JannesandJambres"
     }
    ],
    "customs": [
     {
      "h": "Sacred Writings",
-     "t": "Paul says Timothy has known the Holy Scriptures \"from infancy\" (3:15). Jewish writers such as Philo and Josephus say that children were taught the Law from their earliest years. The likely teachers were Timothy's mother and grandmother (1:5), though the letter does not say so."
+     "t": "Paul says Timothy has known the Holy Scriptures \"from infancy\" (3:15). Jewish writers such as Philo and Josephus say that children were taught the Law from their earliest years. The likely teachers were Timothy's mother and grandmother (1:5), though the letter does not say so.",
+     "src": "tobd-Bible"
     },
     {
      "h": "Form of Godliness",
-     "t": "Paul says some will hold \"a form of godliness\" but deny its power (3:5). The phrase comes at the end of a long list of vices (3:2-4) that begins with lovers of self and lovers of money. The word \"form\" means outward shape or appearance."
+     "t": "Paul says some will hold \"a form of godliness\" but deny its power (3:5). The phrase comes at the end of a long list of vices (3:2-4) that begins with lovers of self and lovers of money. The word \"form\" means outward shape or appearance.",
+     "src": "bsb-2-timothy-3"
     }
    ],
    "archaeology": [
     {
      "h": "Dead Sea Scrolls",
-     "t": "The manuscripts from Qumran, including the Great Isaiah Scroll (about 125-100 BC), show Scripture copied by hand and treasured. Second Timothy 3:16 says all Scripture is \"God-breathed,\" a Greek word (theopneustos) found nowhere else in the New Testament."
+     "t": "The manuscripts from Qumran, including the Great Isaiah Scroll (about 125-100 BC), show Scripture copied by hand and treasured. Second Timothy 3:16 says all Scripture is \"God-breathed,\" a Greek word (theopneustos) found nowhere else in the New Testament.",
+     "src": "wiki-Dead_Sea_Scrolls"
     },
     {
      "h": "Iconium",
-     "t": "Iconium is the modern city of Konya in central Turkey. Acts 13:51-14:6 tells of Paul and Barnabas there, and Acts 14:19 says Jews came from Antioch and Iconium to Lystra. Little of the ancient city can be seen, because Konya was built over it."
+     "t": "Iconium is the modern city of Konya in central Turkey. Acts 13:51-14:6 tells of Paul and Barnabas there, and Acts 14:19 says Jews came from Antioch and Iconium to Lystra. Little of the ancient city can be seen, because Konya was built over it.",
+     "src": "wiki-Konya"
     }
    ],
    "discussion": "Paul says Timothy knew the Scriptures from childhood. Who gave me my first knowledge of the Bible, and who could I pass it to?",
@@ -247,6 +253,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Konya_view_from_Seljuk_Tower_3992.jpg",
    "caption": "Konya in central Turkey, built over ancient Iconium, seen from the Seljuk Tower, with the Alaeddin Mosque on its hill. Second Timothy 3:11 names Iconium among the places where Paul suffered (Acts 14:1-6).",
    "credit": "Photo: Dosseman, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-JannesandJambres",
+   "author": "tobd-TimothySecondLetterto",
+   "audience": "tobd-TimothySecondLetterto",
+   "timelineImmediate": "bsb-2-timothy-3",
+   "timelineBible": "bsb-2-timothy-3",
+   "setting": "tobd-Ephesus"
   }
  }
 }

@@ -137,31 +137,37 @@
    "history": [
     {
      "h": "Caligula",
-     "t": "About AD 40 the emperor Caligula ordered a statue of himself set up in the Jerusalem Temple. The governor Petronius delayed, and Caligula was killed in AD 41 before it was done (Josephus, Antiquities 18). Some readers think this memory shaped 2:4. Paul does not mention it."
+     "t": "About AD 40 the emperor Caligula ordered a statue of himself set up in the Jerusalem Temple. The governor Petronius delayed, and Caligula was killed in AD 41 before it was done (Josephus, Antiquities 18). Some readers think this memory shaped 2:4. Paul does not mention it.",
+     "src": "tobd-Caesarsthe"
     },
     {
      "h": "Forged Letters",
-     "t": "Paul warns them not to be shaken by a letter “seeming to be from us” saying the day of the Lord has come (2:2), and says he signs every letter himself (3:17). Some scholars think 2 Thessalonians itself was written by someone else. Others defend Paul as the author."
+     "t": "Paul warns them not to be shaken by a letter “seeming to be from us” saying the day of the Lord has come (2:2), and says he signs every letter himself (3:17). Some scholars think 2 Thessalonians itself was written by someone else. Others defend Paul as the author.",
+     "src": "tobd-ThessaloniansSecondLettertothe"
     }
    ],
    "customs": [
     {
      "h": "The Restrainer",
-     "t": "Paul says “you know what is now restraining him” (2:6) because he told them in person (2:5), and he does not write it down. Readers have proposed Roman rule, the preaching of the gospel, the Spirit or an angel, but the text does not settle it."
+     "t": "Paul says “you know what is now restraining him” (2:6) because he told them in person (2:5), and he does not write it down. Readers have proposed Roman rule, the preaching of the gospel, the Spirit or an angel, but the text does not settle it.",
+     "src": "tobd-MysteryofLawlessness"
     },
     {
      "h": "Delusion",
-     "t": "Paul says that because people refused the love of the truth, God sends them a deluding influence so that they believe the lie (2:10-11). Compare the lying spirit sent to the prophets of Ahab in 1 Kings 22:22."
+     "t": "Paul says that because people refused the love of the truth, God sends them a deluding influence so that they believe the lie (2:10-11). Compare the lying spirit sent to the prophets of Ahab in 1 Kings 22:22.",
+     "src": "bsb-1-kings-22"
     }
    ],
    "archaeology": [
     {
      "h": "Antiochus Coins",
-     "t": "Coins of Antiochus IV (175-164 BC) call him Theos Epiphanes, “God Manifest.” In 167 BC he set up an altar to Zeus in the Temple, the abomination that makes desolate in Daniel 11:31. Paul’s wording in 2:4 resembles Daniel 11:36-37."
+     "t": "Coins of Antiochus IV (175-164 BC) call him Theos Epiphanes, “God Manifest.” In 167 BC he set up an altar to Zeus in the Temple, the abomination that makes desolate in Daniel 11:31. Paul’s wording in 2:4 resembles Daniel 11:36-37.",
+     "src": "wiki-Antiochus_IV_Epiphanes"
     },
     {
      "h": "Temple Platform",
-     "t": "The great Temple platform in Jerusalem was Herod’s work, and the Temple stood until the Romans burned it in AD 70, about twenty years after this letter. Whether “the temple of God” in 2:4 means that building, the church, or something else is debated."
+     "t": "The great Temple platform in Jerusalem was Herod’s work, and the Temple stood until the Romans burned it in AD 70, about twenty years after this letter. Whether “the temple of God” in 2:4 means that building, the church, or something else is debated.",
+     "src": "wiki-Temple_Mount"
     }
    ],
    "discussion": "Paul tells the Thessalonians not to be shaken by every report. How do I decide what to trust when there is alarming news?",
@@ -240,6 +246,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TempleMount_HolylandModel.JPG",
    "caption": "A model of Herod's Temple in the Holyland Model of Jerusalem, now at the Israel Museum. Second Thessalonians 2:4 speaks of the man of lawlessness taking his seat \"in the temple of God\". Readers differ on whether that means the Jerusalem Temple, the church, or something else.",
    "credit": "Photo: Berthold Werner, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Antichrist",
+   "author": "tobd-ThessaloniansSecondLettertothe",
+   "audience": "tobd-ThessaloniansSecondLettertothe",
+   "timelineImmediate": "bsb-2-thessalonians-2",
+   "timelineBible": "bsb-2-thessalonians-2",
+   "setting": "tobd-Thessalonica"
   }
  }
 }

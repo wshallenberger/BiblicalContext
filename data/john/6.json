@@ -398,31 +398,37 @@
       "history": [
         {
           "h": "Passover Near",
-          "t": "The feast recalled the exodus, when God fed Israel with manna."
+          "t": "The feast recalled the exodus, when God fed Israel with manna.",
+          "src": "tobd-FeastsandFestivalsofIsrael"
         },
         {
           "h": "Kingmaking Crowds",
-          "t": "The crowd wanted to make Him king by force, a real risk under Rome."
+          "t": "The crowd wanted to make Him king by force, a real risk under Rome.",
+          "src": "bsb-john-6"
         }
       ],
       "customs": [
         {
           "h": "Barley Loaves",
-          "t": "Barley was the poor man's bread, a boy's small lunch."
+          "t": "Barley was the poor man's bread, a boy's small lunch.",
+          "src": "tobd-FoodandFoodPreparation"
         },
         {
           "h": "Eating Flesh",
-          "t": "Jesus' words sounded shocking, since the Law forbade drinking blood."
+          "t": "Jesus' words sounded shocking, since the Law forbade drinking blood.",
+          "src": "tobd-Blood"
         }
       ],
       "archaeology": [
         {
           "h": "Tabgha",
-          "t": "A fifth-century church holds a mosaic of loaves and fish on the shore."
+          "t": "A fifth-century church holds a mosaic of loaves and fish on the shore.",
+          "src": "wiki-Tabgha"
         },
         {
           "h": "Galilee Boat",
-          "t": "A first-century fishing boat was recovered from the mud in 1986."
+          "t": "A first-century fishing boat was recovered from the mud in 1986.",
+          "src": "wiki-Sea_of_Galilee_Boat"
         }
       ],
       "discussion": "Many followers left when Jesus' teaching got hard. What makes you stay when it does?",
@@ -509,6 +515,14 @@
       }
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
-    "biblePlacesRadius": 0.4
+    "biblePlacesRadius": 0.4,
+    "src": {
+      "custom": "tobd-Coins",
+      "author": "tobd-JohnGospelof",
+      "audience": "tobd-JohnGospelof",
+      "timelineImmediate": "bsb-john-6",
+      "timelineBible": "bsb-john-6",
+      "setting": "tobd-SeaofGalilee"
+    }
   }
 }

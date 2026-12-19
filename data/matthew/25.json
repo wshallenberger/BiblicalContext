@@ -306,31 +306,37 @@
       "history": [
         {
           "h": "Passion Week",
-          "t": "Days before Passover, Jesus teaches in Jerusalem while the leaders look for a way to arrest Him."
+          "t": "Days before Passover, Jesus teaches in Jerusalem while the leaders look for a way to arrest Him.",
+          "src": "tobd-Passion"
         },
         {
           "h": "Slaves as Managers",
-          "t": "Wealthy men often left money in the care of trusted slaves, so the parable was familiar."
+          "t": "Wealthy men often left money in the care of trusted slaves, so the parable was familiar.",
+          "src": "wiki-Parable_of_the_Talents"
         }
       ],
       "customs": [
         {
           "h": "Oil Lamps",
-          "t": "Small clay lamps burned only a short while, so spare oil was needed."
+          "t": "Small clay lamps burned only a short while, so spare oil was needed.",
+          "src": "tobd-LampLampstand"
         },
         {
           "h": "A Talent",
-          "t": "A talent was a huge sum, roughly many years of a laborer's pay."
+          "t": "A talent was a huge sum, roughly many years of a laborer's pay.",
+          "src": "tobd-Coins"
         }
       ],
       "archaeology": [
         {
           "h": "Clay Lamps",
-          "t": "Small clay lamps with a spout are common finds across Judea."
+          "t": "Small clay lamps with a spout are common finds across Judea.",
+          "src": "wiki-Oil_lamp"
         },
         {
           "h": "Weights",
-          "t": "Stone weights show how large sums of silver were measured."
+          "t": "Stone weights show how large sums of silver were measured.",
+          "src": "wiki-Shekel"
         }
       ],
       "discussion": "The sheep and goats are judged by how they treated \"the least of these.\" Who might that be around you?",
@@ -384,6 +390,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/121296-Jerusalem-Mount-of-Olives_(27524566831).jpg",
       "caption": "Present-day Mount of Olives, Jerusalem",
       "credit": "Photo: xiquinhosilva / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-MarriageMarriageCustoms",
+      "author": "tobd-MatthewGospelof",
+      "audience": "tobd-MatthewGospelof",
+      "timelineImmediate": "bsb-matthew-25",
+      "timelineBible": "bsb-matthew-25",
+      "setting": "tobd-OlivesMountof"
     }
   }
 }

@@ -109,31 +109,37 @@
    "history": [
     {
      "h": "Founding the Church",
-     "t": "Acts 17:1-4 says Paul reasoned from the Scriptures in the synagogue on three Sabbaths, and that some Jews, many God-fearing Greeks and several leading women believed. Paul says they “turned to God from idols” (1:9), so many converts were not Jews. His stay may have been longer than three weeks, since the Philippians sent help more than once while he was in Thessalonica (Philippians 4:16)."
+     "t": "Acts 17:1-4 says Paul reasoned from the Scriptures in the synagogue on three Sabbaths, and that some Jews, many God-fearing Greeks and several leading women believed. Paul says they “turned to God from idols” (1:9), so many converts were not Jews. His stay may have been longer than three weeks, since the Philippians sent help more than once while he was in Thessalonica (Philippians 4:16).",
+     "src": "tobd-ThessaloniansFirstLettertothe"
     },
     {
      "h": "Emperor Cult",
-     "t": "Thessalonica was a free Greek city that honored Rome and its rulers. Bronze coins of the city from the reign of Augustus show Julius Caesar with the legend THEOS, “god,” on one side and Augustus on the other."
+     "t": "Thessalonica was a free Greek city that honored Rome and its rulers. Bronze coins of the city from the reign of Augustus show Julius Caesar with the legend THEOS, “god,” on one side and Augustus on the other.",
+     "src": "tobd-Caesarsthe"
     }
    ],
    "customs": [
     {
      "h": "Gods of the City",
-     "t": "Inscriptions from Roman Thessalonica name cults of Dionysus, Sarapis, Zeus Hypsistos and others. Paul says the believers “turned to God from idols to serve the living and true God” (1:9), a break that probably cost them a place in the civic and family religion around them."
+     "t": "Inscriptions from Roman Thessalonica name cults of Dionysus, Sarapis, Zeus Hypsistos and others. Paul says the believers “turned to God from idols to serve the living and true God” (1:9), a break that probably cost them a place in the civic and family religion around them.",
+     "src": "tobd-GodsandGoddesses"
     },
     {
      "h": "Waiting",
-     "t": "The Greek verb in 1:10 means to wait for or await someone. Paul describes the believers as people who serve God now while they wait for His Son from heaven."
+     "t": "The Greek verb in 1:10 means to wait for or await someone. Paul describes the believers as people who serve God now while they wait for His Son from heaven.",
+     "src": "tobd-SecondComingofChrist"
     }
    ],
    "archaeology": [
     {
      "h": "Arch of Galerius",
-     "t": "The Arch of Galerius was built about AD 300, some 250 years after Paul. It stands over the main east-west street of the city, on the line of the Via Egnatia."
+     "t": "The Arch of Galerius was built about AD 300, some 250 years after Paul. It stands over the main east-west street of the city, on the line of the Via Egnatia.",
+     "src": "wiki-Arch_of_Galerius_and_Rotunda"
     },
     {
      "h": "Via Egnatia",
-     "t": "The Via Egnatia was the Roman highway from the Adriatic coast toward Byzantium. It ran through the middle of Thessalonica as the main street, and today’s Egnatia Street follows its route. Amphipolis and Apollonia, named in Acts 17:1, lay on it."
+     "t": "The Via Egnatia was the Roman highway from the Adriatic coast toward Byzantium. It ran through the middle of Thessalonica as the main street, and today’s Egnatia Street follows its route. Amphipolis and Apollonia, named in Acts 17:1, lay on it.",
+     "src": "wiki-Via_Egnatia"
     }
    ],
    "discussion": "Paul praises a young church for how its faith became known. What does my life say to those around me about what I believe?",
@@ -217,6 +223,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thessaloniki_Roman_Forum.jpg",
    "caption": "The Roman forum of Thessaloniki (Acts 17:1-9). The visible remains are later than Paul but show the city's civic heart.",
    "credit": "Photo: Evilemperorzorg, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Thessalonica",
+   "author": "tobd-ThessaloniansFirstLettertothe",
+   "audience": "tobd-ThessaloniansFirstLettertothe",
+   "timelineImmediate": "bsb-1-thessalonians-1",
+   "timelineBible": "bsb-1-thessalonians-1",
+   "setting": "tobd-Thessalonica"
   }
  }
 }

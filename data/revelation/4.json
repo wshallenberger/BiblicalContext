@@ -112,35 +112,42 @@
    "history": [
     {
      "h": "Imperial Worship",
-     "t": "Asian cities had temples to the emperor."
+     "t": "Asian cities had temples to the emperor.",
+     "src": "tobd-Asiarch"
     },
     {
      "h": "Heavenly Court",
-     "t": "Jewish visions of God’s court were common."
+     "t": "Jewish visions of God’s court were common.",
+     "src": "tobd-RevelationBookof"
     }
    ],
    "customs": [
     {
      "h": "Crowns",
-     "t": "Victory wreaths and kingly crowns."
+     "t": "Victory wreaths and kingly crowns.",
+     "src": "tobd-Crown"
     },
     {
      "h": "Sea of Glass",
-     "t": "A level pavement of crystal."
+     "t": "A level pavement of crystal.",
+     "src": "tobd-SeaofGlass"
     }
    ],
    "archaeology": [
     {
      "h": "Temple of Domitian at Ephesus",
-     "t": "A temple honoring the emperor in John’s city."
+     "t": "A temple honoring the emperor in John’s city.",
+     "src": "wiki-Temple_of_the_Sebastoi"
     },
     {
      "h": "Ezekiel’s Cherubim",
-     "t": "Winged creatures in Assyrian and Babylonian art."
+     "t": "Winged creatures in Assyrian and Babylonian art.",
+     "src": "wiki-Cherub"
     },
     {
      "h": "Early Christian Art of the Throne",
-     "t": "The apse mosaic of Santa Pudenziana in Rome, about AD 400, shows Christ enthroned with the four living creatures in the sky, one of the earliest pictures of this chapter."
+     "t": "The apse mosaic of Santa Pudenziana in Rome, about AD 400, shows Christ enthroned with the four living creatures in the sky, one of the earliest pictures of this chapter.",
+     "src": "wiki-Early_Christian_art_and_architecture"
     }
    ],
    "discussion": "In heaven the worship is centered on who God is. How does my own worship compare, and where does my attention drift?",
@@ -207,6 +214,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Patmos,_Monastery_of_Saint_John.JPG",
    "caption": "The fortified Monastery of St John the Theologian on the hilltop of Patmos, founded by the monk Christodoulos in 1088. John says he was on Patmos “because of the word of God and my testimony about Jesus” (Revelation 1:9).",
    "credit": "Photo: Odysses, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Caesarsthe",
+   "author": "tobd-RevelationBookof",
+   "audience": "tobd-RevelationBookof",
+   "timelineImmediate": "bsb-revelation-4",
+   "timelineBible": "bsb-revelation-4",
+   "setting": "tobd-Patmos"
   }
  }
 }

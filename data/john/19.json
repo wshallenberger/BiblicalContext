@@ -297,31 +297,37 @@
       "history": [
         {
           "h": "Pilate's Pressure",
-          "t": "The cry \"no friend of Caesar\" threatened Pilate's career under Tiberius."
+          "t": "The cry \"no friend of Caesar\" threatened Pilate's career under Tiberius.",
+          "src": "tobd-PilatePontius"
         },
         {
           "h": "The Title",
-          "t": "Pilate's sign read Jesus of Nazareth, the King of the Jews, in three languages."
+          "t": "Pilate's sign read Jesus of Nazareth, the King of the Jews, in three languages.",
+          "src": "tobd-PilatePontius"
         }
       ],
       "customs": [
         {
           "h": "Dividing Clothes",
-          "t": "Soldiers claimed the executed man's clothing, and cast lots for the seamless one."
+          "t": "Soldiers claimed the executed man's clothing, and cast lots for the seamless one.",
+          "src": "tobd-Clothing"
         },
         {
           "h": "Burial Spices",
-          "t": "About seventy-five pounds of spices were wrapped with the linen."
+          "t": "About seventy-five pounds of spices were wrapped with the linen.",
+          "src": "tobd-BurialBurialCustoms"
         }
       ],
       "archaeology": [
         {
           "h": "Stone Pavement",
-          "t": "Large Roman paving stones near the Antonia site are linked to Gabbatha."
+          "t": "Large Roman paving stones near the Antonia site are linked to Gabbatha.",
+          "src": "wiki-Gabbatha"
         },
         {
           "h": "Holy Sepulchre",
-          "t": "The church stands over a quarry tomb area just outside the first-century wall."
+          "t": "The church stands over a quarry tomb area just outside the first-century wall.",
+          "src": "wiki-Church_of_the_Holy_Sepulchre"
         }
       ],
       "discussion": "Jesus said, \"It is finished.\" What do you think was finished?",
@@ -415,6 +421,14 @@
       }
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
-    "biblePlacesRadius": 0.5
+    "biblePlacesRadius": 0.5,
+    "src": {
+      "custom": "tobd-CriminalLawandPunishment",
+      "author": "tobd-JohnGospelof",
+      "audience": "tobd-JohnGospelof",
+      "timelineImmediate": "bsb-john-19",
+      "timelineBible": "bsb-john-19",
+      "setting": "tobd-Jerusalem"
+    }
   }
 }

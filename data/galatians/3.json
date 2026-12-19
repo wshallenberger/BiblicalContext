@@ -185,31 +185,37 @@
       "history": [
         {
           "h": "430 Years",
-          "t": "From Abraham’s promise to the law at Sinai. Paul uses the time gap as an argument."
+          "t": "From Abraham’s promise to the law at Sinai. Paul uses the time gap as an argument.",
+          "src": "tobd-GalatiansLettertothe"
         },
         {
           "h": "Pedagogues",
-          "t": "Wealthy Greek and Roman families used slaves to supervise their sons."
+          "t": "Wealthy Greek and Roman families used slaves to supervise their sons.",
+          "src": "wiki-Paedagogus_(occupation)"
         }
       ],
       "customs": [
         {
           "h": "Hanged on a Tree",
-          "t": "Deuteronomy 21:23 said a hanged man was cursed. Paul reads that as Christ taking the curse."
+          "t": "Deuteronomy 21:23 said a hanged man was cursed. Paul reads that as Christ taking the curse.",
+          "src": "tobd-Impalement"
         },
         {
           "h": "Heirs",
-          "t": "A child was legally like a slave until the date set by the father."
+          "t": "A child was legally like a slave until the date set by the father.",
+          "src": "tobd-Heir"
         }
       ],
       "archaeology": [
         {
           "h": "Pedagogue Scenes",
-          "t": "Greek vase paintings and carvings show adult attendants walking with boys who carry writing tablets."
+          "t": "Greek vase paintings and carvings show adult attendants walking with boys who carry writing tablets.",
+          "src": "wiki-Paedagogus_(occupation)"
         },
         {
           "h": "Roman Crosses",
-          "t": "Crucifixion remains are rare. A heel bone with a nail was found in Jerusalem."
+          "t": "Crucifixion remains are rare. A heel bone with a nail was found in Jerusalem.",
+          "src": "wiki-Yohanan"
         }
       ],
       "discussion": "Paul says in Christ there is no Jew or Greek, slave or free, male and female. What dividing lines in my community does the gospel challenge?",
@@ -281,6 +287,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oak_of_Mamre_1.jpg",
       "caption": "A tree at Mamre near Hebron that tradition calls Abraham's Oak. The tree itself is much later than Abraham; the place is where Genesis puts his camp.",
       "credit": "Photo: Copper Kettle, CC BY-SA 2.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "wiki-Paedagogus_(occupation)",
+      "author": "tobd-GalatiansLettertothe",
+      "audience": "tobd-GalatiansLettertothe",
+      "timelineImmediate": "bsb-galatians-3",
+      "timelineBible": "bsb-galatians-3",
+      "setting": "tobd-Galatia"
     }
   }
 }

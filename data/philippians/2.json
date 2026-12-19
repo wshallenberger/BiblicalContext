@@ -189,31 +189,37 @@
    "history": [
     {
      "h": "Early Hymn",
-     "t": "Many scholars think 2:6-11 is an early hymn or poem that Paul quotes or shapes. Others think he wrote it for this letter. The text does not say."
+     "t": "Many scholars think 2:6-11 is an early hymn or poem that Paul quotes or shapes. Others think he wrote it for this letter. The text does not say.",
+     "src": "tobd-PhilippiansLettertothe"
     },
     {
      "h": "Epaphroditus",
-     "t": "The Philippians’ messenger, who almost died in Paul’s service."
+     "t": "The Philippians’ messenger, who almost died in Paul’s service.",
+     "src": "tobd-Epaphroditus"
     }
    ],
    "customs": [
     {
      "h": "Cross",
-     "t": "The most shameful death. Roman citizens were normally exempt."
+     "t": "The most shameful death. Roman citizens were normally exempt.",
+     "src": "tobd-Crucifixion"
     },
     {
      "h": "Libation",
-     "t": "A libation was wine or oil poured out for a god. Paul pictures his own life being poured out over the sacrifice of their faith (2:17)."
+     "t": "A libation was wine or oil poured out for a god. Paul pictures his own life being poured out over the sacrifice of their faith (2:17).",
+     "src": "tobd-OfferingsandSacrifices"
     }
    ],
    "archaeology": [
     {
      "h": "Philippi Prison",
-     "t": "A vaulted chamber at Philippi is traditionally shown as Paul’s prison. The tradition is later than Paul, and Acts 16 does not say where the jail stood."
+     "t": "A vaulted chamber at Philippi is traditionally shown as Paul’s prison. The tradition is later than Paul, and Acts 16 does not say where the jail stood.",
+     "src": "wiki-Philippi"
     },
     {
      "h": "Latin Inscriptions",
-     "t": "Latin texts from the forum record the careers of the colony’s officials, such as a town councillor of Philippi named Gaius Julius Maximus."
+     "t": "Latin texts from the forum record the careers of the colony’s officials, such as a town councillor of Philippi named Gaius Julius Maximus.",
+     "src": "wiki-Epigraphy"
     }
    ],
    "discussion": "The hymn describes Christ giving up status for others. What status or right might I lay down to serve someone this week?",
@@ -290,6 +296,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Latin_inscriptions_found_in_the_Forum,_Philippi_(7272469500).jpg",
    "caption": "Latin inscriptions found in the forum of Philippi. One is the epitaph of Gaius Julius Maximus, a town councillor of Philippi (CIL III 7339); it mentions the deified Antoninus Pius, so it is later than Paul. Texts like these show how much Philippi took pride in Roman rank and office.",
    "credit": "Photo: Carole Raddato, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Honor",
+   "author": "tobd-PhilippiansLettertothe",
+   "audience": "tobd-PhilippiansLettertothe",
+   "timelineImmediate": "bsb-philippians-2",
+   "timelineBible": "bsb-philippians-2",
+   "setting": "tobd-Philippi"
   }
  }
 }

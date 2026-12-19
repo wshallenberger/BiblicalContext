@@ -121,31 +121,37 @@
    "history": [
     {
      "h": "Athens",
-     "t": "Paul says he was “to be left on our own in Athens” and sent Timothy to Thessalonica (3:1-2). Acts 17:16-34 tells of his time in Athens, including the speech at the Areopagus. Acts 18:5 says Silas and Timothy rejoined him in Corinth."
+     "t": "Paul says he was “to be left on our own in Athens” and sent Timothy to Thessalonica (3:1-2). Acts 17:16-34 tells of his time in Athens, including the speech at the Areopagus. Acts 18:5 says Silas and Timothy rejoined him in Corinth.",
+     "src": "tobd-Athens"
     },
     {
      "h": "Timothy",
-     "t": "Acts 16:1-3 says Timothy was a disciple at Lystra, the son of a Jewish mother and a Greek father, and that Paul took him along. Paul calls him “our brother and fellow worker for God” (3:2) and sends him to strengthen the church."
+     "t": "Acts 16:1-3 says Timothy was a disciple at Lystra, the son of a Jewish mother and a Greek father, and that Paul took him along. Paul calls him “our brother and fellow worker for God” (3:2) and sends him to strengthen the church.",
+     "src": "tobd-TimothyPerson"
     }
    ],
    "customs": [
     {
      "h": "Standing Firm",
-     "t": "Paul writes, “now we can go on living, as long as you are standing firm in the Lord” (3:8). The verb means to stand fast or hold one’s ground. He uses it for steadiness in several letters (1 Corinthians 16:13; Philippians 4:1; 2 Thessalonians 2:15)."
+     "t": "Paul writes, “now we can go on living, as long as you are standing firm in the Lord” (3:8). The verb means to stand fast or hold one’s ground. He uses it for steadiness in several letters (1 Corinthians 16:13; Philippians 4:1; 2 Thessalonians 2:15).",
+     "src": "bsb-1-corinthians-16"
     },
     {
      "h": "The Tempter",
-     "t": "Paul fears “the tempter” had tested them and his work would be in vain (3:5). In 2:18 he blames “Satan” for hindering his return. The Gospels use the same title for the devil who tempted Jesus (Matthew 4:3)."
+     "t": "Paul fears “the tempter” had tested them and his work would be in vain (3:5). In 2:18 he blames “Satan” for hindering his return. The Gospels use the same title for the devil who tempted Jesus (Matthew 4:3).",
+     "src": "tobd-Satan"
     }
    ],
    "archaeology": [
     {
      "h": "Athens Agora",
-     "t": "The Agora lay below the Acropolis and was the marketplace and civic center. Acts 17:17 says Paul reasoned there every day. The Stoa of Attalos on its east side was rebuilt in the 1950s and is now a museum."
+     "t": "The Agora lay below the Acropolis and was the marketplace and civic center. Acts 17:17 says Paul reasoned there every day. The Stoa of Attalos on its east side was rebuilt in the 1950s and is now a museum.",
+     "src": "wiki-Ancient_Agora_of_Athens"
     },
     {
      "h": "Areopagus",
-     "t": "The Areopagus is a rocky hill northwest of the Acropolis that gave its name to the council that met there. Acts 17:19 says Paul was brought “to the Areopagus.” Scholars debate whether that means the hill or the council, which may have met elsewhere."
+     "t": "The Areopagus is a rocky hill northwest of the Acropolis that gave its name to the council that met there. Acts 17:19 says Paul was brought “to the Areopagus.” Scholars debate whether that means the hill or the council, which may have met elsewhere.",
+     "src": "wiki-Areopagus"
     }
    ],
    "discussion": "Paul was relieved when he heard his friends were standing firm. Who in my life could use a message of encouragement from me this week?",
@@ -229,6 +235,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20101024_Acropolis_panoramic_view_from_Areopagus_hill_Athens_Greece.jpg",
    "caption": "The Acropolis seen from the Areopagus, the rocky hill in Athens where Paul spoke to the philosophers (Acts 17:22-31).",
    "credit": "Photo: Ggia, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "bsb-1-thessalonians-3",
+   "author": "tobd-ThessaloniansFirstLettertothe",
+   "audience": "tobd-ThessaloniansFirstLettertothe",
+   "timelineImmediate": "bsb-1-thessalonians-3",
+   "timelineBible": "bsb-1-thessalonians-3",
+   "setting": "tobd-Athens"
   }
  }
 }

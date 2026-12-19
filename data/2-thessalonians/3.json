@@ -141,31 +141,37 @@
    "history": [
     {
      "h": "Idleness",
-     "t": "Paul tells the church to keep away from those living “in idleness” (3:6, 11). The letter does not say why they were idle. Readers suggest excitement about the Lord’s return, dependence on patrons, or contempt for manual work."
+     "t": "Paul tells the church to keep away from those living “in idleness” (3:6, 11). The letter does not say why they were idle. Readers suggest excitement about the Lord’s return, dependence on patrons, or contempt for manual work.",
+     "src": "tobd-Work"
     },
     {
      "h": "Paul’s Signature",
-     "t": "Paul writes the closing greeting himself and calls it “my mark in every letter” (3:17). He does the same in 1 Corinthians 16:21, Galatians 6:11 and Colossians 4:18."
+     "t": "Paul writes the closing greeting himself and calls it “my mark in every letter” (3:17). He does the same in 1 Corinthians 16:21, Galatians 6:11 and Colossians 4:18.",
+     "src": "tobd-LetterWritingAncient"
     }
    ],
    "customs": [
     {
      "h": "Patrons and Clients",
-     "t": "In Greek and Roman cities wealthy patrons supported dependents who gave them honor and service. Some scholars think the idle believers were leaning on rich members of the church in this way. Paul tells them instead to earn their own bread (3:12)."
+     "t": "In Greek and Roman cities wealthy patrons supported dependents who gave them honor and service. Some scholars think the idle believers were leaning on rich members of the church in this way. Paul tells them instead to earn their own bread (3:12).",
+     "src": "wiki-Patronage_in_ancient_Rome"
     },
     {
      "h": "Tentmaking",
-     "t": "Paul says he worked “night and day” so as not to burden them, and to give an example (3:7-9). Acts 18:3 calls him a tentmaker. The Greek word is usually understood as a worker in leather or cloth."
+     "t": "Paul says he worked “night and day” so as not to burden them, and to give an example (3:7-9). Acts 18:3 calls him a tentmaker. The Greek word is usually understood as a worker in leather or cloth.",
+     "src": "tobd-Tentmaker"
     }
    ],
    "archaeology": [
     {
      "h": "Associations at Thessalonica",
-     "t": "Inscriptions from Thessalonica come from private associations that met for meals and worship, including cult groups of Dionysus and Sarapis. Associations in other cities were often formed by members of one trade."
+     "t": "Inscriptions from Thessalonica come from private associations that met for meals and worship, including cult groups of Dionysus and Sarapis. Associations in other cities were often formed by members of one trade.",
+     "src": "wiki-Thessaloniki"
     },
     {
      "h": "Workshops",
-     "t": "Excavated shops, such as the west shops at Corinth, were small rooms opening onto a colonnade. Paul’s example of hard manual work (3:8) belongs in this setting."
+     "t": "Excavated shops, such as the west shops at Corinth, were small rooms opening onto a colonnade. Paul’s example of hard manual work (3:8) belongs in this setting.",
+     "src": "wiki-Tentmaking"
     }
    ],
    "discussion": "Paul says to “do not grow weary in well-doing.” Where am I tempted to grow weary in doing good?",
@@ -235,6 +241,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_west_shops_in_the_Roman_forum_of_Corinth_on_6_April_2019.jpg",
    "caption": "The row of shops on the west side of the Roman forum at Corinth. Paul says he worked \"night and day\" among the Thessalonians (1 Thessalonians 2:9; 2 Thessalonians 3:8). Acts 18:3 says he worked as a tentmaker in Corinth, but nothing marks his shop.",
    "credit": "Photo: George E. Koronaios, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "wiki-Patronage_in_ancient_Rome",
+   "author": "tobd-ThessaloniansSecondLettertothe",
+   "audience": "tobd-ThessaloniansSecondLettertothe",
+   "timelineImmediate": "bsb-2-thessalonians-3",
+   "timelineBible": "bsb-2-thessalonians-3",
+   "setting": "tobd-Thessalonica"
   }
  }
 }

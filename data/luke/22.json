@@ -524,7 +524,8 @@
       "history": [
         {
           "h": "Passover Crowds",
-          "t": "Pilgrims packed Jerusalem for Passover, which is why the leaders wanted a quiet arrest."
+          "t": "Pilgrims packed Jerusalem for Passover, which is why the leaders wanted a quiet arrest.",
+          "src": "tobd-FeastsandFestivalsofIsrael"
         },
         {
           "h": "Temple Guard",
@@ -534,21 +535,25 @@
       "customs": [
         {
           "h": "Passover Meal",
-          "t": "The meal recalled Israel's rescue from Egypt, with unleavened bread, bitter herbs and wine."
+          "t": "The meal recalled Israel's rescue from Egypt, with unleavened bread, bitter herbs and wine.",
+          "src": "tobd-FeastsandFestivalsofIsrael"
         },
         {
           "h": "Olive Press",
-          "t": "Gethsemane means \"olive press,\" from the oil pressed on that hillside."
+          "t": "Gethsemane means \"olive press,\" from the oil pressed on that hillside.",
+          "src": "tobd-Gethsemane"
         }
       ],
       "archaeology": [
         {
           "h": "Upper Room",
-          "t": "The traditional room on Mount Zion is a medieval hall built over earlier sites."
+          "t": "The traditional room on Mount Zion is a medieval hall built over earlier sites.",
+          "src": "wiki-Cenacle"
         },
         {
           "h": "Caiaphas",
-          "t": "An ossuary with his family's name was found in Jerusalem in 1990."
+          "t": "An ossuary with his family's name was found in Jerusalem in 1990.",
+          "src": "wiki-Caiaphas_ossuary"
         }
       ],
       "discussion": "Jesus told Peter He had prayed for him before the denial. How does that change what failure means?",
@@ -623,6 +628,14 @@
         "slug": "mount-of-olives"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-FeastsandFestivalsofIsrael",
+      "author": "tobd-LukeGospelof",
+      "audience": "tobd-LukeGospelof",
+      "timelineImmediate": "bsb-luke-22",
+      "timelineBible": "bsb-luke-22",
+      "setting": "tobd-Gethsemane"
+    }
   }
 }

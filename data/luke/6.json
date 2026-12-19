@@ -375,31 +375,37 @@
       "history": [
         {
           "h": "A Mixed Crowd",
-          "t": "Crowds came from Judea and the Tyre and Sidon coast, Jews and Gentiles alike."
+          "t": "Crowds came from Judea and the Tyre and Sidon coast, Jews and Gentiles alike.",
+          "src": "tobd-Decapolis"
         },
         {
           "h": "Rival Teachers",
-          "t": "Pharisees and scribes watched Jesus closely, since a popular teacher threatened their influence."
+          "t": "Pharisees and scribes watched Jesus closely, since a popular teacher threatened their influence.",
+          "src": "tobd-Teacher"
         }
       ],
       "customs": [
         {
           "h": "Sabbath Rules",
-          "t": "Pharisees counted rubbing grain by hand as work, which the Sabbath forbade."
+          "t": "Pharisees counted rubbing grain by hand as work, which the Sabbath forbade.",
+          "src": "tobd-Sabbath"
         },
         {
           "h": "Cloak and Tunic",
-          "t": "The cloak was the outer garment, so giving both layers meant giving nearly everything."
+          "t": "The cloak was the outer garment, so giving both layers meant giving nearly everything.",
+          "src": "tobd-Clothing"
         }
       ],
       "archaeology": [
         {
           "h": "Mount of Beatitudes",
-          "t": "Tradition places this teaching on a hill above the lake, with a chapel built in 1938."
+          "t": "Tradition places this teaching on a hill above the lake, with a chapel built in 1938.",
+          "src": "wiki-Mount_of_Beatitudes"
         },
         {
           "h": "Tyre",
-          "t": "Roman-era ruins show a wealthy port city whose people came to hear Jesus."
+          "t": "Roman-era ruins show a wealthy port city whose people came to hear Jesus.",
+          "src": "wiki-Tyre,_Lebanon"
         }
       ],
       "discussion": "Jesus says \"Blessed are you who are poor\" and \"woe to you who are rich.\" Is He condemning wealth, or something deeper?",
@@ -484,6 +490,14 @@
       }
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
-    "biblePlacesRadius": 1.5
+    "biblePlacesRadius": 1.5,
+    "src": {
+      "custom": "bsb-deuteronomy-23",
+      "author": "tobd-LukeGospelof",
+      "audience": "tobd-LukeGospelof",
+      "timelineImmediate": "bsb-luke-6",
+      "timelineBible": "bsb-luke-6",
+      "setting": "tobd-SeaofGalilee"
+    }
   }
 }

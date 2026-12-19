@@ -169,39 +169,47 @@
    "history": [
     {
      "h": "Five Provinces",
-     "t": "Peter names Pontus, Galatia, Cappadocia, Asia and Bithynia (1:1). Together they covered most of the northern half of modern Turkey, and Rome governed Pontus and Bithynia as one province. He names no towns, so we do not know where the churches met. Some think the order of the names follows the route of the person who carried the letter."
+     "t": "Peter names Pontus, Galatia, Cappadocia, Asia and Bithynia (1:1). Together they covered most of the northern half of modern Turkey, and Rome governed Pontus and Bithynia as one province. He names no towns, so we do not know where the churches met. Some think the order of the names follows the route of the person who carried the letter.",
+     "src": "tobd-PeterFirstLetterof"
     },
     {
      "h": "Exiles of the Dispersion",
-     "t": "The word for Dispersion (diaspora) was used for Jews scattered outside the land of Israel (James 1:1; John 7:35). Peter uses it for believers and also calls them foreigners and temporary residents (1:17; 2:11). Scholars debate whether he means they were outsiders in their towns, strangers because their true home is with God, or both."
+     "t": "The word for Dispersion (diaspora) was used for Jews scattered outside the land of Israel (James 1:1; John 7:35). Peter uses it for believers and also calls them foreigners and temporary residents (1:17; 2:11). Scholars debate whether he means they were outsiders in their towns, strangers because their true home is with God, or both.",
+     "src": "tobd-DiasporaoftheJews"
     }
    ],
    "customs": [
     {
      "h": "Refining Gold",
-     "t": "Gold was heated in a furnace so that impurities were burned off or skimmed away. Peter says that gold, though it perishes, is refined by fire, and that proven faith is worth more (1:7). The Old Testament uses the same picture of God testing his people (Proverbs 17:3; Zechariah 13:9; Malachi 3:3)."
+     "t": "Gold was heated in a furnace so that impurities were burned off or skimmed away. Peter says that gold, though it perishes, is refined by fire, and that proven faith is worth more (1:7). The Old Testament uses the same picture of God testing his people (Proverbs 17:3; Zechariah 13:9; Malachi 3:3).",
+     "src": "tobd-Furnace"
     },
     {
      "h": "A Lamb Without Blemish",
-     "t": "The Law required animals for sacrifice to be free of defects (Leviticus 22:19-21), and the Passover lamb had to be a male a year old without blemish (Exodus 12:5). Peter calls Christ a lamb without blemish or spot (1:19). He does not name the Passover here, though many hear it in the word redeemed (1:18)."
+     "t": "The Law required animals for sacrifice to be free of defects (Leviticus 22:19-21), and the Passover lamb had to be a male a year old without blemish (Exodus 12:5). Peter calls Christ a lamb without blemish or spot (1:19). He does not name the Passover here, though many hear it in the word redeemed (1:18).",
+     "src": "tobd-LambofGod"
     },
     {
      "h": "Preparing the Mind for Action",
-     "t": "In v.13 the verb pictures a man tucking up his long robe into his belt so he can work or travel. The same picture of belted loins appears at the first Passover meal (Exodus 12:11). Peter applies it to the mind."
+     "t": "In v.13 the verb pictures a man tucking up his long robe into his belt so he can work or travel. The same picture of belted loins appears at the first Passover meal (Exodus 12:11). Peter applies it to the mind.",
+     "src": "bsb-exodus-12"
     }
    ],
    "archaeology": [
     {
      "h": "Sardis and the Gold of Lydia",
-     "t": "Sardis, the capital of Lydia, lay in Roman Asia, one of the provinces in 1:1. Its kings were famous for gold, and excavations at Sardis found workshops of the 6th century BC where gold was separated from silver. A Lydian gold stater of about 560-546 BC is shown here."
+     "t": "Sardis, the capital of Lydia, lay in Roman Asia, one of the provinces in 1:1. Its kings were famous for gold, and excavations at Sardis found workshops of the 6th century BC where gold was separated from silver. A Lydian gold stater of about 560-546 BC is shown here.",
+     "src": "wiki-Sardis"
     },
     {
      "h": "The Temple of Augustus at Ancyra",
-     "t": "Ancyra (modern Ankara) was the chief city of Galatia. Its temple of Rome and Augustus carries the Res Gestae, the emperor's own account of his deeds, in Latin and Greek. Peter names no town, but this is the kind of city where the worship of the emperor was part of public life."
+     "t": "Ancyra (modern Ankara) was the chief city of Galatia. Its temple of Rome and Augustus carries the Res Gestae, the emperor's own account of his deeds, in Latin and Greek. Peter names no town, but this is the kind of city where the worship of the emperor was part of public life.",
+     "src": "wiki-Temple_of_Augustus_and_Rome"
     },
     {
      "h": "The Great Isaiah Scroll",
-     "t": "The Great Isaiah Scroll from Qumran dates to about 125-100 BC and holds the whole book of Isaiah. Peter quotes Isaiah 40:6-8 in 1:24-25, so the passage he knew was already in scrolls like this one."
+     "t": "The Great Isaiah Scroll from Qumran dates to about 125-100 BC and holds the whole book of Isaiah. Peter quotes Isaiah 40:6-8 in 1:24-25, so the passage he knew was already in scrolls like this one.",
+     "src": "wiki-Isaiah_Scroll"
     }
    ],
    "discussion": "Peter says our faith is tested like gold in fire. What trial in my life might be refining something worth keeping?",
@@ -309,6 +317,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%B6reme_Valley_in_Cappadocia_edit1.jpg",
    "caption": "The Göreme Valley in Cappadocia, in central Turkey, with its rock formations of volcanic tuff. Cappadocia is one of the five provinces in 1:1. Peter does not say where in these provinces his readers lived.",
    "credit": "Photo: Brocken Inaglory, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "bsb-1-peter-1",
+   "author": "tobd-PeterFirstLetterof",
+   "audience": "tobd-PeterFirstLetterof",
+   "timelineImmediate": "bsb-1-peter-1",
+   "timelineBible": "bsb-1-peter-1",
+   "setting": "tobd-PeterFirstLetterof"
   }
  }
 }

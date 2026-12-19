@@ -161,31 +161,37 @@
       "history": [
         {
           "h": "Slavery in Rome",
-          "t": "Perhaps a third of Rome’s population were slaves or former slaves. Many in the church were."
+          "t": "Perhaps a third of Rome’s population were slaves or former slaves. Many in the church were.",
+          "src": "tobd-SlaveSlavery"
         },
         {
           "h": "Early Baptism",
-          "t": "Christians were baptized at once after confessing Christ, as Acts shows."
+          "t": "Christians were baptized at once after confessing Christ, as Acts shows.",
+          "src": "tobd-Baptism"
         }
       ],
       "customs": [
         {
           "h": "Wages",
-          "t": "Soldiers received a wage. Paul says sin pays its servants with death, but God gives life freely."
+          "t": "Soldiers received a wage. Paul says sin pays its servants with death, but God gives life freely.",
+          "src": "tobd-Wages"
         },
         {
           "h": "Presenting Yourself",
-          "t": "The word describes offering something as a sacrifice or reporting for duty."
+          "t": "The word describes offering something as a sacrifice or reporting for duty.",
+          "src": "bsb-romans-6"
         }
       ],
       "archaeology": [
         {
           "h": "Baptistery at Dura-Europos",
-          "t": "One of the oldest Christian meeting places, with a baptistery, dates to the AD 240s in Syria."
+          "t": "One of the oldest Christian meeting places, with a baptistery, dates to the AD 240s in Syria.",
+          "src": "wiki-Dura-Europos_church"
         },
         {
           "h": "Slave Collars",
-          "t": "Bronze collars with owners’ names show how closely slaves were tied to a master."
+          "t": "Bronze collars with owners’ names show how closely slaves were tied to a master.",
+          "src": "wiki-Slavery_in_ancient_Rome"
         }
       ],
       "discussion": "Paul says everyone serves some master. What is the most likely master of my daily habits, and what would it look like to serve righteousness instead?",
@@ -243,6 +249,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christ_Healing_the_Paralytic_-_Dura-Europos_circa_232.jpg",
       "caption": "Christ healing the paralytic, painted in the baptistery of the house church at Dura-Europos in Syria, in the 3rd century (before the city fell in AD 256). It is the oldest known Christian baptistery, long after Paul but a picture of baptism as the early church practiced it.",
       "credit": "Photo: Yale University Art Gallery, public domain / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Baptism",
+      "author": "tobd-RomansLettertothe",
+      "audience": "tobd-RomansLettertothe",
+      "timelineImmediate": "bsb-romans-6",
+      "timelineBible": "bsb-romans-6",
+      "setting": "tobd-RomeCityof"
     }
   }
 }

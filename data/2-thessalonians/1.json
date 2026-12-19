@@ -117,31 +117,37 @@
    "history": [
     {
      "h": "Continued Pressure",
-     "t": "Paul praises their endurance in “all the persecution and affliction you are enduring” (1:4). The pressure that began in Acts 17 had not ended, and the letter does not say who was applying it."
+     "t": "Paul praises their endurance in “all the persecution and affliction you are enduring” (1:4). The pressure that began in Acts 17 had not ended, and the letter does not say who was applying it.",
+     "src": "tobd-ThessaloniansSecondLettertothe"
     },
     {
      "h": "God Sets Things Right",
-     "t": "Paul says it is just for God to repay affliction to those who afflict them and to give relief to those who suffer (1:6-7). The wording of 1:8-9 echoes Isaiah (66:15; 2:10, 19)."
+     "t": "Paul says it is just for God to repay affliction to those who afflict them and to give relief to those who suffer (1:6-7). The wording of 1:8-9 echoes Isaiah (66:15; 2:10, 19).",
+     "src": "tobd-ThessaloniansSecondLettertothe"
     }
    ],
    "customs": [
     {
      "h": "Relief",
-     "t": "The Greek word translated “rest” in 1:7 (anesis) means relief or easing. Paul uses it of relief from trouble in 2 Corinthians 2:13, 7:5 and 8:13."
+     "t": "The Greek word translated “rest” in 1:7 (anesis) means relief or easing. Paul uses it of relief from trouble in 2 Corinthians 2:13, 7:5 and 8:13.",
+     "src": "lex-abbott-smith"
     },
     {
      "h": "Worthy",
-     "t": "In 1:5 the believers are “counted worthy of the kingdom of God,” and in 1:11 Paul prays that God would count them worthy of His calling. He ties it all to the grace of our God and the Lord Jesus (1:12)."
+     "t": "In 1:5 the believers are “counted worthy of the kingdom of God,” and in 1:11 Paul prays that God would count them worthy of His calling. He ties it all to the grace of our God and the Lord Jesus (1:12).",
+     "src": "bsb-2-thessalonians-1"
     }
    ],
    "archaeology": [
     {
      "h": "Thessalonica’s Harbor",
-     "t": "Thessalonica lay at the head of the Thermaic Gulf and had a harbor as well as the Via Egnatia, which made it a major trading city. Remains of the Roman harbor lie under the modern city, near Frangon Street."
+     "t": "Thessalonica lay at the head of the Thermaic Gulf and had a harbor as well as the Via Egnatia, which made it a major trading city. Remains of the Roman harbor lie under the modern city, near Frangon Street.",
+     "src": "wiki-Thessaloniki"
     },
     {
      "h": "Inscriptions of Thessalonica",
-     "t": "Many Greek and Latin inscriptions survive from Thessalonica, among them decrees, tomb inscriptions and the lists of politarchs. They show a city with civic offices, associations and many cults. Many date after Paul."
+     "t": "Many Greek and Latin inscriptions survive from Thessalonica, among them decrees, tomb inscriptions and the lists of politarchs. They show a city with civic offices, associations and many cults. Many date after Paul.",
+     "src": "wiki-Politarch"
     }
    ],
    "discussion": "Paul trusts God to set things right in the end. What injustice in my life or the world do I need to entrust to God rather than carry myself?",
@@ -207,6 +213,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thessaloniki_Arch_of_Galerius_from_the_west.jpg",
    "caption": "The Arch of Galerius, built about AD 300 across the main east-west street of Thessaloniki, on the line of the Via Egnatia. It is some 250 years later than Paul, but Amphipolis and Apollonia (Acts 17:1) lay on the same road.",
    "credit": "Photo: Ymblanter, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Persecution",
+   "author": "tobd-ThessaloniansSecondLettertothe",
+   "audience": "tobd-ThessaloniansSecondLettertothe",
+   "timelineImmediate": "bsb-2-thessalonians-1",
+   "timelineBible": "bsb-2-thessalonians-1",
+   "setting": "tobd-Thessalonica"
   }
  }
 }

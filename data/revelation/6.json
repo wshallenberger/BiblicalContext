@@ -136,35 +136,42 @@
    "history": [
     {
      "h": "Famine",
-     "t": "Ancient cities regularly suffered grain shortages."
+     "t": "Ancient cities regularly suffered grain shortages.",
+     "src": "tobd-Famine"
     },
     {
      "h": "Martyrs",
-     "t": "Christians had already been killed under Nero and Domitian."
+     "t": "Christians had already been killed under Nero and Domitian.",
+     "src": "tobd-RevelationBookof"
     }
    ],
    "customs": [
     {
      "h": "White Robes",
-     "t": "Given to the faithful dead."
+     "t": "Given to the faithful dead.",
+     "src": "tobd-CleannessandUncleannessRegulationsconcerning"
     },
     {
      "h": "Hiding in Caves",
-     "t": "A prophetic image from Isaiah 2:19."
+     "t": "A prophetic image from Isaiah 2:19.",
+     "src": "bsb-isaiah-2"
     }
    ],
    "archaeology": [
     {
      "h": "Roman Grain Prices",
-     "t": "Egyptian papyri give prices for wheat."
+     "t": "Egyptian papyri give prices for wheat.",
+     "src": "wiki-Cura_annonae"
     },
     {
      "h": "Ancient Earthquakes",
-     "t": "Asia Minor was prone to large earthquakes."
+     "t": "Asia Minor was prone to large earthquakes.",
+     "src": "wiki-Laodicea_on_the_Lycus"
     },
     {
      "h": "Dürer’s Apocalypse",
-     "t": "Albrecht Dürer’s fifteen woodcuts of 1498, including The Four Horsemen, made Revelation’s images known across Europe and shaped how later readers pictured them."
+     "t": "Albrecht Dürer’s fifteen woodcuts of 1498, including The Four Horsemen, made Revelation’s images known across Europe and shaped how later readers pictured them.",
+     "src": "wiki-Apocalypse_(Dürer)"
     }
    ],
    "discussion": "The martyrs ask “How long?” What injustice makes me cry out, and how do I live as I wait for God to answer?",
@@ -231,6 +238,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Patmos,_Monastery_of_Saint_John.JPG",
    "caption": "The fortified Monastery of St John the Theologian on the hilltop of Patmos, founded by the monk Christodoulos in 1088. John says he was on Patmos “because of the word of God and my testimony about Jesus” (Revelation 1:9).",
    "credit": "Photo: Odysses, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "wiki-Roman–Parthian_Wars",
+   "author": "tobd-RevelationBookof",
+   "audience": "tobd-RevelationBookof",
+   "timelineImmediate": "bsb-revelation-6",
+   "timelineBible": "bsb-revelation-6",
+   "setting": "tobd-Patmos"
   }
  }
 }

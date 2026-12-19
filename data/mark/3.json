@@ -264,31 +264,37 @@
       "history": [
         {
           "h": "Herodians",
-          "t": "Supporters of Herod's family, usually rivals of the Pharisees."
+          "t": "Supporters of Herod's family, usually rivals of the Pharisees.",
+          "src": "tobd-Herodians"
         },
         {
           "h": "Crowds from Everywhere",
-          "t": "People came from Judea, Idumea, across the Jordan and Tyre and Sidon."
+          "t": "People came from Judea, Idumea, across the Jordan and Tyre and Sidon.",
+          "src": "tobd-Decapolis"
         }
       ],
       "customs": [
         {
           "h": "Sabbath Healing",
-          "t": "Many rabbis allowed healing on the Sabbath only to save a life."
+          "t": "Many rabbis allowed healing on the Sabbath only to save a life.",
+          "src": "tobd-Sabbath"
         },
         {
           "h": "Family Honor",
-          "t": "Family was a person's greatest loyalty, so Jesus' words shocked."
+          "t": "Family was a person's greatest loyalty, so Jesus' words shocked.",
+          "src": "tobd-FamilyLifeandRelations"
         }
       ],
       "archaeology": [
         {
           "h": "Galilean Synagogues",
-          "t": "Early synagogues at Gamla and Magdala show where such teaching happened."
+          "t": "Early synagogues at Gamla and Magdala show where such teaching happened.",
+          "src": "wiki-Magdala_stone"
         },
         {
           "h": "Magdala",
-          "t": "Excavations at Magdala uncovered a first-century synagogue with a carved stone."
+          "t": "Excavations at Magdala uncovered a first-century synagogue with a carved stone.",
+          "src": "wiki-Magdala"
         }
       ],
       "discussion": "Jesus asked whether it is lawful to do good on the Sabbath. How do we weigh rules against compassion?",
@@ -342,6 +348,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/View_from_the_Mount_of_Beatitudes,_2019_(04).jpg",
       "caption": "Present-day Sea of Galilee",
       "credit": "Photo: Bahnfrend / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Herodians",
+      "author": "tobd-MarkGospelof",
+      "audience": "tobd-MarkGospelof",
+      "timelineImmediate": "bsb-mark-3",
+      "timelineBible": "bsb-mark-3",
+      "setting": "tobd-SeaofGalilee"
     }
   }
 }

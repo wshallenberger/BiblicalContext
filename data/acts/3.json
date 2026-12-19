@@ -176,31 +176,37 @@
       "history": [
         {
           "h": "Temple Prayer Hours",
-          "t": "Prayer was offered morning and afternoon with the daily sacrifice."
+          "t": "Prayer was offered morning and afternoon with the daily sacrifice.",
+          "src": "tobd-Temple"
         },
         {
           "h": "Colonnade",
-          "t": "Solomon's Colonnade was a covered walk where teachers gathered."
+          "t": "Solomon's Colonnade was a covered walk where teachers gathered.",
+          "src": "tobd-Temple"
         }
       ],
       "customs": [
         {
           "h": "Begging at Gates",
-          "t": "The sick and disabled sat by busy gates where worshipers gave alms."
+          "t": "The sick and disabled sat by busy gates where worshipers gave alms.",
+          "src": "tobd-Beggar"
         },
         {
           "h": "Ninth Hour",
-          "t": "About three in the afternoon, the time of the afternoon sacrifice."
+          "t": "About three in the afternoon, the time of the afternoon sacrifice.",
+          "src": "tobd-Day"
         }
       ],
       "archaeology": [
         {
           "h": "Temple Mount Walls",
-          "t": "Herod's huge stone platform still stands, including the eastern wall."
+          "t": "Herod's huge stone platform still stands, including the eastern wall.",
+          "src": "wiki-Western_Wall"
         },
         {
           "h": "Warning Inscription",
-          "t": "Greek stones forbade foreigners from entering the inner courts."
+          "t": "Greek stones forbade foreigners from entering the inner courts.",
+          "src": "wiki-Temple_Warning_inscription"
         }
       ],
       "discussion": "Peter had no silver or gold but gave what he had. What do you have to give that money cannot buy?",
@@ -291,6 +297,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_steps_that_led_to_the_Second_Temple,_and_now_to_The_Dome_of_the_Rock_(10805218213).jpg",
       "caption": "Ancient stone steps below the Temple Mount in Jerusalem, of the kind pilgrims climbed to reach the Temple.",
       "credit": "Photo: Jorge Láscar, CC BY 2.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Prayer",
+      "author": "tobd-ActsoftheApostlesBookofthe",
+      "audience": "tobd-ActsoftheApostlesBookofthe",
+      "timelineImmediate": "bsb-acts-3",
+      "timelineBible": "bsb-acts-3",
+      "setting": "tobd-Jerusalem"
     }
   }
 }

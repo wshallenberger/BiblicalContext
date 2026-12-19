@@ -169,31 +169,37 @@
       "history": [
         {
           "h": "A Debated “I”",
-          "t": "Readers have long disagreed whether Paul describes his life before Christ, his life as a believer, or Israel under the law."
+          "t": "Readers have long disagreed whether Paul describes his life before Christ, his life as a believer, or Israel under the law.",
+          "src": "tobd-RomansLettertothe"
         },
         {
           "h": "The Law Is Good",
-          "t": "Paul insists the law is holy, righteous, and good (v.12). The problem is sin."
+          "t": "Paul insists the law is holy, righteous, and good (v.12). The problem is sin.",
+          "src": "tobd-LawBiblicalConceptof"
         }
       ],
       "customs": [
         {
           "h": "Coveting",
-          "t": "The tenth commandment deals with desire, not action, which is where Paul says he saw his sin."
+          "t": "The tenth commandment deals with desire, not action, which is where Paul says he saw his sin.",
+          "src": "tobd-CovetCovetousness"
         },
         {
           "h": "Marriage Law",
-          "t": "A woman was bound to her husband while he lived, and free to remarry after his death."
+          "t": "A woman was bound to her husband while he lived, and free to remarry after his death.",
+          "src": "tobd-MarriageMarriageCustoms"
         }
       ],
       "archaeology": [
         {
           "h": "Ten Commandments Tablets",
-          "t": "Stone tablets with the commandments are described in Exodus 20 and later copied on synagogue walls."
+          "t": "Stone tablets with the commandments are described in Exodus 20 and later copied on synagogue walls.",
+          "src": "wiki-Tablets_of_Stone"
         },
         {
           "h": "Phylacteries",
-          "t": "Small leather boxes with Scripture, found at Qumran, show the effort to keep the law before the eyes."
+          "t": "Small leather boxes with Scripture, found at Qumran, show the effort to keep the law before the eyes.",
+          "src": "wiki-Tefillin"
         }
       ],
       "discussion": "Paul says, “I do not do the good I want to do.” How do I respond to my own failures, and where do I look for help?",
@@ -255,6 +261,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ostia_Synagogue_Interior.jpg",
       "caption": "The synagogue at Ostia, the port of Rome. What stands today was rebuilt in the 4th century, though the first building may go back to the 1st. It shows the kind of Jewish community living near the Christians Paul wrote to.",
       "credit": "Photo: Makaristos, CC0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "bsb-romans-7",
+      "author": "tobd-RomansLettertothe",
+      "audience": "tobd-RomansLettertothe",
+      "timelineImmediate": "bsb-romans-7",
+      "timelineBible": "bsb-romans-7",
+      "setting": "tobd-RomeCityof"
     }
   }
 }

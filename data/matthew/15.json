@@ -308,31 +308,37 @@
       "history": [
         {
           "h": "Oral Tradition",
-          "t": "Pharisees guarded the Law with traditions handed down by elders, and Jesus questioned them."
+          "t": "Pharisees guarded the Law with traditions handed down by elders, and Jesus questioned them.",
+          "src": "tobd-TraditionOral"
         },
         {
           "h": "Jews and Gentiles",
-          "t": "Jews and their Phoenician neighbors shared trade and a long, uneasy history."
+          "t": "Jews and their Phoenician neighbors shared trade and a long, uneasy history.",
+          "src": "tobd-Gentiles"
         }
       ],
       "customs": [
         {
           "h": "Hand Washing",
-          "t": "Ritual hand washing before meals was a tradition, not a command of Moses."
+          "t": "Ritual hand washing before meals was a tradition, not a command of Moses.",
+          "src": "tobd-Hand"
         },
         {
           "h": "Corban",
-          "t": "Declaring money \"Corban\" set it aside for God, a loophole to avoid supporting parents."
+          "t": "Declaring money \"Corban\" set it aside for God, a loophole to avoid supporting parents.",
+          "src": "tobd-Corban"
         }
       ],
       "archaeology": [
         {
           "h": "Tyre",
-          "t": "Ruins at Al-Mina include Roman columns and a wide colonnaded road."
+          "t": "Ruins at Al-Mina include Roman columns and a wide colonnaded road.",
+          "src": "wiki-Tyre,_Lebanon"
         },
         {
           "h": "Stone Jars",
-          "t": "Large stone jars, made to avoid impurity, are common in Jewish homes of this time."
+          "t": "Large stone jars, made to avoid impurity, are common in Jewish homes of this time.",
+          "src": "wiki-Stone_vessels_in_ancient_Judaea"
         }
       ],
       "discussion": "Jesus said what comes out of the heart is what defiles. Does that make outward religious habits useless?",
@@ -435,6 +441,14 @@
       }
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
-    "biblePlacesRadius": 0.6
+    "biblePlacesRadius": 0.6,
+    "src": {
+      "custom": "tobd-Corban",
+      "author": "tobd-MatthewGospelof",
+      "audience": "tobd-MatthewGospelof",
+      "timelineImmediate": "bsb-matthew-15",
+      "timelineBible": "bsb-matthew-15",
+      "setting": "tobd-Tyre"
+    }
   }
 }

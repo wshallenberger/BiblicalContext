@@ -197,31 +197,37 @@
       "history": [
         {
           "h": "The Church in Rome",
-          "t": "Probably begun by visitors from Jerusalem and by Jews and Gentiles who moved to the capital. Nobody knows who founded it."
+          "t": "Probably begun by visitors from Jerusalem and by Jews and Gentiles who moved to the capital. Nobody knows who founded it.",
+          "src": "tobd-RomeCityof"
         },
         {
           "h": "Rome’s Reach",
-          "t": "Roads and sea lanes led to Rome, so news and people from every province arrived there."
+          "t": "Roads and sea lanes led to Rome, so news and people from every province arrived there.",
+          "src": "tobd-RomeCityof"
         }
       ],
       "customs": [
         {
           "h": "Servant of Christ",
-          "t": "“Slave” could be a humble word in Rome, but in Scripture it was used of God’s chosen leaders such as Moses."
+          "t": "“Slave” could be a humble word in Rome, but in Scripture it was used of God’s chosen leaders such as Moses.",
+          "src": "tobd-Servant"
         },
         {
           "h": "Greek and Barbarian",
-          "t": "Greeks divided the world into Greeks and “barbarians,” people who didn’t speak Greek. Paul says the gospel is for both (v.14)."
+          "t": "Greeks divided the world into Greeks and “barbarians,” people who didn’t speak Greek. Paul says the gospel is for both (v.14).",
+          "src": "tobd-Barbarian"
         }
       ],
       "archaeology": [
         {
           "h": "Roman Forum",
-          "t": "The center of public life in the capital, which Paul’s readers would have seen daily."
+          "t": "The center of public life in the capital, which Paul’s readers would have seen daily.",
+          "src": "wiki-Roman_Forum"
         },
         {
           "h": "Early Christian Graffiti",
-          "t": "Later house churches in Rome left inscriptions, though none from Paul’s day survive in place."
+          "t": "Later house churches in Rome left inscriptions, though none from Paul’s day survive in place.",
+          "src": "wiki-Alexamenos_graffito"
         }
       ],
       "discussion": "Paul says the truth about God is visible in creation, yet people suppress it. What are some ways people today push away what they already know?",
@@ -294,6 +300,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rome_(IT),_Forum_Romanum_--_2013_--_3398.jpg",
       "caption": "The Roman Forum, the heart of the city where Paul arrived (Acts 28:14-16).",
       "credit": "Photo: Dietmar Rabich, CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-JohnLettersof",
+      "author": "tobd-RomansLettertothe",
+      "audience": "tobd-RomansLettertothe",
+      "timelineImmediate": "bsb-romans-1",
+      "timelineBible": "bsb-romans-1",
+      "setting": "tobd-RomeCityof"
     }
   }
 }

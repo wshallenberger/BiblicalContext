@@ -229,31 +229,37 @@
    "history": [
     {
      "h": "Strangers and Exiles",
-     "t": "Abraham lived in tents and never owned the land except a burial plot (Genesis 23). Hebrews 11:13-16 says the faithful were looking for a better country, a heavenly one."
+     "t": "Abraham lived in tents and never owned the land except a burial plot (Genesis 23). Hebrews 11:13-16 says the faithful were looking for a better country, a heavenly one.",
+     "src": "tobd-HebrewsLettertothe"
     },
     {
      "h": "Martyrs",
-     "t": "Verses 35-38 speak of people tortured, mocked, stoned, sawn in two, killed with the sword, and living in caves. Many readers link 11:35 to the martyrs of 2 Maccabees 6-7. Being sawed in two matches a Jewish tradition about the prophet Isaiah, which the letter does not name."
+     "t": "Verses 35-38 speak of people tortured, mocked, stoned, sawn in two, killed with the sword, and living in caves. Many readers link 11:35 to the martyrs of 2 Maccabees 6-7. Being sawed in two matches a Jewish tradition about the prophet Isaiah, which the letter does not name.",
+     "src": "tobd-HebrewsLettertothe"
     }
    ],
    "customs": [
     {
      "h": "Noah's Ark",
-     "t": "Noah built the ark on dry land, in obedience to a warning about things not yet seen (11:7)."
+     "t": "Noah built the ark on dry land, in obedience to a warning about things not yet seen (11:7).",
+     "src": "tobd-ArkNoahs"
     },
     {
      "h": "The Walls of Jericho",
-     "t": "The walls fell after the people had marched around them for seven days (11:30). Excavators have disagreed for a century about what the Late Bronze Age city looked like at that time."
+     "t": "The walls fell after the people had marched around them for seven days (11:30). Excavators have disagreed for a century about what the Late Bronze Age city looked like at that time.",
+     "src": "tobd-Jericho"
     }
    ],
    "archaeology": [
     {
      "h": "Jericho (Tell es-Sultan)",
-     "t": "Tell es-Sultan, the mound of ancient Jericho, was excavated by John Garstang in the 1930s and Kathleen Kenyon in the 1950s. It holds one of the oldest known towns, with a stone tower from about 8000 BC."
+     "t": "Tell es-Sultan, the mound of ancient Jericho, was excavated by John Garstang in the 1930s and Kathleen Kenyon in the 1950s. It holds one of the oldest known towns, with a stone tower from about 8000 BC.",
+     "src": "wiki-Tell_es-Sultan"
     },
     {
      "h": "Ur of the Chaldeans",
-     "t": "Ur (Tell el-Muqayyar, in southern Iraq) was dug by Leonard Woolley in the 1920s and 1930s. Genesis 11:31 and Acts 7:2-4 place Abraham's early life in this region. Hebrews says only that he obeyed and went without knowing where he was going."
+     "t": "Ur (Tell el-Muqayyar, in southern Iraq) was dug by Leonard Woolley in the 1920s and 1930s. Genesis 11:31 and Acts 7:2-4 place Abraham's early life in this region. Hebrews says only that he obeyed and went without knowing where he was going.",
+     "src": "wiki-Ur"
     }
    ],
    "discussion": "The writer says faith pleases God. What step of faith is God asking me to take that I haven’t yet?",
@@ -336,6 +342,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tell_es-Sultan,_Jericho,_Palestine2.jpg",
    "caption": "Tell es-Sultan, the mound of ancient Jericho. Hebrews 11:30 says the walls fell after the people had marched around them for seven days. Excavators have disagreed for decades about what the Late Bronze Age city looked like at the time of Joshua.",
    "credit": "Photo: Diego Delso, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "bsb-hebrews-11",
+   "author": "tobd-HebrewsLettertothe",
+   "audience": "tobd-HebrewsLettertothe",
+   "timelineImmediate": "bsb-hebrews-11",
+   "timelineBible": "bsb-hebrews-11",
+   "setting": "tobd-Jerusalem"
   }
  }
 }

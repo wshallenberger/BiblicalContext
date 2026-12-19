@@ -278,31 +278,37 @@
       "history": [
         {
           "h": "Wandering Prophets",
-          "t": "Preachers and would-be messiahs drew crowds in this era, so a test for false prophets mattered."
+          "t": "Preachers and would-be messiahs drew crowds in this era, so a test for false prophets mattered.",
+          "src": "tobd-ProphetsFalse"
         },
         {
           "h": "Teachers of the Law",
-          "t": "Scribes quoted earlier rabbis, but Jesus taught on His own authority."
+          "t": "Scribes quoted earlier rabbis, but Jesus taught on His own authority.",
+          "src": "tobd-Scribe"
         }
       ],
       "customs": [
         {
           "h": "Narrow Gates",
-          "t": "Walled towns had narrow gates, so the road through one was tight and easy to miss."
+          "t": "Walled towns had narrow gates, so the road through one was tight and easy to miss.",
+          "src": "tobd-Architecture"
         },
         {
           "h": "Winter Floods",
-          "t": "Sudden rains turned dry riverbeds into torrents that swept away poor foundations."
+          "t": "Sudden rains turned dry riverbeds into torrents that swept away poor foundations.",
+          "src": "tobd-Wadi"
         }
       ],
       "archaeology": [
         {
           "h": "Rock Foundations",
-          "t": "Many excavated homes rest on bedrock or stone, the kind the wise builder chose."
+          "t": "Many excavated homes rest on bedrock or stone, the kind the wise builder chose.",
+          "src": "wiki-Capernaum"
         },
         {
           "h": "Terraced Vineyards",
-          "t": "Ancient terraces and presses show how central grapes and figs were to Galilee."
+          "t": "Ancient terraces and presses show how central grapes and figs were to Galilee.",
+          "src": "wiki-Terrace_(earthworks)"
         }
       ],
       "discussion": "Jesus says, \"Do not judge,\" yet warns about false prophets. How do you tell discernment from judging?",
@@ -356,6 +362,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/View_from_the_Mount_of_Beatitudes,_2019_(04).jpg",
       "caption": "Present-day Sea of Galilee",
       "credit": "Photo: Bahnfrend / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "bsb-matthew-7",
+      "author": "tobd-MatthewGospelof",
+      "audience": "tobd-MatthewGospelof",
+      "timelineImmediate": "bsb-matthew-7",
+      "timelineBible": "bsb-matthew-7",
+      "setting": "tobd-SeaofGalilee"
     }
   }
 }

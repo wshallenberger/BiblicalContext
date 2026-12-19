@@ -141,31 +141,37 @@
    "history": [
     {
      "h": "Death in Greek and Roman Thought",
-     "t": "Greek and Roman writers describe death in many ways. Epicureans held that death was the end, many expected a shadowy afterlife, and some philosophers thought the soul lives on. Paul says the Thessalonians must not grieve “the rest, who are without hope” (4:13)."
+     "t": "Greek and Roman writers describe death in many ways. Epicureans held that death was the end, many expected a shadowy afterlife, and some philosophers thought the soul lives on. Paul says the Thessalonians must not grieve “the rest, who are without hope” (4:13).",
+     "src": "tobd-ThessaloniansFirstLettertothe"
     },
     {
      "h": "Holiness and the Body",
-     "t": "Paul says God’s will is their holiness, so they are to abstain from sexual immorality (4:3). In the Roman world, men were widely allowed sex outside marriage with slaves and prostitutes, while Jewish teaching, and the church after it, held to marriage. The Greek of 4:4 can mean controlling one’s own body or taking a wife."
+     "t": "Paul says God’s will is their holiness, so they are to abstain from sexual immorality (4:3). In the Roman world, men were widely allowed sex outside marriage with slaves and prostitutes, while Jewish teaching, and the church after it, held to marriage. The Greek of 4:4 can mean controlling one’s own body or taking a wife.",
+     "src": "tobd-ThessaloniansFirstLettertothe"
     }
    ],
    "customs": [
     {
      "h": "Meeting the Lord",
-     "t": "The Greek word in 4:17 (apantēsis) means a meeting. Some scholars think it pictures a city’s delegation going out to greet a visiting dignitary and escort him back. Others doubt that the word was a fixed term. Paul’s own picture is of being caught up “to meet the Lord in the air.”"
+     "t": "The Greek word in 4:17 (apantēsis) means a meeting. Some scholars think it pictures a city’s delegation going out to greet a visiting dignitary and escort him back. Others doubt that the word was a fixed term. Paul’s own picture is of being caught up “to meet the Lord in the air.”",
+     "src": "lex-abbott-smith"
     },
     {
      "h": "Sleep",
-     "t": "Paul speaks of believers who “have fallen asleep” (4:13-15). Greek writers already used sleep for death, and Jesus used it of Lazarus (John 11:11). In these letters Paul uses it of believers, and the picture comes with waking."
+     "t": "Paul speaks of believers who “have fallen asleep” (4:13-15). Greek writers already used sleep for death, and Jesus used it of Lazarus (John 11:11). In these letters Paul uses it of believers, and the picture comes with waking.",
+     "src": "tobd-Sleep"
     }
    ],
    "archaeology": [
     {
      "h": "Roman Tomb Inscriptions",
-     "t": "Many Latin tombstones carry a short formula, often written only by its initials: “I was not, I was, I am not, I do not care.” Not every Roman held this view, but it shows how some spoke of death."
+     "t": "Many Latin tombstones carry a short formula, often written only by its initials: “I was not, I was, I am not, I do not care.” Not every Roman held this view, but it shows how some spoke of death.",
+     "src": "wiki-Epitaph"
     },
     {
      "h": "Early Christian Epitaphs",
-     "t": "Christian burial inscriptions in Rome, mostly from the 3rd century on, often say “in peace” (in pace) and speak of the dead as sleeping. They are later than Paul but use the language of 1 Thessalonians 4."
+     "t": "Christian burial inscriptions in Rome, mostly from the 3rd century on, often say “in peace” (in pace) and speak of the dead as sleeping. They are later than Paul but use the language of 1 Thessalonians 4.",
+     "src": "wiki-Catacombs_of_Rome"
     }
    ],
    "discussion": "Paul writes so that grieving believers won’t sorrow without hope. How can I offer real comfort to someone who is grieving?",
@@ -231,6 +237,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thessaloniki_Archaeological_Museum_Funerary_relief_of_Aphrodeisia.jpg",
    "caption": "A funerary relief for a woman named Aphrodeisia, found in Thessaloniki and dated to the late 1st century BC or early 1st century AD, so about Paul's time. First Thessalonians 4:13 was written to people who buried their own dead in a city like this.",
    "credit": "Photo: Ymblanter, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "lex-abbott-smith",
+   "author": "tobd-ThessaloniansFirstLettertothe",
+   "audience": "tobd-ThessaloniansFirstLettertothe",
+   "timelineImmediate": "bsb-1-thessalonians-4",
+   "timelineBible": "bsb-1-thessalonians-4",
+   "setting": "tobd-Thessalonica"
   }
  }
 }

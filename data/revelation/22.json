@@ -152,35 +152,42 @@
    "history": [
     {
      "h": "Garden Restored",
-     "t": "The first book of the Bible begins in a garden. The last ends in a garden city."
+     "t": "The first book of the Bible begins in a garden. The last ends in a garden city.",
+     "src": "tobd-RevelationBookof"
     },
     {
      "h": "Warning to Copyists",
-     "t": "Ancient books often ended with such curses."
+     "t": "Ancient books often ended with such curses.",
+     "src": "tobd-RevelationBookof"
     }
    ],
    "customs": [
     {
      "h": "Name on Forehead",
-     "t": "Belonging to God, in contrast with the mark of the beast."
+     "t": "Belonging to God, in contrast with the mark of the beast.",
+     "src": "tobd-MarkofGodMarkoftheBeast"
     },
     {
      "h": "Come",
-     "t": "An invitation by the Spirit, the Bride, and the hearer."
+     "t": "An invitation by the Spirit, the Bride, and the hearer.",
+     "src": "bsb-revelation-22"
     }
    ],
    "archaeology": [
     {
      "h": "Gihon Spring",
-     "t": "The water source of ancient Jerusalem."
+     "t": "The water source of ancient Jerusalem.",
+     "src": "wiki-Gihon_Spring"
     },
     {
      "h": "Ezekiel Temple Reconstructions",
-     "t": "Models of the visionary temple."
+     "t": "Models of the visionary temple.",
+     "src": "wiki-Third_Temple"
     },
     {
      "h": "Early Copies of Revelation",
-     "t": "Revelation was copied less often than other New Testament books; Papyrus 47, Codex Sinaiticus and Codex Alexandrinus are among its most important witnesses."
+     "t": "Revelation was copied less often than other New Testament books; Papyrus 47, Codex Sinaiticus and Codex Alexandrinus are among its most important witnesses.",
+     "src": "wiki-Papyrus_98"
     }
    ],
    "discussion": "The book ends with “Come.” What invitation does the Spirit seem to be speaking to me today?",
@@ -251,6 +258,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Basilica_of_San_Vitale_-_Lamb_of_God_mosaic.jpg",
    "caption": "The Lamb of God in a starry wreath held by four angels, in the vault of the presbytery of San Vitale, Ravenna, built about AD 547. Revelation’s main name for Christ is the Lamb who was slain (5:6).",
    "credit": "Photo: Petar Milošević, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-TreeofLife",
+   "author": "tobd-RevelationBookof",
+   "audience": "tobd-RevelationBookof",
+   "timelineImmediate": "bsb-revelation-22",
+   "timelineBible": "bsb-revelation-22",
+   "setting": "tobd-Jerusalem"
   }
  }
 }

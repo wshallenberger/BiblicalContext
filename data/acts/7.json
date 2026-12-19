@@ -312,31 +312,37 @@
       "history": [
         {
           "h": "The Great Tradition",
-          "t": "Israel's leaders prized the Temple, the law, and Moses above all."
+          "t": "Israel's leaders prized the Temple, the law, and Moses above all.",
+          "src": "tobd-Torah"
         },
         {
           "h": "Roman Limits",
-          "t": "Rome kept the power of capital punishment, so this stoning was irregular."
+          "t": "Rome kept the power of capital punishment, so this stoning was irregular.",
+          "src": "tobd-Sanhedrin"
         }
       ],
       "customs": [
         {
           "h": "Gnashing Teeth",
-          "t": "A sign of rage, as in Psalm 35:16 and Job 16:9."
+          "t": "A sign of rage, as in Psalm 35:16 and Job 16:9.",
+          "src": "bsb-psalms-35"
         },
         {
           "h": "Cloaks Laid Down",
-          "t": "Witnesses removed outer robes to throw stones freely."
+          "t": "Witnesses removed outer robes to throw stones freely.",
+          "src": "tobd-Clothing"
         }
       ],
       "archaeology": [
         {
           "h": "Herod's Temple",
-          "t": "The platform that Stephen discusses is still visible in Jerusalem."
+          "t": "The platform that Stephen discusses is still visible in Jerusalem.",
+          "src": "wiki-Second_Temple"
         },
         {
           "h": "Ancient Shechem",
-          "t": "Excavations show the city where Abraham first built an altar in the land."
+          "t": "Excavations show the city where Abraham first built an altar in the land.",
+          "src": "wiki-Shechem"
         }
       ],
       "discussion": "Stephen prayed for those who killed him, just as Jesus did. What makes forgiveness possible when someone is wronging us right now?",
@@ -408,6 +414,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ISR-2015-Jerusalem-Lions'_Gate.jpg",
       "caption": "The Lions' Gate, also called St. Stephen's Gate after a later tradition that he was stoned outside it. Acts says only that he was taken out of the city.",
       "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-CriminalLawandPunishment",
+      "author": "tobd-ActsoftheApostlesBookofthe",
+      "audience": "tobd-ActsoftheApostlesBookofthe",
+      "timelineImmediate": "bsb-acts-7",
+      "timelineBible": "bsb-acts-7",
+      "setting": "tobd-Jerusalem"
     }
   }
 }

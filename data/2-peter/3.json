@@ -141,39 +141,47 @@
    "history": [
     {
      "h": "Paul’s Letters",
-     "t": "Peter calls Paul our beloved brother and says his letters have some things that are hard to understand, which the ignorant and unstable distort, as they do the rest of the Scriptures (3:15-16). Papyrus 46, from about AD 200, is a book of Paul’s letters, so they were being copied and read together early."
+     "t": "Peter calls Paul our beloved brother and says his letters have some things that are hard to understand, which the ignorant and unstable distort, as they do the rest of the Scriptures (3:15-16). Papyrus 46, from about AD 200, is a book of Paul’s letters, so they were being copied and read together early.",
+     "src": "tobd-PeterSecondLetterof"
     },
     {
      "h": "The Flood and Fire",
-     "t": "The scoffers say nothing has changed since creation (3:4). Peter answers that the world once perished by water and is now kept for fire (3:5-7). Genesis 6-9 tells of the flood, and Old Testament pictures of judgment by fire include Zephaniah 1:18 and Malachi 4:1."
+     "t": "The scoffers say nothing has changed since creation (3:4). Peter answers that the world once perished by water and is now kept for fire (3:5-7). Genesis 6-9 tells of the flood, and Old Testament pictures of judgment by fire include Zephaniah 1:18 and Malachi 4:1.",
+     "src": "tobd-Floodthe"
     },
     {
      "h": "God’s Patience",
-     "t": "Peter says the Lord is not slow about his promise but patient, not wanting anyone to perish but all to come to repentance (3:9). Paul makes a similar point about God’s kindness and patience in Romans 2:4."
+     "t": "Peter says the Lord is not slow about his promise but patient, not wanting anyone to perish but all to come to repentance (3:9). Paul makes a similar point about God’s kindness and patience in Romans 2:4.",
+     "src": "tobd-Patience"
     }
    ],
    "customs": [
     {
      "h": "A Thief in the Night",
-     "t": "A thief comes without warning, and that is Peter’s picture of the Day of the Lord (3:10). Jesus used the same picture (Matthew 24:43-44), and so did Paul (1 Thessalonians 5:2)."
+     "t": "A thief comes without warning, and that is Peter’s picture of the Day of the Lord (3:10). Jesus used the same picture (Matthew 24:43-44), and so did Paul (1 Thessalonians 5:2).",
+     "src": "tobd-JesusChristTeachingsof"
     },
     {
      "h": "The Elements",
-     "t": "The Greek word for elements (stoicheia) can mean the basic parts of the physical world, such as earth, air, fire and water, or the heavenly bodies. Commentators differ over which Peter means in 3:10 and 3:12."
+     "t": "The Greek word for elements (stoicheia) can mean the basic parts of the physical world, such as earth, air, fire and water, or the heavenly bodies. Commentators differ over which Peter means in 3:10 and 3:12.",
+     "src": "tobd-ElementalSpiritsElements"
     }
    ],
    "archaeology": [
     {
      "h": "Papyrus 46 and Paul’s Letters",
-     "t": "Papyrus 46 is a papyrus book of Paul’s letters, usually dated to about AD 200. It shows that his letters were being copied and read together early, which fits Peter’s mention of all his letters (3:15-16). Whether Peter knew them as a collection is debated."
+     "t": "Papyrus 46 is a papyrus book of Paul’s letters, usually dated to about AD 200. It shows that his letters were being copied and read together early, which fits Peter’s mention of all his letters (3:15-16). Whether Peter knew them as a collection is debated.",
+     "src": "wiki-Papyrus_46"
     },
     {
      "h": "Papyrus 72, the End of 2 Peter",
-     "t": "Another leaf of Papyrus 72, the 3rd or 4th century book that holds 1 and 2 Peter and Jude, has the closing part of this letter. The doubts that Origen, Eusebius and Jerome report did not stop 2 Peter from being copied in Egypt."
+     "t": "Another leaf of Papyrus 72, the 3rd or 4th century book that holds 1 and 2 Peter and Jude, has the closing part of this letter. The doubts that Origen, Eusebius and Jerome report did not stop 2 Peter from being copied in Egypt.",
+     "src": "wiki-Papyrus_72"
     },
     {
      "h": "The Great Isaiah Scroll",
-     "t": "Peter’s new heavens and new earth (3:13) recall Isaiah 65:17 and 66:22. The Great Isaiah Scroll from Qumran, about 125-100 BC, holds the whole book of Isaiah, so the prophecy Peter knew was already in scrolls like it."
+     "t": "Peter’s new heavens and new earth (3:13) recall Isaiah 65:17 and 66:22. The Great Isaiah Scroll from Qumran, about 125-100 BC, holds the whole book of Isaiah, so the prophecy Peter knew was already in scrolls like it.",
+     "src": "wiki-Isaiah_Scroll"
     }
    ],
    "discussion": "Peter says God’s patience is salvation. Who in my life am I tempted to give up on, and how does God’s patience change that?",
@@ -250,6 +258,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Ararat,_Two_volcanic_cones,_Ararat_Plain,_Armenia.jpg",
    "caption": "Mount Ararat, with Great and Little Ararat, seen across the Ararat plain in Armenia. Genesis 8:4 says the ark came to rest on the mountains of Ararat. Peter recalls that God preserved Noah, a preacher of righteousness, when the flood came on the ungodly world (2:5; 3:6). The Bible names a range of mountains and not this peak.",
    "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-DayoftheLord",
+   "author": "tobd-PeterSecondLetterof",
+   "audience": "tobd-PeterSecondLetterof",
+   "timelineImmediate": "bsb-2-peter-3",
+   "timelineBible": "bsb-2-peter-3",
+   "setting": "tobd-PeterSecondLetterof"
   }
  }
 }

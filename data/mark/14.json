@@ -408,31 +408,37 @@
       "history": [
         {
           "h": "The Plot",
-          "t": "Leaders wanted a quiet arrest before the Passover crowds could riot."
+          "t": "Leaders wanted a quiet arrest before the Passover crowds could riot.",
+          "src": "bsb-mark-14"
         },
         {
           "h": "The Council",
-          "t": "The Sanhedrin of seventy elders and priests met under the high priest."
+          "t": "The Sanhedrin of seventy elders and priests met under the high priest.",
+          "src": "tobd-Sanhedrin"
         }
       ],
       "customs": [
         {
           "h": "Reclining",
-          "t": "Guests reclined at the table, so those beside Jesus shared the same dish."
+          "t": "Guests reclined at the table, so those beside Jesus shared the same dish.",
+          "src": "tobd-MealsSignificanceof"
         },
         {
           "h": "Abba",
-          "t": "Abba was the family word for father, used in prayer with tenderness."
+          "t": "Abba was the family word for father, used in prayer with tenderness.",
+          "src": "tobd-Abba"
         }
       ],
       "archaeology": [
         {
           "h": "Olive Press",
-          "t": "Gethsemane means \"oil press,\" and ancient presses lie on the slope."
+          "t": "Gethsemane means \"oil press,\" and ancient presses lie on the slope.",
+          "src": "wiki-Olive_oil_extraction"
         },
         {
           "h": "The Upper Room",
-          "t": "The traditional room stands on Mount Zion, though its exact place is uncertain."
+          "t": "The traditional room stands on Mount Zion, though its exact place is uncertain.",
+          "src": "wiki-Cenacle"
         }
       ],
       "discussion": "Jesus prayed, \"Not what I will, but what you will.\" When has that prayer been hardest for you?",
@@ -525,6 +531,14 @@
         "slug": "jerusalem"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-Ointment",
+      "author": "tobd-MarkGospelof",
+      "audience": "tobd-MarkGospelof",
+      "timelineImmediate": "bsb-mark-14",
+      "timelineBible": "bsb-mark-14",
+      "setting": "tobd-Gethsemane"
+    }
   }
 }

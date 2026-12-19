@@ -282,31 +282,37 @@
       "history": [
         {
           "h": "Herod Antipas",
-          "t": "Antipas married his brother's wife, and John's rebuke of it cost him his life."
+          "t": "Antipas married his brother's wife, and John's rebuke of it cost him his life.",
+          "src": "tobd-HerodHerodianFamily"
         },
         {
           "h": "Birthday Feast",
-          "t": "Rulers' banquets drew officials and leaders, making Herod's oath a public one."
+          "t": "Rulers' banquets drew officials and leaders, making Herod's oath a public one.",
+          "src": "tobd-Herodias"
         }
       ],
       "customs": [
         {
           "h": "Rash Oaths",
-          "t": "A public oath was hard to break without losing face, so Herod gave the order."
+          "t": "A public oath was hard to break without losing face, so Herod gave the order.",
+          "src": "tobd-Oath"
         },
         {
           "h": "Night Watches",
-          "t": "The fourth watch came before dawn, so Jesus reached them in the last hours of night."
+          "t": "The fourth watch came before dawn, so Jesus reached them in the last hours of night.",
+          "src": "tobd-Watch"
         }
       ],
       "archaeology": [
         {
           "h": "Machaerus",
-          "t": "Josephus says John was jailed at this fortress east of the Dead Sea."
+          "t": "Josephus says John was jailed at this fortress east of the Dead Sea.",
+          "src": "wiki-Machaerus"
         },
         {
           "h": "Galilee Boat",
-          "t": "A boat about 2,000 years old, found in 1986, shows what fishermen rowed."
+          "t": "A boat about 2,000 years old, found in 1986, shows what fishermen rowed.",
+          "src": "wiki-Sea_of_Galilee_Boat"
         }
       ],
       "discussion": "Peter asked, \"Lord, command me to come to You.\" Was that faith, or testing?",
@@ -372,6 +378,14 @@
         "slug": "gennesaret"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-HerodHerodianFamily",
+      "author": "tobd-MatthewGospelof",
+      "audience": "tobd-MatthewGospelof",
+      "timelineImmediate": "bsb-matthew-14",
+      "timelineBible": "bsb-matthew-14",
+      "setting": "tobd-MatthewGospelof"
+    }
   }
 }

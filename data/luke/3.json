@@ -296,31 +296,37 @@
       "history": [
         {
           "h": "Fixed Date",
-          "t": "Luke names Tiberius, Pilate, Herod and the high priests to fix the date near AD 29."
+          "t": "Luke names Tiberius, Pilate, Herod and the high priests to fix the date near AD 29.",
+          "src": "tobd-ChronologyoftheBibleNewTestament"
         },
         {
           "h": "Herod Antipas",
-          "t": "Antipas ruled Galilee and later jailed John for criticizing his marriage."
+          "t": "Antipas ruled Galilee and later jailed John for criticizing his marriage.",
+          "src": "tobd-HerodHerodianFamily"
         }
       ],
       "customs": [
         {
           "h": "Winnowing",
-          "t": "Farmers tossed grain into the wind so the wheat fell and the chaff blew away."
+          "t": "Farmers tossed grain into the wind so the wheat fell and the chaff blew away.",
+          "src": "tobd-Chaff"
         },
         {
           "h": "Tax Collectors",
-          "t": "They collected for Rome and often took extra, so John's advice to them is specific."
+          "t": "They collected for Rome and often took extra, so John's advice to them is specific.",
+          "src": "tobd-TaxCollector"
         }
       ],
       "archaeology": [
         {
           "h": "Al-Maghtas",
-          "t": "A UNESCO site in Jordan with ancient churches, near the traditional baptism place."
+          "t": "A UNESCO site in Jordan with ancient churches, near the traditional baptism place.",
+          "src": "wiki-Al-Maghtas"
         },
         {
           "h": "Machaerus",
-          "t": "Josephus says Herod jailed John at this desert fortress east of the Dead Sea."
+          "t": "Josephus says Herod jailed John at this desert fortress east of the Dead Sea.",
+          "src": "wiki-Machaerus"
         }
       ],
       "discussion": "Jesus was baptized though He had no sins to repent of. Why do you think He went into the water?",
@@ -386,6 +392,14 @@
         "slug": "jordan"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-JohntheBaptist",
+      "author": "tobd-LukeGospelof",
+      "audience": "tobd-LukeGospelof",
+      "timelineImmediate": "bsb-luke-3",
+      "timelineBible": "bsb-luke-3",
+      "setting": "tobd-JordanRiver"
+    }
   }
 }

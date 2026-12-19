@@ -289,31 +289,37 @@
       "history": [
         {
           "h": "Large Estates",
-          "t": "Wealthy landowners used managers and rented land to tenants who paid in oil or grain."
+          "t": "Wealthy landowners used managers and rented land to tenants who paid in oil or grain.",
+          "src": "wiki-Parable_of_the_Unjust_Steward"
         },
         {
           "h": "Love of Money",
-          "t": "Luke says the Pharisees loved money, so Jesus' warning struck close to home."
+          "t": "Luke says the Pharisees loved money, so Jesus' warning struck close to home.",
+          "src": "tobd-Riches"
         }
       ],
       "customs": [
         {
           "h": "Commissions",
-          "t": "Managers often added a commission to debts, which this manager may have cut from his own share."
+          "t": "Managers often added a commission to debts, which this manager may have cut from his own share.",
+          "src": "wiki-Parable_of_the_Unjust_Steward"
         },
         {
           "h": "At the Gate",
-          "t": "Lazarus lay at the gate with dogs licking his sores, showing how complete his neglect was."
+          "t": "Lazarus lay at the gate with dogs licking his sores, showing how complete his neglect was.",
+          "src": "wiki-Rich_man_and_Lazarus"
         }
       ],
       "archaeology": [
         {
           "h": "Olive Presses",
-          "t": "Stone olive presses across Galilee show how important oil was for trade."
+          "t": "Stone olive presses across Galilee show how important oil was for trade.",
+          "src": "wiki-Olive_oil_extraction"
         },
         {
           "h": "Rock Tombs",
-          "t": "Rich men's rock-cut tombs near Jerusalem show how wealth marked even burial."
+          "t": "Rich men's rock-cut tombs near Jerusalem show how wealth marked even burial.",
+          "src": "wiki-Rock-cut_tomb"
         }
       ],
       "discussion": "The rich man never harmed Lazarus. He simply ignored him. How can neglect be a serious sin?",
@@ -367,6 +373,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
       "caption": "Present-day On the road to Jerusalem",
       "credit": "Photo: Godot13 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "wiki-Parable_of_the_Unjust_Steward",
+      "author": "tobd-LukeGospelof",
+      "audience": "tobd-LukeGospelof",
+      "timelineImmediate": "bsb-luke-16",
+      "timelineBible": "bsb-luke-16",
+      "setting": "tobd-LukeGospelof"
     }
   }
 }

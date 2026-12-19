@@ -455,31 +455,37 @@
       "history": [
         {
           "h": "Herod's Reign",
-          "t": "Herod the Great rules as Rome's client king and is still rebuilding the temple."
+          "t": "Herod the Great rules as Rome's client king and is still rebuilding the temple.",
+          "src": "tobd-HerodHerodianFamily"
         },
         {
           "h": "Silent Centuries",
-          "t": "Roughly 400 years had passed since the last Old Testament prophet."
+          "t": "Roughly 400 years had passed since the last Old Testament prophet.",
+          "src": "wiki-Intertestamental_period"
         }
       ],
       "customs": [
         {
           "h": "Priestly Lots",
-          "t": "Priests drew lots for the rare honor of burning incense in the holy place."
+          "t": "Priests drew lots for the rare honor of burning incense in the holy place.",
+          "src": "tobd-LotsCastingof"
         },
         {
           "h": "Naming Day",
-          "t": "Boys were named at circumcision on day eight, and neighbors expected the family name."
+          "t": "Boys were named at circumcision on day eight, and neighbors expected the family name.",
+          "src": "tobd-Circumcision"
         }
       ],
       "archaeology": [
         {
           "h": "Ein Karem",
-          "t": "Tradition places Elizabeth's home here, marked today by the Church of the Visitation."
+          "t": "Tradition places Elizabeth's home here, marked today by the Church of the Visitation.",
+          "src": "wiki-Ein_Karem"
         },
         {
           "h": "Nazareth",
-          "t": "Digs show a small farming village of simple stone-and-cave homes."
+          "t": "Digs show a small farming village of simple stone-and-cave homes.",
+          "src": "wiki-Nazareth"
         }
       ],
       "discussion": "Zechariah and Mary both asked \"How can this be?\" He went silent, and she was blessed. What's the difference?",
@@ -556,6 +562,14 @@
         "slug": "nazareth"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-PriestsandLevites",
+      "author": "tobd-LukeGospelof",
+      "audience": "tobd-LukeGospelof",
+      "timelineImmediate": "bsb-luke-1",
+      "timelineBible": "bsb-luke-1",
+      "setting": "tobd-Nazareth"
+    }
   }
 }

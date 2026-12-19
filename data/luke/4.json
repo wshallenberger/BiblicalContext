@@ -345,31 +345,37 @@
       "history": [
         {
           "h": "Jewish Hopes",
-          "t": "Many Jews longed for an anointed deliverer to free them from foreign rule."
+          "t": "Many Jews longed for an anointed deliverer to free them from foreign rule.",
+          "src": "tobd-MaccabeanPeriod"
         },
         {
           "h": "Capernaum",
-          "t": "It sat on a busy trade route near the border of Herod Antipas' territory."
+          "t": "It sat on a busy trade route near the border of Herod Antipas' territory.",
+          "src": "tobd-Capernaum"
         }
       ],
       "customs": [
         {
           "h": "The Scroll",
-          "t": "A reader stood to read, and the teacher sat down to speak, as Jesus does here."
+          "t": "A reader stood to read, and the teacher sat down to speak, as Jesus does here.",
+          "src": "tobd-Synagogue"
         },
         {
           "h": "Jubilee Year",
-          "t": "The \"year of the Lord's favor\" echoes Jubilee, when debts were erased and slaves freed."
+          "t": "The \"year of the Lord's favor\" echoes Jubilee, when debts were erased and slaves freed.",
+          "src": "tobd-JubileeYear"
         }
       ],
       "archaeology": [
         {
           "h": "Capernaum",
-          "t": "A limestone synagogue sits on older basalt walls from the first-century town."
+          "t": "A limestone synagogue sits on older basalt walls from the first-century town.",
+          "src": "wiki-Capernaum"
         },
         {
           "h": "Isaiah Scroll",
-          "t": "The complete Isaiah scroll found at Qumran shows what a scroll like His looked like."
+          "t": "The complete Isaiah scroll found at Qumran shows what a scroll like His looked like.",
+          "src": "wiki-Isaiah_Scroll"
         }
       ],
       "discussion": "Each temptation offered something good by the wrong means. How do you tell a good thing from a shortcut?",
@@ -456,6 +462,14 @@
       }
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
-    "biblePlacesRadius": 0.6
+    "biblePlacesRadius": 0.6,
+    "src": {
+      "custom": "tobd-Synagogue",
+      "author": "tobd-LukeGospelof",
+      "audience": "tobd-LukeGospelof",
+      "timelineImmediate": "bsb-luke-4",
+      "timelineBible": "bsb-luke-4",
+      "setting": "tobd-Nazareth"
+    }
   }
 }

@@ -133,31 +133,37 @@
       "history": [
         {
           "h": "Paul’s Arrival",
-          "t": "He came to Corinth after a poor reception in Athens (Acts 17) and was discouraged (Acts 18:9)."
+          "t": "He came to Corinth after a poor reception in Athens (Acts 17) and was discouraged (Acts 18:9).",
+          "src": "tobd-Corinth"
         },
         {
           "h": "The Rulers",
-          "t": "Pilate and Herod did not understand who they were crucifying."
+          "t": "Pilate and Herod did not understand who they were crucifying.",
+          "src": "bsb-1-corinthians-2"
         }
       ],
       "customs": [
         {
           "h": "Rhetoric",
-          "t": "Public speaking was an art form. Teachers like the Sophists traveled and charged fees for show."
+          "t": "Public speaking was an art form. Teachers like the Sophists traveled and charged fees for show.",
+          "src": "tobd-Hellenism"
         },
         {
           "h": "Secret Wisdom",
-          "t": "Mystery cults offered hidden knowledge to initiates. Paul says God’s mystery is for all believers."
+          "t": "Mystery cults offered hidden knowledge to initiates. Paul says God’s mystery is for all believers.",
+          "src": "tobd-Mystery"
         }
       ],
       "archaeology": [
         {
           "h": "Corinth’s Bema",
-          "t": "The speakers’ platform in the Corinth forum, where Paul probably stood before Gallio (Acts 18:12)."
+          "t": "The speakers’ platform in the Corinth forum, where Paul probably stood before Gallio (Acts 18:12).",
+          "src": "wiki-Ancient_Corinth"
         },
         {
           "h": "Gallio Inscription",
-          "t": "A stone at Delphi mentions the governor Gallio and helps fix the date of Paul’s stay in Corinth, about AD 51-52."
+          "t": "A stone at Delphi mentions the governor Gallio and helps fix the date of Paul’s stay in Corinth, about AD 51-52.",
+          "src": "wiki-Delphi_Inscription"
         }
       ],
       "discussion": "Paul says he preached simply on purpose. When have I been tempted to make the message sound impressive instead of true?",
@@ -229,6 +235,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Delphi_BW_2017-10-08_11-38-38.jpg",
       "caption": "Ruins in the sanctuary of Apollo at Delphi, home of the most famous Greek oracle. Paul does not mention Delphi, but the Greek world he wrote to prized wisdom and inspired speech (1 Corinthians 1:22; 2:4).",
       "credit": "Photo: Berthold Werner, CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "lex-abbott-smith",
+      "author": "tobd-CorinthiansFirstLettertothe",
+      "audience": "tobd-CorinthiansFirstLettertothe",
+      "timelineImmediate": "bsb-1-corinthians-2",
+      "timelineBible": "bsb-1-corinthians-2",
+      "setting": "tobd-Corinth"
     }
   }
 }

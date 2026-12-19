@@ -259,31 +259,37 @@
       "history": [
         {
           "h": "Sin and Suffering",
-          "t": "Many assumed illness was punishment for sin, and Jesus rejected that."
+          "t": "Many assumed illness was punishment for sin, and Jesus rejected that.",
+          "src": "tobd-Suffering"
         },
         {
           "h": "Synagogue Ban",
-          "t": "People who confessed Jesus as Christ could be put out of the synagogue."
+          "t": "People who confessed Jesus as Christ could be put out of the synagogue.",
+          "src": "tobd-Ban"
         }
       ],
       "customs": [
         {
           "h": "Mud and Spit",
-          "t": "Saliva was a folk remedy, though Jesus needed no medicine."
+          "t": "Saliva was a folk remedy, though Jesus needed no medicine.",
+          "src": "wiki-Healing_the_man_blind_from_birth"
         },
         {
           "h": "Siloam Water",
-          "t": "Water from Siloam was drawn each morning for the Tabernacles ceremony."
+          "t": "Water from Siloam was drawn each morning for the Tabernacles ceremony.",
+          "src": "tobd-FeastsandFestivalsofIsrael"
         }
       ],
       "archaeology": [
         {
           "h": "Pool of Siloam",
-          "t": "A large stepped pool from the time of Jesus was uncovered in 2004."
+          "t": "A large stepped pool from the time of Jesus was uncovered in 2004.",
+          "src": "wiki-Pool_of_Siloam"
         },
         {
           "h": "Hezekiah's Tunnel",
-          "t": "The tunnel carries the Gihon spring water to Siloam."
+          "t": "The tunnel carries the Gihon spring water to Siloam.",
+          "src": "wiki-Siloam_tunnel"
         }
       ],
       "discussion": "The man could say only, \"I was blind, now I see.\" What simple thing can you say for certain?",
@@ -350,6 +356,14 @@
         "slug": "siloam"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-Sabbath",
+      "author": "tobd-JohnGospelof",
+      "audience": "tobd-JohnGospelof",
+      "timelineImmediate": "bsb-john-9",
+      "timelineBible": "bsb-john-9",
+      "setting": "tobd-JohnGospelof"
+    }
   }
 }

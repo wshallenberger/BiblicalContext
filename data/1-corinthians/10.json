@@ -201,31 +201,37 @@
       "history": [
         {
           "h": "The Wilderness Years",
-          "t": "Israel wandered forty years after refusing to enter the land."
+          "t": "Israel wandered forty years after refusing to enter the land.",
+          "src": "tobd-WildernessWanderings"
         },
         {
           "h": "Baal of Peor",
-          "t": "The Moabites led Israel into feasting and sexual sin (Numbers 25), and 24,000 died."
+          "t": "The Moabites led Israel into feasting and sexual sin (Numbers 25), and 24,000 died.",
+          "src": "tobd-BaalPeor"
         }
       ],
       "customs": [
         {
           "h": "Table Fellowship",
-          "t": "To eat at a god’s table was to share in his worship."
+          "t": "To eat at a god’s table was to share in his worship.",
+          "src": "tobd-LordsSupperthe"
         },
         {
           "h": "Head Coverings in the Lord’s Supper",
-          "t": "See chapter 11 for the next set of worship matters."
+          "t": "See chapter 11 for the next set of worship matters.",
+          "src": "tobd-HeadCovering"
         }
       ],
       "archaeology": [
         {
           "h": "Mount Sinai",
-          "t": "The traditional site is in the southern Sinai. Scholars debate its exact location."
+          "t": "The traditional site is in the southern Sinai. Scholars debate its exact location.",
+          "src": "wiki-Mount_Sinai"
         },
         {
           "h": "Corinth Temple Dining Rooms",
-          "t": "Rooms with couches and tables have been excavated at the Asklepieion in Corinth."
+          "t": "Rooms with couches and tables have been excavated at the Asklepieion in Corinth.",
+          "src": "wiki-Ancient_Corinth"
         }
       ],
       "discussion": "Paul says “So the one who thinks he is standing firm should be careful not to fall.” Where am I most confident, and is that where I should be most careful?",
@@ -297,6 +303,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Sinai_BW_4.jpg",
       "caption": "Jebel Musa in the Sinai, the traditional Mount Sinai (Horeb). The exact site is not certain.",
       "credit": "Photo: Berthold Werner, CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-IdolsIdolatry",
+      "author": "tobd-CorinthiansFirstLettertothe",
+      "audience": "tobd-CorinthiansFirstLettertothe",
+      "timelineImmediate": "bsb-1-corinthians-10",
+      "timelineBible": "bsb-1-corinthians-10",
+      "setting": "tobd-MountSinai"
     }
   }
 }

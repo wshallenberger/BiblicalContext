@@ -191,31 +191,37 @@
       "history": [
         {
           "h": "Sea of Tiberias",
-          "t": "Herod Antipas named his capital for the emperor Tiberius, so the lake took the Roman name."
+          "t": "Herod Antipas named his capital for the emperor Tiberius, so the lake took the Roman name.",
+          "src": "tobd-Tiberias"
         },
         {
           "h": "Peter's Fate",
-          "t": "Jesus hints at Peter's death, and early tradition says he was martyred under Rome."
+          "t": "Jesus hints at Peter's death, and early tradition says he was martyred under Rome.",
+          "src": "tobd-PetertheApostle"
         }
       ],
       "customs": [
         {
           "h": "Night Fishing",
-          "t": "Galilean fishermen worked at night, using nets let down from boats."
+          "t": "Galilean fishermen worked at night, using nets let down from boats.",
+          "src": "tobd-Fishermen"
         },
         {
           "h": "Shore Breakfast",
-          "t": "Bread and fish were the staple meal of the lakeshore."
+          "t": "Bread and fish were the staple meal of the lakeshore.",
+          "src": "tobd-FamilyLifeandRelations"
         }
       ],
       "archaeology": [
         {
           "h": "Galilee Boat",
-          "t": "A first-century fishing boat was found in the lake in 1986."
+          "t": "A first-century fishing boat was found in the lake in 1986.",
+          "src": "wiki-Sea_of_Galilee_Boat"
         },
         {
           "h": "Tabgha",
-          "t": "A church beside the lake honors the breakfast Jesus served."
+          "t": "A church beside the lake honors the breakfast Jesus served.",
+          "src": "wiki-Tabgha"
         }
       ],
       "discussion": "Jesus asked Peter three times, \"Do you love me?\" Why might He ask the same thing again and again?",
@@ -291,6 +297,14 @@
       }
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
-    "biblePlacesRadius": 0.4
+    "biblePlacesRadius": 0.4,
+    "src": {
+      "custom": "tobd-PetertheApostle",
+      "author": "tobd-JohnGospelof",
+      "audience": "tobd-JohnGospelof",
+      "timelineImmediate": "bsb-john-21",
+      "timelineBible": "bsb-john-21",
+      "setting": "tobd-SeaofGalilee"
+    }
   }
 }

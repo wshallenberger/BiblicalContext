@@ -129,31 +129,37 @@
    "history": [
     {
      "h": "Household Duties",
-     "t": "Greek writers such as Aristotle set out the duties of each person in a household. Titus 2:1-10 gives short duties for older men and women, younger women and men, and slaves, and ties each to the gospel: so that the word of God will not be discredited (2:5) and so that slaves may adorn the teaching about God our Savior (2:10)."
+     "t": "Greek writers such as Aristotle set out the duties of each person in a household. Titus 2:1-10 gives short duties for older men and women, younger women and men, and slaves, and ties each to the gospel: so that the word of God will not be discredited (2:5) and so that slaves may adorn the teaching about God our Savior (2:10).",
+     "src": "tobd-FamilyLifeandRelations"
     },
     {
      "h": "The Appearing",
-     "t": "Paul says the grace of God “has appeared” (2:11) and looks for the “glorious appearance” of our great God and Savior Jesus Christ (2:13). The Greek word epiphaneia was used in the Greek world for the arrival of a ruler or a god’s help. Antiochus IV took the title Epiphanes, “God Manifest.”"
+     "t": "Paul says the grace of God “has appeared” (2:11) and looks for the “glorious appearance” of our great God and Savior Jesus Christ (2:13). The Greek word epiphaneia was used in the Greek world for the arrival of a ruler or a god’s help. Antiochus IV took the title Epiphanes, “God Manifest.”",
+     "src": "tobd-SecondComingofChrist"
     }
    ],
    "customs": [
     {
      "h": "Adorning",
-     "t": "Slaves are to “adorn the teaching about God our Savior” (2:10). The Greek verb kosmeo means to put in order or to decorate, and it is also used for jewelry and dress (1 Peter 3:5). Slaves with no say in their circumstances are called to make the gospel attractive by honest, faithful work."
+     "t": "Slaves are to “adorn the teaching about God our Savior” (2:10). The Greek verb kosmeo means to put in order or to decorate, and it is also used for jewelry and dress (1 Peter 3:5). Slaves with no say in their circumstances are called to make the gospel attractive by honest, faithful work.",
+     "src": "lex-abbott-smith"
     },
     {
      "h": "Redeemed",
-     "t": "Christ gave Himself “to redeem us from all lawlessness” (2:14). The Greek verb is from the word family for a ransom price paid to free a captive or a slave. The Old Testament uses the idea for God’s freeing Israel from Egypt (Deuteronomy 7:8)."
+     "t": "Christ gave Himself “to redeem us from all lawlessness” (2:14). The Greek verb is from the word family for a ransom price paid to free a captive or a slave. The Old Testament uses the idea for God’s freeing Israel from Egypt (Deuteronomy 7:8).",
+     "src": "tobd-RedeemerRedemption"
     }
    ],
    "archaeology": [
     {
      "h": "The Gortyn Law Code",
-     "t": "The Law Code of Gortyn is a long Greek inscription of the early 5th century BC, about 500 years before Titus. Its rules cover marriage, divorce, property, inheritance and slaves. The Roman Odeion at Gortyn was built around it. It shows how Cretans ordered family life long before Paul, but Titus does not refer to it."
+     "t": "The Law Code of Gortyn is a long Greek inscription of the early 5th century BC, about 500 years before Titus. Its rules cover marriage, divorce, property, inheritance and slaves. The Roman Odeion at Gortyn was built around it. It shows how Cretans ordered family life long before Paul, but Titus does not refer to it.",
+     "src": "wiki-Gortyn_code"
     },
     {
      "h": "Roman Houses on Crete",
-     "t": "Roman houses with mosaics and painted walls have been dug at Knossos and Gortyn. Most of what survives is from the 2nd century AD or later, after Paul. They show what a well-off household on the island looked like, but the letter does not describe any house."
+     "t": "Roman houses with mosaics and painted walls have been dug at Knossos and Gortyn. Most of what survives is from the 2nd century AD or later, after Paul. They show what a well-off household on the island looked like, but the letter does not describe any house.",
+     "src": "wiki-Gortyn"
     }
    ],
    "discussion": "Paul says the grace of God trains us. In what area of my life is grace teaching me to say no and yes?",
@@ -223,6 +229,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Law_Code_of_Gortyn_dated_to_the_early_5th_century_BC,_Gortyn_-_30501009556.jpg",
    "caption": "Part of the Law Code of Gortyn, carved on stone in the early 5th century BC, about 500 years before Titus. The Roman Odeion at Gortyn was later built around it. Its rules on marriage, divorce, property, inheritance and slaves show how Cretans ordered family life long before the household duties of Titus 2:1-10.",
    "credit": "Photo: Carole Raddato, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "wiki-New_Testament_household_code",
+   "author": "tobd-TitusLetterto",
+   "audience": "tobd-TitusLetterto",
+   "timelineImmediate": "bsb-titus-2",
+   "timelineBible": "bsb-titus-2",
+   "setting": "tobd-Crete"
   }
  }
 }

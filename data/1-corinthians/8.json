@@ -121,31 +121,37 @@
       "history": [
         {
           "h": "Guild Meals",
-          "t": "Trade guilds held banquets at temples in honor of patron gods, and members were expected to attend."
+          "t": "Trade guilds held banquets at temples in honor of patron gods, and members were expected to attend.",
+          "src": "tobd-MealsSignificanceof"
         },
         {
           "h": "Market Meat",
-          "t": "Meat came mostly from sacrifices, so even a normal meal could raise the question."
+          "t": "Meat came mostly from sacrifices, so even a normal meal could raise the question.",
+          "src": "tobd-OfferingsandSacrifices"
         }
       ],
       "customs": [
         {
           "h": "Dining in Temples",
-          "t": "Temples had dining rooms. Paul mentions someone “eating in an idol’s temple” (v.10)."
+          "t": "Temples had dining rooms. Paul mentions someone “eating in an idol’s temple” (v.10).",
+          "src": "tobd-MealsSignificanceof"
         },
         {
           "h": "Conscience",
-          "t": "To the Greeks, conscience was a witness within, a sense of moral self-awareness."
+          "t": "To the Greeks, conscience was a witness within, a sense of moral self-awareness.",
+          "src": "tobd-Conscience"
         }
       ],
       "archaeology": [
         {
           "h": "Asklepieion Dining Rooms",
-          "t": "Corinth’s healing sanctuary had dining rooms for worshipers, an example of what Paul describes."
+          "t": "Corinth’s healing sanctuary had dining rooms for worshipers, an example of what Paul describes.",
+          "src": "wiki-Asclepieion"
         },
         {
           "h": "Macellum",
-          "t": "Corinth’s meat market stood in the forum, with shops for butchers and fishmongers."
+          "t": "Corinth’s meat market stood in the forum, with shops for butchers and fishmongers.",
+          "src": "wiki-Macellum"
         }
       ],
       "discussion": "Paul limits his freedom for the sake of others’ consciences. Is there something I’m free to do that might trip up someone close to me?",
@@ -213,6 +219,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Macellum_of_Pompeii_(5027).jpg",
       "caption": "The market hall of Pompeii, where meat was sold, some of it from pagan sacrifices. Romans 14 and 1 Corinthians 8 and 10 deal with the question of whether Christians could eat such food.",
       "credit": "Photo: Marco Ober, CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-MealsSignificanceof",
+      "author": "tobd-CorinthiansFirstLettertothe",
+      "audience": "tobd-CorinthiansFirstLettertothe",
+      "timelineImmediate": "bsb-1-corinthians-8",
+      "timelineBible": "bsb-1-corinthians-8",
+      "setting": "tobd-Corinth"
     }
   }
 }

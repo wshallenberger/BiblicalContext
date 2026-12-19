@@ -392,31 +392,37 @@
       "history": [
         {
           "h": "Pontius Pilate",
-          "t": "Pilate governed Judea from AD 26 to 36 and was known for harsh rule."
+          "t": "Pilate governed Judea from AD 26 to 36 and was known for harsh rule.",
+          "src": "tobd-PilatePontius"
         },
         {
           "h": "Crucifixion",
-          "t": "Rome used crucifixion to punish rebels and slaves as a public warning."
+          "t": "Rome used crucifixion to punish rebels and slaves as a public warning.",
+          "src": "tobd-Crucifixion"
         }
       ],
       "customs": [
         {
           "h": "Passover Pardon",
-          "t": "A prisoner was released at the festival, a gesture to calm the crowds."
+          "t": "A prisoner was released at the festival, a gesture to calm the crowds.",
+          "src": "tobd-FeastsandFestivalsofIsrael"
         },
         {
           "h": "Burial",
-          "t": "Bodies were wrapped in cloth and laid in rock-cut tombs sealed with a stone."
+          "t": "Bodies were wrapped in cloth and laid in rock-cut tombs sealed with a stone.",
+          "src": "tobd-BurialBurialCustoms"
         }
       ],
       "archaeology": [
         {
           "h": "Heel Bone",
-          "t": "A heel bone pierced by a nail was found in a Jerusalem tomb of this era."
+          "t": "A heel bone pierced by a nail was found in a Jerusalem tomb of this era.",
+          "src": "wiki-Yohanan"
         },
         {
           "h": "Pilate Stone",
-          "t": "A stone from Caesarea names Pontius Pilate as prefect of Judea."
+          "t": "A stone from Caesarea names Pontius Pilate as prefect of Judea.",
+          "src": "wiki-Pilate_stone"
         }
       ],
       "discussion": "Pilate called Jesus innocent, yet gave Him up. What pressures lead people to act against what they know?",
@@ -510,6 +516,14 @@
       }
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
-    "biblePlacesRadius": 0.5
+    "biblePlacesRadius": 0.5,
+    "src": {
+      "custom": "wiki-Barabbas",
+      "author": "tobd-MatthewGospelof",
+      "audience": "tobd-MatthewGospelof",
+      "timelineImmediate": "bsb-matthew-27",
+      "timelineBible": "bsb-matthew-27",
+      "setting": "tobd-Jerusalem"
+    }
   }
 }

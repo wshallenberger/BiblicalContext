@@ -267,31 +267,37 @@
       "history": [
         {
           "h": "The Temple",
-          "t": "Its white stone and gold made its fall seem unthinkable."
+          "t": "Its white stone and gold made its fall seem unthinkable.",
+          "src": "tobd-Temple"
         },
         {
           "h": "AD 70",
-          "t": "Rome burned the temple in AD 70, about forty years later."
+          "t": "Rome burned the temple in AD 70, about forty years later.",
+          "src": "tobd-FirstJewishRevolt"
         }
       ],
       "customs": [
         {
           "h": "Flat Roofs",
-          "t": "Roofs were living space with outside stairs, so fleeing meant not going back in."
+          "t": "Roofs were living space with outside stairs, so fleeing meant not going back in.",
+          "src": "tobd-HomesandDwellings"
         },
         {
           "h": "Watches of Night",
-          "t": "Roman time divided night into four watches, and servants stayed alert."
+          "t": "Roman time divided night into four watches, and servants stayed alert.",
+          "src": "tobd-Watch"
         }
       ],
       "archaeology": [
         {
           "h": "Fallen Stones",
-          "t": "Huge stones thrown from the temple walls in AD 70 still lie on the street below."
+          "t": "Huge stones thrown from the temple walls in AD 70 still lie on the street below.",
+          "src": "wiki-Robinson's_Arch"
         },
         {
           "h": "Burnt House",
-          "t": "A burned house in Jerusalem's Jewish Quarter shows the fire of AD 70."
+          "t": "A burned house in Jerusalem's Jewish Quarter shows the fire of AD 70.",
+          "src": "wiki-Burnt_House"
         }
       ],
       "discussion": "Jesus said no one knows the day or hour, only to stay awake. What does staying awake look like for you?",
@@ -357,6 +363,14 @@
         "slug": "mount-of-olives"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-Architecture",
+      "author": "tobd-MarkGospelof",
+      "audience": "tobd-MarkGospelof",
+      "timelineImmediate": "bsb-mark-13",
+      "timelineBible": "bsb-mark-13",
+      "setting": "tobd-OlivesMountof"
+    }
   }
 }

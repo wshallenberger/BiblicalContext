@@ -149,31 +149,37 @@
    "history": [
     {
      "h": "The Warning",
-     "t": "Hebrews 6:4-8 is one of several warnings in the letter (2:1-4; 3:7-4:13; 10:26-31; 12:25-29). Readers have understood it in different ways: as a warning about believers losing salvation, about people who looked like believers but never were, or about loss of reward. The writer follows it at once with confidence of \"better things\" (6:9)."
+     "t": "Hebrews 6:4-8 is one of several warnings in the letter (2:1-4; 3:7-4:13; 10:26-31; 12:25-29). Readers have understood it in different ways: as a warning about believers losing salvation, about people who looked like believers but never were, or about loss of reward. The writer follows it at once with confidence of \"better things\" (6:9).",
+     "src": "tobd-HebrewsLettertothe"
     },
     {
      "h": "Anchors",
-     "t": "Mediterranean ships carried several anchors. In Acts 27:29-30 the ship carrying Paul dropped four from the stern in a storm."
+     "t": "Mediterranean ships carried several anchors. In Acts 27:29-30 the ship carrying Paul dropped four from the stern in a storm.",
+     "src": "tobd-Anchor"
     }
    ],
    "customs": [
     {
      "h": "Oaths",
-     "t": "People swore by something greater. God swore by himself."
+     "t": "People swore by something greater. God swore by himself.",
+     "src": "tobd-Oath"
     },
     {
      "h": "Forerunner",
-     "t": "A scout who ran ahead to prepare the way."
+     "t": "A scout who ran ahead to prepare the way.",
+     "src": "tobd-Forerunner"
     }
    ],
    "archaeology": [
     {
      "h": "Anchors in the Catacombs",
-     "t": "Christians in Rome drew anchors on tombs and in the catacombs. The anchor is often taken as a sign of hope, and in some drawings its shape also suggests a cross."
+     "t": "Christians in Rome drew anchors on tombs and in the catacombs. The anchor is often taken as a sign of hope, and in some drawings its shape also suggests a cross.",
+     "src": "wiki-Catacombs_of_Rome"
     },
     {
      "h": "Ancient Anchors",
-     "t": "Stone and metal anchors survive from ancient harbors and wrecks, including a limestone anchor from Paphos on Cyprus."
+     "t": "Stone and metal anchors survive from ancient harbors and wrecks, including a limestone anchor from Paphos on Cyprus.",
+     "src": "wiki-Anchor"
     }
    ],
    "discussion": "The writer says hope is an anchor. When life is stormy, what do I hold onto?",
@@ -239,6 +245,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oak_of_Mamre_1.jpg",
    "caption": "The site of Mamre near Hebron, where Abraham lived. Hebrews 6:13-18 recalls how God promised Abraham a blessing and swore by himself, because there was no one greater to swear by.",
    "credit": "Photo: Copper Kettle, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Oath",
+   "author": "tobd-HebrewsLettertothe",
+   "audience": "tobd-HebrewsLettertothe",
+   "timelineImmediate": "bsb-hebrews-6",
+   "timelineBible": "bsb-hebrews-6",
+   "setting": "tobd-Jerusalem"
   }
  }
 }

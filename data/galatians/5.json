@@ -169,31 +169,37 @@
       "history": [
         {
           "h": "Circumcision Debate",
-          "t": "It was the main question in Acts 15."
+          "t": "It was the main question in Acts 15.",
+          "src": "tobd-Circumcision"
         },
         {
           "h": "Lists of Vices",
-          "t": "Greek moral writers also listed vices. Paul’s list shows what the flesh looks like."
+          "t": "Greek moral writers also listed vices. Paul’s list shows what the flesh looks like.",
+          "src": "tobd-GalatiansLettertothe"
         }
       ],
       "customs": [
         {
           "h": "Yoke of Slavery",
-          "t": "The law as a way to earn favor was a heavy yoke."
+          "t": "The law as a way to earn favor was a heavy yoke.",
+          "src": "tobd-Yoke"
         },
         {
           "h": "Fruit",
-          "t": "The fruit was thought of as the natural result of a tree’s life."
+          "t": "The fruit was thought of as the natural result of a tree’s life.",
+          "src": "tobd-FruitoftheSpirit"
         }
       ],
       "archaeology": [
         {
           "h": "Slave Collars",
-          "t": "Bronze collars and tags from Rome name an owner and ask that a runaway be returned. They show what the \"yoke of slavery\" in 5:1 could mean in daily life."
+          "t": "Bronze collars and tags from Rome name an owner and ask that a runaway be returned. They show what the \"yoke of slavery\" in 5:1 could mean in daily life.",
+          "src": "wiki-Slavery_in_ancient_Rome"
         },
         {
           "h": "Curse Tablets",
-          "t": "Thin lead sheets scratched with curses have been found across the Greek and Roman world. They show the kind of magic Paul lists beside idolatry in 5:20."
+          "t": "Thin lead sheets scratched with curses have been found across the Greek and Roman world. They show the kind of magic Paul lists beside idolatry in 5:20.",
+          "src": "wiki-Curse_tablet"
         }
       ],
       "discussion": "Paul’s list of the fruit of the Spirit grows from one root. Which of the nine would my friends say they notice least in me, and why?",
@@ -262,6 +268,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Inscribed_bronze_slave_collar_(Rome_MNR_65043%3B_CIL_XV_7194).jpg",
       "caption": "An inscribed bronze collar of a runaway slave, Museo Nazionale Romano, Rome. Such collars date mostly to the 4th century, about 300 years after Romans, but they show the world of slavery that Paul's words about slaves and masters came from.",
       "credit": "Photo: Mark Landon, CC BY 4.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "bsb-galatians-5",
+      "author": "tobd-GalatiansLettertothe",
+      "audience": "tobd-GalatiansLettertothe",
+      "timelineImmediate": "bsb-galatians-5",
+      "timelineBible": "bsb-galatians-5",
+      "setting": "tobd-Galatia"
     }
   }
 }

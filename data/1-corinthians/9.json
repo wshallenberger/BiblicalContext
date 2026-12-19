@@ -180,31 +180,37 @@
       "history": [
         {
           "h": "Tentmaking",
-          "t": "Paul worked with leather or goat-hair cloth, probably alongside Priscilla and Aquila."
+          "t": "Paul worked with leather or goat-hair cloth, probably alongside Priscilla and Aquila.",
+          "src": "tobd-Tentmaker"
         },
         {
           "h": "The Isthmian Games",
-          "t": "Held in spring near Corinth, the games drew visitors from around the Greek world."
+          "t": "Held in spring near Corinth, the games drew visitors from around the Greek world.",
+          "src": "wiki-Isthmian_Games"
         }
       ],
       "customs": [
         {
           "h": "Winners’ Wreath",
-          "t": "Isthmian winners got a wreath of pine (earlier celery), which wilted quickly."
+          "t": "Isthmian winners got a wreath of pine (earlier celery), which wilted quickly.",
+          "src": "tobd-Prize"
         },
         {
           "h": "Training",
-          "t": "Athletes swore to ten months of training. Paul uses it as a picture of self-discipline."
+          "t": "Athletes swore to ten months of training. Paul uses it as a picture of self-discipline.",
+          "src": "wiki-Ancient_Olympic_Games"
         }
       ],
       "archaeology": [
         {
           "h": "Isthmus Stadium",
-          "t": "The excavated Isthmian stadium and the starting line of the track survive."
+          "t": "The excavated Isthmian stadium and the starting line of the track survive.",
+          "src": "wiki-Isthmia_(sanctuary)"
         },
         {
           "h": "Diolkos",
-          "t": "A paved track across the isthmus where ships were hauled between the seas."
+          "t": "A paved track across the isthmus where ships were hauled between the seas.",
+          "src": "wiki-Diolkos"
         }
       ],
       "discussion": "Paul says he became “all things to all people.” How can I adapt to others without compromising the truth?",
@@ -276,6 +282,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stadium_of_Delphi_02.jpg",
       "caption": "The stadium at Delphi, where the Pythian Games were held. The stone seating seen today was added in the 2nd century AD, after Paul. The Isthmian Games near Corinth held a similar contest.",
       "credit": "Photo: Bernard Gagnon, CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Tentmaker",
+      "author": "tobd-CorinthiansFirstLettertothe",
+      "audience": "tobd-CorinthiansFirstLettertothe",
+      "timelineImmediate": "bsb-1-corinthians-9",
+      "timelineBible": "bsb-1-corinthians-9",
+      "setting": "tobd-Corinth"
     }
   }
 }

@@ -173,31 +173,37 @@
    "history": [
     {
      "h": "Four Stages",
-     "t": "Paul tells Timothy to entrust what he heard from Paul among many witnesses to faithful people who will be able to teach others as well (2:2). That makes four stages in handing on the message: Paul, Timothy, the faithful people, and those they teach."
+     "t": "Paul tells Timothy to entrust what he heard from Paul among many witnesses to faithful people who will be able to teach others as well (2:2). That makes four stages in handing on the message: Paul, Timothy, the faithful people, and those they teach.",
+     "src": "tobd-TimothySecondLetterto"
     },
     {
      "h": "Hymenaeus and Philetus",
-     "t": "Paul names two teachers who have departed from the truth by saying the resurrection has already taken place (2:17-18). First Timothy 1:20 names a Hymenaeus together with Alexander, but the letters do not say they are the same man. Some scholars think the claim was that the resurrection was spiritual, as in baptism; Paul does not explain it."
+     "t": "Paul names two teachers who have departed from the truth by saying the resurrection has already taken place (2:17-18). First Timothy 1:20 names a Hymenaeus together with Alexander, but the letters do not say they are the same man. Some scholars think the claim was that the resurrection was spiritual, as in baptism; Paul does not explain it.",
+     "src": "tobd-Hymenaeus"
     }
    ],
    "customs": [
     {
      "h": "Soldier",
-     "t": "Paul asks Timothy to endure hardship like a good soldier (2:3) and says a soldier avoids civilian entanglements to please the one who enlisted him (2:4). Paul also calls Epaphroditus and Archippus \"fellow soldier\" (Philippians 2:25; Philemon 2). Roman soldiers swore an oath and lived under strict military discipline."
+     "t": "Paul asks Timothy to endure hardship like a good soldier (2:3) and says a soldier avoids civilian entanglements to please the one who enlisted him (2:4). Paul also calls Epaphroditus and Archippus \"fellow soldier\" (Philippians 2:25; Philemon 2). Roman soldiers swore an oath and lived under strict military discipline.",
+     "src": "bsb-philippians-2"
     },
     {
      "h": "The Athlete and the Rules",
-     "t": "Paul says an athlete is crowned only if he competes according to the rules (2:5). Greek games had strict rules and officials. The Greek travel writer Pausanias (2nd century AD) says athletes at Olympia swore they had trained for ten months. Paul does not mention that; his point is that the prize goes to the one who keeps the rules."
+     "t": "Paul says an athlete is crowned only if he competes according to the rules (2:5). Greek games had strict rules and officials. The Greek travel writer Pausanias (2nd century AD) says athletes at Olympia swore they had trained for ten months. Paul does not mention that; his point is that the prize goes to the one who keeps the rules.",
+     "src": "wiki-Ancient_Olympic_Games"
     }
    ],
    "archaeology": [
     {
      "h": "Roman Military Diplomas",
-     "t": "Bronze military diplomas were small folded bronze tablets given to soldiers of auxiliary units and fleets on discharge, recording a grant of Roman citizenship. The earliest known date from the reign of Claudius, and most surviving ones are from the 2nd century AD, later than Paul."
+     "t": "Bronze military diplomas were small folded bronze tablets given to soldiers of auxiliary units and fleets on discharge, recording a grant of Roman citizenship. The earliest known date from the reign of Claudius, and most surviving ones are from the 2nd century AD, later than Paul.",
+     "src": "wiki-Roman_military_diploma"
     },
     {
      "h": "Victors' Wreaths and Prize Jars",
-     "t": "Prizes at the Greek games varied: olive at Olympia, laurel at Delphi, pine at Isthmia and celery at Nemea, and at the Panathenaic Games a jar of olive oil. Paul's picture of the athlete who receives the crown (2:5) uses a word from the same family as the crown of righteousness in 4:8."
+     "t": "Prizes at the Greek games varied: olive at Olympia, laurel at Delphi, pine at Isthmia and celery at Nemea, and at the Panathenaic Games a jar of olive oil. Paul's picture of the athlete who receives the crown (2:5) uses a word from the same family as the crown of righteousness in 4:8.",
+     "src": "wiki-Panathenaic_amphora"
     }
    ],
    "discussion": "Paul uses three images for faithful service. Which one is most like my current season: soldier, athlete, or farmer?",
@@ -269,6 +275,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ancient_stadium_in_Ephesus,_April_2024_(1).jpg",
    "caption": "The ancient stadium at Ephesus, where athletic contests were held in the Roman period. Paul uses the athlete (2 Timothy 2:5) and the finished race (4:7) as pictures of faithful service.",
    "credit": "Photo: Olos88, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "bsb-2-timothy-2",
+   "author": "tobd-TimothySecondLetterto",
+   "audience": "tobd-TimothySecondLetterto",
+   "timelineImmediate": "bsb-2-timothy-2",
+   "timelineBible": "bsb-2-timothy-2",
+   "setting": "tobd-Ephesus"
   }
  }
 }

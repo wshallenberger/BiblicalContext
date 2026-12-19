@@ -220,31 +220,37 @@
       "history": [
         {
           "h": "The Sadducees",
-          "t": "The aristocratic priests denied the resurrection and controlled the Temple."
+          "t": "The aristocratic priests denied the resurrection and controlled the Temple.",
+          "src": "tobd-Sadducees"
         },
         {
           "h": "Family of Annas",
-          "t": "Annas and his family held the high priesthood for decades."
+          "t": "Annas and his family held the high priesthood for decades.",
+          "src": "tobd-Annas"
         }
       ],
       "customs": [
         {
           "h": "Night in Custody",
-          "t": "The arrest came at evening, so the hearing waited until morning."
+          "t": "The arrest came at evening, so the hearing waited until morning.",
+          "src": "bsb-acts-4"
         },
         {
           "h": "Selling Land",
-          "t": "Land was a family inheritance, so giving it up was costly."
+          "t": "Land was a family inheritance, so giving it up was costly.",
+          "src": "tobd-JubileeYear"
         }
       ],
       "archaeology": [
         {
           "h": "Caiaphas Ossuary",
-          "t": "A first-century bone box with the name Caiaphas was found in Jerusalem."
+          "t": "A first-century bone box with the name Caiaphas was found in Jerusalem.",
+          "src": "wiki-Caiaphas_ossuary"
         },
         {
           "h": "Burnt House",
-          "t": "A priestly mansion burned in AD 70 gives a view of elite life in the city."
+          "t": "A priestly mansion burned in AD 70 gives a view of elite life in the city.",
+          "src": "wiki-Burnt_House"
         }
       ],
       "discussion": "The council noticed that the apostles had been with Jesus. What would other people notice about us?",
@@ -318,6 +324,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013-Aerial-Temple_Mount_03.jpg",
       "caption": "The Temple Mount and the Old City from the air.",
       "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Sadducees",
+      "author": "tobd-ActsoftheApostlesBookofthe",
+      "audience": "tobd-ActsoftheApostlesBookofthe",
+      "timelineImmediate": "bsb-acts-4",
+      "timelineBible": "bsb-acts-4",
+      "setting": "tobd-Jerusalem"
     }
   }
 }

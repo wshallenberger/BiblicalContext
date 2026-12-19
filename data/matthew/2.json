@@ -213,31 +213,37 @@
       "history": [
         {
           "h": "Herod the Great",
-          "t": "Herod ruled 37 to 4 BC, built grand projects, and killed rivals, even his own sons."
+          "t": "Herod ruled 37 to 4 BC, built grand projects, and killed rivals, even his own sons.",
+          "src": "tobd-HerodHerodianFamily"
         },
         {
           "h": "The East",
-          "t": "Visitors from the East stirred fears, since Parthia had invaded Judea decades earlier."
+          "t": "Visitors from the East stirred fears, since Parthia had invaded Judea decades earlier.",
+          "src": "wiki-Antigonus_II_Mattathias"
         }
       ],
       "customs": [
         {
           "h": "Wise Men",
-          "t": "Magi were scholar-priests who studied stars and dreams, likely from Persia."
+          "t": "Magi were scholar-priests who studied stars and dreams, likely from Persia.",
+          "src": "tobd-Magi"
         },
         {
           "h": "Royal Gifts",
-          "t": "Gold, frankincense and myrrh were costly gifts, fit for a king."
+          "t": "Gold, frankincense and myrrh were costly gifts, fit for a king.",
+          "src": "tobd-Incense"
         }
       ],
       "archaeology": [
         {
           "h": "Herodium",
-          "t": "Archaeologists found what they believe is Herod's tomb at this fortress in 2007."
+          "t": "Archaeologists found what they believe is Herod's tomb at this fortress in 2007.",
+          "src": "wiki-Herodium"
         },
         {
           "h": "Temple Mount",
-          "t": "Herod's huge temple platform still stands, including the Western Wall."
+          "t": "Herod's huge temple platform still stands, including the Western Wall.",
+          "src": "wiki-Temple_Mount"
         }
       ],
       "discussion": "The Magi traveled far to worship a child, while Jerusalem's leaders knew the prophecy and stayed home. Why?",
@@ -336,6 +342,14 @@
         "slug": "ramah-1"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-Magi",
+      "author": "tobd-MatthewGospelof",
+      "audience": "tobd-MatthewGospelof",
+      "timelineImmediate": "bsb-matthew-2",
+      "timelineBible": "bsb-matthew-2",
+      "setting": "tobd-Bethlehem"
+    }
   }
 }

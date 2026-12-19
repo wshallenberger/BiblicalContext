@@ -161,31 +161,37 @@
       "history": [
         {
           "h": "Macedonian Poverty",
-          "t": "Macedonia was a Roman province, and Paul says the churches there faced a severe trial and deep poverty (v.2)."
+          "t": "Macedonia was a Roman province, and Paul says the churches there faced a severe trial and deep poverty (v.2).",
+          "src": "tobd-Macedonia"
         },
         {
           "h": "Jerusalem’s Need",
-          "t": "Famine struck Judea (Acts 11:28), and believers there were poor."
+          "t": "Famine struck Judea (Acts 11:28), and believers there were poor.",
+          "src": "tobd-Fellowship"
         }
       ],
       "customs": [
         {
           "h": "Fairness",
-          "t": "Paul says the abundance of one meets the need of another (v.14), so that there is equality."
+          "t": "Paul says the abundance of one meets the need of another (v.14), so that there is equality.",
+          "src": "bsb-2-corinthians-8"
         },
         {
           "h": "Accountability",
-          "t": "Paul has others handle the money so no one can blame him."
+          "t": "Paul has others handle the money so no one can blame him.",
+          "src": "bsb-2-corinthians-8"
         }
       ],
       "archaeology": [
         {
           "h": "Roman Coins of Corinth",
-          "t": "Corinth minted its own bronze coinage, some of which was in circulation in Paul’s day."
+          "t": "Corinth minted its own bronze coinage, some of which was in circulation in Paul’s day.",
+          "src": "wiki-Ancient_Corinth"
         },
         {
           "h": "Famine Inscriptions",
-          "t": "Greek inscriptions mention grain shortages in the East during Claudius’s reign."
+          "t": "Greek inscriptions mention grain shortages in the East during Claudius’s reign.",
+          "src": "tobd-Inscriptions"
         }
       ],
       "discussion": "Paul uses the generosity of the Macedonians as a model. Who has taught me by example what generous giving looks like?",
@@ -265,6 +271,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thessaloniki_Roman_Forum.jpg",
       "caption": "The Roman forum of Thessaloniki (Acts 17:1-9). The visible remains are later than Paul but show the city's civic heart.",
       "credit": "Photo: Evilemperorzorg, CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Fellowship",
+      "author": "tobd-CorinthiansSecondLettertothe",
+      "audience": "tobd-CorinthiansSecondLettertothe",
+      "timelineImmediate": "bsb-2-corinthians-8",
+      "timelineBible": "bsb-2-corinthians-8",
+      "setting": "tobd-Macedonia"
     }
   }
 }

@@ -330,31 +330,37 @@
       "history": [
         {
           "h": "Rival Groups",
-          "t": "Pharisees, Herodians and Sadducees disagreed on much, yet teamed up to trap Jesus."
+          "t": "Pharisees, Herodians and Sadducees disagreed on much, yet teamed up to trap Jesus.",
+          "src": "tobd-Herodians"
         },
         {
           "h": "Roman Tax",
-          "t": "Many Jews hated paying tax to Caesar, so the question was a trap."
+          "t": "Many Jews hated paying tax to Caesar, so the question was a trap.",
+          "src": "tobd-TaxTaxation"
         }
       ],
       "customs": [
         {
           "h": "Wedding Robes",
-          "t": "Guests were expected to dress properly for a wedding feast, as a sign of respect."
+          "t": "Guests were expected to dress properly for a wedding feast, as a sign of respect.",
+          "src": "tobd-MarriageMarriageCustoms"
         },
         {
           "h": "Levirate Marriage",
-          "t": "A childless widow married her husband's brother to carry on the family line."
+          "t": "A childless widow married her husband's brother to carry on the family line.",
+          "src": "tobd-MarriageMarriageCustoms"
         }
       ],
       "archaeology": [
         {
           "h": "The Denarius",
-          "t": "Silver denarii with Tiberius' image and title have been found across Judea."
+          "t": "Silver denarii with Tiberius' image and title have been found across Judea.",
+          "src": "wiki-Tribute_penny"
         },
         {
           "h": "Herod's Temple",
-          "t": "Herod's temple platform still stands, with huge stones in the Western Wall."
+          "t": "Herod's temple platform still stands, with huge stones in the Western Wall.",
+          "src": "wiki-Second_Temple"
         }
       ],
       "discussion": "Jesus said all the Law hangs on loving God and neighbor. Could everything else really come down to that?",
@@ -408,6 +414,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
       "caption": "Present-day Temple Mount, Jerusalem",
       "credit": "Photo: Godot13 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Coins",
+      "author": "tobd-MatthewGospelof",
+      "audience": "tobd-MatthewGospelof",
+      "timelineImmediate": "bsb-matthew-22",
+      "timelineBible": "bsb-matthew-22",
+      "setting": "tobd-MatthewGospelof"
     }
   }
 }

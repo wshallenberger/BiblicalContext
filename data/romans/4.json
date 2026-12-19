@@ -169,31 +169,37 @@
       "history": [
         {
           "h": "Abraham’s Age",
-          "t": "Abraham was about a hundred and Sarah about ninety when Isaac was born (Genesis 17:17; 21:5)."
+          "t": "Abraham was about a hundred and Sarah about ninety when Isaac was born (Genesis 17:17; 21:5).",
+          "src": "tobd-Abraham"
         },
         {
           "h": "Circumcision Came Later",
-          "t": "Genesis 15 comes years before Genesis 17, a timing Paul uses to make his point."
+          "t": "Genesis 15 comes years before Genesis 17, a timing Paul uses to make his point.",
+          "src": "tobd-Circumcision"
         }
       ],
       "customs": [
         {
           "h": "Credited",
-          "t": "An accounting word. A sum is put to someone’s account. Paul says righteousness is put to the believer’s account."
+          "t": "An accounting word. A sum is put to someone’s account. Paul says righteousness is put to the believer’s account.",
+          "src": "tobd-Imputation"
         },
         {
           "h": "Father of Many Nations",
-          "t": "Abraham’s name means “father of many,” given in Genesis 17:5."
+          "t": "Abraham’s name means “father of many,” given in Genesis 17:5.",
+          "src": "bsb-genesis-17"
         }
       ],
       "archaeology": [
         {
           "h": "Ur and Haran",
-          "t": "Excavated cities where Abraham’s family lived, now in Iraq and Turkey."
+          "t": "Excavated cities where Abraham’s family lived, now in Iraq and Turkey.",
+          "src": "wiki-Ur"
         },
         {
           "h": "Mamre",
-          "t": "The oaks where Abraham camped near Hebron, the place of the promises, are a pilgrimage site today."
+          "t": "The oaks where Abraham camped near Hebron, the place of the promises, are a pilgrimage site today.",
+          "src": "wiki-Mamre"
         }
       ],
       "discussion": "Abraham trusted God’s promise when it looked impossible. What promise of God am I tempted to doubt because of how things look?",
@@ -255,6 +261,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oak_of_Mamre_1.jpg",
       "caption": "A tree at Mamre near Hebron that tradition calls Abraham's Oak. The tree itself is much later than Abraham; the place is where Genesis puts his camp.",
       "credit": "Photo: Copper Kettle, CC BY-SA 2.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Abraham",
+      "author": "tobd-RomansLettertothe",
+      "audience": "tobd-RomansLettertothe",
+      "timelineImmediate": "bsb-romans-4",
+      "timelineBible": "bsb-romans-4",
+      "setting": "tobd-RomeCityof"
     }
   }
 }

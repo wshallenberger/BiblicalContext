@@ -228,31 +228,37 @@
       "history": [
         {
           "h": "The Antonia Fortress",
-          "t": "A Roman garrison overlooked the Temple courts from the northwest."
+          "t": "A Roman garrison overlooked the Temple courts from the northwest.",
+          "src": "tobd-PraetoriumPraetorianGuard"
         },
         {
           "h": "The Egyptian",
-          "t": "Josephus describes an Egyptian prophet who led a failed uprising around AD 54."
+          "t": "Josephus describes an Egyptian prophet who led a failed uprising around AD 54.",
+          "src": "tobd-Egyptianthe"
         }
       ],
       "customs": [
         {
           "h": "Nazirite Vow",
-          "t": "Men finishing the vow shaved their heads and offered sacrifices."
+          "t": "Men finishing the vow shaved their heads and offered sacrifices.",
+          "src": "tobd-NazariteNazirite"
         },
         {
           "h": "Zealous for the Law",
-          "t": "Many Jewish believers were strict about the law, as James says."
+          "t": "Many Jewish believers were strict about the law, as James says.",
+          "src": "bsb-acts-21"
         }
       ],
       "archaeology": [
         {
           "h": "Temple Warning Stone",
-          "t": "A Greek stone warns that foreigners who enter will be killed."
+          "t": "A Greek stone warns that foreigners who enter will be killed.",
+          "src": "wiki-Temple_Warning_inscription"
         },
         {
           "h": "Antonia Steps",
-          "t": "Stairs from the Temple to the fortress allowed soldiers to rush down."
+          "t": "Stairs from the Temple to the fortress allowed soldiers to rush down.",
+          "src": "wiki-Antonia_Fortress"
         }
       ],
       "discussion": "Paul bent to avoid offense but still ended up in chains. How do we decide when to adapt and when to stand firm?",
@@ -362,6 +368,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Remains_of_ancient_columns_at_Al_Mina_excavation_site,_Tyre,_Lebanon.jpg",
       "caption": "Roman-era columns at the Al Mina excavation site in Tyre, Phoenicia.",
       "credit": "Photo: Vyacheslav Argenberg / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-NazariteNazirite",
+      "author": "tobd-ActsoftheApostlesBookofthe",
+      "audience": "tobd-ActsoftheApostlesBookofthe",
+      "timelineImmediate": "bsb-acts-21",
+      "timelineBible": "bsb-acts-21",
+      "setting": "tobd-Jerusalem"
     }
   }
 }

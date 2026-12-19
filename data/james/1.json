@@ -177,31 +177,37 @@
    "history": [
     {
      "h": "James of Jerusalem",
-     "t": "Paul calls James the Lord's brother and names him with Cephas and John as one who seemed to be a pillar of the church in Jerusalem (Galatians 1:19; 2:9). Josephus (Antiquities 20.200) says that a high priest named Ananus had James stoned, about AD 62."
+     "t": "Paul calls James the Lord's brother and names him with Cephas and John as one who seemed to be a pillar of the church in Jerusalem (Galatians 1:19; 2:9). Josephus (Antiquities 20.200) says that a high priest named Ananus had James stoned, about AD 62.",
+     "src": "tobd-JamesPerson"
     },
     {
      "h": "The Dispersion",
-     "t": "Jewish communities lay across the Mediterranean world and beyond the Euphrates (Acts 2:9-11; Philo, Embassy to Gaius 281-283). James writes to \"the twelve tribes of the Dispersion.\" Many take this to mean Jewish believers living outside the land of Israel, and some take it as a title for all of God's people."
+     "t": "Jewish communities lay across the Mediterranean world and beyond the Euphrates (Acts 2:9-11; Philo, Embassy to Gaius 281-283). James writes to \"the twelve tribes of the Dispersion.\" Many take this to mean Jewish believers living outside the land of Israel, and some take it as a title for all of God's people.",
+     "src": "tobd-DiasporaoftheJews"
     }
    ],
    "customs": [
     {
      "h": "Mirrors",
-     "t": "Mirrors were usually made of polished metal such as bronze. They gave a recognizable reflection, but a less clear one than modern glass. James uses one for a man who looks at his face and then forgets what he looked like (1:23-24)."
+     "t": "Mirrors were usually made of polished metal such as bronze. They gave a recognizable reflection, but a less clear one than modern glass. James uses one for a man who looks at his face and then forgets what he looked like (1:23-24).",
+     "src": "tobd-Mirror"
     },
     {
      "h": "Orphans and Widows",
-     "t": "With no father or husband to provide for them, orphans and widows were among the most exposed people of the ancient world. The Law told Israel to defend them (Exodus 22:22; Deuteronomy 10:18), and James makes caring for them part of religion that is pure before God."
+     "t": "With no father or husband to provide for them, orphans and widows were among the most exposed people of the ancient world. The Law told Israel to defend them (Exodus 22:22; Deuteronomy 10:18), and James makes caring for them part of religion that is pure before God.",
+     "src": "tobd-Orphan"
     }
    ],
    "archaeology": [
     {
      "h": "Papyrus 23",
-     "t": "Papyrus 23 is a leaf from a codex found at Oxyrhynchus in Egypt and dated to the 3rd century. It has James 1:10-12 on one side and 1:15-18 on the other. It shows that James was being copied in Egypt by the 200s."
+     "t": "Papyrus 23 is a leaf from a codex found at Oxyrhynchus in Egypt and dated to the 3rd century. It has James 1:10-12 on one side and 1:15-18 on the other. It shows that James was being copied in Egypt by the 200s.",
+     "src": "wiki-Papyrus_23"
     },
     {
      "h": "The James Ossuary",
-     "t": "A limestone bone box with an Aramaic inscription naming James, Joseph and Jesus was announced in 2002. Its owner said he bought it from a dealer, so it has no known findspot. An Israeli committee judged the inscription a modern forgery in 2003, while other experts disagreed. In 2012 a court acquitted the owner of forgery, but the judge said this did not prove the inscription genuine."
+     "t": "A limestone bone box with an Aramaic inscription naming James, Joseph and Jesus was announced in 2002. Its owner said he bought it from a dealer, so it has no known findspot. An Israeli committee judged the inscription a modern forgery in 2003, while other experts disagreed. In 2012 a court acquitted the owner of forgery, but the judge said this did not prove the inscription genuine.",
+     "src": "wiki-James_Ossuary"
     }
    ],
    "discussion": "James says to ask God for wisdom “without doubting.” What decision am I facing where I need to ask for wisdom?",
@@ -284,6 +290,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Entrance_to_the_Cathedral_of_Saint_James_in_the_Armenian_Quarter_of_Jerusalem.jpg",
    "caption": "The entrance of the Cathedral of St James in the Armenian Quarter of Jerusalem. The church honors two apostles named James, the son of Zebedee and James the brother of the Lord. The building is mostly from the 12th century, so it is a memorial of the tradition and not evidence from the first century. James the brother of Jesus led the church in Jerusalem (Acts 15:13; Galatians 2:9).",
    "credit": "Photo: John S Y Lee, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Mirror",
+   "author": "tobd-JamesLetterof",
+   "audience": "tobd-JamesLetterof",
+   "timelineImmediate": "bsb-james-1",
+   "timelineBible": "bsb-james-1",
+   "setting": "tobd-Jerusalem"
   }
  }
 }

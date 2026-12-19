@@ -201,31 +201,37 @@
       "history": [
         {
           "h": "Paul’s Sufferings",
-          "t": "Acts records some: Philippi (16:22-23), Lystra stoning (14:19), but not three shipwrecks, which came before Acts 27."
+          "t": "Acts records some: Philippi (16:22-23), Lystra stoning (14:19), but not three shipwrecks, which came before Acts 27.",
+          "src": "tobd-PaultheApostle"
         },
         {
           "h": "Damascus Escape",
-          "t": "Aretas’s governor guarded the gates, and Paul was lowered through a window (Acts 9:25)."
+          "t": "Aretas’s governor guarded the gates, and Paul was lowered through a window (Acts 9:25).",
+          "src": "tobd-Aretas"
         }
       ],
       "customs": [
         {
           "h": "Forty Lashes Minus One",
-          "t": "Jews stopped at 39 so as not to exceed the limit by miscounting."
+          "t": "Jews stopped at 39 so as not to exceed the limit by miscounting.",
+          "src": "tobd-CriminalLawandPunishment"
         },
         {
           "h": "Rods",
-          "t": "Roman lictors beat with rods. Paul was a citizen, but not always spared."
+          "t": "Roman lictors beat with rods. Paul was a citizen, but not always spared.",
+          "src": "tobd-CriminalLawandPunishment"
         }
       ],
       "archaeology": [
         {
           "h": "Damascus Wall",
-          "t": "Houses built into the city wall, like those in Bab Kisan, are shown as the traditional escape site."
+          "t": "Houses built into the city wall, like those in Bab Kisan, are shown as the traditional escape site.",
+          "src": "wiki-Chapel_of_Saint_Paul"
         },
         {
           "h": "Roman Rods and Axes",
-          "t": "The fasces were the symbol of Roman magistrates."
+          "t": "The fasces were the symbol of Roman magistrates.",
+          "src": "wiki-Fasces"
         }
       ],
       "discussion": "Paul boasts of the things that make him look weak. Why do I find it easier to share my successes than my struggles?",
@@ -304,6 +310,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Damascus-Bab_Kisan.jpg",
       "caption": "Bab Kisan in the wall of Damascus, now a Greek Catholic chapel of St. Paul. By tradition it is where the disciples lowered Paul in a basket (Acts 9:25; 2 Corinthians 11:32-33). The wall seen today is medieval over older foundations, and the exact spot is not known.",
       "credit": "Photo: Heretiq, CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-CriminalLawandPunishment",
+      "author": "tobd-CorinthiansSecondLettertothe",
+      "audience": "tobd-CorinthiansSecondLettertothe",
+      "timelineImmediate": "bsb-2-corinthians-11",
+      "timelineBible": "bsb-2-corinthians-11",
+      "setting": "tobd-Corinth"
     }
   }
 }

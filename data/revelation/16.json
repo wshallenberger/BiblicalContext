@@ -152,35 +152,42 @@
    "history": [
     {
      "h": "Megiddo",
-     "t": "A fortress city that guarded the pass through the Carmel ridge."
+     "t": "A fortress city that guarded the pass through the Carmel ridge.",
+     "src": "tobd-MegiddoMegiddon"
     },
     {
      "h": "Cyrus and Babylon",
-     "t": "He diverted the Euphrates to enter the city (539 BC)."
+     "t": "He diverted the Euphrates to enter the city (539 BC).",
+     "src": "tobd-CyrustheGreat"
     }
    ],
    "customs": [
     {
      "h": "Frogs",
-     "t": "Unclean animals in the Law, and a plague in Egypt."
+     "t": "Unclean animals in the Law, and a plague in Egypt.",
+     "src": "tobd-Animals"
     },
     {
      "h": "Thief",
-     "t": "Unexpected arrival."
+     "t": "Unexpected arrival.",
+     "src": "bsb-revelation-16"
     }
    ],
    "archaeology": [
     {
      "h": "Tel Megiddo",
-     "t": "Excavated mound with Solomon’s gates and a water system."
+     "t": "Excavated mound with Solomon’s gates and a water system.",
+     "src": "wiki-Tel_Megiddo"
     },
     {
      "h": "Babylon Ruins",
-     "t": "The ancient site in Iraq."
+     "t": "The ancient site in Iraq.",
+     "src": "wiki-Babylon"
     },
     {
      "h": "Megiddo",
-     "t": "Excavations at Megiddo have uncovered more than twenty levels of settlement, with gates, stables and water systems. The city guarded the pass where many battles were fought, behind the name Armageddon (16:16)."
+     "t": "Excavations at Megiddo have uncovered more than twenty levels of settlement, with gates, stables and water systems. The city guarded the pass where many battles were fought, behind the name Armageddon (16:16).",
+     "src": "wiki-Tel_Megiddo"
     }
    ],
    "discussion": "“Blessed is the one who remains awake” What would it look like to be watchful in my daily life without becoming anxious?",
@@ -262,6 +269,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AERIAL_VIEW_OF_TEL_MEGIDDO_(7723470910).jpg",
    "caption": "The mound of ancient Megiddo above the Jezreel valley in northern Israel, a fortress that guarded the main road and saw many battles. “Armageddon” in Revelation 16:16 is usually taken as Har Megiddo, “the mountain of Megiddo.”",
    "credit": "Photo: Israel Tourism, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-MegiddoMegiddon",
+   "author": "tobd-RevelationBookof",
+   "audience": "tobd-RevelationBookof",
+   "timelineImmediate": "bsb-revelation-16",
+   "timelineBible": "bsb-revelation-16",
+   "setting": "tobd-Armageddon"
   }
  }
 }

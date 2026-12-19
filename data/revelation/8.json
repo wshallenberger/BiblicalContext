@@ -120,35 +120,42 @@
    "history": [
     {
      "h": "Exodus Plagues",
-     "t": "Hail, water turned to blood, and darkness were Egyptian plagues."
+     "t": "Hail, water turned to blood, and darkness were Egyptian plagues.",
+     "src": "tobd-PlaguesuponEgypt"
     },
     {
      "h": "Vesuvius",
-     "t": "The eruption in AD 79 may have shaped imagery."
+     "t": "The eruption in AD 79 may have shaped imagery.",
+     "src": "wiki-Eruption_of_Mount_Vesuvius_in_79_AD"
     }
    ],
    "customs": [
     {
      "h": "Incense",
-     "t": "Offered at the altar before the Lord."
+     "t": "Offered at the altar before the Lord.",
+     "src": "tobd-Incense"
     },
     {
      "h": "Trumpet",
-     "t": "Used for war and worship."
+     "t": "Used for war and worship.",
+     "src": "tobd-MusicalInstruments"
     }
    ],
    "archaeology": [
     {
      "h": "Temple Incense Altar",
-     "t": "Reconstructions of the golden altar."
+     "t": "Reconstructions of the golden altar.",
+     "src": "wiki-Altar_of_Burnt_Offering"
     },
     {
      "h": "Shofar Horns",
-     "t": "Rams’ horns from Jewish tradition."
+     "t": "Rams’ horns from Jewish tradition.",
+     "src": "wiki-Shofar"
     },
     {
      "h": "Incense Altars",
-     "t": "Small horned incense altars have been found at many sites in Israel. In Revelation 8:3-5 an angel offers incense with the prayers of the saints at the golden altar before the throne."
+     "t": "Small horned incense altars have been found at many sites in Israel. In Revelation 8:3-5 an angel offers incense with the prayers of the saints at the golden altar before the throne.",
+     "src": "wiki-Altar_of_Burnt_Offering"
     }
    ],
    "discussion": "The prayers of the saints rise like incense before God. How do I think of my own prayers in light of this image?",
@@ -222,6 +229,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Patmos,_Monastery_of_Saint_John.JPG",
    "caption": "The fortified Monastery of St John the Theologian on the hilltop of Patmos, founded by the monk Christodoulos in 1088. John says he was on Patmos “because of the word of God and my testimony about Jesus” (Revelation 1:9).",
    "credit": "Photo: Odysses, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-FeastsandFestivalsofIsrael",
+   "author": "tobd-RevelationBookof",
+   "audience": "tobd-RevelationBookof",
+   "timelineImmediate": "bsb-revelation-8",
+   "timelineBible": "bsb-revelation-8",
+   "setting": "tobd-Patmos"
   }
  }
 }

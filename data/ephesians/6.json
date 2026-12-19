@@ -165,31 +165,37 @@
    "history": [
     {
      "h": "Roman Soldier",
-     "t": "Acts 28:16 says a soldier guarded Paul in Rome, and Acts 28:20 mentions his chain."
+     "t": "Acts 28:16 says a soldier guarded Paul in Rome, and Acts 28:20 mentions his chain.",
+     "src": "tobd-PraetoriumPraetorianGuard"
     },
     {
      "h": "Tychicus",
-     "t": "A trusted coworker from Asia, named as the bearer of both Ephesians and Colossians (Ephesians 6:21-22; Colossians 4:7-9)."
+     "t": "A trusted coworker from Asia, named as the bearer of both Ephesians and Colossians (Ephesians 6:21-22; Colossians 4:7-9).",
+     "src": "tobd-Tychicus"
     }
    ],
    "customs": [
     {
      "h": "Honor Your Parents",
-     "t": "Paul calls it \"the first commandment with a promise\" (Exodus 20:12)."
+     "t": "Paul calls it \"the first commandment with a promise\" (Exodus 20:12).",
+     "src": "tobd-CommandmentstheTen"
     },
     {
      "h": "Slavery",
-     "t": "Perhaps a third of urban people were slaves. Paul tells masters to stop threatening them."
+     "t": "Perhaps a third of urban people were slaves. Paul tells masters to stop threatening them.",
+     "src": "tobd-SlaveSlavery"
     }
    ],
    "archaeology": [
     {
      "h": "Roman Armor",
-     "t": "Helmets, swords, and breastplates survive from many Roman camps."
+     "t": "Helmets, swords, and breastplates survive from many Roman camps.",
+     "src": "wiki-Lorica_segmentata"
     },
     {
      "h": "Large Shields",
-     "t": "The Roman legionary shield (scutum) was a large curved oblong, roughly three and a half to four feet tall."
+     "t": "The Roman legionary shield (scutum) was a large curved oblong, roughly three and a half to four feet tall.",
+     "src": "wiki-Scutum"
     }
    ],
    "discussion": "Paul says our battle is not against flesh and blood. Where am I tempted to fight people instead of standing against deeper forces?",
@@ -268,6 +274,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lorica_segmentata_remains_and_recreation.jpg",
    "caption": "Remains and a modern reconstruction of lorica segmentata, the segmented plate armor of Roman legionaries, from the Corbridge hoard in northern England. Paul lists a soldier's gear in Ephesians 6:14-17 but does not name a type of armor; plate armor like this came into use in his time.",
    "credit": "Photo: FropFrop, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-ArmorandWeapons",
+   "author": "tobd-EphesiansLettertothe",
+   "audience": "tobd-EphesiansLettertothe",
+   "timelineImmediate": "bsb-ephesians-6",
+   "timelineBible": "bsb-ephesians-6",
+   "setting": "tobd-RomeCityof"
   }
  }
 }

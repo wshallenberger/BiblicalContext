@@ -161,31 +161,37 @@
    "history": [
     {
      "h": "Euodia and Syntyche",
-     "t": "Two women who worked beside Paul in the gospel. Their quarrel was serious enough to name."
+     "t": "Two women who worked beside Paul in the gospel. Their quarrel was serious enough to name.",
+     "src": "tobd-EuodiaEuodias"
     },
     {
      "h": "Gifts to Paul",
-     "t": "Paul says the Philippians sent help more than once while he was in Thessalonica (4:15-16). He also says Macedonian believers supplied his needs in Corinth (2 Corinthians 11:9)."
+     "t": "Paul says the Philippians sent help more than once while he was in Thessalonica (4:15-16). He also says Macedonian believers supplied his needs in Corinth (2 Corinthians 11:9).",
+     "src": "tobd-PhilippiansLettertothe"
     }
    ],
    "customs": [
     {
      "h": "Fragrant Offering",
-     "t": "The language of the sacrifices at the Temple."
+     "t": "The language of the sacrifices at the Temple.",
+     "src": "tobd-OfferingsandSacrifices"
     },
     {
      "h": "Book of Life",
-     "t": "A register of those who belong to God (Exodus 32:32; Psalm 69:28). City rolls of citizens give a picture of what such a book meant."
+     "t": "A register of those who belong to God (Exodus 32:32; Psalm 69:28). City rolls of citizens give a picture of what such a book meant.",
+     "src": "bsb-exodus-32"
     }
    ],
    "archaeology": [
     {
      "h": "The Road to Philippi",
-     "t": "Paul’s party likely traveled the Via Egnatia, which runs through Philippi and on toward Thessalonica (Acts 16:12; 17:1)."
+     "t": "Paul’s party likely traveled the Via Egnatia, which runs through Philippi and on toward Thessalonica (Acts 16:12; 17:1).",
+     "src": "wiki-Via_Egnatia"
     },
     {
      "h": "Lydia’s River",
-     "t": "Acts 16:13 says a prayer meeting met by a river outside the gate. The Gangites is the traditional candidate, and the exact spot is uncertain."
+     "t": "Acts 16:13 says a prayer meeting met by a river outside the gate. The Gangites is the traditional candidate, and the exact spot is uncertain.",
+     "src": "wiki-Philippi"
     }
    ],
    "discussion": "Paul’s secret is contentment, not circumstances. What would it take for me to say, “I have learned to be content”?",
@@ -266,6 +272,13 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Via_Egnatia,_Philippi_(7272784744).jpg",
    "caption": "A paved stretch of the Via Egnatia, the Roman highway that ran through Philippi and Thessalonica.",
    "credit": "Photo: Carole Raddato, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PhilippiansLettertothe",
+   "audience": "tobd-PhilippiansLettertothe",
+   "timelineImmediate": "bsb-philippians-4",
+   "timelineBible": "bsb-philippians-4",
+   "setting": "tobd-Philippi"
   }
  }
 }

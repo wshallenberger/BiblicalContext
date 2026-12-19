@@ -197,31 +197,37 @@
    "history": [
     {
      "h": "Gifts of Leaders",
-     "t": "Christ’s ascension is described in terms of a victor handing out gifts."
+     "t": "Christ’s ascension is described in terms of a victor handing out gifts.",
+     "src": "tobd-EphesiansLettertothe"
     },
     {
      "h": "Old and New Clothes",
-     "t": "Converts left behind habits of pagan life."
+     "t": "Converts left behind habits of pagan life.",
+     "src": "tobd-EphesiansLettertothe"
     }
    ],
    "customs": [
     {
      "h": "Triumph and Spoil",
-     "t": "A victorious king gave gifts to his followers."
+     "t": "A victorious king gave gifts to his followers.",
+     "src": "bsb-ephesians-4"
     },
     {
      "h": "Anger",
-     "t": "Greek ethics warned against unrestrained anger. Paul adds a time limit: do not let the sun go down on it."
+     "t": "Greek ethics warned against unrestrained anger. Paul adds a time limit: do not let the sun go down on it.",
+     "src": "tobd-Anger"
     }
    ],
    "archaeology": [
     {
      "h": "Ephesus Agora",
-     "t": "Marketplace ruins show the daily life of the city."
+     "t": "Marketplace ruins show the daily life of the city.",
+     "src": "wiki-Ephesus"
     },
     {
      "h": "Baptistery Remains",
-     "t": "Early Christian baptisteries have been found around the Mediterranean."
+     "t": "Early Christian baptisteries have been found around the Mediterranean.",
+     "src": "wiki-Baptistery"
     }
    ],
    "discussion": "Paul says to put off the old self and put on the new. What old habit do I need to take off, and what would I put on instead?",
@@ -291,6 +297,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Miletus_-_Ancient_Greek_theatre_01.jpg",
    "caption": "The theater at Miletus, the port where Paul met the Ephesian elders (Acts 20:17-38). The present Roman theater is later than Paul.",
    "credit": "Photo: Bernard Gagnon, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "bsb-ephesians-4",
+   "author": "tobd-EphesiansLettertothe",
+   "audience": "tobd-EphesiansLettertothe",
+   "timelineImmediate": "bsb-ephesians-4",
+   "timelineBible": "bsb-ephesians-4",
+   "setting": "tobd-Ephesus"
   }
  }
 }

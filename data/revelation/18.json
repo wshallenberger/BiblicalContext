@@ -164,35 +164,42 @@
    "history": [
     {
      "h": "Luxury Trade",
-     "t": "Rome’s demand for luxury goods shaped trade routes."
+     "t": "Rome’s demand for luxury goods shaped trade routes.",
+     "src": "tobd-Travel"
     },
     {
      "h": "Slaves",
-     "t": "The empire depended on enslaved labor."
+     "t": "The empire depended on enslaved labor.",
+     "src": "tobd-SlaveSlavery"
     }
    ],
    "customs": [
     {
      "h": "Millstone",
-     "t": "A heavy stone for grinding grain."
+     "t": "A heavy stone for grinding grain.",
+     "src": "tobd-Mill"
     },
     {
      "h": "Mourning Kings",
-     "t": "They stand far off for fear of her torment."
+     "t": "They stand far off for fear of her torment.",
+     "src": "tobd-Mourning"
     }
    ],
    "archaeology": [
     {
      "h": "Ostia Warehouses",
-     "t": "Rome’s port city has warehouses and offices of shippers."
+     "t": "Rome’s port city has warehouses and offices of shippers.",
+     "src": "wiki-Ostia_Antica"
     },
     {
      "h": "Monte Testaccio",
-     "t": "A hill of discarded olive oil jars in Rome."
+     "t": "A hill of discarded olive oil jars in Rome.",
+     "src": "wiki-Monte_Testaccio"
     },
     {
      "h": "The Ishtar Gate",
-     "t": "The glazed-brick Ishtar Gate of Nebuchadnezzar’s Babylon, rebuilt in Berlin, shows the splendor of the city whose name Revelation gives to the great city that falls."
+     "t": "The glazed-brick Ishtar Gate of Nebuchadnezzar’s Babylon, rebuilt in Berlin, shows the splendor of the city whose name Revelation gives to the great city that falls.",
+     "src": "wiki-Ishtar_Gate"
     }
    ],
    "discussion": "The merchants mourn because their profits are gone, not because of the city’s people. How do I think about the cost of what I buy and who pays it?",
@@ -263,6 +270,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruins_of_Babylon,_Mesopotamia,_Iraq.jpg",
    "caption": "Rebuilt walls among the ruins of Babylon on the Euphrates, south of Baghdad. The city that destroyed Jerusalem in 586 BC had been reduced to a small town long before John’s day, and its name became a byword for a proud and godless power (Revelation 14:8; 17-18).",
    "credit": "Photo: Osama Shukir Muhammed Amin, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-RomeCityof",
+   "author": "tobd-RevelationBookof",
+   "audience": "tobd-RevelationBookof",
+   "timelineImmediate": "bsb-revelation-18",
+   "timelineBible": "bsb-revelation-18",
+   "setting": "tobd-RomeCityof"
   }
  }
 }

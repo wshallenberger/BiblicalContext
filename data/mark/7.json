@@ -267,31 +267,37 @@
       "history": [
         {
           "h": "Elders' Tradition",
-          "t": "Pharisees treated handed-down rules as nearly equal to the Law."
+          "t": "Pharisees treated handed-down rules as nearly equal to the Law.",
+          "src": "tobd-Tradition"
         },
         {
           "h": "Gentile Coast",
-          "t": "Tyre and Sidon were Phoenician cities with a mixed, mostly pagan population."
+          "t": "Tyre and Sidon were Phoenician cities with a mixed, mostly pagan population.",
+          "src": "tobd-Tyre"
         }
       ],
       "customs": [
         {
           "h": "Ritual Washing",
-          "t": "Washing hands, cups and couches was a Pharisaic tradition, not a Mosaic command."
+          "t": "Washing hands, cups and couches was a Pharisaic tradition, not a Mosaic command.",
+          "src": "tobd-CleannessandUncleannessRegulationsconcerning"
         },
         {
           "h": "Corban",
-          "t": "Calling goods \"Corban\" dedicated them to God, which some used to avoid helping parents."
+          "t": "Calling goods \"Corban\" dedicated them to God, which some used to avoid helping parents.",
+          "src": "tobd-Corban"
         }
       ],
       "archaeology": [
         {
           "h": "Stone Vessels",
-          "t": "Carved stone jars, which resisted impurity, are common in Jewish homes of this period."
+          "t": "Carved stone jars, which resisted impurity, are common in Jewish homes of this period.",
+          "src": "wiki-Stone_vessels_in_ancient_Judaea"
         },
         {
           "h": "Tyre",
-          "t": "Excavations show Roman streets, columns and a huge hippodrome."
+          "t": "Excavations show Roman streets, columns and a huge hippodrome.",
+          "src": "wiki-Tyre,_Lebanon"
         }
       ],
       "discussion": "Jesus said nothing from outside can defile, but what comes out can. What does the heart produce in your day?",
@@ -378,6 +384,14 @@
       }
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
-    "biblePlacesRadius": 0.6
+    "biblePlacesRadius": 0.6,
+    "src": {
+      "custom": "tobd-Hand",
+      "author": "tobd-MarkGospelof",
+      "audience": "tobd-MarkGospelof",
+      "timelineImmediate": "bsb-mark-7",
+      "timelineBible": "bsb-mark-7",
+      "setting": "tobd-Tyre"
+    }
   }
 }

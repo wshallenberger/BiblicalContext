@@ -148,35 +148,42 @@
    "history": [
     {
      "h": "Babylon",
-     "t": "Rome was called Babylon in Jewish and Christian writing."
+     "t": "Rome was called Babylon in Jewish and Christian writing.",
+     "src": "tobd-PeterFirstLetterof"
     },
     {
      "h": "Winepress",
-     "t": "Used to tread grapes."
+     "t": "Used to tread grapes.",
+     "src": "tobd-Winepress"
     }
    ],
    "customs": [
     {
      "h": "Firstfruits",
-     "t": "The first part of the harvest offered to God."
+     "t": "The first part of the harvest offered to God.",
+     "src": "tobd-Firstfruits"
     },
     {
      "h": "Sickle",
-     "t": "A curved harvesting blade."
+     "t": "A curved harvesting blade.",
+     "src": "tobd-Sickle"
     }
    ],
    "archaeology": [
     {
      "h": "Winepresses in Israel",
-     "t": "Rock-cut presses survive in many sites."
+     "t": "Rock-cut presses survive in many sites.",
+     "src": "wiki-Winepress"
     },
     {
      "h": "Sickle Blades",
-     "t": "Flint and iron blades from the ancient world."
+     "t": "Flint and iron blades from the ancient world.",
+     "src": "wiki-Sickle"
     },
     {
      "h": "Winepresses",
-     "t": "Rock-cut winepresses, where grapes were trodden and the juice ran into a lower vat, survive across the land of Israel; the winepress of God’s wrath (14:19-20) draws on this picture."
+     "t": "Rock-cut winepresses, where grapes were trodden and the juice ran into a lower vat, survive across the land of Israel; the winepress of God’s wrath (14:19-20) draws on this picture.",
+     "src": "wiki-Winepress"
     }
    ],
    "discussion": "Blessed are the dead who die in the Lord… their deeds follow them. What would I want my life’s work to say about me?",
@@ -245,6 +252,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ghent_Altarpiece_-_Adoration_of_the_Mystic_Lamb.jpg",
    "caption": "The Adoration of the Mystic Lamb, the central panel of the Ghent Altarpiece by Jan and Hubert van Eyck, finished in 1432. Martyrs, prophets, apostles and saints gather around the Lamb on the altar, in the spirit of Revelation 5 and 7.",
    "credit": "Jan van Eyck (1432), public domain / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Winepress",
+   "author": "tobd-RevelationBookof",
+   "audience": "tobd-RevelationBookof",
+   "timelineImmediate": "bsb-revelation-14",
+   "timelineBible": "bsb-revelation-14",
+   "setting": "tobd-RevelationBookof"
   }
  }
 }

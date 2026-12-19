@@ -188,31 +188,37 @@
       "history": [
         {
           "h": "Roman Citizenship",
-          "t": "Citizens were exempt from scourging and had the right to a hearing."
+          "t": "Citizens were exempt from scourging and had the right to a hearing.",
+          "src": "tobd-Citizenship"
         },
         {
           "h": "Gamaliel's Pupil",
-          "t": "Paul was trained at Gamaliel's feet in the strict Pharisee tradition."
+          "t": "Paul was trained at Gamaliel's feet in the strict Pharisee tradition.",
+          "src": "tobd-Gamaliel"
         }
       ],
       "customs": [
         {
           "h": "Aramaic",
-          "t": "The common language of Judea, a close relative of Hebrew."
+          "t": "The common language of Judea, a close relative of Hebrew.",
+          "src": "tobd-Aramaic"
         },
         {
           "h": "Casting Off Cloaks",
-          "t": "A sign of anger or of readiness to throw stones."
+          "t": "A sign of anger or of readiness to throw stones.",
+          "src": "tobd-Clothing"
         }
       ],
       "archaeology": [
         {
           "h": "Herodian Street",
-          "t": "A stone-paved street from this era runs along the Temple's western wall."
+          "t": "A stone-paved street from this era runs along the Temple's western wall.",
+          "src": "wiki-Robinson's_Arch"
         },
         {
           "h": "Tarsus Road",
-          "t": "The Roman road at Tarsus led through the Cilician Gates."
+          "t": "The Roman road at Tarsus led through the Cilician Gates.",
+          "src": "wiki-Cilician_Gates"
         }
       ],
       "discussion": "Paul used his citizenship to protect himself, but he also used his testimony to speak when it was dangerous. When have you used the rights you have to open a door for the gospel?",
@@ -306,6 +312,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lithostrotos.jpg",
       "caption": "Large stone pavement near the Antonia site, long linked to Pilate’s “Stone Pavement” (John 19:13). Many scholars now date it to Hadrian’s forum.",
       "credit": "Photo: Aleksei m, CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Aramaic",
+      "author": "tobd-ActsoftheApostlesBookofthe",
+      "audience": "tobd-ActsoftheApostlesBookofthe",
+      "timelineImmediate": "bsb-acts-22",
+      "timelineBible": "bsb-acts-22",
+      "setting": "tobd-Jerusalem"
     }
   }
 }

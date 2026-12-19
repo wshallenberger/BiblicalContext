@@ -153,31 +153,37 @@
       "history": [
         {
           "h": "Gifts in the Church",
-          "t": "Early house churches needed teachers, givers, and helpers. Paul shows the variety."
+          "t": "Early house churches needed teachers, givers, and helpers. Paul shows the variety.",
+          "src": "tobd-SpiritualGifts"
         },
         {
           "h": "Persecution",
-          "t": "Christians in Rome would soon face real hostility under Nero."
+          "t": "Christians in Rome would soon face real hostility under Nero.",
+          "src": "tobd-Persecution"
         }
       ],
       "customs": [
         {
           "h": "Hospitality",
-          "t": "Travelers relied on private homes. Hospitality was a main way the church spread."
+          "t": "Travelers relied on private homes. Hospitality was a main way the church spread.",
+          "src": "tobd-Hospitality"
         },
         {
           "h": "Burning Coals",
-          "t": "The meaning is debated. It may refer to the shame that makes an enemy repent."
+          "t": "The meaning is debated. It may refer to the shame that makes an enemy repent.",
+          "src": "tobd-Coal"
         }
       ],
       "archaeology": [
         {
           "h": "Inns and Hostels",
-          "t": "Roman inns were rough, which is why Christians welcomed travelers in homes."
+          "t": "Roman inns were rough, which is why Christians welcomed travelers in homes.",
+          "src": "wiki-Mansio"
         },
         {
           "h": "House Churches",
-          "t": "Roman villas and apartments, like those excavated at Pompeii, give a picture of where Christians met."
+          "t": "Roman villas and apartments, like those excavated at Pompeii, give a picture of where Christians met.",
+          "src": "wiki-House_church"
         }
       ],
       "discussion": "Paul says to overcome evil with good. Who is someone who has wronged me, and what is one small, concrete way I can do good to them?",
@@ -239,6 +245,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ancient_Corinth_-_Bema.jpg",
       "caption": "The bema, a raised platform in Corinth's forum where officials judged cases, a likely setting for Paul's hearing before the proconsul Gallio (Acts 18:12-17).",
       "credit": "Photo: Ploync, CC BY 3.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Worship",
+      "author": "tobd-RomansLettertothe",
+      "audience": "tobd-RomansLettertothe",
+      "timelineImmediate": "bsb-romans-12",
+      "timelineBible": "bsb-romans-12",
+      "setting": "tobd-RomeCityof"
     }
   }
 }

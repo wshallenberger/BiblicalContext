@@ -201,31 +201,37 @@
    "history": [
     {
      "h": "Household Codes",
-     "t": "Greek and Roman writers wrote on how to run a household. Paul changes the shape."
+     "t": "Greek and Roman writers wrote on how to run a household. Paul changes the shape.",
+     "src": "tobd-EphesiansLettertothe"
     },
     {
      "h": "Drinking Parties",
-     "t": "Pagan feasts and festivals often involved drunkenness. Paul tells them to be filled with the Spirit instead."
+     "t": "Pagan feasts and festivals often involved drunkenness. Paul tells them to be filled with the Spirit instead.",
+     "src": "tobd-EphesiansLettertothe"
     }
    ],
    "customs": [
     {
      "h": "Head of the Household",
-     "t": "The male head had legal authority over the family. Paul modifies it with love."
+     "t": "The male head had legal authority over the family. Paul modifies it with love.",
+     "src": "tobd-Household"
     },
     {
      "h": "Singing",
-     "t": "Believers sang psalms and hymns and spiritual songs to one another."
+     "t": "Believers sang psalms and hymns and spiritual songs to one another.",
+     "src": "tobd-Music"
     }
    ],
    "archaeology": [
     {
      "h": "Roman House Plans",
-     "t": "Houses in Pompeii show where the family lived and met."
+     "t": "Houses in Pompeii show where the family lived and met.",
+     "src": "wiki-Domus"
     },
     {
      "h": "Funerary Inscriptions",
-     "t": "Latin and Greek tombstones record married couples’ affection."
+     "t": "Latin and Greek tombstones record married couples’ affection.",
+     "src": "wiki-Epitaph"
     }
    ],
    "discussion": "Paul describes marriage as a picture of Christ and the church. What does sacrificial love look like in my closest relationships?",
@@ -291,6 +297,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ephesus_-_Terrace_Houses.jpg",
    "caption": "The Terrace Houses on the hillside at Ephesus, a group of wealthy Roman homes with mosaics and painted walls. They show the kind of household, with family, servants and slaves, that Ephesians 5:21-6:9 speaks to.",
    "credit": "Photo: Bernard Gagnon, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Household",
+   "author": "tobd-EphesiansLettertothe",
+   "audience": "tobd-EphesiansLettertothe",
+   "timelineImmediate": "bsb-ephesians-5",
+   "timelineBible": "bsb-ephesians-5",
+   "setting": "tobd-Ephesus"
   }
  }
 }

@@ -217,31 +217,37 @@
       "history": [
         {
           "h": "The Last Night",
-          "t": "Jesus speaks hours before His arrest, with the leaders already plotting."
+          "t": "Jesus speaks hours before His arrest, with the leaders already plotting.",
+          "src": "tobd-LordsSupperthe"
         },
         {
           "h": "Peace of Rome",
-          "t": "Rome's \"peace\" was kept by force, which sharpens \"not as the world gives.\""
+          "t": "Rome's \"peace\" was kept by force, which sharpens \"not as the world gives.\"",
+          "src": "wiki-Pax_Romana"
         }
       ],
       "customs": [
         {
           "h": "Preparing a Place",
-          "t": "A groom prepared a room at his father's house before the wedding."
+          "t": "A groom prepared a room at his father's house before the wedding.",
+          "src": "tobd-MarriageMarriageCustoms"
         },
         {
           "h": "Shalom",
-          "t": "Peace was the usual Jewish greeting, meaning wholeness, not only calm."
+          "t": "Peace was the usual Jewish greeting, meaning wholeness, not only calm.",
+          "src": "tobd-Peace"
         }
       ],
       "archaeology": [
         {
           "h": "Cenacle",
-          "t": "The Crusader-era building on Mount Zion marks the traditional upper room."
+          "t": "The Crusader-era building on Mount Zion marks the traditional upper room.",
+          "src": "wiki-Cenacle"
         },
         {
           "h": "First-century House",
-          "t": "Houses in Jerusalem's upper city had multiple rooms around a courtyard."
+          "t": "Houses in Jerusalem's upper city had multiple rooms around a courtyard.",
+          "src": "wiki-Herodian_Quarter"
         }
       ],
       "discussion": "Jesus said, \"Let not your hearts be troubled.\" What troubles you most tonight?",
@@ -295,6 +301,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
       "caption": "Present-day Mount Zion, Jerusalem",
       "credit": "Photo: Godot13 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-ConcubinageConcubines",
+      "author": "tobd-JohnGospelof",
+      "audience": "tobd-JohnGospelof",
+      "timelineImmediate": "bsb-john-14",
+      "timelineBible": "bsb-john-14",
+      "setting": "tobd-JohnGospelof"
     }
   }
 }

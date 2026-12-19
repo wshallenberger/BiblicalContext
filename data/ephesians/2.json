@@ -157,31 +157,37 @@
    "history": [
     {
      "h": "The Temple Barrier",
-     "t": "Josephus describes the stone barrier with its warning inscription."
+     "t": "Josephus describes the stone barrier with its warning inscription.",
+     "src": "tobd-Temple"
     },
     {
      "h": "Gentile Outsiders",
-     "t": "Gentiles were “without God” as far as Israel’s covenant went."
+     "t": "Gentiles were “without God” as far as Israel’s covenant went.",
+     "src": "tobd-EphesiansLettertothe"
     }
    ],
    "customs": [
     {
      "h": "Citizenship",
-     "t": "Roman citizenship was a high privilege. Paul says Gentiles now share in Israel’s commonwealth."
+     "t": "Roman citizenship was a high privilege. Paul says Gentiles now share in Israel’s commonwealth.",
+     "src": "tobd-Citizenship"
     },
     {
      "h": "Cornerstone",
-     "t": "A stone set at the corner or the top of a building that held the walls together. Scholars disagree whether Paul means a foundation stone or a capstone."
+     "t": "A stone set at the corner or the top of a building that held the walls together. Scholars disagree whether Paul means a foundation stone or a capstone.",
+     "src": "tobd-Cornerstone"
     }
    ],
    "archaeology": [
     {
      "h": "Temple Warning Inscription",
-     "t": "A Greek stone found in Jerusalem forbids foreigners from passing the barrier."
+     "t": "A Greek stone found in Jerusalem forbids foreigners from passing the barrier.",
+     "src": "wiki-Temple_Warning_inscription"
     },
     {
      "h": "Herodian Stones",
-     "t": "The huge stones around the Temple Mount are Herod’s work."
+     "t": "The huge stones around the Temple Mount are Herod’s work.",
+     "src": "wiki-Western_Wall"
     }
    ],
    "discussion": "Paul says we are God’s workmanship, created for good works. How does knowing salvation is a gift change the way I think about doing good?",
@@ -260,6 +266,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TR.IZ.Selcuk_Ephesus_2011-10-04_Temple-of-Artemis_07_3x2-R_5K.jpg",
    "caption": "The single reconstructed column of the Temple of Artemis at Ephesus, one of the Seven Wonders of the ancient world and the center of the silversmiths' trade (Acts 19:24-27).",
    "credit": "Photo: Roy Egloff, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Temple",
+   "author": "tobd-EphesiansLettertothe",
+   "audience": "tobd-EphesiansLettertothe",
+   "timelineImmediate": "bsb-ephesians-2",
+   "timelineBible": "bsb-ephesians-2",
+   "setting": "tobd-Ephesus"
   }
  }
 }

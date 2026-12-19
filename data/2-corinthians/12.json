@@ -153,31 +153,37 @@
       "history": [
         {
           "h": "Fourteen Years Earlier",
-          "t": "About AD 42, possibly during his years in Syria and Cilicia before the first journey."
+          "t": "About AD 42, possibly during his years in Syria and Cilicia before the first journey.",
+          "src": "tobd-CorinthiansSecondLettertothe"
         },
         {
           "h": "Paul’s Health",
-          "t": "At Galatia he mentions a bodily illness (Galatians 4:13-14), though no one knows if this is the thorn."
+          "t": "At Galatia he mentions a bodily illness (Galatians 4:13-14), though no one knows if this is the thorn.",
+          "src": "tobd-CorinthiansSecondLettertothe"
         }
       ],
       "customs": [
         {
           "h": "Paradise",
-          "t": "A Persian word for a garden. Jews used it for the place of the righteous after death."
+          "t": "A Persian word for a garden. Jews used it for the place of the righteous after death.",
+          "src": "tobd-Paradise"
         },
         {
           "h": "Signs of an Apostle",
-          "t": "Miracles and endurance, which Paul says he did among them."
+          "t": "Miracles and endurance, which Paul says he did among them.",
+          "src": "tobd-Sign"
         }
       ],
       "archaeology": [
         {
           "h": "Third Heaven in Jewish Writing",
-          "t": "Apocalyptic texts such as 2 Enoch describe a series of heavens."
+          "t": "Apocalyptic texts such as 2 Enoch describe a series of heavens.",
+          "src": "wiki-2_Enoch"
         },
         {
           "h": "Cilicia and Syria",
-          "t": "Regions where Paul spent years before his missionary journeys."
+          "t": "Regions where Paul spent years before his missionary journeys.",
+          "src": "wiki-Cilicia"
         }
       ],
       "discussion": "Paul asked God to take away his thorn and was told, “My grace is sufficient.” What weakness in my life do I need to see in a new way?",
@@ -256,6 +262,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2007_Greece_Acrocorinth_%26_Ancient_Corinth_03.jpg",
       "caption": "Acrocorinth, the great rock above Corinth, with the ruins of the ancient city below. Rome destroyed the Greek city in 146 BC and refounded it as a colony in 44 BC, so Paul wrote to a Roman city.",
       "credit": "Photo: Nicholas Hartmann, CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "wiki-Seven_heavens",
+      "author": "tobd-CorinthiansSecondLettertothe",
+      "audience": "tobd-CorinthiansSecondLettertothe",
+      "timelineImmediate": "bsb-2-corinthians-12",
+      "timelineBible": "bsb-2-corinthians-12",
+      "setting": "tobd-Corinth"
     }
   }
 }

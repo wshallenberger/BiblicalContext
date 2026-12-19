@@ -125,31 +125,37 @@
       "history": [
         {
           "h": "The Third Visit",
-          "t": "Paul spent three months in Greece (Acts 20:2-3), and Romans is usually thought to have been written during that stay."
+          "t": "Paul spent three months in Greece (Acts 20:2-3), and Romans is usually thought to have been written during that stay.",
+          "src": "tobd-RomansLettertothe"
         },
         {
           "h": "Test and Pass",
-          "t": "The Greek word for “test” means to prove genuine, as a metal is tested."
+          "t": "The Greek word for “test” means to prove genuine, as a metal is tested.",
+          "src": "tobd-CorinthiansSecondLettertothe"
         }
       ],
       "customs": [
         {
           "h": "Weakness and Power",
-          "t": "Paul compares Christ’s crucifixion in weakness with his living by God’s power."
+          "t": "Paul compares Christ’s crucifixion in weakness with his living by God’s power.",
+          "src": "tobd-Power"
         },
         {
           "h": "Kiss",
-          "t": "A greeting kiss was common among family and close friends."
+          "t": "A greeting kiss was common among family and close friends.",
+          "src": "tobd-KissKissofPeace"
         }
       ],
       "archaeology": [
         {
           "h": "Corinthian Bronze Testing",
-          "t": "Metal was assayed in fire to prove its purity."
+          "t": "Metal was assayed in fire to prove its purity.",
+          "src": "wiki-Corinthian_bronze"
         },
         {
           "h": "Cenchreae Port",
-          "t": "The eastern harbor of Corinth, where Paul sailed from."
+          "t": "The eastern harbor of Corinth, where Paul sailed from.",
+          "src": "wiki-Kechries"
         }
       ],
       "discussion": "Paul tells the Corinthians to examine themselves. What would an honest self-examination show me right now?",
@@ -217,6 +223,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lechaion_Road,_Corinth,_203065.jpg",
       "caption": "The Lechaion Road at Corinth, the paved street that led from the forum north to the harbor at Lechaion. The paving that survives is Roman, but not all of it dates from Paul's time.",
       "credit": "Photo: Zde, CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "bsb-deuteronomy-19",
+      "author": "tobd-CorinthiansSecondLettertothe",
+      "audience": "tobd-CorinthiansSecondLettertothe",
+      "timelineImmediate": "bsb-2-corinthians-13",
+      "timelineBible": "bsb-2-corinthians-13",
+      "setting": "tobd-Corinth"
     }
   }
 }

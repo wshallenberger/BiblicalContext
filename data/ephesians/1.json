@@ -161,31 +161,37 @@
    "history": [
     {
      "h": "Ephesus",
-     "t": "A port city of a quarter million, home to the temple of Artemis and a center of magic arts (Acts 19)."
+     "t": "A port city of a quarter million, home to the temple of Artemis and a center of magic arts (Acts 19).",
+     "src": "tobd-Ephesus"
     },
     {
      "h": "Paul’s Time Here",
-     "t": "About three years in the city, two of them teaching daily in the hall of Tyrannus (Acts 19:9-10; 20:31)."
+     "t": "About three years in the city, two of them teaching daily in the hall of Tyrannus (Acts 19:9-10; 20:31).",
+     "src": "tobd-TyrannusHallof"
     }
    ],
    "customs": [
     {
      "h": "Sealing",
-     "t": "A seal marked ownership and protection."
+     "t": "A seal marked ownership and protection.",
+     "src": "tobd-Seal"
     },
     {
      "h": "Adoption",
-     "t": "Romans adopted adult heirs to carry on a family name."
+     "t": "Romans adopted adult heirs to carry on a family name.",
+     "src": "tobd-Adoption"
     }
    ],
    "archaeology": [
     {
      "h": "Temple of Artemis",
-     "t": "Only a single column now stands, but the temple’s foundation shows its great size."
+     "t": "Only a single column now stands, but the temple’s foundation shows its great size.",
+     "src": "wiki-Temple_of_Artemis"
     },
     {
      "h": "Library of Celsus",
-     "t": "A grand library façade built after Paul’s time stands at Ephesus."
+     "t": "A grand library façade built after Paul’s time stands at Ephesus.",
+     "src": "wiki-Library_of_Celsus"
     }
    ],
    "discussion": "Paul says we were chosen before the world began. How does it change me to know that God’s love for me did not begin when I started believing?",
@@ -257,6 +263,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Theatre_of_Ephesus_2024.jpg",
    "caption": "The Great Theater at Ephesus, which held some 24,000 people and is the setting of the riot of Acts 19:29-41.",
    "credit": "Photo: Furkan Akkurt, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Seal",
+   "author": "tobd-EphesiansLettertothe",
+   "audience": "tobd-EphesiansLettertothe",
+   "timelineImmediate": "bsb-ephesians-1",
+   "timelineBible": "bsb-ephesians-1",
+   "setting": "tobd-Ephesus"
   }
  }
 }

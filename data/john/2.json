@@ -220,31 +220,37 @@
       "history": [
         {
           "h": "Herod's Temple",
-          "t": "Herod's temple had been under construction for forty-six years."
+          "t": "Herod's temple had been under construction for forty-six years.",
+          "src": "tobd-Temple"
         },
         {
           "h": "Passover Pilgrims",
-          "t": "Jesus goes up for Passover, when crowds and money-changers filled the temple courts."
+          "t": "Jesus goes up for Passover, when crowds and money-changers filled the temple courts.",
+          "src": "tobd-FeastsandFestivalsofIsrael"
         }
       ],
       "customs": [
         {
           "h": "Wedding Wine",
-          "t": "Weddings lasted days, and running out of wine shamed the host."
+          "t": "Weddings lasted days, and running out of wine shamed the host.",
+          "src": "tobd-Banquet"
         },
         {
           "h": "Stone Jars",
-          "t": "Large stone jars held water for ritual washing, since stone stayed pure."
+          "t": "Large stone jars held water for ritual washing, since stone stayed pure.",
+          "src": "wiki-Stone_vessels_in_ancient_Judaea"
         }
       ],
       "archaeology": [
         {
           "h": "Cana",
-          "t": "Khirbet Qana, a ruin north of Nazareth, is a leading candidate for ancient Cana."
+          "t": "Khirbet Qana, a ruin north of Nazareth, is a leading candidate for ancient Cana.",
+          "src": "wiki-Cana"
         },
         {
           "h": "Stone Vessels",
-          "t": "Carved stone jars are common finds in Jewish homes of this era."
+          "t": "Carved stone jars are common finds in Jewish homes of this era.",
+          "src": "wiki-Stone_vessels_in_ancient_Judaea"
         }
       ],
       "discussion": "John calls the water into wine a sign. What do you think it points to about who Jesus is?",
@@ -321,6 +327,14 @@
       }
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
-    "biblePlacesRadius": 0.4
+    "biblePlacesRadius": 0.4,
+    "src": {
+      "custom": "tobd-Pottery",
+      "author": "tobd-JohnGospelof",
+      "audience": "tobd-JohnGospelof",
+      "timelineImmediate": "bsb-john-2",
+      "timelineBible": "bsb-john-2",
+      "setting": "tobd-Galilee"
+    }
   }
 }

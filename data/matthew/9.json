@@ -312,31 +312,37 @@
       "history": [
         {
           "h": "Tax Collectors",
-          "t": "They worked for Rome and were despised, so Jesus calling one was striking."
+          "t": "They worked for Rome and were despised, so Jesus calling one was striking.",
+          "src": "tobd-TaxCollector"
         },
         {
           "h": "Synagogue Leaders",
-          "t": "Local synagogue officials like Jairus held respected roles under Roman rule."
+          "t": "Local synagogue officials like Jairus held respected roles under Roman rule.",
+          "src": "tobd-RuleroftheSynagogue"
         }
       ],
       "customs": [
         {
           "h": "Roof Entry",
-          "t": "Flat roofs of beams and clay could be opened, as when friends lowered the paralytic."
+          "t": "Flat roofs of beams and clay could be opened, as when friends lowered the paralytic.",
+          "src": "tobd-HomesandDwellings"
         },
         {
           "h": "Mourners",
-          "t": "Flute players and wailing mourners were hired at a death, so they were already there."
+          "t": "Flute players and wailing mourners were hired at a death, so they were already there.",
+          "src": "tobd-FuneralCustoms"
         }
       ],
       "archaeology": [
         {
           "h": "Capernaum",
-          "t": "Digs found small basalt houses, with one honored as Peter's under a later church."
+          "t": "Digs found small basalt houses, with one honored as Peter's under a later church.",
+          "src": "wiki-Capernaum"
         },
         {
           "h": "Ossuaries",
-          "t": "Stone bone boxes from this era show families gathering bones after a year."
+          "t": "Stone bone boxes from this era show families gathering bones after a year.",
+          "src": "wiki-Ossuary"
         }
       ],
       "discussion": "Jesus said \"I desire mercy, not sacrifice\" to those who criticized His company. When do rules and mercy pull apart?",
@@ -402,6 +408,14 @@
         "slug": "sea-of-galilee"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-HomesandDwellings",
+      "author": "tobd-MatthewGospelof",
+      "audience": "tobd-MatthewGospelof",
+      "timelineImmediate": "bsb-matthew-9",
+      "timelineBible": "bsb-matthew-9",
+      "setting": "tobd-SeaofGalilee"
+    }
   }
 }

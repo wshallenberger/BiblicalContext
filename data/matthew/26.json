@@ -436,31 +436,37 @@
       "history": [
         {
           "h": "Passover",
-          "t": "Jerusalem swelled with pilgrims who came to remember the exodus."
+          "t": "Jerusalem swelled with pilgrims who came to remember the exodus.",
+          "src": "tobd-FeastsandFestivalsofIsrael"
         },
         {
           "h": "Caiaphas",
-          "t": "Caiaphas was high priest from AD 18 to 36 and worked closely with Rome."
+          "t": "Caiaphas was high priest from AD 18 to 36 and worked closely with Rome.",
+          "src": "tobd-Caiaphas"
         }
       ],
       "customs": [
         {
           "h": "Reclining",
-          "t": "At Passover guests reclined at table, so a dipped bowl was shared closely."
+          "t": "At Passover guests reclined at table, so a dipped bowl was shared closely.",
+          "src": "tobd-MealsSignificanceof"
         },
         {
           "h": "The Cup",
-          "t": "Several cups of wine were drunk during the Passover meal."
+          "t": "Several cups of wine were drunk during the Passover meal.",
+          "src": "tobd-CupofBlessing"
         }
       ],
       "archaeology": [
         {
           "h": "Olive Press",
-          "t": "Gethsemane means \"oil press,\" and ancient presses survive nearby."
+          "t": "Gethsemane means \"oil press,\" and ancient presses survive nearby.",
+          "src": "wiki-Olive_oil_extraction"
         },
         {
           "h": "Caiaphas Tomb",
-          "t": "An ossuary inscribed with Caiaphas' family name was found in Jerusalem."
+          "t": "An ossuary inscribed with Caiaphas' family name was found in Jerusalem.",
+          "src": "wiki-Caiaphas_ossuary"
         }
       ],
       "discussion": "Jesus asked His friends to stay awake, and they fell asleep. What makes it hard to keep watch with someone?",
@@ -544,6 +550,14 @@
         "slug": "mount-of-olives"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-MealsSignificanceof",
+      "author": "tobd-MatthewGospelof",
+      "audience": "tobd-MatthewGospelof",
+      "timelineImmediate": "bsb-matthew-26",
+      "timelineBible": "bsb-matthew-26",
+      "setting": "tobd-Gethsemane"
+    }
   }
 }

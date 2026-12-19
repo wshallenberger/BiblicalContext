@@ -244,31 +244,37 @@
       "history": [
         {
           "h": "Grain Ships",
-          "t": "Large ships from Alexandria carried grain to feed Rome."
+          "t": "Large ships from Alexandria carried grain to feed Rome.",
+          "src": "tobd-Travel"
         },
         {
           "h": "Julius",
-          "t": "A centurion of the Augustan Cohort who treated Paul with kindness."
+          "t": "A centurion of the Augustan Cohort who treated Paul with kindness.",
+          "src": "tobd-Julius"
         }
       ],
       "customs": [
         {
           "h": "The Fast",
-          "t": "The Day of Atonement fell in early autumn and marked the end of safe sailing."
+          "t": "The Day of Atonement fell in early autumn and marked the end of safe sailing.",
+          "src": "tobd-AtonementDayof"
         },
         {
           "h": "Taking Soundings",
-          "t": "Sailors dropped a weighted line to measure the depth near shore."
+          "t": "Sailors dropped a weighted line to measure the depth near shore.",
+          "src": "bsb-acts-27"
         }
       ],
       "archaeology": [
         {
           "h": "Fair Havens",
-          "t": "The harbor on Crete's south coast is still called Kaloi Limenes."
+          "t": "The harbor on Crete's south coast is still called Kaloi Limenes.",
+          "src": "wiki-Kaloi_Limenes"
         },
         {
           "h": "Myra Harbor",
-          "t": "The Roman port of Andriake has a large granary from the empire."
+          "t": "The Roman port of Andriake has a large granary from the empire.",
+          "src": "wiki-Myra"
         }
       ],
       "discussion": "Paul told the crew to eat and take heart while still in the storm. How do we help others stay steady when the situation has not changed yet?",
@@ -375,6 +381,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1600_kaloi_limenes.jpg",
       "caption": "Kaloi Limenes (Fair Havens) on the south coast of Crete (Acts 27:8).",
       "credit": "Photo: F. Basilicata (public domain) / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Travel",
+      "author": "tobd-ActsoftheApostlesBookofthe",
+      "audience": "tobd-ActsoftheApostlesBookofthe",
+      "timelineImmediate": "bsb-acts-27",
+      "timelineBible": "bsb-acts-27",
+      "setting": "tobd-FairHavens"
     }
   }
 }

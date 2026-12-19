@@ -133,31 +133,37 @@
    "history": [
     {
      "h": "Forbidding Marriage and Foods",
-     "t": "Paul says some will forbid marriage and demand abstaining from foods (4:3). He does not name the group. Suggestions include Jewish food teaching and ascetic movements; some Gnostic groups of the 2nd century did discourage marriage, but that is later than the letter. Scholars cannot say who is meant."
+     "t": "Paul says some will forbid marriage and demand abstaining from foods (4:3). He does not name the group. Suggestions include Jewish food teaching and ascetic movements; some Gnostic groups of the 2nd century did discourage marriage, but that is later than the letter. Scholars cannot say who is meant.",
+     "src": "tobd-TimothyFirstLetterto"
     },
     {
      "h": "Timothy’s Youth",
-     "t": "Paul tells Timothy, \"Let no one despise your youth\" (4:12). Writers of the time used words for \"youth\" of men well into their thirties. Timothy was already a disciple when Paul first met him (Acts 16:1-3), so he could have been in his thirties when this letter was written, but no source gives his age."
+     "t": "Paul tells Timothy, \"Let no one despise your youth\" (4:12). Writers of the time used words for \"youth\" of men well into their thirties. Timothy was already a disciple when Paul first met him (Acts 16:1-3), so he could have been in his thirties when this letter was written, but no source gives his age.",
+     "src": "tobd-TimothyFirstLetterto"
     }
    ],
    "customs": [
     {
      "h": "Public Reading",
-     "t": "Paul tells Timothy to devote himself to \"the public reading of Scripture, to exhortation, and to teaching\" (4:13). Synagogues read the Law and the Prophets aloud (Luke 4:16-20; Acts 13:15), and Paul expected his letters to be read aloud to churches (Colossians 4:16; 1 Thessalonians 5:27)."
+     "t": "Paul tells Timothy to devote himself to \"the public reading of Scripture, to exhortation, and to teaching\" (4:13). Synagogues read the Law and the Prophets aloud (Luke 4:16-20; Acts 13:15), and Paul expected his letters to be read aloud to churches (Colossians 4:16; 1 Thessalonians 5:27).",
+     "src": "tobd-Worship"
     },
     {
      "h": "Laying on of Hands",
-     "t": "Paul reminds Timothy of the gift given \"through prophecy with the laying on of hands by the council of elders\" (4:14), and 2 Timothy 1:6 says it came through Paul's own hands. In Scripture the laying on of hands marks blessing (Genesis 48:14), setting apart (Numbers 27:18-23; Acts 6:6; 13:3) and healing. The two verses may describe one event or two."
+     "t": "Paul reminds Timothy of the gift given \"through prophecy with the laying on of hands by the council of elders\" (4:14), and 2 Timothy 1:6 says it came through Paul's own hands. In Scripture the laying on of hands marks blessing (Genesis 48:14), setting apart (Numbers 27:18-23; Acts 6:6; 13:3) and healing. The two verses may describe one event or two.",
+     "src": "tobd-Hand"
     }
    ],
    "archaeology": [
     {
      "h": "Scrolls",
-     "t": "Scripture was read from scrolls. The Dead Sea Scrolls include the Great Isaiah Scroll, a complete scroll of Isaiah copied about 125-100 BC. In 2 Timothy 4:13 Paul asks for \"the scrolls, especially the parchments,\" so books were among his few possessions."
+     "t": "Scripture was read from scrolls. The Dead Sea Scrolls include the Great Isaiah Scroll, a complete scroll of Isaiah copied about 125-100 BC. In 2 Timothy 4:13 Paul asks for \"the scrolls, especially the parchments,\" so books were among his few possessions.",
+     "src": "wiki-Scroll"
     },
     {
      "h": "Training and the Stadium",
-     "t": "Paul says \"physical training is of some value\" (4:8). Ephesus had a stadium and large bath-gymnasium complexes where men exercised. The surviving buildings are mostly Roman and many are later than Paul, but they show how central athletics were to the life of a Greek city."
+     "t": "Paul says \"physical training is of some value\" (4:8). Ephesus had a stadium and large bath-gymnasium complexes where men exercised. The surviving buildings are mostly Roman and many are later than Paul, but they show how central athletics were to the life of a Greek city.",
+     "src": "wiki-Stadion_(running_race)"
     }
    ],
    "discussion": "Paul says to train for godliness. What daily habit would help me grow spiritually the way exercise helps the body?",
@@ -223,6 +229,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ancient_stadium_in_Ephesus,_April_2024_(1).jpg",
    "caption": "The ancient stadium at Ephesus, where athletic contests were held in the Roman period. Paul uses training as a picture in 1 Timothy 4:7-8: physical training is of some value, but godliness is valuable in every way.",
    "credit": "Photo: Olos88, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-MarriageMarriageCustoms",
+   "author": "tobd-TimothyFirstLetterto",
+   "audience": "tobd-TimothyFirstLetterto",
+   "timelineImmediate": "bsb-1-timothy-4",
+   "timelineBible": "bsb-1-timothy-4",
+   "setting": "tobd-Ephesus"
   }
  }
 }

@@ -319,7 +319,8 @@
       "history": [
         {
           "h": "Galilee's Poor",
-          "t": "Heavy taxes and Roman rule left many poor, so the Beatitudes spoke to real need."
+          "t": "Heavy taxes and Roman rule left many poor, so the Beatitudes spoke to real need.",
+          "src": "tobd-Poorthe"
         },
         {
           "h": "Roman Rule",
@@ -329,21 +330,25 @@
       "customs": [
         {
           "h": "Sitting to Teach",
-          "t": "A rabbi sat to teach with authority, so Jesus visibly takes that role."
+          "t": "A rabbi sat to teach with authority, so Jesus visibly takes that role.",
+          "src": "tobd-MosesSeat"
         },
         {
           "h": "Salt",
-          "t": "Salt flavored and preserved food and was valuable, so salt that lost its taste was useless."
+          "t": "Salt flavored and preserved food and was valuable, so salt that lost its taste was useless.",
+          "src": "tobd-CovenantofSalt"
         }
       ],
       "archaeology": [
         {
           "h": "Mount of Beatitudes",
-          "t": "Tradition places this sermon on a hill above the lake, with a chapel built in 1938."
+          "t": "Tradition places this sermon on a hill above the lake, with a chapel built in 1938.",
+          "src": "wiki-Mount_of_Beatitudes"
         },
         {
           "h": "Oil Lamps",
-          "t": "Small clay oil lamps, found in huge numbers, lit homes like the one in His picture."
+          "t": "Small clay oil lamps, found in huge numbers, lit homes like the one in His picture.",
+          "src": "wiki-Oil_lamp"
         }
       ],
       "discussion": "Jesus says, \"Be perfect, as your Father is perfect.\" How can anyone hear that as good news?",
@@ -397,6 +402,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/View_from_the_Mount_of_Beatitudes,_2019_(04).jpg",
       "caption": "Present-day Sea of Galilee",
       "credit": "Photo: Bahnfrend / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-MosesSeat",
+      "author": "tobd-MatthewGospelof",
+      "audience": "tobd-MatthewGospelof",
+      "timelineImmediate": "bsb-matthew-5",
+      "timelineBible": "bsb-matthew-5",
+      "setting": "tobd-SeaofGalilee"
     }
   }
 }

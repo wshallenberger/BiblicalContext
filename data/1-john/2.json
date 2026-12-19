@@ -185,43 +185,52 @@
    "history": [
     {
      "h": "Those Who Went Out",
-     "t": "Verse 19 says they went out from us, but they were not really of us. The letter does not name them. Irenaeus tells a story from Polycarp that John once left a bath-house at Ephesus when he saw Cerinthus inside, and Cerinthus is often named as a teacher of the kind John opposed."
+     "t": "Verse 19 says they went out from us, but they were not really of us. The letter does not name them. Irenaeus tells a story from Polycarp that John once left a bath-house at Ephesus when he saw Cerinthus inside, and Cerinthus is often named as a teacher of the kind John opposed.",
+     "src": "tobd-JohnLettersof"
     },
     {
      "h": "The Last Hour",
-     "t": "The writer says that many antichrists have already come, and therefore it is the last hour (2:18). Commentators disagree over whether he means that the final period had begun or that the end was close, but the point is that the readers should not wait for a future enemy to know that deceivers are at work."
+     "t": "The writer says that many antichrists have already come, and therefore it is the last hour (2:18). Commentators disagree over whether he means that the final period had begun or that the end was close, but the point is that the readers should not wait for a future enemy to know that deceivers are at work.",
+     "src": "tobd-LastDays"
     },
     {
      "h": "Children, Fathers and Young Men",
-     "t": "Verses 12-14 address three groups, twice each. Some commentators take them as stages of life and others as stages of faith, while others think the writer is speaking to the whole church in each case."
+     "t": "Verses 12-14 address three groups, twice each. Some commentators take them as stages of life and others as stages of faith, while others think the writer is speaking to the whole church in each case.",
+     "src": "tobd-JohnLettersof"
     }
    ],
    "customs": [
     {
      "h": "An Advocate",
-     "t": "The Greek word parakletos was used of someone called alongside, such as a friend who spoke for a person in court. John uses it of Jesus, the Righteous One, before the Father (2:1). In John 14:16 Jesus calls the Spirit another Helper, using the same word."
+     "t": "The Greek word parakletos was used of someone called alongside, such as a friend who spoke for a person in court. John uses it of Jesus, the Righteous One, before the Father (2:1). In John 14:16 Jesus calls the Spirit another Helper, using the same word.",
+     "src": "tobd-SpiritofGod"
     },
     {
      "h": "The Anointing",
-     "t": "Kings, priests and prophets in Israel were anointed with olive oil (Exodus 29:7; 1 Samuel 16:13). The readers have an anointing from the Holy One (2:20, 27), which most readers take as the Spirit. Olive oil also served as food, as fuel for lamps and in treating wounds (Luke 10:34)."
+     "t": "Kings, priests and prophets in Israel were anointed with olive oil (Exodus 29:7; 1 Samuel 16:13). The readers have an anointing from the Holy One (2:20, 27), which most readers take as the Spirit. Olive oil also served as food, as fuel for lamps and in treating wounds (Luke 10:34).",
+     "src": "tobd-Anoint"
     },
     {
      "h": "The World and Its Pleasures",
-     "t": "Verse 16 names the desire of the flesh, the desire of the eyes and the pride of life. The writer names no particular habit. Ephesus offered a theater that held some 24,000 people, games, markets and temples, and a relief of a gladiator was found there."
+     "t": "Verse 16 names the desire of the flesh, the desire of the eyes and the pride of life. The writer names no particular habit. Ephesus offered a theater that held some 24,000 people, games, markets and temples, and a relief of a gladiator was found there.",
+     "src": "tobd-World"
     }
    ],
    "archaeology": [
     {
      "h": "The Day of Atonement",
-     "t": "William Holman Hunt painted the scapegoat on the shore of the Dead Sea in 1854-55. On the Day of Atonement the high priest sent a live goat into the wilderness with the people’s sins (Leviticus 16). John does not mention the goat, but the Day of Atonement is the best-known setting for the idea of atonement behind 2:2 and 4:10."
+     "t": "William Holman Hunt painted the scapegoat on the shore of the Dead Sea in 1854-55. On the Day of Atonement the high priest sent a live goat into the wilderness with the people’s sins (Leviticus 16). John does not mention the goat, but the Day of Atonement is the best-known setting for the idea of atonement behind 2:2 and 4:10.",
+     "src": "wiki-Yom_Kippur"
     },
     {
      "h": "An Olive Press",
-     "t": "An ancient olive press, such as the one from Nicosia on this page, shows how oil was made. Oil was used for anointing, light, food and healing, which is the background of the anointing in 2:20 and 27."
+     "t": "An ancient olive press, such as the one from Nicosia on this page, shows how oil was made. Oil was used for anointing, light, food and healing, which is the background of the anointing in 2:20 and 27.",
+     "src": "wiki-Olive_oil_extraction"
     },
     {
      "h": "A Gladiator at Ephesus",
-     "t": "A carved relief of a gladiator was found at Ephesus. Ephesus was a major city of Roman Asia, and its theater, games and markets show the world around John’s readers, in which “do not love the world” (2:15) had to be lived."
+     "t": "A carved relief of a gladiator was found at Ephesus. Ephesus was a major city of Roman Asia, and its theater, games and markets show the world around John’s readers, in which “do not love the world” (2:15) had to be lived.",
+     "src": "wiki-Gladiator"
     }
    ],
    "discussion": "John says the one who loves his brother abides in the light. Who is someone I find hard to love, and what is one step toward them?",
@@ -302,6 +311,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Theatre_of_Ephesus_2024.jpg",
    "caption": "The Great Theater at Ephesus, which held some 24,000 people and is the setting of the riot of Acts 19:29-41.",
    "credit": "Furkan Akkurt, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-SpiritofGod",
+   "author": "tobd-JohnLettersof",
+   "audience": "tobd-JohnLettersof",
+   "timelineImmediate": "bsb-1-john-2",
+   "timelineBible": "bsb-1-john-2",
+   "setting": "tobd-Ephesus"
   }
  }
 }

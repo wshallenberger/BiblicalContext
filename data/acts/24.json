@@ -172,31 +172,37 @@
       "history": [
         {
           "h": "Governor Felix",
-          "t": "A freed slave who ruled Judea AD 52-59 with a heavy hand."
+          "t": "A freed slave who ruled Judea AD 52-59 with a heavy hand.",
+          "src": "tobd-FelixAntonius"
         },
         {
           "h": "The Way",
-          "t": "A name Jews used for the new movement, which Paul accepts."
+          "t": "A name Jews used for the new movement, which Paul accepts.",
+          "src": "tobd-Waythe"
         }
       ],
       "customs": [
         {
           "h": "Flattery in Court",
-          "t": "Orators praised the judge before making their case."
+          "t": "Orators praised the judge before making their case.",
+          "src": "tobd-Tertullus"
         },
         {
           "h": "Light Custody",
-          "t": "Paul could receive visits from friends while being held."
+          "t": "Paul could receive visits from friends while being held.",
+          "src": "bsb-acts-24"
         }
       ],
       "archaeology": [
         {
           "h": "Herod's Praetorium",
-          "t": "The palace on Caesarea's shore later became the Roman governor's residence."
+          "t": "The palace on Caesarea's shore later became the Roman governor's residence.",
+          "src": "wiki-Caesarea_Maritima"
         },
         {
           "h": "Caesarea Hippodrome",
-          "t": "A Roman chariot track on the shore is still visible."
+          "t": "A Roman chariot track on the shore is still visible.",
+          "src": "wiki-Caesarea_Maritima"
         }
       ],
       "discussion": "Felix heard the truth and felt alarmed but said, \"Go away for now.\" What do we put off even when we know we should respond?",
@@ -279,6 +285,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cesarea_harbor_from_above_%D7%A0%D7%9E%D7%9C_%D7%A7%D7%99%D7%A1%D7%A8%D7%99%D7%94_%D7%91%D7%9E%D7%91%D7%98_%D7%A2%D7%9C.jpg",
       "caption": "Remains of Herod's harbor at Caesarea Maritima, the port Paul used on several journeys (Acts 9:30, 18:22, 27:1).",
       "credit": "Photo: Ron Gafni, CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Tertullus",
+      "author": "tobd-ActsoftheApostlesBookofthe",
+      "audience": "tobd-ActsoftheApostlesBookofthe",
+      "timelineImmediate": "bsb-acts-24",
+      "timelineBible": "bsb-acts-24",
+      "setting": "tobd-Caesarea"
     }
   }
 }

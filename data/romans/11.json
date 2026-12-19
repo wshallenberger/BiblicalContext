@@ -213,31 +213,37 @@
       "history": [
         {
           "h": "Elijah’s Seven Thousand",
-          "t": "In a dark time, God kept seven thousand who had not bowed to Baal, the pattern for the remnant."
+          "t": "In a dark time, God kept seven thousand who had not bowed to Baal, the pattern for the remnant.",
+          "src": "tobd-Elijah"
         },
         {
           "h": "Jewish and Gentile Believers",
-          "t": "The Roman church had tension between Jews and Gentiles after Claudius’s edict."
+          "t": "The Roman church had tension between Jews and Gentiles after Claudius’s edict.",
+          "src": "tobd-Judaizers"
         }
       ],
       "customs": [
         {
           "h": "Olive Cultivation",
-          "t": "Olive trees took years to bear fruit and could live for centuries. They were a symbol of Israel (Jeremiah 11:16)."
+          "t": "Olive trees took years to bear fruit and could live for centuries. They were a symbol of Israel (Jeremiah 11:16).",
+          "src": "tobd-Agriculture"
         },
         {
           "h": "Firstfruits",
-          "t": "A first batch of dough offered to God made the whole lump holy (v.16)."
+          "t": "A first batch of dough offered to God made the whole lump holy (v.16).",
+          "src": "tobd-Firstfruits"
         }
       ],
       "archaeology": [
         {
           "h": "Ancient Olive Trees",
-          "t": "Olive trees in Gethsemane and elsewhere in Israel are very old, a picture of a living root."
+          "t": "Olive trees in Gethsemane and elsewhere in Israel are very old, a picture of a living root.",
+          "src": "wiki-Gethsemane"
         },
         {
           "h": "Olive Presses",
-          "t": "Stone presses are found at many excavated sites in Israel and Greece."
+          "t": "Stone presses are found at many excavated sites in Israel and Greece.",
+          "src": "wiki-Olive_oil_extraction"
         }
       ],
       "discussion": "Paul warns Gentile believers against pride toward Israel. Where do I need the same reminder that I live on someone else’s root?",
@@ -299,6 +305,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/One_of_the_oldest_olive_trees_in_the_Garden_of_Gethsemane..jpg",
       "caption": "One of the old olive trees in the Garden of Gethsemane, Jerusalem. Olives live for centuries and can be grafted, the picture behind Romans 11:17-24.",
       "credit": "Photo: Bogdan Kosar, CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Agriculture",
+      "author": "tobd-RomansLettertothe",
+      "audience": "tobd-RomansLettertothe",
+      "timelineImmediate": "bsb-romans-11",
+      "timelineBible": "bsb-romans-11",
+      "setting": "tobd-RomeCityof"
     }
   }
 }

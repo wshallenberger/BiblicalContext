@@ -149,31 +149,37 @@
    "history": [
     {
      "h": "Paul’s Imprisonment",
-     "t": "He was held in Rome for two years (Acts 28:30)."
+     "t": "He was held in Rome for two years (Acts 28:30).",
+     "src": "tobd-PraetoriumPraetorianGuard"
     },
     {
      "h": "The Powers",
-     "t": "Many in Ephesus believed in spirits and magic. Paul says Christ rules over them."
+     "t": "Many in Ephesus believed in spirits and magic. Paul says Christ rules over them.",
+     "src": "tobd-Magic"
     }
    ],
    "customs": [
     {
      "h": "Bowing Knees",
-     "t": "Kneeling was an earnest posture for prayer."
+     "t": "Kneeling was an earnest posture for prayer.",
+     "src": "tobd-Kneeling"
     },
     {
      "h": "Family Names",
-     "t": "“Every family” (v.14) plays on the Greek words for father and family."
+     "t": "“Every family” (v.14) plays on the Greek words for father and family.",
+     "src": "lex-abbott-smith"
     }
    ],
    "archaeology": [
     {
      "h": "Ephesian Magic Books",
-     "t": "Acts 19 says converts burned magic scrolls. Ephesian letters, amulets, and papyri show magical practice."
+     "t": "Acts 19 says converts burned magic scrolls. Ephesian letters, amulets, and papyri show magical practice.",
+     "src": "wiki-Ephesia_Grammata"
     },
     {
      "h": "Roman Prison Quarters",
-     "t": "Paul lived in a rented house under guard."
+     "t": "Paul lived in a rented house under guard.",
+     "src": "tobd-GuardGateofthe"
     }
    ],
    "discussion": "Paul prays that we may know a love that surpasses knowledge. What would it look like to stay rooted in that love in a day full of pressure?",
@@ -244,6 +250,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Castra_Praetoria_North_Wall.JPG",
    "caption": "Part of the brick wall of the Castra Praetoria, the barracks of the Praetorian Guard in Rome, built under the emperor Tiberius about AD 23. In Philippians 1:13 Paul says the whole palace guard knew he was in chains for Christ.",
    "credit": "Photo: Joris van Rooden, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Mystery",
+   "author": "tobd-EphesiansLettertothe",
+   "audience": "tobd-EphesiansLettertothe",
+   "timelineImmediate": "bsb-ephesians-3",
+   "timelineBible": "bsb-ephesians-3",
+   "setting": "tobd-RomeCityof"
   }
  }
 }

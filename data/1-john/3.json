@@ -165,43 +165,52 @@
    "history": [
     {
      "h": "Children of God",
-     "t": "Verses 1-3 begin with what kind of love the Father has given us. The readers are children of God now, and what they will be has not yet appeared. The word for children (tekna) stresses birth, and John uses it of believers, never of Jesus."
+     "t": "Verses 1-3 begin with what kind of love the Father has given us. The readers are children of God now, and what they will be has not yet appeared. The word for children (tekna) stresses birth, and John uses it of believers, never of Jesus.",
+     "src": "tobd-JohnLettersof"
     },
     {
      "h": "Cain",
-     "t": "Genesis 4:1-16 tells how Cain killed his brother Abel. John says Cain belonged to the evil one and killed Abel because his own deeds were evil and his brother’s righteous (3:12). Hatred, he says, is the root of murder (3:15)."
+     "t": "Genesis 4:1-16 tells how Cain killed his brother Abel. John says Cain belonged to the evil one and killed Abel because his own deeds were evil and his brother’s righteous (3:12). Hatred, he says, is the root of murder (3:15).",
+     "src": "tobd-CainPerson"
     },
     {
      "h": "Sin and the Devil",
-     "t": "Verses 4-10 say that the one who practices sin is of the devil and that the Son of God appeared to destroy the works of the devil. The verbs are in the present tense, which many commentators take to mean continuing, habitual sin, set beside 1:8-10 and 2:1."
+     "t": "Verses 4-10 say that the one who practices sin is of the devil and that the Son of God appeared to destroy the works of the devil. The verbs are in the present tense, which many commentators take to mean continuing, habitual sin, set beside 1:8-10 and 2:1.",
+     "src": "tobd-JohnLettersof"
     }
    ],
    "customs": [
     {
      "h": "Laying Down a Life",
-     "t": "The Gospel of John uses the same words of the good shepherd, who lays down his life for the sheep (10:11, 15). Here the readers are to follow him by laying down their lives for the brothers (3:16)."
+     "t": "The Gospel of John uses the same words of the good shepherd, who lays down his life for the sheep (10:11, 15). Here the readers are to follow him by laying down their lives for the brothers (3:16).",
+     "src": "bsb-1-john-3"
     },
     {
      "h": "The World’s Goods",
-     "t": "The Greek word bios means a person’s livelihood, such as food and possessions. John’s test of love is plain: if someone has it and sees a brother in need, God’s love does not abide in him if he shuts his heart (3:17)."
+     "t": "The Greek word bios means a person’s livelihood, such as food and possessions. John’s test of love is plain: if someone has it and sees a brother in need, God’s love does not abide in him if he shuts his heart (3:17).",
+     "src": "lex-abbott-smith"
     },
     {
      "h": "The Heart and the Conscience",
-     "t": "In the Bible the heart is the seat of thought and will. John says that if our hearts condemn us, God is greater than our hearts and knows everything (3:20). The point is comfort for a troubled conscience, not an excuse for a hard one."
+     "t": "In the Bible the heart is the seat of thought and will. John says that if our hearts condemn us, God is greater than our hearts and knows everything (3:20). The point is comfort for a troubled conscience, not an excuse for a hard one.",
+     "src": "tobd-Conscience"
     }
    ],
    "archaeology": [
     {
      "h": "Cain in Art",
-     "t": "James Tissot painted Cain leading Abel out to the field in about 1896-1902. Genesis 4 does not say where the murder took place, and the story has been painted many times since."
+     "t": "James Tissot painted Cain leading Abel out to the field in about 1896-1902. Genesis 4 does not say where the murder took place, and the story has been painted many times since.",
+     "src": "wiki-Cain_and_Abel"
     },
     {
      "h": "Early Christian Charity",
-     "t": "Outsiders took notice of how the early Christians treated the needy. Aristides (about AD 125-140) says that if there is a poor man among them they fast two or three days to give him food. Lucian mocks them for rushing to help their own, and Tertullian says that gifts paid for feeding and burying the poor. The Catacomb of Domitilla in Rome belongs to the same world."
+     "t": "Outsiders took notice of how the early Christians treated the needy. Aristides (about AD 125-140) says that if there is a poor man among them they fast two or three days to give him food. Lucian mocks them for rushing to help their own, and Tertullian says that gifts paid for feeding and burying the poor. The Catacomb of Domitilla in Rome belongs to the same world.",
+     "src": "wiki-Early_Christianity"
     },
     {
      "h": "The Traditional Site of Golgotha",
-     "t": "The traditional site of Golgotha stands inside the Church of the Holy Sepulchre in Jerusalem. John says that we know what love is because Jesus laid down his life for us (3:16). The location of the crucifixion is a matter of tradition, but the church there is very old."
+     "t": "The traditional site of Golgotha stands inside the Church of the Holy Sepulchre in Jerusalem. John says that we know what love is because Jesus laid down his life for us (3:16). The location of the crucifixion is a matter of tradition, but the church there is very old.",
+     "src": "wiki-Calvary"
     }
    ],
    "discussion": "John says to love “not in word and speech, but in action and truth.” What is one practical way I can help someone this week?",
@@ -282,6 +291,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Golgotha_(Church_of_the_Holy_Sepulchre).jpg",
    "caption": "The traditional site of Golgotha inside the Church of the Holy Sepulchre.",
    "credit": "Photo: Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-CainPerson",
+   "author": "tobd-JohnLettersof",
+   "audience": "tobd-JohnLettersof",
+   "timelineImmediate": "bsb-1-john-3",
+   "timelineBible": "bsb-1-john-3",
+   "setting": "tobd-Ephesus"
   }
  }
 }

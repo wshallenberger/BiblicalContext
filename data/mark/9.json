@@ -325,31 +325,37 @@
       "history": [
         {
           "h": "Elijah",
-          "t": "Many expected Elijah to return before the Messiah, as Malachi said."
+          "t": "Many expected Elijah to return before the Messiah, as Malachi said.",
+          "src": "tobd-Elijah"
         },
         {
           "h": "Gehenna",
-          "t": "Gehenna was the Hinnom Valley south of Jerusalem, once a place of child sacrifice."
+          "t": "Gehenna was the Hinnom Valley south of Jerusalem, once a place of child sacrifice.",
+          "src": "tobd-Gehenna"
         }
       ],
       "customs": [
         {
           "h": "Shelters",
-          "t": "Peter's offer to build shelters recalls the booths of the Feast of Tabernacles."
+          "t": "Peter's offer to build shelters recalls the booths of the Feast of Tabernacles.",
+          "src": "tobd-FeastsandFestivalsofIsrael"
         },
         {
           "h": "Salt",
-          "t": "Salt preserved food and sealed covenants, so \"have salt\" meant staying faithful."
+          "t": "Salt preserved food and sealed covenants, so \"have salt\" meant staying faithful.",
+          "src": "tobd-CovenantofSalt"
         }
       ],
       "archaeology": [
         {
           "h": "Mount Tabor",
-          "t": "A church crowns Mount Tabor, the site tradition has long linked with the event."
+          "t": "A church crowns Mount Tabor, the site tradition has long linked with the event.",
+          "src": "wiki-Mount_Tabor"
         },
         {
           "h": "Hinnom Valley",
-          "t": "The valley still lies south of Jerusalem's old city walls."
+          "t": "The valley still lies south of Jerusalem's old city walls.",
+          "src": "wiki-Gehenna"
         }
       ],
       "discussion": "The voice said, \"This is my beloved Son; listen to Him.\" What do you find hardest to listen to?",
@@ -416,6 +422,14 @@
       }
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
-    "biblePlacesRadius": 0.7
+    "biblePlacesRadius": 0.7,
+    "src": {
+      "custom": "tobd-FeastsandFestivalsofIsrael",
+      "author": "tobd-MarkGospelof",
+      "audience": "tobd-MarkGospelof",
+      "timelineImmediate": "bsb-mark-9",
+      "timelineBible": "bsb-mark-9",
+      "setting": "tobd-HermonMount"
+    }
   }
 }

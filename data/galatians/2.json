@@ -149,31 +149,37 @@
       "history": [
         {
           "h": "The Jerusalem Visit",
-          "t": "Probably the famine visit (Acts 11:30) or the council visit (Acts 15), and scholars disagree."
+          "t": "Probably the famine visit (Acts 11:30) or the council visit (Acts 15), and scholars disagree.",
+          "src": "tobd-ChronologyoftheBibleNewTestament"
         },
         {
           "h": "Antioch",
-          "t": "The first city where Jews and Gentiles shared one church (Acts 11:19-26)."
+          "t": "The first city where Jews and Gentiles shared one church (Acts 11:19-26).",
+          "src": "tobd-AntiochofSyria"
         }
       ],
       "customs": [
         {
           "h": "Right Hand of Fellowship",
-          "t": "A gesture of agreement and partnership."
+          "t": "A gesture of agreement and partnership.",
+          "src": "tobd-RightHand"
         },
         {
           "h": "Table Fellowship",
-          "t": "Sharing a meal signaled acceptance and equality."
+          "t": "Sharing a meal signaled acceptance and equality.",
+          "src": "tobd-LordsSupperthe"
         }
       ],
       "archaeology": [
         {
           "h": "Antioch on the Orontes",
-          "t": "Little remains of the ancient city, but mosaics survive."
+          "t": "Little remains of the ancient city, but mosaics survive.",
+          "src": "wiki-Antioch"
         },
         {
           "h": "Church of St. Peter, Antakya",
-          "t": "A cave church traditionally tied to the first Christians of Antioch."
+          "t": "A cave church traditionally tied to the first Christians of Antioch.",
+          "src": "wiki-Church_of_Saint_Peter"
         }
       ],
       "discussion": "Paul opposed Peter publicly when the gospel was at stake. When is it right to confront a fellow believer, and how should it be done?",
@@ -249,6 +255,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antioch_on_the_Orontes,_Antakya,_Turkey_(35863345530).jpg",
       "caption": "Antakya, the modern city on ancient Antioch on the Orontes, where believers were first called Christians (Acts 11:26).",
       "credit": "Photo: Carole Raddato, CC BY-SA 2.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-DietaryLaws",
+      "author": "tobd-GalatiansLettertothe",
+      "audience": "tobd-GalatiansLettertothe",
+      "timelineImmediate": "bsb-galatians-2",
+      "timelineBible": "bsb-galatians-2",
+      "setting": "tobd-Jerusalem"
     }
   }
 }

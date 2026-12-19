@@ -280,31 +280,37 @@
       "history": [
         {
           "h": "Roman Cyprus",
-          "t": "A senatorial province governed by a proconsul from the capital at Paphos."
+          "t": "A senatorial province governed by a proconsul from the capital at Paphos.",
+          "src": "tobd-Cyprus"
         },
         {
           "h": "Pisidian Antioch",
-          "t": "A Roman colony in the highlands, placed there to guard the road."
+          "t": "A Roman colony in the highlands, placed there to guard the road.",
+          "src": "tobd-AntiochofPisidia"
         }
       ],
       "customs": [
         {
           "h": "Laying On of Hands",
-          "t": "The church commissions its missionaries with fasting and prayer."
+          "t": "The church commissions its missionaries with fasting and prayer.",
+          "src": "tobd-Hand"
         },
         {
           "h": "Shaking Off Dust",
-          "t": "A gesture of rejection that Jesus taught his disciples (Luke 9:5)."
+          "t": "A gesture of rejection that Jesus taught his disciples (Luke 9:5).",
+          "src": "bsb-luke-9"
         }
       ],
       "archaeology": [
         {
           "h": "Via Sebaste",
-          "t": "An Augustan road linked Pisidian Antioch with the Roman colonies of the region."
+          "t": "An Augustan road linked Pisidian Antioch with the Roman colonies of the region.",
+          "src": "wiki-Via_Sebaste"
         },
         {
           "h": "Nea Paphos",
-          "t": "Villas and mosaics show the wealth of the Roman capital of Cyprus."
+          "t": "Villas and mosaics show the wealth of the Roman capital of Cyprus.",
+          "src": "wiki-Nea_Paphos_(ancient_city)"
         }
       ],
       "discussion": "The church set apart its best leaders and sent them out. What does it look like to send people and not just support them?",
@@ -422,6 +428,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antioch_in_Pisidia_Theatre_2963.jpg",
       "caption": "The theater at Pisidian Antioch near Yalvaç, Turkey, the city of Paul's synagogue sermon (Acts 13:14-52).",
       "credit": "Photo: Dosseman, CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Synagogue",
+      "author": "tobd-ActsoftheApostlesBookofthe",
+      "audience": "tobd-ActsoftheApostlesBookofthe",
+      "timelineImmediate": "bsb-acts-13",
+      "timelineBible": "bsb-acts-13",
+      "setting": "tobd-ActsoftheApostlesBookofthe"
     }
   }
 }

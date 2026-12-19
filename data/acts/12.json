@@ -172,31 +172,37 @@
       "history": [
         {
           "h": "Herod Agrippa I",
-          "t": "Grandson of Herod the Great, ruled Judea AD 41-44 and courted Jewish favor."
+          "t": "Grandson of Herod the Great, ruled Judea AD 41-44 and courted Jewish favor.",
+          "src": "tobd-HerodHerodianFamily"
         },
         {
           "h": "James",
-          "t": "The first apostle to die, killed around AD 44."
+          "t": "The first apostle to die, killed around AD 44.",
+          "src": "tobd-JamesPerson"
         }
       ],
       "customs": [
         {
           "h": "Four Squads",
-          "t": "Four groups of four soldiers took turns, each guarding for three hours."
+          "t": "Four groups of four soldiers took turns, each guarding for three hours.",
+          "src": "tobd-Warfare"
         },
         {
           "h": "Prayer in a House",
-          "t": "Early believers met in homes, and Mary's house was large enough for many."
+          "t": "Early believers met in homes, and Mary's house was large enough for many.",
+          "src": "tobd-ChurchMeetings"
         }
       ],
       "archaeology": [
         {
           "h": "Agrippa Coins",
-          "t": "Bronze coins of Agrippa I show him as a friend of Rome and of the Jews."
+          "t": "Bronze coins of Agrippa I show him as a friend of Rome and of the Jews.",
+          "src": "wiki-Herod_Agrippa"
         },
         {
           "h": "Caesarea Theater",
-          "t": "The Roman theater by the sea is where Herod likely gave the speech."
+          "t": "The Roman theater by the sea is where Herod likely gave the speech.",
+          "src": "wiki-Caesarea_Maritima"
         }
       ],
       "discussion": "The church prayed but was astonished when God answered. Where do we pray without really expecting an answer?",
@@ -280,6 +286,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Tower_of_David_citadel_(10805614925).jpg",
       "caption": "The Citadel, built on the foundations of Herod’s palace towers, a candidate for the Roman governor’s praetorium.",
       "credit": "Photo: Jorge Láscar, CC BY 2.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "bsb-acts-12",
+      "author": "tobd-ActsoftheApostlesBookofthe",
+      "audience": "tobd-ActsoftheApostlesBookofthe",
+      "timelineImmediate": "bsb-acts-12",
+      "timelineBible": "bsb-acts-12",
+      "setting": "tobd-Jerusalem"
     }
   }
 }

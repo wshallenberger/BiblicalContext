@@ -141,31 +141,37 @@
    "history": [
     {
      "h": "Fear of Death",
-     "t": "Writers of the time, such as the Epicurean poet Lucretius, argued at length against the fear of death, which suggests how common it was. Hebrews 2:15 says that Jesus frees those who were held in slavery by this fear."
+     "t": "Writers of the time, such as the Epicurean poet Lucretius, argued at length against the fear of death, which suggests how common it was. Hebrews 2:15 says that Jesus frees those who were held in slavery by this fear.",
+     "src": "tobd-HebrewsLettertothe"
     },
     {
      "h": "Merciful High Priest",
-     "t": "Verse 17 is the first time the letter calls Jesus a high priest. He became \"merciful and faithful\" by sharing flesh and blood and by being tempted, so he can help those who are tempted (2:18)."
+     "t": "Verse 17 is the first time the letter calls Jesus a high priest. He became \"merciful and faithful\" by sharing flesh and blood and by being tempted, so he can help those who are tempted (2:18).",
+     "src": "tobd-HebrewsLettertothe"
     }
    ],
    "customs": [
     {
      "h": "Drifting",
-     "t": "The verb in 2:1 pictures something slipping past unnoticed, like a boat that drifts by the harbor because no one is paying attention."
+     "t": "The verb in 2:1 pictures something slipping past unnoticed, like a boat that drifts by the harbor because no one is paying attention.",
+     "src": "bsb-hebrews-2"
     },
     {
      "h": "Pioneer",
-     "t": "The word in 2:10 (archēgos) can mean founder, leader or pioneer: someone who goes ahead and opens the way for others. It returns in 12:2."
+     "t": "The word in 2:10 (archēgos) can mean founder, leader or pioneer: someone who goes ahead and opens the way for others. It returns in 12:2.",
+     "src": "bsb-hebrews-2"
     }
    ],
    "archaeology": [
     {
      "h": "The Isaiah Scroll",
-     "t": "The Great Isaiah Scroll from Qumran, copied about 125 BC, contains Isaiah 8:17-18, the words Hebrews 2:13 quotes: \"I will put My trust in Him\" and \"Here am I, and the children God has given Me.\""
+     "t": "The Great Isaiah Scroll from Qumran, copied about 125 BC, contains Isaiah 8:17-18, the words Hebrews 2:13 quotes: \"I will put My trust in Him\" and \"Here am I, and the children God has given Me.\"",
+     "src": "wiki-Isaiah_Scroll"
     },
     {
      "h": "Papyrus 46",
-     "t": "Papyrus 46, about AD 200, is the oldest large copy of Hebrews. In it the letter stands right after Romans, among the letters of Paul."
+     "t": "Papyrus 46, about AD 200, is the oldest large copy of Hebrews. In it the letter stands right after Romans, among the letters of Paul.",
+     "src": "wiki-Papyrus_46"
     }
    ],
    "discussion": "The writer says Jesus was tested and can help those who are tempted. How does it change my prayers to know he knows what temptation feels like?",
@@ -235,6 +241,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Church_of_the_Holy_Sepulcher_-_top_of_the_aedicule_inside_the_rotunda.jpg",
    "caption": "The Church of the Holy Sepulchre in Jerusalem, built over the place that Christian tradition since the 4th century has marked as the site of the crucifixion and the tomb. Hebrews 2:9 says Jesus tasted death for everyone.",
    "credit": "Wikimedia Commons"
+  },
+  "src": {
+   "custom": "bsb-hebrews-2",
+   "author": "tobd-HebrewsLettertothe",
+   "audience": "tobd-HebrewsLettertothe",
+   "timelineImmediate": "bsb-hebrews-2",
+   "timelineBible": "bsb-hebrews-2",
+   "setting": "tobd-Jerusalem"
   }
  }
 }

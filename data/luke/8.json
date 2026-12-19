@@ -409,31 +409,37 @@
       "history": [
         {
           "h": "Women Disciples",
-          "t": "Women supporting a rabbi was unusual, and Joanna's husband served Herod's household."
+          "t": "Women supporting a rabbi was unusual, and Joanna's husband served Herod's household.",
+          "src": "tobd-Joanna"
         },
         {
           "h": "Gerasenes",
-          "t": "Their region was mostly Gentile, which explains the herd of pigs."
+          "t": "Their region was mostly Gentile, which explains the herd of pigs.",
+          "src": "tobd-GerasaGerasenes"
         }
       ],
       "customs": [
         {
           "h": "Sowing",
-          "t": "Seed was scattered by hand before plowing, so some landed on paths, rock and thorns."
+          "t": "Seed was scattered by hand before plowing, so some landed on paths, rock and thorns.",
+          "src": "tobd-Agriculture"
         },
         {
           "h": "Unclean Woman",
-          "t": "Her bleeding made her ritually unclean, so touching Jesus' cloak was a bold risk."
+          "t": "Her bleeding made her ritually unclean, so touching Jesus' cloak was a bold risk.",
+          "src": "tobd-BloodFlowof"
         }
       ],
       "archaeology": [
         {
           "h": "Kursi",
-          "t": "A Byzantine monastery and church stand on the steep shore, the traditional site."
+          "t": "A Byzantine monastery and church stand on the steep shore, the traditional site.",
+          "src": "wiki-Kursi,_Sea_of_Galilee"
         },
         {
           "h": "Galilee Boat",
-          "t": "The 1986 boat, about 27 feet long, shows the kind the disciples used."
+          "t": "The 1986 boat, about 27 feet long, shows the kind the disciples used.",
+          "src": "wiki-Sea_of_Galilee_Boat"
         }
       ],
       "discussion": "The disciples asked, \"Don't You care that we are perishing?\" Is it wrong to bring God our fears?",
@@ -487,6 +493,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/View_from_the_Mount_of_Beatitudes,_2019_(04).jpg",
       "caption": "Present-day Sea of Galilee",
       "credit": "Photo: Bahnfrend / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Agriculture",
+      "author": "tobd-LukeGospelof",
+      "audience": "tobd-LukeGospelof",
+      "timelineImmediate": "bsb-luke-8",
+      "timelineBible": "bsb-luke-8",
+      "setting": "tobd-SeaofGalilee"
     }
   }
 }

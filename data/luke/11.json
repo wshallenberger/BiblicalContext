@@ -384,31 +384,37 @@
       "history": [
         {
           "h": "Jewish Exorcists",
-          "t": "Other Jewish exorcists worked in this era, hence \"by whom do your sons cast them out?\""
+          "t": "Other Jewish exorcists worked in this era, hence \"by whom do your sons cast them out?\"",
+          "src": "tobd-ExorcismExorcist"
         },
         {
           "h": "Pharisees",
-          "t": "Pharisees were respected for strict purity and tithing, which makes Jesus' woes startling."
+          "t": "Pharisees were respected for strict purity and tithing, which makes Jesus' woes startling.",
+          "src": "tobd-Pharisees"
         }
       ],
       "customs": [
         {
           "h": "Midnight Guest",
-          "t": "A village home had one room, so waking for a late guest meant waking the whole family."
+          "t": "A village home had one room, so waking for a late guest meant waking the whole family.",
+          "src": "tobd-HomesandDwellings"
         },
         {
           "h": "Hand Washing",
-          "t": "Pharisees washed before meals for purity, so Jesus skipping it was noticed."
+          "t": "Pharisees washed before meals for purity, so Jesus skipping it was noticed.",
+          "src": "tobd-Hand"
         }
       ],
       "archaeology": [
         {
           "h": "Nineveh",
-          "t": "Excavations uncovered Assyria's great palaces and a library of clay tablets."
+          "t": "Excavations uncovered Assyria's great palaces and a library of clay tablets.",
+          "src": "wiki-Nineveh"
         },
         {
           "h": "Ritual Baths",
-          "t": "Stepped baths found across Judea reflect the purity concern behind these meals."
+          "t": "Stepped baths found across Judea reflect the purity concern behind these meals.",
+          "src": "wiki-Mikveh"
         }
       ],
       "discussion": "Jesus said to ask, seek and knock, yet some prayers go unanswered. How do we read that promise honestly?",
@@ -462,6 +468,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
       "caption": "Present-day On the road to Jerusalem",
       "credit": "Photo: Godot13 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-HomesandDwellings",
+      "author": "tobd-LukeGospelof",
+      "audience": "tobd-LukeGospelof",
+      "timelineImmediate": "bsb-luke-11",
+      "timelineBible": "bsb-luke-11",
+      "setting": "tobd-LukeGospelof"
     }
   }
 }

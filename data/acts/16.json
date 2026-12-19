@@ -228,31 +228,37 @@
       "history": [
         {
           "h": "Roman Colony",
-          "t": "Philippi was settled by veterans and ruled under Roman law."
+          "t": "Philippi was settled by veterans and ruled under Roman law.",
+          "src": "tobd-Philippi"
         },
         {
           "h": "Roman Citizenship",
-          "t": "Citizens could not be beaten or imprisoned without a proper trial."
+          "t": "Citizens could not be beaten or imprisoned without a proper trial.",
+          "src": "tobd-Citizenship"
         }
       ],
       "customs": [
         {
           "h": "Prayer by the River",
-          "t": "Without a synagogue, Jews gathered near water for prayer."
+          "t": "Without a synagogue, Jews gathered near water for prayer.",
+          "src": "tobd-Prayer"
         },
         {
           "h": "Python Spirit",
-          "t": "A slave girl was thought to speak for the Pythian oracle."
+          "t": "A slave girl was thought to speak for the Pythian oracle.",
+          "src": "wiki-Pythia"
         }
       ],
       "archaeology": [
         {
           "h": "Via Egnatia",
-          "t": "The paved Roman road still runs through the ruins of Philippi."
+          "t": "The paved Roman road still runs through the ruins of Philippi.",
+          "src": "wiki-Via_Egnatia"
         },
         {
           "h": "Philippi Forum",
-          "t": "The excavated forum and its steps show the colony's Roman character."
+          "t": "The excavated forum and its steps show the colony's Roman character.",
+          "src": "wiki-Philippi"
         }
       ],
       "discussion": "At midnight Paul and Silas prayed and sang in jail. What do you do when your circumstances are the opposite of what you expected?",
@@ -359,6 +365,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Philippi_AgoraAndAcropolis.JPG",
       "caption": "The forum and acropolis of Philippi, a Roman colony in Macedonia (Acts 16:12). Most of the visible forum was built after Paul's day.",
       "credit": "Photo: Ian W. Scott, CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Philippi",
+      "author": "tobd-ActsoftheApostlesBookofthe",
+      "audience": "tobd-ActsoftheApostlesBookofthe",
+      "timelineImmediate": "bsb-acts-16",
+      "timelineBible": "bsb-acts-16",
+      "setting": "tobd-Philippi"
     }
   }
 }

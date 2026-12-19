@@ -278,31 +278,37 @@
       "history": [
         {
           "h": "Caesarea Philippi",
-          "t": "Herod's son Philip rebuilt it near a shrine to Pan, a center of pagan worship."
+          "t": "Herod's son Philip rebuilt it near a shrine to Pan, a center of pagan worship.",
+          "src": "tobd-CaesareaPhilippi"
         },
         {
           "h": "Roman Occupation",
-          "t": "Many hoped for a warrior king to drive Rome out, so a suffering Messiah was hard to hear."
+          "t": "Many hoped for a warrior king to drive Rome out, so a suffering Messiah was hard to hear.",
+          "src": "tobd-Messiah"
         }
       ],
       "customs": [
         {
           "h": "Yeast",
-          "t": "A little yeast spreads through a whole batch of dough, which Jesus uses for false teaching."
+          "t": "A little yeast spreads through a whole batch of dough, which Jesus uses for false teaching.",
+          "src": "tobd-Leaven"
         },
         {
           "h": "Keys",
-          "t": "Keys marked a steward's authority over a house, as in Isaiah 22."
+          "t": "Keys marked a steward's authority over a house, as in Isaiah 22.",
+          "src": "tobd-KeysoftheKingdom"
         }
       ],
       "archaeology": [
         {
           "h": "Pan's Cave",
-          "t": "At Banias, a cave and temple niches honor Pan beside a spring below Mount Hermon."
+          "t": "At Banias, a cave and temple niches honor Pan beside a spring below Mount Hermon.",
+          "src": "wiki-Banias"
         },
         {
           "h": "Herod's Temple",
-          "t": "Banias digs show Roman-era baths and a temple Herod built for Augustus."
+          "t": "Banias digs show Roman-era baths and a temple Herod built for Augustus.",
+          "src": "wiki-Second_Temple"
         }
       ],
       "discussion": "Peter answered correctly and was rebuked within minutes. What changed between his two moments?",
@@ -378,6 +384,14 @@
       }
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
-    "biblePlacesRadius": 1.6
+    "biblePlacesRadius": 1.6,
+    "src": {
+      "custom": "tobd-Leaven",
+      "author": "tobd-MatthewGospelof",
+      "audience": "tobd-MatthewGospelof",
+      "timelineImmediate": "bsb-matthew-16",
+      "timelineBible": "bsb-matthew-16",
+      "setting": "tobd-MatthewGospelof"
+    }
   }
 }

@@ -265,31 +265,37 @@
       "history": [
         {
           "h": "Dedication",
-          "t": "Hanukkah remembered the temple's rededication after the Maccabean revolt."
+          "t": "Hanukkah remembered the temple's rededication after the Maccabean revolt.",
+          "src": "tobd-FeastsandFestivalsofIsrael"
         },
         {
           "h": "Shepherds",
-          "t": "Prophets often called Israel's leaders shepherds, good or bad."
+          "t": "Prophets often called Israel's leaders shepherds, good or bad.",
+          "src": "tobd-Shepherd"
         }
       ],
       "customs": [
         {
           "h": "Sheepfolds",
-          "t": "At night several flocks shared a pen, and each sheep knew its own shepherd's voice."
+          "t": "At night several flocks shared a pen, and each sheep knew its own shepherd's voice.",
+          "src": "tobd-Shepherd"
         },
         {
           "h": "The Door",
-          "t": "A shepherd could lie across the pen's opening to guard it."
+          "t": "A shepherd could lie across the pen's opening to guard it.",
+          "src": "tobd-Shepherd"
         }
       ],
       "archaeology": [
         {
           "h": "Temple Platform",
-          "t": "The eastern wall of Herod's platform stands near where Solomon's Porch was."
+          "t": "The eastern wall of Herod's platform stands near where Solomon's Porch was.",
+          "src": "wiki-Temple_Mount"
         },
         {
           "h": "Shepherd Caves",
-          "t": "Rock-cut folds and cisterns survive in the Judean hills."
+          "t": "Rock-cut folds and cisterns survive in the Judean hills.",
+          "src": "wiki-Pen_(enclosure)"
         }
       ],
       "discussion": "Jesus said His sheep know His voice. How do you recognize that voice among all the others?",
@@ -364,6 +370,14 @@
         "slug": "jerusalem"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-Shepherd",
+      "author": "tobd-JohnGospelof",
+      "audience": "tobd-JohnGospelof",
+      "timelineImmediate": "bsb-john-10",
+      "timelineBible": "bsb-john-10",
+      "setting": "tobd-JohnGospelof"
+    }
   }
 }

@@ -188,31 +188,37 @@
       "history": [
         {
           "h": "Rome under Nero",
-          "t": "The city had a large Jewish community and a growing church."
+          "t": "The city had a large Jewish community and a growing church.",
+          "src": "tobd-RomeCityof"
         },
         {
           "h": "House Arrest",
-          "t": "Prisoners awaiting trial could live in private housing under guard."
+          "t": "Prisoners awaiting trial could live in private housing under guard.",
+          "src": "bsb-acts-28"
         }
       ],
       "customs": [
         {
           "h": "Castor and Pollux",
-          "t": "The twin gods were patrons of sailors and carved on ship prows."
+          "t": "The twin gods were patrons of sailors and carved on ship prows.",
+          "src": "tobd-Dioscuri"
         },
         {
           "h": "Chained to a Guard",
-          "t": "A soldier was chained to the prisoner day and night."
+          "t": "A soldier was chained to the prisoner day and night.",
+          "src": "tobd-PraetoriumPraetorianGuard"
         }
       ],
       "archaeology": [
         {
           "h": "Appian Way",
-          "t": "Large stretches of the stone-paved road to Rome can still be walked."
+          "t": "Large stretches of the stone-paved road to Rome can still be walked.",
+          "src": "wiki-Appian_Way"
         },
         {
           "h": "Puteoli",
-          "t": "The harbor ruins at Pozzuoli include the Roman market."
+          "t": "The harbor ruins at Pozzuoli include the Roman market.",
+          "src": "wiki-Pozzuoli"
         }
       ],
       "discussion": "Acts ends not with a conclusion but with an open door. What would it mean for us to carry on the story?",
@@ -322,6 +328,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Appian_Way.jpg",
       "caption": "The Appian Way south of Rome, the road along which believers met Paul (Acts 28:15).",
       "credit": "Photo: Livioandronico2013, CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Dioscuri",
+      "author": "tobd-ActsoftheApostlesBookofthe",
+      "audience": "tobd-ActsoftheApostlesBookofthe",
+      "timelineImmediate": "bsb-acts-28",
+      "timelineBible": "bsb-acts-28",
+      "setting": "tobd-RomeCityof"
     }
   }
 }

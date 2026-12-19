@@ -153,31 +153,37 @@
    "history": [
     {
      "h": "Paul’s Pedigree",
-     "t": "He was a Pharisee, a student of Gamaliel (Acts 22:3), and a zealous persecutor."
+     "t": "He was a Pharisee, a student of Gamaliel (Acts 22:3), and a zealous persecutor.",
+     "src": "tobd-PaultheApostle"
     },
     {
      "h": "Judaizers",
-     "t": "Teachers who insisted Gentile believers must be circumcised."
+     "t": "Teachers who insisted Gentile believers must be circumcised.",
+     "src": "tobd-Judaizers"
     }
    ],
    "customs": [
     {
      "h": "Eighth-Day Circumcision",
-     "t": "A newborn Jewish boy was circumcised on the eighth day."
+     "t": "A newborn Jewish boy was circumcised on the eighth day.",
+     "src": "tobd-Circumcision"
     },
     {
      "h": "Racing",
-     "t": "Paul pictures a runner straining toward the finish (3:13-14). Greek games gave a wreath to the winner, as at the nearby Isthmian Games."
+     "t": "Paul pictures a runner straining toward the finish (3:13-14). Greek games gave a wreath to the winner, as at the nearby Isthmian Games.",
+     "src": "wiki-Ancient_Olympic_Games"
     }
    ],
    "archaeology": [
     {
      "h": "Tarsus",
-     "t": "Paul’s hometown, an important city in Cilicia."
+     "t": "Paul’s hometown, an important city in Cilicia.",
+     "src": "wiki-Tarsus,_Mersin"
     },
     {
      "h": "Theater of Philippi",
-     "t": "The theater goes back to the Macedonian city and was reworked in Roman times. It sits below the acropolis."
+     "t": "The theater goes back to the Macedonian city and was reworked in Roman times. It sits below the acropolis.",
+     "src": "wiki-Philippi"
     }
    ],
    "discussion": "Paul considers his achievements “rubbish” compared to knowing Christ. What do I count on for security that might need to be put in second place?",
@@ -258,6 +264,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ancient_theatre_-_Philippi.jpg",
    "caption": "The ancient theater of Philippi, cut into the hillside below the acropolis. It goes back to the Macedonian city and was reworked in Roman times, so it shows both layers of the colony Paul's readers lived in.",
    "credit": "Photo: MrPanyGoff, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Citizenship",
+   "author": "tobd-PhilippiansLettertothe",
+   "audience": "tobd-PhilippiansLettertothe",
+   "timelineImmediate": "bsb-philippians-3",
+   "timelineBible": "bsb-philippians-3",
+   "setting": "tobd-Philippi"
   }
  }
 }

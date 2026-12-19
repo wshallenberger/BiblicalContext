@@ -173,31 +173,37 @@
    "history": [
     {
      "h": "Seats of Honor",
-     "t": "In Jesus' day leading people loved the best seats in the synagogues (Luke 11:43; Matthew 23:6). James uses the same kind of scene to show a church repeating the world's ranking."
+     "t": "In Jesus' day leading people loved the best seats in the synagogues (Luke 11:43; Matthew 23:6). James uses the same kind of scene to show a church repeating the world's ranking.",
+     "src": "tobd-MosesSeat"
     },
     {
      "h": "Abraham and Rahab",
-     "t": "Abraham was the father of the Jewish people, and Rahab was a Canaanite woman of Jericho who is called a prostitute in Joshua 2:1. James puts them side by side as people whose faith showed in what they did (2:21-25)."
+     "t": "Abraham was the father of the Jewish people, and Rahab was a Canaanite woman of Jericho who is called a prostitute in Joshua 2:1. James puts them side by side as people whose faith showed in what they did (2:21-25).",
+     "src": "tobd-RahabPerson"
     }
    ],
    "customs": [
     {
      "h": "Gold Rings",
-     "t": "Pliny the Elder (Natural History 33) says that in Rome the right to wear a gold ring marked rank: first senators, later the equestrian order. A visitor wearing one would look important, which is the point of James 2:2."
+     "t": "Pliny the Elder (Natural History 33) says that in Rome the right to wear a gold ring marked rank: first senators, later the equestrian order. A visitor wearing one would look important, which is the point of James 2:2.",
+     "src": "tobd-JewelryJewels"
     },
     {
      "h": "Lawsuits",
-     "t": "James says the rich oppress the poor and drag them into court (2:6). Debt and lawsuits were common, and the Law warned against taking advantage of the poor (Exodus 22:25-27; Deuteronomy 24:12-15)."
+     "t": "James says the rich oppress the poor and drag them into court (2:6). Debt and lawsuits were common, and the Law warned against taking advantage of the poor (Exodus 22:25-27; Deuteronomy 24:12-15).",
+     "src": "bsb-exodus-22"
     }
    ],
    "archaeology": [
     {
      "h": "The Theodotus Inscription",
-     "t": "A Greek inscription found in Jerusalem in 1913 records that a priest named Theodotus built a synagogue for the reading of the Law and the teaching of the commandments, with a guesthouse for visitors. Most scholars date it before AD 70."
+     "t": "A Greek inscription found in Jerusalem in 1913 records that a priest named Theodotus built a synagogue for the reading of the Law and the teaching of the commandments, with a guesthouse for visitors. Most scholars date it before AD 70.",
+     "src": "wiki-Theodotos_inscription"
     },
     {
      "h": "Papyrus 20",
-     "t": "Papyrus 20, from the 3rd century and now in Princeton University Library, has James 2:19-3:9. It includes the closing words of the argument about faith and works in 2:26."
+     "t": "Papyrus 20, from the 3rd century and now in Princeton University Library, has James 2:19-3:9. It includes the closing words of the argument about faith and works in 2:26.",
+     "src": "wiki-Papyrus_20"
     }
    ],
    "discussion": "James challenges how we treat the rich and poor differently. Who do I give extra attention to, and who do I overlook?",
@@ -271,6 +277,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/601.Mount_Moriah.El-Aqsa_Mosque%26Dome_of_the_Rock.Jerusalem.jpg",
    "caption": "The Temple Mount in Jerusalem with the Dome of the Rock. According to 2 Chronicles 3:1 Solomon built the temple on Mount Moriah, and Jewish tradition connects this with the place where Abraham was told to offer Isaac (Genesis 22:2). James 2:21 asks whether Abraham was not justified by what he did when he offered his son Isaac on the altar.",
    "credit": "Photo: Oleg Moro, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-ChurchMeetings",
+   "author": "tobd-JamesLetterof",
+   "audience": "tobd-JamesLetterof",
+   "timelineImmediate": "bsb-james-2",
+   "timelineBible": "bsb-james-2",
+   "setting": "tobd-Jerusalem"
   }
  }
 }

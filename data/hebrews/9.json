@@ -181,31 +181,37 @@
    "history": [
     {
      "h": "The Ark of the Covenant",
-     "t": "Hebrews 9:4 lists the golden jar of manna, Aaron's staff that budded and the tablets of the covenant as being in the ark. 1 Kings 8:9 mentions only the two tablets in Solomon's time. After the Babylonians destroyed Jerusalem in 586 BC the Bible does not say what became of the ark."
+     "t": "Hebrews 9:4 lists the golden jar of manna, Aaron's staff that budded and the tablets of the covenant as being in the ark. 1 Kings 8:9 mentions only the two tablets in Solomon's time. After the Babylonians destroyed Jerusalem in 586 BC the Bible does not say what became of the ark.",
+     "src": "tobd-ArkoftheCovenant"
     },
     {
      "h": "The Red Heifer",
-     "t": "The ashes of a red heifer, mixed with water, were used to purify those made unclean by contact with a dead body (Numbers 19). Hebrews 9:13 says the blood of Christ does more."
+     "t": "The ashes of a red heifer, mixed with water, were used to purify those made unclean by contact with a dead body (Numbers 19). Hebrews 9:13 says the blood of Christ does more.",
+     "src": "tobd-RedHeifer"
     }
    ],
    "customs": [
     {
      "h": "Blood and Sprinkling",
-     "t": "At Sinai Moses sprinkled the book and the people with blood (Exodus 24:6-8). Hebrews 9:19-21 adds that the tent and its vessels were sprinkled too."
+     "t": "At Sinai Moses sprinkled the book and the people with blood (Exodus 24:6-8). Hebrews 9:19-21 adds that the tent and its vessels were sprinkled too.",
+     "src": "tobd-OfferingsandSacrifices"
     },
     {
      "h": "Will and Testament",
-     "t": "The Greek word diathēkē means both \"covenant\" and \"will.\" Hebrews 9:16-17 plays on the second meaning: a will takes effect only when the one who made it has died."
+     "t": "The Greek word diathēkē means both \"covenant\" and \"will.\" Hebrews 9:16-17 plays on the second meaning: a will takes effect only when the one who made it has died.",
+     "src": "tobd-Testament"
     }
    ],
    "archaeology": [
     {
      "h": "Tabernacle Models",
-     "t": "Full-size models of the tabernacle and its furnishings, such as the one at Timna Park, show what the ark, the table and the golden altar may have looked like."
+     "t": "Full-size models of the tabernacle and its furnishings, such as the one at Timna Park, show what the ark, the table and the golden altar may have looked like.",
+     "src": "wiki-Tabernacle"
     },
     {
      "h": "The Day of Atonement in the Mishnah",
-     "t": "The Mishnah tractate Yoma, written down about AD 200, describes how the Day of Atonement was kept in the Second Temple. It records memories of rituals that Hebrews knew only from Scripture and from tradition."
+     "t": "The Mishnah tractate Yoma, written down about AD 200, describes how the Day of Atonement was kept in the Second Temple. It records memories of rituals that Hebrews knew only from Scripture and from tradition.",
+     "src": "wiki-Yoma"
     }
    ],
    "discussion": "The writer says Christ’s blood purifies the conscience. What guilt am I still carrying that Christ has already dealt with?",
@@ -282,6 +288,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Timna_Tabernacle_inside_Ark_of_the_Covenant.jpg",
    "caption": "A modern model of the ark of the covenant inside the Timna Park tabernacle replica. Hebrews 9:4 says the ark was covered with gold and lists what was in it: a golden jar of manna, Aaron's staff that budded, and the tablets of the covenant.",
    "credit": "Photo: Ori229, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-AtonementDayof",
+   "author": "tobd-HebrewsLettertothe",
+   "audience": "tobd-HebrewsLettertothe",
+   "timelineImmediate": "bsb-hebrews-9",
+   "timelineBible": "bsb-hebrews-9",
+   "setting": "tobd-MountSinai"
   }
  }
 }

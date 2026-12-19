@@ -176,35 +176,42 @@
    "history": [
     {
      "h": "Ezekiel’s Temple",
-     "t": "Ezekiel’s vision of a restored city stands behind the structure."
+     "t": "Ezekiel’s vision of a restored city stands behind the structure.",
+     "src": "tobd-EzekielBookof"
     },
     {
      "h": "Cities in Revelation",
-     "t": "Babylon the prostitute is replaced by Jerusalem the bride."
+     "t": "Babylon the prostitute is replaced by Jerusalem the bride.",
+     "src": "tobd-JerusalemNew"
     }
    ],
    "customs": [
     {
      "h": "Foundation Stones",
-     "t": "Twelve jewels recall the high priest’s breastplate (Exodus 28)."
+     "t": "Twelve jewels recall the high priest’s breastplate (Exodus 28).",
+     "src": "tobd-StonesPrecious"
     },
     {
      "h": "Gates Open",
-     "t": "Ancient cities shut gates at night. This one never does."
+     "t": "Ancient cities shut gates at night. This one never does.",
+     "src": "bsb-revelation-21"
     }
    ],
    "archaeology": [
     {
      "h": "Jerusalem Walls",
-     "t": "Remains of ancient walls."
+     "t": "Remains of ancient walls.",
+     "src": "wiki-Walls_of_Jerusalem"
     },
     {
      "h": "Precious Stones",
-     "t": "Jasper, sapphire, emerald, and others."
+     "t": "Jasper, sapphire, emerald, and others.",
+     "src": "wiki-Priestly_breastplate"
     },
     {
      "h": "Ancient City Walls and Gates",
-     "t": "Great cities had walls and guarded gates closed at night. The new Jerusalem’s gates are never shut (21:25), a picture of complete safety."
+     "t": "Great cities had walls and guarded gates closed at night. The new Jerusalem’s gates are never shut (21:25), a picture of complete safety.",
+     "src": "wiki-Walls_of_Jerusalem"
     }
    ],
    "discussion": "God says, “I make all things new.” What do I long to see made new, and how does this promise give me hope?",
@@ -278,6 +285,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Apsis_mosaic,_Santa_Pudenziana,_Rome.JPG",
    "caption": "The apse mosaic of Santa Pudenziana in Rome, of about AD 400, one of the oldest in the city. Christ is enthroned among the apostles before a heavenly city, with the four living creatures of Revelation 4 in the sky above.",
    "credit": "Photo: Sixtus, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "bsb-revelation-21",
+   "author": "tobd-RevelationBookof",
+   "audience": "tobd-RevelationBookof",
+   "timelineImmediate": "bsb-revelation-21",
+   "timelineBible": "bsb-revelation-21",
+   "setting": "tobd-Jerusalem"
   }
  }
 }

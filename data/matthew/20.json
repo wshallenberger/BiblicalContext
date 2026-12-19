@@ -268,31 +268,37 @@
       "history": [
         {
           "h": "Day Laborers",
-          "t": "Landless workers waited in the marketplace each day hoping to be hired."
+          "t": "Landless workers waited in the marketplace each day hoping to be hired.",
+          "src": "wiki-Parable_of_the_Workers_in_the_Vineyard"
         },
         {
           "h": "Rulers Lord It Over",
-          "t": "Roman governors and client kings ruled by force, the model Jesus contrasts with serving."
+          "t": "Roman governors and client kings ruled by force, the model Jesus contrasts with serving.",
+          "src": "bsb-matthew-20"
         }
       ],
       "customs": [
         {
           "h": "The Denarius",
-          "t": "A denarius was a day's wage for a laborer."
+          "t": "A denarius was a day's wage for a laborer.",
+          "src": "tobd-Coins"
         },
         {
           "h": "Hours of the Day",
-          "t": "The day counted from sunrise, so the eleventh hour was near sunset."
+          "t": "The day counted from sunrise, so the eleventh hour was near sunset.",
+          "src": "tobd-Day"
         }
       ],
       "archaeology": [
         {
           "h": "Tiberius Coins",
-          "t": "Silver denarii with Tiberius' image have been found across Judea."
+          "t": "Silver denarii with Tiberius' image have been found across Judea.",
+          "src": "wiki-Tribute_penny"
         },
         {
           "h": "Herod's Jericho",
-          "t": "Excavated palaces show the wealth of the road's last stop."
+          "t": "Excavated palaces show the wealth of the road's last stop.",
+          "src": "wiki-Hasmonean_and_Herodian_royal_winter_palaces"
         }
       ],
       "discussion": "The first workers thought the pay unfair, though they got what was agreed. What does that say about fairness and grace?",
@@ -368,6 +374,14 @@
         "slug": "jericho-2"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-Coins",
+      "author": "tobd-MatthewGospelof",
+      "audience": "tobd-MatthewGospelof",
+      "timelineImmediate": "bsb-matthew-20",
+      "timelineBible": "bsb-matthew-20",
+      "setting": "tobd-MatthewGospelof"
+    }
   }
 }

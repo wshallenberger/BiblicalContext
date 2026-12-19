@@ -124,35 +124,42 @@
    "history": [
     {
      "h": "Roman Wills",
-     "t": "Wills were sealed by seven witnesses."
+     "t": "Wills were sealed by seven witnesses.",
+     "src": "tobd-RevelationBookof"
     },
     {
      "h": "Lion and Lamb",
-     "t": "Jewish writings expected a lion-like conqueror."
+     "t": "Jewish writings expected a lion-like conqueror.",
+     "src": "tobd-LionoftheTribeofJudah"
     }
    ],
    "customs": [
     {
      "h": "Harps and Incense",
-     "t": "Instruments and prayers of the saints."
+     "t": "Instruments and prayers of the saints.",
+     "src": "tobd-Incense"
     },
     {
      "h": "New Song",
-     "t": "A song of salvation."
+     "t": "A song of salvation.",
+     "src": "bsb-revelation-5"
     }
    ],
    "archaeology": [
     {
      "h": "Seven-Seal Scroll Models",
-     "t": "Sealed Roman documents."
+     "t": "Sealed Roman documents.",
+     "src": "wiki-Seven_seals"
     },
     {
      "h": "Passover Lamb Drawings",
-     "t": "Early Christian depictions of the Lamb."
+     "t": "Early Christian depictions of the Lamb.",
+     "src": "wiki-Passover_sacrifice"
     },
     {
      "h": "The Lamb in Early Art",
-     "t": "The Lamb with a halo or a cross became a common Christian image; at San Vitale in Ravenna, about AD 547, four angels hold up the Lamb in a wreath of stars."
+     "t": "The Lamb with a halo or a cross became a common Christian image; at San Vitale in Ravenna, about AD 547, four angels hold up the Lamb in a wreath of stars.",
+     "src": "wiki-Lamb_of_God"
     }
    ],
    "discussion": "John expected a lion and saw a lamb. How does Jesus’ way of conquering by sacrifice change what I think strength looks like?",
@@ -219,6 +226,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Basilica_of_San_Vitale_-_Lamb_of_God_mosaic.jpg",
    "caption": "The Lamb of God in a starry wreath held by four angels, in the vault of the presbytery of San Vitale, Ravenna, built about AD 547. Revelation’s main name for Christ is the Lamb who was slain (5:6).",
    "credit": "Photo: Petar Milošević, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Seal",
+   "author": "tobd-RevelationBookof",
+   "audience": "tobd-RevelationBookof",
+   "timelineImmediate": "bsb-revelation-5",
+   "timelineBible": "bsb-revelation-5",
+   "setting": "tobd-Patmos"
   }
  }
 }

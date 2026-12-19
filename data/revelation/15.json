@@ -100,35 +100,42 @@
    "history": [
     {
      "h": "Red Sea Song",
-     "t": "Moses and Israel sang after crossing the sea."
+     "t": "Moses and Israel sang after crossing the sea.",
+     "src": "tobd-RedSea"
     },
     {
      "h": "Tent of Witness",
-     "t": "The tabernacle in the wilderness."
+     "t": "The tabernacle in the wilderness.",
+     "src": "tobd-Tabernacle"
     }
    ],
    "customs": [
     {
      "h": "Harps",
-     "t": "Instruments of praise."
+     "t": "Instruments of praise.",
+     "src": "tobd-Harp"
     },
     {
      "h": "Linen",
-     "t": "The clothing of priests and the pure."
+     "t": "The clothing of priests and the pure.",
+     "src": "tobd-ClothandClothManufacturing"
     }
    ],
    "archaeology": [
     {
      "h": "Tabernacle Models",
-     "t": "Reconstruction of the tent of meeting."
+     "t": "Reconstruction of the tent of meeting.",
+     "src": "wiki-Tabernacle"
     },
     {
      "h": "Red Sea Crossings",
-     "t": "Traditional sites in Sinai."
+     "t": "Traditional sites in Sinai.",
+     "src": "wiki-Parting_of_the_Red_Sea"
     },
     {
      "h": "Papyrus 115",
-     "t": "The Oxford papyrus P115 includes parts of chapters 14 and 15, among the earliest witnesses to these verses."
+     "t": "The Oxford papyrus P115 includes parts of chapters 14 and 15, among the earliest witnesses to these verses.",
+     "src": "wiki-Papyrus_115"
     }
    ],
    "discussion": "The song celebrates God’s justice and truth. Do I trust that God’s ways are just when I can’t see how things will work out?",
@@ -191,6 +198,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Patmos,_Monastery_of_Saint_John.JPG",
    "caption": "The fortified Monastery of St John the Theologian on the hilltop of Patmos, founded by the monk Christodoulos in 1088. John says he was on Patmos “because of the word of God and my testimony about Jesus” (Revelation 1:9).",
    "credit": "Photo: Odysses, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-RedSea",
+   "author": "tobd-RevelationBookof",
+   "audience": "tobd-RevelationBookof",
+   "timelineImmediate": "bsb-revelation-15",
+   "timelineBible": "bsb-revelation-15",
+   "setting": "tobd-Patmos"
   }
  }
 }

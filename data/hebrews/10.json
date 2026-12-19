@@ -225,31 +225,37 @@
    "history": [
     {
      "h": "Early Suffering",
-     "t": "The readers were publicly exposed to abuse (the word in verse 33 means being put on display, as in a theater), shared the sufferings of prisoners and had their property seized (10:32-34)."
+     "t": "The readers were publicly exposed to abuse (the word in verse 33 means being put on display, as in a theater), shared the sufferings of prisoners and had their property seized (10:32-34).",
+     "src": "tobd-HebrewsLettertothe"
     },
     {
      "h": "Where Were They?",
-     "t": "If the readers were in Rome, the earlier suffering might point to the troubles under Claudius, who expelled Jews from Rome about AD 49 (Suetonius, Claudius 25.4; Acts 18:2). This is a guess. The letter names neither the place nor the date."
+     "t": "If the readers were in Rome, the earlier suffering might point to the troubles under Claudius, who expelled Jews from Rome about AD 49 (Suetonius, Claudius 25.4; Acts 18:2). This is a guess. The letter names neither the place nor the date.",
+     "src": "tobd-Caesarsthe"
     }
    ],
    "customs": [
     {
      "h": "Stir Up",
-     "t": "The Greek word in verse 24 (paroxysmos) means to provoke or spur on. It is also used of sharp disagreement (Acts 15:39). Here believers are to provoke one another to love and good works."
+     "t": "The Greek word in verse 24 (paroxysmos) means to provoke or spur on. It is also used of sharp disagreement (Acts 15:39). Here believers are to provoke one another to love and good works.",
+     "src": "lex-abbott-smith"
     },
     {
      "h": "Meeting Together",
-     "t": "Some had given up meeting (10:25), perhaps out of fear, since being seen with a persecuted group could cost a person dearly."
+     "t": "Some had given up meeting (10:25), perhaps out of fear, since being seen with a persecuted group could cost a person dearly.",
+     "src": "tobd-ChurchMeetings"
     }
    ],
    "archaeology": [
     {
      "h": "Public Spectacles",
-     "t": "Believers who were \"publicly exposed\" (10:33) may have been mocked in a theater or arena. Roman crowds loved gladiator games, and a cemetery of gladiators has been found at Ephesus."
+     "t": "Believers who were \"publicly exposed\" (10:33) may have been mocked in a theater or arena. Roman crowds loved gladiator games, and a cemetery of gladiators has been found at Ephesus.",
+     "src": "wiki-Ludi"
     },
     {
      "h": "Papyrus 13",
-     "t": "A fragment of Papyrus 13 contains Hebrews 10:8-22. The papyrus is 3rd or early 4th century and was found at Oxyrhynchus in Egypt."
+     "t": "A fragment of Papyrus 13 contains Hebrews 10:8-22. The papyrus is 3rd or early 4th century and was found at Oxyrhynchus in Egypt.",
+     "src": "wiki-Papyrus_13"
     }
    ],
    "discussion": "The writer says to stir one another up to love and good works. Who could use a push or a note of encouragement from me?",
@@ -319,6 +325,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013-Aerial-Temple_Mount_03.jpg",
    "caption": "The Temple Mount in Jerusalem from the air. Hebrews 10 compares the repeated sacrifices of the temple with the single offering of Christ and then invites the readers to enter the holy places with confidence.",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-ChurchMeetings",
+   "author": "tobd-HebrewsLettertothe",
+   "audience": "tobd-HebrewsLettertothe",
+   "timelineImmediate": "bsb-hebrews-10",
+   "timelineBible": "bsb-hebrews-10",
+   "setting": "tobd-Jerusalem"
   }
  }
 }

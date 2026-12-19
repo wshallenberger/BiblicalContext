@@ -125,31 +125,37 @@
    "history": [
     {
      "h": "Angels and the law",
-     "t": "In Jewish tradition the law was given through angels (Acts 7:53; Galatians 3:19). So the writer first shows that the Son is above the angels, then that he is above Moses and the priests who served under the law."
+     "t": "In Jewish tradition the law was given through angels (Acts 7:53; Galatians 3:19). So the writer first shows that the Son is above the angels, then that he is above Moses and the priests who served under the law.",
+     "src": "tobd-HebrewsLettertothe"
     },
     {
      "h": "Greek-reading Jews",
-     "t": "The letter quotes the Old Testament in its Greek form (the Septuagint) almost every time. Some quotations, such as the one in 1:6, follow the Greek wording and not the Hebrew. This fits readers who read Greek, in a city where Jews used the Greek Bible."
+     "t": "The letter quotes the Old Testament in its Greek form (the Septuagint) almost every time. Some quotations, such as the one in 1:6, follow the Greek wording and not the Hebrew. This fits readers who read Greek, in a city where Jews used the Greek Bible.",
+     "src": "tobd-GreekLanguage"
     }
    ],
    "customs": [
     {
      "h": "Right Hand",
-     "t": "To sit at the king's right hand was to share his honor and rule (1 Kings 2:19; Psalm 110:1). Hebrews says the Son sat down there after he made purification for sins."
+     "t": "To sit at the king's right hand was to share his honor and rule (1 Kings 2:19; Psalm 110:1). Hebrews says the Son sat down there after he made purification for sins.",
+     "src": "tobd-RightHand"
     },
     {
      "h": "Imprint",
-     "t": "The Greek word charaktēr comes from the engraver's tool and the mark it leaves, as on a coin or seal. The Son is the exact representation of God's being (1:3)."
+     "t": "The Greek word charaktēr comes from the engraver's tool and the mark it leaves, as on a coin or seal. The Son is the exact representation of God's being (1:3).",
+     "src": "tobd-Seal"
     }
    ],
    "archaeology": [
     {
      "h": "Angels in the Dead Sea Scrolls",
-     "t": "The Songs of the Sabbath Sacrifice, found at Qumran and copied in the 1st centuries BC and AD, describe angelic priests serving in a heavenly sanctuary. Hebrews shares the interest in angels and a heavenly sanctuary, but argues that the Son is above them all."
+     "t": "The Songs of the Sabbath Sacrifice, found at Qumran and copied in the 1st centuries BC and AD, describe angelic priests serving in a heavenly sanctuary. Hebrews shares the interest in angels and a heavenly sanctuary, but argues that the Son is above them all.",
+     "src": "wiki-Dead_Sea_Scrolls"
     },
     {
      "h": "Greek Bibles and Papyri",
-     "t": "Hebrews usually quotes the Greek Old Testament. That text survives in great Greek Bibles of the 4th century such as Codex Vaticanus and Codex Sinaiticus and in older papyri. Codex Vaticanus is also one of the oldest copies of Hebrews itself."
+     "t": "Hebrews usually quotes the Greek Old Testament. That text survives in great Greek Bibles of the 4th century such as Codex Vaticanus and Codex Sinaiticus and in older papyri. Codex Vaticanus is also one of the oldest copies of Hebrews itself.",
+     "src": "wiki-Biblical_manuscript"
     }
    ],
    "discussion": "The writer says God has spoken most fully in a person, not a book or a vision. What changes if I think of Jesus as God’s clearest word?",
@@ -211,6 +217,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
    "caption": "The Temple Mount in Jerusalem from the air. The letter to the Hebrews is full of the language of the temple and its priests, though it never names Jerusalem as its destination.",
    "credit": "Wikimedia Commons"
+  },
+  "src": {
+   "custom": "bsb-acts-7",
+   "author": "tobd-HebrewsLettertothe",
+   "audience": "tobd-HebrewsLettertothe",
+   "timelineImmediate": "bsb-hebrews-1",
+   "timelineBible": "bsb-hebrews-1",
+   "setting": "tobd-Jerusalem"
   }
  }
 }

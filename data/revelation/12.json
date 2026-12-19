@@ -136,35 +136,42 @@
    "history": [
     {
      "h": "Pregnant Goddess Myths",
-     "t": "Greek and Roman stories like Leto and Python."
+     "t": "Greek and Roman stories like Leto and Python.",
+     "src": "tobd-RevelationBookof"
     },
     {
      "h": "Nero and the Beast",
-     "t": "Some think Nero’s memory lies behind the later beast."
+     "t": "Some think Nero’s memory lies behind the later beast.",
+     "src": "tobd-MarkofGodMarkoftheBeast"
     }
    ],
    "customs": [
     {
      "h": "Eagle’s Wings",
-     "t": "A picture of escape and care (Exodus 19:4)."
+     "t": "A picture of escape and care (Exodus 19:4).",
+     "src": "bsb-exodus-19"
     },
     {
      "h": "Flood",
-     "t": "The dragon’s attempt to sweep the woman away."
+     "t": "The dragon’s attempt to sweep the woman away.",
+     "src": "tobd-Floodthe"
     }
    ],
    "archaeology": [
     {
      "h": "Roman Coin of Leto",
-     "t": "Coins of the goddess Leto and Python."
+     "t": "Coins of the goddess Leto and Python.",
+     "src": "wiki-Leto"
     },
     {
      "h": "Michael Inscriptions",
-     "t": "Early Christian inscriptions honoring Michael."
+     "t": "Early Christian inscriptions honoring Michael.",
+     "src": "wiki-Michael_(archangel)"
     },
     {
      "h": "Michael in Asia",
-     "t": "At Colossae and Chonae near Laodicea, Christians later honored the archangel Michael, who fights the dragon in Revelation 12:7. The church built there is much later than John."
+     "t": "At Colossae and Chonae near Laodicea, Christians later honored the archangel Michael, who fights the dragon in Revelation 12:7. The church built there is much later than John.",
+     "src": "wiki-Michael_(archangel)"
     }
    ],
    "discussion": "John says the believers conquered “by the blood of the Lamb and by the word of their testimony.” How is my own story a way of standing against what is wrong?",
@@ -231,6 +238,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Patmos,_Monastery_of_Saint_John.JPG",
    "caption": "The fortified Monastery of St John the Theologian on the hilltop of Patmos, founded by the monk Christodoulos in 1088. John says he was on Patmos “because of the word of God and my testimony about Jesus” (Revelation 1:9).",
    "credit": "Photo: Odysses, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "wiki-Leto",
+   "author": "tobd-RevelationBookof",
+   "audience": "tobd-RevelationBookof",
+   "timelineImmediate": "bsb-revelation-12",
+   "timelineBible": "bsb-revelation-12",
+   "setting": "tobd-Patmos"
   }
  }
 }

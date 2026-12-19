@@ -149,31 +149,37 @@
    "history": [
     {
      "h": "Ephesus",
-     "t": "Acts 19 and 20 say Paul spent about three years in Ephesus. In Acts 20:29-30 he warns the Ephesian elders that savage wolves would come in and that some from among their own number would twist the truth. First Timothy 1:3 says he asked Timothy to stay on there to deal with certain teachers."
+     "t": "Acts 19 and 20 say Paul spent about three years in Ephesus. In Acts 20:29-30 he warns the Ephesian elders that savage wolves would come in and that some from among their own number would twist the truth. First Timothy 1:3 says he asked Timothy to stay on there to deal with certain teachers.",
+     "src": "tobd-Ephesus"
     },
     {
      "h": "Timothy",
-     "t": "Acts 16:1-3 says Timothy was a disciple at Lystra, the son of a Jewish mother and a Greek father, and that Paul took him along. He is named with Paul in the openings of several letters (for example 2 Corinthians 1:1 and Philippians 1:1). Paul calls him his \"true child in the faith\" (1:2)."
+     "t": "Acts 16:1-3 says Timothy was a disciple at Lystra, the son of a Jewish mother and a Greek father, and that Paul took him along. He is named with Paul in the openings of several letters (for example 2 Corinthians 1:1 and Philippians 1:1). Paul calls him his \"true child in the faith\" (1:2).",
+     "src": "tobd-TimothyPerson"
     }
    ],
    "customs": [
     {
      "h": "Myths and Genealogies",
-     "t": "Paul tells Timothy to stop some people from devoting themselves to \"myths and endless genealogies\" (1:4) but does not say what these were. Suggestions include Jewish speculation about the patriarchs' family lines, as in the book of Jubilees, and Greek stories about the founding of cities; Ephesus had its own legendary founder, Androclus. Scholars cannot tell which, if any, Paul has in view."
+     "t": "Paul tells Timothy to stop some people from devoting themselves to \"myths and endless genealogies\" (1:4) but does not say what these were. Suggestions include Jewish speculation about the patriarchs' family lines, as in the book of Jubilees, and Greek stories about the founding of cities; Ephesus had its own legendary founder, Androclus. Scholars cannot tell which, if any, Paul has in view.",
+     "src": "tobd-CreationMyths"
     },
     {
      "h": "Shipwreck",
-     "t": "Paul says some have \"shipwrecked\" their faith (1:19) and names Hymenaeus and Alexander (1:20). He knew the sea well: he lists three shipwrecks in 2 Corinthians 11:25, and Acts 27 tells of another. Here the word is a picture of faith wrecked."
+     "t": "Paul says some have \"shipwrecked\" their faith (1:19) and names Hymenaeus and Alexander (1:20). He knew the sea well: he lists three shipwrecks in 2 Corinthians 11:25, and Acts 27 tells of another. Here the word is a picture of faith wrecked.",
+     "src": "bsb-2-corinthians-11"
     }
    ],
    "archaeology": [
     {
      "h": "Ephesus: Harbor Street",
-     "t": "A marble-paved colonnaded street ran from the theater to the harbor and was the main approach to the city from the sea. Today it is often called the Arcadian Way, after the emperor Arcadius (AD 395-408), who rebuilt it. Most of what stands is later than Paul, but the street itself is older."
+     "t": "A marble-paved colonnaded street ran from the theater to the harbor and was the main approach to the city from the sea. Today it is often called the Arcadian Way, after the emperor Arcadius (AD 395-408), who rebuilt it. Most of what stands is later than Paul, but the street itself is older.",
+     "src": "wiki-Ephesus"
     },
     {
      "h": "Ephesian Letters",
-     "t": "Ancient writers speak of \"Ephesian letters\" (Ephesia grammata), magic words spoken or written as charms. Acts 19:19 says that believers at Ephesus burned magic scrolls worth fifty thousand pieces of silver. The magical papyri that survive come mostly from Egypt and are later, but they show what such spells looked like."
+     "t": "Ancient writers speak of \"Ephesian letters\" (Ephesia grammata), magic words spoken or written as charms. Acts 19:19 says that believers at Ephesus burned magic scrolls worth fifty thousand pieces of silver. The magical papyri that survive come mostly from Egypt and are later, but they show what such spells looked like.",
+     "src": "wiki-Ephesia_Grammata"
     }
    ],
    "discussion": "Paul says the goal of all teaching is love from a pure heart. How can I keep the main thing as the main thing when discussing disputed issues?",
@@ -254,6 +260,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ephesus_Celsus_Library_Fa%C3%A7ade.jpg",
    "caption": "The façade of the Library of Celsus at Ephesus, built in the early 2nd century AD, decades after Paul's time. It shows the wealth and pride of the city where, according to 1 Timothy 1:3, Paul asked Timothy to stay on.",
    "credit": "Photo: Benh LIEU SONG, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "bsb-1-timothy-1",
+   "author": "tobd-TimothyFirstLetterto",
+   "audience": "tobd-TimothyFirstLetterto",
+   "timelineImmediate": "bsb-1-timothy-1",
+   "timelineBible": "bsb-1-timothy-1",
+   "setting": "tobd-Ephesus"
   }
  }
 }

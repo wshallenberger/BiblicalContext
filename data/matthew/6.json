@@ -358,7 +358,8 @@
       "history": [
         {
           "h": "Money Worries",
-          "t": "Roman taxes and rich landowners made money a real worry for ordinary families."
+          "t": "Roman taxes and rich landowners made money a real worry for ordinary families.",
+          "src": "tobd-Money"
         },
         {
           "h": "A Poor Majority",
@@ -368,21 +369,25 @@
       "customs": [
         {
           "h": "Fasting",
-          "t": "Pious Jews fasted twice a week, and some looked pale on purpose to be noticed."
+          "t": "Pious Jews fasted twice a week, and some looked pale on purpose to be noticed.",
+          "src": "tobd-FastFasting"
         },
         {
           "h": "Anointing",
-          "t": "Anointing the head with oil was normal grooming, so fasting should look ordinary."
+          "t": "Anointing the head with oil was normal grooming, so fasting should look ordinary.",
+          "src": "tobd-Anoint"
         }
       ],
       "archaeology": [
         {
           "h": "Stone Benches",
-          "t": "Stone benches in first-century synagogues show where Jews prayed and gathered."
+          "t": "Stone benches in first-century synagogues show where Jews prayed and gathered.",
+          "src": "wiki-Gamla"
         },
         {
           "h": "Storehouses",
-          "t": "Excavated silos and storerooms show how people stored wealth against hard years."
+          "t": "Excavated silos and storerooms show how people stored wealth against hard years.",
+          "src": "wiki-Granary"
         }
       ],
       "discussion": "Jesus says not to worry, but worry feels unavoidable. What is He asking us to do instead?",
@@ -436,6 +441,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/View_from_the_Mount_of_Beatitudes,_2019_(04).jpg",
       "caption": "Present-day Sea of Galilee",
       "credit": "Photo: Bahnfrend / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-FastFasting",
+      "author": "tobd-MatthewGospelof",
+      "audience": "tobd-MatthewGospelof",
+      "timelineImmediate": "bsb-matthew-6",
+      "timelineBible": "bsb-matthew-6",
+      "setting": "tobd-SeaofGalilee"
     }
   }
 }

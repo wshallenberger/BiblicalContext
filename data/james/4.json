@@ -137,35 +137,42 @@
    "history": [
     {
      "h": "Quarrels in the Community",
-     "t": "James traces fights among believers to desires that war inside them (4:1-3) and warns against speaking against one another (4:11-12). He does not say what the fights were about."
+     "t": "James traces fights among believers to desires that war inside them (4:1-3) and warns against speaking against one another (4:11-12). He does not say what the fights were about.",
+     "src": "tobd-JamesLetterof"
     },
     {
      "h": "Merchants",
-     "t": "James imagines traders who say they will go to a city, spend a year there, do business and make a profit (4:13). Roman roads and Mediterranean sea routes made such journeys common for people with money to risk."
+     "t": "James imagines traders who say they will go to a city, spend a year there, do business and make a profit (4:13). Roman roads and Mediterranean sea routes made such journeys common for people with money to risk.",
+     "src": "tobd-Merchant"
     }
    ],
    "customs": [
     {
      "h": "A Mist",
-     "t": "The Greek word atmis means vapor, steam or smoke. Hosea 13:3 uses similar pictures for things that quickly vanish: morning mist, early dew, chaff and smoke. James says that life is like this (4:14)."
+     "t": "The Greek word atmis means vapor, steam or smoke. Hosea 13:3 uses similar pictures for things that quickly vanish: morning mist, early dew, chaff and smoke. James says that life is like this (4:14).",
+     "src": "lex-abbott-smith"
     },
     {
      "h": "Washing and Mourning",
-     "t": "To cleanse the hands and purify the heart, and to be wretched, mourn and weep (4:8-9), is the language of repentance in the prophets (Isaiah 1:15-17; Joel 2:12-13)."
+     "t": "To cleanse the hands and purify the heart, and to be wretched, mourn and weep (4:8-9), is the language of repentance in the prophets (Isaiah 1:15-17; Joel 2:12-13).",
+     "src": "tobd-Mourning"
     },
     {
      "h": "Unfaithful Believers",
-     "t": "The prophets often described Israel's unfaithfulness to God as adultery (Hosea 2:2-5; Jeremiah 3:6-10; Ezekiel 16). James uses the same picture for believers who make friends with the world."
+     "t": "The prophets often described Israel's unfaithfulness to God as adultery (Hosea 2:2-5; Jeremiah 3:6-10; Ezekiel 16). James uses the same picture for believers who make friends with the world.",
+     "src": "bsb-hosea-2"
     }
    ],
    "archaeology": [
     {
      "h": "Merchant Ships",
-     "t": "Wrecks and cargoes on the Mediterranean seabed show how much trade moved by sea in Roman times. A fresco of the merchant ship Isis Giminiana, about AD 200-250, is in the Vatican Museums."
+     "t": "Wrecks and cargoes on the Mediterranean seabed show how much trade moved by sea in Roman times. A fresco of the merchant ship Isis Giminiana, about AD 200-250, is in the Vatican Museums.",
+     "src": "wiki-Ships_of_ancient_Rome"
     },
     {
      "h": "Jews in the Cities",
-     "t": "The synagogue at Ostia, the port of Rome, shows that Jewish communities lived in the trading cities of the Mediterranean. James names no city, but his readers lived in settings like these."
+     "t": "The synagogue at Ostia, the port of Rome, shows that Jewish communities lived in the trading cities of the Mediterranean. James names no city, but his readers lived in settings like these.",
+     "src": "wiki-Jewish_diaspora"
     }
    ],
    "discussion": "James says “You do not have, because you do not ask.” What am I trying to get by my own effort that I have never asked God for?",
@@ -235,6 +242,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antioch_on_the_Orontes,_Antakya,_Turkey_(35863345530).jpg",
    "caption": "Antakya in Turkey, the modern city on the site of ancient Antioch on the Orontes, a large city of Roman Syria with many Jews. James does not say where his readers lived, and Antioch is only one suggestion. In 4:13 he pictures merchants who plan to go to a city, spend a year there and make a profit.",
    "credit": "Photo: Carole Raddato, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Covenant",
+   "author": "tobd-JamesLetterof",
+   "audience": "tobd-JamesLetterof",
+   "timelineImmediate": "bsb-james-4",
+   "timelineBible": "bsb-james-4",
+   "setting": "tobd-Jerusalem"
   }
  }
 }

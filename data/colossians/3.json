@@ -169,31 +169,37 @@
    "history": [
     {
      "h": "Slaves and Masters",
-     "t": "Paul speaks to both slaves and masters (3:22-4:1). Onesimus, called one of you (4:9), is sent with Tychicus; most readers think he is the slave of Philemon."
+     "t": "Paul speaks to both slaves and masters (3:22-4:1). Onesimus, called one of you (4:9), is sent with Tychicus; most readers think he is the slave of Philemon.",
+     "src": "tobd-SlaveSlavery"
     },
     {
      "h": "Scythians",
-     "t": "Greeks used barbarian for people who did not speak Greek and often thought of Scythians, from north of the Black Sea, as especially wild. Paul names both to show that no one is outside Christ (3:11)."
+     "t": "Greeks used barbarian for people who did not speak Greek and often thought of Scythians, from north of the Black Sea, as especially wild. Paul names both to show that no one is outside Christ (3:11).",
+     "src": "tobd-Barbarian"
     }
    ],
    "customs": [
     {
      "h": "Clothing",
-     "t": "Paul pictures taking off the old self and putting on the new, like a change of clothes (3:9-10). Later churches gave new white robes at baptism, which is later than Paul."
+     "t": "Paul pictures taking off the old self and putting on the new, like a change of clothes (3:9-10). Later churches gave new white robes at baptism, which is later than Paul.",
+     "src": "tobd-Clothing"
     },
     {
      "h": "Singing",
-     "t": "Believers taught each other with psalms, hymns, and spiritual songs."
+     "t": "Believers taught each other with psalms, hymns, and spiritual songs.",
+     "src": "tobd-Music"
     }
    ],
    "archaeology": [
     {
      "h": "Hierapolis Tombs and Guilds",
-     "t": "Tomb inscriptions from Hierapolis, mostly of the 2nd and 3rd centuries AD, name guilds of dyers and weavers. They show how large the cloth trade of the valley was."
+     "t": "Tomb inscriptions from Hierapolis, mostly of the 2nd and 3rd centuries AD, name guilds of dyers and weavers. They show how large the cloth trade of the valley was.",
+     "src": "wiki-Hierapolis"
     },
     {
      "h": "Roman Houses",
-     "t": "Wealthy homes in the cities of Asia had courtyards, mosaics and wall paintings. The Terrace Houses at Ephesus, far to the west, are the best-excavated example."
+     "t": "Wealthy homes in the cities of Asia had courtyards, mosaics and wall paintings. The Terrace Houses at Ephesus, far to the west, are the best-excavated example.",
+     "src": "wiki-Domus"
     }
    ],
    "discussion": "Paul says to do everything “in the name of the Lord Jesus.” What ordinary task would feel different if I did it as an offering to him?",
@@ -263,6 +269,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ephesus_-_Terrace_Houses.jpg",
    "caption": "The Terrace Houses on the hillside at Ephesus, a group of wealthy Roman homes with mosaics and painted walls. They show the kind of household, with family, servants and slaves, that Ephesians 5:21-6:9 speaks to.",
    "credit": "Photo: Bernard Gagnon, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "wiki-Slavery_in_ancient_Rome",
+   "author": "tobd-ColossiansLettertothe",
+   "audience": "tobd-ColossiansLettertothe",
+   "timelineImmediate": "bsb-colossians-3",
+   "timelineBible": "bsb-colossians-3",
+   "setting": "tobd-ColossaeColosse"
   }
  }
 }

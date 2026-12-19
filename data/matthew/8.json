@@ -278,31 +278,37 @@
       "history": [
         {
           "h": "Centurions",
-          "t": "A centurion led about 100 soldiers and stood for the occupying power."
+          "t": "A centurion led about 100 soldiers and stood for the occupying power.",
+          "src": "tobd-Centurion"
         },
         {
           "h": "Capernaum",
-          "t": "A garrison and customs town on a trade road, with Romans and Jews side by side."
+          "t": "A garrison and customs town on a trade road, with Romans and Jews side by side.",
+          "src": "tobd-Capernaum"
         }
       ],
       "customs": [
         {
           "h": "Leper's Offering",
-          "t": "A healed leper brought offerings to the priest, as the Law of Moses required."
+          "t": "A healed leper brought offerings to the priest, as the Law of Moses required.",
+          "src": "tobd-LeperLeprosy"
         },
         {
           "h": "Reclining Feast",
-          "t": "Banquet guests lay on couches, so \"reclining with Abraham\" pictures a feast of honor."
+          "t": "Banquet guests lay on couches, so \"reclining with Abraham\" pictures a feast of honor.",
+          "src": "tobd-Furniture"
         }
       ],
       "archaeology": [
         {
           "h": "Capernaum",
-          "t": "Digs found basalt houses, with one honored as Peter's under a later church."
+          "t": "Digs found basalt houses, with one honored as Peter's under a later church.",
+          "src": "wiki-Capernaum"
         },
         {
           "h": "Gadara",
-          "t": "Ruins at Umm Qais include a theater, a colonnaded street and tombs."
+          "t": "Ruins at Umm Qais include a theater, a colonnaded street and tombs.",
+          "src": "wiki-Umm_Qais"
         }
       ],
       "discussion": "After the storm, the disciples asked, \"What kind of man is this?\" How would you have answered?",
@@ -378,6 +384,14 @@
       }
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
-    "biblePlacesRadius": 0.4
+    "biblePlacesRadius": 0.4,
+    "src": {
+      "custom": "tobd-Centurion",
+      "author": "tobd-MatthewGospelof",
+      "audience": "tobd-MatthewGospelof",
+      "timelineImmediate": "bsb-matthew-8",
+      "timelineBible": "bsb-matthew-8",
+      "setting": "tobd-SeaofGalilee"
+    }
   }
 }

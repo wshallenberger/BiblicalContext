@@ -326,31 +326,37 @@
       "history": [
         {
           "h": "Jews and Samaritans",
-          "t": "Centuries of hostility split Jews from Samaritans over worship and descent."
+          "t": "Centuries of hostility split Jews from Samaritans over worship and descent.",
+          "src": "tobd-Samaritans"
         },
         {
           "h": "Mount Gerizim",
-          "t": "Samaritans worshiped on Gerizim, while Jews insisted on Jerusalem."
+          "t": "Samaritans worshiped on Gerizim, while Jews insisted on Jerusalem.",
+          "src": "tobd-GerizimMount"
         }
       ],
       "customs": [
         {
           "h": "Noon at the Well",
-          "t": "Women drew water in cool morning or evening, so noon hints she avoided others."
+          "t": "Women drew water in cool morning or evening, so noon hints she avoided others.",
+          "src": "wiki-Samaritan_woman_at_the_well"
         },
         {
           "h": "Shared Cup",
-          "t": "Jews often avoided Samaritan cups and bowls as unclean."
+          "t": "Jews often avoided Samaritan cups and bowls as unclean.",
+          "src": "wiki-Samaritan_woman_at_the_well"
         }
       ],
       "archaeology": [
         {
           "h": "Jacob's Well",
-          "t": "A deep well near Nablus has been honored as Jacob's Well since early centuries."
+          "t": "A deep well near Nablus has been honored as Jacob's Well since early centuries.",
+          "src": "wiki-Jacob's_Well"
         },
         {
           "h": "Gerizim Temple",
-          "t": "Excavations on Gerizim uncovered a Samaritan temple platform."
+          "t": "Excavations on Gerizim uncovered a Samaritan temple platform.",
+          "src": "wiki-Mount_Gerizim"
         }
       ],
       "discussion": "Jesus crossed social lines to speak with her. Who is hard for you to approach?",
@@ -446,6 +452,14 @@
       }
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
-    "biblePlacesRadius": 0.6
+    "biblePlacesRadius": 0.6,
+    "src": {
+      "custom": "tobd-Samaritans",
+      "author": "tobd-JohnGospelof",
+      "audience": "tobd-JohnGospelof",
+      "timelineImmediate": "bsb-john-4",
+      "timelineBible": "bsb-john-4",
+      "setting": "tobd-JohnGospelof"
+    }
   }
 }

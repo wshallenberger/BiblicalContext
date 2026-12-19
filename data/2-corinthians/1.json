@@ -165,31 +165,37 @@
       "history": [
         {
           "h": "Trouble in Asia",
-          "t": "Paul was nearly killed, perhaps in Ephesus (Acts 19:23-41; 1 Cor 15:32)."
+          "t": "Paul was nearly killed, perhaps in Ephesus (Acts 19:23-41; 1 Cor 15:32).",
+          "src": "tobd-CorinthiansSecondLettertothe"
         },
         {
           "h": "Changed Plans",
-          "t": "Paul had planned two visits, but changed his plan after his painful second visit."
+          "t": "Paul had planned two visits, but changed his plan after his painful second visit.",
+          "src": "tobd-CorinthiansSecondLettertothe"
         }
       ],
       "customs": [
         {
           "h": "Seal",
-          "t": "A stamped mark of ownership on documents and goods."
+          "t": "A stamped mark of ownership on documents and goods.",
+          "src": "tobd-Seal"
         },
         {
           "h": "Down Payment",
-          "t": "The Greek word arrabōn was a first installment guaranteeing the full purchase."
+          "t": "The Greek word arrabōn was a first installment guaranteeing the full purchase.",
+          "src": "lex-abbott-smith"
         }
       ],
       "archaeology": [
         {
           "h": "Ephesus Theater",
-          "t": "The great theater in Ephesus, where the riot of Acts 19 took place, still seats thousands."
+          "t": "The great theater in Ephesus, where the riot of Acts 19 took place, still seats thousands.",
+          "src": "wiki-Ephesus"
         },
         {
           "h": "Roman Seals",
-          "t": "Clay seal impressions have been found in many archives."
+          "t": "Clay seal impressions have been found in many archives.",
+          "src": "wiki-Seal_(emblem)"
         }
       ],
       "discussion": "Paul says our comfort is meant to be shared. Who has comforted me in a hard time, and who could I now comfort?",
@@ -279,6 +285,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Harbor_Street_of_Ephesus_-_2014.10_-_panoramio.jpg",
       "caption": "The Harbor Street of Ephesus, which ran from the theater to the harbor. A customs law of AD 62 for the province of Asia was found near the harbor.",
       "credit": "Photo: rheins, CC BY 3.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Seal",
+      "author": "tobd-CorinthiansSecondLettertothe",
+      "audience": "tobd-CorinthiansSecondLettertothe",
+      "timelineImmediate": "bsb-2-corinthians-1",
+      "timelineBible": "bsb-2-corinthians-1",
+      "setting": "tobd-Macedonia"
     }
   }
 }

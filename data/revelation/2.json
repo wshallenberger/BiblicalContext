@@ -184,17 +184,20 @@
    "history": [
     {
      "h": "Smyrna",
-     "t": "A proud city that remained loyal to Rome, with a strong Jewish community."
+     "t": "A proud city that remained loyal to Rome, with a strong Jewish community.",
+     "src": "tobd-Smyrna"
     },
     {
      "h": "Pergamum",
-     "t": "The provincial capital with a temple of Augustus and a great altar."
+     "t": "The provincial capital with a temple of Augustus and a great altar.",
+     "src": "tobd-PergamosPergamum"
     }
    ],
    "customs": [
     {
      "h": "Trade Guilds",
-     "t": "Thyatira’s guilds held dinners at pagan temples."
+     "t": "Thyatira’s guilds held dinners at pagan temples.",
+     "src": "tobd-Thyatira"
     },
     {
      "h": "White Stone",
@@ -204,15 +207,18 @@
    "archaeology": [
     {
      "h": "Pergamon Altar",
-     "t": "The great altar of Zeus is now in Berlin."
+     "t": "The great altar of Zeus is now in Berlin.",
+     "src": "wiki-Pergamon_Altar"
     },
     {
      "h": "Smyrna Agora",
-     "t": "Excavated marketplace of ancient Smyrna in İzmir."
+     "t": "Excavated marketplace of ancient Smyrna in İzmir.",
+     "src": "wiki-Agora_of_Smyrna"
     },
     {
      "h": "The Great Altar of Pergamum",
-     "t": "The altar of Zeus from Pergamum, now in Berlin, is one suggested meaning of “where the throne of Satan sits” (2:13). Others point to the temple of Augustus and Roma, the first in Asia, or to the governor’s court."
+     "t": "The altar of Zeus from Pergamum, now in Berlin, is one suggested meaning of “where the throne of Satan sits” (2:13). Others point to the temple of Augustus and Roma, the first in Asia, or to the governor’s court.",
+     "src": "wiki-Pergamon_Altar"
     }
    ],
    "discussion": "Christ praises the Ephesians’ work but says they lost their first love. How is my love for Christ compared to when I started?",
@@ -312,6 +318,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agora_of_Smyrna.jpg",
    "caption": "The remains of the Roman agora of Smyrna in modern Izmir, rebuilt after an earthquake in AD 178. The letter to Smyrna (Revelation 2:8-11) speaks of poverty, slander and coming prison.",
    "credit": "Photo: Didier Laroche, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-PergamosPergamum",
+   "author": "tobd-RevelationBookof",
+   "audience": "tobd-RevelationBookof",
+   "timelineImmediate": "bsb-revelation-2",
+   "timelineBible": "bsb-revelation-2",
+   "setting": "tobd-Ephesus"
   }
  }
 }

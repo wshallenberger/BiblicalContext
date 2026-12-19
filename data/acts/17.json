@@ -208,31 +208,37 @@
       "history": [
         {
           "h": "Politarchs",
-          "t": "Thessalonica's city rulers carried this rare title, as Luke says."
+          "t": "Thessalonica's city rulers carried this rare title, as Luke says.",
+          "src": "tobd-Thessalonica"
         },
         {
           "h": "Athenian Philosophy",
-          "t": "The city was proud of its schools, though its glory days were past."
+          "t": "The city was proud of its schools, though its glory days were past.",
+          "src": "tobd-Philosophy"
         }
       ],
       "customs": [
         {
           "h": "Daily Examination",
-          "t": "The Bereans checked every claim against Scripture."
+          "t": "The Bereans checked every claim against Scripture.",
+          "src": "bsb-acts-17"
         },
         {
           "h": "Unknown Altars",
-          "t": "Ancient writers mention altars to unnamed gods in Athens."
+          "t": "Ancient writers mention altars to unnamed gods in Athens.",
+          "src": "tobd-Altar"
         }
       ],
       "archaeology": [
         {
           "h": "Politarch Inscription",
-          "t": "A Greek arch at Thessalonica names politarchs, as in verse 6."
+          "t": "A Greek arch at Thessalonica names politarchs, as in verse 6.",
+          "src": "wiki-Politarch"
         },
         {
           "h": "Athenian Agora",
-          "t": "Excavations of the marketplace show the temples and stoas where Paul argued."
+          "t": "Excavations of the marketplace show the temples and stoas where Paul argued.",
+          "src": "wiki-Ancient_Agora_of_Athens"
         }
       ],
       "discussion": "The Bereans were praised as noble-minded for checking what they heard. How can we test teaching the way they did without becoming cynical?",
@@ -342,6 +348,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20101024_Acropolis_panoramic_view_from_Areopagus_hill_Athens_Greece.jpg",
       "caption": "The Acropolis seen from the Areopagus, the rocky hill in Athens where Paul spoke to the philosophers (Acts 17:22-31).",
       "credit": "Photo: Ggia, CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Epicureans",
+      "author": "tobd-ActsoftheApostlesBookofthe",
+      "audience": "tobd-ActsoftheApostlesBookofthe",
+      "timelineImmediate": "bsb-acts-17",
+      "timelineBible": "bsb-acts-17",
+      "setting": "tobd-Athens"
     }
   }
 }

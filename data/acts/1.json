@@ -176,31 +176,37 @@
       "history": [
         {
           "h": "Resurrection Appearances",
-          "t": "Luke says Jesus showed himself alive over forty days."
+          "t": "Luke says Jesus showed himself alive over forty days.",
+          "src": "tobd-Resurrection"
         },
         {
           "h": "Judas's End",
-          "t": "Acts 1 gives a second account of his death, alongside Matthew 27."
+          "t": "Acts 1 gives a second account of his death, alongside Matthew 27.",
+          "src": "tobd-Judas"
         }
       ],
       "customs": [
         {
           "h": "A Sabbath Day's Walk",
-          "t": "About 1,100 yards, the farthest a person could walk on the Sabbath."
+          "t": "About 1,100 yards, the farthest a person could walk on the Sabbath.",
+          "src": "tobd-SabbathDaysJourney"
         },
         {
           "h": "Casting Lots",
-          "t": "A way of leaving a choice in God's hands, used often in Israel."
+          "t": "A way of leaving a choice in God's hands, used often in Israel.",
+          "src": "tobd-LotsCastingof"
         }
       ],
       "archaeology": [
         {
           "h": "Olivet Burial Caves",
-          "t": "Rock-cut tombs cover the Mount of Olives, which was a Jewish cemetery."
+          "t": "Rock-cut tombs cover the Mount of Olives, which was a Jewish cemetery.",
+          "src": "wiki-Mount_of_Olives_Jewish_Cemetery"
         },
         {
           "h": "Field of Blood",
-          "t": "Akeldama is traditionally placed in the Hinnom Valley south of the city."
+          "t": "Akeldama is traditionally placed in the Hinnom Valley south of the city.",
+          "src": "wiki-Akeldama"
         }
       ],
       "discussion": "The apostles asked about the kingdom, and Jesus answered with a task: witness. What is the difference between waiting and standing around looking up?",
@@ -293,6 +299,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chapel_of_the_Ascension,_Mount_of_Oliver,_Jerusalem.jpg",
       "caption": "The Chapel of the Ascension on the Mount of Olives, Jerusalem.",
       "credit": "Photo: Diego Delso, CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-LotsCastingof",
+      "author": "tobd-ActsoftheApostlesBookofthe",
+      "audience": "tobd-ActsoftheApostlesBookofthe",
+      "timelineImmediate": "bsb-acts-1",
+      "timelineBible": "bsb-acts-1",
+      "setting": "tobd-Jerusalem"
     }
   }
 }

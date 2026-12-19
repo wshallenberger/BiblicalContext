@@ -459,31 +459,37 @@
       "history": [
         {
           "h": "Herod's Fear",
-          "t": "Herod Antipas had beheaded John and wondered if Jesus was John raised again."
+          "t": "Herod Antipas had beheaded John and wondered if Jesus was John raised again.",
+          "src": "tobd-HerodHerodianFamily"
         },
         {
           "h": "Messiah Hopes",
-          "t": "Many expected a conquering Messiah, so talk of a cross shocked the disciples."
+          "t": "Many expected a conquering Messiah, so talk of a cross shocked the disciples.",
+          "src": "tobd-Messiah"
         }
       ],
       "customs": [
         {
           "h": "Dust Off",
-          "t": "Shaking dust off the feet marked leaving non-Jewish land, so here it was a pointed warning."
+          "t": "Shaking dust off the feet marked leaving non-Jewish land, so here it was a pointed warning.",
+          "src": "wiki-Shaking_the_dust_from_the_feet"
         },
         {
           "h": "Groups of Fifty",
-          "t": "Sitting in groups of fifty matched the orderly pattern of a pilgrim meal."
+          "t": "Sitting in groups of fifty matched the orderly pattern of a pilgrim meal.",
+          "src": "bsb-luke-9"
         }
       ],
       "archaeology": [
         {
           "h": "Bethsaida",
-          "t": "Digs at et-Tell found a fishing town, including a fisherman's house and a winemaker's."
+          "t": "Digs at et-Tell found a fishing town, including a fisherman's house and a winemaker's.",
+          "src": "wiki-Bethsaida"
         },
         {
           "h": "Mount Tabor",
-          "t": "A church honors the Transfiguration there, though Luke names no mountain."
+          "t": "A church honors the Transfiguration there, though Luke names no mountain.",
+          "src": "wiki-Mount_Tabor"
         }
       ],
       "discussion": "Jesus asked, \"Who do you say that I am?\" How would you answer, and what would it cost?",
@@ -561,6 +567,14 @@
       }
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
-    "biblePlacesRadius": 1.5
+    "biblePlacesRadius": 1.5,
+    "src": {
+      "custom": "wiki-Shaking_the_dust_from_the_feet",
+      "author": "tobd-LukeGospelof",
+      "audience": "tobd-LukeGospelof",
+      "timelineImmediate": "bsb-luke-9",
+      "timelineBible": "bsb-luke-9",
+      "setting": "tobd-LukeGospelof"
+    }
   }
 }

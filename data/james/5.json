@@ -149,39 +149,47 @@
    "history": [
     {
      "h": "Withheld Wages",
-     "t": "The Law said a day laborer must be paid before sunset (Deuteronomy 24:14-15; Leviticus 19:13). James says the wages that were held back are crying out (5:4), as Abel's blood did (Genesis 4:10)."
+     "t": "The Law said a day laborer must be paid before sunset (Deuteronomy 24:14-15; Leviticus 19:13). James says the wages that were held back are crying out (5:4), as Abel's blood did (Genesis 4:10).",
+     "src": "tobd-Wages"
     },
     {
      "h": "Elijah's Drought",
-     "t": "First Kings 17-18 tells how Elijah prayed for drought and for rain. James says it did not rain for three and a half years (5:17), and Luke 4:25 gives the same figure. First Kings 18:1 says the rain came in the third year, so the numbers are counted in different ways."
+     "t": "First Kings 17-18 tells how Elijah prayed for drought and for rain. James says it did not rain for three and a half years (5:17), and Luke 4:25 gives the same figure. First Kings 18:1 says the rain came in the third year, so the numbers are counted in different ways.",
+     "src": "tobd-Elijah"
     }
    ],
    "customs": [
     {
      "h": "Anointing with Oil",
-     "t": "Olive oil was used on wounds (Luke 10:34), and the Twelve anointed many sick people with oil (Mark 6:13). James tells the elders to pray over the sick person and anoint him with oil in the name of the Lord (5:14). Whether the oil is medicine, a sign, or both is debated."
+     "t": "Olive oil was used on wounds (Luke 10:34), and the Twelve anointed many sick people with oil (Mark 6:13). James tells the elders to pray over the sick person and anoint him with oil in the name of the Lord (5:14). Whether the oil is medicine, a sign, or both is debated.",
+     "src": "tobd-Oil"
     },
     {
      "h": "Early and Late Rains",
-     "t": "The early rain of autumn softened the ground for planting, and the late rain of spring filled out the grain (Deuteronomy 11:14; Jeremiah 5:24). A farmer could do nothing to hurry them."
+     "t": "The early rain of autumn softened the ground for planting, and the late rain of spring filled out the grain (Deuteronomy 11:14; Jeremiah 5:24). A farmer could do nothing to hurry them.",
+     "src": "tobd-LatterRain"
     },
     {
      "h": "Oaths",
-     "t": "In Jesus' day people backed their words with oaths by heaven, the temple or the altar (Matthew 5:33-37; 23:16-22). James repeats the command to let a plain yes and no be enough (5:12)."
+     "t": "In Jesus' day people backed their words with oaths by heaven, the temple or the altar (Matthew 5:33-37; 23:16-22). James repeats the command to let a plain yes and no be enough (5:12).",
+     "src": "tobd-Oath"
     }
    ],
    "archaeology": [
     {
      "h": "The Gezer Calendar",
-     "t": "A limestone tablet from Gezer, from about the 10th century BC, lists the farm tasks of the year in order. It shows the yearly round that a farmer in these hills lived by."
+     "t": "A limestone tablet from Gezer, from about the 10th century BC, lists the farm tasks of the year in order. It shows the yearly round that a farmer in these hills lived by.",
+     "src": "wiki-Gezer_calendar"
     },
     {
      "h": "The Mesad Hashavyahu Ostracon",
-     "t": "A pottery fragment of the 7th century BC from a Judean fort on the coast records a reaper's complaint that an official took his garment. It is much older than James, but it shows a harvest worker appealing for justice."
+     "t": "A pottery fragment of the 7th century BC from a Judean fort on the coast records a reaper's complaint that an official took his garment. It is much older than James, but it shows a harvest worker appealing for justice.",
+     "src": "wiki-Mesad_Hashavyahu"
     },
     {
      "h": "Olive Presses",
-     "t": "Stone presses found at sites around the Mediterranean show how olive oil was made. It was used for food, for light and for healing."
+     "t": "Stone presses found at sites around the Mediterranean show how olive oil was made. It was used for food, for light and for healing.",
+     "src": "wiki-Olive_oil_extraction"
     }
    ],
    "discussion": "James says the prayer of a righteous person has great power. Whom could I pray for today, and what keeps me from doing it?",
@@ -266,6 +274,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Panorama_of_Western_Galilee_from_atop_Mount_Carmel_(20830397795).jpg",
    "caption": "The view from the rooftop lookout of the Muhraqa Carmelite monastery on Mount Carmel, with Haifa at the far left and Megiddo to the right. Muhraqa, a name that means the burning place, is the traditional place of Elijah's contest with the prophets of Baal (1 Kings 18). The Bible does not name the exact spot on the long Carmel ridge. James 5:17-18 recalls Elijah's prayers for drought and for rain.",
    "credit": "Photo: Ian Scott, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-LatterRain",
+   "author": "tobd-JamesLetterof",
+   "audience": "tobd-JamesLetterof",
+   "timelineImmediate": "bsb-james-5",
+   "timelineBible": "bsb-james-5",
+   "setting": "tobd-Jerusalem"
   }
  }
 }

@@ -185,31 +185,37 @@
    "history": [
     {
      "h": "Philippi",
-     "t": "A city named for Philip II of Macedon, who took it in 356 BC. After the battle of 42 BC, where Antony and Octavian defeated Brutus and Cassius, it became a Roman colony, and more settlers came after Actium in 31 BC."
+     "t": "A city named for Philip II of Macedon, who took it in 356 BC. After the battle of 42 BC, where Antony and Octavian defeated Brutus and Cassius, it became a Roman colony, and more settlers came after Actium in 31 BC.",
+     "src": "tobd-Philippi"
     },
     {
      "h": "The Palace Guard",
-     "t": "Paul says his imprisonment became known to the whole palace guard (1:13). The Greek word can mean the emperor’s guard or a governor’s residence. Acts 28:16 says a soldier guarded Paul in Rome."
+     "t": "Paul says his imprisonment became known to the whole palace guard (1:13). The Greek word can mean the emperor’s guard or a governor’s residence. Acts 28:16 says a soldier guarded Paul in Rome.",
+     "src": "tobd-PraetoriumPraetorianGuard"
     }
    ],
    "customs": [
     {
      "h": "Colony Citizenship",
-     "t": "Philippi was a Roman colony settled by veterans and governed by Roman law. Paul’s words for conduct (1:27) and citizenship (3:20) come from this civic setting."
+     "t": "Philippi was a Roman colony settled by veterans and governed by Roman law. Paul’s words for conduct (1:27) and citizenship (3:20) come from this civic setting.",
+     "src": "tobd-Citizenship"
     },
     {
      "h": "Partnership",
-     "t": "A word meaning shared work and common cause."
+     "t": "A word meaning shared work and common cause.",
+     "src": "tobd-Fellowship"
     }
    ],
    "archaeology": [
     {
      "h": "Philippi Forum",
-     "t": "The civic center of the colony, laid out on two terraces beside the Via Egnatia. Most of what stands was built after Paul’s time."
+     "t": "The civic center of the colony, laid out on two terraces beside the Via Egnatia. Most of what stands was built after Paul’s time.",
+     "src": "wiki-Philippi"
     },
     {
      "h": "Via Egnatia",
-     "t": "The Roman highway across Macedonia ran through the middle of Philippi, and a paved stretch can be walked in the excavations."
+     "t": "The Roman highway across Macedonia ran through the middle of Philippi, and a paved stretch can be walked in the excavations.",
+     "src": "wiki-Via_Egnatia"
     }
    ],
    "discussion": "Paul says his chains advanced the gospel. Where has something frustrating in my life turned out to open a door?",
@@ -289,6 +295,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Philippi_AgoraAndAcropolis.JPG",
    "caption": "The forum and acropolis of Philippi, a Roman colony in Macedonia (Acts 16:12). Most of the visible forum was built after Paul's day.",
    "credit": "Photo: Ian W. Scott, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "wiki-Philippi",
+   "author": "tobd-PhilippiansLettertothe",
+   "audience": "tobd-PhilippiansLettertothe",
+   "timelineImmediate": "bsb-philippians-1",
+   "timelineBible": "bsb-philippians-1",
+   "setting": "tobd-Philippi"
   }
  }
 }

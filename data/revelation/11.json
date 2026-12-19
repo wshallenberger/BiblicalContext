@@ -144,35 +144,42 @@
    "history": [
     {
      "h": "Temple Destroyed",
-     "t": "If written after AD 70, the temple reference is symbolic."
+     "t": "If written after AD 70, the temple reference is symbolic.",
+     "src": "tobd-RevelationBookof"
     },
     {
      "h": "Forty-two Months",
-     "t": "The length of Antiochus’s persecution and a pattern of limited time."
+     "t": "The length of Antiochus’s persecution and a pattern of limited time.",
+     "src": "tobd-RevelationBookof"
     }
    ],
    "customs": [
     {
      "h": "Sackcloth",
-     "t": "Coarse cloth worn for mourning and repentance."
+     "t": "Coarse cloth worn for mourning and repentance.",
+     "src": "tobd-Sackcloth"
     },
     {
      "h": "Left Unburied",
-     "t": "A dishonor in the ancient world."
+     "t": "A dishonor in the ancient world.",
+     "src": "tobd-FuneralCustoms"
     }
    ],
    "archaeology": [
     {
      "h": "Temple Mount",
-     "t": "The site of Herod’s Temple, destroyed in AD 70."
+     "t": "The site of Herod’s Temple, destroyed in AD 70.",
+     "src": "wiki-Temple_Mount"
     },
     {
      "h": "Jerusalem Streets",
-     "t": "Herodian paving stones."
+     "t": "Herodian paving stones.",
+     "src": "wiki-Stepped_street_(Jerusalem)"
     },
     {
      "h": "The Arch of Titus",
-     "t": "The Arch of Titus in Rome shows the spoils of the Jerusalem temple carried in triumph after AD 70. Whether Revelation was written before or after that date affects how the measuring of the temple is read."
+     "t": "The Arch of Titus in Rome shows the spoils of the Jerusalem temple carried in triumph after AD 70. Whether Revelation was written before or after that date affects how the measuring of the temple is read.",
+     "src": "wiki-Arch_of_Titus"
     }
    ],
    "discussion": "The witnesses speak for God even when it costs everything. What would faithful witness look like in my own setting?",
@@ -264,6 +271,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Western_Wall_of_Temple_Mount,_Jerusalem_(49821361562).jpg",
    "caption": "Herodian stones of the Temple Mount’s western retaining wall, Jerusalem.",
    "credit": "Lodo, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "bsb-daniel-7",
+   "author": "tobd-RevelationBookof",
+   "audience": "tobd-RevelationBookof",
+   "timelineImmediate": "bsb-revelation-11",
+   "timelineBible": "bsb-revelation-11",
+   "setting": "tobd-Jerusalem"
   }
  }
 }

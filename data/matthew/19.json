@@ -243,31 +243,37 @@
       "history": [
         {
           "h": "Divorce Debates",
-          "t": "Rabbis argued over grounds for divorce, from only adultery to almost any reason."
+          "t": "Rabbis argued over grounds for divorce, from only adultery to almost any reason.",
+          "src": "tobd-Divorce"
         },
         {
           "h": "Wealth as Blessing",
-          "t": "Many saw wealth as a sign of God's favor, so the disciples were shocked."
+          "t": "Many saw wealth as a sign of God's favor, so the disciples were shocked.",
+          "src": "tobd-Riches"
         }
       ],
       "customs": [
         {
           "h": "Divorce Certificate",
-          "t": "A husband gave a written divorce certificate, which let the wife remarry."
+          "t": "A husband gave a written divorce certificate, which let the wife remarry.",
+          "src": "tobd-DivorceCertificateof"
         },
         {
           "h": "The Camel",
-          "t": "The camel was the largest animal in Galilee, so the image is deliberately absurd."
+          "t": "The camel was the largest animal in Galilee, so the image is deliberately absurd.",
+          "src": "tobd-Animals"
         }
       ],
       "archaeology": [
         {
           "h": "Marriage Papers",
-          "t": "Surviving first-century papyri include marriage contracts and divorce certificates."
+          "t": "Surviving first-century papyri include marriage contracts and divorce certificates.",
+          "src": "wiki-Babatha_archive"
         },
         {
           "h": "Al-Maghtas",
-          "t": "A site on the Jordan preserves ancient churches near the traditional baptism place."
+          "t": "A site on the Jordan preserves ancient churches near the traditional baptism place.",
+          "src": "wiki-Al-Maghtas"
         }
       ],
       "discussion": "Jesus told the rich young man to sell everything. Is that a rule for everyone, or a test for one person?",
@@ -333,6 +339,14 @@
         "slug": "jordan"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-Divorce",
+      "author": "tobd-MatthewGospelof",
+      "audience": "tobd-MatthewGospelof",
+      "timelineImmediate": "bsb-matthew-19",
+      "timelineBible": "bsb-matthew-19",
+      "setting": "tobd-JordanRiver"
+    }
   }
 }

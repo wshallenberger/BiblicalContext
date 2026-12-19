@@ -136,35 +136,42 @@
    "history": [
     {
      "h": "Tribal List",
-     "t": "Dan is omitted and Manasseh included, a difference from earlier lists."
+     "t": "Dan is omitted and Manasseh included, a difference from earlier lists.",
+     "src": "tobd-RevelationBookof"
     },
     {
      "h": "Feast of Tabernacles",
-     "t": "Celebrated with palm branches and shelters."
+     "t": "Celebrated with palm branches and shelters.",
+     "src": "tobd-TabernaclesFeastof"
     }
    ],
    "customs": [
     {
      "h": "Palm Branches",
-     "t": "Used in joyful processions."
+     "t": "Used in joyful processions.",
+     "src": "tobd-Branch"
     },
     {
      "h": "Washing Robes",
-     "t": "A symbol of cleansing."
+     "t": "A symbol of cleansing.",
+     "src": "tobd-CleannessandUncleannessRegulationsconcerning"
     }
    ],
    "archaeology": [
     {
      "h": "Palm Coins",
-     "t": "Coins from the Jewish revolt with palm branches."
+     "t": "Coins from the Jewish revolt with palm branches.",
+     "src": "wiki-Judaea_Capta_coinage"
     },
     {
      "h": "Seals",
-     "t": "Stamp seals from Israel."
+     "t": "Stamp seals from Israel.",
+     "src": "wiki-Seal_(emblem)"
     },
     {
      "h": "Seal Impressions",
-     "t": "Seals pressed into clay or wax marked ownership and protected documents; the seal of the living God on the foreheads of his servants (7:2-3) draws on this everyday practice."
+     "t": "Seals pressed into clay or wax marked ownership and protected documents; the seal of the living God on the foreheads of his servants (7:2-3) draws on this everyday practice.",
+     "src": "wiki-Bulla_(seal)"
     }
    ],
    "discussion": "John sees people from every nation in one worshiping crowd. How is my own community learning to welcome people from different backgrounds?",
@@ -231,6 +238,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Basilica_of_San_Vitale_-_Lamb_of_God_mosaic.jpg",
    "caption": "The Lamb of God in a starry wreath held by four angels, in the vault of the presbytery of San Vitale, Ravenna, built about AD 547. Revelation’s main name for Christ is the Lamb who was slain (5:6).",
    "credit": "Photo: Petar Milošević, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Seal",
+   "author": "tobd-RevelationBookof",
+   "audience": "tobd-RevelationBookof",
+   "timelineImmediate": "bsb-revelation-7",
+   "timelineBible": "bsb-revelation-7",
+   "setting": "tobd-Patmos"
   }
  }
 }

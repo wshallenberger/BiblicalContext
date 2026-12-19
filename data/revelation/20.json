@@ -128,35 +128,42 @@
    "history": [
     {
      "h": "Millennial Views",
-     "t": "Pre-, post-, and amillennial views each appear in church history."
+     "t": "Pre-, post-, and amillennial views each appear in church history.",
+     "src": "tobd-Millennium"
     },
     {
      "h": "Gog and Magog",
-     "t": "Symbolic of hostile nations in Jewish tradition."
+     "t": "Symbolic of hostile nations in Jewish tradition.",
+     "src": "tobd-Gog"
     }
    ],
    "customs": [
     {
      "h": "Books Opened",
-     "t": "Heavenly records of deeds."
+     "t": "Heavenly records of deeds.",
+     "src": "tobd-BookofLife"
     },
     {
      "h": "Lake of Fire",
-     "t": "A picture of final separation."
+     "t": "A picture of final separation.",
+     "src": "tobd-LakeofFire"
     }
    ],
    "archaeology": [
     {
      "h": "Dead Sea Scrolls War Scroll",
-     "t": "A text about the final battle."
+     "t": "A text about the final battle.",
+     "src": "wiki-War_of_the_Sons_of_Light_Against_the_Sons_of_Darkness"
     },
     {
      "h": "Roman Law Courts",
-     "t": "Judges sat on a raised platform."
+     "t": "Judges sat on a raised platform.",
+     "src": "wiki-Basilica"
     },
     {
      "h": "Pictures of the Last Judgment",
-     "t": "From medieval church doorways to Michelangelo’s Sistine Chapel, the great white throne of 20:11-15 became one of the most painted scenes in Christian art."
+     "t": "From medieval church doorways to Michelangelo’s Sistine Chapel, the great white throne of 20:11-15 became one of the most painted scenes in Christian art.",
+     "src": "wiki-Last_Judgment"
     }
    ],
    "discussion": "There are different views on the thousand years. How can I hold my view humbly and still be gracious to Christians who differ?",
@@ -223,6 +230,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Last_Judgement_(Michelangelo).jpg",
    "caption": "The Last Judgment by Michelangelo, painted on the altar wall of the Sistine Chapel in 1536-1541. Christ judges the dead, who rise from the earth, a picture of the great white throne of Revelation 20:11-15.",
    "credit": "Michelangelo (1536-1541), public domain / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Millennium",
+   "author": "tobd-RevelationBookof",
+   "audience": "tobd-RevelationBookof",
+   "timelineImmediate": "bsb-revelation-20",
+   "timelineBible": "bsb-revelation-20",
+   "setting": "tobd-Patmos"
   }
  }
 }

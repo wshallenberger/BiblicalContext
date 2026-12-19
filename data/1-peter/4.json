@@ -145,43 +145,52 @@
    "history": [
     {
      "h": "The Name Christian",
-     "t": "The name appears only three times in the New Testament (Acts 11:26; 26:28; 1 Peter 4:16). Tacitus says the crowd in Rome used it by AD 64 (Annals 15.44), and Pliny asked Trajan how to treat people brought before him for the name alone (Letters 10.96). Whether Peter's readers faced courts or mostly abuse from their neighbors is debated."
+     "t": "The name appears only three times in the New Testament (Acts 11:26; 26:28; 1 Peter 4:16). Tacitus says the crowd in Rome used it by AD 64 (Annals 15.44), and Pliny asked Trajan how to treat people brought before him for the name alone (Letters 10.96). Whether Peter's readers faced courts or mostly abuse from their neighbors is debated.",
+     "src": "tobd-Christian"
     },
     {
      "h": "Former Friends",
-     "t": "Peter says his readers once joined in debauchery, drunkenness and carousing (4:3), and that old friends now think it strange they will not and heap abuse on them (4:4). Meals and festivals were tied to the gods, so refusing to take part could look like disloyalty to friends and city."
+     "t": "Peter says his readers once joined in debauchery, drunkenness and carousing (4:3), and that old friends now think it strange they will not and heap abuse on them (4:4). Meals and festivals were tied to the gods, so refusing to take part could look like disloyalty to friends and city.",
+     "src": "tobd-PeterFirstLetterof"
     },
     {
      "h": "Judgment Begins at the House of God",
-     "t": "Peter says judgment begins with the family of God (4:17). Ezekiel 9:6 says it begins at the sanctuary, and Peter backs his point with Proverbs 11:31 (4:18)."
+     "t": "Peter says judgment begins with the family of God (4:17). Ezekiel 9:6 says it begins at the sanctuary, and Peter backs his point with Proverbs 11:31 (4:18).",
+     "src": "tobd-PeterFirstLetterof"
     }
    ],
    "customs": [
     {
      "h": "Drinking Parties and Processions",
-     "t": "Peter's list in 4:3 includes drunkenness and carousing. The Greek word for carousing (komos) was used for a noisy procession of revelers through the streets, often tied to a festival of a god."
+     "t": "Peter's list in 4:3 includes drunkenness and carousing. The Greek word for carousing (komos) was used for a noisy procession of revelers through the streets, often tied to a festival of a god.",
+     "src": "tobd-StrongDrink"
     },
     {
      "h": "Refiner's Fire",
-     "t": "The Greek word in 4:12 (purosis) means a burning, and the Greek Old Testament uses it of a refiner's furnace (Proverbs 27:21). Peter has already said that faith is tested like gold by fire (1:7)."
+     "t": "The Greek word in 4:12 (purosis) means a burning, and the Greek Old Testament uses it of a refiner's furnace (Proverbs 27:21). Peter has already said that faith is tested like gold by fire (1:7).",
+     "src": "tobd-Furnace"
     },
     {
      "h": "Hospitality",
-     "t": "Roman roadside inns had a poor reputation, so traveling Christians depended on believers' homes (see 3 John 5-8). Peter tells his readers to show hospitality to one another without grumbling (4:9)."
+     "t": "Roman roadside inns had a poor reputation, so traveling Christians depended on believers' homes (see 3 John 5-8). Peter tells his readers to show hospitality to one another without grumbling (4:9).",
+     "src": "tobd-Hospitality"
     }
    ],
    "archaeology": [
     {
      "h": "Pliny's Letter to Trajan",
-     "t": "About AD 112 Pliny, governor of Bithynia and Pontus (two of Peter's provinces), wrote to the emperor about people accused of being Christians. He says they met before dawn, sang a hymn to Christ as to a god, and promised to avoid crime. The letter is about fifty years after the usual date of 1 Peter."
+     "t": "About AD 112 Pliny, governor of Bithynia and Pontus (two of Peter's provinces), wrote to the emperor about people accused of being Christians. He says they met before dawn, sang a hymn to Christ as to a god, and promised to avoid crime. The letter is about fifty years after the usual date of 1 Peter.",
+     "src": "wiki-Pliny_the_Younger_on_Christians"
     },
     {
      "h": "Banquet Scenes",
-     "t": "Frescoes from Pompeii show guests reclining on couches at banquets while slaves serve them. Peter's readers had once joined in such revelry, and their old friends were surprised when they stopped (4:3-4)."
+     "t": "Frescoes from Pompeii show guests reclining on couches at banquets while slaves serve them. Peter's readers had once joined in such revelry, and their old friends were surprised when they stopped (4:3-4).",
+     "src": "wiki-Triclinium"
     },
     {
      "h": "Nero's Coins",
-     "t": "Coins show Nero as the young emperor in AD 54. The emperor is the king whom Peter tells believers to honor (2:17), and church tradition places Peter's death in Rome under Nero."
+     "t": "Coins show Nero as the young emperor in AD 54. The emperor is the king whom Peter tells believers to honor (2:17), and church tradition places Peter's death in Rome under Nero.",
+     "src": "wiki-Nero"
     }
    ],
    "discussion": "Peter says to rejoice when we share in Christ’s sufferings. How do I respond when I am mocked or misunderstood for my faith?",
@@ -254,6 +263,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ankara_Hac%C4%B1_Bayram_Mosque_Exterior_and_Augustus_Temple_in_2011_04.jpg",
    "caption": "The Hacı Bayram Mosque in Ankara, with the Temple of Augustus and Rome beside it. Ankara is the modern city on the site of ancient Ancyra, a leading city of Galatia, one of the provinces Peter names (1:1). Peter names no town, so Ancyra is only an example of the kind of city his readers lived in.",
    "credit": "Photo: Dosseman, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Banquet",
+   "author": "tobd-PeterFirstLetterof",
+   "audience": "tobd-PeterFirstLetterof",
+   "timelineImmediate": "bsb-1-peter-4",
+   "timelineBible": "bsb-1-peter-4",
+   "setting": "tobd-PeterFirstLetterof"
   }
  }
 }

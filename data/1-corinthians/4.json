@@ -149,11 +149,13 @@
       "history": [
         {
           "h": "Roman Triumph",
-          "t": "A general’s parade ended with captives, some of whom were executed. Paul says the apostles are at the end of the line."
+          "t": "A general’s parade ended with captives, some of whom were executed. Paul says the apostles are at the end of the line.",
+          "src": "tobd-CorinthiansFirstLettertothe"
         },
         {
           "h": "Timothy",
-          "t": "Paul’s young co-worker, who joined him in Acts 16, was sent ahead to Corinth."
+          "t": "Paul’s young co-worker, who joined him in Acts 16, was sent ahead to Corinth.",
+          "src": "tobd-TimothyPerson"
         }
       ],
       "customs": [
@@ -163,17 +165,20 @@
         },
         {
           "h": "Rod",
-          "t": "A disciplinary tool. A father might use it on a child."
+          "t": "A disciplinary tool. A father might use it on a child.",
+          "src": "tobd-FamilyLifeandRelations"
         }
       ],
       "archaeology": [
         {
           "h": "Corinth Theater",
-          "t": "A large theater and an arena in Corinth show the entertainment world Paul alludes to."
+          "t": "A large theater and an arena in Corinth show the entertainment world Paul alludes to.",
+          "src": "wiki-Ancient_Corinth"
         },
         {
           "h": "Grain Warehouses",
-          "t": "Storage buildings near the harbor remind us how important Corinth’s trade was."
+          "t": "Storage buildings near the harbor remind us how important Corinth’s trade was.",
+          "src": "wiki-Horreum"
         }
       ],
       "discussion": "Paul says the kingdom of God is not a matter of talk but of power. What is one area where my words are bigger than my life?",
@@ -251,6 +256,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lechaion_Road,_Corinth,_203065.jpg",
       "caption": "The Lechaion Road at Corinth, the paved street that led from the forum north to the harbor at Lechaion. The paving that survives is Roman, but not all of it dates from Paul's time.",
       "credit": "Photo: Zde, CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-CaesarsHousehold",
+      "author": "tobd-CorinthiansFirstLettertothe",
+      "audience": "tobd-CorinthiansFirstLettertothe",
+      "timelineImmediate": "bsb-1-corinthians-4",
+      "timelineBible": "bsb-1-corinthians-4",
+      "setting": "tobd-Corinth"
     }
   }
 }

@@ -453,31 +453,37 @@
       "history": [
         {
           "h": "Pilate",
-          "t": "Pilate governed Judea for about ten years and was known for harshness toward Jews."
+          "t": "Pilate governed Judea for about ten years and was known for harshness toward Jews.",
+          "src": "tobd-PilatePontius"
         },
         {
           "h": "Herod Antipas",
-          "t": "Antipas was in Jerusalem for Passover and had long wanted to see Jesus."
+          "t": "Antipas was in Jerusalem for Passover and had long wanted to see Jesus.",
+          "src": "tobd-HerodHerodianFamily"
         }
       ],
       "customs": [
         {
           "h": "Crucifixion",
-          "t": "Rome used it for slaves and rebels, a slow, public death meant to terrify."
+          "t": "Rome used it for slaves and rebels, a slow, public death meant to terrify.",
+          "src": "tobd-Crucifixion"
         },
         {
           "h": "Quick Burial",
-          "t": "Burial had to happen before the Sabbath began, so the women prepared spices later."
+          "t": "Burial had to happen before the Sabbath began, so the women prepared spices later.",
+          "src": "tobd-BurialBurialCustoms"
         }
       ],
       "archaeology": [
         {
           "h": "Heel Bone",
-          "t": "A crucified man's heel bone, with a nail, was found in a Jerusalem tomb in 1968."
+          "t": "A crucified man's heel bone, with a nail, was found in a Jerusalem tomb in 1968.",
+          "src": "wiki-Yohanan"
         },
         {
           "h": "Holy Sepulchre",
-          "t": "The church stands over the traditional sites of the cross and the tomb."
+          "t": "The church stands over the traditional sites of the cross and the tomb.",
+          "src": "wiki-Church_of_the_Holy_Sepulchre"
         }
       ],
       "discussion": "Pilate declared Jesus innocent three times and still gave in. Why do people go along with what they know is wrong?",
@@ -564,6 +570,14 @@
         "slug": "arimathea"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-Crucifixion",
+      "author": "tobd-LukeGospelof",
+      "audience": "tobd-LukeGospelof",
+      "timelineImmediate": "bsb-luke-23",
+      "timelineBible": "bsb-luke-23",
+      "setting": "tobd-Jerusalem"
+    }
   }
 }

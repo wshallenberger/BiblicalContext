@@ -309,31 +309,37 @@
       "history": [
         {
           "h": "Samaritans",
-          "t": "Jews and Samaritans were bitter rivals, split over worship and centuries of mistrust."
+          "t": "Jews and Samaritans were bitter rivals, split over worship and centuries of mistrust.",
+          "src": "tobd-Samaritans"
         },
         {
           "h": "Jericho Road",
-          "t": "It drops about 3,300 feet in 17 miles through rocky hills, a known haunt of robbers."
+          "t": "It drops about 3,300 feet in 17 miles through rocky hills, a known haunt of robbers.",
+          "src": "tobd-Adummim"
         }
       ],
       "customs": [
         {
           "h": "Passing By",
-          "t": "A priest or Levite touching a corpse became unclean, which may explain why they avoided him."
+          "t": "A priest or Levite touching a corpse became unclean, which may explain why they avoided him.",
+          "src": "tobd-PriestsandLevites"
         },
         {
           "h": "At His Feet",
-          "t": "Sitting at a teacher's feet was the place of a disciple, usually a man's role."
+          "t": "Sitting at a teacher's feet was the place of a disciple, usually a man's role.",
+          "src": "tobd-Disciple"
         }
       ],
       "archaeology": [
         {
           "h": "Jericho Road",
-          "t": "The old road still runs through desert canyons, with a traditional inn site along it."
+          "t": "The old road still runs through desert canyons, with a traditional inn site along it.",
+          "src": "wiki-Wadi_Qelt"
         },
         {
           "h": "Chorazin",
-          "t": "Its ruins include a black basalt synagogue, from a town Jesus warned."
+          "t": "Its ruins include a black basalt synagogue, from a town Jesus warned.",
+          "src": "wiki-Chorazin"
         }
       ],
       "discussion": "Jesus answered \"Who is my neighbor?\" by asking who acted as one. Who is hardest for you to see that way?",
@@ -437,6 +443,14 @@
       }
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
-    "biblePlacesRadius": 0.5
+    "biblePlacesRadius": 0.5,
+    "src": {
+      "custom": "tobd-PriestsandLevites",
+      "author": "tobd-LukeGospelof",
+      "audience": "tobd-LukeGospelof",
+      "timelineImmediate": "bsb-luke-10",
+      "timelineBible": "bsb-luke-10",
+      "setting": "tobd-Jerusalem"
+    }
   }
 }

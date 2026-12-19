@@ -256,31 +256,37 @@
       "history": [
         {
           "h": "Passover Eve",
-          "t": "The meal took place just before the feast."
+          "t": "The meal took place just before the feast.",
+          "src": "tobd-FeastsandFestivalsofIsrael"
         },
         {
           "h": "Plot to Betray",
-          "t": "The chief priests were looking for someone to hand Jesus over quietly."
+          "t": "The chief priests were looking for someone to hand Jesus over quietly.",
+          "src": "bsb-john-13"
         }
       ],
       "customs": [
         {
           "h": "Servant's Task",
-          "t": "Washing feet was the work of the lowest slave, not a teacher."
+          "t": "Washing feet was the work of the lowest slave, not a teacher.",
+          "src": "tobd-BatheBathing"
         },
         {
           "h": "Dipped Bread",
-          "t": "Giving a morsel to a guest honored him, which made the betrayal sharper."
+          "t": "Giving a morsel to a guest honored him, which made the betrayal sharper.",
+          "src": "tobd-Sop"
         }
       ],
       "archaeology": [
         {
           "h": "Mount Zion",
-          "t": "The traditional room, called the Cenacle, stands in the Crusader-era building."
+          "t": "The traditional room, called the Cenacle, stands in the Crusader-era building.",
+          "src": "wiki-Mount_Zion"
         },
         {
           "h": "Basins",
-          "t": "Stone and clay basins for foot washing are found in wealthy Jerusalem homes."
+          "t": "Stone and clay basins for foot washing are found in wealthy Jerusalem homes.",
+          "src": "wiki-Maundy_(foot_washing)"
         }
       ],
       "discussion": "Jesus washed the feet of the one who would betray Him. What does that say about love?",
@@ -334,6 +340,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
       "caption": "Present-day Mount Zion, Jerusalem",
       "credit": "Photo: Godot13 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Hospitality",
+      "author": "tobd-JohnGospelof",
+      "audience": "tobd-JohnGospelof",
+      "timelineImmediate": "bsb-john-13",
+      "timelineBible": "bsb-john-13",
+      "setting": "tobd-JohnGospelof"
     }
   }
 }

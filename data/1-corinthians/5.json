@@ -121,31 +121,37 @@
       "history": [
         {
           "h": "A Previous Letter",
-          "t": "Paul wrote earlier, telling them not to associate with immoral people (v.9), and they misunderstood."
+          "t": "Paul wrote earlier, telling them not to associate with immoral people (v.9), and they misunderstood.",
+          "src": "tobd-CorinthiansFirstLettertothe"
         },
         {
           "h": "Roman Law",
-          "t": "Cicero called this kind of union unheard of, and Roman law prohibited it."
+          "t": "Cicero called this kind of union unheard of, and Roman law prohibited it.",
+          "src": "tobd-CorinthiansFirstLettertothe"
         }
       ],
       "customs": [
         {
           "h": "Removing Yeast",
-          "t": "Before Passover, families searched the house with a lamp and removed all leaven."
+          "t": "Before Passover, families searched the house with a lamp and removed all leaven.",
+          "src": "tobd-UnleavenedBread"
         },
         {
           "h": "Excommunication",
-          "t": "The Jewish community could exclude a person. Paul asks the church to do the same."
+          "t": "The Jewish community could exclude a person. Paul asks the church to do the same.",
+          "src": "tobd-BanishBanishment"
         }
       ],
       "archaeology": [
         {
           "h": "Corinth Brothels",
-          "t": "Ancient writers described Corinth as a city of loose morals, and “to act like a Corinthian” was slang for immorality."
+          "t": "Ancient writers described Corinth as a city of loose morals, and “to act like a Corinthian” was slang for immorality.",
+          "src": "wiki-Acrocorinth"
         },
         {
           "h": "Temple of Aphrodite",
-          "t": "The hilltop above Corinth had an old temple of Aphrodite. Strabo says it had over a thousand temple slaves, but he describes the older Greek city, and scholars doubt that the Roman city had anything like it."
+          "t": "The hilltop above Corinth had an old temple of Aphrodite. Strabo says it had over a thousand temple slaves, but he describes the older Greek city, and scholars doubt that the Roman city had anything like it.",
+          "src": "wiki-Acrocorinth"
         }
       ],
       "discussion": "Paul says a little yeast works through the whole batch. What small thing, if ignored, could slowly spread in a community or in my own life?",
@@ -211,6 +217,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Fountain_of_Peirene_in_ancient_Corinth_on_6_April_2019.jpg",
       "caption": "The Fountain of Peirene at Corinth, a famous spring beside the forum. What stands today is mostly Roman and later rebuilding.",
       "credit": "Photo: George E. Koronaios, CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-UnleavenedBread",
+      "author": "tobd-CorinthiansFirstLettertothe",
+      "audience": "tobd-CorinthiansFirstLettertothe",
+      "timelineImmediate": "bsb-1-corinthians-5",
+      "timelineBible": "bsb-1-corinthians-5",
+      "setting": "tobd-Corinth"
     }
   }
 }

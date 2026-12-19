@@ -152,35 +152,42 @@
    "history": [
     {
      "h": "Triumph",
-     "t": "Rome’s triumphs showed victory over captured enemies."
+     "t": "Rome’s triumphs showed victory over captured enemies.",
+     "src": "wiki-Roman_triumph"
     },
     {
      "h": "Hallelujah",
-     "t": "Hebrew praise the Lord, found only in this chapter in the New Testament."
+     "t": "Hebrew praise the Lord, found only in this chapter in the New Testament.",
+     "src": "tobd-Hallelujah"
     }
    ],
    "customs": [
     {
      "h": "Wedding Feast",
-     "t": "A joyful feast lasting days."
+     "t": "A joyful feast lasting days.",
+     "src": "tobd-MealsSignificanceof"
     },
     {
      "h": "Fine Linen",
-     "t": "The clothing of the pure."
+     "t": "The clothing of the pure.",
+     "src": "tobd-ClothandClothManufacturing"
     }
    ],
    "archaeology": [
     {
      "h": "Arch of Titus",
-     "t": "Relief of the triumph of Titus in Rome."
+     "t": "Relief of the triumph of Titus in Rome.",
+     "src": "wiki-Arch_of_Titus"
     },
     {
      "h": "Wedding Frescoes",
-     "t": "Roman wedding scenes."
+     "t": "Roman wedding scenes.",
+     "src": "wiki-Cana"
     },
     {
      "h": "Triumphal Processions",
-     "t": "Roman reliefs and the Arch of Titus show generals riding in triumph; the rider on the white horse (19:11-16) is pictured as the true conqueror."
+     "t": "Roman reliefs and the Arch of Titus show generals riding in triumph; the rider on the white horse (19:11-16) is pictured as the true conqueror.",
+     "src": "wiki-Roman_triumph"
     }
    ],
    "discussion": "The bride’s linen is the righteous deeds of the saints. How do I think of my small acts of faithfulness?",
@@ -247,6 +254,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ghent_Altarpiece_-_Adoration_of_the_Mystic_Lamb.jpg",
    "caption": "The Adoration of the Mystic Lamb, the central panel of the Ghent Altarpiece by Jan and Hubert van Eyck, finished in 1432. Martyrs, prophets, apostles and saints gather around the Lamb on the altar, in the spirit of Revelation 5 and 7.",
    "credit": "Jan van Eyck (1432), public domain / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "wiki-Roman_triumph",
+   "author": "tobd-RevelationBookof",
+   "audience": "tobd-RevelationBookof",
+   "timelineImmediate": "bsb-revelation-19",
+   "timelineBible": "bsb-revelation-19",
+   "setting": "tobd-Patmos"
   }
  }
 }

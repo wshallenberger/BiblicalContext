@@ -306,31 +306,37 @@
       "history": [
         {
           "h": "Plot Widens",
-          "t": "The leaders also planned to kill Lazarus because many believed through him."
+          "t": "The leaders also planned to kill Lazarus because many believed through him.",
+          "src": "bsb-john-12"
         },
         {
           "h": "Greeks",
-          "t": "Gentile God-fearers came to worship at Passover."
+          "t": "Gentile God-fearers came to worship at Passover.",
+          "src": "tobd-GreeceGreek"
         }
       ],
       "customs": [
         {
           "h": "Perfume",
-          "t": "Nard was an imported perfume worth about a year's wages."
+          "t": "Nard was an imported perfume worth about a year's wages.",
+          "src": "tobd-Perfume"
         },
         {
           "h": "Palm Branches",
-          "t": "Palms were a national symbol, welcoming a hoped-for king."
+          "t": "Palms were a national symbol, welcoming a hoped-for king.",
+          "src": "tobd-Hosanna"
         }
       ],
       "archaeology": [
         {
           "h": "Nard Jars",
-          "t": "Alabaster flasks for costly perfume are found in Jerusalem tombs."
+          "t": "Alabaster flasks for costly perfume are found in Jerusalem tombs.",
+          "src": "wiki-Alabastron"
         },
         {
           "h": "Olivet Road",
-          "t": "The ancient road down the Mount of Olives into the city still survives in part."
+          "t": "The ancient road down the Mount of Olives into the city still survives in part.",
+          "src": "wiki-Mount_of_Olives"
         }
       ],
       "discussion": "Judas called Mary's gift a waste. What do we call wasteful that Jesus calls beautiful?",
@@ -407,6 +413,14 @@
         "slug": "jerusalem"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-Ointment",
+      "author": "tobd-JohnGospelof",
+      "audience": "tobd-JohnGospelof",
+      "timelineImmediate": "bsb-john-12",
+      "timelineBible": "bsb-john-12",
+      "setting": "tobd-OlivesMountof"
+    }
   }
 }

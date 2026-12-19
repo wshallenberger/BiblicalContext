@@ -295,31 +295,37 @@
       "history": [
         {
           "h": "Growing Crowds",
-          "t": "Large crowds followed Jesus toward Jerusalem, so He warns them of the cost."
+          "t": "Large crowds followed Jesus toward Jerusalem, so He warns them of the cost.",
+          "src": "bsb-luke-14"
         },
         {
           "h": "Herod's Building",
-          "t": "Herod's building projects made towers and big builds familiar, so counting the cost was concrete."
+          "t": "Herod's building projects made towers and big builds familiar, so counting the cost was concrete.",
+          "src": "tobd-HerodHerodianFamily"
         }
       ],
       "customs": [
         {
           "h": "Seating",
-          "t": "Seats nearest the host were places of honor, and guests competed for them."
+          "t": "Seats nearest the host were places of honor, and guests competed for them.",
+          "src": "tobd-Banquet"
         },
         {
           "h": "Repaying Meals",
-          "t": "A dinner was expected to be repaid, so inviting the poor broke the pattern."
+          "t": "A dinner was expected to be repaid, so inviting the poor broke the pattern.",
+          "src": "tobd-MealsSignificanceof"
         }
       ],
       "archaeology": [
         {
           "h": "Dining Rooms",
-          "t": "Wealthy homes in Jerusalem had dining rooms built for reclining guests."
+          "t": "Wealthy homes in Jerusalem had dining rooms built for reclining guests.",
+          "src": "wiki-Triclinium"
         },
         {
           "h": "Stone Jars",
-          "t": "Large stone jars, used for purity and wine, are common finds in Jewish homes."
+          "t": "Large stone jars, used for purity and wine, are common finds in Jewish homes.",
+          "src": "wiki-Stone_vessels_in_ancient_Judaea"
         }
       ],
       "discussion": "Jesus says we must \"hate\" family to follow Him. What do you think He means?",
@@ -373,6 +379,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
       "caption": "Present-day On the road to Jerusalem",
       "credit": "Photo: Godot13 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Banquet",
+      "author": "tobd-LukeGospelof",
+      "audience": "tobd-LukeGospelof",
+      "timelineImmediate": "bsb-luke-14",
+      "timelineBible": "bsb-luke-14",
+      "setting": "tobd-LukeGospelof"
     }
   }
 }

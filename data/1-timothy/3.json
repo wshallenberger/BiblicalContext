@@ -133,31 +133,37 @@
    "history": [
     {
      "h": "Elders and Overseers",
-     "t": "In Acts 20:17 and 20:28 Paul calls the same Ephesian leaders \"elders\" and \"overseers,\" and Titus 1:5-7 uses the two words for the same office. Here (3:1-7) he lists what an overseer must be. The letter does not say how many served in a church or how their work was divided."
+     "t": "In Acts 20:17 and 20:28 Paul calls the same Ephesian leaders \"elders\" and \"overseers,\" and Titus 1:5-7 uses the two words for the same office. Here (3:1-7) he lists what an overseer must be. The letter does not say how many served in a church or how their work was divided.",
+     "src": "tobd-Elder"
     },
     {
      "h": "Deacons",
-     "t": "The Greek word diakonos means servant. Paul uses it of Phoebe in Romans 16:1, and Philippians 1:1 greets the \"overseers and deacons\" together. First Timothy 3:8-13 gives their qualifications but not their duties."
+     "t": "The Greek word diakonos means servant. Paul uses it of Phoebe in Romans 16:1, and Philippians 1:1 greets the \"overseers and deacons\" together. First Timothy 3:8-13 gives their qualifications but not their duties.",
+     "src": "tobd-DeaconDeaconess"
     }
    ],
    "customs": [
     {
      "h": "One Wife",
-     "t": "\"The husband of one wife\" (3:2) is debated. The Greek says literally \"of one woman a man.\" It may mean faithful to one spouse, no polygamy, not remarried after divorce, or not remarried after a wife's death. First Timothy 5:9 uses the matching phrase for widows, \"the wife of one husband.\""
+     "t": "\"The husband of one wife\" (3:2) is debated. The Greek says literally \"of one woman a man.\" It may mean faithful to one spouse, no polygamy, not remarried after divorce, or not remarried after a wife's death. First Timothy 5:9 uses the matching phrase for widows, \"the wife of one husband.\"",
+     "src": "tobd-TimothyFirstLetterto"
     },
     {
      "h": "Household Management",
-     "t": "Paul says a man who cannot manage his own household well cannot care for God's church (3:4-5). Churches met in homes (Romans 16:5; 1 Corinthians 16:19), and 3:15 calls the church the household of God."
+     "t": "Paul says a man who cannot manage his own household well cannot care for God's church (3:4-5). Churches met in homes (Romans 16:5; 1 Corinthians 16:19), and 3:15 calls the church the household of God.",
+     "src": "tobd-CaesarsHousehold"
     }
    ],
    "archaeology": [
     {
      "h": "House Church at Dura-Europos",
-     "t": "At Dura-Europos in Syria a private house was altered in the AD 230s as a Christian meeting place, with a hall and a room used for baptism. It is nearly two centuries after Paul, and it is the earliest Christian building identified so far, but it shows how an ordinary house could serve a congregation."
+     "t": "At Dura-Europos in Syria a private house was altered in the AD 230s as a Christian meeting place, with a hall and a room used for baptism. It is nearly two centuries after Paul, and it is the earliest Christian building identified so far, but it shows how an ordinary house could serve a congregation.",
+     "src": "wiki-Dura-Europos_church"
     },
     {
      "h": "House Churches",
-     "t": "Later Latin writers called such a house a domus ecclesiae, \"house of the church.\" The New Testament speaks of churches in homes (Romans 16:5; 1 Corinthians 16:19; Colossians 4:15; Philemon 2), but archaeology has found few clear examples from the 1st century."
+     "t": "Later Latin writers called such a house a domus ecclesiae, \"house of the church.\" The New Testament speaks of churches in homes (Romans 16:5; 1 Corinthians 16:19; Colossians 4:15; Philemon 2), but archaeology has found few clear examples from the 1st century.",
+     "src": "wiki-House_church"
     }
    ],
    "discussion": "Paul stresses character over gifts. What qualities do I look for in a leader, and what would my friends say I need to build?",
@@ -223,6 +229,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christ_Healing_the_Paralytic_-_Dura-Europos_circa_232.jpg",
    "caption": "Christ healing the paralytic, painted in the baptistery of the house church at Dura-Europos in Syria in the 3rd century, before the city fell in AD 256. It is far later than 1 Timothy, but it shows a household remodeled for Christian worship.",
    "credit": "Photo: Yale University Art Gallery, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Overseer",
+   "author": "tobd-TimothyFirstLetterto",
+   "audience": "tobd-TimothyFirstLetterto",
+   "timelineImmediate": "bsb-1-timothy-3",
+   "timelineBible": "bsb-1-timothy-3",
+   "setting": "tobd-Ephesus"
   }
  }
 }

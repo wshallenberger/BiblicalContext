@@ -321,31 +321,37 @@
       "history": [
         {
           "h": "Borderlands",
-          "t": "The border region mixed Jews and Samaritans, who normally kept their distance."
+          "t": "The border region mixed Jews and Samaritans, who normally kept their distance.",
+          "src": "tobd-Samaritans"
         },
         {
           "h": "Kingdom Hopes",
-          "t": "Many expected the kingdom with signs and force, so Jesus' answer surprised them."
+          "t": "Many expected the kingdom with signs and force, so Jesus' answer surprised them.",
+          "src": "bsb-luke-17"
         }
       ],
       "customs": [
         {
           "h": "Priest Check",
-          "t": "A priest had to declare a leper clean, so going to him meant trusting before healing."
+          "t": "A priest had to declare a leper clean, so going to him meant trusting before healing.",
+          "src": "tobd-LeperLeprosy"
         },
         {
           "h": "Lepers' Distance",
-          "t": "Lepers had to stay away and call out \"unclean,\" so these men stood far off."
+          "t": "Lepers had to stay away and call out \"unclean,\" so these men stood far off.",
+          "src": "tobd-LeperLeprosy"
         }
       ],
       "archaeology": [
         {
           "h": "Mount Gerizim",
-          "t": "Ruins on the mountain show the Samaritans' rival place of worship."
+          "t": "Ruins on the mountain show the Samaritans' rival place of worship.",
+          "src": "wiki-Mount_Gerizim"
         },
         {
           "h": "Sebaste",
-          "t": "Herod rebuilt Samaria as Sebaste, and its Roman ruins still stand."
+          "t": "Herod rebuilt Samaria as Sebaste, and its Roman ruins still stand.",
+          "src": "wiki-Sebastia,_Nablus"
         }
       ],
       "discussion": "Ten were healed and only one came back to thank Him. Does gratitude matter to God, or only to us?",
@@ -399,6 +405,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/View_from_the_Mount_of_Beatitudes,_2019_(04).jpg",
       "caption": "Present-day Between Samaria and Galilee",
       "credit": "Photo: Bahnfrend / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-LeperLeprosy",
+      "author": "tobd-LukeGospelof",
+      "audience": "tobd-LukeGospelof",
+      "timelineImmediate": "bsb-luke-17",
+      "timelineBible": "bsb-luke-17",
+      "setting": "tobd-LukeGospelof"
     }
   }
 }

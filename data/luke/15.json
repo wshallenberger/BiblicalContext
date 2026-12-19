@@ -265,31 +265,37 @@
       "history": [
         {
           "h": "Tax Collectors and Sinners",
-          "t": "Respectable society kept tax collectors and notorious sinners at a distance."
+          "t": "Respectable society kept tax collectors and notorious sinners at a distance.",
+          "src": "tobd-TaxCollector"
         },
         {
           "h": "Scattered Jews",
-          "t": "Many Jews lived across the Mediterranean, so a son might wander far into foreign lands."
+          "t": "Many Jews lived across the Mediterranean, so a son might wander far into foreign lands.",
+          "src": "tobd-DiasporaoftheJews"
         }
       ],
       "customs": [
         {
           "h": "Dividing Estates",
-          "t": "A father rarely divided his estate while alive, so the younger son's request was an insult."
+          "t": "A father rarely divided his estate while alive, so the younger son's request was an insult.",
+          "src": "wiki-Parable_of_the_Prodigal_Son"
         },
         {
           "h": "Running Father",
-          "t": "Dignified older men didn't run, so the father's sprint broke every social rule."
+          "t": "Dignified older men didn't run, so the father's sprint broke every social rule.",
+          "src": "wiki-Parable_of_the_Prodigal_Son"
         }
       ],
       "archaeology": [
         {
           "h": "Silver Drachma",
-          "t": "Silver drachmas like the lost coin were worth about a day's wage."
+          "t": "Silver drachmas like the lost coin were worth about a day's wage.",
+          "src": "wiki-Ancient_drachma"
         },
         {
           "h": "Sheepfolds",
-          "t": "Stone sheepfolds still dot the Judean hills, where flocks spent the night."
+          "t": "Stone sheepfolds still dot the Judean hills, where flocks spent the night.",
+          "src": "wiki-Pen_(enclosure)"
         }
       ],
       "discussion": "The older brother did everything right, yet felt shut out. Why does Jesus leave his ending open?",
@@ -343,6 +349,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
       "caption": "Present-day On the road to Jerusalem",
       "credit": "Photo: Godot13 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "wiki-Parable_of_the_Prodigal_Son",
+      "author": "tobd-LukeGospelof",
+      "audience": "tobd-LukeGospelof",
+      "timelineImmediate": "bsb-luke-15",
+      "timelineBible": "bsb-luke-15",
+      "setting": "tobd-LukeGospelof"
     }
   }
 }

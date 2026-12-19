@@ -141,31 +141,37 @@
       "history": [
         {
           "h": "Rival Teachers",
-          "t": "They arrived with letters and credentials and questioned Paul."
+          "t": "They arrived with letters and credentials and questioned Paul.",
+          "src": "tobd-CorinthiansSecondLettertothe"
         },
         {
           "h": "Moses’ Veil",
-          "t": "Moses covered his face after speaking with God, and Paul says the glory was fading."
+          "t": "Moses covered his face after speaking with God, and Paul says the glory was fading.",
+          "src": "tobd-Moses"
         }
       ],
       "customs": [
         {
           "h": "Letters",
-          "t": "A letter of introduction was a basic form of trust in the Roman world."
+          "t": "A letter of introduction was a basic form of trust in the Roman world.",
+          "src": "tobd-LetterWritingAncient"
         },
         {
           "h": "Veiling",
-          "t": "Jews read Moses in the synagogue, and Paul says a veil lies over their reading."
+          "t": "Jews read Moses in the synagogue, and Paul says a veil lies over their reading.",
+          "src": "tobd-Moses"
         }
       ],
       "archaeology": [
         {
           "h": "Tablets of the Law",
-          "t": "Stone tablets from antiquity illustrate what “written on stone” meant."
+          "t": "Stone tablets from antiquity illustrate what “written on stone” meant.",
+          "src": "wiki-Tablets_of_Stone"
         },
         {
           "h": "Corinth Synagogue Lintel",
-          "t": "A stone from Corinth bears the inscription “Synagogue of the Hebrews,” perhaps from a later period."
+          "t": "A stone from Corinth bears the inscription “Synagogue of the Hebrews,” perhaps from a later period.",
+          "src": "wiki-Ancient_Corinth"
         }
       ],
       "discussion": "Paul says we are being transformed from one degree of glory to another. In what area of my life do I sense that God is changing me?",
@@ -244,6 +250,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Sinai_BW_4.jpg",
       "caption": "Jebel Musa in the Sinai, the traditional Mount Sinai (Horeb). The exact site is not certain.",
       "credit": "Photo: Berthold Werner, CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-LetterWritingAncient",
+      "author": "tobd-CorinthiansSecondLettertothe",
+      "audience": "tobd-CorinthiansSecondLettertothe",
+      "timelineImmediate": "bsb-2-corinthians-3",
+      "timelineBible": "bsb-2-corinthians-3",
+      "setting": "tobd-Corinth"
     }
   }
 }

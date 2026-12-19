@@ -241,31 +241,37 @@
       "history": [
         {
           "h": "Roman Damascus",
-          "t": "Damascus was a major caravan city, then under Nabataean King Aretas IV."
+          "t": "Damascus was a major caravan city, then under Nabataean King Aretas IV.",
+          "src": "tobd-Damascus"
         },
         {
           "h": "Saul of Tarsus",
-          "t": "A Pharisee trained under Gamaliel and a Roman citizen from birth."
+          "t": "A Pharisee trained under Gamaliel and a Roman citizen from birth.",
+          "src": "tobd-PaultheApostle"
         }
       ],
       "customs": [
         {
           "h": "Three Days Blind",
-          "t": "Saul neither ate nor drank for three days, a sign of shock and repentance."
+          "t": "Saul neither ate nor drank for three days, a sign of shock and repentance.",
+          "src": "bsb-acts-9"
         },
         {
           "h": "Tanners",
-          "t": "Their work was unclean, so Simon's trade put him at the edge of society."
+          "t": "Their work was unclean, so Simon's trade put him at the edge of society.",
+          "src": "tobd-TannedTannerTanning"
         }
       ],
       "archaeology": [
         {
           "h": "Straight Street",
-          "t": "The Roman main street (Via Recta) still runs through Damascus's old city."
+          "t": "The Roman main street (Via Recta) still runs through Damascus's old city.",
+          "src": "wiki-Straight_Street"
         },
         {
           "h": "Jaffa Tanneries",
-          "t": "Tanning pits near the sea at Joppa have been uncovered."
+          "t": "Tanning pits near the sea at Joppa have been uncovered.",
+          "src": "wiki-Jaffa"
         }
       ],
       "discussion": "Ananias was afraid but went anyway. When has obedience felt risky to you, and what happened when you went?",
@@ -385,6 +391,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Damascus_Straight_Street_and_East_Gate_8193.jpg",
       "caption": "The main east-west street of Roman Damascus (today Bab Sharqi Street), the \"Street called Straight\" of Acts 9:11, with the Roman east gate.",
       "credit": "Photo: Dosseman, CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Sanhedrin",
+      "author": "tobd-ActsoftheApostlesBookofthe",
+      "audience": "tobd-ActsoftheApostlesBookofthe",
+      "timelineImmediate": "bsb-acts-9",
+      "timelineBible": "bsb-acts-9",
+      "setting": "tobd-Damascus"
     }
   }
 }

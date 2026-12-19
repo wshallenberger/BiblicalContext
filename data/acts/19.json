@@ -232,31 +232,37 @@
       "history": [
         {
           "h": "Artemis of Ephesus",
-          "t": "Her temple drew pilgrims and made the city a center of trade."
+          "t": "Her temple drew pilgrims and made the city a center of trade.",
+          "src": "tobd-Ephesus"
         },
         {
           "h": "Asiarchs",
-          "t": "Officials of the province who sponsored games, some of them Paul's friends."
+          "t": "Officials of the province who sponsored games, some of them Paul's friends.",
+          "src": "tobd-Asiarch"
         }
       ],
       "customs": [
         {
           "h": "Magic Books",
-          "t": "Spells were written on scrolls and sold for high prices."
+          "t": "Spells were written on scrolls and sold for high prices.",
+          "src": "tobd-Magic"
         },
         {
           "h": "Silver Shrines",
-          "t": "Craftsmen sold small silver models of the goddess's temple."
+          "t": "Craftsmen sold small silver models of the goddess's temple.",
+          "src": "tobd-Silversmith"
         }
       ],
       "archaeology": [
         {
           "h": "Great Theater",
-          "t": "The theater held about 24,000 people, where the riot ended."
+          "t": "The theater held about 24,000 people, where the riot ended.",
+          "src": "wiki-Ephesus"
         },
         {
           "h": "Temple of Artemis",
-          "t": "Only a lone column remains of the great temple."
+          "t": "Only a lone column remains of the great temple.",
+          "src": "wiki-Temple_of_Artemis"
         }
       ],
       "discussion": "The Ephesians burned valuable scrolls to follow Jesus. What do we hold onto that has more of a hold on us than we admit?",
@@ -330,6 +336,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Theatre_of_Ephesus_2024.jpg",
       "caption": "The Great Theater at Ephesus, which held some 24,000 people and is the setting of the riot of Acts 19:29-41.",
       "credit": "Photo: Furkan Akkurt, CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Ephesus",
+      "author": "tobd-ActsoftheApostlesBookofthe",
+      "audience": "tobd-ActsoftheApostlesBookofthe",
+      "timelineImmediate": "bsb-acts-19",
+      "timelineBible": "bsb-acts-19",
+      "setting": "tobd-Ephesus"
     }
   }
 }

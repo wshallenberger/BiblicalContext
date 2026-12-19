@@ -345,31 +345,37 @@
       "history": [
         {
           "h": "Centurions",
-          "t": "Centurions led about 100 soldiers, and this Gentile had won over Capernaum's Jewish elders."
+          "t": "Centurions led about 100 soldiers, and this Gentile had won over Capernaum's Jewish elders.",
+          "src": "tobd-Centurion"
         },
         {
           "h": "John in Prison",
-          "t": "John asked from prison, where Herod Antipas had locked him up for rebuking him."
+          "t": "John asked from prison, where Herod Antipas had locked him up for rebuking him.",
+          "src": "tobd-HerodHerodianFamily"
         }
       ],
       "customs": [
         {
           "h": "Open Bier",
-          "t": "The dead were carried on an open bier and buried the same day, followed by mourners."
+          "t": "The dead were carried on an open bier and buried the same day, followed by mourners.",
+          "src": "tobd-BurialBurialCustoms"
         },
         {
           "h": "Reclining",
-          "t": "Guests reclined at meals with feet to the side, so the woman could reach Jesus' feet."
+          "t": "Guests reclined at meals with feet to the side, so the woman could reach Jesus' feet.",
+          "src": "tobd-MealsSignificanceof"
         }
       ],
       "archaeology": [
         {
           "h": "Capernaum",
-          "t": "Basalt foundations lie under the later synagogue, fitting the centurion's gift."
+          "t": "Basalt foundations lie under the later synagogue, fitting the centurion's gift.",
+          "src": "wiki-Capernaum"
         },
         {
           "h": "Alabaster Flask",
-          "t": "Small perfume flasks like the woman's are common finds from first-century sites."
+          "t": "Small perfume flasks like the woman's are common finds from first-century sites.",
+          "src": "wiki-Alabastron"
         }
       ],
       "discussion": "John asked from prison, \"Are You the one?\" Can honest doubt live alongside real faith?",
@@ -445,6 +451,14 @@
       }
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
-    "biblePlacesRadius": 0.5
+    "biblePlacesRadius": 0.5,
+    "src": {
+      "custom": "tobd-BurialBurialCustoms",
+      "author": "tobd-LukeGospelof",
+      "audience": "tobd-LukeGospelof",
+      "timelineImmediate": "bsb-luke-7",
+      "timelineBible": "bsb-luke-7",
+      "setting": "tobd-Nain"
+    }
   }
 }

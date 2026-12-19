@@ -141,31 +141,37 @@
       "history": [
         {
           "h": "The Dead Sea Scrolls",
-          "t": "They were stored in clay jars in caves near Qumran, hidden for nearly two thousand years."
+          "t": "They were stored in clay jars in caves near Qumran, hidden for nearly two thousand years.",
+          "src": "tobd-DeadSeaScrolls"
         },
         {
           "h": "Paul’s Hardships",
-          "t": "He lists beatings, shipwrecks, and prison in chapter 11."
+          "t": "He lists beatings, shipwrecks, and prison in chapter 11.",
+          "src": "tobd-PaultheApostle"
         }
       ],
       "customs": [
         {
           "h": "Clay Lamps and Jars",
-          "t": "Cheap, breakable, and disposable. They show how plain the vessel is compared to what it holds."
+          "t": "Cheap, breakable, and disposable. They show how plain the vessel is compared to what it holds.",
+          "src": "tobd-LampLampstand"
         },
         {
           "h": "Triumphal Armor",
-          "t": "Paul’s picture of being “struck down but not destroyed” sounds like a gladiator."
+          "t": "Paul’s picture of being “struck down but not destroyed” sounds like a gladiator.",
+          "src": "tobd-ArmorandWeapons"
         }
       ],
       "archaeology": [
         {
           "h": "Qumran Jars",
-          "t": "Large cylindrical jars from Qumran, in which scrolls were stored."
+          "t": "Large cylindrical jars from Qumran, in which scrolls were stored.",
+          "src": "wiki-Qumran"
         },
         {
           "h": "Corinthian Pottery",
-          "t": "Locally made oil jars and lamps are common finds in Corinth."
+          "t": "Locally made oil jars and lamps are common finds in Corinth.",
+          "src": "wiki-Pottery_of_ancient_Greece"
         }
       ],
       "discussion": "Paul says the power belongs to God, not to us. What weakness in my life might God want to use to show his power?",
@@ -235,6 +241,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Storage_jars,_Qumran,_2019_(01).jpg",
       "caption": "Storage jars of the type used for the Dead Sea Scrolls, on display at Qumran. Paul says the gospel is a treasure that he and his team carry \"in jars of clay\" (2 Corinthians 4:7). These jars belonged to the Dead Sea community in Judea, not to Paul's world.",
       "credit": "Photo: Bahnfrend, CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Pottery",
+      "author": "tobd-CorinthiansSecondLettertothe",
+      "audience": "tobd-CorinthiansSecondLettertothe",
+      "timelineImmediate": "bsb-2-corinthians-4",
+      "timelineBible": "bsb-2-corinthians-4",
+      "setting": "tobd-Corinth"
     }
   }
 }

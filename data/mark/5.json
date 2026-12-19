@@ -286,31 +286,37 @@
       "history": [
         {
           "h": "Decapolis",
-          "t": "A league of ten Greek cities east of Galilee, where Gentiles lived."
+          "t": "A league of ten Greek cities east of Galilee, where Gentiles lived.",
+          "src": "tobd-Decapolis"
         },
         {
           "h": "Legion",
-          "t": "A Roman legion was five to six thousand soldiers."
+          "t": "A Roman legion was five to six thousand soldiers.",
+          "src": "tobd-Legion"
         }
       ],
       "customs": [
         {
           "h": "Tombs",
-          "t": "Hillside caves served as tombs, and touching the dead made one unclean."
+          "t": "Hillside caves served as tombs, and touching the dead made one unclean.",
+          "src": "tobd-BurialBurialCustoms"
         },
         {
           "h": "Bleeding",
-          "t": "A woman with a flow of blood was ritually unclean and kept apart."
+          "t": "A woman with a flow of blood was ritually unclean and kept apart.",
+          "src": "tobd-BloodFlowof"
         }
       ],
       "archaeology": [
         {
           "h": "Kursi",
-          "t": "A Byzantine monastery at Kursi marks the traditional site of the pigs."
+          "t": "A Byzantine monastery at Kursi marks the traditional site of the pigs.",
+          "src": "wiki-Kursi,_Sea_of_Galilee"
         },
         {
           "h": "Rock Tombs",
-          "t": "Cave tombs cut into hillsides are common around the lake."
+          "t": "Cave tombs cut into hillsides are common around the lake.",
+          "src": "wiki-Rock-cut_tomb"
         }
       ],
       "discussion": "The healed man wanted to go with Jesus, but was told to go home. When is staying the harder calling?",
@@ -364,6 +370,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gadara,_Jordan_(34420510671).jpg",
       "caption": "Present-day Gadara, Jordan",
       "credit": "Photo: Carole Raddato / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-BurialBurialCustoms",
+      "author": "tobd-MarkGospelof",
+      "audience": "tobd-MarkGospelof",
+      "timelineImmediate": "bsb-mark-5",
+      "timelineBible": "bsb-mark-5",
+      "setting": "tobd-GadaraGadarenes"
     }
   }
 }

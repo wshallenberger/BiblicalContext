@@ -371,31 +371,37 @@
       "history": [
         {
           "h": "Jericho",
-          "t": "It was a rich tax and trade center, so its chief tax collector was wealthy."
+          "t": "It was a rich tax and trade center, so its chief tax collector was wealthy.",
+          "src": "tobd-Jericho"
         },
         {
           "h": "Archelaus",
-          "t": "Herod's son traveled to Rome to claim a kingdom, much like the nobleman in the story."
+          "t": "Herod's son traveled to Rome to claim a kingdom, much like the nobleman in the story.",
+          "src": "tobd-HerodHerodianFamily"
         }
       ],
       "customs": [
         {
           "h": "Tax Farming",
-          "t": "Chief tax collectors bought the right to collect for Rome and kept the extra."
+          "t": "Chief tax collectors bought the right to collect for Rome and kept the extra.",
+          "src": "tobd-TaxCollector"
         },
         {
           "h": "Cloaks on the Road",
-          "t": "Spreading cloaks on the road honored a king, as when Jehu was crowned."
+          "t": "Spreading cloaks on the road honored a king, as when Jehu was crowned.",
+          "src": "tobd-Clothing"
         }
       ],
       "archaeology": [
         {
           "h": "Herod's Jericho",
-          "t": "Excavated winter palaces near Jericho show how rich the town was."
+          "t": "Excavated winter palaces near Jericho show how rich the town was.",
+          "src": "wiki-Hasmonean_and_Herodian_royal_winter_palaces"
         },
         {
           "h": "Mount of Olives",
-          "t": "Jewish burial caves cover the slope that looks over the temple area."
+          "t": "Jewish burial caves cover the slope that looks over the temple area.",
+          "src": "wiki-Mount_of_Olives"
         }
       ],
       "discussion": "Zacchaeus gave away half his goods after meeting Jesus, though no one asked. What does real change look like?",
@@ -500,6 +506,14 @@
         "slug": "jericho-2"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-TaxCollector",
+      "author": "tobd-LukeGospelof",
+      "audience": "tobd-LukeGospelof",
+      "timelineImmediate": "bsb-luke-19",
+      "timelineBible": "bsb-luke-19",
+      "setting": "tobd-OlivesMountof"
+    }
   }
 }

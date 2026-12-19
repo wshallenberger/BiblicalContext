@@ -208,31 +208,37 @@
       "history": [
         {
           "h": "Sadducees and Pharisees",
-          "t": "The two parties disagreed on resurrection, angels and spirits."
+          "t": "The two parties disagreed on resurrection, angels and spirits.",
+          "src": "tobd-Sadducees"
         },
         {
           "h": "Ananias",
-          "t": "The high priest from AD 47 to 59 was known for greed and violence."
+          "t": "The high priest from AD 47 to 59 was known for greed and violence.",
+          "src": "tobd-Ananias"
         }
       ],
       "customs": [
         {
           "h": "Oath of the Forty",
-          "t": "They bound themselves by a curse to fast until Paul was dead."
+          "t": "They bound themselves by a curse to fast until Paul was dead.",
+          "src": "tobd-Oath"
         },
         {
           "h": "Night March",
-          "t": "The escort left at the third hour of the night, about nine."
+          "t": "The escort left at the third hour of the night, about nine.",
+          "src": "tobd-Night"
         }
       ],
       "archaeology": [
         {
           "h": "Herod's Palace",
-          "t": "The Caesarea palace where Paul was held has been excavated on the shore."
+          "t": "The Caesarea palace where Paul was held has been excavated on the shore.",
+          "src": "wiki-Herod's_Palace_(Jerusalem)"
         },
         {
           "h": "Via Maris",
-          "t": "The coastal road past Antipatris was a major Roman highway."
+          "t": "The coastal road past Antipatris was a major Roman highway.",
+          "src": "wiki-Via_Maris"
         }
       ],
       "discussion": "The Lord stood by Paul in the night and said, \"Take courage.\" When has an encouragement arrived just when it was needed?",
@@ -323,6 +329,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Western_Wall_of_Temple_Mount,_Jerusalem_(49821361562).jpg",
       "caption": "Herodian stones of the Temple Mount’s western retaining wall, Jerusalem.",
       "credit": "Photo: Lodo, CC BY-SA 2.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Sadducees",
+      "author": "tobd-ActsoftheApostlesBookofthe",
+      "audience": "tobd-ActsoftheApostlesBookofthe",
+      "timelineImmediate": "bsb-acts-23",
+      "timelineBible": "bsb-acts-23",
+      "setting": "tobd-Jerusalem"
     }
   }
 }

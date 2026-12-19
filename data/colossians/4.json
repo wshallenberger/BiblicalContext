@@ -141,31 +141,37 @@
    "history": [
     {
      "h": "Luke and Mark",
-     "t": "Luke is called the beloved physician (4:14). Mark, the cousin of Barnabas (4:10), is usually identified with John Mark, who left Paul and Barnabas in Acts 13:13."
+     "t": "Luke is called the beloved physician (4:14). Mark, the cousin of Barnabas (4:10), is usually identified with John Mark, who left Paul and Barnabas in Acts 13:13.",
+     "src": "tobd-MarkJohn"
     },
     {
      "h": "Letter from Laodicea",
-     "t": "Paul does not say what this letter was. Suggestions are a lost letter, Ephesians as a circular letter, or Philemon. A Latin “Epistle to the Laodiceans” exists, but it is a much later patchwork of Paul’s phrases."
+     "t": "Paul does not say what this letter was. Suggestions are a lost letter, Ephesians as a circular letter, or Philemon. A Latin “Epistle to the Laodiceans” exists, but it is a much later patchwork of Paul’s phrases.",
+     "src": "tobd-ColossiansLettertothe"
     }
    ],
    "customs": [
     {
      "h": "Salt",
-     "t": "Salt gave food flavor and kept it from spoiling, so speech “seasoned with salt” (4:6) can mean words that are both pleasant and sound."
+     "t": "Salt gave food flavor and kept it from spoiling, so speech “seasoned with salt” (4:6) can mean words that are both pleasant and sound.",
+     "src": "tobd-CovenantofSalt"
     },
     {
      "h": "Reading Aloud",
-     "t": "Most people heard letters read in groups."
+     "t": "Most people heard letters read in groups.",
+     "src": "tobd-Education"
     }
    ],
    "archaeology": [
     {
      "h": "Laodicea’s Water",
-     "t": "Laodicea had no good spring of its own and brought its water in by pipe. Pipes found there carry heavy lime scale, a sign of the mineral-rich water of the valley."
+     "t": "Laodicea had no good spring of its own and brought its water in by pipe. Pipes found there carry heavy lime scale, a sign of the mineral-rich water of the valley.",
+     "src": "wiki-Laodicea_on_the_Lycus"
     },
     {
      "h": "Ancient Letters",
-     "t": "No papyrus letter from Colossae is known. Papyri from Egypt show the usual shape: sender, greeting, thanks, body, closing greetings, and a last line in the writer’s own hand, as in 4:18."
+     "t": "No papyrus letter from Colossae is known. Papyri from Egypt show the usual shape: sender, greeting, thanks, body, closing greetings, and a last line in the writer’s own hand, as in 4:18.",
+     "src": "wiki-Oxyrhynchus_Papyri"
     }
    ],
    "discussion": "Paul asks for prayer for an open door. Where do I need to ask for a door to open, and where do I need to walk through one?",
@@ -253,6 +259,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Laodikeia_ad_Lycum_Caracalla_Nympheum_4776.jpg",
    "caption": "A monumental fountain at the corner of Syria Street and Stadium Street in Laodicea, dedicated to the emperor Caracalla (AD 212-217), long after Paul. Laodicea had no good spring of its own and brought its water in by pipe.",
    "credit": "Photo: Dosseman, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-LetterWritingAncient",
+   "author": "tobd-ColossiansLettertothe",
+   "audience": "tobd-ColossiansLettertothe",
+   "timelineImmediate": "bsb-colossians-4",
+   "timelineBible": "bsb-colossians-4",
+   "setting": "tobd-ColossaeColosse"
   }
  }
 }

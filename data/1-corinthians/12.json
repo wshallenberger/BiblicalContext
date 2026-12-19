@@ -189,31 +189,37 @@
       "history": [
         {
           "h": "Corinthian Ecstasy",
-          "t": "Pagan worship in Corinth included ecstatic experiences, so the church needed guidance about what came from the Spirit."
+          "t": "Pagan worship in Corinth included ecstatic experiences, so the church needed guidance about what came from the Spirit.",
+          "src": "tobd-CorinthiansFirstLettertothe"
         },
         {
           "h": "Gifts List",
-          "t": "The lists in 12:8-10, 28-30 and Romans 12:6-8 do not match, so they are samples."
+          "t": "The lists in 12:8-10, 28-30 and Romans 12:6-8 do not match, so they are samples.",
+          "src": "tobd-SpiritualGifts"
         }
       ],
       "customs": [
         {
           "h": "Body Metaphor",
-          "t": "The story of Menenius Agrippa, who calmed a revolt with a tale about the belly and limbs, was a Roman classic."
+          "t": "The story of Menenius Agrippa, who calmed a revolt with a tale about the belly and limbs, was a Roman classic.",
+          "src": "tobd-BodyofChrist"
         },
         {
           "h": "Healing Votives",
-          "t": "Terra-cotta body parts were offered at healing shrines in Corinth."
+          "t": "Terra-cotta body parts were offered at healing shrines in Corinth.",
+          "src": "wiki-Asclepieion"
         }
       ],
       "archaeology": [
         {
           "h": "Terracotta Body Parts",
-          "t": "Votive feet, hands, and eyes found at Corinth’s Asklepieion show how people prayed for healing."
+          "t": "Votive feet, hands, and eyes found at Corinth’s Asklepieion show how people prayed for healing.",
+          "src": "wiki-Asclepieion"
         },
         {
           "h": "Corinth Inscriptions",
-          "t": "Greek dedications show religious devotion in the city."
+          "t": "Greek dedications show religious devotion in the city.",
+          "src": "wiki-Ancient_Corinth"
         }
       ],
       "discussion": "Paul says the parts that seem weaker are indispensable. Who in my church or family do I tend to overlook, and what might they contribute?",
@@ -282,6 +288,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Votive_terracotta_objects,_4th_century_BC,_AM_Corinthos,_202795.jpg",
       "caption": "Votive offerings in clay, including an eye and ears (4th century BC), in the Archaeological Museum of Ancient Corinth. Such offerings were left at healing sanctuaries, among them the Asklepieion at Corinth. They are older than Paul and are not mentioned in the letter.",
       "credit": "Photo: Zde, CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-BodyofChrist",
+      "author": "tobd-CorinthiansFirstLettertothe",
+      "audience": "tobd-CorinthiansFirstLettertothe",
+      "timelineImmediate": "bsb-1-corinthians-12",
+      "timelineBible": "bsb-1-corinthians-12",
+      "setting": "tobd-Corinth"
     }
   }
 }

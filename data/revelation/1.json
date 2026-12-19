@@ -148,35 +148,42 @@
    "history": [
     {
      "h": "Domitian’s Rome",
-     "t": "Under Domitian emperor worship was pressed in Asia."
+     "t": "Under Domitian emperor worship was pressed in Asia.",
+     "src": "tobd-Domitian"
     },
     {
      "h": "Patmos",
-     "t": "A rocky island used as a place of exile and a Roman outpost."
+     "t": "A rocky island used as a place of exile and a Roman outpost.",
+     "src": "tobd-Patmos"
     }
    ],
    "customs": [
     {
      "h": "Lampstands",
-     "t": "Seven-branched lamps stood in the Temple."
+     "t": "Seven-branched lamps stood in the Temple.",
+     "src": "tobd-LampLampstand"
     },
     {
      "h": "First and Last",
-     "t": "A title of God in Isaiah."
+     "t": "A title of God in Isaiah.",
+     "src": "bsb-revelation-1"
     }
    ],
    "archaeology": [
     {
      "h": "Cave of the Apocalypse",
-     "t": "A cave on Patmos tradition holds as John’s place of vision."
+     "t": "A cave on Patmos tradition holds as John’s place of vision.",
+     "src": "wiki-Cave_of_the_Apocalypse"
     },
     {
      "h": "Temple of Artemis at Ephesus",
-     "t": "The city of the first church."
+     "t": "The city of the first church.",
+     "src": "wiki-Temple_of_Artemis"
     },
     {
      "h": "The Monastery of St John, Patmos",
-     "t": "The monastery on the summit of Patmos was founded in 1088, and the Cave of the Apocalypse below it is shown as the place of the vision. The tradition is late, but Patmos is the one place the book names (1:9)."
+     "t": "The monastery on the summit of Patmos was founded in 1088, and the Cave of the Apocalypse below it is shown as the place of the vision. The tradition is late, but Patmos is the one place the book names (1:9).",
+     "src": "wiki-Monastery_of_Saint_John_the_Theologian"
     }
    ],
    "discussion": "John saw Jesus and fell down as though dead, but Jesus laid his hand on him and said, “Do not be afraid.” What fear do I need to bring to the risen Christ?",
@@ -312,6 +319,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Patmos,_Monastery_of_Saint_John.JPG",
    "caption": "The fortified Monastery of St John the Theologian on the hilltop of Patmos, founded by the monk Christodoulos in 1088. John says he was on Patmos “because of the word of God and my testimony about Jesus” (Revelation 1:9).",
    "credit": "Photo: Odysses, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-LordsDaythe",
+   "author": "tobd-RevelationBookof",
+   "audience": "tobd-RevelationBookof",
+   "timelineImmediate": "bsb-revelation-1",
+   "timelineBible": "bsb-revelation-1",
+   "setting": "tobd-Patmos"
   }
  }
 }

@@ -145,31 +145,37 @@
    "history": [
     {
      "h": "Forty Years",
-     "t": "Israel wandered forty years because of unbelief at Kadesh (Numbers 14:33-34). Hebrews 3:17 recalls those \"whose bodies fell in the wilderness.\""
+     "t": "Israel wandered forty years because of unbelief at Kadesh (Numbers 14:33-34). Hebrews 3:17 recalls those \"whose bodies fell in the wilderness.\"",
+     "src": "tobd-Moses"
     },
     {
      "h": "Moses' Standing",
-     "t": "God said Moses was faithful in all his house (Numbers 12:7). Hebrews grants this, then says a builder has more honor than the house, and a son over the house more than a servant in it (3:2-6)."
+     "t": "God said Moses was faithful in all his house (Numbers 12:7). Hebrews grants this, then says a builder has more honor than the house, and a son over the house more than a servant in it (3:2-6).",
+     "src": "tobd-Moses"
     }
    ],
    "customs": [
     {
      "h": "Daily Exhortation",
-     "t": "The word \"today\" in Psalm 95 means that the time to respond is always now. The writer tells his readers to encourage one another daily \"as long as it is called today\" (3:13)."
+     "t": "The word \"today\" in Psalm 95 means that the time to respond is always now. The writer tells his readers to encourage one another daily \"as long as it is called today\" (3:13).",
+     "src": "tobd-Exhortation"
     },
     {
      "h": "House",
-     "t": "In Greek, a \"house\" can mean a household or family. Moses was a servant within the household. The Son is over it, as its builder and heir (3:2-6)."
+     "t": "In Greek, a \"house\" can mean a household or family. Moses was a servant within the household. The Son is over it, as its builder and heir (3:2-6).",
+     "src": "tobd-HouseofGod"
     }
    ],
    "archaeology": [
     {
      "h": "Kadesh-barnea",
-     "t": "Ain el-Qudeirat in the northeastern Sinai is the usual identification of Kadesh-barnea, where Israel refused to enter the land. The ruined fortress at nearby Tell el-Qudeirat dates from the time of the kings of Judah, long after the exodus."
+     "t": "Ain el-Qudeirat in the northeastern Sinai is the usual identification of Kadesh-barnea, where Israel refused to enter the land. The ruined fortress at nearby Tell el-Qudeirat dates from the time of the kings of Judah, long after the exodus.",
+     "src": "wiki-Kadesh_(biblical)"
     },
     {
      "h": "Mount Sinai",
-     "t": "Jebel Musa (\"Moses' mountain\") in the southern Sinai has been the traditional site since the early Christian centuries, but the identification is uncertain."
+     "t": "Jebel Musa (\"Moses' mountain\") in the southern Sinai has been the traditional site since the early Christian centuries, but the identification is uncertain.",
+     "src": "wiki-Mount_Sinai"
     }
    ],
    "discussion": "The writer says to encourage one another “as long as it is called today.” Who needs my encouragement today?",
@@ -235,6 +241,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Sinai_BW_4.jpg",
    "caption": "Jebel Musa (\"Moses' mountain\") in the southern Sinai, the traditional Mount Sinai. Hebrews 3 compares Jesus with Moses and recalls the generation that left Egypt under him but failed to enter the promised land.",
    "credit": "Photo: Berthold Werner, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Moses",
+   "author": "tobd-HebrewsLettertothe",
+   "audience": "tobd-HebrewsLettertothe",
+   "timelineImmediate": "bsb-hebrews-3",
+   "timelineBible": "bsb-hebrews-3",
+   "setting": "tobd-MountSinai"
   }
  }
 }

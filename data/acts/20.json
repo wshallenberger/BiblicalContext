@@ -220,31 +220,37 @@
       "history": [
         {
           "h": "Collection for the Poor",
-          "t": "Paul carried gifts from Gentile churches to Jerusalem."
+          "t": "Paul carried gifts from Gentile churches to Jerusalem.",
+          "src": "tobd-CorinthiansSecondLettertothe"
         },
         {
           "h": "Miletus",
-          "t": "A port city whose harbor was silting up, near Ephesus."
+          "t": "A port city whose harbor was silting up, near Ephesus.",
+          "src": "tobd-MiletumMiletus"
         }
       ],
       "customs": [
         {
           "h": "Breaking Bread",
-          "t": "The Lord's Supper was part of a shared meal on Sunday."
+          "t": "The Lord's Supper was part of a shared meal on Sunday.",
+          "src": "tobd-BreakingofBread"
         },
         {
           "h": "Kneeling on the Beach",
-          "t": "Prayer on the shore was a physical sign of deep farewell."
+          "t": "Prayer on the shore was a physical sign of deep farewell.",
+          "src": "tobd-Kneeling"
         }
       ],
       "archaeology": [
         {
           "h": "Miletus Theater",
-          "t": "A later seat inscription names a place for Jews and God-fearers."
+          "t": "A later seat inscription names a place for Jews and God-fearers.",
+          "src": "wiki-Miletus"
         },
         {
           "h": "Troas Harbor",
-          "t": "Alexandria Troas was a Roman colony and a key crossing point for Paul."
+          "t": "Alexandria Troas was a Roman colony and a key crossing point for Paul.",
+          "src": "wiki-Alexandria_Troas"
         }
       ],
       "discussion": "Paul reminded the elders he had not hidden anything useful from them. What does faithful, open teaching look like for leaders?",
@@ -361,6 +367,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Miletus_-_Ancient_Greek_theatre_01.jpg",
       "caption": "The theater at Miletus, the port where Paul met the Ephesian elders (Acts 20:17-38). The present Roman theater is later than Paul.",
       "credit": "Photo: Bernard Gagnon, CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-LordsDaythe",
+      "author": "tobd-ActsoftheApostlesBookofthe",
+      "audience": "tobd-ActsoftheApostlesBookofthe",
+      "timelineImmediate": "bsb-acts-20",
+      "timelineBible": "bsb-acts-20",
+      "setting": "tobd-ActsoftheApostlesBookofthe"
     }
   }
 }

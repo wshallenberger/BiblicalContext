@@ -228,31 +228,37 @@
       "history": [
         {
           "h": "Samaritans",
-          "t": "They shared the first five books of Moses but worshiped on Mount Gerizim."
+          "t": "They shared the first five books of Moses but worshiped on Mount Gerizim.",
+          "src": "tobd-Samaritans"
         },
         {
           "h": "Kush",
-          "t": "The kingdom south of Egypt was ruled by queen mothers called Candace."
+          "t": "The kingdom south of Egypt was ruled by queen mothers called Candace.",
+          "src": "tobd-Candace"
         }
       ],
       "customs": [
         {
           "h": "Simony",
-          "t": "The word comes from Simon, who tried to buy the Spirit's power with money."
+          "t": "The word comes from Simon, who tried to buy the Spirit's power with money.",
+          "src": "tobd-Simon"
         },
         {
           "h": "Scroll Reading",
-          "t": "People read aloud, which is how Philip could hear the Ethiopian."
+          "t": "People read aloud, which is how Philip could hear the Ethiopian.",
+          "src": "wiki-Ethiopian_eunuch"
         }
       ],
       "archaeology": [
         {
           "h": "Sebaste",
-          "t": "Herod rebuilt the city of Samaria as Sebaste, with a large temple to Augustus."
+          "t": "Herod rebuilt the city of Samaria as Sebaste, with a large temple to Augustus.",
+          "src": "wiki-Sebastia,_Nablus"
         },
         {
           "h": "Gaza Road",
-          "t": "The southern road to Gaza was a main trade route to Egypt."
+          "t": "The southern road to Gaza was a main trade route to Egypt.",
+          "src": "wiki-Gaza_City"
         }
       ],
       "discussion": "Philip started with the passage the man was already reading. How can we begin with what a person is already asking?",
@@ -363,6 +369,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Street_of_Columns_of_Ancient_Samaria.jpg",
       "caption": "The colonnaded street of Sebaste, Herod’s rebuilt city of Samaria.",
       "credit": "Photo: OSU Special Collections & Archives, public domain / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Candace",
+      "author": "tobd-ActsoftheApostlesBookofthe",
+      "audience": "tobd-ActsoftheApostlesBookofthe",
+      "timelineImmediate": "bsb-acts-8",
+      "timelineBible": "bsb-acts-8",
+      "setting": "tobd-Samaria"
     }
   }
 }

@@ -351,21 +351,25 @@
       "history": [
         {
           "h": "Roman Rule",
-          "t": "Augustus rules the Mediterranean world, and Herod the Great governs Judea as Rome's client king."
+          "t": "Augustus rules the Mediterranean world, and Herod the Great governs Judea as Rome's client king.",
+          "src": "tobd-IsraelHistoryof"
         },
         {
           "h": "Heavy Taxes",
-          "t": "Taxes and a census made foreign rule felt, keeping hopes for a Messiah alive."
+          "t": "Taxes and a census made foreign rule felt, keeping hopes for a Messiah alive.",
+          "src": "wiki-Census_of_Quirinius"
         }
       ],
       "customs": [
         {
           "h": "The \"Inn\"",
-          "t": "Luke's word can mean a guest room, so a crowded family home fits."
+          "t": "Luke's word can mean a guest room, so a crowded family home fits.",
+          "src": "tobd-Inn"
         },
         {
           "h": "Two Birds",
-          "t": "Poorer families offered two birds instead of a lamb."
+          "t": "Poorer families offered two birds instead of a lamb.",
+          "src": "tobd-OfferingsandSacrifices"
         }
       ],
       "timeline": [
@@ -426,11 +430,13 @@
       "archaeology": [
         {
           "h": "Nativity Church",
-          "t": "Built under Constantine, rebuilt in the 6th century."
+          "t": "Built under Constantine, rebuilt in the 6th century.",
+          "src": "wiki-Church_of_the_Nativity"
         },
         {
           "h": "Herodium",
-          "t": "Herod's fortress, a few miles from Bethlehem."
+          "t": "Herod's fortress, a few miles from Bethlehem.",
+          "src": "wiki-Herodium"
         }
       ],
       "archaeologyImage": {
@@ -484,6 +490,14 @@
         "slug": "nazareth"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-Inn",
+      "author": "tobd-LukeGospelof",
+      "audience": "tobd-LukeGospelof",
+      "timelineImmediate": "bsb-luke-2",
+      "timelineBible": "bsb-luke-2",
+      "setting": "tobd-LukeGospelof"
+    }
   }
 }

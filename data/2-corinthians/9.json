@@ -129,31 +129,37 @@
       "history": [
         {
           "h": "Preparing the Gift",
-          "t": "Paul worries that if Macedonian delegates arrive and find nothing ready, it would shame them."
+          "t": "Paul worries that if Macedonian delegates arrive and find nothing ready, it would shame them.",
+          "src": "tobd-CorinthiansSecondLettertothe"
         },
         {
           "h": "Jewish Almsgiving",
-          "t": "Jews gave to the poor as an act of righteousness, which Paul builds on."
+          "t": "Jews gave to the poor as an act of righteousness, which Paul builds on.",
+          "src": "tobd-Alms"
         }
       ],
       "customs": [
         {
           "h": "Sowing",
-          "t": "Seed was scattered by hand across the field."
+          "t": "Seed was scattered by hand across the field.",
+          "src": "tobd-Agriculture"
         },
         {
           "h": "Cheerful",
-          "t": "The Greek word is hilaros, from which we get “hilarious.” It means glad, not grudging."
+          "t": "The Greek word is hilaros, from which we get “hilarious.” It means glad, not grudging.",
+          "src": "lex-abbott-smith"
         }
       ],
       "archaeology": [
         {
           "h": "Grain Storage",
-          "t": "Excavated granaries in Corinth show how seed was stored."
+          "t": "Excavated granaries in Corinth show how seed was stored.",
+          "src": "wiki-Horreum"
         },
         {
           "h": "Scattered Seed",
-          "t": "Sowing scenes appear in Greek and Roman art."
+          "t": "Sowing scenes appear in Greek and Roman art.",
+          "src": "wiki-Parable_of_the_Sower"
         }
       ],
       "discussion": "Paul says to give “not out of regret or compulsion.” What would it look like to give today with joy instead of obligation?",
@@ -240,6 +246,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
       "caption": "Aerial view of the Temple Mount and the City of David ridge, Jerusalem.",
       "credit": "Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Agriculture",
+      "author": "tobd-CorinthiansSecondLettertothe",
+      "audience": "tobd-CorinthiansSecondLettertothe",
+      "timelineImmediate": "bsb-2-corinthians-9",
+      "timelineBible": "bsb-2-corinthians-9",
+      "setting": "tobd-Macedonia"
     }
   }
 }

@@ -153,31 +153,37 @@
    "history": [
     {
      "h": "Wealth in Ephesus",
-     "t": "Ephesus was one of the busiest ports and commercial centers of Roman Asia, and ancient writers say the temple of Artemis held deposits like a bank. Paul warns about teachers who think godliness is \"a means of gain\" (6:5) and about those who want to be rich (6:9-10). The letter does not accuse any named person of greed."
+     "t": "Ephesus was one of the busiest ports and commercial centers of Roman Asia, and ancient writers say the temple of Artemis held deposits like a bank. Paul warns about teachers who think godliness is \"a means of gain\" (6:5) and about those who want to be rich (6:9-10). The letter does not accuse any named person of greed.",
+     "src": "tobd-Ephesus"
     },
     {
      "h": "The Good Confession",
-     "t": "Timothy \"made your good confession in the presence of many witnesses\" (6:12), and Christ Jesus \"gave His good confession before Pontius Pilate\" (6:13). Readers have linked Timothy's confession to his baptism, his ordination or a public declaration. The letter does not say which. The reference to Pilate points back to Jesus' answers in John 18:33-37."
+     "t": "Timothy \"made your good confession in the presence of many witnesses\" (6:12), and Christ Jesus \"gave His good confession before Pontius Pilate\" (6:13). Readers have linked Timothy's confession to his baptism, his ordination or a public declaration. The letter does not say which. The reference to Pilate points back to Jesus' answers in John 18:33-37.",
+     "src": "tobd-Confession"
     }
    ],
    "customs": [
     {
      "h": "Slaves and Masters",
-     "t": "Paul tells slaves to honor their masters, and not to look down on masters who are believers because they are brothers (6:1-2). Slavery was a legal and economic fact in Roman cities, and slaves could be household managers or skilled workers. Here the letter gives instruction within that setting and does not take up freeing slaves; compare Philemon and Ephesians 6:5-9."
+     "t": "Paul tells slaves to honor their masters, and not to look down on masters who are believers because they are brothers (6:1-2). Slavery was a legal and economic fact in Roman cities, and slaves could be household managers or skilled workers. Here the letter gives instruction within that setting and does not take up freeing slaves; compare Philemon and Ephesians 6:5-9.",
+     "src": "tobd-SlaveSlavery"
     },
     {
      "h": "Doxology",
-     "t": "Paul bursts into praise of \"the King of kings and Lord of lords,\" who \"dwells in unapproachable light\" (6:15-16). The same titles appear for Christ in Revelation 17:14 and 19:16. \"King of kings\" was a title of Persian and other eastern rulers; Paul gives it to God."
+     "t": "Paul bursts into praise of \"the King of kings and Lord of lords,\" who \"dwells in unapproachable light\" (6:15-16). The same titles appear for Christ in Revelation 17:14 and 19:16. \"King of kings\" was a title of Persian and other eastern rulers; Paul gives it to God.",
+     "src": "bsb-revelation-17"
     }
    ],
    "archaeology": [
     {
      "h": "Coins of Ephesus",
-     "t": "Coins of Ephesus often show Artemis, her temple or her symbols, such as the stag and the bee. Under Rome the city took pride in being the temple-warden (neokoros) of Artemis, and later of the emperors."
+     "t": "Coins of Ephesus often show Artemis, her temple or her symbols, such as the stag and the bee. Under Rome the city took pride in being the temple-warden (neokoros) of Artemis, and later of the emperors.",
+     "src": "wiki-Ephesus"
     },
     {
      "h": "Terrace Houses",
-     "t": "The hillside houses at Ephesus have mosaics and painted walls. Most of what survives is from the 2nd and 3rd centuries AD, later than Paul, though some earlier building phases lie beneath. They show how the wealthy lived, the setting for the warnings and advice to the rich in 6:17-19."
+     "t": "The hillside houses at Ephesus have mosaics and painted walls. Most of what survives is from the 2nd and 3rd centuries AD, later than Paul, though some earlier building phases lie beneath. They show how the wealthy lived, the setting for the warnings and advice to the rich in 6:17-19.",
+     "src": "wiki-Ephesus"
     }
    ],
    "discussion": "Paul says we brought nothing into the world and can take nothing out. What would it look like for me to hold my possessions more loosely?",
@@ -247,6 +253,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ephesus_-_Terrace_Houses.jpg",
    "caption": "The Terrace Houses on the hillside at Ephesus, wealthy Roman homes with mosaics and painted walls. Most of what survives is from the 2nd and 3rd centuries AD, later than Paul, but they show how the rich lived. First Timothy 6:17-19 speaks to those who are rich in the present age.",
    "credit": "Photo: Bernard Gagnon, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "bsb-1-timothy-6",
+   "author": "tobd-TimothyFirstLetterto",
+   "audience": "tobd-TimothyFirstLetterto",
+   "timelineImmediate": "bsb-1-timothy-6",
+   "timelineBible": "bsb-1-timothy-6",
+   "setting": "tobd-Ephesus"
   }
  }
 }

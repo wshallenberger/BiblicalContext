@@ -205,31 +205,37 @@
       "history": [
         {
           "h": "The Earliest Account",
-          "t": "Verses 23-26 are the oldest written account of the Lord’s Supper, from around AD 54."
+          "t": "Verses 23-26 are the oldest written account of the Lord’s Supper, from around AD 54.",
+          "src": "tobd-LordsSupperthe"
         },
         {
           "h": "House Churches",
-          "t": "About forty people could fit in a wealthy home, and fewer in the dining room."
+          "t": "About forty people could fit in a wealthy home, and fewer in the dining room.",
+          "src": "tobd-ChurchMeetings"
         }
       ],
       "customs": [
         {
           "h": "Head Coverings",
-          "t": "Respectable women usually covered their hair in public. Men prayed uncovered. The passage addresses local custom and creation."
+          "t": "Respectable women usually covered their hair in public. Men prayed uncovered. The passage addresses local custom and creation.",
+          "src": "tobd-CoveringoftheHead"
         },
         {
           "h": "Triclinium",
-          "t": "The Roman dining room held about nine on couches. Others stood in the atrium."
+          "t": "The Roman dining room held about nine on couches. Others stood in the atrium.",
+          "src": "tobd-MealsSignificanceof"
         }
       ],
       "archaeology": [
         {
           "h": "Roman Villa at Corinth",
-          "t": "Excavated villas show the divide between dining room and courtyard."
+          "t": "Excavated villas show the divide between dining room and courtyard.",
+          "src": "wiki-Ancient_Corinth"
         },
         {
           "h": "Early Christian Fresco",
-          "t": "The Callixtus catacombs include early meal pictures."
+          "t": "The Callixtus catacombs include early meal pictures.",
+          "src": "wiki-Early_Christian_art_and_architecture"
         }
       ],
       "discussion": "Paul says the Lord’s Supper must include the poor. Who is missing from my table or my church, and how can I notice them?",
@@ -299,6 +305,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fresco_showing_guests_at_a_banquet,_from_the_House_of_the_Triclinium_in_Pompeii,_AD_40-79,_National_Archaeological_Museum_of_Naples_(49197773156).jpg",
       "caption": "A fresco of a dinner party from the House of the Triclinium at Pompeii (AD 40-79, National Archaeological Museum, Naples). Guests recline on couches while slaves serve them, much like the meals in Corinth where some ate and drank while others went hungry (1 Corinthians 11:20-22).",
       "credit": "Photo: Carole Raddato, CC BY-SA 2.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-LordsSupperthe",
+      "author": "tobd-CorinthiansFirstLettertothe",
+      "audience": "tobd-CorinthiansFirstLettertothe",
+      "timelineImmediate": "bsb-1-corinthians-11",
+      "timelineBible": "bsb-1-corinthians-11",
+      "setting": "tobd-Corinth"
     }
   }
 }

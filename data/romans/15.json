@@ -201,31 +201,37 @@
       "history": [
         {
           "h": "The Collection",
-          "t": "Paul organized this offering during his third journey (1 Corinthians 16; 2 Corinthians 8-9)."
+          "t": "Paul organized this offering during his third journey (1 Corinthians 16; 2 Corinthians 8-9).",
+          "src": "tobd-RomansLettertothe"
         },
         {
           "h": "Spain",
-          "t": "Rome had ruled Spain for two centuries. There were already Jewish communities, though no record of Paul reaching it."
+          "t": "Rome had ruled Spain for two centuries. There were already Jewish communities, though no record of Paul reaching it.",
+          "src": "tobd-Spain"
         }
       ],
       "customs": [
         {
           "h": "Sending Off",
-          "t": "“you can equip me for my journey” (v.24) means to supply food, money, and companions for the next stage."
+          "t": "“you can equip me for my journey” (v.24) means to supply food, money, and companions for the next stage.",
+          "src": "bsb-romans-15"
         },
         {
           "h": "Firstfruits",
-          "t": "Paul calls the first converts of an area “firstfruits,” echoing the offering of the harvest."
+          "t": "Paul calls the first converts of an area “firstfruits,” echoing the offering of the harvest.",
+          "src": "tobd-Firstfruits"
         }
       ],
       "archaeology": [
         {
           "h": "Via Augusta",
-          "t": "The main Roman road in Spain, from the Pyrenees to Cádiz, which Paul would have used."
+          "t": "The main Roman road in Spain, from the Pyrenees to Cádiz, which Paul would have used.",
+          "src": "wiki-Via_Augusta"
         },
         {
           "h": "Illyricum",
-          "t": "The Roman province across the Adriatic, now Croatia and Albania, where Roman ruins survive."
+          "t": "The Roman province across the Adriatic, now Croatia and Albania, where Roman ruins survive.",
+          "src": "wiki-Illyricum_(Roman_province)"
         }
       ],
       "discussion": "Paul asks the Romans to “join me in my struggle by praying to God for me.” Who is someone I could ask to pray with me about something I’m afraid of?",
@@ -326,6 +332,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tarragona_amphitheatre_01.jpg",
       "caption": "The Roman amphitheatre at Tarragona (ancient Tarraco), the capital of the Roman province in eastern Spain. The Bible does not say whether Paul reached Spain (Romans 15:24, 28).",
       "credit": "Photo: Ad Meskens, CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Fellowship",
+      "author": "tobd-RomansLettertothe",
+      "audience": "tobd-RomansLettertothe",
+      "timelineImmediate": "bsb-romans-15",
+      "timelineBible": "bsb-romans-15",
+      "setting": "tobd-RomeCityof"
     }
   }
 }

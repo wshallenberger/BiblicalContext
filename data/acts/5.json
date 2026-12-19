@@ -240,31 +240,37 @@
       "history": [
         {
           "h": "Gamaliel",
-          "t": "A leading Pharisee, the grandson of Hillel and a teacher of Paul."
+          "t": "A leading Pharisee, the grandson of Hillel and a teacher of Paul.",
+          "src": "tobd-Gamaliel"
         },
         {
           "h": "Rebel Movements",
-          "t": "Theudas and Judas the Galilean led failed uprisings that Gamaliel recalls."
+          "t": "Theudas and Judas the Galilean led failed uprisings that Gamaliel recalls.",
+          "src": "tobd-Theudas"
         }
       ],
       "customs": [
         {
           "h": "Hanging on a Tree",
-          "t": "Verse 30 says Jesus was hanged on a tree, a phrase for crucifixion."
+          "t": "Verse 30 says Jesus was hanged on a tree, a phrase for crucifixion.",
+          "src": "tobd-Impalement"
         },
         {
           "h": "Flogging",
-          "t": "Thirty-nine lashes were the usual Jewish punishment for public offenses."
+          "t": "Thirty-nine lashes were the usual Jewish punishment for public offenses.",
+          "src": "tobd-CriminalLawandPunishment"
         }
       ],
       "archaeology": [
         {
           "h": "Pilate and Roman Rule",
-          "t": "An inscription naming Pilate was found at Caesarea in 1961."
+          "t": "An inscription naming Pilate was found at Caesarea in 1961.",
+          "src": "wiki-Pilate_stone"
         },
         {
           "h": "Jerusalem Prisons",
-          "t": "The city had guard rooms near the Temple and the Antonia fortress."
+          "t": "The city had guard rooms near the Temple and the Antonia fortress.",
+          "src": "wiki-Antonia_Fortress"
         }
       ],
       "discussion": "Gamaliel said that if this was from God, no one could stop it. How do we tell the difference between a movement from people and one from God?",
@@ -347,6 +353,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_remains_of_Robinson's_Arch_on_the_western_side_of_the_Temple_Mount.jpg",
       "caption": "Remains of Robinson's Arch at the southwest corner of the Temple Mount, part of a great stairway up to the Temple.",
       "credit": "Photo: Brian Jeffery Beggerly, CC BY 2.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "bsb-acts-5",
+      "author": "tobd-ActsoftheApostlesBookofthe",
+      "audience": "tobd-ActsoftheApostlesBookofthe",
+      "timelineImmediate": "bsb-acts-5",
+      "timelineBible": "bsb-acts-5",
+      "setting": "tobd-Jerusalem"
     }
   }
 }

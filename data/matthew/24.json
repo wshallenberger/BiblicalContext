@@ -329,31 +329,37 @@
       "history": [
         {
           "h": "The Temple",
-          "t": "Its gleaming stone and gold made the idea of its fall seem unthinkable."
+          "t": "Its gleaming stone and gold made the idea of its fall seem unthinkable.",
+          "src": "tobd-Temple"
         },
         {
           "h": "AD 70",
-          "t": "Rome destroyed the temple in AD 70, about forty years later."
+          "t": "Rome destroyed the temple in AD 70, about forty years later.",
+          "src": "tobd-FirstJewishRevolt"
         }
       ],
       "customs": [
         {
           "h": "Rooftops",
-          "t": "Flat roofs were living space with outside stairs, so fleeing meant not going back inside."
+          "t": "Flat roofs were living space with outside stairs, so fleeing meant not going back inside.",
+          "src": "tobd-HomesandDwellings"
         },
         {
           "h": "Sabbath Travel",
-          "t": "Travel on the Sabbath was limited, which would make a Sabbath flight harder."
+          "t": "Travel on the Sabbath was limited, which would make a Sabbath flight harder.",
+          "src": "tobd-SabbathDaysJourney"
         }
       ],
       "archaeology": [
         {
           "h": "Fallen Stones",
-          "t": "Huge stones thrown from the temple walls in AD 70 still lie where they fell."
+          "t": "Huge stones thrown from the temple walls in AD 70 still lie where they fell.",
+          "src": "wiki-Robinson's_Arch"
         },
         {
           "h": "Burnt House",
-          "t": "A burned house in Jerusalem's Jewish Quarter shows the fire of AD 70."
+          "t": "A burned house in Jerusalem's Jewish Quarter shows the fire of AD 70.",
+          "src": "wiki-Burnt_House"
         }
       ],
       "discussion": "Jesus said no one knows the day or hour. Why do people keep trying to predict it?",
@@ -428,6 +434,14 @@
         "slug": "holy-place-2"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-Architecture",
+      "author": "tobd-MatthewGospelof",
+      "audience": "tobd-MatthewGospelof",
+      "timelineImmediate": "bsb-matthew-24",
+      "timelineBible": "bsb-matthew-24",
+      "setting": "tobd-OlivesMountof"
+    }
   }
 }

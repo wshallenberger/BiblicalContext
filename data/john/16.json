@@ -223,31 +223,37 @@
       "history": [
         {
           "h": "Expulsion",
-          "t": "Being put out of the synagogue meant losing community and livelihood."
+          "t": "Being put out of the synagogue meant losing community and livelihood.",
+          "src": "tobd-Synagogue"
         },
         {
           "h": "Coming Persecution",
-          "t": "Some who killed believers would think they served God."
+          "t": "Some who killed believers would think they served God.",
+          "src": "tobd-Persecution"
         }
       ],
       "customs": [
         {
           "h": "Childbirth Image",
-          "t": "The prophets often used labor pains as a picture of pain turning to joy."
+          "t": "The prophets often used labor pains as a picture of pain turning to joy.",
+          "src": "bsb-john-16"
         },
         {
           "h": "Asking in a Name",
-          "t": "To ask in someone's name meant coming with their authority."
+          "t": "To ask in someone's name meant coming with their authority.",
+          "src": "tobd-NamesSignificanceof"
         }
       ],
       "archaeology": [
         {
           "h": "Synagogue Remains",
-          "t": "Early synagogues at Masada and Herodium show how Jewish communities gathered."
+          "t": "Early synagogues at Masada and Herodium show how Jewish communities gathered.",
+          "src": "wiki-Herodium"
         },
         {
           "h": "Kidron Valley",
-          "t": "The path to Gethsemane crossed the Kidron Valley east of the city."
+          "t": "The path to Gethsemane crossed the Kidron Valley east of the city.",
+          "src": "wiki-Kidron_Valley"
         }
       ],
       "discussion": "Jesus said, \"In the world you will have tribulation. But take heart.\" How do those two fit together?",
@@ -301,6 +307,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
       "caption": "Present-day Jerusalem",
       "credit": "Photo: Godot13 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Synagogue",
+      "author": "tobd-JohnGospelof",
+      "audience": "tobd-JohnGospelof",
+      "timelineImmediate": "bsb-john-16",
+      "timelineBible": "bsb-john-16",
+      "setting": "tobd-Jerusalem"
     }
   }
 }

@@ -157,31 +157,37 @@
    "history": [
     {
      "h": "The First Defense",
-     "t": "Paul says that at his first defense no one came to his support, but the Lord stood by him and strengthened him (4:16-17). The letter does not say where the hearing was or what the charge was. He speaks of being delivered from the lion's mouth (4:17), which may be a picture of danger rather than a literal lion."
+     "t": "Paul says that at his first defense no one came to his support, but the Lord stood by him and strengthened him (4:16-17). The letter does not say where the hearing was or what the charge was. He speaks of being delivered from the lion's mouth (4:17), which may be a picture of danger rather than a literal lion.",
+     "src": "tobd-PaultheApostle"
     },
     {
      "h": "Demas",
-     "t": "Paul says Demas, in love with this present world, has deserted him and gone to Thessalonica (4:10). Demas is named with Paul in Colossians 4:14 and Philemon 24. The letter does not say whether he left the faith."
+     "t": "Paul says Demas, in love with this present world, has deserted him and gone to Thessalonica (4:10). Demas is named with Paul in Colossians 4:14 and Philemon 24. The letter does not say whether he left the faith.",
+     "src": "tobd-Demas"
     }
    ],
    "customs": [
     {
      "h": "The Cloak",
-     "t": "Paul asks Timothy to bring the cloak he left with Carpus at Troas (4:13). The Greek word for cloak is rare, and it is used for a heavy outer garment. Paul also asks Timothy to come before winter (4:21), which may be why he wants it. The letter does not say why he left it at Troas."
+     "t": "Paul asks Timothy to bring the cloak he left with Carpus at Troas (4:13). The Greek word for cloak is rare, and it is used for a heavy outer garment. Paul also asks Timothy to come before winter (4:21), which may be why he wants it. The letter does not say why he left it at Troas.",
+     "src": "tobd-Clothing"
     },
     {
      "h": "Scrolls and Parchments",
-     "t": "Paul asks for his scrolls, \"especially the parchments\" (4:13). Parchments were sheets of animal skin, and they may have been notebooks. The letter does not say what the books and parchments were; suggestions include Scripture scrolls and Paul's own papers."
+     "t": "Paul asks for his scrolls, \"especially the parchments\" (4:13). Parchments were sheets of animal skin, and they may have been notebooks. The letter does not say what the books and parchments were; suggestions include Scripture scrolls and Paul's own papers.",
+     "src": "tobd-Writing"
     }
    ],
    "archaeology": [
     {
      "h": "Paul's Death in Tradition",
-     "t": "The New Testament does not describe Paul's death. Church tradition says he was executed in Rome under Nero and buried on the road to Ostia, and the place usually named for his execution is Tre Fontane. Gaius, a Roman churchman about AD 200, says the trophies (victory monuments) of Peter and Paul were at the Vatican and on the road to Ostia (Eusebius, Church History 2.25)."
+     "t": "The New Testament does not describe Paul's death. Church tradition says he was executed in Rome under Nero and buried on the road to Ostia, and the place usually named for his execution is Tre Fontane. Gaius, a Roman churchman about AD 200, says the trophies (victory monuments) of Peter and Paul were at the Vatican and on the road to Ostia (Eusebius, Church History 2.25).",
+     "src": "wiki-Tre_Fontane_Abbey"
     },
     {
      "h": "St. Paul Outside the Walls",
-     "t": "The basilica stands beside the road to Ostia and, by tradition, over Paul's tomb. The first church was built in the 4th century, and much of the present building was rebuilt after a fire in 1823. In 2009 Pope Benedict XVI announced that bone fragments from the sarcophagus under the altar had been dated to the 1st or 2nd century. That does not prove whose they are."
+     "t": "The basilica stands beside the road to Ostia and, by tradition, over Paul's tomb. The first church was built in the 4th century, and much of the present building was rebuilt after a fire in 1823. In 2009 Pope Benedict XVI announced that bone fragments from the sarcophagus under the altar had been dated to the 1st or 2nd century. That does not prove whose they are.",
+     "src": "wiki-Basilica_of_Saint_Paul_Outside_the_Walls"
     }
    ],
    "discussion": "Paul looks back and says he has finished the race. When I look back at my life, what do I hope to be able to say?",
@@ -282,6 +288,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rome_(IT),_Sankt_Paul_vor_den_Mauern_--_2013_--_3982.jpg",
    "caption": "The Basilica of Saint Paul Outside the Walls in Rome, which tradition says stands over Paul's burial place. The first church here dates from the 4th century. Much of the present building was rebuilt after a fire in 1823. In 2 Timothy 4:6-8 Paul himself looks toward death.",
    "credit": "Photo: Dietmar Rabich, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-OfferingsandSacrifices",
+   "author": "tobd-TimothySecondLetterto",
+   "audience": "tobd-TimothySecondLetterto",
+   "timelineImmediate": "bsb-2-timothy-4",
+   "timelineBible": "bsb-2-timothy-4",
+   "setting": "tobd-RomeCityof"
   }
  }
 }

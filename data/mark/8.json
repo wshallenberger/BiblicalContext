@@ -282,31 +282,37 @@
       "history": [
         {
           "h": "Caesarea Philippi",
-          "t": "A pagan city by a spring, with a shrine to the god Pan."
+          "t": "A pagan city by a spring, with a shrine to the god Pan.",
+          "src": "tobd-CaesareaPhilippi"
         },
         {
           "h": "Roman Execution",
-          "t": "Condemned men carried their own crossbeam, so the image was grim."
+          "t": "Condemned men carried their own crossbeam, so the image was grim.",
+          "src": "tobd-Crucifixion"
         }
       ],
       "customs": [
         {
           "h": "Leaven",
-          "t": "A little leaven spreads through all the dough, standing for hidden influence."
+          "t": "A little leaven spreads through all the dough, standing for hidden influence.",
+          "src": "tobd-Leaven"
         },
         {
           "h": "Spit as Medicine",
-          "t": "Saliva was a folk remedy, though Jesus needed no such help."
+          "t": "Saliva was a folk remedy, though Jesus needed no such help.",
+          "src": "tobd-MedicineandMedicalPractice"
         }
       ],
       "archaeology": [
         {
           "h": "Banias",
-          "t": "A cave and spring below Hermon preserve niches for the god Pan."
+          "t": "A cave and spring below Hermon preserve niches for the god Pan.",
+          "src": "wiki-Banias"
         },
         {
           "h": "Bethsaida",
-          "t": "At et-Tell, a fishing village with large houses lies near the lake."
+          "t": "At et-Tell, a fishing village with large houses lies near the lake.",
+          "src": "wiki-Bethsaida"
         }
       ],
       "discussion": "Peter got the title right but the meaning wrong. How can we confess Christ and still want Him on our terms?",
@@ -382,6 +388,14 @@
       }
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
-    "biblePlacesRadius": 0.5
+    "biblePlacesRadius": 0.5,
+    "src": {
+      "custom": "tobd-LukeGospelof",
+      "author": "tobd-MarkGospelof",
+      "audience": "tobd-MarkGospelof",
+      "timelineImmediate": "bsb-mark-8",
+      "timelineBible": "bsb-mark-8",
+      "setting": "tobd-MarkGospelof"
+    }
   }
 }

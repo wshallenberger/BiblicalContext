@@ -156,35 +156,42 @@
    "history": [
     {
      "h": "Sardis Earthquake",
-     "t": "A major earthquake struck Sardis in AD 17, and the city was rebuilt with Roman help."
+     "t": "A major earthquake struck Sardis in AD 17, and the city was rebuilt with Roman help.",
+     "src": "tobd-Sardis"
     },
     {
      "h": "Laodicea Wealth",
-     "t": "After an earthquake in AD 60 the city refused imperial aid and rebuilt itself."
+     "t": "After an earthquake in AD 60 the city refused imperial aid and rebuilt itself.",
+     "src": "tobd-LaodiceaLaodiceans"
     }
    ],
    "customs": [
     {
      "h": "Lukewarm",
-     "t": "Hierapolis had hot springs and Colossae cold fresh water. Laodicea’s was lukewarm."
+     "t": "Hierapolis had hot springs and Colossae cold fresh water. Laodicea’s was lukewarm.",
+     "src": "tobd-LaodiceaLaodiceans"
     },
     {
      "h": "Eye Salve",
-     "t": "Laodicea was famous for a medical school and an eye ointment."
+     "t": "Laodicea was famous for a medical school and an eye ointment.",
+     "src": "tobd-LaodiceaLaodiceans"
     }
    ],
    "archaeology": [
     {
      "h": "Sardis Synagogue",
-     "t": "One of the largest ancient synagogues, found at Sardis."
+     "t": "One of the largest ancient synagogues, found at Sardis.",
+     "src": "wiki-Sardis_Synagogue"
     },
     {
      "h": "Laodicea Water System",
-     "t": "Pipes with calcium deposits show the lukewarm water."
+     "t": "Pipes with calcium deposits show the lukewarm water.",
+     "src": "wiki-Laodicea_on_the_Lycus"
     },
     {
      "h": "The Synagogue at Sardis",
-     "t": "A very large synagogue of the late 3rd century AD has been excavated at Sardis. It is later than John, but it shows how strong and settled the Jewish community of a city of the seven churches could be."
+     "t": "A very large synagogue of the late 3rd century AD has been excavated at Sardis. It is later than John, but it shows how strong and settled the Jewish community of a city of the seven churches could be.",
+     "src": "wiki-Sardis_Synagogue"
     }
    ],
    "discussion": "Christ stands at the door and knocks. Where might he be waiting for me to open?",
@@ -271,6 +278,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Laodicea_Syria-Street_20240929_085448.jpg",
    "caption": "The colonnaded Syria Street at Laodicea on the Lycus, a wealthy city in the same valley as Colossae. Paul mentions Laodicea in Colossians 4:15-16, and some scholars think \"the letter from Laodicea\" was Ephesians.",
    "credit": "Rigorius, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Sardis",
+   "author": "tobd-RevelationBookof",
+   "audience": "tobd-RevelationBookof",
+   "timelineImmediate": "bsb-revelation-3",
+   "timelineBible": "bsb-revelation-3",
+   "setting": "tobd-Sardis"
   }
  }
 }

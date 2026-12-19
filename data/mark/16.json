@@ -204,31 +204,37 @@
       "history": [
         {
           "h": "Burial Permitted",
-          "t": "Rome often let families bury the crucified, and Pilate released Jesus' body."
+          "t": "Rome often let families bury the crucified, and Pilate released Jesus' body.",
+          "src": "tobd-BurialBurialCustoms"
         },
         {
           "h": "Passover Week",
-          "t": "Jerusalem was still crowded with pilgrims, and soldiers kept order."
+          "t": "Jerusalem was still crowded with pilgrims, and soldiers kept order.",
+          "src": "tobd-FeastsandFestivalsofIsrael"
         }
       ],
       "customs": [
         {
           "h": "Anointing",
-          "t": "Spices honored the dead and eased the smell, they did not preserve the body."
+          "t": "Spices honored the dead and eased the smell, they did not preserve the body.",
+          "src": "tobd-Anoint"
         },
         {
           "h": "Sabbath Rest",
-          "t": "Work stopped from Friday sunset, so the women waited until Sunday."
+          "t": "Work stopped from Friday sunset, so the women waited until Sunday.",
+          "src": "tobd-Sabbath"
         }
       ],
       "archaeology": [
         {
           "h": "Rolling Stones",
-          "t": "Round stones in a groove sealed some Jerusalem tombs."
+          "t": "Round stones in a groove sealed some Jerusalem tombs.",
+          "src": "wiki-Herod's_family_tomb"
         },
         {
           "h": "Garden Tomb",
-          "t": "Two sites, the Garden Tomb and the Holy Sepulchre, are visited as the burial place."
+          "t": "Two sites, the Garden Tomb and the Holy Sepulchre, are visited as the burial place.",
+          "src": "wiki-Garden_Tomb"
         }
       ],
       "discussion": "The women fled in fear and said nothing at first. What do you do with news that is too big to take in?",
@@ -304,6 +310,14 @@
       }
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
-    "biblePlacesRadius": 1.3
+    "biblePlacesRadius": 1.3,
+    "src": {
+      "custom": "tobd-BurialBurialCustoms",
+      "author": "tobd-MarkGospelof",
+      "audience": "tobd-MarkGospelof",
+      "timelineImmediate": "bsb-mark-16",
+      "timelineBible": "bsb-mark-16",
+      "setting": "tobd-Jerusalem"
+    }
   }
 }

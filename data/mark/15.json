@@ -313,31 +313,37 @@
       "history": [
         {
           "h": "Pilate",
-          "t": "Pilate governed Judea from AD 26 to 36 and was known for harshness."
+          "t": "Pilate governed Judea from AD 26 to 36 and was known for harshness.",
+          "src": "tobd-PilatePontius"
         },
         {
           "h": "Crucifixion",
-          "t": "Rome crucified rebels publicly to frighten others into obedience."
+          "t": "Rome crucified rebels publicly to frighten others into obedience.",
+          "src": "tobd-Crucifixion"
         }
       ],
       "customs": [
         {
           "h": "Roman Flogging",
-          "t": "Prisoners were beaten before crucifixion, often weakening them."
+          "t": "Prisoners were beaten before crucifixion, often weakening them.",
+          "src": "tobd-CriminalLawandPunishment"
         },
         {
           "h": "The Titulus",
-          "t": "A written charge was fixed above the condemned person on the cross."
+          "t": "A written charge was fixed above the condemned person on the cross.",
+          "src": "tobd-Crucifixion"
         }
       ],
       "archaeology": [
         {
           "h": "Heel Bone",
-          "t": "A heel bone with an iron nail was found in a Jerusalem tomb of this era."
+          "t": "A heel bone with an iron nail was found in a Jerusalem tomb of this era.",
+          "src": "wiki-Yohanan"
         },
         {
           "h": "Pilate Stone",
-          "t": "A stone from Caesarea names Pontius Pilate as prefect of Judea."
+          "t": "A stone from Caesarea names Pontius Pilate as prefect of Judea.",
+          "src": "wiki-Pilate_stone"
         }
       ],
       "discussion": "A Roman centurion called Jesus the Son of God as He died. Why might that confession come from him?",
@@ -422,6 +428,14 @@
       }
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
-    "biblePlacesRadius": 0.5
+    "biblePlacesRadius": 0.5,
+    "src": {
+      "custom": "tobd-PilatePontius",
+      "author": "tobd-MarkGospelof",
+      "audience": "tobd-MarkGospelof",
+      "timelineImmediate": "bsb-mark-15",
+      "timelineBible": "bsb-mark-15",
+      "setting": "tobd-Jerusalem"
+    }
   }
 }

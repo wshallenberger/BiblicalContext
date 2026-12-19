@@ -193,11 +193,13 @@
       "history": [
         {
           "h": "Founding the Church",
-          "t": "Paul stayed eighteen months in Corinth (Acts 18), and worked with Priscilla and Aquila."
+          "t": "Paul stayed eighteen months in Corinth (Acts 18), and worked with Priscilla and Aquila.",
+          "src": "tobd-CorinthiansFirstLettertothe"
         },
         {
           "h": "Chloe’s People",
-          "t": "Members of Chloe’s household brought Paul word of the quarrels. Little else is known about her."
+          "t": "Members of Chloe’s household brought Paul word of the quarrels. Little else is known about her.",
+          "src": "tobd-Chloe"
         }
       ],
       "customs": [
@@ -207,17 +209,20 @@
         },
         {
           "h": "Crucifixion",
-          "t": "Romans reserved it for slaves and rebels. Citizens were almost never crucified."
+          "t": "Romans reserved it for slaves and rebels. Citizens were almost never crucified.",
+          "src": "tobd-Crucifixion"
         }
       ],
       "archaeology": [
         {
           "h": "Temple of Apollo",
-          "t": "The ruins of this old Doric temple still overlook Corinth’s forum and show the city’s pagan setting."
+          "t": "The ruins of this old Doric temple still overlook Corinth’s forum and show the city’s pagan setting.",
+          "src": "wiki-Ancient_Corinth"
         },
         {
           "h": "Erastus Pavement",
-          "t": "A stone inscribed with the name Erastus, a city official, was found near the theater."
+          "t": "A stone inscribed with the name Erastus, a city official, was found near the theater.",
+          "src": "wiki-Erastus_of_Corinth"
         }
       ],
       "discussion": "Paul says God chose what is weak and foolish to shame the strong. Where have I seen God work through someone the world would overlook?",
@@ -296,6 +301,13 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2007_Greece_Acrocorinth_%26_Ancient_Corinth_03.jpg",
       "caption": "Acrocorinth, the great rock above Corinth, with the ruins of the ancient city below. Rome destroyed the Greek city in 146 BC and refounded it as a colony in 44 BC, so Paul wrote to a Roman city.",
       "credit": "Photo: Nicholas Hartmann, CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    "src": {
+      "author": "tobd-CorinthiansFirstLettertothe",
+      "audience": "tobd-CorinthiansFirstLettertothe",
+      "timelineImmediate": "bsb-1-corinthians-1",
+      "timelineBible": "bsb-1-corinthians-1",
+      "setting": "tobd-Corinth"
     }
   }
 }

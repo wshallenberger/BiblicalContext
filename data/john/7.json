@@ -313,31 +313,37 @@
       "history": [
         {
           "h": "Danger in Judea",
-          "t": "Leaders there were seeking to kill Him, so His brothers' push to go public was risky."
+          "t": "Leaders there were seeking to kill Him, so His brothers' push to go public was risky.",
+          "src": "bsb-john-7"
         },
         {
           "h": "Where From?",
-          "t": "Many thought the Christ must come from Bethlehem, not Galilee."
+          "t": "Many thought the Christ must come from Bethlehem, not Galilee.",
+          "src": "tobd-Nazareth"
         }
       ],
       "customs": [
         {
           "h": "Booths",
-          "t": "Pilgrims lived in leafy shelters for a week to remember the wilderness."
+          "t": "Pilgrims lived in leafy shelters for a week to remember the wilderness.",
+          "src": "tobd-BoothsFeastof"
         },
         {
           "h": "Water Pouring",
-          "t": "Priests poured water at the altar each morning of the feast."
+          "t": "Priests poured water at the altar each morning of the feast.",
+          "src": "tobd-TabernaclesFeastof"
         }
       ],
       "archaeology": [
         {
           "h": "Pool of Siloam",
-          "t": "A first-century pool and steps were uncovered where the water was drawn."
+          "t": "A first-century pool and steps were uncovered where the water was drawn.",
+          "src": "wiki-Pool_of_Siloam"
         },
         {
           "h": "Temple Steps",
-          "t": "Broad stairs on the south side led pilgrims up to the temple."
+          "t": "Broad stairs on the south side led pilgrims up to the temple.",
+          "src": "wiki-Huldah_Gates"
         }
       ],
       "discussion": "Jesus said, \"If anyone thirsts, let him come to me.\" What thirst does that speak to?",
@@ -412,6 +418,14 @@
         "slug": "bethlehem-1"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-BoothsFeastof",
+      "author": "tobd-JohnGospelof",
+      "audience": "tobd-JohnGospelof",
+      "timelineImmediate": "bsb-john-7",
+      "timelineBible": "bsb-john-7",
+      "setting": "tobd-JohnGospelof"
+    }
   }
 }

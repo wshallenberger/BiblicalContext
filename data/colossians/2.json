@@ -161,31 +161,37 @@
    "history": [
     {
      "h": "Laodicea",
-     "t": "Paul says he struggles for those at Laodicea too (2:1), and asks that this letter be read there and that the Colossians read the letter from Laodicea (4:16)."
+     "t": "Paul says he struggles for those at Laodicea too (2:1), and asks that this letter be read there and that the Colossians read the letter from Laodicea (4:16).",
+     "src": "tobd-ColossiansLettertothe"
     },
     {
      "h": "The Teaching Paul Opposes",
-     "t": "The letter never names the teachers. It points to food, festivals and Sabbaths (2:16), visions and the worship of angels (2:18), and a “philosophy” of human tradition (2:8). Scholars still debate where it came from."
+     "t": "The letter never names the teachers. It points to food, festivals and Sabbaths (2:16), visions and the worship of angels (2:18), and a “philosophy” of human tradition (2:8). Scholars still debate where it came from.",
+     "src": "tobd-JesusChristTeachingsof"
     }
    ],
    "customs": [
     {
      "h": "Debt Note",
-     "t": "The Greek word in 2:14 means a handwritten record of debt. Papyrus IOUs could be canceled by crossing them out, and Paul says God wiped out the record and nailed it to the cross."
+     "t": "The Greek word in 2:14 means a handwritten record of debt. Papyrus IOUs could be canceled by crossing them out, and Paul says God wiped out the record and nailed it to the cross.",
+     "src": "tobd-Debt"
     },
     {
      "h": "Triumph",
-     "t": "After a great victory a Roman general led his captives through the streets in a procession. Paul pictures Christ leading the defeated powers this way (2:15)."
+     "t": "After a great victory a Roman general led his captives through the streets in a procession. Paul pictures Christ leading the defeated powers this way (2:15).",
+     "src": "wiki-Roman_triumph"
     }
    ],
    "archaeology": [
     {
      "h": "Hierapolis Springs",
-     "t": "Hierapolis (modern Pamukkale) stands above hot, mineral-rich springs that have built white terraces of travertine. Paul says Epaphras worked for the believers here (4:13)."
+     "t": "Hierapolis (modern Pamukkale) stands above hot, mineral-rich springs that have built white terraces of travertine. Paul says Epaphras worked for the believers here (4:13).",
+     "src": "wiki-Hierapolis"
     },
     {
      "h": "Plutonium and Temple of Apollo",
-     "t": "Strabo describes a cave at Hierapolis, the Plutonium, that gave off deadly fumes (13.4.14). Excavators have identified it beside the Temple of Apollo. The temple that stands is from the 3rd century AD."
+     "t": "Strabo describes a cave at Hierapolis, the Plutonium, that gave off deadly fumes (13.4.14). Excavators have identified it beside the Temple of Apollo. The temple that stands is from the 3rd century AD.",
+     "src": "wiki-Ploutonion_at_Hierapolis"
     }
    ],
    "discussion": "Paul says it is not enough to add rules to faith. What kinds of “extras” do people tend to add to the gospel today?",
@@ -271,6 +277,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_hot_springs_and_travertines,_terraces_of_carbonate_minerals_left_by_the_flowing_water,_Hierapolis,_Phrygia,_Turkey_(32481236792).jpg",
    "caption": "The hot springs and white travertine terraces at Hierapolis (modern Pamukkale), across the valley from Laodicea. Paul says Epaphras worked hard for the believers here (Colossians 4:13).",
    "credit": "Photo: Carole Raddato, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Sabbath",
+   "author": "tobd-ColossiansLettertothe",
+   "audience": "tobd-ColossiansLettertothe",
+   "timelineImmediate": "bsb-colossians-2",
+   "timelineBible": "bsb-colossians-2",
+   "setting": "tobd-ColossaeColosse"
   }
  }
 }

@@ -140,35 +140,42 @@
    "history": [
     {
      "h": "Imperial Cult",
-     "t": "Temples and priests of Rome and the emperor filled Asia."
+     "t": "Temples and priests of Rome and the emperor filled Asia.",
+     "src": "tobd-RevelationBookof"
     },
     {
      "h": "Nero Redivivus",
-     "t": "A legend that Nero would return."
+     "t": "A legend that Nero would return.",
+     "src": "tobd-Nero"
     }
    ],
    "customs": [
     {
      "h": "Mark",
-     "t": "Slaves and soldiers were marked or branded."
+     "t": "Slaves and soldiers were marked or branded.",
+     "src": "wiki-Human_branding"
     },
     {
      "h": "Buying and Selling",
-     "t": "Trade guilds required participation in pagan rites."
+     "t": "Trade guilds required participation in pagan rites.",
+     "src": "tobd-MarketMarketplace"
     }
    ],
    "archaeology": [
     {
      "h": "Imperial Temple at Ephesus",
-     "t": "The Temple of the Sebastoi."
+     "t": "The Temple of the Sebastoi.",
+     "src": "wiki-Temple_of_the_Sebastoi"
     },
     {
      "h": "Roman Coins",
-     "t": "Coins with titles such as “Lord and God.”"
+     "t": "Coins with titles such as “Lord and God.”",
+     "src": "wiki-Roman_currency"
     },
     {
      "h": "Papyri of Revelation 13",
-     "t": "Papyrus 47 (3rd century) gives the number of the beast as 666; Papyrus 115 (late 3rd or early 4th century) gives 616. Irenaeus, about AD 180, already knew both readings."
+     "t": "Papyrus 47 (3rd century) gives the number of the beast as 666; Papyrus 115 (late 3rd or early 4th century) gives 616. Irenaeus, about AD 180, already knew both readings.",
+     "src": "wiki-Papyrus_115"
     }
    ],
    "discussion": "John calls for wisdom and patient endurance. What pressures to compromise my loyalty to Christ look quiet and ordinary today?",
@@ -242,6 +249,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ephesus_-_Temple_of_Domitian_01.jpg",
    "caption": "The platform of the temple of the emperors at Ephesus, dedicated about AD 89-90 in the reign of Domitian. Most scholars date Revelation to his reign. The worship of the emperors stands behind the beast and its image in Revelation 13.",
    "credit": "Photo: Bernard Gagnon, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-RomeCityof",
+   "author": "tobd-RevelationBookof",
+   "audience": "tobd-RevelationBookof",
+   "timelineImmediate": "bsb-revelation-13",
+   "timelineBible": "bsb-revelation-13",
+   "setting": "tobd-Patmos"
   }
  }
 }

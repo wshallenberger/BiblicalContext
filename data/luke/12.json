@@ -416,31 +416,37 @@
       "history": [
         {
           "h": "Growing Danger",
-          "t": "Opposition was rising, so His words about fearing those who kill the body were real."
+          "t": "Opposition was rising, so His words about fearing those who kill the body were real.",
+          "src": "bsb-luke-12"
         },
         {
           "h": "Family Land",
-          "t": "Land was family wealth, and rabbis were often asked to settle inheritance disputes."
+          "t": "Land was family wealth, and rabbis were often asked to settle inheritance disputes.",
+          "src": "tobd-FamilyLifeandRelations"
         }
       ],
       "customs": [
         {
           "h": "Sparrows",
-          "t": "Sparrows were the cheapest bird sold for food, five for two small coins."
+          "t": "Sparrows were the cheapest bird sold for food, five for two small coins.",
+          "src": "tobd-Birds"
         },
         {
           "h": "Lamps Burning",
-          "t": "Servants waiting for a master's late return kept their robes tucked up and lamps lit."
+          "t": "Servants waiting for a master's late return kept their robes tucked up and lamps lit.",
+          "src": "tobd-LampLampstand"
         }
       ],
       "archaeology": [
         {
           "h": "Oil Lamps",
-          "t": "Clay lamps like those in Jesus' teaching are among the most common finds in Judea and Galilee."
+          "t": "Clay lamps like those in Jesus' teaching are among the most common finds in Judea and Galilee.",
+          "src": "wiki-Oil_lamp"
         },
         {
           "h": "Storage Pits",
-          "t": "Rock-cut pits and silos show how large landowners stored their grain."
+          "t": "Rock-cut pits and silos show how large landowners stored their grain.",
+          "src": "wiki-Granary"
         }
       ],
       "discussion": "The rich man was called a fool, though he only planned ahead. What exactly was his mistake?",
@@ -494,6 +500,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
       "caption": "Present-day On the road to Jerusalem",
       "credit": "Photo: Godot13 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-BalanceBalances",
+      "author": "tobd-LukeGospelof",
+      "audience": "tobd-LukeGospelof",
+      "timelineImmediate": "bsb-luke-12",
+      "timelineBible": "bsb-luke-12",
+      "setting": "tobd-LukeGospelof"
     }
   }
 }

@@ -181,31 +181,37 @@
    "history": [
     {
      "h": "Salem",
-     "t": "Probably Jerusalem (Psalm 76:2)."
+     "t": "Probably Jerusalem (Psalm 76:2).",
+     "src": "tobd-Jerusalem"
     },
     {
      "h": "Levitical Priests",
-     "t": "They died, so the office passed on. Jesus lives forever."
+     "t": "They died, so the office passed on. Jesus lives forever.",
+     "src": "tobd-PriestsandLevites"
     }
    ],
    "customs": [
     {
      "h": "Tithe",
-     "t": "A tenth of the spoils was given to the priest."
+     "t": "A tenth of the spoils was given to the priest.",
+     "src": "tobd-TitheTithing"
     },
     {
      "h": "Oath",
-     "t": "The priesthood of Jesus was established with an oath."
+     "t": "The priesthood of Jesus was established with an oath.",
+     "src": "tobd-Oath"
     }
    ],
    "archaeology": [
     {
      "h": "City of David",
-     "t": "The ridge south of the Temple Mount where ancient Jerusalem began. Many identify Salem, Melchizedek's city, with Jerusalem (Psalm 76:2)."
+     "t": "The ridge south of the Temple Mount where ancient Jerusalem began. Many identify Salem, Melchizedek's city, with Jerusalem (Psalm 76:2).",
+     "src": "wiki-City_of_David_(archaeological_site)"
     },
     {
      "h": "The Melchizedek Scroll",
-     "t": "A damaged Hebrew scroll from Qumran Cave 11 (11Q13), copied in the 1st century BC, describes Melchizedek as a heavenly figure who frees captives and brings God's judgment at the end of days. Hebrews never refers to it, but it shows that Jews of the time were interested in Melchizedek."
+     "t": "A damaged Hebrew scroll from Qumran Cave 11 (11Q13), copied in the 1st century BC, describes Melchizedek as a heavenly figure who frees captives and brings God's judgment at the end of days. Hebrews never refers to it, but it shows that Jews of the time were interested in Melchizedek.",
+     "src": "wiki-11Q13"
     }
    ],
    "discussion": "The writer says Jesus “always lives to intercede” What does it mean for me that someone is praying for me right now?",
@@ -277,6 +283,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_Mount_(Aerial_view,_2007)_01.jpg",
    "caption": "Jerusalem and the Temple Mount from the air. Many identify Salem, where Melchizedek was king, with Jerusalem (Psalm 76:2), so Hebrews 7 connects the priest-king with the city of the temple.",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-TitheTithing",
+   "author": "tobd-HebrewsLettertothe",
+   "audience": "tobd-HebrewsLettertothe",
+   "timelineImmediate": "bsb-hebrews-7",
+   "timelineBible": "bsb-hebrews-7",
+   "setting": "tobd-Jerusalem"
   }
  }
 }

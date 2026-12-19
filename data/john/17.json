@@ -195,31 +195,37 @@
       "history": [
         {
           "h": "The Hour",
-          "t": "Jesus prays knowing the cross is hours away."
+          "t": "Jesus prays knowing the cross is hours away.",
+          "src": "bsb-john-17"
         },
         {
           "h": "Passover Night",
-          "t": "Jerusalem was packed with pilgrims, and the arrest came within hours."
+          "t": "Jerusalem was packed with pilgrims, and the arrest came within hours.",
+          "src": "tobd-FeastsandFestivalsofIsrael"
         }
       ],
       "customs": [
         {
           "h": "Looking Up",
-          "t": "Jews often prayed with eyes lifted toward heaven."
+          "t": "Jews often prayed with eyes lifted toward heaven.",
+          "src": "bsb-john-17"
         },
         {
           "h": "Father's Name",
-          "t": "God's name stood for His character and presence."
+          "t": "God's name stood for His character and presence.",
+          "src": "tobd-NamesSignificanceof"
         }
       ],
       "archaeology": [
         {
           "h": "Priestly Garments",
-          "t": "Breastplate stones of twelve tribes are described in Exodus 28."
+          "t": "Breastplate stones of twelve tribes are described in Exodus 28.",
+          "src": "wiki-Priestly_breastplate"
         },
         {
           "h": "Silver Scrolls",
-          "t": "Tiny silver scrolls near Jerusalem carry the priestly blessing from about 600 BC."
+          "t": "Tiny silver scrolls near Jerusalem carry the priestly blessing from about 600 BC.",
+          "src": "wiki-Ketef_Hinnom"
         }
       ],
       "discussion": "Jesus prayed that His followers would be one. What keeps believers divided today?",
@@ -273,6 +279,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
       "caption": "Present-day Jerusalem",
       "credit": "Photo: Godot13 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-CupofBlessing",
+      "author": "tobd-JohnGospelof",
+      "audience": "tobd-JohnGospelof",
+      "timelineImmediate": "bsb-john-17",
+      "timelineBible": "bsb-john-17",
+      "setting": "tobd-Jerusalem"
     }
   }
 }

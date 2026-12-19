@@ -161,31 +161,37 @@
       "history": [
         {
           "h": "The Jerusalem Collection",
-          "t": "Paul gathered money from the Gentile churches for Jerusalem’s poor and wanted to deliver it himself (Romans 15:25-27)."
+          "t": "Paul gathered money from the Gentile churches for Jerusalem’s poor and wanted to deliver it himself (Romans 15:25-27).",
+          "src": "tobd-CorinthiansSecondLettertothe"
         },
         {
           "h": "Stephanas",
-          "t": "The first convert in Achaia (v.15), a household leader who served the church."
+          "t": "The first convert in Achaia (v.15), a household leader who served the church.",
+          "src": "tobd-Stephanas"
         }
       ],
       "customs": [
         {
           "h": "Weekly Offering",
-          "t": "Giving on “the first day of the week” (v.2) suggests that early Christians met on that day."
+          "t": "Giving on “the first day of the week” (v.2) suggests that early Christians met on that day.",
+          "src": "bsb-1-corinthians-16"
         },
         {
           "h": "Holy Kiss",
-          "t": "A normal greeting for close family."
+          "t": "A normal greeting for close family.",
+          "src": "tobd-KissKissofPeace"
         }
       ],
       "archaeology": [
         {
           "h": "Ephesus Library of Celsus",
-          "t": "A grand building in Ephesus from a few decades after Paul, showing the city’s importance."
+          "t": "A grand building in Ephesus from a few decades after Paul, showing the city’s importance.",
+          "src": "wiki-Library_of_Celsus"
         },
         {
           "h": "Temple of Artemis",
-          "t": "One of the Seven Wonders of the ancient world, located in Ephesus."
+          "t": "One of the Seven Wonders of the ancient world, located in Ephesus.",
+          "src": "wiki-Temple_of_Artemis"
         }
       ],
       "discussion": "Paul’s collection was a practical way of showing the unity of the church. How could I help in a concrete way someone in another community?",
@@ -275,6 +281,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Theatre_of_Ephesus_2024.jpg",
       "caption": "The Great Theater at Ephesus, which held some 24,000 people and is the setting of the riot of Acts 19:29-41.",
       "credit": "Photo: Furkan Akkurt, CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-LordsDaythe",
+      "author": "tobd-CorinthiansFirstLettertothe",
+      "audience": "tobd-CorinthiansFirstLettertothe",
+      "timelineImmediate": "bsb-1-corinthians-16",
+      "timelineBible": "bsb-1-corinthians-16",
+      "setting": "tobd-Ephesus"
     }
   }
 }

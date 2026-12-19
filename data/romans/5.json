@@ -153,31 +153,37 @@
       "history": [
         {
           "h": "Death Spread",
-          "t": "Paul says death reached everyone because Adam’s sin opened the door and then all sinned (v.12)."
+          "t": "Paul says death reached everyone because Adam’s sin opened the door and then all sinned (v.12).",
+          "src": "tobd-Death"
         },
         {
           "h": "Sin Before Moses",
-          "t": "Between Adam and Moses people died even without the law, showing sin was already at work (v.13-14)."
+          "t": "Between Adam and Moses people died even without the law, showing sin was already at work (v.13-14).",
+          "src": "tobd-Sin"
         }
       ],
       "customs": [
         {
           "h": "Access",
-          "t": "The word in v.2 was used of being introduced to a king. Believers are brought into God’s presence."
+          "t": "The word in v.2 was used of being introduced to a king. Believers are brought into God’s presence.",
+          "src": "bsb-romans-5"
         },
         {
           "h": "Dying for a Good Person",
-          "t": "Heroic friends sometimes died for each other, but Paul says Christ died for people who had nothing to offer (v.7-8)."
+          "t": "Heroic friends sometimes died for each other, but Paul says Christ died for people who had nothing to offer (v.7-8).",
+          "src": "bsb-romans-5"
         }
       ],
       "archaeology": [
         {
           "h": "Roman Peace Monument",
-          "t": "The Ara Pacis, a huge altar to Augustan peace in Rome, shows the claim Paul’s readers lived under."
+          "t": "The Ara Pacis, a huge altar to Augustan peace in Rome, shows the claim Paul’s readers lived under.",
+          "src": "wiki-Ara_Pacis"
         },
         {
           "h": "Roman Triumphal Arches",
-          "t": "Arches celebrated military victories. Paul describes a different kind of victory."
+          "t": "Arches celebrated military victories. Paul describes a different kind of victory.",
+          "src": "wiki-Triumphal_arch"
         }
       ],
       "discussion": "Paul says that God showed his love while we were still sinners. How does that change how I think about earning God’s approval?",
@@ -239,6 +245,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ara_Pacis_(SW).jpg",
       "caption": "The Altar of Augustan Peace in Rome, dedicated in 9 BC. Rome's peace was won by arms, and Paul speaks of a different peace with God (Romans 5:1).",
       "credit": "Photo: Rabax63, CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "wiki-Pax_Romana",
+      "author": "tobd-RomansLettertothe",
+      "audience": "tobd-RomansLettertothe",
+      "timelineImmediate": "bsb-romans-5",
+      "timelineBible": "bsb-romans-5",
+      "setting": "tobd-RomeCityof"
     }
   }
 }

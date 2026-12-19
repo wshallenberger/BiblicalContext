@@ -198,31 +198,37 @@
       "history": [
         {
           "h": "Judea's Leaders",
-          "t": "Pharisees and Sadducees held religious power under Rome, and John's warning aimed at them."
+          "t": "Pharisees and Sadducees held religious power under Rome, and John's warning aimed at them.",
+          "src": "tobd-Pharisees"
         },
         {
           "h": "Under Pilate and Antipas",
-          "t": "Rome ruled Judea through a governor, and Herod's son Antipas ruled Galilee."
+          "t": "Rome ruled Judea through a governor, and Herod's son Antipas ruled Galilee.",
+          "src": "tobd-PilatePontius"
         }
       ],
       "customs": [
         {
           "h": "Camel Hair",
-          "t": "John's camel-hair clothes and leather belt matched Elijah's, a deliberate prophetic sign."
+          "t": "John's camel-hair clothes and leather belt matched Elijah's, a deliberate prophetic sign.",
+          "src": "tobd-JohntheBaptist"
         },
         {
           "h": "Locusts",
-          "t": "Locusts were a clean food under the Law and a common desert meal."
+          "t": "Locusts were a clean food under the Law and a common desert meal.",
+          "src": "tobd-BaldLocust"
         }
       ],
       "archaeology": [
         {
           "h": "Al-Maghtas",
-          "t": "A UNESCO site in Jordan with ancient churches, near the traditional baptism place."
+          "t": "A UNESCO site in Jordan with ancient churches, near the traditional baptism place.",
+          "src": "wiki-Al-Maghtas"
         },
         {
           "h": "Qumran",
-          "t": "In the same wilderness, this community practiced daily ritual washing."
+          "t": "In the same wilderness, this community practiced daily ritual washing.",
+          "src": "wiki-Qumran"
         }
       ],
       "discussion": "John told the religious leaders to \"bear fruit worthy of repentance.\" What would that look like today?",
@@ -300,6 +306,14 @@
       }
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
-    "biblePlacesRadius": 0.5
+    "biblePlacesRadius": 0.5,
+    "src": {
+      "custom": "tobd-JohntheBaptist",
+      "author": "tobd-MatthewGospelof",
+      "audience": "tobd-MatthewGospelof",
+      "timelineImmediate": "bsb-matthew-3",
+      "timelineBible": "bsb-matthew-3",
+      "setting": "tobd-JordanRiver"
+    }
   }
 }

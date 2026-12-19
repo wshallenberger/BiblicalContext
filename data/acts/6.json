@@ -132,31 +132,37 @@
       "history": [
         {
           "h": "Hebrews and Hellenists",
-          "t": "Two language groups lived in the church, as in the city."
+          "t": "Two language groups lived in the church, as in the city.",
+          "src": "tobd-Hellenists"
         },
         {
           "h": "Synagogue of the Freedmen",
-          "t": "Jews from across the empire had their own synagogues in Jerusalem."
+          "t": "Jews from across the empire had their own synagogues in Jerusalem.",
+          "src": "tobd-Freedmen"
         }
       ],
       "customs": [
         {
           "h": "Daily Distribution",
-          "t": "Widows received daily food, a duty Israel owed to the poor."
+          "t": "Widows received daily food, a duty Israel owed to the poor.",
+          "src": "tobd-DeaconDeaconess"
         },
         {
           "h": "Laying On of Hands",
-          "t": "A sign of blessing and commissioning for a task."
+          "t": "A sign of blessing and commissioning for a task.",
+          "src": "tobd-Hand"
         }
       ],
       "archaeology": [
         {
           "h": "Theodotus Inscription",
-          "t": "A Greek stone in Jerusalem records a first-century synagogue built for visiting Jews."
+          "t": "A Greek stone in Jerusalem records a first-century synagogue built for visiting Jews.",
+          "src": "wiki-Theodotos_inscription"
         },
         {
           "h": "Cyrene Tombs",
-          "t": "Jerusalem tombs name families from Cyrene and Alexandria."
+          "t": "Jerusalem tombs name families from Cyrene and Alexandria.",
+          "src": "wiki-Cyrene,_Libya"
         }
       ],
       "discussion": "The apostles did not do everything themselves. What tasks does the church need to share so that the word of God keeps going out?",
@@ -230,6 +236,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem_Saint_Stephen_church.JPG",
       "caption": "A church of St. Stephen in Jerusalem, one of the places tradition links with his martyrdom.",
       "credit": "Photo: Djampa, CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Widow",
+      "author": "tobd-ActsoftheApostlesBookofthe",
+      "audience": "tobd-ActsoftheApostlesBookofthe",
+      "timelineImmediate": "bsb-acts-6",
+      "timelineBible": "bsb-acts-6",
+      "setting": "tobd-Jerusalem"
     }
   }
 }

@@ -242,31 +242,37 @@
       "history": [
         {
           "h": "Temple Tax",
-          "t": "Every adult Jewish man paid two drachmas a year toward temple upkeep."
+          "t": "Every adult Jewish man paid two drachmas a year toward temple upkeep.",
+          "src": "tobd-HalfShekelTax"
         },
         {
           "h": "Capernaum Taxes",
-          "t": "Capernaum lay in Herod Antipas' Galilee, where tolls and taxes were collected."
+          "t": "Capernaum lay in Herod Antipas' Galilee, where tolls and taxes were collected.",
+          "src": "tobd-MatthewPerson"
         }
       ],
       "customs": [
         {
           "h": "Shelters",
-          "t": "Peter's offer of shelters recalls the booths built at the Feast of Tabernacles."
+          "t": "Peter's offer of shelters recalls the booths built at the Feast of Tabernacles.",
+          "src": "tobd-TabernaclesFeastof"
         },
         {
           "h": "Coin in the Fish",
-          "t": "A stater was a silver coin worth four drachmas, enough for two men's temple tax."
+          "t": "A stater was a silver coin worth four drachmas, enough for two men's temple tax.",
+          "src": "tobd-Coins"
         }
       ],
       "archaeology": [
         {
           "h": "Mount Tabor",
-          "t": "A church on Mount Tabor honors the Transfiguration, though the Gospels name no mountain."
+          "t": "A church on Mount Tabor honors the Transfiguration, though the Gospels name no mountain.",
+          "src": "wiki-Mount_Tabor"
         },
         {
           "h": "Tyrian Silver",
-          "t": "Tyrian silver coins, like the one in the fish, are common finds in Jerusalem."
+          "t": "Tyrian silver coins, like the one in the fish, are common finds in Jerusalem.",
+          "src": "wiki-Tyrian_shekel"
         }
       ],
       "discussion": "At the Transfiguration a voice said, \"Listen to Him.\" What do you think the disciples most needed to hear?",
@@ -320,6 +326,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermonsnow.jpg",
       "caption": "Present-day Mount Hermon (traditional)",
       "credit": "Photo: Almog / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-HalfShekelTax",
+      "author": "tobd-MatthewGospelof",
+      "audience": "tobd-MatthewGospelof",
+      "timelineImmediate": "bsb-matthew-17",
+      "timelineBible": "bsb-matthew-17",
+      "setting": "tobd-HermonMount"
     }
   }
 }

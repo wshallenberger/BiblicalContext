@@ -140,35 +140,42 @@
    "history": [
     {
      "h": "Rome’s Seven Hills",
-     "t": "Rome was proverbial as the city of seven hills."
+     "t": "Rome was proverbial as the city of seven hills.",
+     "src": "tobd-RomeCityof"
     },
     {
      "h": "Emperors",
-     "t": "Seven kings may correspond to a series of emperors."
+     "t": "Seven kings may correspond to a series of emperors.",
+     "src": "tobd-Caesarsthe"
     }
    ],
    "customs": [
     {
      "h": "Purple and Scarlet",
-     "t": "Costly dyes for the wealthy."
+     "t": "Costly dyes for the wealthy.",
+     "src": "tobd-DyeDyeingDyer"
     },
     {
      "h": "Cup of Abominations",
-     "t": "A cup of wine in a pagan rite."
+     "t": "A cup of wine in a pagan rite.",
+     "src": "bsb-revelation-17"
     }
    ],
    "archaeology": [
     {
      "h": "Roman Coin with Roma",
-     "t": "Coins from Vespasian show Roma seated on seven hills."
+     "t": "Coins from Vespasian show Roma seated on seven hills.",
+     "src": "wiki-Roma_(personification)"
     },
     {
      "h": "Forum of Rome",
-     "t": "The center of imperial power."
+     "t": "The center of imperial power.",
+     "src": "wiki-Roman_Forum"
     },
     {
      "h": "Coins of the Emperors",
-     "t": "Coins of Nero, Vespasian and Domitian show how the emperors presented themselves as divine or near-divine, part of the background to the beast and the woman who rides it."
+     "t": "Coins of Nero, Vespasian and Domitian show how the emperors presented themselves as divine or near-divine, part of the background to the beast and the woman who rides it.",
+     "src": "wiki-Roman_Imperial_Coinage"
     }
    ],
    "discussion": "John’s vision exposes a seductive power that rides on wealth and violence. What attractive things in my world might blind me to hidden costs?",
@@ -237,6 +244,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nero_1.JPG",
    "caption": "A portrait of the emperor Nero (ruled AD 54-68) in the Capitoline Museums, Rome, restored in the 17th century. Nero persecuted the Christians of Rome in AD 64. The numbers 666 and 616 both fit his name written in Hebrew letters, and rumors after his death said he would return.",
    "credit": "Photo: cjh1452000, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-RomeCityof",
+   "author": "tobd-RevelationBookof",
+   "audience": "tobd-RevelationBookof",
+   "timelineImmediate": "bsb-revelation-17",
+   "timelineBible": "bsb-revelation-17",
+   "setting": "tobd-RomeCityof"
   }
  }
 }

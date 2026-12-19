@@ -250,31 +250,37 @@
       "history": [
         {
           "h": "Nicodemus",
-          "t": "A member of the Sanhedrin and a respected teacher of Israel."
+          "t": "A member of the Sanhedrin and a respected teacher of Israel.",
+          "src": "tobd-Nicodemus"
         },
         {
           "h": "Two Baptizers",
-          "t": "Jesus' disciples and John both baptized at once, which stirred rivalry."
+          "t": "Jesus' disciples and John both baptized at once, which stirred rivalry.",
+          "src": "bsb-john-3"
         }
       ],
       "customs": [
         {
           "h": "Night Visit",
-          "t": "Teachers often studied by night, away from crowds and scrutiny."
+          "t": "Teachers often studied by night, away from crowds and scrutiny.",
+          "src": "tobd-Nicodemus"
         },
         {
           "h": "Wind and Spirit",
-          "t": "Hebrew and Greek use one word for wind, breath and spirit."
+          "t": "Hebrew and Greek use one word for wind, breath and spirit.",
+          "src": "tobd-SpiritofGod"
         }
       ],
       "archaeology": [
         {
           "h": "Mikveh Pools",
-          "t": "Stepped ritual baths are found across Jerusalem from this period."
+          "t": "Stepped ritual baths are found across Jerusalem from this period.",
+          "src": "wiki-Mikveh"
         },
         {
           "h": "Hezekiah's Tunnel",
-          "t": "A water tunnel still runs beneath the old city from the Gihon Spring."
+          "t": "A water tunnel still runs beneath the old city from the Gihon Spring.",
+          "src": "wiki-Siloam_tunnel"
         }
       ],
       "discussion": "Jesus told Nicodemus he must be born again. What does a fresh start look like for someone already religious?",
@@ -359,6 +365,14 @@
       }
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
-    "biblePlacesRadius": 0.8
+    "biblePlacesRadius": 0.8,
+    "src": {
+      "custom": "tobd-Nicodemus",
+      "author": "tobd-JohnGospelof",
+      "audience": "tobd-JohnGospelof",
+      "timelineImmediate": "bsb-john-3",
+      "timelineBible": "bsb-john-3",
+      "setting": "tobd-Jerusalem"
+    }
   }
 }

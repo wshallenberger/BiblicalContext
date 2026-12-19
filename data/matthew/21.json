@@ -311,31 +311,37 @@
       "history": [
         {
           "h": "Passover Crowds",
-          "t": "Pilgrims filled Jerusalem for Passover, ready to cheer a king."
+          "t": "Pilgrims filled Jerusalem for Passover, ready to cheer a king.",
+          "src": "tobd-FeastsandFestivalsofIsrael"
         },
         {
           "h": "Temple Business",
-          "t": "The temple ran on Tyrian silver, so money changers worked in the courts."
+          "t": "The temple ran on Tyrian silver, so money changers worked in the courts.",
+          "src": "tobd-MoneyChanger"
         }
       ],
       "customs": [
         {
           "h": "Donkey Ride",
-          "t": "A king on a donkey meant peace, not war, unlike a king on a war horse."
+          "t": "A king on a donkey meant peace, not war, unlike a king on a war horse.",
+          "src": "tobd-Donkey"
         },
         {
           "h": "Cloaks and Branches",
-          "t": "Spreading cloaks and branches on the road honored a king."
+          "t": "Spreading cloaks and branches on the road honored a king.",
+          "src": "tobd-Clothing"
         }
       ],
       "archaeology": [
         {
           "h": "Temple Mount",
-          "t": "Herod's huge platform still stands, with steps where crowds gathered."
+          "t": "Herod's huge platform still stands, with steps where crowds gathered.",
+          "src": "wiki-Temple_Mount"
         },
         {
           "h": "Tyrian Shekels",
-          "t": "Tyrian silver shekels, used for the temple tax, are common finds in Jerusalem."
+          "t": "Tyrian silver shekels, used for the temple tax, are common finds in Jerusalem.",
+          "src": "wiki-Tyrian_shekel"
         }
       ],
       "discussion": "The crowd shouted \"Hosanna\" for a gentle king. What were they really hoping for?",
@@ -430,6 +436,14 @@
         "slug": "bethphage"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-MoneyChanger",
+      "author": "tobd-MatthewGospelof",
+      "audience": "tobd-MatthewGospelof",
+      "timelineImmediate": "bsb-matthew-21",
+      "timelineBible": "bsb-matthew-21",
+      "setting": "tobd-OlivesMountof"
+    }
   }
 }

@@ -360,31 +360,37 @@
       "history": [
         {
           "h": "Pharisee Influence",
-          "t": "Pharisees shaped village religious life and watched Jesus' Sabbath actions closely."
+          "t": "Pharisees shaped village religious life and watched Jesus' Sabbath actions closely.",
+          "src": "tobd-Pharisees"
         },
         {
           "h": "Growing Plots",
-          "t": "After the Sabbath healing, the Pharisees began plotting how to destroy Jesus."
+          "t": "After the Sabbath healing, the Pharisees began plotting how to destroy Jesus.",
+          "src": "bsb-matthew-12"
         }
       ],
       "customs": [
         {
           "h": "Sabbath Work",
-          "t": "Pharisees counted plucking grain as reaping, work the Sabbath forbade."
+          "t": "Pharisees counted plucking grain as reaping, work the Sabbath forbade.",
+          "src": "tobd-Sabbath"
         },
         {
           "h": "Sabbath Mercy",
-          "t": "Most rabbis allowed rescuing a sheep on the Sabbath, which Jesus uses in His answer."
+          "t": "Most rabbis allowed rescuing a sheep on the Sabbath, which Jesus uses in His answer.",
+          "src": "tobd-Sabbath"
         }
       ],
       "archaeology": [
         {
           "h": "Nineveh",
-          "t": "Excavations uncovered Assyria's palaces and a library of clay tablets."
+          "t": "Excavations uncovered Assyria's palaces and a library of clay tablets.",
+          "src": "wiki-Nineveh"
         },
         {
           "h": "Galilee Synagogues",
-          "t": "Early synagogues have been found across Galilee, at places like Gamla and Magdala."
+          "t": "Early synagogues have been found across Galilee, at places like Gamla and Magdala.",
+          "src": "wiki-Magdala_stone"
         }
       ],
       "discussion": "Jesus said some words against the Spirit won't be forgiven. Why do you think He drew that line?",
@@ -438,6 +444,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/View_from_the_Mount_of_Beatitudes,_2019_(04).jpg",
       "caption": "Present-day Galilee",
       "credit": "Photo: Bahnfrend / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-TraditionOral",
+      "author": "tobd-MatthewGospelof",
+      "audience": "tobd-MatthewGospelof",
+      "timelineImmediate": "bsb-matthew-12",
+      "timelineBible": "bsb-matthew-12",
+      "setting": "tobd-Galilee"
     }
   }
 }

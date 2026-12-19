@@ -301,31 +301,37 @@
       "history": [
         {
           "h": "The Oldest Creed",
-          "t": "Verses 3-5 are probably a formula Paul received soon after his conversion, within a few years of the cross."
+          "t": "Verses 3-5 are probably a formula Paul received soon after his conversion, within a few years of the cross.",
+          "src": "tobd-CorinthiansFirstLettertothe"
         },
         {
           "h": "Five Hundred Witnesses",
-          "t": "Many of them were still alive when Paul wrote, he says (v.6)."
+          "t": "Many of them were still alive when Paul wrote, he says (v.6).",
+          "src": "tobd-CorinthiansFirstLettertothe"
         }
       ],
       "customs": [
         {
           "h": "Baptism for the Dead",
-          "t": "The practice in v.29 is obscure and debated. Paul mentions it without endorsing it."
+          "t": "The practice in v.29 is obscure and debated. Paul mentions it without endorsing it.",
+          "src": "tobd-BaptismfortheDead"
         },
         {
           "h": "Seed Sowing",
-          "t": "A bare seed is buried and rises as something new."
+          "t": "A bare seed is buried and rises as something new.",
+          "src": "tobd-Agriculture"
         }
       ],
       "archaeology": [
         {
           "h": "Rock-cut Tombs",
-          "t": "First-century Jerusalem tombs had rolling-stone doors, like the one described in the Gospels."
+          "t": "First-century Jerusalem tombs had rolling-stone doors, like the one described in the Gospels.",
+          "src": "wiki-Rock-cut_tomb"
         },
         {
           "h": "Ossuaries",
-          "t": "Stone bone boxes (ossuaries) were used for reburial in first-century Jerusalem. Some scholars link them to hope for the resurrection, but that link is debated."
+          "t": "Stone bone boxes (ossuaries) were used for reburial in first-century Jerusalem. Some scholars link them to hope for the resurrection, but that link is debated.",
+          "src": "wiki-Ossuary"
         }
       ],
       "discussion": "Paul says if Christ has not been raised, our faith is useless. How does the resurrection shape the way I face loss and death?",
@@ -402,6 +408,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Herod's_family_tomb_in_Nikoforieh,_Jerusalem._Tomb_of_Mariamne_LOC_matpc.23199.jpg",
       "caption": "Herod’s Family Tomb in Jerusalem, with its round rolling-stone door: the same kind of tomb the Gospels describe for Jesus’ burial.",
       "credit": "Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Death",
+      "author": "tobd-CorinthiansFirstLettertothe",
+      "audience": "tobd-CorinthiansFirstLettertothe",
+      "timelineImmediate": "bsb-1-corinthians-15",
+      "timelineBible": "bsb-1-corinthians-15",
+      "setting": "tobd-Corinth"
     }
   }
 }

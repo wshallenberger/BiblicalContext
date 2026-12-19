@@ -250,31 +250,37 @@
       "history": [
         {
           "h": "Passover Pilgrims",
-          "t": "Crowds filled the city, eager to cheer a king."
+          "t": "Crowds filled the city, eager to cheer a king.",
+          "src": "tobd-FeastsandFestivalsofIsrael"
         },
         {
           "h": "The Temple Court",
-          "t": "Buying and selling filled the Court of the Gentiles, the only place nations could pray."
+          "t": "Buying and selling filled the Court of the Gentiles, the only place nations could pray.",
+          "src": "tobd-Temple"
         }
       ],
       "customs": [
         {
           "h": "Palm and Cloak",
-          "t": "Spreading cloaks and leafy branches on the road honored a king."
+          "t": "Spreading cloaks and leafy branches on the road honored a king.",
+          "src": "tobd-Clothing"
         },
         {
           "h": "Donkey",
-          "t": "A king on a donkey came in peace, not on a war horse."
+          "t": "A king on a donkey came in peace, not on a war horse.",
+          "src": "tobd-Donkey"
         }
       ],
       "archaeology": [
         {
           "h": "Temple Mount",
-          "t": "Herod's huge platform survives, with the steps used by pilgrims."
+          "t": "Herod's huge platform survives, with the steps used by pilgrims.",
+          "src": "wiki-Temple_Mount"
         },
         {
           "h": "Pilgrim Road",
-          "t": "A stepped street ran from the Pool of Siloam up to the temple."
+          "t": "A stepped street ran from the Pool of Siloam up to the temple.",
+          "src": "wiki-Stepped_street_(Jerusalem)"
         }
       ],
       "discussion": "The crowd cheered for a king who never fit their plan. What plans do we hope Jesus will bless?",
@@ -372,6 +378,14 @@
         "slug": "bethphage"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-MoneyChanger",
+      "author": "tobd-MarkGospelof",
+      "audience": "tobd-MarkGospelof",
+      "timelineImmediate": "bsb-mark-11",
+      "timelineBible": "bsb-mark-11",
+      "setting": "tobd-OlivesMountof"
+    }
   }
 }

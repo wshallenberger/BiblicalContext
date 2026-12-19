@@ -297,31 +297,37 @@
       "history": [
         {
           "h": "Debt and Slavery",
-          "t": "Unpaid debt could send a family to prison or slavery, so the servant's fate was real."
+          "t": "Unpaid debt could send a family to prison or slavery, so the servant's fate was real.",
+          "src": "tobd-Debt"
         },
         {
           "h": "Gentile Neighbors",
-          "t": "Tax collectors and Gentiles were kept at a distance, so \"treat him like one\" meant exclusion."
+          "t": "Tax collectors and Gentiles were kept at a distance, so \"treat him like one\" meant exclusion.",
+          "src": "tobd-Gentiles"
         }
       ],
       "customs": [
         {
           "h": "Children",
-          "t": "Children had no status in the ancient world, so honoring one was a shock."
+          "t": "Children had no status in the ancient world, so honoring one was a shock.",
+          "src": "tobd-FamilyLifeandRelations"
         },
         {
           "h": "Millstone",
-          "t": "A donkey millstone was massive, so being drowned with one was a terrifying image."
+          "t": "A donkey millstone was massive, so being drowned with one was a terrifying image.",
+          "src": "tobd-Mill"
         }
       ],
       "archaeology": [
         {
           "h": "Millstones",
-          "t": "Large basalt millstones, turned by donkeys, are found across Galilee."
+          "t": "Large basalt millstones, turned by donkeys, are found across Galilee.",
+          "src": "wiki-Millstone"
         },
         {
           "h": "Stone Weights",
-          "t": "Ancient weights show how large sums were measured, a talent being about 75 pounds."
+          "t": "Ancient weights show how large sums were measured, a talent being about 75 pounds.",
+          "src": "wiki-Shekel"
         }
       ],
       "discussion": "Jesus said to forgive seventy-seven times. Is forgiveness a feeling, a decision, or both?",
@@ -375,6 +381,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/View_from_the_Mount_of_Beatitudes,_2019_(04).jpg",
       "caption": "Present-day Capernaum, Galilee",
       "credit": "Photo: Bahnfrend / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Mill",
+      "author": "tobd-MatthewGospelof",
+      "audience": "tobd-MatthewGospelof",
+      "timelineImmediate": "bsb-matthew-18",
+      "timelineBible": "bsb-matthew-18",
+      "setting": "tobd-Capernaum"
     }
   }
 }

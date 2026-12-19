@@ -125,43 +125,52 @@
    "history": [
     {
      "h": "Babylon",
-     "t": "Peter sends greetings from the church in Babylon (5:13). The city on the Euphrates was in decline in the 1st century, Revelation uses Babylon for Rome (Revelation 17-18), and there was also a Roman fortress called Babylon in Egypt. Eusebius (Church History 2.15) reports that Peter called the city Babylon figuratively and wrote from Rome. Most scholars follow that reading."
+     "t": "Peter sends greetings from the church in Babylon (5:13). The city on the Euphrates was in decline in the 1st century, Revelation uses Babylon for Rome (Revelation 17-18), and there was also a Roman fortress called Babylon in Egypt. Eusebius (Church History 2.15) reports that Peter called the city Babylon figuratively and wrote from Rome. Most scholars follow that reading.",
+     "src": "tobd-PeterFirstLetterof"
     },
     {
      "h": "Mark",
-     "t": "Peter calls Mark my son (5:13). Acts 12:12 shows Peter going to the house of Mary, the mother of John Mark. Papias, quoted by Eusebius (Church History 3.39), says that Mark was Peter's interpreter and wrote down what Peter taught."
+     "t": "Peter calls Mark my son (5:13). Acts 12:12 shows Peter going to the house of Mary, the mother of John Mark. Papias, quoted by Eusebius (Church History 3.39), says that Mark was Peter's interpreter and wrote down what Peter taught.",
+     "src": "tobd-MarkJohn"
     },
     {
      "h": "Peter in Rome",
-     "t": "Early Christian writers say Peter died in Rome under Nero. First Clement 5 speaks of his sufferings, and later writers such as Tertullian and Eusebius name Rome. John 21:18-19 points to the way he would die. The usual date for the letter is the early to mid 60s, though some date it later."
+     "t": "Early Christian writers say Peter died in Rome under Nero. First Clement 5 speaks of his sufferings, and later writers such as Tertullian and Eusebius name Rome. John 21:18-19 points to the way he would die. The usual date for the letter is the early to mid 60s, though some date it later.",
+     "src": "tobd-PetertheApostle"
     }
    ],
    "customs": [
     {
      "h": "Shepherding",
-     "t": "A shepherd led the flock to pasture and water, guarded it from wolves and thieves, and searched for the lost (Psalm 23; Luke 15:4; John 10:11-13). The Old Testament calls kings and leaders shepherds, and Ezekiel 34 rebukes shepherds who feed themselves."
+     "t": "A shepherd led the flock to pasture and water, guarded it from wolves and thieves, and searched for the lost (Psalm 23; Luke 15:4; John 10:11-13). The Old Testament calls kings and leaders shepherds, and Ezekiel 34 rebukes shepherds who feed themselves.",
+     "src": "tobd-Shepherd"
     },
     {
      "h": "A Kiss of Love",
-     "t": "A kiss was a usual greeting among family and close friends. Paul also tells churches to greet each other with a holy kiss (Romans 16:16; 1 Corinthians 16:20). Peter calls it a kiss of love (5:14)."
+     "t": "A kiss was a usual greeting among family and close friends. Paul also tells churches to greet each other with a holy kiss (Romans 16:16; 1 Corinthians 16:20). Peter calls it a kiss of love (5:14).",
+     "src": "tobd-KissKissofPeace"
     },
     {
      "h": "The Roaring Lion",
-     "t": "Lions were hunted in the Near East and used in Roman arenas. Psalm 22:13 compares enemies to a roaring lion, and Paul says that he was rescued from the lion's mouth (2 Timothy 4:17). Peter pictures the devil in the same way (5:8)."
+     "t": "Lions were hunted in the Near East and used in Roman arenas. Psalm 22:13 compares enemies to a roaring lion, and Paul says that he was rescued from the lion's mouth (2 Timothy 4:17). Peter pictures the devil in the same way (5:8).",
+     "src": "bsb-psalms-22"
     }
    ],
    "archaeology": [
     {
      "h": "Papyrus 72",
-     "t": "The end of 1 Peter, with the greetings from Babylon and Mark, is on a leaf of Papyrus 72 that also begins 2 Peter. It is in the Vatican Library and dates to the 3rd or 4th century."
+     "t": "The end of 1 Peter, with the greetings from Babylon and Mark, is on a leaf of Papyrus 72 that also begins 2 Peter. It is in the Vatican Library and dates to the 3rd or 4th century.",
+     "src": "wiki-Papyrus_72"
     },
     {
      "h": "The Vatican Obelisk and Nero's Circus",
-     "t": "The obelisk now in St Peter's Square stood in the circus of Gaius and Nero until 1586. Tacitus says Nero put Christians to death after the fire of AD 64 (Annals 15.44). Excavations under St Peter's Basilica in the 1940s found a second-century monument on the spot the church had long honored as Peter's grave. Whether the bones found nearby are Peter's is disputed."
+     "t": "The obelisk now in St Peter's Square stood in the circus of Gaius and Nero until 1586. Tacitus says Nero put Christians to death after the fire of AD 64 (Annals 15.44). Excavations under St Peter's Basilica in the 1940s found a second-century monument on the spot the church had long honored as Peter's grave. Whether the bones found nearby are Peter's is disputed.",
+     "src": "wiki-Circus_of_Nero"
     },
     {
      "h": "Wreaths",
-     "t": "Victors and honored people wore wreaths, usually of leaves that wilted. A gold wreath of the 4th or 3rd century BC is in the Metropolitan Museum. Peter promises a crown of glory that will never fade away (5:4)."
+     "t": "Victors and honored people wore wreaths, usually of leaves that wilted. A gold wreath of the 4th or 3rd century BC is in the Metropolitan Museum. Peter promises a crown of glory that will never fade away (5:4).",
+     "src": "wiki-Wreath"
     }
    ],
    "discussion": "Peter tells us to cast all our anxieties on God because he cares for us. What anxiety have I been holding that I could hand over today?",
@@ -244,6 +253,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Obelisk_via_della_Concilliazione_Piazza_San_Pietro_Vatican_City.jpg",
    "caption": "The obelisk in St Peter's Square, Vatican City. It was brought from Egypt under Caligula, stood in the circus of Gaius and Nero on the Vatican plain, and was moved to its present place in 1586. Tacitus says Nero put Christians to death in his gardens and circus after the fire of AD 64. Church tradition says Peter died in Rome under Nero, and his letter ends with greetings from Babylon (5:13).",
    "credit": "Photo: Jebulon, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Shepherd",
+   "author": "tobd-PeterFirstLetterof",
+   "audience": "tobd-PeterFirstLetterof",
+   "timelineImmediate": "bsb-1-peter-5",
+   "timelineBible": "bsb-1-peter-5",
+   "setting": "tobd-PeterFirstLetterof"
   }
  }
 }

@@ -393,31 +393,37 @@
       "history": [
         {
           "h": "The First Day",
-          "t": "The women came at dawn on the first day, after resting on the Sabbath."
+          "t": "The women came at dawn on the first day, after resting on the Sabbath.",
+          "src": "tobd-PreparationDayof"
         },
         {
           "h": "Emmaus Road",
-          "t": "Emmaus lay a few miles from Jerusalem, and its exact site is still debated."
+          "t": "Emmaus lay a few miles from Jerusalem, and its exact site is still debated.",
+          "src": "tobd-Emmaus"
         }
       ],
       "customs": [
         {
           "h": "Burial Spices",
-          "t": "Spices honored the body, so the women did not expect a resurrection."
+          "t": "Spices honored the body, so the women did not expect a resurrection.",
+          "src": "tobd-BurialBurialCustoms"
         },
         {
           "h": "Breaking Bread",
-          "t": "The host broke and blessed bread to start a meal, when they recognized Him."
+          "t": "The host broke and blessed bread to start a meal, when they recognized Him.",
+          "src": "tobd-BreakingofBread"
         }
       ],
       "archaeology": [
         {
           "h": "Rolling Stones",
-          "t": "Rock-cut tombs of the time were sealed with rolling disk stones, as in the story."
+          "t": "Rock-cut tombs of the time were sealed with rolling disk stones, as in the story.",
+          "src": "wiki-Herod's_family_tomb"
         },
         {
           "h": "Emmaus Sites",
-          "t": "Several places claim to be Emmaus, including Emmaus-Nicopolis and Abu Ghosh."
+          "t": "Several places claim to be Emmaus, including Emmaus-Nicopolis and Abu Ghosh.",
+          "src": "wiki-Emmaus"
         }
       ],
       "discussion": "Why might the disciples have been kept from recognizing Jesus until He broke the bread?",
@@ -509,6 +515,14 @@
       }
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
-    "biblePlacesRadius": 0.4
+    "biblePlacesRadius": 0.4,
+    "src": {
+      "custom": "tobd-Day",
+      "author": "tobd-LukeGospelof",
+      "audience": "tobd-LukeGospelof",
+      "timelineImmediate": "bsb-luke-24",
+      "timelineBible": "bsb-luke-24",
+      "setting": "tobd-Jerusalem"
+    }
   }
 }

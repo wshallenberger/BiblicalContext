@@ -129,31 +129,37 @@
    "history": [
     {
      "h": "Crete and the Gospel",
-     "t": "Acts 2:11 lists Cretans among the people in Jerusalem who heard the apostles at Pentecost. Acts does not record a mission to Crete. The only visit it tells of is Paul’s ship putting in at Fair Havens on the way to Rome (Acts 27:7-13). Titus 1:5 says Paul left Titus in Crete to set in order what was unfinished and to appoint elders in every town, so the work there came at some other time."
+     "t": "Acts 2:11 lists Cretans among the people in Jerusalem who heard the apostles at Pentecost. Acts does not record a mission to Crete. The only visit it tells of is Paul’s ship putting in at Fair Havens on the way to Rome (Acts 27:7-13). Titus 1:5 says Paul left Titus in Crete to set in order what was unfinished and to appoint elders in every town, so the work there came at some other time.",
+     "src": "tobd-Crete"
     },
     {
      "h": "Epimenides",
-     "t": "Paul quotes “one of their own prophets” (1:12) without naming him. Later writers such as Clement of Alexandria and Jerome name Epimenides, a half-legendary Cretan seer and poet traditionally dated about 600 BC. Some of the saying is also found in a hymn to Zeus by the poet Callimachus (3rd century BC)."
+     "t": "Paul quotes “one of their own prophets” (1:12) without naming him. Later writers such as Clement of Alexandria and Jerome name Epimenides, a half-legendary Cretan seer and poet traditionally dated about 600 BC. Some of the saying is also found in a hymn to Zeus by the poet Callimachus (3rd century BC).",
+     "src": "tobd-Crete"
     }
    ],
    "customs": [
     {
      "h": "Purity and Commands",
-     "t": "Paul tells Titus to rebuke those who pay attention to Jewish myths and the commands of men who have rejected the truth (1:14), and then says that to the pure all things are pure (1:15). The letter does not list the rules. The mention of those “of the circumcision” (1:10) and of what is defiled suggests that purity and food rules were part of the dispute."
+     "t": "Paul tells Titus to rebuke those who pay attention to Jewish myths and the commands of men who have rejected the truth (1:14), and then says that to the pure all things are pure (1:15). The letter does not list the rules. The mention of those “of the circumcision” (1:10) and of what is defiled suggests that purity and food rules were part of the dispute.",
+     "src": "tobd-Judaizers"
     },
     {
      "h": "Hospitality",
-     "t": "An elder must be hospitable (1:8). Inns in the Roman world often had a poor name, so travelers, including teachers and the helpers of apostles, depended on private homes. At the end of the letter Titus is told to equip Zenas and Apollos for their journey (3:13)."
+     "t": "An elder must be hospitable (1:8). Inns in the Roman world often had a poor name, so travelers, including teachers and the helpers of apostles, depended on private homes. At the end of the letter Titus is told to equip Zenas and Apollos for their journey (3:13).",
+     "src": "tobd-Hospitality"
     }
    ],
    "archaeology": [
     {
      "h": "Gortyn",
-     "t": "Gortyn was the capital of the Roman province of Crete and Cyrenaica, and its ruins include the governor’s residence, a theater, an Odeion and the large church of Saint Titus, built in the 6th century. Tradition, not the New Testament, ties Titus to Gortyn. Titus 1:5 names no town."
+     "t": "Gortyn was the capital of the Roman province of Crete and Cyrenaica, and its ruins include the governor’s residence, a theater, an Odeion and the large church of Saint Titus, built in the 6th century. Tradition, not the New Testament, ties Titus to Gortyn. Titus 1:5 names no town.",
+     "src": "wiki-Gortyn"
     },
     {
      "h": "Knossos",
-     "t": "Knossos is best known for its Bronze Age palace, which is more than a thousand years older than Paul. In Paul’s day it was a Roman colony. Tradition links the poet Epimenides with Knossos. The letter does not say that Titus went there."
+     "t": "Knossos is best known for its Bronze Age palace, which is more than a thousand years older than Paul. In Paul’s day it was a Roman colony. Tradition links the poet Epimenides with Knossos. The letter does not say that Titus went there.",
+     "src": "wiki-Knossos"
     }
    ],
    "discussion": "Paul says the elder must be hospitable and love what is good. How can I practice hospitality as an ordinary form of leadership?",
@@ -220,6 +226,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gortyn_Agios_Titos.jpg",
    "caption": "The ruined church of Saint Titus at Gortyn in the Messara plain of Crete. It was a large cathedral built in the 6th century AD, about 500 years after Paul. Tradition, not the New Testament, links Titus with Gortyn. Titus 1:5 says Paul left him in Crete and does not name a town.",
    "credit": "Photo: Tomisti, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Crete",
+   "author": "tobd-TitusLetterto",
+   "audience": "tobd-TitusLetterto",
+   "timelineImmediate": "bsb-titus-1",
+   "timelineBible": "bsb-titus-1",
+   "setting": "tobd-Crete"
   }
  }
 }

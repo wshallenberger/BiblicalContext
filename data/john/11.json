@@ -325,31 +325,37 @@
       "history": [
         {
           "h": "Bethany",
-          "t": "It lay about two miles from Jerusalem, so mourners from the city came."
+          "t": "It lay about two miles from Jerusalem, so mourners from the city came.",
+          "src": "tobd-Bethany"
         },
         {
           "h": "The Plot",
-          "t": "The Sanhedrin feared Rome would destroy the temple if the crowds rallied to Jesus."
+          "t": "The Sanhedrin feared Rome would destroy the temple if the crowds rallied to Jesus.",
+          "src": "bsb-john-11"
         }
       ],
       "customs": [
         {
           "h": "Four Days",
-          "t": "Jews believed the spirit lingered three days, so four days proved real death."
+          "t": "Jews believed the spirit lingered three days, so four days proved real death.",
+          "src": "wiki-Lazarus_of_Bethany"
         },
         {
           "h": "Mourning",
-          "t": "Professional mourners and visitors comforted the family for a week."
+          "t": "Professional mourners and visitors comforted the family for a week.",
+          "src": "tobd-Mourning"
         }
       ],
       "archaeology": [
         {
           "h": "Bethany Tomb",
-          "t": "A rock-cut tomb in al-Eizariya has been honored as Lazarus' tomb since early times."
+          "t": "A rock-cut tomb in al-Eizariya has been honored as Lazarus' tomb since early times.",
+          "src": "wiki-Tomb_of_Lazarus"
         },
         {
           "h": "Rolling Stones",
-          "t": "Round and flat stones sealed some Jerusalem-area tombs."
+          "t": "Round and flat stones sealed some Jerusalem-area tombs.",
+          "src": "wiki-Herod's_family_tomb"
         }
       ],
       "discussion": "Jesus wept even though He knew He would raise Lazarus. What does that say about how God sees grief?",
@@ -437,6 +443,14 @@
         "slug": "ephraim-2"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-Mourning",
+      "author": "tobd-JohnGospelof",
+      "audience": "tobd-JohnGospelof",
+      "timelineImmediate": "bsb-john-11",
+      "timelineBible": "bsb-john-11",
+      "setting": "tobd-Bethany"
+    }
   }
 }

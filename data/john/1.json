@@ -333,31 +333,37 @@
       "history": [
         {
           "h": "The Word",
-          "t": "Greek thinkers used logos for the order behind the world, and John fills it with a person."
+          "t": "Greek thinkers used logos for the order behind the world, and John fills it with a person.",
+          "src": "tobd-Logos"
         },
         {
           "h": "Messiah Hopes",
-          "t": "Priests asked John if he was the Christ, Elijah, or the Prophet."
+          "t": "Priests asked John if he was the Christ, Elijah, or the Prophet.",
+          "src": "tobd-Christ"
         }
       ],
       "customs": [
         {
           "h": "Baptism",
-          "t": "Washing was common in Judaism, but John's baptism called for repentance."
+          "t": "Washing was common in Judaism, but John's baptism called for repentance.",
+          "src": "tobd-Baptism"
         },
         {
           "h": "Lamb",
-          "t": "Lambs were offered daily and at Passover, a picture of sacrifice."
+          "t": "Lambs were offered daily and at Passover, a picture of sacrifice.",
+          "src": "tobd-OfferingsandSacrifices"
         }
       ],
       "archaeology": [
         {
           "h": "Al-Maghtas",
-          "t": "Byzantine churches and pools mark the traditional baptism site east of the Jordan."
+          "t": "Byzantine churches and pools mark the traditional baptism site east of the Jordan.",
+          "src": "wiki-Al-Maghtas"
         },
         {
           "h": "Qasr al-Yahud",
-          "t": "Pilgrims also visit the river's west bank, with its own ruined churches."
+          "t": "Pilgrims also visit the river's west bank, with its own ruined churches.",
+          "src": "wiki-Qasr_al-Yahud"
         }
       ],
       "discussion": "John's prologue says the Word became flesh and lived among us. Why does it matter that God came near in person?",
@@ -433,6 +439,14 @@
       }
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
-    "biblePlacesRadius": 0.5
+    "biblePlacesRadius": 0.5,
+    "src": {
+      "custom": "tobd-Rabbi",
+      "author": "tobd-JohnGospelof",
+      "audience": "tobd-JohnGospelof",
+      "timelineImmediate": "bsb-john-1",
+      "timelineBible": "bsb-john-1",
+      "setting": "tobd-JordanRiver"
+    }
   }
 }

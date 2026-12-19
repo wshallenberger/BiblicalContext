@@ -232,31 +232,37 @@
       "history": [
         {
           "h": "The Circumcision Party",
-          "t": "Some Jewish believers held that Gentiles must become Jews first."
+          "t": "Some Jewish believers held that Gentiles must become Jews first.",
+          "src": "tobd-Judaizers"
         },
         {
           "h": "James",
-          "t": "The brother of Jesus led the Jerusalem church and speaks last."
+          "t": "The brother of Jesus led the Jerusalem church and speaks last.",
+          "src": "tobd-JamesPerson"
         }
       ],
       "customs": [
         {
           "h": "Circumcision",
-          "t": "The covenant sign for Abraham's household, required of any male convert."
+          "t": "The covenant sign for Abraham's household, required of any male convert.",
+          "src": "tobd-Circumcision"
         },
         {
           "h": "Council Letters",
-          "t": "Official letters opened with \"greetings\" and named their senders."
+          "t": "Official letters opened with \"greetings\" and named their senders.",
+          "src": "tobd-LetterWritingAncient"
         }
       ],
       "archaeology": [
         {
           "h": "Greek Letter Papyri",
-          "t": "First-century letters open with the same Greek greeting used in verse 23."
+          "t": "First-century letters open with the same Greek greeting used in verse 23.",
+          "src": "wiki-Oxyrhynchus_Papyri"
         },
         {
           "h": "Herodian Jerusalem",
-          "t": "The wealthy upper city where leaders met has yielded large stone houses."
+          "t": "The wealthy upper city where leaders met has yielded large stone houses.",
+          "src": "wiki-Herodian_Quarter"
         }
       ],
       "discussion": "The council protected the Gentiles from an unnecessary burden but still asked them to care for Jewish consciences. Where do we need to hold both?",
@@ -341,6 +347,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/121296-Jerusalem-Mount-of-Olives_(27524566831).jpg",
       "caption": "The Mount of Olives, Jerusalem.",
       "credit": "Photo: xiquinhosilva / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Circumcision",
+      "author": "tobd-ActsoftheApostlesBookofthe",
+      "audience": "tobd-ActsoftheApostlesBookofthe",
+      "timelineImmediate": "bsb-acts-15",
+      "timelineBible": "bsb-acts-15",
+      "setting": "tobd-Jerusalem"
     }
   }
 }

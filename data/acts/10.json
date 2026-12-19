@@ -264,31 +264,37 @@
       "history": [
         {
           "h": "Caesarea",
-          "t": "Herod built it as a Roman port and Pilate governed from here."
+          "t": "Herod built it as a Roman port and Pilate governed from here.",
+          "src": "tobd-Caesarea"
         },
         {
           "h": "Italian Cohort",
-          "t": "A Roman unit of about 600 soldiers stationed in Judea."
+          "t": "A Roman unit of about 600 soldiers stationed in Judea.",
+          "src": "tobd-ItalianBandItalianCohortItalianRegiment"
         }
       ],
       "customs": [
         {
           "h": "Clean and Unclean",
-          "t": "Jewish food laws kept Jews from sharing meals with Gentiles."
+          "t": "Jewish food laws kept Jews from sharing meals with Gentiles.",
+          "src": "tobd-CleannessandUncleannessRegulationsconcerning"
         },
         {
           "h": "Noon Prayer",
-          "t": "The sixth hour was a common prayer time, and roofs were quiet places."
+          "t": "The sixth hour was a common prayer time, and roofs were quiet places.",
+          "src": "tobd-Day"
         }
       ],
       "archaeology": [
         {
           "h": "Pilate Stone",
-          "t": "A limestone block naming Pontius Pilate was found at Caesarea."
+          "t": "A limestone block naming Pontius Pilate was found at Caesarea.",
+          "src": "wiki-Pilate_stone"
         },
         {
           "h": "Sebastos Harbor",
-          "t": "Herod's artificial harbor was one of the largest in the Mediterranean."
+          "t": "Herod's artificial harbor was one of the largest in the Mediterranean.",
+          "src": "wiki-Caesarea_Maritima"
         }
       ],
       "discussion": "Peter needed a vision to see what his own Scriptures hinted. What assumptions might God be asking us to rethink?",
@@ -373,6 +379,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caesarea_Aqueduct_Aqu%C3%A4dukt_Israel_(35101295615).jpg",
       "caption": "The Roman aqueduct north of Caesarea Maritima, which supplied Herod's port city.",
       "credit": "Photo: FLASHPACKER TRAVELGUIDE, CC BY-SA 2.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-GodFearer",
+      "author": "tobd-ActsoftheApostlesBookofthe",
+      "audience": "tobd-ActsoftheApostlesBookofthe",
+      "timelineImmediate": "bsb-acts-10",
+      "timelineBible": "bsb-acts-10",
+      "setting": "tobd-Caesarea"
     }
   }
 }

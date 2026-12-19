@@ -237,31 +237,37 @@
       "history": [
         {
           "h": "Tax Collectors",
-          "t": "They worked for Rome and were hated as collaborators who took extra."
+          "t": "They worked for Rome and were hated as collaborators who took extra.",
+          "src": "tobd-TaxCollector"
         },
         {
           "h": "Capernaum Trade",
-          "t": "It sat on a trade road, so tax collectors set up booths there."
+          "t": "It sat on a trade road, so tax collectors set up booths there.",
+          "src": "tobd-MatthewPerson"
         }
       ],
       "customs": [
         {
           "h": "Flat Roofs",
-          "t": "Roofs of beams, branches and clay could be opened from above."
+          "t": "Roofs of beams, branches and clay could be opened from above.",
+          "src": "tobd-HomesandDwellings"
         },
         {
           "h": "Wine Skins",
-          "t": "Old skins grew stiff and would burst if filled with fermenting wine."
+          "t": "Old skins grew stiff and would burst if filled with fermenting wine.",
+          "src": "tobd-Wine"
         }
       ],
       "archaeology": [
         {
           "h": "Galilean Houses",
-          "t": "Capernaum houses were small basalt homes around shared courtyards."
+          "t": "Capernaum houses were small basalt homes around shared courtyards.",
+          "src": "wiki-Capernaum"
         },
         {
           "h": "Tax Booths",
-          "t": "Customs stations stood along the lakeshore road near Capernaum."
+          "t": "Customs stations stood along the lakeshore road near Capernaum.",
+          "src": "wiki-Capernaum"
         }
       ],
       "discussion": "Jesus forgave the man's sins before healing him. Why might forgiveness have been the bigger need?",
@@ -327,6 +333,14 @@
         "slug": "capernaum"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-FastFasting",
+      "author": "tobd-MarkGospelof",
+      "audience": "tobd-MarkGospelof",
+      "timelineImmediate": "bsb-mark-2",
+      "timelineBible": "bsb-mark-2",
+      "setting": "tobd-Capernaum"
+    }
   }
 }

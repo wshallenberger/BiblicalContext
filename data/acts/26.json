@@ -196,31 +196,37 @@
       "history": [
         {
           "h": "Agrippa II",
-          "t": "He controlled the Temple's appointments and the high priests' garments."
+          "t": "He controlled the Temple's appointments and the high priests' garments.",
+          "src": "tobd-HerodHerodianFamily"
         },
         {
           "h": "The Pharisee Party",
-          "t": "Paul calls it the strictest sect of his religion."
+          "t": "Paul calls it the strictest sect of his religion.",
+          "src": "tobd-Pharisees"
         }
       ],
       "customs": [
         {
           "h": "Goads",
-          "t": "Farmers prodded oxen with a sharp stick, and kicking back only hurt the ox."
+          "t": "Farmers prodded oxen with a sharp stick, and kicking back only hurt the ox.",
+          "src": "tobd-Goad"
         },
         {
           "h": "Standing in Chains",
-          "t": "Prisoners spoke in chains before the court."
+          "t": "Prisoners spoke in chains before the court.",
+          "src": "tobd-CriminalLawandPunishment"
         }
       ],
       "archaeology": [
         {
           "h": "Caesarea Palace",
-          "t": "Herod's palace on the sea included large halls and pools."
+          "t": "Herod's palace on the sea included large halls and pools.",
+          "src": "wiki-Caesarea_Maritima"
         },
         {
           "h": "Agrippa Coins",
-          "t": "Coins of Agrippa II show him with the title of king."
+          "t": "Coins of Agrippa II show him with the title of king.",
+          "src": "wiki-Herod_Agrippa"
         }
       ],
       "discussion": "Paul told his story in a way that moved from his past to his present purpose. How could you tell your own story that way in three minutes?",
@@ -311,6 +317,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pilate's_Palace_Courtyard_at_Caesarea_(3863229334).jpg",
       "caption": "The courtyard of Herod’s palace at Caesarea, used as the Roman governor’s residence in Pilate’s time.",
       "credit": "Photo: Ian Scott, CC BY-SA 2.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-HerodHerodianFamily",
+      "author": "tobd-ActsoftheApostlesBookofthe",
+      "audience": "tobd-ActsoftheApostlesBookofthe",
+      "timelineImmediate": "bsb-acts-26",
+      "timelineBible": "bsb-acts-26",
+      "setting": "tobd-Caesarea"
     }
   }
 }

@@ -169,31 +169,37 @@
    "history": [
     {
      "h": "Timothy",
-     "t": "Timothy has been released (13:23). The letter does not say which Timothy this is. If it is Paul's coworker, the writer belonged to his circle, which would fit the letter's language and thought."
+     "t": "Timothy has been released (13:23). The letter does not say which Timothy this is. If it is Paul's coworker, the writer belonged to his circle, which would fit the letter's language and thought.",
+     "src": "tobd-TimothyPerson"
     },
     {
      "h": "Italy",
-     "t": "The phrase \"those from Italy send you greetings\" (13:24) can mean Italians who are with the writer away from Italy, or believers in Italy. So it does not settle where the letter was sent from or to."
+     "t": "The phrase \"those from Italy send you greetings\" (13:24) can mean Italians who are with the writer away from Italy, or believers in Italy. So it does not settle where the letter was sent from or to.",
+     "src": "tobd-Italy"
     }
    ],
    "customs": [
     {
      "h": "Hospitality",
-     "t": "Roadside inns had a bad name, so travelers, including teachers and the helpers of apostles, depended on private homes. Some have \"entertained angels without knowing it\" (13:2), as Abraham did at Mamre (Genesis 18) and Lot at Sodom (Genesis 19)."
+     "t": "Roadside inns had a bad name, so travelers, including teachers and the helpers of apostles, depended on private homes. Some have \"entertained angels without knowing it\" (13:2), as Abraham did at Mamre (Genesis 18) and Lot at Sodom (Genesis 19).",
+     "src": "tobd-Hospitality"
     },
     {
      "h": "Sacrifice of Praise",
-     "t": "The writer says worship takes the place of animal sacrifice: the fruit of lips that give thanks to his name, doing good, and sharing (13:15-16)."
+     "t": "The writer says worship takes the place of animal sacrifice: the fruit of lips that give thanks to his name, doing good, and sharing (13:15-16).",
+     "src": "tobd-Praise"
     }
    ],
    "archaeology": [
     {
      "h": "Roman Inns",
-     "t": "Roadside inns at places such as Pompeii and Ostia had small rooms, shared dining areas and a rough reputation. This explains why believers were urged to take travelers into their homes."
+     "t": "Roadside inns at places such as Pompeii and Ostia had small rooms, shared dining areas and a rough reputation. This explains why believers were urged to take travelers into their homes.",
+     "src": "wiki-Mansio"
     },
     {
      "h": "The Site of Golgotha",
-     "t": "The Church of the Holy Sepulchre stands on the place that Christian tradition since the 4th century has marked as Golgotha and the tomb. In the time of Jesus this ground lay outside the city wall, which fits Hebrews 13:12."
+     "t": "The Church of the Holy Sepulchre stands on the place that Christian tradition since the 4th century has marked as Golgotha and the tomb. In the time of Jesus this ground lay outside the city wall, which fits Hebrews 13:12.",
+     "src": "wiki-Calvary"
     }
    ],
    "discussion": "The writer says to remember those in prison as if you were in prison with them. Who is on the margins that I can remember and serve?",
@@ -274,6 +280,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Golgotha_(Church_of_the_Holy_Sepulchre).jpg",
    "caption": "The traditional site of Golgotha inside the Church of the Holy Sepulchre. In the time of Jesus this place lay outside the city wall. Hebrews 13:12 says Jesus suffered outside the gate and calls believers to go out to him bearing his reproach.",
    "credit": "Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-OfferingsandSacrifices",
+   "author": "tobd-HebrewsLettertothe",
+   "audience": "tobd-HebrewsLettertothe",
+   "timelineImmediate": "bsb-hebrews-13",
+   "timelineBible": "bsb-hebrews-13",
+   "setting": "tobd-RomeCityof"
   }
  }
 }

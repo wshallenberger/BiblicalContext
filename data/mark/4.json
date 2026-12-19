@@ -297,17 +297,20 @@
       "history": [
         {
           "h": "Galilean Farmers",
-          "t": "Most listeners lived by farming and fishing, so seeds and nets were everyday pictures."
+          "t": "Most listeners lived by farming and fishing, so seeds and nets were everyday pictures.",
+          "src": "tobd-Agriculture"
         },
         {
           "h": "Storms",
-          "t": "Cold air off the hills can whip up sudden storms on the lake."
+          "t": "Cold air off the hills can whip up sudden storms on the lake.",
+          "src": "tobd-SeaofGalilee"
         }
       ],
       "customs": [
         {
           "h": "Sowing Seed",
-          "t": "Farmers scattered seed by hand before plowing it under."
+          "t": "Farmers scattered seed by hand before plowing it under.",
+          "src": "tobd-Agriculture"
         },
         {
           "h": "Boat Pulpit",
@@ -317,11 +320,13 @@
       "archaeology": [
         {
           "h": "Galilee Boat",
-          "t": "A first-century fishing boat found in the lake in 1986 is displayed at Ginosar."
+          "t": "A first-century fishing boat found in the lake in 1986 is displayed at Ginosar.",
+          "src": "wiki-Sea_of_Galilee_Boat"
         },
         {
           "h": "Tabgha",
-          "t": "The shoreline near Tabgha has ancient harbor structures."
+          "t": "The shoreline near Tabgha has ancient harbor structures.",
+          "src": "wiki-Tabgha"
         }
       ],
       "discussion": "The disciples saw Jesus calm the storm and still wondered who He was. What storm do you need Him to speak to?",
@@ -375,6 +380,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ginosar_from_above.JPG",
       "caption": "Present-day Sea of Galilee",
       "credit": "Photo: יעקב / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Agriculture",
+      "author": "tobd-MarkGospelof",
+      "audience": "tobd-MarkGospelof",
+      "timelineImmediate": "bsb-mark-4",
+      "timelineBible": "bsb-mark-4",
+      "setting": "tobd-SeaofGalilee"
     }
   }
 }

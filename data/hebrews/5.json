@@ -125,31 +125,37 @@
    "history": [
     {
      "h": "The Day of Atonement",
-     "t": "Once a year the high priest entered the Holy of Holies with blood, first for himself and then for the people (Leviticus 16). Hebrews 5:3 says he had to offer for his own sins too."
+     "t": "Once a year the high priest entered the Holy of Holies with blood, first for himself and then for the people (Leviticus 16). Hebrews 5:3 says he had to offer for his own sins too.",
+     "src": "tobd-AtonementDayof"
     },
     {
      "h": "Jesus' Prayers",
-     "t": "Verse 7 speaks of prayers \"with loud cries and tears\" in the days of his flesh. Many readers connect this with Gethsemane (Mark 14:32-42), though the letter does not name the place."
+     "t": "Verse 7 speaks of prayers \"with loud cries and tears\" in the days of his flesh. Many readers connect this with Gethsemane (Mark 14:32-42), though the letter does not name the place.",
+     "src": "tobd-HebrewsLettertothe"
     }
    ],
    "customs": [
     {
      "h": "Milk and Solid Food",
-     "t": "A picture of infants and adults."
+     "t": "A picture of infants and adults.",
+     "src": "tobd-FoodandFoodPreparation"
     },
     {
      "h": "Called by God",
-     "t": "Priests did not choose their office."
+     "t": "Priests did not choose their office.",
+     "src": "bsb-hebrews-5"
     }
    ],
    "archaeology": [
     {
      "h": "The Upper City of Jerusalem",
-     "t": "Excavations in Jerusalem's Upper City uncovered large, richly decorated houses from the time of Herod, some probably owned by priestly families. A stone weight in the Burnt House is inscribed \"of bar Kathros,\" the name of a priestly family known from the Talmud."
+     "t": "Excavations in Jerusalem's Upper City uncovered large, richly decorated houses from the time of Herod, some probably owned by priestly families. A stone weight in the Burnt House is inscribed \"of bar Kathros,\" the name of a priestly family known from the Talmud.",
+     "src": "wiki-Herodian_Quarter"
     },
     {
      "h": "The Caiaphas Ossuary",
-     "t": "An ossuary inscribed \"Yehosef bar Qafa\" was found in 1990 in a tomb south of the Old City. Many scholars identify the man as Joseph Caiaphas, the high priest from AD 18 to 36."
+     "t": "An ossuary inscribed \"Yehosef bar Qafa\" was found in 1990 in a tomb south of the Old City. Many scholars identify the man as Joseph Caiaphas, the high priest from AD 18 to 36.",
+     "src": "wiki-Caiaphas_ossuary"
     }
    ],
    "discussion": "The writer says it was through suffering that Jesus learned obedience. What have I learned through hard things that I could not have learned otherwise?",
@@ -215,6 +221,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem_Garten_Gethsemane_Garden_of_Gethsemane_(34936848792).jpg",
    "caption": "Old olive trees at Gethsemane on the Mount of Olives. Hebrews 5:7 speaks of Jesus offering prayers \"with loud cries and tears\" in the days of his flesh. Many readers connect this with Gethsemane, though the letter does not name the place.",
    "credit": "Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Melchizedek",
+   "author": "tobd-HebrewsLettertothe",
+   "audience": "tobd-HebrewsLettertothe",
+   "timelineImmediate": "bsb-hebrews-5",
+   "timelineBible": "bsb-hebrews-5",
+   "setting": "tobd-Jerusalem"
   }
  }
 }

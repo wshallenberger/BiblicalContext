@@ -229,31 +229,37 @@
       "history": [
         {
           "h": "Delphi",
-          "t": "The oracle at Delphi, not far from Corinth, was famous for ecstatic utterances."
+          "t": "The oracle at Delphi, not far from Corinth, was famous for ecstatic utterances.",
+          "src": "wiki-Pythia"
         },
         {
           "h": "Women in Worship",
-          "t": "Women prayed and prophesied (11:5), so 14:34-35 likely addresses a specific disruption."
+          "t": "Women prayed and prophesied (11:5), so 14:34-35 likely addresses a specific disruption.",
+          "src": "tobd-CorinthiansFirstLettertothe"
         }
       ],
       "customs": [
         {
           "h": "Interpretation",
-          "t": "A person who spoke in a tongue, or another, was to interpret it so all could say “Amen.”"
+          "t": "A person who spoke in a tongue, or another, was to interpret it so all could say “Amen.”",
+          "src": "tobd-TonguesSpeakingin"
         },
         {
           "h": "Outsiders",
-          "t": "Unbelievers might attend a house church, which Paul wants to be convincing and not confusing."
+          "t": "Unbelievers might attend a house church, which Paul wants to be convincing and not confusing.",
+          "src": "tobd-CorinthiansFirstLettertothe"
         }
       ],
       "archaeology": [
         {
           "h": "Delphi Sanctuary",
-          "t": "The temple of Apollo at Delphi, with its famous oracle."
+          "t": "The temple of Apollo at Delphi, with its famous oracle.",
+          "src": "wiki-Delphi"
         },
         {
           "h": "Corinth Odeon",
-          "t": "A small covered theater in Corinth shows a space used for performances."
+          "t": "A small covered theater in Corinth shows a space used for performances.",
+          "src": "wiki-Ancient_Corinth"
         }
       ],
       "discussion": "Paul says a gathering should build others up. How could I help make a church meeting or small group more helpful for newcomers?",
@@ -323,6 +329,13 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ancient_Greek_theatre_of_Corinth,_202769.jpg",
       "caption": "The theater at Corinth, first built in the Greek period and rebuilt in Roman times, so the stonework that stands today is a mixture of periods. The Erastus pavement was found beside it.",
       "credit": "Photo: Zde, CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    "src": {
+      "author": "tobd-CorinthiansFirstLettertothe",
+      "audience": "tobd-CorinthiansFirstLettertothe",
+      "timelineImmediate": "bsb-1-corinthians-14",
+      "timelineBible": "bsb-1-corinthians-14",
+      "setting": "tobd-Corinth"
     }
   }
 }

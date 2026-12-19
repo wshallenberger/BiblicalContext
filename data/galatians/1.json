@@ -165,31 +165,37 @@
       "history": [
         {
           "h": "Paul’s Early Years",
-          "t": "He was a zealous Pharisee who persecuted the church (Acts 8-9)."
+          "t": "He was a zealous Pharisee who persecuted the church (Acts 8-9).",
+          "src": "tobd-PaultheApostle"
         },
         {
           "h": "Three Years",
-          "t": "He spent time in Arabia and Damascus before visiting Jerusalem about AD 36."
+          "t": "He spent time in Arabia and Damascus before visiting Jerusalem about AD 36.",
+          "src": "tobd-PaultheApostle"
         }
       ],
       "customs": [
         {
           "h": "Anathema",
-          "t": "A solemn curse, devoting something to God’s judgment."
+          "t": "A solemn curse, devoting something to God’s judgment.",
+          "src": "tobd-CurseCursed"
         },
         {
           "h": "Pharisee Zeal",
-          "t": "Pharisees took pride in observing ancestral traditions."
+          "t": "Pharisees took pride in observing ancestral traditions.",
+          "src": "tobd-Zealot"
         }
       ],
       "archaeology": [
         {
           "h": "Nabatean Arabia",
-          "t": "The Nabatean kingdom around Petra and Bosra may have been where Paul went."
+          "t": "The Nabatean kingdom around Petra and Bosra may have been where Paul went.",
+          "src": "wiki-Nabataean_Kingdom"
         },
         {
           "h": "Damascus Wall",
-          "t": "The old city wall still shows Roman and later work."
+          "t": "The old city wall still shows Roman and later work.",
+          "src": "wiki-Chapel_of_Saint_Paul"
         }
       ],
       "discussion": "Paul says he is not trying to please people. Where do I most feel the pull of approval over faithfulness?",
@@ -279,6 +285,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/27,_Hegra_(Mada'in_Salih),_Saudi_Arabia.jpg",
       "caption": "Rock-cut tombs at Hegra (Mada'in Salih) in northwest Saudi Arabia, a great city of the Nabataean kingdom. Paul says that after his call he went away into \"Arabia\" (Galatians 1:17), a name that in his day covered the Nabataean lands. He does not say where he went or why, so this is only a picture of the region.",
       "credit": "Photo: Following Hadrian, CC BY-SA 2.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-LetterWritingAncient",
+      "author": "tobd-GalatiansLettertothe",
+      "audience": "tobd-GalatiansLettertothe",
+      "timelineImmediate": "bsb-galatians-1",
+      "timelineBible": "bsb-galatians-1",
+      "setting": "tobd-Galatia"
     }
   }
 }

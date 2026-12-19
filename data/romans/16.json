@@ -173,31 +173,37 @@
       "history": [
         {
           "h": "Priscilla and Aquila",
-          "t": "Jews expelled from Rome by Claudius, they met Paul in Corinth (Acts 18) and later returned. A church met in their home."
+          "t": "Jews expelled from Rome by Claudius, they met Paul in Corinth (Acts 18) and later returned. A church met in their home.",
+          "src": "tobd-PriscillaandAquila"
         },
         {
           "h": "Erastus",
-          "t": "Paul’s companion in Corinth, called the city’s “director of public works” (v.23)."
+          "t": "Paul’s companion in Corinth, called the city’s “director of public works” (v.23).",
+          "src": "tobd-Erastus"
         }
       ],
       "customs": [
         {
           "h": "Holy Kiss",
-          "t": "A normal greeting between family members that Paul asks believers to share."
+          "t": "A normal greeting between family members that Paul asks believers to share.",
+          "src": "tobd-KissKissofPeace"
         },
         {
           "h": "Household Churches",
-          "t": "Greetings mention groups meeting in homes: those with Aristobulus, Narcissus, and others."
+          "t": "Greetings mention groups meeting in homes: those with Aristobulus, Narcissus, and others.",
+          "src": "tobd-ChurchMeetings"
         }
       ],
       "archaeology": [
         {
           "h": "Erastus Inscription",
-          "t": "A paving stone at Corinth reads that “Erastus laid this pavement at his own expense” as aedile (a city official). This may be the same man."
+          "t": "A paving stone at Corinth reads that “Erastus laid this pavement at his own expense” as aedile (a city official). This may be the same man.",
+          "src": "wiki-Erastus_of_Corinth"
         },
         {
           "h": "Cenchreae Harbor",
-          "t": "Excavations at Cenchreae, the port Phoebe came from, have uncovered warehouses and sea walls."
+          "t": "Excavations at Cenchreae, the port Phoebe came from, have uncovered warehouses and sea walls.",
+          "src": "wiki-Kechries"
         }
       ],
       "discussion": "Paul names about thirty people, many of them women, and says what each did for him. Who are the unnamed people who have carried me, and have I thanked them?",
@@ -288,6 +294,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ancient_Kechries_on_January_10,_2020.jpg",
       "caption": "The site of ancient Cenchreae, the eastern harbor of Corinth, where Phoebe served the church (Romans 16:1-2). Much of the harbor now lies under the sea.",
       "credit": "Photo: George E. Koronaios, CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-LetterWritingAncient",
+      "author": "tobd-RomansLettertothe",
+      "audience": "tobd-RomansLettertothe",
+      "timelineImmediate": "bsb-romans-16",
+      "timelineBible": "bsb-romans-16",
+      "setting": "tobd-RomeCityof"
     }
   }
 }

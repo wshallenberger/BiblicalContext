@@ -185,31 +185,37 @@
       "history": [
         {
           "h": "Jews in Rome",
-          "t": "Several synagogues existed in Rome, and Jews held a respected place, but they were often resented for their customs."
+          "t": "Several synagogues existed in Rome, and Jews held a respected place, but they were often resented for their customs.",
+          "src": "tobd-DiasporaoftheJews"
         },
         {
           "h": "Philosophers’ Morals",
-          "t": "Roman Stoics also taught that people should do what they judge in others. Paul uses that common ground."
+          "t": "Roman Stoics also taught that people should do what they judge in others. Paul uses that common ground.",
+          "src": "tobd-Philosophy"
         }
       ],
       "customs": [
         {
           "h": "Circumcision",
-          "t": "The sign of the covenant for Jewish males. Some thought it guaranteed God’s favor, and Paul says it means nothing without obedience."
+          "t": "The sign of the covenant for Jewish males. Some thought it guaranteed God’s favor, and Paul says it means nothing without obedience.",
+          "src": "tobd-Circumcision"
         },
         {
           "h": "The Law on the Heart",
-          "t": "Jews were to bind the law to their hands and foreheads. Paul says the real place for it is the heart."
+          "t": "Jews were to bind the law to their hands and foreheads. Paul says the real place for it is the heart.",
+          "src": "tobd-LawBiblicalConceptof"
         }
       ],
       "archaeology": [
         {
           "h": "Synagogue Inscriptions",
-          "t": "Greek inscriptions from Jewish catacombs in Rome show a large Greek-speaking Jewish community."
+          "t": "Greek inscriptions from Jewish catacombs in Rome show a large Greek-speaking Jewish community.",
+          "src": "wiki-Theodotos_inscription"
         },
         {
           "h": "Torah Scrolls",
-          "t": "Scrolls like those found at Qumran show how a Jew “rely on the law” by studying it."
+          "t": "Scrolls like those found at Qumran show how a Jew “rely on the law” by studying it.",
+          "src": "wiki-Torah_scroll"
         }
       ],
       "discussion": "Paul says that judging others is easy because we excuse ourselves. Where do I most easily see someone else’s fault but miss my own?",
@@ -271,6 +277,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carrying_off_the_Menorah_from_the_Temple_in_Jerusalem_depicted_on_a_frieze_on_the_Arch_of_Titus_in_the_Forum_Romanum.JPG",
       "caption": "The menorah carried off from the Temple, carved on the Arch of Titus in the Roman Forum. The arch was built after Paul's time (after AD 81), but it shows what Rome's Jews saw in the city's memory of AD 70.",
       "credit": "Photo: Laurel Lodged, public domain / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-LawBiblicalConceptof",
+      "author": "tobd-RomansLettertothe",
+      "audience": "tobd-RomansLettertothe",
+      "timelineImmediate": "bsb-romans-2",
+      "timelineBible": "bsb-romans-2",
+      "setting": "tobd-RomeCityof"
     }
   }
 }

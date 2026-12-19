@@ -185,31 +185,37 @@
    "history": [
     {
      "h": "Epaphras",
-     "t": "Paul says the Colossians learned the gospel from Epaphras (1:7) and calls him one of their own (4:12). He is with Paul as the letter is written (Philemon 23)."
+     "t": "Paul says the Colossians learned the gospel from Epaphras (1:7) and calls him one of their own (4:12). He is with Paul as the letter is written (Philemon 23).",
+     "src": "tobd-Epaphras"
     },
     {
      "h": "Lycus Valley Earthquake",
-     "t": "Tacitus says Laodicea was destroyed by an earthquake in Nero’s reign, about AD 60, and rebuilt from its own funds (Annals 14.27). Some later writers add Hierapolis and Colossae. The letter does not mention it."
+     "t": "Tacitus says Laodicea was destroyed by an earthquake in Nero’s reign, about AD 60, and rebuilt from its own funds (Annals 14.27). Some later writers add Hierapolis and Colossae. The letter does not mention it.",
+     "src": "tobd-Earthquake"
     }
    ],
    "customs": [
     {
      "h": "Firstborn",
-     "t": "In Israel the firstborn son held the place of honor and received a double share of the inheritance (Deuteronomy 21:17). Psalm 89:27 calls the king God’s firstborn. Paul uses the word for Christ’s rank over creation (1:15)."
+     "t": "In Israel the firstborn son held the place of honor and received a double share of the inheritance (Deuteronomy 21:17). Psalm 89:27 calls the king God’s firstborn. Paul uses the word for Christ’s rank over creation (1:15).",
+     "src": "tobd-Firstborn"
     },
     {
      "h": "Wool Trade",
-     "t": "The geographer Strabo says the Laodicea area had sheep with fine dark wool and that a color of wool was named for Colossae (12.8.16)."
+     "t": "The geographer Strabo says the Laodicea area had sheep with fine dark wool and that a color of wool was named for Colossae (12.8.16).",
+     "src": "tobd-Wool"
     }
    ],
    "archaeology": [
     {
      "h": "Colossae Mound",
-     "t": "The main mound of Colossae, near modern Honaz, is mostly unexcavated. Reports say a survey began in 2021 and excavation in 2025; check recent news for finds."
+     "t": "The main mound of Colossae, near modern Honaz, is mostly unexcavated. Reports say a survey began in 2021 and excavation in 2025; check recent news for finds.",
+     "src": "wiki-Colossae"
     },
     {
      "h": "Laodicea Ruins",
-     "t": "Laodicea, about 9 miles (15 km) from Colossae, has colonnaded streets, a stadium, theaters, baths and fountains. Most of what stands was built after Paul’s time."
+     "t": "Laodicea, about 9 miles (15 km) from Colossae, has colonnaded streets, a stadium, theaters, baths and fountains. Most of what stands was built after Paul’s time.",
+     "src": "wiki-Laodicea_on_the_Lycus"
     }
    ],
    "discussion": "Paul says Christ holds all things together. In what parts of my life do I need to rely on that?",
@@ -297,6 +303,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TR_Colossae_site_asv2020-02_img02.jpg",
    "caption": "Another view of the mound of Colossae near Denizli, Turkey (2020). The town was small and has hardly been dug. Paul says Epaphras \"is one of you\" (Colossians 4:12), and 1:2 addresses the church here.",
    "credit": "Photo: A.Savin, Free Art License / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-ColossaeColosse",
+   "author": "tobd-ColossiansLettertothe",
+   "audience": "tobd-ColossiansLettertothe",
+   "timelineImmediate": "bsb-colossians-1",
+   "timelineBible": "bsb-colossians-1",
+   "setting": "tobd-ColossaeColosse"
   }
  }
 }

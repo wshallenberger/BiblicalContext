@@ -220,31 +220,37 @@
       "history": [
         {
           "h": "The Guard",
-          "t": "Pilate allowed a guard and a sealed stone to prevent theft of the body."
+          "t": "Pilate allowed a guard and a sealed stone to prevent theft of the body.",
+          "src": "bsb-matthew-28"
         },
         {
           "h": "A Rival Story",
-          "t": "Leaders spread the claim that the disciples stole the body, still repeated when Matthew wrote."
+          "t": "Leaders spread the claim that the disciples stole the body, still repeated when Matthew wrote.",
+          "src": "bsb-matthew-28"
         }
       ],
       "customs": [
         {
           "h": "Women Witnesses",
-          "t": "Women's testimony carried little weight in court, yet they are first at the tomb."
+          "t": "Women's testimony carried little weight in court, yet they are first at the tomb.",
+          "src": "tobd-Witness"
         },
         {
           "h": "Anointing Spices",
-          "t": "Spices and perfumes were brought to honor the body, not to preserve it."
+          "t": "Spices and perfumes were brought to honor the body, not to preserve it.",
+          "src": "tobd-FuneralCustoms"
         }
       ],
       "archaeology": [
         {
           "h": "Rolling Stones",
-          "t": "Round stones that rolled in a groove sealed some Jerusalem tombs."
+          "t": "Round stones that rolled in a groove sealed some Jerusalem tombs.",
+          "src": "wiki-Herod's_family_tomb"
         },
         {
           "h": "Holy Sepulchre",
-          "t": "The Church of the Holy Sepulchre stands over what tradition says is the tomb."
+          "t": "The Church of the Holy Sepulchre stands over what tradition says is the tomb.",
+          "src": "wiki-Church_of_the_Holy_Sepulchre"
         }
       ],
       "discussion": "Jesus promised, \"I am with you always.\" What difference does that make to ordinary days?",
@@ -313,6 +319,14 @@
       }
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
-    "biblePlacesRadius": 1.3
+    "biblePlacesRadius": 1.3,
+    "src": {
+      "custom": "tobd-BurialBurialCustoms",
+      "author": "tobd-MatthewGospelof",
+      "audience": "tobd-MatthewGospelof",
+      "timelineImmediate": "bsb-matthew-28",
+      "timelineBible": "bsb-matthew-28",
+      "setting": "tobd-Jerusalem"
+    }
   }
 }

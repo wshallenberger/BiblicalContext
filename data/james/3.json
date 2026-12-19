@@ -141,31 +141,37 @@
    "history": [
     {
      "h": "Teachers",
-     "t": "Teaching was honored work in the early church (1 Corinthians 12:28; Acts 13:1). James warns that those who teach will be judged more strictly (3:1), and he ties the warning to the tongue."
+     "t": "Teaching was honored work in the early church (1 Corinthians 12:28; Acts 13:1). James warns that those who teach will be judged more strictly (3:1), and he ties the warning to the tongue.",
+     "src": "tobd-Teacher"
     },
     {
      "h": "Gehenna",
-     "t": "The word \"hell\" in 3:6 is Gehenna, from the Hebrew name of the Hinnom Valley just south of Jerusalem. In the Old Testament the valley was linked with child sacrifice (2 Kings 23:10; Jeremiah 7:31-32), and later Jewish writers used its name for the place of final punishment. Outside this verse, the New Testament uses Gehenna only in Matthew, Mark and Luke."
+     "t": "The word \"hell\" in 3:6 is Gehenna, from the Hebrew name of the Hinnom Valley just south of Jerusalem. In the Old Testament the valley was linked with child sacrifice (2 Kings 23:10; Jeremiah 7:31-32), and later Jewish writers used its name for the place of final punishment. Outside this verse, the New Testament uses Gehenna only in Matthew, Mark and Luke.",
+     "src": "tobd-Gehenna"
     }
    ],
    "customs": [
     {
      "h": "Bits and Rudders",
-     "t": "A horse was steered by a bit in its mouth, and a ship by a steering oar at the stern. James uses both as pictures of a small part that directs a large body (3:3-4)."
+     "t": "A horse was steered by a bit in its mouth, and a ship by a steering oar at the stern. James uses both as pictures of a small part that directs a large body (3:3-4).",
+     "src": "wiki-Bit_(horse)"
     },
     {
      "h": "Spring and Fig Tree",
-     "t": "James asks whether a fig tree can grow olives, a grapevine figs, or a salt spring produce fresh water (3:12). Jesus also used trees and their fruit to show what a person is like (Matthew 7:16-20)."
+     "t": "James asks whether a fig tree can grow olives, a grapevine figs, or a salt spring produce fresh water (3:12). Jesus also used trees and their fruit to show what a person is like (Matthew 7:16-20).",
+     "src": "tobd-Plants"
     }
    ],
    "archaeology": [
     {
      "h": "Papyrus 20",
-     "t": "The back of the Princeton leaf of Papyrus 20 has James 3:3-9, the passage about the bit, the rudder and the tongue that no one can tame."
+     "t": "The back of the Princeton leaf of Papyrus 20 has James 3:3-9, the passage about the bit, the rudder and the tongue that no one can tame.",
+     "src": "wiki-Papyrus_20"
     },
     {
      "h": "Horse Bits and Steering Oars",
-     "t": "Bronze and iron horse bits survive from many ancient sites, including a Greek bit of the 4th or 3rd century BC in the Metropolitan Museum of Art. A steering oar from a 1st-century Roman river boat, found in Germany, is in Cologne. Seagoing ships were steered by oars of this kind at the stern."
+     "t": "Bronze and iron horse bits survive from many ancient sites, including a Greek bit of the 4th or 3rd century BC in the Metropolitan Museum of Art. A steering oar from a 1st-century Roman river boat, found in Germany, is in Cologne. Seagoing ships were steered by oars of this kind at the stern.",
+     "src": "wiki-Bit_(horse)"
     }
    ],
    "discussion": "James says the tongue can bless God and curse people. How do my words move between blessing and cursing in the same day?",
@@ -227,6 +233,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2010_Carmel_forest_-_fire_near_Isfiya.JPG",
    "caption": "A fire in the Carmel forest near Isfiya, Israel, on the first day of the fire in December 2010. A dry Mediterranean forest can burn very quickly. James 3:5 says that a small spark sets a great forest ablaze, and compares it to the tongue.",
    "credit": "Photo: רונית בן צבי בת משפחה, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Teacher",
+   "author": "tobd-JamesLetterof",
+   "audience": "tobd-JamesLetterof",
+   "timelineImmediate": "bsb-james-3",
+   "timelineBible": "bsb-james-3",
+   "setting": "tobd-Jerusalem"
   }
  }
 }

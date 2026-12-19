@@ -141,31 +141,37 @@
       "history": [
         {
           "h": "Paul’s Handwriting",
-          "t": "He wrote the end of many letters (1 Cor 16:21; Col 4:18; 2 Thess 3:17)."
+          "t": "He wrote the end of many letters (1 Cor 16:21; Col 4:18; 2 Thess 3:17).",
+          "src": "tobd-GalatiansLettertothe"
         },
         {
           "h": "Scars",
-          "t": "Paul had been beaten and stoned in Lystra (Acts 14:19)."
+          "t": "Paul had been beaten and stoned in Lystra (Acts 14:19).",
+          "src": "tobd-GalatiansLettertothe"
         }
       ],
       "customs": [
         {
           "h": "Brand Marks",
-          "t": "Slaves and temple servants were sometimes marked. Paul says his scars show whom he serves."
+          "t": "Slaves and temple servants were sometimes marked. Paul says his scars show whom he serves.",
+          "src": "wiki-Human_branding"
         },
         {
           "h": "Circumcision Boasting",
-          "t": "Teachers could count converts as a proof of success."
+          "t": "Teachers could count converts as a proof of success.",
+          "src": "tobd-Circumcision"
         }
       ],
       "archaeology": [
         {
           "h": "Letter Papyri",
-          "t": "Surviving papyrus letters show how a scribe wrote and the sender signed."
+          "t": "Surviving papyrus letters show how a scribe wrote and the sender signed.",
+          "src": "wiki-Oxyrhynchus_Papyri"
         },
         {
           "h": "Lystra",
-          "t": "Acts 14:19 says Paul was stoned at Lystra. Some scholars link the \"marks of Jesus\" in 6:17 to beatings like that, but Paul does not say what the marks were."
+          "t": "Acts 14:19 says Paul was stoned at Lystra. Some scholars link the \"marks of Jesus\" in 6:17 to beatings like that, but Paul does not say what the marks were.",
+          "src": "wiki-Lystra"
         }
       ],
       "discussion": "Paul says to “Carry one another’s burdens.” Who is carrying something heavy near me, and what small thing could I do this week?",
@@ -235,6 +241,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P46.jpg",
       "caption": "A folio of Papyrus 46, a codex of Paul's letters usually dated to about AD 200, though some scholars place it earlier. This page carries 2 Corinthians 11:33 to 12:9, but the same codex holds 1 Corinthians.",
       "credit": "Photo: Papyrus 46, public domain / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-LetterWritingAncient",
+      "author": "tobd-GalatiansLettertothe",
+      "audience": "tobd-GalatiansLettertothe",
+      "timelineImmediate": "bsb-galatians-6",
+      "timelineBible": "bsb-galatians-6",
+      "setting": "tobd-Galatia"
     }
   }
 }

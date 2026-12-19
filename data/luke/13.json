@@ -321,31 +321,37 @@
       "history": [
         {
           "h": "Pilate's Cruelty",
-          "t": "Pilate killed Galilean worshipers at their sacrifices, shocking the whole region."
+          "t": "Pilate killed Galilean worshipers at their sacrifices, shocking the whole region.",
+          "src": "tobd-PilatePontius"
         },
         {
           "h": "Herod Antipas",
-          "t": "Antipas ruled Galilee and had killed John, so a warning about him was no empty threat."
+          "t": "Antipas ruled Galilee and had killed John, so a warning about him was no empty threat.",
+          "src": "tobd-HerodHerodianFamily"
         }
       ],
       "customs": [
         {
           "h": "Sabbath Care",
-          "t": "Many Jews allowed leading an animal to water on the Sabbath, which Jesus uses in His answer."
+          "t": "Many Jews allowed leading an animal to water on the Sabbath, which Jesus uses in His answer.",
+          "src": "tobd-Sabbath"
         },
         {
           "h": "Mustard, Yeast",
-          "t": "Both were everyday items, so small things growing large was easy to picture."
+          "t": "Both were everyday items, so small things growing large was easy to picture.",
+          "src": "tobd-Plants"
         }
       ],
       "archaeology": [
         {
           "h": "Pool of Siloam",
-          "t": "The first-century pool was uncovered in 2004, with stone steps used by pilgrims."
+          "t": "The first-century pool was uncovered in 2004, with stone steps used by pilgrims.",
+          "src": "wiki-Pool_of_Siloam"
         },
         {
           "h": "Pilate Stone",
-          "t": "A stone found at Caesarea in 1961 names Pontius Pilate as prefect of Judea."
+          "t": "A stone found at Caesarea in 1961 names Pontius Pilate as prefect of Judea.",
+          "src": "wiki-Pilate_stone"
         }
       ],
       "discussion": "Jesus said victims of tragedy were no worse sinners than others. How should we think about suffering and blame?",
@@ -423,6 +429,14 @@
         "slug": "siloam"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-RuleroftheSynagogue",
+      "author": "tobd-LukeGospelof",
+      "audience": "tobd-LukeGospelof",
+      "timelineImmediate": "bsb-luke-13",
+      "timelineBible": "bsb-luke-13",
+      "setting": "tobd-LukeGospelof"
+    }
   }
 }

@@ -141,31 +141,37 @@
    "history": [
     {
      "h": "Lois and Eunice",
-     "t": "Paul recalls Timothy's sincere faith, which lived first in his grandmother Lois and his mother Eunice (1:5). Acts 16:1 says his mother was a Jewish believer and his father a Greek, and that Timothy was a disciple at Lystra. The letter says nothing more about the two women."
+     "t": "Paul recalls Timothy's sincere faith, which lived first in his grandmother Lois and his mother Eunice (1:5). Acts 16:1 says his mother was a Jewish believer and his father a Greek, and that Timothy was a disciple at Lystra. The letter says nothing more about the two women.",
+     "src": "tobd-Lois"
     },
     {
      "h": "Onesiphorus",
-     "t": "Paul prays for the household of Onesiphorus, who often refreshed him, was not ashamed of his chains, and searched earnestly for him in Rome until he found him (1:16-17). He had also served at Ephesus (1:18). The letter does not say where he was from."
+     "t": "Paul prays for the household of Onesiphorus, who often refreshed him, was not ashamed of his chains, and searched earnestly for him in Rome until he found him (1:16-17). He had also served at Ephesus (1:18). The letter does not say where he was from.",
+     "src": "tobd-Onesiphorus"
     }
    ],
    "customs": [
     {
      "h": "Laying on of Hands",
-     "t": "Paul tells Timothy to fan into flame the gift of God that is in him \"through the laying on of my hands\" (1:6). First Timothy 4:14 speaks of hands laid on him by the council of elders. In Scripture the laying on of hands marks a blessing or a commissioning (Numbers 27:18-23; Acts 6:6; 13:3). The letter does not say what the gift was."
+     "t": "Paul tells Timothy to fan into flame the gift of God that is in him \"through the laying on of my hands\" (1:6). First Timothy 4:14 speaks of hands laid on him by the council of elders. In Scripture the laying on of hands marks a blessing or a commissioning (Numbers 27:18-23; Acts 6:6; 13:3). The letter does not say what the gift was.",
+     "src": "tobd-Hand"
     },
     {
      "h": "Shame of the Chains",
-     "t": "Paul asks Timothy not to be ashamed of the testimony about the Lord or of Paul, His prisoner (1:8), and he praises Onesiphorus for not being ashamed of his chains (1:16). Being in chains carried public disgrace, so standing by a prisoner could cost a person his good name. The letter also says Onesiphorus had to search for Paul in Rome (1:17)."
+     "t": "Paul asks Timothy not to be ashamed of the testimony about the Lord or of Paul, His prisoner (1:8), and he praises Onesiphorus for not being ashamed of his chains (1:16). Being in chains carried public disgrace, so standing by a prisoner could cost a person his good name. The letter also says Onesiphorus had to search for Paul in Rome (1:17).",
+     "src": "bsb-2-timothy-1"
     }
    ],
    "archaeology": [
     {
      "h": "Mamertine Prison",
-     "t": "The Carcer Tullianum, now called the Mamertine Prison, stands at the foot of the Capitoline Hill in Rome. Later tradition, not the New Testament, says Peter and Paul were held there. Second Timothy does not name Paul's prison, and it speaks of his chains (1:16; 2:9)."
+     "t": "The Carcer Tullianum, now called the Mamertine Prison, stands at the foot of the Capitoline Hill in Rome. Later tradition, not the New Testament, says Peter and Paul were held there. Second Timothy does not name Paul's prison, and it speaks of his chains (1:16; 2:9).",
+     "src": "wiki-Mamertine_Prison"
     },
     {
      "h": "Lystra",
-     "t": "Lystra was a Roman colony in the province of Galatia in central Turkey. Acts 14:8-20 and 16:1-2 place Paul and Timothy there. The ancient site, near modern Hatunsaray, has seen little excavation. Kilistra, with its rock-cut Byzantine remains, lies nearby."
+     "t": "Lystra was a Roman colony in the province of Galatia in central Turkey. Acts 14:8-20 and 16:1-2 place Paul and Timothy there. The ancient site, near modern Hatunsaray, has seen little excavation. Kilistra, with its rock-cut Byzantine remains, lies nearby.",
+     "src": "wiki-Lystra"
     }
    ],
    "discussion": "Paul tells Timothy God has given a spirit of power, love, and self-control, not fear. Where is fear holding me back?",
@@ -252,6 +258,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kilistra_lystra33.JPG",
    "caption": "Kilistra, a rock-cut Byzantine town near the site of ancient Lystra in Turkey. At Lystra Paul was stoned and dragged out of the city (Acts 14:19), and he recalls it in 2 Timothy 3:11.",
    "credit": "Photo: Dursunbal, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "bsb-2-timothy-1",
+   "author": "tobd-TimothySecondLetterto",
+   "audience": "tobd-TimothySecondLetterto",
+   "timelineImmediate": "bsb-2-timothy-1",
+   "timelineBible": "bsb-2-timothy-1",
+   "setting": "tobd-RomeCityof"
   }
  }
 }

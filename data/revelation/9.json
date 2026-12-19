@@ -152,35 +152,42 @@
    "history": [
     {
      "h": "Parthians",
-     "t": "Rome’s eastern enemy, who defeated Roman armies at Carrhae."
+     "t": "Rome’s eastern enemy, who defeated Roman armies at Carrhae.",
+     "src": "tobd-ParthiaParthians"
     },
     {
      "h": "Locust Plagues",
-     "t": "Devoured crops and caused famine."
+     "t": "Devoured crops and caused famine.",
+     "src": "tobd-Famine"
     }
    ],
    "customs": [
     {
      "h": "Scorpion Sting",
-     "t": "Painful but not usually fatal."
+     "t": "Painful but not usually fatal.",
+     "src": "tobd-Animals"
     },
     {
      "h": "Five Months",
-     "t": "The lifespan of a locust swarm."
+     "t": "The lifespan of a locust swarm.",
+     "src": "tobd-Plague"
     }
    ],
    "archaeology": [
     {
      "h": "Euphrates Crossing at Zeugma",
-     "t": "Roman frontier city with famous mosaics."
+     "t": "Roman frontier city with famous mosaics.",
+     "src": "wiki-Zeugma_(Commagene)"
     },
     {
      "h": "Parthian Archers",
-     "t": "Reliefs show their cavalry."
+     "t": "Reliefs show their cavalry.",
+     "src": "wiki-Parthian_shot"
     },
     {
      "h": "The Euphrates Frontier",
-     "t": "Dura-Europos on the Euphrates, a frontier town taken from the Parthians by Rome, shows the river as the edge of the Roman world, the place from which the army of the sixth trumpet comes (9:14)."
+     "t": "Dura-Europos on the Euphrates, a frontier town taken from the Parthians by Rome, shows the river as the edge of the Roman world, the place from which the army of the sixth trumpet comes (9:14).",
+     "src": "wiki-Roman–Parthian_Wars"
     }
    ],
    "discussion": "Even after these terrors, the survivors “did not repent.” What does it take for me to listen when God is trying to get my attention?",
@@ -249,6 +256,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Euphrates_River_by_Dura-Europus,_Syria._(V)_(5532991132).jpg",
    "caption": "The Euphrates River below Dura-Europos in Syria, a frontier town fought over by Rome and Parthia. The sixth trumpet and the sixth bowl both turn to the Euphrates, the edge of the Roman world (Revelation 9:14; 16:12).",
    "credit": "Photo: Erik Hermans / ISAW, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-EuphratesRiver",
+   "author": "tobd-RevelationBookof",
+   "audience": "tobd-RevelationBookof",
+   "timelineImmediate": "bsb-revelation-9",
+   "timelineBible": "bsb-revelation-9",
+   "setting": "tobd-EuphratesRiver"
   }
  }
 }

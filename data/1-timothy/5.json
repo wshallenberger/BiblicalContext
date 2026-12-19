@@ -169,31 +169,37 @@
    "history": [
     {
      "h": "Widows",
-     "t": "A widow in the ancient Mediterranean world often had no income of her own and depended on her family. The Old Testament names widows, orphans and foreigners as those God protects (Deuteronomy 10:18; 24:19-21), and Acts 6:1 says widows were being overlooked in the daily distribution at Jerusalem. In 1 Timothy 5 the family is responsible first, then the church."
+     "t": "A widow in the ancient Mediterranean world often had no income of her own and depended on her family. The Old Testament names widows, orphans and foreigners as those God protects (Deuteronomy 10:18; 24:19-21), and Acts 6:1 says widows were being overlooked in the daily distribution at Jerusalem. In 1 Timothy 5 the family is responsible first, then the church.",
+     "src": "tobd-Widow"
     },
     {
      "h": "Double Honor",
-     "t": "Paul says elders who lead well are worthy of \"double honor\" (5:17). The word for honor was also used for payment, and in 5:18 he cites Deuteronomy 25:4 about the ox and a saying about workers deserving their wages (compare Luke 10:7). That fits support. Whether \"double\" means twice the pay, twice the respect or simply generous honor is unclear."
+     "t": "Paul says elders who lead well are worthy of \"double honor\" (5:17). The word for honor was also used for payment, and in 5:18 he cites Deuteronomy 25:4 about the ox and a saying about workers deserving their wages (compare Luke 10:7). That fits support. Whether \"double\" means twice the pay, twice the respect or simply generous honor is unclear.",
+     "src": "tobd-TimothyFirstLetterto"
     }
    ],
    "customs": [
     {
      "h": "The Widows’ List",
-     "t": "No widow is to be \"enrolled\" unless she is at least sixty, \"the wife of one husband,\" and known for good works (5:9-10). The letter does not say what the list was for. It may have been a roll of widows receiving support, a group with a service role, or both. Scholars differ. Younger widows are told to marry (5:11-14)."
+     "t": "No widow is to be \"enrolled\" unless she is at least sixty, \"the wife of one husband,\" and known for good works (5:9-10). The letter does not say what the list was for. It may have been a roll of widows receiving support, a group with a service role, or both. Scholars differ. Younger widows are told to marry (5:11-14).",
+     "src": "tobd-Widow"
     },
     {
      "h": "A Little Wine",
-     "t": "Paul tells Timothy to \"stop drinking only water\" and to use \"a little wine\" for his stomach and frequent illnesses (5:23). Wine was an ordinary drink, usually mixed with water, and ancient doctors prescribed it for stomach complaints. The verse is a personal note that sits between lines on purity (5:22) and on sins that are plain or hidden (5:24-25)."
+     "t": "Paul tells Timothy to \"stop drinking only water\" and to use \"a little wine\" for his stomach and frequent illnesses (5:23). Wine was an ordinary drink, usually mixed with water, and ancient doctors prescribed it for stomach complaints. The verse is a personal note that sits between lines on purity (5:22) and on sins that are plain or hidden (5:24-25).",
+     "src": "tobd-Wine"
     }
    ],
    "archaeology": [
     {
      "h": "Widows in Epitaphs",
-     "t": "Greek and Latin epitaphs praise women who stayed with one husband. The Latin word is univira, \"a one-man woman.\" The phrase in 5:9, \"the wife of one husband,\" sounds like this kind of praise, though many surviving examples are later than Paul and from Rome."
+     "t": "Greek and Latin epitaphs praise women who stayed with one husband. The Latin word is univira, \"a one-man woman.\" The phrase in 5:9, \"the wife of one husband,\" sounds like this kind of praise, though many surviving examples are later than Paul and from Rome.",
+     "src": "wiki-Epitaph"
     },
     {
      "h": "Public Benefactors",
-     "t": "City inscriptions in Asia Minor honor wealthy donors for gifts of money, grain, oil and public feasts. Scholars note that such gifts usually went to the city or its citizens as a whole, not to the poor as a class, which makes the church's care for its widows (5:3-16) stand out. This is a general picture, not a record from Ephesus."
+     "t": "City inscriptions in Asia Minor honor wealthy donors for gifts of money, grain, oil and public feasts. Scholars note that such gifts usually went to the city or its citizens as a whole, not to the poor as a class, which makes the church's care for its widows (5:3-16) stand out. This is a general picture, not a record from Ephesus.",
+     "src": "wiki-Euergetism"
     }
    ],
    "discussion": "Paul calls the church a family. Who is a member of my church or neighborhood that I could care for the way I would a relative?",
@@ -263,6 +269,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue_of_Plancia_Magna,_a_great_benefactress_of_Perge,_2nd_century_AD,_Antalya_Museum,_Turkey.jpg",
    "caption": "A statue of Plancia Magna, a wealthy woman of Perge who paid for public buildings in the 2nd century AD, in the Antalya Museum. Perge is not Ephesus and she lived after Paul, but she shows that women in the cities of Asia Minor could hold civic honors and fund public works. That is part of the background scholars raise for 1 Timothy 2:9-10 and 5:10.",
    "credit": "Photo: Carole Raddato, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Widow",
+   "author": "tobd-TimothyFirstLetterto",
+   "audience": "tobd-TimothyFirstLetterto",
+   "timelineImmediate": "bsb-1-timothy-5",
+   "timelineBible": "bsb-1-timothy-5",
+   "setting": "tobd-Ephesus"
   }
  }
 }

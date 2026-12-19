@@ -350,31 +350,37 @@
       "history": [
         {
           "h": "Herod's Temple",
-          "t": "Herod's rebuilt temple was a wonder of the world, which makes the prediction shocking."
+          "t": "Herod's rebuilt temple was a wonder of the world, which makes the prediction shocking.",
+          "src": "tobd-Temple"
         },
         {
           "h": "AD 70",
-          "t": "Rome destroyed Jerusalem and the temple in AD 70, about forty years later."
+          "t": "Rome destroyed Jerusalem and the temple in AD 70, about forty years later.",
+          "src": "tobd-FirstJewishRevolt"
         }
       ],
       "customs": [
         {
           "h": "Treasury Chests",
-          "t": "Thirteen trumpet-shaped chests held offerings, so large gifts were heard dropping in."
+          "t": "Thirteen trumpet-shaped chests held offerings, so large gifts were heard dropping in.",
+          "src": "tobd-Temple"
         },
         {
           "h": "Lepta",
-          "t": "Two lepta were the smallest coins, worth a tiny fraction of a day's wage."
+          "t": "Two lepta were the smallest coins, worth a tiny fraction of a day's wage.",
+          "src": "tobd-Coins"
         }
       ],
       "archaeology": [
         {
           "h": "Fallen Stones",
-          "t": "Huge stones thrown down from the temple walls in AD 70 still lie where they fell."
+          "t": "Huge stones thrown down from the temple walls in AD 70 still lie where they fell.",
+          "src": "wiki-Robinson's_Arch"
         },
         {
           "h": "Lepta Coins",
-          "t": "Tiny bronze lepta have been found in Jerusalem, many no bigger than a fingernail."
+          "t": "Tiny bronze lepta have been found in Jerusalem, many no bigger than a fingernail.",
+          "src": "wiki-Lesson_of_the_widow's_mite"
         }
       ],
       "discussion": "Jesus praised the widow's two coins over the large gifts. How do you measure generosity?",
@@ -451,6 +457,14 @@
         "slug": "mount-of-olives"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-Coins",
+      "author": "tobd-LukeGospelof",
+      "audience": "tobd-LukeGospelof",
+      "timelineImmediate": "bsb-luke-21",
+      "timelineBible": "bsb-luke-21",
+      "setting": "tobd-LukeGospelof"
+    }
   }
 }

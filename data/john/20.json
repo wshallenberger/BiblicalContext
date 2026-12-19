@@ -233,31 +233,37 @@
       "history": [
         {
           "h": "Fear of the Leaders",
-          "t": "The disciples hid, since the Jewish leaders had just had Jesus executed."
+          "t": "The disciples hid, since the Jewish leaders had just had Jesus executed.",
+          "src": "bsb-john-20"
         },
         {
           "h": "Women as Witnesses",
-          "t": "Mary Magdalene, whose word was not valued in court, is the first to see Him."
+          "t": "Mary Magdalene, whose word was not valued in court, is the first to see Him.",
+          "src": "wiki-Mary_Magdalene"
         }
       ],
       "customs": [
         {
           "h": "Linen Wrappings",
-          "t": "Burial cloths and a separate face cloth lay neatly in the tomb."
+          "t": "Burial cloths and a separate face cloth lay neatly in the tomb.",
+          "src": "tobd-BurialBurialCustoms"
         },
         {
           "h": "Tomb Stone",
-          "t": "Rock-cut tombs were sealed with a heavy stone, so rolling it away took strength."
+          "t": "Rock-cut tombs were sealed with a heavy stone, so rolling it away took strength.",
+          "src": "tobd-BurialBurialCustoms"
         }
       ],
       "archaeology": [
         {
           "h": "Burial Cave",
-          "t": "Rock-cut tombs with rolling stones are found around Jerusalem."
+          "t": "Rock-cut tombs with rolling stones are found around Jerusalem.",
+          "src": "wiki-Rock-cut_tomb"
         },
         {
           "h": "Holy Sepulchre",
-          "t": "The church marks the tomb site honored since the fourth century."
+          "t": "The church marks the tomb site honored since the fourth century.",
+          "src": "wiki-Church_of_the_Holy_Sepulchre"
         }
       ],
       "discussion": "Jesus said, \"Blessed are those who have not seen and yet have believed.\" What does believing without seeing look like?",
@@ -311,6 +317,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
       "caption": "Present-day Jerusalem",
       "credit": "Photo: Godot13 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-BurialBurialCustoms",
+      "author": "tobd-JohnGospelof",
+      "audience": "tobd-JohnGospelof",
+      "timelineImmediate": "bsb-john-20",
+      "timelineBible": "bsb-john-20",
+      "setting": "tobd-Jerusalem"
     }
   }
 }

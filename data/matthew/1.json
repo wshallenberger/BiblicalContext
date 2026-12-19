@@ -237,31 +237,37 @@
       "history": [
         {
           "h": "Herod the King",
-          "t": "Herod the Great rules as Rome's client king and has no claim to David's throne."
+          "t": "Herod the Great rules as Rome's client king and has no claim to David's throne.",
+          "src": "tobd-HerodHerodianFamily"
         },
         {
           "h": "A Subject People",
-          "t": "Rome ruled the land, and many Jews hoped for a son of David to restore their kingdom."
+          "t": "Rome ruled the land, and many Jews hoped for a son of David to restore their kingdom.",
+          "src": "tobd-Messiah"
         }
       ],
       "customs": [
         {
           "h": "Betrothal",
-          "t": "Betrothal was legally binding, so ending it took a formal divorce."
+          "t": "Betrothal was legally binding, so ending it took a formal divorce.",
+          "src": "tobd-MarriageMarriageCustoms"
         },
         {
           "h": "Genealogies",
-          "t": "Jewish family lists usually named fathers only, so Matthew's four women stand out."
+          "t": "Jewish family lists usually named fathers only, so Matthew's four women stand out.",
+          "src": "tobd-GenealogyofJesusChrist"
         }
       ],
       "archaeology": [
         {
           "h": "Tel Dan Stele",
-          "t": "A 9th-century BC inscription names the \"House of David,\" an outside record of his line."
+          "t": "A 9th-century BC inscription names the \"House of David,\" an outside record of his line.",
+          "src": "wiki-Tel_Dan_stele"
         },
         {
           "h": "Family Records",
-          "t": "Josephus says priestly families kept careful written genealogies."
+          "t": "Josephus says priestly families kept careful written genealogies.",
+          "src": "wiki-Genealogy_of_Jesus"
         }
       ],
       "discussion": "Matthew names four women in a genealogy of men, several with unexpected backgrounds. Why include them?",
@@ -315,6 +321,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
       "caption": "Present-day Jerusalem, Judea",
       "credit": "Photo: Godot13 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-MarriageMarriageCustoms",
+      "author": "tobd-MatthewGospelof",
+      "audience": "tobd-MatthewGospelof",
+      "timelineImmediate": "bsb-matthew-1",
+      "timelineBible": "bsb-matthew-1",
+      "setting": "tobd-Jerusalem"
     }
   }
 }

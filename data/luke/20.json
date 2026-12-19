@@ -373,31 +373,37 @@
       "history": [
         {
           "h": "Temple Leaders",
-          "t": "Chief priests and elders ran the temple under Rome, and Jesus threatened their authority."
+          "t": "Chief priests and elders ran the temple under Rome, and Jesus threatened their authority.",
+          "src": "tobd-Sanhedrin"
         },
         {
           "h": "Roman Tax",
-          "t": "Many Jews hated the tax to Caesar, so the question was a trap."
+          "t": "Many Jews hated the tax to Caesar, so the question was a trap.",
+          "src": "tobd-TaxTaxation"
         }
       ],
       "customs": [
         {
           "h": "The Denarius",
-          "t": "The silver denarius, a day's wage, carried the emperor's image and a claim to divinity."
+          "t": "The silver denarius, a day's wage, carried the emperor's image and a claim to divinity.",
+          "src": "tobd-Coins"
         },
         {
           "h": "Levirate Marriage",
-          "t": "A childless widow married her husband's brother to continue the family line."
+          "t": "A childless widow married her husband's brother to continue the family line.",
+          "src": "tobd-MarriageMarriageCustoms"
         }
       ],
       "archaeology": [
         {
           "h": "Temple Mount",
-          "t": "Herod's huge platform still stands, including the Western Wall's massive stones."
+          "t": "Herod's huge platform still stands, including the Western Wall's massive stones.",
+          "src": "wiki-Temple_Mount"
         },
         {
           "h": "Giant Stones",
-          "t": "Herod's builders cut enormous blocks, some weighing hundreds of tons."
+          "t": "Herod's builders cut enormous blocks, some weighing hundreds of tons.",
+          "src": "wiki-Western_Wall"
         }
       ],
       "discussion": "Jesus said, \"Give to Caesar what is Caesar's, and to God what is God's.\" What belongs to each?",
@@ -451,6 +457,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
       "caption": "Present-day Temple Mount, Jerusalem",
       "credit": "Photo: Godot13 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Coins",
+      "author": "tobd-LukeGospelof",
+      "audience": "tobd-LukeGospelof",
+      "timelineImmediate": "bsb-luke-20",
+      "timelineBible": "bsb-luke-20",
+      "setting": "tobd-LukeGospelof"
     }
   }
 }

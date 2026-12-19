@@ -193,31 +193,37 @@
       "history": [
         {
           "h": "Paul’s Illness",
-          "t": "He first preached to them because of a bodily illness (v.13-14)."
+          "t": "He first preached to them because of a bodily illness (v.13-14).",
+          "src": "tobd-GalatiansLettertothe"
         },
         {
           "h": "Hagar and Sarah",
-          "t": "Abraham had Ishmael by Hagar the slave and Isaac by Sarah, the free woman."
+          "t": "Abraham had Ishmael by Hagar the slave and Isaac by Sarah, the free woman.",
+          "src": "tobd-Hagar"
         }
       ],
       "customs": [
         {
           "h": "Fullness of Time",
-          "t": "A father decided when a son became an heir, in the Roman and Greek world."
+          "t": "A father decided when a son became an heir, in the Roman and Greek world.",
+          "src": "tobd-FullnessofTime"
         },
         {
           "h": "Observing Days",
-          "t": "Jewish feast days, months, and years were things Gentile believers were taking up."
+          "t": "Jewish feast days, months, and years were things Gentile believers were taking up.",
+          "src": "tobd-FeastsandFestivalsofIsrael"
         }
       ],
       "archaeology": [
         {
           "h": "Mount Sinai and Hagar",
-          "t": "Paul links Hagar with Sinai in Arabia."
+          "t": "Paul links Hagar with Sinai in Arabia.",
+          "src": "wiki-Mount_Sinai"
         },
         {
           "h": "Lystra Inscriptions",
-          "t": "Two inscriptions found near Lystra in 1909 name priests of Zeus and a statue of Hermes. They are often set beside Acts 14:12, where the crowd called Barnabas Zeus and Paul Hermes."
+          "t": "Two inscriptions found near Lystra in 1909 name priests of Zeus and a statue of Hermes. They are often set beside Acts 14:12, where the crowd called Barnabas Zeus and Paul Hermes.",
+          "src": "wiki-Lystra"
         }
       ],
       "discussion": "Paul says we are no longer slaves but children. How would my life differ if I thought of myself as a beloved child instead of a worker trying to earn a place?",
@@ -292,6 +298,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Sinai_BW_4.jpg",
       "caption": "Jebel Musa in the Sinai, the traditional Mount Sinai (Horeb). The exact site is not certain.",
       "credit": "Photo: Berthold Werner, CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-FullnessofTime",
+      "author": "tobd-GalatiansLettertothe",
+      "audience": "tobd-GalatiansLettertothe",
+      "timelineImmediate": "bsb-galatians-4",
+      "timelineBible": "bsb-galatians-4",
+      "setting": "tobd-Galatia"
     }
   }
 }

@@ -176,31 +176,37 @@
       "history": [
         {
           "h": "Festus",
-          "t": "Governor of Judea from about AD 59 and a more able ruler than Felix."
+          "t": "Governor of Judea from about AD 59 and a more able ruler than Felix.",
+          "src": "tobd-FestusPorcius"
         },
         {
           "h": "Agrippa II",
-          "t": "Great-grandson of Herod the Great and the last Herodian king."
+          "t": "Great-grandson of Herod the Great and the last Herodian king.",
+          "src": "tobd-HerodHerodianFamily"
         }
       ],
       "customs": [
         {
           "h": "Appeal to Caesar",
-          "t": "A citizen could appeal to the emperor to stop a local trial."
+          "t": "A citizen could appeal to the emperor to stop a local trial.",
+          "src": "tobd-Appeal"
         },
         {
           "h": "Royal Visit",
-          "t": "Local rulers paid formal visits to new Roman governors."
+          "t": "Local rulers paid formal visits to new Roman governors.",
+          "src": "bsb-acts-25"
         }
       ],
       "archaeology": [
         {
           "h": "Festus Coins",
-          "t": "Bronze coins dated to the governor's term circulated in Judea."
+          "t": "Bronze coins dated to the governor's term circulated in Judea.",
+          "src": "wiki-Porcius_Festus"
         },
         {
           "h": "Caesarea Hall",
-          "t": "The audience hall of Herod's palace could hold a royal court."
+          "t": "The audience hall of Herod's palace could hold a royal court.",
+          "src": "wiki-Caesarea_Maritima"
         }
       ],
       "discussion": "Festus said the whole dispute was about a dead man Paul says is alive. How would an outsider describe our central claim?",
@@ -283,6 +289,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caesarea_maritima_R%C3%B6misches_Theater_8.JPG",
       "caption": "The Roman theater at Caesarea Maritima, where the Pilate Stone was found in 1961 reused as a step.",
       "credit": "Photo: Zairon, CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Appeal",
+      "author": "tobd-ActsoftheApostlesBookofthe",
+      "audience": "tobd-ActsoftheApostlesBookofthe",
+      "timelineImmediate": "bsb-acts-25",
+      "timelineBible": "bsb-acts-25",
+      "setting": "tobd-Caesarea"
     }
   }
 }

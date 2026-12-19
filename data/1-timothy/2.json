@@ -129,31 +129,37 @@
    "history": [
     {
      "h": "Prayer for Rulers",
-     "t": "Paul asks first for prayers for all people, including kings and all in authority (2:1-2). Jews prayed for foreign rulers (Jeremiah 29:7; Ezra 6:10), and Josephus says sacrifices for the emperor were offered in the Jerusalem Temple until they were stopped in AD 66. Early Christian writers such as Tertullian say believers prayed for the emperor."
+     "t": "Paul asks first for prayers for all people, including kings and all in authority (2:1-2). Jews prayed for foreign rulers (Jeremiah 29:7; Ezra 6:10), and Josephus says sacrifices for the emperor were offered in the Jerusalem Temple until they were stopped in AD 66. Early Christian writers such as Tertullian say believers prayed for the emperor.",
+     "src": "tobd-Prayer"
     },
     {
      "h": "Women in Ephesus",
-     "t": "Inscriptions from the cities of Roman Asia, Ephesus among them, name women who held civic and religious titles, paid for buildings and games, and were honored with statues. Wealthy women were visible in public life, which is part of the setting scholars raise for 2:9-15. How it bears on the instructions about teaching and authority in 2:12 is debated."
+     "t": "Inscriptions from the cities of Roman Asia, Ephesus among them, name women who held civic and religious titles, paid for buildings and games, and were honored with statues. Wealthy women were visible in public life, which is part of the setting scholars raise for 2:9-15. How it bears on the instructions about teaching and authority in 2:12 is debated.",
+     "src": "tobd-TimothyFirstLetterto"
     }
    ],
    "customs": [
     {
      "h": "Lifting Hands",
-     "t": "Paul wants men in every place to pray \"lifting up holy hands\" (2:8). Standing with the hands raised was the usual way to pray among Jews and Greeks (Psalm 28:2; 134:2), and early Christian art shows people praying this way. He adds that the prayer should be free of anger and quarreling."
+     "t": "Paul wants men in every place to pray \"lifting up holy hands\" (2:8). Standing with the hands raised was the usual way to pray among Jews and Greeks (Psalm 28:2; 134:2), and early Christian art shows people praying this way. He adds that the prayer should be free of anger and quarreling.",
+     "src": "tobd-Hand"
     },
     {
      "h": "Hair, Gold and Pearls",
-     "t": "Paul says women should dress with modesty and self-control, \"not with braided hair or gold or pearls or expensive clothing\" (2:9). First Peter 3:3 gives a similar warning. Writers such as Plutarch also criticize lavish display, and portraits of Roman women of the later 1st century show tall, built-up hairstyles. Paul sets the display against good works (2:10)."
+     "t": "Paul says women should dress with modesty and self-control, \"not with braided hair or gold or pearls or expensive clothing\" (2:9). First Peter 3:3 gives a similar warning. Writers such as Plutarch also criticize lavish display, and portraits of Roman women of the later 1st century show tall, built-up hairstyles. Paul sets the display against good works (2:10).",
+     "src": "tobd-Bdellium"
     }
    ],
    "archaeology": [
     {
      "h": "Artemis of Ephesus",
-     "t": "Statues of Artemis of Ephesus show her with rows of rounded shapes on her chest. Ancient and modern writers disagree about what they are: breasts, eggs or other ornaments. Her cult dominated the city (Acts 19:27-28). Some scholars suggest it shaped the problems behind 2:9-15, but the letter never mentions her, so this stays a suggestion."
+     "t": "Statues of Artemis of Ephesus show her with rows of rounded shapes on her chest. Ancient and modern writers disagree about what they are: breasts, eggs or other ornaments. Her cult dominated the city (Acts 19:27-28). Some scholars suggest it shaped the problems behind 2:9-15, but the letter never mentions her, so this stays a suggestion.",
+     "src": "wiki-Temple_of_Artemis"
     },
     {
      "h": "Women Benefactors",
-     "t": "Inscriptions from the cities of Asia Minor honor women who paid for buildings and public meals. One example is Plancia Magna of Perge, in the 2nd century AD. Most known examples are later than Paul, so they show what was possible in those cities rather than describing the women of the church at Ephesus."
+     "t": "Inscriptions from the cities of Asia Minor honor women who paid for buildings and public meals. One example is Plancia Magna of Perge, in the 2nd century AD. Most known examples are later than Paul, so they show what was possible in those cities rather than describing the women of the church at Ephesus.",
+     "src": "wiki-Euergetism"
     }
    ],
    "discussion": "Paul begins with prayer for rulers and everyone. Whom do I find hardest to pray for, and what would change if I did?",
@@ -219,6 +225,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Artemis_of_Ephesus_statue_Ephesus_Museum_2024.jpeg",
    "caption": "A statue of Artemis of Ephesus in the Ephesus Museum, with the rows of rounded shapes on her chest that scholars still explain in different ways. Some suggest her cult shaped the problems behind 1 Timothy 2:9-15, but the letter never names her, so that remains a suggestion.",
    "credit": "Photo: Furkan Akkurt, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Artemis",
+   "author": "tobd-TimothyFirstLetterto",
+   "audience": "tobd-TimothyFirstLetterto",
+   "timelineImmediate": "bsb-1-timothy-2",
+   "timelineBible": "bsb-1-timothy-2",
+   "setting": "tobd-Ephesus"
   }
  }
 }

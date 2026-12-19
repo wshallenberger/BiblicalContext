@@ -442,19 +442,22 @@ function refreshRm(root) {
 }
 window.addEventListener('resize', () => refreshRm());
 
+// r244: one source line under each Deep Dive card (sources.js)
+function srcL(id) { try { return Src.line(id); } catch (e) { return ''; } }
 function renderAccordion(ctx) {
+  const S = ctx.src || {};
   accordionOpen = { setting: true, timeline: true };
 
   const sections = [];
 
-  let settingBody = `<p class="accordion-place">${toTitleCase(ctx.mapLabel.split('—')[0].trim())}</p>${rmHtml(ctx.setting)}`;
+  let settingBody = `<p class="accordion-place">${toTitleCase(ctx.mapLabel.split('—')[0].trim())}</p>${rmHtml(ctx.setting)}${srcL(S.setting)}`;
   const histRows = ctx.overview && Array.isArray(ctx.overview.history) ? ctx.overview.history : [];
   if (ctx.history) {
     settingBody += `<p class="ctx-subhead ctx-subhead-spaced">HISTORY</p>${rmHtml(ctx.history)}`;
   } else if (histRows.length) {
-    settingBody += `<p class="ctx-subhead ctx-subhead-spaced">HISTORY</p>` + histRows.map(x => `<p class="ctx-row"><b>${escHtml(x.h)}.</b> ${escHtml(x.t)}</p>`).join('');
+    settingBody += `<p class="ctx-subhead ctx-subhead-spaced">HISTORY</p>` + histRows.map(x => `<p class="ctx-row"><b>${escHtml(x.h)}.</b> ${escHtml(x.t)}</p>${srcL(x.src)}`).join('');
   }
-  settingBody += `<p class="ctx-subhead ctx-subhead-spaced">CUSTOMS</p>${rmHtml(ctx.custom)}`;
+  settingBody += `<p class="ctx-subhead ctx-subhead-spaced">CUSTOMS</p>${rmHtml(ctx.custom)}${srcL(S.custom)}`;
   sections.push({ id: 'setting', label: 'Setting and History', icon: 'setting', body: settingBody });
 
   sections.push({
@@ -463,7 +466,7 @@ function renderAccordion(ctx) {
     icon: 'timeline',
     body: `${rmHtml(ctx.timelineImmediate)}
            <p class="ctx-subhead ctx-subhead-spaced" style="margin-top:14px;">BIBLE-WIDE</p>
-           ${rmHtml(ctx.timelineBible)}
+           ${rmHtml(ctx.timelineBible)}${srcL(S.timelineBible || S.timelineImmediate)}
            <button class="ctx-timeline-link" id="ctxTimelineLink">
              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">${ACCORDION_ICONS.timeline}</svg>
              See the full Bible timeline
@@ -496,6 +499,7 @@ function drawAccordion(sections) {
     });
   });
   wireRm(el);
+  try { Src.fill(el); } catch (e) { /* optional */ }
 
   const link = document.getElementById('ctxTimelineLink');
   if (link) link.addEventListener('click', async () => { await loadEvents(); openTimelineAtChapter(currentBook, currentChapterNum); });
@@ -755,6 +759,7 @@ function resetScreenPos(name) {
   else if (name === 'more') top('moreWrap');
   else if (name === 'music') top('muWrap');
   else if (name === 'install') top('inWrap');
+  else if (name === 'sources') top('srcWrap');
   else if (name === 'vizmore') top('vzMoreWrap');
   else if (name === 'heatmap') top('vzHeatWrap');
   else if (name === 'sizeup') top('vzSizeWrap');
@@ -822,6 +827,7 @@ function goToScreen(name) {
   if (name === 'divehome') renderDiveHome();
   if (name === 'commentary') { try { Cm.render(); } catch (e) { /* ignore */ } }
   if (name === 'glossary') { try { Gl.render(); } catch (e) { /* ignore */ } }
+  if (name === 'sources') { try { Src.render(); } catch (e) { /* ignore */ } }
   if (name === 'home') { try { Home.render(); } catch (e) { /* ignore */ } }
   if (name === 'homecust') { try { Home.renderCust(); } catch (e) { /* ignore */ } }
   if (name === 'saved') { try { Saved.render(); } catch (e) { /* ignore */ } }
@@ -3611,7 +3617,8 @@ function renderFolderContent() {
     <p class="panel-eyebrow">ORIGINAL WRITING</p>
     <div class="au-row"><p class="ctx-subhead">AUTHOR</p><p class="panel-text">${ctx.author}</p></div>
     <div class="au-row"><p class="ctx-subhead">GENRE</p><p class="panel-text">${ctx.genre}</p></div>
-    <div class="au-row"><p class="ctx-subhead">AUDIENCE</p><p class="panel-text">${ctx.audience}</p></div>`;
+    <div class="au-row"><p class="ctx-subhead">AUDIENCE</p><p class="panel-text">${ctx.audience}</p>${srcL((ctx.src || {}).audience || (ctx.src || {}).author)}</div>`;
+  try { Src.fill(document.getElementById('authorPanel')); } catch (e) { /* optional */ }
   renderOverview(ctx);
   ensureChapterCommentary(ctx);
   fillTemplateTabs(ctx);
@@ -3966,14 +3973,14 @@ function renderArchTab(ov) {
     const main = archPrimary(ov);
     return '<p class="panel-eyebrow">ARCHAEOLOGY</p>' +
       (main ? `<figure class="arch-fig"><div class="arch-photo"><img src="${displayImageUrl(main.url)}" alt="${escHtml(main.name)}" loading="lazy" decoding="async" onerror="this.parentNode.remove()"><span>${escHtml(main.name)}</span></div>${main.img ? `<figcaption>${escHtml(main.img.c || '')} ${digCredit(main.img)}</figcaption>` : ''}</figure>` : '') +
-      (items.length ? items.map(x => `<div class="au-row"><p class="ctx-subhead">${escHtml(x.h)}</p><p class="panel-text">${escHtml(x.t)}</p></div>`).join('')
+      (items.length ? items.map(x => `<div class="au-row"><p class="ctx-subhead">${escHtml(x.h)}</p><p class="panel-text">${escHtml(x.t)}</p>${srcL(x.src)}</div>`).join('')
         : '<div class="tpl-card"><p class="panel-text dim" style="margin:0;">Sites, digs and artifacts tied to this chapter. Coming soon.</p></div>');
   }
   const legend = Object.keys(CF_LABEL).map(k => `<span class="lib-cf cf-${k}" title="${escHtml(CF_HELP[k])}">${CF_LABEL[k]}</span>`).join('');
   return '<p class="panel-eyebrow">ARCHAEOLOGY</p>' +
     `<p class="lib-intro">${mine.length} ${mine.length === 1 ? 'find or site' : 'finds and sites'} tied to this chapter.</p><details class="acc acc-sm"><summary>WHAT THE TAGS MEAN</summary><div class="acc-body"><div class="lib-legend">${legend}</div></div></details>` +
     libSection('FINDS &amp; SITES', mine.map(x => siteCardHTML(x)), 5) +
-    (items.length ? '<p class="ctx-subhead lib-sec">NOTES ON THIS CHAPTER</p>' + items.map(x => `<div class="au-row"><p class="ctx-subhead">${escHtml(x.h)}</p><p class="panel-text">${escHtml(x.t)}</p></div>`).join('') : '') +
+    (items.length ? '<p class="ctx-subhead lib-sec">NOTES ON THIS CHAPTER</p>' + items.map(x => `<div class="au-row"><p class="ctx-subhead">${escHtml(x.h)}</p><p class="panel-text">${escHtml(x.t)}</p>${srcL(x.src)}</div>`).join('') : '') +
     (extras.length ? bkSection('MORE PHOTOS FROM THE DIGS (' + Math.min(extras.length, 4) + ')', extras.slice(0, 4).map(d => `<figure class="arch-fig arch-card"><div class="arch-photo"><img src="${escHtml(mapImgUrl(d, 700))}" alt="${escHtml(d.n || '')}" loading="lazy" decoding="async" onerror="this.parentNode.remove()"><span>${escHtml(d.n || '')}</span></div><figcaption>${escHtml(d.c || '')} ${digCredit(d)}</figcaption></figure>`).join('')) : '');
 }
 function renderPeopleTab(ov) {
@@ -4339,7 +4346,7 @@ function renderBookTab() {
 function fillTemplateTabs(ctx) {
   const ov = ctx.overview || {};
   const arch = document.querySelector('[data-panel="archaeology"]');
-  if (arch) arch.innerHTML = renderArchTab(ov);
+  if (arch) { arch.innerHTML = renderArchTab(ov); try { Src.fill(arch); } catch (e) { /* optional */ } }
   const ppl = document.querySelector('[data-panel="people"]');
   if (ppl) { ppl.innerHTML = '<p class="panel-eyebrow">GLOSSARY</p><p class="lib-intro">Opening the glossary…</p>'; try { Gl.fillTab(ppl).catch(() => { ppl.innerHTML = renderPeopleTab(ov); }); } catch (e) { ppl.innerHTML = renderPeopleTab(ov); } }
   renderNotesTab();

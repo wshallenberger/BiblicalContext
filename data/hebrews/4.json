@@ -133,31 +133,37 @@
    "history": [
     {
      "h": "Joshua",
-     "t": "In Greek, Joshua and Jesus are the same name, Iēsous. Hebrews 4:8 says that if Joshua had given Israel the rest, God would not later speak of another day."
+     "t": "In Greek, Joshua and Jesus are the same name, Iēsous. Hebrews 4:8 says that if Joshua had given Israel the rest, God would not later speak of another day.",
+     "src": "tobd-JoshuaPerson"
     },
     {
      "h": "Rest",
-     "t": "Ancient Israel hoped for rest from enemies and from labor. Hebrews links the promise in Psalm 95 with God's own rest on the seventh day (Genesis 2:2)."
+     "t": "Ancient Israel hoped for rest from enemies and from labor. Hebrews links the promise in Psalm 95 with God's own rest on the seventh day (Genesis 2:2).",
+     "src": "tobd-Rest"
     }
    ],
    "customs": [
     {
      "h": "Word and Sword",
-     "t": "The word of God is said to be sharper than any double-edged sword (4:12). The Roman short sword, the gladius, was sharp on both edges and had a point."
+     "t": "The word of God is said to be sharper than any double-edged sword (4:12). The Roman short sword, the gladius, was sharp on both edges and had a point.",
+     "src": "wiki-Gladius"
     },
     {
      "h": "Laid Bare",
-     "t": "The rare word in verse 13 (tetrachēlismena) comes from the word for \"neck.\" Scholars explain it as a wrestler's hold that bends the head back, or as an animal's neck held back for the knife. Either way, nothing is hidden from God."
+     "t": "The rare word in verse 13 (tetrachēlismena) comes from the word for \"neck.\" Scholars explain it as a wrestler's hold that bends the head back, or as an animal's neck held back for the knife. Either way, nothing is hidden from God.",
+     "src": "bsb-hebrews-4"
     }
    ],
    "archaeology": [
     {
      "h": "Papyrus 13",
-     "t": "Papyrus 13 is a roll from Oxyrhynchus in Egypt, from the 3rd or early 4th century. Hebrews is written on the back of a roll that held a summary of Livy. One fragment contains Hebrews 4:2-12."
+     "t": "Papyrus 13 is a roll from Oxyrhynchus in Egypt, from the 3rd or early 4th century. Hebrews is written on the back of a roll that held a summary of Livy. One fragment contains Hebrews 4:2-12.",
+     "src": "wiki-Papyrus_13"
     },
     {
      "h": "Roman Swords",
-     "t": "Roman short swords such as the Mainz type have been found at military sites across the empire."
+     "t": "Roman short swords such as the Mainz type have been found at military sites across the empire.",
+     "src": "wiki-Gladius"
     }
    ],
    "discussion": "The writer invites us to come “with confidence” to the throne of grace. What stops me from bringing my real needs to God?",
@@ -223,6 +229,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Western_Wall_of_Temple_Mount,_Jerusalem_(49821361562).jpg",
    "caption": "The Western Wall of the Temple Mount in Jerusalem. Hebrews 4:14-16 pictures believers coming to a throne of grace, an echo of the temple and the mercy seat, but with a high priest who sympathizes with our weaknesses.",
    "credit": "Photo: Lodo, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Sabbath",
+   "author": "tobd-HebrewsLettertothe",
+   "audience": "tobd-HebrewsLettertothe",
+   "timelineImmediate": "bsb-hebrews-4",
+   "timelineBible": "bsb-hebrews-4",
+   "setting": "tobd-Jerusalem"
   }
  }
 }

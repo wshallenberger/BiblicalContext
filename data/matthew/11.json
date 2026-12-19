@@ -278,31 +278,37 @@
       "history": [
         {
           "h": "John's Prison",
-          "t": "Herod Antipas had jailed John, so he asked his question from a cell."
+          "t": "Herod Antipas had jailed John, so he asked his question from a cell.",
+          "src": "tobd-HerodHerodianFamily"
         },
         {
           "h": "Cities Warned",
-          "t": "Chorazin, Bethsaida and Capernaum were Jesus' main towns, and He warned them most."
+          "t": "Chorazin, Bethsaida and Capernaum were Jesus' main towns, and He warned them most.",
+          "src": "tobd-Galilee"
         }
       ],
       "customs": [
         {
           "h": "Children's Games",
-          "t": "Village children played at weddings and funerals, the image Jesus uses for a stubborn crowd."
+          "t": "Village children played at weddings and funerals, the image Jesus uses for a stubborn crowd.",
+          "src": "bsb-matthew-11"
         },
         {
           "h": "The Yoke",
-          "t": "A yoke joined two animals to share a load, and teachers called their teaching a yoke."
+          "t": "A yoke joined two animals to share a load, and teachers called their teaching a yoke.",
+          "src": "tobd-Yoke"
         }
       ],
       "archaeology": [
         {
           "h": "Chorazin",
-          "t": "The excavated town has a black basalt synagogue and ritual baths."
+          "t": "The excavated town has a black basalt synagogue and ritual baths.",
+          "src": "wiki-Chorazin"
         },
         {
           "h": "Bethsaida",
-          "t": "Digs at et-Tell found a fishing town on the lake, a city Jesus named."
+          "t": "Digs at et-Tell found a fishing town on the lake, a city Jesus named.",
+          "src": "wiki-Bethsaida"
         }
       ],
       "discussion": "Jesus said His yoke is easy and His burden light, yet following Him costs much. How do both fit?",
@@ -407,6 +413,14 @@
       }
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
-    "biblePlacesRadius": 0.8
+    "biblePlacesRadius": 0.8,
+    "src": {
+      "custom": "tobd-MarriageMarriageCustoms",
+      "author": "tobd-MatthewGospelof",
+      "audience": "tobd-MatthewGospelof",
+      "timelineImmediate": "bsb-matthew-11",
+      "timelineBible": "bsb-matthew-11",
+      "setting": "tobd-SeaofGalilee"
+    }
   }
 }

@@ -225,31 +225,37 @@
       "history": [
         {
           "h": "The Spirit’s Role",
-          "t": "This chapter mentions the Spirit nearly twenty times, more than the rest of the letter combined."
+          "t": "This chapter mentions the Spirit nearly twenty times, more than the rest of the letter combined.",
+          "src": "tobd-SpiritofGod"
         },
         {
           "h": "Persecution",
-          "t": "Paul lists dangers (v.35) that many of his readers faced or would face under Nero."
+          "t": "Paul lists dangers (v.35) that many of his readers faced or would face under Nero.",
+          "src": "tobd-Persecution"
         }
       ],
       "customs": [
         {
           "h": "Adoption",
-          "t": "A Roman might adopt an adult to carry his name and inheritance. Paul says God does this for believers."
+          "t": "A Roman might adopt an adult to carry his name and inheritance. Paul says God does this for believers.",
+          "src": "tobd-Adoption"
         },
         {
           "h": "Firstfruits",
-          "t": "The first of the harvest, given to God as a promise of the rest (v.23)."
+          "t": "The first of the harvest, given to God as a promise of the rest (v.23).",
+          "src": "tobd-Firstfruits"
         }
       ],
       "archaeology": [
         {
           "h": "The Appian Way Tombs",
-          "t": "Roads out of Rome were lined with tombs, a reminder of death’s grip that Paul says is broken."
+          "t": "Roads out of Rome were lined with tombs, a reminder of death’s grip that Paul says is broken.",
+          "src": "wiki-Appian_Way"
         },
         {
           "h": "Catacombs",
-          "t": "Christians later buried their dead in underground cemeteries in Rome, with inscriptions of hope."
+          "t": "Christians later buried their dead in underground cemeteries in Rome, with inscriptions of hope.",
+          "src": "wiki-Catacombs_of_Rome"
         }
       ],
       "discussion": "Paul lists everything that might separate us from God’s love and says none of it can. Which item on his list feels most real to me right now?",
@@ -311,6 +317,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rome_-_Catacombs_of_Domitilla_-_Interior_(5183332068).jpg",
       "caption": "A gallery of the catacomb of Domitilla in Rome. The catacombs date from about AD 200 on, long after Paul, but they hold some of the earliest Christian burials in the city.",
       "credit": "Photo: Dennis G. Jarvis, CC BY-SA 2.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Adoption",
+      "author": "tobd-RomansLettertothe",
+      "audience": "tobd-RomansLettertothe",
+      "timelineImmediate": "bsb-romans-8",
+      "timelineBible": "bsb-romans-8",
+      "setting": "tobd-RomeCityof"
     }
   }
 }

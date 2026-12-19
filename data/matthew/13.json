@@ -388,31 +388,37 @@
       "history": [
         {
           "h": "Farming Life",
-          "t": "Most hearers were farmers or fishermen, so seeds and nets were familiar pictures."
+          "t": "Most hearers were farmers or fishermen, so seeds and nets were familiar pictures.",
+          "src": "tobd-Agriculture"
         },
         {
           "h": "Hometown",
-          "t": "Nazareth's people knew Jesus' family, which made His wisdom hard to accept."
+          "t": "Nazareth's people knew Jesus' family, which made His wisdom hard to accept.",
+          "src": "tobd-Nazareth"
         }
       ],
       "customs": [
         {
           "h": "Darnel",
-          "t": "The weeds were likely darnel, which looks like wheat until it matures."
+          "t": "The weeds were likely darnel, which looks like wheat until it matures.",
+          "src": "tobd-Tares"
         },
         {
           "h": "Mustard Seed",
-          "t": "A mustard seed was proverbially tiny, yet the plant grew into a large shrub."
+          "t": "A mustard seed was proverbially tiny, yet the plant grew into a large shrub.",
+          "src": "tobd-Plants"
         }
       ],
       "archaeology": [
         {
           "h": "Boats",
-          "t": "A boat found in the lake mud in 1986 shows how Jesus could teach from one."
+          "t": "A boat found in the lake mud in 1986 shows how Jesus could teach from one.",
+          "src": "wiki-Sea_of_Galilee_Boat"
         },
         {
           "h": "Threshing Floors",
-          "t": "Rock-cut threshing floors still dot Galilee, where wheat and chaff were separated."
+          "t": "Rock-cut threshing floors still dot Galilee, where wheat and chaff were separated.",
+          "src": "wiki-Threshing_floor"
         }
       ],
       "discussion": "Jesus said He teaches in parables so some won't understand. Why would He do that?",
@@ -478,6 +484,14 @@
         "slug": "nazareth"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-Weeds",
+      "author": "tobd-MatthewGospelof",
+      "audience": "tobd-MatthewGospelof",
+      "timelineImmediate": "bsb-matthew-13",
+      "timelineBible": "bsb-matthew-13",
+      "setting": "tobd-SeaofGalilee"
+    }
   }
 }

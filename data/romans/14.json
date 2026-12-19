@@ -161,31 +161,37 @@
       "history": [
         {
           "h": "Strong and Weak",
-          "t": "The “weak” are those with scruples, not weak in character. The “strong” are those who feel free."
+          "t": "The “weak” are those with scruples, not weak in character. The “strong” are those who feel free.",
+          "src": "tobd-RomansLettertothe"
         },
         {
           "h": "Rome’s Meat Markets",
-          "t": "Much of Rome’s meat came from temple sacrifices, so a conscience could be pricked."
+          "t": "Much of Rome’s meat came from temple sacrifices, so a conscience could be pricked.",
+          "src": "tobd-OfferingsandSacrifices"
         }
       ],
       "customs": [
         {
           "h": "Special Days",
-          "t": "Jews kept Sabbath and festivals. Some Gentile believers may have had other days or none."
+          "t": "Jews kept Sabbath and festivals. Some Gentile believers may have had other days or none.",
+          "src": "tobd-FeastsandFestivalsofIsrael"
         },
         {
           "h": "Vegetables Only",
-          "t": "Daniel and his friends ate only vegetables in Babylon (Daniel 1:12), a model for staying clean."
+          "t": "Daniel and his friends ate only vegetables in Babylon (Daniel 1:12), a model for staying clean.",
+          "src": "tobd-DietaryLaws"
         }
       ],
       "archaeology": [
         {
           "h": "Macellum",
-          "t": "Roman meat markets such as the one at Pompeii show where meat was sold and where questions arose."
+          "t": "Roman meat markets such as the one at Pompeii show where meat was sold and where questions arose.",
+          "src": "wiki-Macellum"
         },
         {
           "h": "Kosher Evidence",
-          "t": "Pig bones are absent from Jewish towns in the land of Israel, showing a distinct diet."
+          "t": "Pig bones are absent from Jewish towns in the land of Israel, showing a distinct diet.",
+          "src": "wiki-Kashrut"
         }
       ],
       "discussion": "Paul says the kingdom is not about food and drink but about righteousness, peace, and joy. What “disputable matter” in my circle needs more grace?",
@@ -247,6 +253,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Macellum_of_Pompeii_(5027).jpg",
       "caption": "The market hall of Pompeii, where meat was sold, some of it from pagan sacrifices. Romans 14 and 1 Corinthians 8 and 10 deal with the question of whether Christians could eat such food.",
       "credit": "Photo: Marco Ober, CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-DietaryLaws",
+      "author": "tobd-RomansLettertothe",
+      "audience": "tobd-RomansLettertothe",
+      "timelineImmediate": "bsb-romans-14",
+      "timelineBible": "bsb-romans-14",
+      "setting": "tobd-RomeCityof"
     }
   }
 }

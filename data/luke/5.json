@@ -334,31 +334,37 @@
       "history": [
         {
           "h": "Fishing Trade",
-          "t": "Fishing was a major Galilean trade, with crews working in partnership."
+          "t": "Fishing was a major Galilean trade, with crews working in partnership.",
+          "src": "tobd-PetertheApostle"
         },
         {
           "h": "Tax Collectors",
-          "t": "Rome let locals collect taxes and keep extra, so tax men were widely despised."
+          "t": "Rome let locals collect taxes and keep extra, so tax men were widely despised.",
+          "src": "tobd-TaxTaxation"
         }
       ],
       "customs": [
         {
           "h": "Leprosy",
-          "t": "A leper lived apart and was ritually unclean, so Jesus' touch broke a strong taboo."
+          "t": "A leper lived apart and was ritually unclean, so Jesus' touch broke a strong taboo.",
+          "src": "tobd-LeperLeprosy"
         },
         {
           "h": "Roof Entry",
-          "t": "Roofs were beams covered with branches and clay, so a crowd could open one."
+          "t": "Roofs were beams covered with branches and clay, so a crowd could open one.",
+          "src": "tobd-HomesandDwellings"
         }
       ],
       "archaeology": [
         {
           "h": "Capernaum",
-          "t": "Digs reveal small basalt houses, with one honored as Peter's under a later church."
+          "t": "Digs reveal small basalt houses, with one honored as Peter's under a later church.",
+          "src": "wiki-Capernaum"
         },
         {
           "h": "Galilee Boat",
-          "t": "A fishing boat about 2,000 years old was found in the lake mud in 1986."
+          "t": "A fishing boat about 2,000 years old was found in the lake mud in 1986.",
+          "src": "wiki-Sea_of_Galilee_Boat"
         }
       ],
       "discussion": "Peter said \"Depart from me,\" and Jesus called him anyway. What does that say about who God uses?",
@@ -424,6 +430,14 @@
         "slug": "gennesaret"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-LeperLeprosy",
+      "author": "tobd-LukeGospelof",
+      "audience": "tobd-LukeGospelof",
+      "timelineImmediate": "bsb-luke-5",
+      "timelineBible": "bsb-luke-5",
+      "setting": "tobd-LukeGospelof"
+    }
   }
 }

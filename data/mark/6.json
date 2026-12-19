@@ -356,31 +356,37 @@
       "history": [
         {
           "h": "Herod Antipas",
-          "t": "He ruled Galilee and jailed John for criticizing his marriage."
+          "t": "He ruled Galilee and jailed John for criticizing his marriage.",
+          "src": "tobd-HerodHerodianFamily"
         },
         {
           "h": "Nazareth",
-          "t": "A small village of farmers and craftsmen, so a hometown teacher was hard to take seriously."
+          "t": "A small village of farmers and craftsmen, so a hometown teacher was hard to take seriously.",
+          "src": "tobd-Nazareth"
         }
       ],
       "customs": [
         {
           "h": "Shaking Dust",
-          "t": "Shaking dust off one's feet signaled a break with a town."
+          "t": "Shaking dust off one's feet signaled a break with a town.",
+          "src": "wiki-Shaking_the_dust_from_the_feet"
         },
         {
           "h": "Banquet Oath",
-          "t": "A king could not easily take back a vow made in front of guests."
+          "t": "A king could not easily take back a vow made in front of guests.",
+          "src": "tobd-Oath"
         }
       ],
       "archaeology": [
         {
           "h": "Machaerus",
-          "t": "Herod's fortress east of the Dead Sea is where John is thought to have died."
+          "t": "Herod's fortress east of the Dead Sea is where John is thought to have died.",
+          "src": "wiki-Machaerus"
         },
         {
           "h": "Bethsaida",
-          "t": "Excavations at et-Tell have found a city on the lake's north shore."
+          "t": "Excavations at et-Tell have found a city on the lake's north shore.",
+          "src": "wiki-Bethsaida"
         }
       ],
       "discussion": "Jesus sent the Twelve out with nothing extra. What would it take for you to travel that light?",
@@ -465,6 +471,14 @@
       }
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
-    "biblePlacesRadius": 0.5
+    "biblePlacesRadius": 0.5,
+    "src": {
+      "custom": "wiki-Shaking_the_dust_from_the_feet",
+      "author": "tobd-MarkGospelof",
+      "audience": "tobd-MarkGospelof",
+      "timelineImmediate": "bsb-mark-6",
+      "timelineBible": "bsb-mark-6",
+      "setting": "tobd-Gennesaret"
+    }
   }
 }

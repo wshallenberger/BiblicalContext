@@ -169,31 +169,37 @@
    "history": [
     {
      "h": "Roman Slavery",
-     "t": "Slaves were a large part of the Roman world. Historians' estimates vary a great deal, often putting slaves at roughly one in ten to one in five of the empire's people, and more in Italy and the big cities. The law treated a slave as the owner's property. Slaves could be freed, and many freed slaves stayed close to their former owners. Philemon is a slave owner, since Paul speaks of Onesimus as his slave (verse 16), and Paul asks him to receive Onesimus \"no longer as a slave, but better than a slave, as a beloved brother.\""
+     "t": "Slaves were a large part of the Roman world. Historians' estimates vary a great deal, often putting slaves at roughly one in ten to one in five of the empire's people, and more in Italy and the big cities. The law treated a slave as the owner's property. Slaves could be freed, and many freed slaves stayed close to their former owners. Philemon is a slave owner, since Paul speaks of Onesimus as his slave (verse 16), and Paul asks him to receive Onesimus \"no longer as a slave, but better than a slave, as a beloved brother.\"",
+     "src": "tobd-SlaveSlavery"
     },
     {
      "h": "Onesimus",
-     "t": "The name Onesimus means \"useful\" or \"profitable\" and was a common slave name. Paul puns on it in verses 10-11 and 20. Colossians 4:9 calls Onesimus \"our faithful and beloved brother, who is one of you,\" and says he is coming to Colossae with Tychicus. About AD 110 Ignatius of Antioch named the bishop of Ephesus as Onesimus (Ephesians 1:3). Some scholars think this was the same man, but the name was common and the letter does not say what became of him."
+     "t": "The name Onesimus means \"useful\" or \"profitable\" and was a common slave name. Paul puns on it in verses 10-11 and 20. Colossians 4:9 calls Onesimus \"our faithful and beloved brother, who is one of you,\" and says he is coming to Colossae with Tychicus. About AD 110 Ignatius of Antioch named the bishop of Ephesus as Onesimus (Ephesians 1:3). Some scholars think this was the same man, but the name was common and the letter does not say what became of him.",
+     "src": "tobd-Onesimus"
     }
    ],
    "customs": [
     {
      "h": "Runaways",
-     "t": "The letter does not use the word \"runaway.\" It says Onesimus was parted from Philemon \"for a while\" (verse 15) and that he may have wronged him or owes him something (verse 18). Most readers take him to be a fugitive. An owner could have a runaway hunted down and punished harshly, and a person who sheltered one could be accused of theft. Some scholars think Onesimus went to Paul as a friend of his master to ask him to plead for him, but the letter does not say how he came to Paul."
+     "t": "The letter does not use the word \"runaway.\" It says Onesimus was parted from Philemon \"for a while\" (verse 15) and that he may have wronged him or owes him something (verse 18). Most readers take him to be a fugitive. An owner could have a runaway hunted down and punished harshly, and a person who sheltered one could be accused of theft. Some scholars think Onesimus went to Paul as a friend of his master to ask him to plead for him, but the letter does not say how he came to Paul.",
+     "src": "tobd-Onesimus"
     },
     {
      "h": "Hospitality",
-     "t": "Paul asks Philemon to \"prepare a guest room\" for him (verse 22). Inns had a poor name, so travelers, including teachers and the helpers of apostles, depended on private homes. Philemon's house already holds the church (verse 2). The request also shows that Paul hopes to be set free and to visit Colossae."
+     "t": "Paul asks Philemon to \"prepare a guest room\" for him (verse 22). Inns had a poor name, so travelers, including teachers and the helpers of apostles, depended on private homes. Philemon's house already holds the church (verse 2). The request also shows that Paul hopes to be set free and to visit Colossae.",
+     "src": "tobd-Hospitality"
     }
    ],
    "archaeology": [
     {
      "h": "Colossae Site",
-     "t": "The ruins of Colossae lie beside the modern town of Honaz in southwestern Turkey. The Roman town is mostly unexcavated. It has a large mound and a theater that is almost completely buried. A Turkish university team began a survey in 2021 and started excavation in 2025. Few houses of the Roman town are known, so Philemon's house has not been identified."
+     "t": "The ruins of Colossae lie beside the modern town of Honaz in southwestern Turkey. The Roman town is mostly unexcavated. It has a large mound and a theater that is almost completely buried. A Turkish university team began a survey in 2021 and started excavation in 2025. Few houses of the Roman town are known, so Philemon's house has not been identified.",
+     "src": "wiki-Colossae"
     },
     {
      "h": "Slave Collars",
-     "t": "Iron and bronze collars worn by slaves have survived from Rome, most from the 4th or 5th century AD, long after Paul. One asks the finder to hold the wearer, a runaway, and return him to his owner Zoninus for the reward of a gold coin. Another names a master Viventius. They show how slave owners marked runaways and offered rewards for their return."
+     "t": "Iron and bronze collars worn by slaves have survived from Rome, most from the 4th or 5th century AD, long after Paul. One asks the finder to hold the wearer, a runaway, and return him to his owner Zoninus for the reward of a gold coin. Another names a master Viventius. They show how slave owners marked runaways and offered rewards for their return.",
+     "src": "wiki-Slavery_in_ancient_Rome"
     }
    ],
    "discussion": "Paul appeals to Philemon to receive a former enemy as a brother. Is there someone I need to welcome back or forgive?",
@@ -270,6 +276,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Colossae_Antik_Kenti.jpg",
    "caption": "The mound of Colossae in 2025, looking toward Mount Honaz. The buried theater lies just behind the photographer. Colossae was a small town in the Lycus Valley, and the letter to Philemon is addressed to a man who most likely lived here.",
    "credit": "Photo: Sakaryonca, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Onesimus",
+   "author": "tobd-PhilemonLetterto",
+   "audience": "tobd-PhilemonLetterto",
+   "timelineImmediate": "bsb-philemon-1",
+   "timelineBible": "bsb-philemon-1",
+   "setting": "tobd-ColossaeColosse"
   }
  }
 }

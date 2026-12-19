@@ -153,43 +153,52 @@
    "history": [
     {
      "h": "Spirits and False Prophets",
-     "t": "Verse 1 tells the readers not to believe every spirit but to test them, because many false prophets have gone into the world. The test is what the speaker confesses about Jesus Christ (4:2-3). The letter does not name the prophets or say where they came from."
+     "t": "Verse 1 tells the readers not to believe every spirit but to test them, because many false prophets have gone into the world. The test is what the speaker confesses about Jesus Christ (4:2-3). The letter does not name the prophets or say where they came from.",
+     "src": "tobd-ProphetsFalse"
     },
     {
      "h": "Come in the Flesh",
-     "t": "Ignatius of Antioch, about AD 110, warned the church at Smyrna against those who said Christ only seemed to suffer (Smyrnaeans 2). Polycarp of Smyrna wrote to the Philippians that whoever does not confess that Jesus Christ has come in the flesh is an antichrist, wording close to 4:2-3. The later label Docetism (from the Greek for to seem) is not used by John."
+     "t": "Ignatius of Antioch, about AD 110, warned the church at Smyrna against those who said Christ only seemed to suffer (Smyrnaeans 2). Polycarp of Smyrna wrote to the Philippians that whoever does not confess that Jesus Christ has come in the flesh is an antichrist, wording close to 4:2-3. The later label Docetism (from the Greek for to seem) is not used by John.",
+     "src": "tobd-Antichrist"
     },
     {
      "h": "God Is Love",
-     "t": "Verses 7-21 say that God is love, that He sent His Son as the atoning sacrifice, and that we love because He first loved us. The love is described by what God has done, not by a feeling. The same verses tie the love of God to the love of the brothers (4:20-21)."
+     "t": "Verses 7-21 say that God is love, that He sent His Son as the atoning sacrifice, and that we love because He first loved us. The love is described by what God has done, not by a feeling. The same verses tie the love of God to the love of the brothers (4:20-21).",
+     "src": "tobd-Love"
     }
    ],
    "customs": [
     {
      "h": "Traveling Teachers",
-     "t": "The Didache, an early church manual, says to welcome an apostle but not to let him stay more than a day or two, and calls a prophet who stays three days or asks for money a false prophet (11:5-6). It shows how real the problem of visiting teachers was in the early church."
+     "t": "The Didache, an early church manual, says to welcome an apostle but not to let him stay more than a day or two, and calls a prophet who stays three days or asks for money a false prophet (11:5-6). It shows how real the problem of visiting teachers was in the early church.",
+     "src": "tobd-MediterraneanSea"
     },
     {
      "h": "Testing",
-     "t": "The Greek verb for testing was used of assaying metals and coins to see whether they were genuine. John’s readers have to test what the spirits say against the confession that Jesus Christ has come in the flesh."
+     "t": "The Greek verb for testing was used of assaying metals and coins to see whether they were genuine. John’s readers have to test what the spirits say against the confession that Jesus Christ has come in the flesh.",
+     "src": "lex-abbott-smith"
     },
     {
      "h": "Boldness on the Day of Judgment",
-     "t": "The Greek word parrhesia was used of the right of a free citizen to speak openly in the assembly. John says love perfected in us gives boldness on the day of judgment, and that perfect love drives out fear because fear has to do with punishment (4:17-18)."
+     "t": "The Greek word parrhesia was used of the right of a free citizen to speak openly in the assembly. John says love perfected in us gives boldness on the day of judgment, and that perfect love drives out fear because fear has to do with punishment (4:17-18).",
+     "src": "lex-abbott-smith"
     }
    ],
    "archaeology": [
     {
      "h": "Papyrus 9, a Leaf of 1 John",
-     "t": "Papyrus 9 (P. Oxy. III 402) is a single leaf from Oxyrhynchus in Egypt, usually dated to the 3rd century and now at Harvard. It carries 1 John 4:11-12 and 14-17, so it includes the words that God is love (4:16). It is among the earliest pieces of the letter to survive."
+     "t": "Papyrus 9 (P. Oxy. III 402) is a single leaf from Oxyrhynchus in Egypt, usually dated to the 3rd century and now at Harvard. It carries 1 John 4:11-12 and 14-17, so it includes the words that God is love (4:16). It is among the earliest pieces of the letter to survive.",
+     "src": "wiki-Papyrus_9"
     },
     {
      "h": "The Didache",
-     "t": "The only complete Greek copy of the Didache is the Codex Hierosolymitanus, copied in AD 1056 and found in Constantinople in 1873. The book is usually dated to the late 1st or early 2nd century. Its tests for traveling prophets (chapters 11-13) shed light on the problem in 1 John 4:1."
+     "t": "The only complete Greek copy of the Didache is the Codex Hierosolymitanus, copied in AD 1056 and found in Constantinople in 1873. The book is usually dated to the late 1st or early 2nd century. Its tests for traveling prophets (chapters 11-13) shed light on the problem in 1 John 4:1.",
+     "src": "wiki-Didache"
     },
     {
      "h": "Polycarp in Mosaic",
-     "t": "A mosaic in Sant’Apollinare Nuovo at Ravenna (completed about AD 526) shows Polycarp of Smyrna. Irenaeus says that Polycarp had talked with John. Polycarp’s letter to the Philippians (7) uses the test of 1 John 4:2-3 without naming the letter, which is early evidence that the letter was known."
+     "t": "A mosaic in Sant’Apollinare Nuovo at Ravenna (completed about AD 526) shows Polycarp of Smyrna. Irenaeus says that Polycarp had talked with John. Polycarp’s letter to the Philippians (7) uses the test of 1 John 4:2-3 without naming the letter, which is early evidence that the letter was known.",
+     "src": "wiki-Polycarp"
     }
    ],
    "discussion": "John says perfect love casts out fear. What fear is holding me back, and what would it look like to rest in God’s love instead?",
@@ -270,6 +279,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Harbor_Street_of_Ephesus_-_2014.10_-_panoramio.jpg",
    "caption": "The Harbor Street of Ephesus, which ran from the theater to the harbor and carried the traffic of one of the busiest cities of Roman Asia. Its surviving colonnades are mostly later than Paul. First Timothy 6:5-10 warns against treating godliness as a way to make money.",
    "credit": "rheins, CC BY 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "bsb-deuteronomy-13",
+   "author": "tobd-JohnLettersof",
+   "audience": "tobd-JohnLettersof",
+   "timelineImmediate": "bsb-1-john-4",
+   "timelineBible": "bsb-1-john-4",
+   "setting": "tobd-Ephesus"
   }
  }
 }

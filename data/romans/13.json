@@ -125,31 +125,37 @@
       "history": [
         {
           "h": "Nero’s Early Years",
-          "t": "The first years of Nero’s rule (AD 54-59) were relatively stable. Later he persecuted Christians."
+          "t": "The first years of Nero’s rule (AD 54-59) were relatively stable. Later he persecuted Christians.",
+          "src": "tobd-Nero"
         },
         {
           "h": "Claudius’s Edict",
-          "t": "Jews were expelled from Rome around AD 49 for unrest, so Paul’s readers knew what official anger felt like."
+          "t": "Jews were expelled from Rome around AD 49 for unrest, so Paul’s readers knew what official anger felt like.",
+          "src": "tobd-Inscriptions"
         }
       ],
       "customs": [
         {
           "h": "Taxes",
-          "t": "Rome collected direct taxes (tribute) and indirect ones such as customs duties. Both are named in v.7."
+          "t": "Rome collected direct taxes (tribute) and indirect ones such as customs duties. Both are named in v.7.",
+          "src": "tobd-TaxTaxation"
         },
         {
           "h": "The Sword",
-          "t": "The right to carry the sword meant the government’s power to punish with death."
+          "t": "The right to carry the sword meant the government’s power to punish with death.",
+          "src": "tobd-ArmorandWeapons"
         }
       ],
       "archaeology": [
         {
           "h": "Tax Inscriptions",
-          "t": "Inscriptions in Asia list the Roman customs duties collected on goods."
+          "t": "Inscriptions in Asia list the Roman customs duties collected on goods.",
+          "src": "tobd-TaxTaxation"
         },
         {
           "h": "Imperial Portraits",
-          "t": "Coins and statues of the emperor were everywhere, a constant reminder of who ruled."
+          "t": "Coins and statues of the emperor were everywhere, a constant reminder of who ruled.",
+          "src": "wiki-Roman_Imperial_Coinage"
         }
       ],
       "discussion": "Paul says authorities are established by God. When have I struggled to respect a government, and how does Paul’s picture of love shape how I act?",
@@ -207,6 +213,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MBALyon2018_-_Expo_Claude_-_Aureus_de_Neron_54_ap_J-C.jpg",
       "caption": "A gold aureus struck in AD 54 for the new emperor Nero, who was then a teenager.",
       "credit": "Photo: Christophe Jacquand, CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-TaxTaxation",
+      "author": "tobd-RomansLettertothe",
+      "audience": "tobd-RomansLettertothe",
+      "timelineImmediate": "bsb-romans-13",
+      "timelineBible": "bsb-romans-13",
+      "setting": "tobd-RomeCityof"
     }
   }
 }

@@ -308,31 +308,37 @@
       "history": [
         {
           "h": "Sadducees",
-          "t": "A priestly group who denied resurrection and accepted only the Torah."
+          "t": "A priestly group who denied resurrection and accepted only the Torah.",
+          "src": "tobd-Sadducees"
         },
         {
           "h": "Roman Tax",
-          "t": "Many Jews hated paying tax to Caesar, so the question was a trap."
+          "t": "Many Jews hated paying tax to Caesar, so the question was a trap.",
+          "src": "tobd-TaxTaxation"
         }
       ],
       "customs": [
         {
           "h": "Vineyards",
-          "t": "Landowners often leased vineyards, collecting a share of the fruit."
+          "t": "Landowners often leased vineyards, collecting a share of the fruit.",
+          "src": "tobd-VinesVineyard"
         },
         {
           "h": "Two Lepta",
-          "t": "The smallest coins in use, worth a fraction of a day's wage."
+          "t": "The smallest coins in use, worth a fraction of a day's wage.",
+          "src": "tobd-Coins"
         }
       ],
       "archaeology": [
         {
           "h": "A Lepton",
-          "t": "Tiny bronze coins of this era are common finds in Jerusalem."
+          "t": "Tiny bronze coins of this era are common finds in Jerusalem.",
+          "src": "wiki-Lesson_of_the_widow's_mite"
         },
         {
           "h": "Western Wall",
-          "t": "Huge Herodian stones still form the base of the temple platform."
+          "t": "Huge Herodian stones still form the base of the temple platform.",
+          "src": "wiki-Western_Wall"
         }
       ],
       "discussion": "Jesus noticed a widow's two small coins. What do you think He sees when we give?",
@@ -386,6 +392,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
       "caption": "Present-day Temple Mount, Jerusalem",
       "credit": "Photo: Godot13 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "tobd-Coins",
+      "author": "tobd-MarkGospelof",
+      "audience": "tobd-MarkGospelof",
+      "timelineImmediate": "bsb-mark-12",
+      "timelineBible": "bsb-mark-12",
+      "setting": "tobd-MarkGospelof"
     }
   }
 }

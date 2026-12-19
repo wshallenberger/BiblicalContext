@@ -121,31 +121,37 @@
    "history": [
     {
      "h": "The Temple in Use",
-     "t": "Hebrews says priests \"offer gifts according to the law\" (8:4), in the present tense. Some take this to mean that the temple still stood when the letter was written. Others think the writer is describing the system as Scripture sets it out and not what was happening at the time."
+     "t": "Hebrews says priests \"offer gifts according to the law\" (8:4), in the present tense. Some take this to mean that the temple still stood when the letter was written. Others think the writer is describing the system as Scripture sets it out and not what was happening at the time.",
+     "src": "tobd-HebrewsLettertothe"
     },
     {
      "h": "Jeremiah's Promise",
-     "t": "The new covenant was promised by Jeremiah in the early 6th century BC, around the time the temple fell to Babylon (Jeremiah 31:31-34)."
+     "t": "The new covenant was promised by Jeremiah in the early 6th century BC, around the time the temple fell to Babylon (Jeremiah 31:31-34).",
+     "src": "tobd-HebrewsLettertothe"
     }
    ],
    "customs": [
     {
      "h": "Copy and Shadow",
-     "t": "Shadows show a shape without substance."
+     "t": "Shadows show a shape without substance.",
+     "src": "tobd-HebrewsLettertothe"
     },
     {
      "h": "Writing on the Heart",
-     "t": "Contrasts with writing on stone tablets."
+     "t": "Contrasts with writing on stone tablets.",
+     "src": "tobd-CovenanttheNew"
     }
    ],
    "archaeology": [
     {
      "h": "Models of the Tabernacle",
-     "t": "Full-scale models, such as the one at Timna Park in Israel, show the layout of the desert tent from the description in Exodus. No remains of the tabernacle itself have been found."
+     "t": "Full-scale models, such as the one at Timna Park in Israel, show the layout of the desert tent from the description in Exodus. No remains of the tabernacle itself have been found.",
+     "src": "wiki-Tabernacle"
     },
     {
      "h": "The Arch of Titus",
-     "t": "The Arch of Titus in Rome, built soon after AD 81, shows soldiers carrying the menorah and other spoils from the Jerusalem temple, destroyed in AD 70. The sacrifices Hebrews describes could no longer be offered after that."
+     "t": "The Arch of Titus in Rome, built soon after AD 81, shows soldiers carrying the menorah and other spoils from the Jerusalem temple, destroyed in AD 70. The sacrifices Hebrews describes could no longer be offered after that.",
+     "src": "wiki-Arch_of_Titus"
     }
    ],
    "discussion": "Jeremiah says God will write his law on hearts. How do I see God changing me from the inside, not just by rules?",
@@ -207,6 +213,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Timna_Tabernacle_1.jpg",
    "caption": "A life-size modern model of the tabernacle at Timna Park in southern Israel, built from the description in Exodus. No remains of the original tent have been found. Hebrews 8-9 describes the tabernacle as a copy and shadow of heavenly things.",
    "credit": "Photo: Ori229, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "custom": "tobd-Tabernacle",
+   "author": "tobd-HebrewsLettertothe",
+   "audience": "tobd-HebrewsLettertothe",
+   "timelineImmediate": "bsb-hebrews-8",
+   "timelineBible": "bsb-hebrews-8",
+   "setting": "tobd-Jerusalem"
   }
  }
 }

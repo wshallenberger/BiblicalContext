@@ -227,31 +227,37 @@
       "history": [
         {
           "h": "Galilee",
-          "t": "It had many Gentiles and was seen by Judeans as rural backcountry."
+          "t": "It had many Gentiles and was seen by Judeans as rural backcountry.",
+          "src": "tobd-Galilee"
         },
         {
           "h": "Fishing Trade",
-          "t": "Fishing was a family business, so leaving boats and nets meant leaving income."
+          "t": "Fishing was a family business, so leaving boats and nets meant leaving income.",
+          "src": "tobd-PetertheApostle"
         }
       ],
       "customs": [
         {
           "h": "Stones to Bread",
-          "t": "Flat round loaves were the daily staple, so turning stones to bread meant ending hunger."
+          "t": "Flat round loaves were the daily staple, so turning stones to bread meant ending hunger.",
+          "src": "tobd-Bread"
         },
         {
           "h": "Casting Nets",
-          "t": "Fishermen cast round nets by hand, then mended them on the shore."
+          "t": "Fishermen cast round nets by hand, then mended them on the shore.",
+          "src": "tobd-Fishermen"
         }
       ],
       "archaeology": [
         {
           "h": "Capernaum",
-          "t": "Digs found basalt houses, with one honored as Peter's under a later church."
+          "t": "Digs found basalt houses, with one honored as Peter's under a later church.",
+          "src": "wiki-Capernaum"
         },
         {
           "h": "Galilee Boat",
-          "t": "A boat about 2,000 years old, found in 1986, shows what fishermen used."
+          "t": "A boat about 2,000 years old, found in 1986, shows what fishermen used.",
+          "src": "wiki-Sea_of_Galilee_Boat"
         }
       ],
       "discussion": "Satan quotes Scripture too. How can you tell when Scripture is being used well or badly?",
@@ -356,6 +362,14 @@
       }
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
-    "biblePlacesRadius": 0.5
+    "biblePlacesRadius": 0.5,
+    "src": {
+      "custom": "tobd-FastFasting",
+      "author": "tobd-MatthewGospelof",
+      "audience": "tobd-MatthewGospelof",
+      "timelineImmediate": "bsb-matthew-4",
+      "timelineBible": "bsb-matthew-4",
+      "setting": "tobd-SeaofGalilee"
+    }
   }
 }

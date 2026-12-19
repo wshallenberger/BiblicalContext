@@ -137,31 +137,37 @@
       "history": [
         {
           "h": "The Severe Letter",
-          "t": "Paul wrote a tearful letter between 1 and 2 Corinthians. It is lost, unless part of it is in chapters 10-13."
+          "t": "Paul wrote a tearful letter between 1 and 2 Corinthians. It is lost, unless part of it is in chapters 10-13.",
+          "src": "tobd-CorinthiansSecondLettertothe"
         },
         {
           "h": "Titus",
-          "t": "Paul’s trusted co-worker, sent to Corinth to see how the church responded."
+          "t": "Paul’s trusted co-worker, sent to Corinth to see how the church responded.",
+          "src": "tobd-TitusPerson"
         }
       ],
       "customs": [
         {
           "h": "Triumph",
-          "t": "Rome’s greatest victory ceremony, with captives, trophies, incense, and a parade to the Capitol."
+          "t": "Rome’s greatest victory ceremony, with captives, trophies, incense, and a parade to the Capitol.",
+          "src": "wiki-Roman_triumph"
         },
         {
           "h": "Peddlers of the Word",
-          "t": "Paul says rivals traded in God’s word, like merchants watering down wine."
+          "t": "Paul says rivals traded in God’s word, like merchants watering down wine.",
+          "src": "bsb-2-corinthians-2"
         }
       ],
       "archaeology": [
         {
           "h": "Troas Ruins",
-          "t": "The port of Troas, with city walls and a bath complex, lies on Turkey’s northwest coast."
+          "t": "The port of Troas, with city walls and a bath complex, lies on Turkey’s northwest coast.",
+          "src": "wiki-Alexandria_Troas"
         },
         {
           "h": "Arch of Titus",
-          "t": "A later arch in Rome shows a triumphal procession with spoils from Jerusalem."
+          "t": "A later arch in Rome shows a triumphal procession with spoils from Jerusalem.",
+          "src": "wiki-Arch_of_Titus"
         }
       ],
       "discussion": "Paul asks the church to forgive and reaffirm love for someone who hurt them. Is there someone whose restoration I have held back?",
@@ -242,6 +248,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexandria_Troas_Thermen.JPG",
       "caption": "Roman baths at Alexandria Troas, where Paul met the believers on his last journey (Acts 20:5-12).",
       "credit": "Photo: Elelicht, CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "wiki-Roman_triumph",
+      "author": "tobd-CorinthiansSecondLettertothe",
+      "audience": "tobd-CorinthiansSecondLettertothe",
+      "timelineImmediate": "bsb-2-corinthians-2",
+      "timelineBible": "bsb-2-corinthians-2",
+      "setting": "tobd-Troas"
     }
   }
 }

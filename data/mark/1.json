@@ -327,31 +327,37 @@
       "history": [
         {
           "h": "Roman Judea",
-          "t": "Rome ruled Judea through a governor, and many Jews longed for freedom."
+          "t": "Rome ruled Judea through a governor, and many Jews longed for freedom.",
+          "src": "tobd-JudeaJudeans"
         },
         {
           "h": "Fishermen",
-          "t": "Galilean fishermen often worked in family crews and owned boats."
+          "t": "Galilean fishermen often worked in family crews and owned boats.",
+          "src": "tobd-Fishermen"
         }
       ],
       "customs": [
         {
           "h": "John's Clothes",
-          "t": "Camel hair and a leather belt recalled the prophet Elijah."
+          "t": "Camel hair and a leather belt recalled the prophet Elijah.",
+          "src": "tobd-JohntheBaptist"
         },
         {
           "h": "Synagogue Teaching",
-          "t": "Teachers usually quoted earlier rabbis, but Jesus spoke on His own authority."
+          "t": "Teachers usually quoted earlier rabbis, but Jesus spoke on His own authority.",
+          "src": "tobd-Synagogue"
         }
       ],
       "archaeology": [
         {
           "h": "Capernaum Synagogue",
-          "t": "A later white limestone synagogue stands over the first-century basalt one."
+          "t": "A later white limestone synagogue stands over the first-century basalt one.",
+          "src": "wiki-Capernaum"
         },
         {
           "h": "Peter's House",
-          "t": "An early house church was built over a home in Capernaum."
+          "t": "An early house church was built over a home in Capernaum.",
+          "src": "wiki-Capernaum"
         }
       ],
       "discussion": "Jesus called fishermen, and they left their nets at once. What would make you follow so quickly?",
@@ -437,6 +443,14 @@
       }
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
-    "biblePlacesRadius": 0.4
+    "biblePlacesRadius": 0.4,
+    "src": {
+      "custom": "tobd-Rabbi",
+      "author": "tobd-MarkGospelof",
+      "audience": "tobd-MarkGospelof",
+      "timelineImmediate": "bsb-mark-1",
+      "timelineBible": "bsb-mark-1",
+      "setting": "tobd-JordanRiver"
+    }
   }
 }

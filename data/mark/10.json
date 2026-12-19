@@ -322,31 +322,37 @@
       "history": [
         {
           "h": "Road to Jerusalem",
-          "t": "Jesus travels through Judea and across the Jordan toward Jerusalem as Passover nears."
+          "t": "Jesus travels through Judea and across the Jordan toward Jerusalem as Passover nears.",
+          "src": "bsb-mark-10"
         },
         {
           "h": "Divorce Debates",
-          "t": "Rabbis disagreed on grounds, and Herod Antipas' marriage had already cost John his life."
+          "t": "Rabbis disagreed on grounds, and Herod Antipas' marriage had already cost John his life.",
+          "src": "tobd-Divorce"
         }
       ],
       "customs": [
         {
           "h": "Ransom",
-          "t": "A ransom was the price paid to free a slave or captive."
+          "t": "A ransom was the price paid to free a slave or captive.",
+          "src": "tobd-Ransom"
         },
         {
           "h": "Welcoming Children",
-          "t": "Teachers were often given children to bless, though disciples tried to block them."
+          "t": "Teachers were often given children to bless, though disciples tried to block them.",
+          "src": "bsb-mark-10"
         }
       ],
       "archaeology": [
         {
           "h": "Roman Road",
-          "t": "A paved Roman road ran up from Jericho to Jerusalem."
+          "t": "A paved Roman road ran up from Jericho to Jerusalem.",
+          "src": "wiki-Roman_roads"
         },
         {
           "h": "Herod's Jericho",
-          "t": "Palaces at Tulul Abu el-Alayiq show the wealth of Herod's winter capital."
+          "t": "Palaces at Tulul Abu el-Alayiq show the wealth of Herod's winter capital.",
+          "src": "wiki-Hasmonean_and_Herodian_royal_winter_palaces"
         }
       ],
       "discussion": "Jesus loved the rich man yet asked for everything. What would He ask of you?",
@@ -432,6 +438,14 @@
         "slug": "jordan"
       }
     ],
-    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)"
+    "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
+    "src": {
+      "custom": "tobd-Divorce",
+      "author": "tobd-MarkGospelof",
+      "audience": "tobd-MarkGospelof",
+      "timelineImmediate": "bsb-mark-10",
+      "timelineBible": "bsb-mark-10",
+      "setting": "tobd-JordanRiver"
+    }
   }
 }

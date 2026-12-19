@@ -133,31 +133,37 @@
       "history": [
         {
           "h": "Titus’s Mission",
-          "t": "A Gentile coworker, Titus was sent to Corinth and brought back the report."
+          "t": "A Gentile coworker, Titus was sent to Corinth and brought back the report.",
+          "src": "tobd-TitusPerson"
         },
         {
           "h": "Macedonia",
-          "t": "Paul faced opposition in Philippi, Thessalonica, and Berea, and had no rest."
+          "t": "Paul faced opposition in Philippi, Thessalonica, and Berea, and had no rest.",
+          "src": "tobd-Macedonia"
         }
       ],
       "customs": [
         {
           "h": "Zeal",
-          "t": "A word for a strong ardor to do right."
+          "t": "A word for a strong ardor to do right.",
+          "src": "tobd-Zealot"
         },
         {
           "h": "Vindication",
-          "t": "Paul speaks of the church clearing itself of blame."
+          "t": "Paul speaks of the church clearing itself of blame.",
+          "src": "bsb-2-corinthians-7"
         }
       ],
       "archaeology": [
         {
           "h": "Via Egnatia",
-          "t": "The Roman highway through Macedonia, which Paul would have used between Philippi and Thessalonica."
+          "t": "The Roman highway through Macedonia, which Paul would have used between Philippi and Thessalonica.",
+          "src": "wiki-Via_Egnatia"
         },
         {
           "h": "Philippi Forum",
-          "t": "The ruins of the Roman colony where Paul had been jailed."
+          "t": "The ruins of the Roman colony where Paul had been jailed.",
+          "src": "wiki-Philippi"
         }
       ],
       "discussion": "Paul separates godly sorrow from worldly regret. What is the difference between feeling bad about a failure and actually turning from it?",
@@ -236,6 +242,14 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Philippi_AgoraAndAcropolis.JPG",
       "caption": "The forum and acropolis of Philippi, a Roman colony in Macedonia (Acts 16:12). Most of the visible forum was built after Paul's day.",
       "credit": "Photo: Ian W. Scott, CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    "src": {
+      "custom": "bsb-2-corinthians-7",
+      "author": "tobd-CorinthiansSecondLettertothe",
+      "audience": "tobd-CorinthiansSecondLettertothe",
+      "timelineImmediate": "bsb-2-corinthians-7",
+      "timelineBible": "bsb-2-corinthians-7",
+      "setting": "tobd-Macedonia"
     }
   }
 }
