@@ -261,7 +261,7 @@
     {
      "h": "Deportation",
      "t": "Peoples moved across the empire.",
-     "src": "bsb-2-kings-17"
+     "src": "tobd-Ashurbanipal"
     },
     {
      "h": "Appealing to Egypt",
@@ -399,8 +399,8 @@
    "audience": "tobd-KingsBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-kings-17",
    "timelineBible": "bsb-2-kings-17",
-   "setting": "tobd-Samaria",
-   "custom": "bsb-2-kings-17"
+   "setting": "bsb-2-kings-17",
+   "custom": "isbe-gods"
   }
  }
 }

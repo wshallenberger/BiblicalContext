@@ -221,19 +221,19 @@
         {
           "h": "Oath of the Forty",
           "t": "They bound themselves by a curse to fast until Paul was dead.",
-          "src": "tobd-Oath"
+          "src": "bsb-acts-23"
         },
         {
           "h": "Night March",
           "t": "The escort left at the third hour of the night, about nine.",
-          "src": "tobd-Night"
+          "src": "bsb-acts-23"
         }
       ],
       "archaeology": [
         {
           "h": "Herod's Palace",
           "t": "The Caesarea palace where Paul was held has been excavated on the shore.",
-          "src": "wiki-Herod's_Palace_(Jerusalem)"
+          "src": "wiki-Caesarea_Maritima"
         },
         {
           "h": "Via Maris",
@@ -336,7 +336,7 @@
       "audience": "tobd-ActsoftheApostlesBookofthe",
       "timelineImmediate": "bsb-acts-23",
       "timelineBible": "bsb-acts-23",
-      "setting": "tobd-Jerusalem"
+      "setting": "bsb-acts-23"
     }
   }
 }

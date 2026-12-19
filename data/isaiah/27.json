@@ -149,7 +149,7 @@
     {
      "h": "The ram’s horn",
      "t": "Blown to gather people and to begin holy days.",
-     "src": "tobd-Horn"
+     "src": "bsb-isaiah-27"
     },
     {
      "h": "Threshing",
@@ -161,7 +161,7 @@
     {
      "h": "Ugaritic tablets",
      "t": "Found at Ras Shamra in Syria from 1928, with the myth of Baal and Lotan.",
-     "src": "wiki-Ugaritic_texts"
+     "src": "tobd-CanaaniteDeitiesandReligion"
     },
     {
      "h": "The Wadi of Egypt",
@@ -253,7 +253,7 @@
   },
   "src": {
    "author": "tobd-IsaiahBookof",
-   "audience": "tobd-IsaiahBookof",
+   "audience": "isbe-isaiah",
    "timelineImmediate": "bsb-isaiah-27",
    "timelineBible": "bsb-isaiah-27",
    "setting": "bsb-isaiah-27",

@@ -178,12 +178,12 @@
         {
           "h": "Anathema",
           "t": "A solemn curse, devoting something to God’s judgment.",
-          "src": "tobd-CurseCursed"
+          "src": "isbe-anathema"
         },
         {
           "h": "Pharisee Zeal",
           "t": "Pharisees took pride in observing ancestral traditions.",
-          "src": "tobd-Zealot"
+          "src": "bsb-galatians-1"
         }
       ],
       "archaeology": [
@@ -287,12 +287,12 @@
       "credit": "Photo: Following Hadrian, CC BY-SA 2.0 / Wikimedia Commons"
     },
     "src": {
-      "custom": "tobd-LetterWritingAncient",
+      "custom": "isbe-anathema",
       "author": "tobd-GalatiansLettertothe",
       "audience": "tobd-GalatiansLettertothe",
       "timelineImmediate": "bsb-galatians-1",
       "timelineBible": "bsb-galatians-1",
-      "setting": "tobd-Galatia"
+      "setting": "bsb-galatians-1"
     }
   }
 }

@@ -181,7 +181,7 @@
     {
      "h": "Royal training",
      "t": "Captive nobles were educated at court.",
-     "src": "bsb-daniel-1"
+     "src": "tobd-DanielPerson"
     },
     {
      "h": "New names",
@@ -288,8 +288,8 @@
    "audience": "tobd-DanielBookof",
    "timelineImmediate": "bsb-daniel-1",
    "timelineBible": "bsb-daniel-1",
-   "setting": "tobd-DanielBookof",
-   "custom": "bsb-genesis-11"
+   "setting": "bsb-daniel-1",
+   "custom": "tobd-ShadrachMeshachandAbednego"
   }
  }
 }

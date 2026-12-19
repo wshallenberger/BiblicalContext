@@ -150,7 +150,7 @@
     {
      "h": "City gates",
      "t": "Iron Age gates had huge doors and towers on each side.",
-     "src": "tobd-Architecture"
+     "src": "isbe-iron-(1)"
     },
     {
      "h": "Kiryat Yearim",
@@ -224,7 +224,7 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-24",
    "timelineBible": "bsb-psalms-24",
-   "setting": "tobd-Jerusalem",
+   "setting": "bsb-psalms-24",
    "custom": "bsb-2-samuel-6"
   }
  }

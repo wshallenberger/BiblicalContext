@@ -193,12 +193,12 @@
     {
      "h": "Mourning signs",
      "t": "Shaving and cutting the skin were common in grief.",
-     "src": "tobd-Mourning"
+     "src": "tobd-Baldness"
     },
     {
      "h": "Graves and impurity",
      "t": "Touching a corpse made a person unclean for seven days.",
-     "src": "bsb-leviticus-21"
+     "src": "isbe-uncleanness"
     }
    ],
    "archaeology": [
@@ -281,7 +281,7 @@
    "audience": "tobd-LeviticusBookof",
    "timelineImmediate": "bsb-leviticus-21",
    "timelineBible": "bsb-leviticus-21",
-   "setting": "tobd-LeviticusBookof",
+   "setting": "bsb-leviticus-21",
    "custom": "bsb-leviticus-21"
   }
  }

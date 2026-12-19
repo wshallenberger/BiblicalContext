@@ -227,7 +227,7 @@
     {
      "h": "A seat at the king’s table",
      "t": "A mark of royal honor.",
-     "src": "tobd-King"
+     "src": "isbe-table"
     }
    ],
    "archaeology": [
@@ -380,8 +380,8 @@
    "audience": "tobd-KingsBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-kings-25",
    "timelineBible": "bsb-2-kings-25",
-   "setting": "tobd-Jerusalem",
-   "custom": "bsb-2-kings-25"
+   "setting": "bsb-2-kings-25",
+   "custom": "tobd-Riblah"
   }
  }
 }

@@ -209,7 +209,7 @@
     {
      "h": "Hivites",
      "t": "One of the peoples of Canaan, here ruling Shechem.",
-     "src": "tobd-Hivites"
+     "src": "isbe-hivite"
     },
     {
      "h": "Shechem",
@@ -221,12 +221,12 @@
     {
      "h": "Marriage alliances",
      "t": "Clans joined by exchanging daughters, land and trade.",
-     "src": "tobd-MarriageMarriageCustoms"
+     "src": "bsb-genesis-34"
     },
     {
      "h": "Bride-price",
      "t": "Shechem offers to pay whatever they ask.",
-     "src": "tobd-BrideofChrist"
+     "src": "bsb-genesis-34"
     }
    ],
    "archaeology": [
@@ -311,7 +311,7 @@
    "audience": "tobd-GenesisBookof",
    "timelineImmediate": "bsb-genesis-34",
    "timelineBible": "bsb-genesis-34",
-   "setting": "tobd-GenesisBookof",
+   "setting": "bsb-genesis-34",
    "custom": "bsb-deuteronomy-22"
   }
  }

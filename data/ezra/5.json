@@ -175,14 +175,14 @@
     {
      "h": "Royal archives",
      "t": "Where decrees were filed.",
-     "src": "tobd-HouseoftheArchives"
+     "src": "isbe-archives"
     }
    ],
    "archaeology": [
     {
      "h": "A tablet naming Tattenai",
      "t": "A Babylonian document of 502 BC names ‘Tattannu, governor of Across-the-River.’",
-     "src": "tobd-Tattenai"
+     "src": "tobd-Darius"
     },
     {
      "h": "Great stones and timbers",
@@ -284,7 +284,7 @@
    "timelineImmediate": "bsb-ezra-5",
    "timelineBible": "bsb-ezra-5",
    "setting": "bsb-ezra-5",
-   "custom": "bsb-ezra-5"
+   "custom": "tobd-PersiaPersians"
   }
  }
 }

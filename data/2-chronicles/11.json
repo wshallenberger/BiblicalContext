@@ -189,7 +189,7 @@
     {
      "h": "A ring of forts",
      "t": "Supplied with food, oil, wine and weapons.",
-     "src": "tobd-FortFortification"
+     "src": "isbe-city"
     },
     {
      "h": "Royal sons as governors",
@@ -199,7 +199,7 @@
     {
      "h": "Goat demons",
      "t": "Idols of Jeroboam’s shrines.",
-     "src": "tobd-DemonPossession"
+     "src": "isbe-communion-with-demons-devils"
     }
    ],
    "archaeology": [
@@ -211,7 +211,7 @@
     {
      "h": "Azekah and Mareshah",
      "t": "Hill forts of the Shephelah.",
-     "src": "tobd-Azekah"
+     "src": "isbe-judah-territory-of"
     }
    ],
    "discussion": "Faithful people moved to Jerusalem to “seek the LORD their God” (v.16). What have I been willing to leave behind to keep seeking God?",
@@ -323,7 +323,7 @@
    "audience": "tobd-ChroniclesBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-chronicles-11",
    "timelineBible": "bsb-2-chronicles-11",
-   "setting": "tobd-Jerusalem",
+   "setting": "bsb-2-chronicles-11",
    "custom": "bsb-2-chronicles-11"
   }
  }

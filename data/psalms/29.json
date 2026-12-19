@@ -135,7 +135,7 @@
     {
      "h": "Ugarit",
      "t": "Its texts share the psalm’s storm language.",
-     "src": "tobd-Ugarit"
+     "src": "tobd-ArchaeologyandtheBible"
     }
    ],
    "customs": [
@@ -154,7 +154,7 @@
     {
      "h": "Ugaritic tablets",
      "t": "Baal myths from Ras Shamra in Syria, about 1300 BC.",
-     "src": "wiki-Ugaritic_texts"
+     "src": "tobd-CanaaniteDeitiesandReligion"
     },
     {
      "h": "Baal stele",
@@ -258,8 +258,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-29",
    "timelineBible": "bsb-psalms-29",
-   "setting": "tobd-Lebanon",
-   "custom": "bsb-psalms-29"
+   "setting": "tobd-PsalmsBookof",
+   "custom": "tobd-Sirion"
   }
  }
 }

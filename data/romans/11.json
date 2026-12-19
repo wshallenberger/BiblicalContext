@@ -214,7 +214,7 @@
         {
           "h": "Elijah’s Seven Thousand",
           "t": "In a dark time, God kept seven thousand who had not bowed to Baal, the pattern for the remnant.",
-          "src": "tobd-Elijah"
+          "src": "bsb-1-kings-19"
         },
         {
           "h": "Jewish and Gentile Believers",
@@ -226,7 +226,7 @@
         {
           "h": "Olive Cultivation",
           "t": "Olive trees took years to bear fruit and could live for centuries. They were a symbol of Israel (Jeremiah 11:16).",
-          "src": "tobd-Agriculture"
+          "src": "isbe-olive-tree"
         },
         {
           "h": "Firstfruits",
@@ -307,12 +307,12 @@
       "credit": "Photo: Bogdan Kosar, CC BY-SA 4.0 / Wikimedia Commons"
     },
     "src": {
-      "custom": "tobd-Agriculture",
+      "custom": "isbe-olive-tree",
       "author": "tobd-RomansLettertothe",
       "audience": "tobd-RomansLettertothe",
       "timelineImmediate": "bsb-romans-11",
       "timelineBible": "bsb-romans-11",
-      "setting": "tobd-RomeCityof"
+      "setting": "bsb-romans-11"
     }
   }
 }

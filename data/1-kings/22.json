@@ -297,7 +297,7 @@
     {
      "h": "Ahab’s death",
      "t": "About 853 BC, soon after the battle of Qarqar.",
-     "src": "tobd-Ahab"
+     "src": "isbe-moabite-stone"
     },
     {
      "h": "Jehoshaphat",
@@ -314,24 +314,24 @@
     {
      "h": "Disguise in battle",
      "t": "To avoid being targeted.",
-     "src": "bsb-1-kings-22"
+     "src": "tobd-Ahab"
     },
     {
      "h": "Scale armor",
      "t": "Gaps between the plates.",
-     "src": "tobd-ArmorandWeapons"
+     "src": "tobd-ArchaeologyandtheBible"
     }
    ],
    "archaeology": [
     {
      "h": "Samaria ivories",
      "t": "Furniture inlays from the palace area match “the ivory palace” (v.39).",
-     "src": "wiki-Samaria_(ancient_city)"
+     "src": "tobd-Jeroboam"
     },
     {
      "h": "Bronze scale armor",
      "t": "Armor scales of this period are found in excavations.",
-     "src": "tobd-ArmorandWeapons"
+     "src": "tobd-ArchaeologyandtheBible"
     }
    ],
    "discussion": "Ahab hated Micaiah because he told the truth (v.8). Do I welcome people who tell me hard truths, or only those who say what I want to hear?",
@@ -439,7 +439,7 @@
    "audience": "tobd-KingsBooksofFirstandSecond",
    "timelineImmediate": "bsb-1-kings-22",
    "timelineBible": "bsb-1-kings-22",
-   "setting": "tobd-KingsBooksofFirstandSecond",
+   "setting": "bsb-1-kings-22",
    "custom": "bsb-jeremiah-23"
   }
  }

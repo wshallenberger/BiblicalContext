@@ -229,12 +229,12 @@
     {
      "h": "Firstborn animals",
      "t": "Stayed with the mother at least seven days.",
-     "src": "tobd-Firstborn"
+     "src": "bsb-leviticus-22"
     },
     {
      "h": "Freewill gifts",
      "t": "A little more freedom than for vows.",
-     "src": "bsb-leviticus-22"
+     "src": "tobd-OfferingsandSacrifices"
     }
    ],
    "archaeology": [
@@ -317,7 +317,7 @@
    "audience": "tobd-LeviticusBookof",
    "timelineImmediate": "bsb-leviticus-22",
    "timelineBible": "bsb-leviticus-22",
-   "setting": "tobd-LeviticusBookof",
+   "setting": "bsb-leviticus-22",
    "custom": "bsb-exodus-23"
   }
  }

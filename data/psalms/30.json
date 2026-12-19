@@ -163,7 +163,7 @@
     {
      "h": "Threshing floors",
      "t": "Flat rock floors on hilltops, like Araunah’s.",
-     "src": "web-d94ee90d16"
+     "src": "tobd-Araunah"
     }
    ],
    "discussion": "“In prosperity I said, I will never be shaken” (v.6). When has success made me forget I depend on God?",
@@ -232,8 +232,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-30",
    "timelineBible": "bsb-psalms-30",
-   "setting": "tobd-Jerusalem",
-   "custom": "bsb-deuteronomy-20"
+   "setting": "bsb-psalms-30",
+   "custom": "tobd-ClothandClothManufacturing"
   }
  }
 }

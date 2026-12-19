@@ -166,12 +166,12 @@
     {
      "h": "Roman Soldier",
      "t": "Acts 28:16 says a soldier guarded Paul in Rome, and Acts 28:20 mentions his chain.",
-     "src": "tobd-PraetoriumPraetorianGuard"
+     "src": "bsb-acts-28"
     },
     {
      "h": "Tychicus",
      "t": "A trusted coworker from Asia, named as the bearer of both Ephesians and Colossians (Ephesians 6:21-22; Colossians 4:7-9).",
-     "src": "tobd-Tychicus"
+     "src": "isbe-tychicus"
     }
    ],
    "customs": [
@@ -276,12 +276,12 @@
    "credit": "Photo: FropFrop, CC BY-SA 4.0 / Wikimedia Commons"
   },
   "src": {
-   "custom": "tobd-ArmorandWeapons",
+   "custom": "isbe-armor-arms",
    "author": "tobd-EphesiansLettertothe",
    "audience": "tobd-EphesiansLettertothe",
    "timelineImmediate": "bsb-ephesians-6",
    "timelineBible": "bsb-ephesians-6",
-   "setting": "tobd-RomeCityof"
+   "setting": "bsb-ephesians-6"
   }
  }
 }

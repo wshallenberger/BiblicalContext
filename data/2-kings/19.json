@@ -262,7 +262,7 @@
     {
      "h": "Taylor Prism",
      "t": "Sennacherib shut Hezekiah up ‘like a bird in a cage’ but does not claim Jerusalem.",
-     "src": "wiki-Sennacherib's_Annals"
+     "src": "tobd-NinevehNinevite"
     },
     {
      "h": "Babylonian Chronicle",
@@ -383,8 +383,8 @@
    "audience": "tobd-KingsBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-kings-19",
    "timelineBible": "bsb-2-kings-19",
-   "setting": "tobd-Jerusalem",
-   "custom": "bsb-2-kings-19"
+   "setting": "bsb-2-kings-19",
+   "custom": "isbe-israel-history-of"
   }
  }
 }

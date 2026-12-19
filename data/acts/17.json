@@ -226,14 +226,14 @@
         {
           "h": "Unknown Altars",
           "t": "Ancient writers mention altars to unnamed gods in Athens.",
-          "src": "tobd-Altar"
+          "src": "isbe-unknown-god"
         }
       ],
       "archaeology": [
         {
           "h": "Politarch Inscription",
           "t": "A Greek arch at Thessalonica names politarchs, as in verse 6.",
-          "src": "wiki-Politarch"
+          "src": "tobd-Inscriptions"
         },
         {
           "h": "Athenian Agora",
@@ -350,7 +350,7 @@
       "credit": "Photo: Ggia, CC BY-SA 3.0 / Wikimedia Commons"
     },
     "src": {
-      "custom": "tobd-Epicureans",
+      "custom": "tobd-Areopagus",
       "author": "tobd-ActsoftheApostlesBookofthe",
       "audience": "tobd-ActsoftheApostlesBookofthe",
       "timelineImmediate": "bsb-acts-17",

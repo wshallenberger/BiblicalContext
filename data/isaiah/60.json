@@ -178,7 +178,7 @@
     {
      "h": "The rebuilt temple",
      "t": "Small and plain compared with Solomon’s (Haggai 2:3).",
-     "src": "tobd-Temple"
+     "src": "bsb-haggai-2"
     }
    ],
    "customs": [
@@ -202,7 +202,7 @@
     {
      "h": "Sheba",
      "t": "The kingdom of Saba with its capital at Marib in Yemen.",
-     "src": "tobd-ShebaPlace"
+     "src": "isbe-arabia"
     }
    ],
    "discussion": "“Arise, shine, for your light has come” (v.1). Where in my life is God asking me to get up and reflect His light instead of staying in the dark?",
@@ -300,8 +300,8 @@
    "audience": "tobd-IsaiahBookof",
    "timelineImmediate": "bsb-isaiah-60",
    "timelineBible": "bsb-isaiah-60",
-   "setting": "tobd-IsaiahBookof",
-   "custom": "bsb-isaiah-60"
+   "setting": "bsb-isaiah-60",
+   "custom": "isbe-arabia"
   }
  }
 }

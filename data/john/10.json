@@ -266,7 +266,7 @@
         {
           "h": "Dedication",
           "t": "Hanukkah remembered the temple's rededication after the Maccabean revolt.",
-          "src": "tobd-FeastsandFestivalsofIsrael"
+          "src": "tobd-DedicationFeastof"
         },
         {
           "h": "Shepherds",
@@ -278,7 +278,7 @@
         {
           "h": "Sheepfolds",
           "t": "At night several flocks shared a pen, and each sheep knew its own shepherd's voice.",
-          "src": "tobd-Shepherd"
+          "src": "isbe-sheepcote-sheepfold"
         },
         {
           "h": "The Door",
@@ -295,7 +295,7 @@
         {
           "h": "Shepherd Caves",
           "t": "Rock-cut folds and cisterns survive in the Judean hills.",
-          "src": "wiki-Pen_(enclosure)"
+          "src": "isbe-sheep"
         }
       ],
       "discussion": "Jesus said His sheep know His voice. How do you recognize that voice among all the others?",
@@ -372,7 +372,7 @@
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
     "src": {
-      "custom": "tobd-Shepherd",
+      "custom": "isbe-sheep",
       "author": "tobd-JohnGospelof",
       "audience": "tobd-JohnGospelof",
       "timelineImmediate": "bsb-john-10",

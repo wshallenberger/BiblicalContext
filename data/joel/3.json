@@ -169,7 +169,7 @@
     {
      "h": "Phoenician slave trade",
      "t": "Tyre and Sidon traded captives across the Mediterranean (Ezekiel 27:13).",
-     "src": "isbe-phoenicia-phoenicians"
+     "src": "isbe-slave-slavery"
     },
     {
      "h": "Greeks",
@@ -191,7 +191,7 @@
     {
      "h": "Casting lots",
      "t": "Captives divided among victors by lot.",
-     "src": "tobd-LotsCastingof"
+     "src": "bsb-joel-3"
     }
    ],
    "archaeology": [
@@ -342,8 +342,8 @@
    "audience": "tobd-JoelBookof",
    "timelineImmediate": "bsb-joel-3",
    "timelineBible": "bsb-joel-3",
-   "setting": "tobd-JoelBookof",
-   "custom": "bsb-ezekiel-27"
+   "setting": "bsb-joel-3",
+   "custom": "isbe-kidron-the-brook"
   }
  }
 }

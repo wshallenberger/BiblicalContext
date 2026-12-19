@@ -250,7 +250,7 @@
         {
           "h": "Silver Shrines",
           "t": "Craftsmen sold small silver models of the goddess's temple.",
-          "src": "tobd-Silversmith"
+          "src": "isbe-diana-artemis"
         }
       ],
       "archaeology": [
@@ -338,12 +338,12 @@
       "credit": "Photo: Furkan Akkurt, CC BY-SA 4.0 / Wikimedia Commons"
     },
     "src": {
-      "custom": "tobd-Ephesus",
+      "custom": "tobd-EphesiansLettertothe",
       "author": "tobd-ActsoftheApostlesBookofthe",
       "audience": "tobd-ActsoftheApostlesBookofthe",
       "timelineImmediate": "bsb-acts-19",
       "timelineBible": "bsb-acts-19",
-      "setting": "tobd-Ephesus"
+      "setting": "isbe-paul-the-apostle"
     }
   }
 }

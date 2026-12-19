@@ -221,12 +221,12 @@
     {
      "h": "A cup for divination",
      "t": "Reading signs in a cup of liquid was practiced in the ancient Near East.",
-     "src": "tobd-Cup"
+     "src": "isbe-cup"
     },
     {
      "h": "Slavery for theft",
      "t": "Theft from a great man could cost a thief his freedom.",
-     "src": "tobd-SlaveSlavery"
+     "src": "isbe-slave-slavery"
     }
    ],
    "customs": [
@@ -322,7 +322,7 @@
    "audience": "tobd-GenesisBookof",
    "timelineImmediate": "bsb-genesis-44",
    "timelineBible": "bsb-genesis-44",
-   "setting": "tobd-GenesisBookof",
+   "setting": "bsb-genesis-44",
    "custom": "bsb-genesis-44"
   }
  }

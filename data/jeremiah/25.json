@@ -249,17 +249,17 @@
     {
      "h": "The cup",
      "t": "A host handed each guest his cup; so God assigns each nation its portion.",
-     "src": "tobd-Cup"
+     "src": "bsb-jeremiah-25"
     },
     {
      "h": "Millstones and lamps",
      "t": "The daily sounds and lights of a living village (v.10).",
-     "src": "tobd-LampLampstand"
+     "src": "bsb-jeremiah-25"
     },
     {
      "h": "Atbash",
      "t": "A letter-swapping code, used for ‘Sheshach.’",
-     "src": "bsb-jeremiah-25"
+     "src": "isbe-jeremiah-(2)"
     }
    ],
    "archaeology": [
@@ -271,7 +271,7 @@
     {
      "h": "Babylon’s Processional Way",
      "t": "Lined with glazed-brick lions, built by Nebuchadnezzar.",
-     "src": "wiki-Babylon"
+     "src": "isbe-babel-babylon-(1)"
     }
    ],
    "discussion": "Twenty-three years of preaching with no result (v.3). What keeps a person faithful when no one listens?",
@@ -389,8 +389,8 @@
    "audience": "tobd-JeremiahBookof",
    "timelineImmediate": "bsb-jeremiah-25",
    "timelineBible": "bsb-jeremiah-25",
-   "setting": "tobd-Jerusalem",
-   "custom": "tobd-EgyptEgyptian"
+   "setting": "bsb-jeremiah-25",
+   "custom": "isbe-nebuchadnezzar-nebuchadrezzar"
   }
  }
 }

@@ -165,7 +165,7 @@
     {
      "h": "Ships of Tarshish",
      "t": "Large merchant ships for long voyages.",
-     "src": "tobd-TarshishPlace"
+     "src": "isbe-ships-and-boats"
     },
     {
      "h": "Casting lots",
@@ -291,7 +291,7 @@
    "timelineImmediate": "bsb-jonah-1",
    "timelineBible": "bsb-jonah-1",
    "setting": "tobd-Joppa",
-   "custom": "tobd-JonahPerson"
+   "custom": "tobd-JonahBookof"
   }
  }
 }

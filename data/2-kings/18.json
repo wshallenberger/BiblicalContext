@@ -245,12 +245,12 @@
     {
      "h": "Nehushtan",
      "t": "A bronze relic turned idol.",
-     "src": "bsb-2-kings-18"
+     "src": "tobd-Nehushtan"
     },
     {
      "h": "Aramaic and Hebrew",
      "t": "Diplomats’ language versus the people’s.",
-     "src": "tobd-Aramaic"
+     "src": "bsb-2-kings-18"
     },
     {
      "h": "Captured gods",
@@ -262,7 +262,7 @@
     {
      "h": "Lachish reliefs",
      "t": "Sennacherib’s siege of Lachish carved on his palace walls.",
-     "src": "tobd-LachishLetters"
+     "src": "tobd-NinevehNinevite"
     },
     {
      "h": "Lachish siege ramp",
@@ -379,8 +379,8 @@
    "audience": "tobd-KingsBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-kings-18",
    "timelineBible": "bsb-2-kings-18",
-   "setting": "tobd-Lachish",
-   "custom": "bsb-2-kings-18"
+   "setting": "bsb-2-kings-18",
+   "custom": "tobd-Rabshakeh"
   }
  }
 }

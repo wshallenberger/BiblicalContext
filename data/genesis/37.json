@@ -246,7 +246,7 @@
     {
      "h": "Cisterns",
      "t": "Pits cut in rock to store rainwater.",
-     "src": "tobd-Cistern"
+     "src": "isbe-cistern-well-pool-aqueduct"
     }
    ],
    "archaeology": [
@@ -357,7 +357,7 @@
    "audience": "tobd-GenesisBookof",
    "timelineImmediate": "bsb-genesis-37",
    "timelineBible": "bsb-genesis-37",
-   "setting": "tobd-Dothan",
+   "setting": "bsb-genesis-37",
    "custom": "bsb-2-samuel-13"
   }
  }

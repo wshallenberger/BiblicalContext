@@ -205,12 +205,12 @@
     {
      "h": "The census",
      "t": "Joab took almost ten months (2 Samuel 24:8).",
-     "src": "tobd-Census"
+     "src": "bsb-2-samuel-24"
     },
     {
      "h": "The temple site",
      "t": "Chosen here, by God’s mercy.",
-     "src": "tobd-Temple"
+     "src": "bsb-1-chronicles-21"
     }
    ],
    "customs": [
@@ -234,7 +234,7 @@
     {
      "h": "Mount Moriah",
      "t": "The Temple Mount stands on the hill above the City of David.",
-     "src": "tobd-Moriah"
+     "src": "isbe-moriah-land-of"
     },
     {
      "h": "Six hundred shekels",
@@ -353,8 +353,8 @@
    "audience": "tobd-ChroniclesBooksofFirstandSecond",
    "timelineImmediate": "bsb-1-chronicles-21",
    "timelineBible": "bsb-1-chronicles-21",
-   "setting": "tobd-ChroniclesBooksofFirstandSecond",
-   "custom": "bsb-leviticus-9"
+   "setting": "bsb-1-chronicles-21",
+   "custom": "isbe-threshing-floor"
   }
  }
 }

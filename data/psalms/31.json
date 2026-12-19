@@ -182,7 +182,7 @@
     {
      "h": "David hunted",
      "t": "He was betrayed and trapped more than once (1 Samuel 23:7-12).",
-     "src": "tobd-Hunting"
+     "src": "bsb-1-samuel-23"
     },
     {
      "h": "Jewish night prayer",
@@ -199,14 +199,14 @@
     {
      "h": "Broken pots",
      "t": "Thrown on the rubbish heap.",
-     "src": "isbe-pot"
+     "src": "bsb-psalms-31"
     }
    ],
    "archaeology": [
     {
      "h": "Potsherds",
      "t": "Broken pottery fills every tell and dates its layers.",
-     "src": "tobd-Potsherd"
+     "src": "tobd-ArchaeologyandtheBible"
     },
     {
      "h": "Keilah",
@@ -280,7 +280,7 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-31",
    "timelineBible": "bsb-psalms-31",
-   "setting": "tobd-Jerusalem",
+   "setting": "bsb-psalms-31",
    "custom": "bsb-leviticus-6"
   }
  }

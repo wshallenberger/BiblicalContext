@@ -265,7 +265,7 @@
     {
      "h": "Sheepfolds",
      "t": "Stone pens to keep flocks safe at night.",
-     "src": "bsb-numbers-32"
+     "src": "isbe-sheepcote-sheepfold"
     },
     {
      "h": "Sworn agreements",
@@ -372,7 +372,7 @@
    "audience": "tobd-NumbersBookof",
    "timelineImmediate": "bsb-numbers-32",
    "timelineBible": "bsb-numbers-32",
-   "setting": "tobd-NumbersBookof",
+   "setting": "bsb-numbers-32",
    "custom": "bsb-psalms-22"
   }
  }

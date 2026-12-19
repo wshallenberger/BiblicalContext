@@ -197,7 +197,7 @@
     {
      "h": "Papyrus",
      "t": "Baskets and boats were woven from the reeds and sealed with pitch.",
-     "src": "bsb-exodus-2"
+     "src": "isbe-ark-of-bulrushes"
     },
     {
      "h": "Wells",
@@ -209,7 +209,7 @@
     {
      "h": "Palace schools",
      "t": "Egyptian texts mention foreign youths educated at court.",
-     "src": "tobd-Palace"
+     "src": "tobd-EgyptEgyptian"
     },
     {
      "h": "Midian",
@@ -295,7 +295,7 @@
    "audience": "tobd-ExodusBookof",
    "timelineImmediate": "bsb-exodus-2",
    "timelineBible": "bsb-exodus-2",
-   "setting": "tobd-ExodusBookof",
+   "setting": "bsb-exodus-2",
    "custom": "bsb-genesis-25"
   }
  }

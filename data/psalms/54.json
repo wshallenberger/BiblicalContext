@@ -119,7 +119,7 @@
     {
      "h": "Saul’s pursuit",
      "t": "Broken off by a Philistine raid.",
-     "src": "tobd-Saul"
+     "src": "bsb-1-samuel-23"
     }
    ],
    "customs": [
@@ -138,12 +138,12 @@
     {
      "h": "Tel Zif",
      "t": "The mound of ancient Ziph, south-east of Hebron.",
-     "src": "wiki-Ziph_(Bible)"
+     "src": "isbe-palestine"
     },
     {
      "h": "Lmlk jars",
      "t": "Royal jar handles stamped “Ziph” show it was a Judean administrative town in Hezekiah’s day.",
-     "src": "wiki-LMLK_seal"
+     "src": "tobd-TaxTaxation"
     }
    ],
    "discussion": "“Surely God is my helper” (v.4). When people I live among turn against me, where do I look for help?",
@@ -219,8 +219,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-54",
    "timelineBible": "bsb-psalms-54",
-   "setting": "tobd-PsalmsBookof",
-   "custom": "bsb-proverbs-18"
+   "setting": "tobd-ZiphPlace",
+   "custom": "tobd-Wilderness"
   }
  }
 }

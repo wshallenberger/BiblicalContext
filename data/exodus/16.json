@@ -241,7 +241,7 @@
     {
      "h": "Quail",
      "t": "Migrating flocks land worn out on the Sinai coast.",
-     "src": "bsb-exodus-16"
+     "src": "isbe-quail"
     },
     {
      "h": "Omer",
@@ -258,7 +258,7 @@
     {
      "h": "Quail nets",
      "t": "Egyptian tomb paintings show birds caught in nets along the coast.",
-     "src": "tobd-Birds"
+     "src": "isbe-fowler"
     }
    ],
    "discussion": "Manna could not be stored up except for the Sabbath (vv.19-24). What does it look like for me to trust God for today’s bread, and to rest on the day He gives?",
@@ -338,8 +338,8 @@
    "audience": "tobd-ExodusBookof",
    "timelineImmediate": "bsb-exodus-16",
    "timelineBible": "bsb-exodus-16",
-   "setting": "tobd-ExodusBookof",
-   "custom": "bsb-exodus-16"
+   "setting": "bsb-exodus-16",
+   "custom": "tobd-Manna"
   }
  }
 }

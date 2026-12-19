@@ -242,7 +242,7 @@
     {
      "h": "Famine",
      "t": "Drought spread across the whole region.",
-     "src": "tobd-Famine"
+     "src": "bsb-genesis-42"
     }
    ],
    "customs": [
@@ -261,12 +261,12 @@
     {
      "h": "Papyrus Anastasi VI",
      "t": "Records Edomite herders allowed into the delta in a hard time.",
-     "src": "wiki-List_of_inscriptions_in_biblical_archaeology"
+     "src": "tobd-Succoth"
     },
     {
      "h": "Tell el-Maskhuta",
      "t": "A site in the Wadi Tumilat, the eastern route into Egypt.",
-     "src": "wiki-Tell_el-Maschuta"
+     "src": "tobd-Succoth"
     }
    ],
    "discussion": "After twenty years the brothers’ guilt rose to the surface: “Surely we are being punished because of our brother” (v.21). What old wrong might God be bringing back to my mind so that it can be put right?",
@@ -338,7 +338,7 @@
    "audience": "tobd-GenesisBookof",
    "timelineImmediate": "bsb-genesis-42",
    "timelineBible": "bsb-genesis-42",
-   "setting": "tobd-GenesisBookof",
+   "setting": "bsb-genesis-42",
    "custom": "bsb-genesis-42"
   }
  }

@@ -214,7 +214,7 @@
         {
           "h": "Birthright",
           "t": "The firstborn son normally got the larger inheritance. God reversed that for Jacob and Esau.",
-          "src": "tobd-Birthright"
+          "src": "isbe-birthright"
         },
         {
           "h": "Potter’s Shop",
@@ -310,7 +310,7 @@
       "audience": "tobd-RomansLettertothe",
       "timelineImmediate": "bsb-romans-9",
       "timelineBible": "bsb-romans-9",
-      "setting": "tobd-RomeCityof"
+      "setting": "bsb-romans-9"
     }
   }
 }

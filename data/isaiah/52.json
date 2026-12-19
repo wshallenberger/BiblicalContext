@@ -150,7 +150,7 @@
     {
      "h": "Runners",
      "t": "Carried news of victory from the battlefield.",
-     "src": "bsb-isaiah-52"
+     "src": "tobd-Ahimaaz"
     }
    ],
    "customs": [
@@ -169,7 +169,7 @@
     {
      "h": "Jerusalem’s hills",
      "t": "The city is ringed by higher ground to the east and south.",
-     "src": "tobd-Jerusalem"
+     "src": "isbe-jerusalem"
     },
     {
      "h": "The Isaiah Scroll",
@@ -265,7 +265,7 @@
    "audience": "tobd-IsaiahBookof",
    "timelineImmediate": "bsb-isaiah-52",
    "timelineBible": "bsb-isaiah-52",
-   "setting": "tobd-IsaiahBookof",
+   "setting": "bsb-isaiah-52",
    "custom": "bsb-ezra-1"
   }
  }

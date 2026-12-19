@@ -288,14 +288,14 @@
         {
           "h": "Birthday Feast",
           "t": "Rulers' banquets drew officials and leaders, making Herod's oath a public one.",
-          "src": "tobd-Herodias"
+          "src": "bsb-matthew-14"
         }
       ],
       "customs": [
         {
           "h": "Rash Oaths",
           "t": "A public oath was hard to break without losing face, so Herod gave the order.",
-          "src": "tobd-Oath"
+          "src": "bsb-matthew-14"
         },
         {
           "h": "Night Watches",
@@ -385,7 +385,7 @@
       "audience": "tobd-MatthewGospelof",
       "timelineImmediate": "bsb-matthew-14",
       "timelineBible": "bsb-matthew-14",
-      "setting": "tobd-MatthewGospelof"
+      "setting": "tobd-JohntheBaptist"
     }
   }
 }

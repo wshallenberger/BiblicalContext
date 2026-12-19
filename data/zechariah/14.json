@@ -186,19 +186,19 @@
     {
      "h": "Horse bells",
      "t": "Bells on harnesses.",
-     "src": "tobd-Bell"
+     "src": "bsb-zechariah-14"
     },
     {
      "h": "Holy vessels",
      "t": "Special pots used only in the temple.",
-     "src": "tobd-ConvocationHoly"
+     "src": "tobd-ZechariahBookof"
     }
    ],
    "archaeology": [
     {
      "h": "Mount of Olives tombs",
      "t": "Thousands of Jewish graves face the temple mount awaiting the resurrection.",
-     "src": "tobd-OlivesMountof"
+     "src": "isbe-burial"
     },
     {
      "h": "Siloam inscription",
@@ -298,8 +298,8 @@
    "audience": "tobd-ZechariahBookof",
    "timelineImmediate": "bsb-zechariah-14",
    "timelineBible": "bsb-zechariah-14",
-   "setting": "tobd-ZechariahBookof",
-   "custom": "bsb-exodus-28"
+   "setting": "bsb-zechariah-14",
+   "custom": "tobd-OlivesMountof"
   }
  }
 }

@@ -206,7 +206,7 @@
     {
      "h": "Court scribes",
      "t": "Trained to stand before kings.",
-     "src": "tobd-CourtsandTrials"
+     "src": "tobd-Writer"
     }
    ],
    "customs": [
@@ -303,7 +303,7 @@
    "audience": "bsb-proverbs-22",
    "timelineImmediate": "bsb-proverbs-22",
    "timelineBible": "bsb-proverbs-22",
-   "setting": "tobd-Jerusalem",
+   "setting": "bsb-proverbs-22",
    "custom": "bsb-deuteronomy-19"
   }
  }

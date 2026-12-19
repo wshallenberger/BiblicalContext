@@ -130,7 +130,7 @@
     {
      "h": "The Mount of Olives",
      "t": "An ancient Jewish cemetery covers its slopes facing the Temple Mount.",
-     "src": "tobd-OlivesMountof"
+     "src": "wiki-Mount_of_Olives_Jewish_Cemetery"
     },
     {
      "h": "Jerusalem’s topography",
@@ -204,8 +204,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-125",
    "timelineBible": "bsb-psalms-125",
-   "setting": "tobd-Jerusalem",
-   "custom": "bsb-psalms-125"
+   "setting": "bsb-psalms-125",
+   "custom": "isbe-jerusalem"
   }
  }
 }

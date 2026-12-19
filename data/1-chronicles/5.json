@@ -189,12 +189,12 @@
     {
      "h": "The Hagrite war",
      "t": "Fought in the days of Saul (v.10).",
-     "src": "tobd-Hagrite"
+     "src": "bsb-1-chronicles-5"
     },
     {
      "h": "Exile about 733 BC",
      "t": "Tiglath-pileser III, also called Pul, took the eastern tribes.",
-     "src": "tobd-TiglathPileser"
+     "src": "bsb-1-chronicles-5"
     }
    ],
    "customs": [
@@ -211,7 +211,7 @@
     {
      "h": "Deportation",
      "t": "Assyria moved whole peoples to distant lands.",
-     "src": "bsb-1-chronicles-5"
+     "src": "tobd-AssyriaAssyrians"
     }
    ],
    "archaeology": [
@@ -318,8 +318,8 @@
    "audience": "tobd-ChroniclesBooksofFirstandSecond",
    "timelineImmediate": "bsb-1-chronicles-5",
    "timelineBible": "bsb-1-chronicles-5",
-   "setting": "tobd-ChroniclesBooksofFirstandSecond",
-   "custom": "bsb-genesis-35"
+   "setting": "bsb-1-chronicles-5",
+   "custom": "tobd-Birthright"
   }
  }
 }

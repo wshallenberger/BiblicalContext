@@ -181,7 +181,7 @@
     {
      "h": "Looms",
      "t": "Families wove their own cloth on ground and upright looms.",
-     "src": "bsb-job-7"
+     "src": "tobd-ClothandClothManufacturing"
     },
     {
      "h": "Sheol",
@@ -193,7 +193,7 @@
     {
      "h": "Loom weights",
      "t": "Clay weights from upright looms are found in almost every ancient town.",
-     "src": "web-8b6e455c71"
+     "src": "tobd-ClothandClothManufacturing"
     },
     {
      "h": "Bedouin looms",
@@ -267,7 +267,7 @@
    "audience": "tobd-JobBookof",
    "timelineImmediate": "bsb-job-7",
    "timelineBible": "bsb-job-7",
-   "setting": "tobd-JobBookof",
+   "setting": "bsb-job-7",
    "custom": "bsb-deuteronomy-24"
   }
  }

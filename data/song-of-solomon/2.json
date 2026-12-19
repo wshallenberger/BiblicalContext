@@ -153,7 +153,7 @@
     {
      "h": "The farming year",
      "t": "Rain from about October to April, then a dry summer.",
-     "src": "bsb-song-of-solomon-2"
+     "src": "isbe-rain"
     },
     {
      "h": "Solomon’s Israel",
@@ -175,14 +175,14 @@
     {
      "h": "Vineyard walls",
      "t": "Stone walls and watchtowers kept out animals.",
-     "src": "tobd-VinesVineyard"
+     "src": "tobd-Watchtower"
     }
    ],
    "archaeology": [
     {
      "h": "The Gezer Calendar",
      "t": "A small limestone tablet of the 10th century BC lists the farming seasons of the year, including vine pruning and summer fruit.",
-     "src": "tobd-CalendarsAncientandModern"
+     "src": "tobd-Gezer"
     },
     {
      "h": "Lily capitals",
@@ -271,7 +271,7 @@
    "audience": "bsb-song-of-solomon-1",
    "timelineImmediate": "bsb-song-of-solomon-2",
    "timelineBible": "bsb-song-of-solomon-2",
-   "setting": "tobd-SongofSolomon",
+   "setting": "bsb-song-of-solomon-2",
    "custom": "bsb-song-of-solomon-2"
   }
  }

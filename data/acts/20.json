@@ -226,7 +226,7 @@
         {
           "h": "Miletus",
           "t": "A port city whose harbor was silting up, near Ephesus.",
-          "src": "tobd-MiletumMiletus"
+          "src": "isbe-miletus"
         }
       ],
       "customs": [
@@ -238,19 +238,19 @@
         {
           "h": "Kneeling on the Beach",
           "t": "Prayer on the shore was a physical sign of deep farewell.",
-          "src": "tobd-Kneeling"
+          "src": "bsb-acts-20"
         }
       ],
       "archaeology": [
         {
           "h": "Miletus Theater",
           "t": "A later seat inscription names a place for Jews and God-fearers.",
-          "src": "wiki-Miletus"
+          "src": "web-c58ce48df0"
         },
         {
           "h": "Troas Harbor",
           "t": "Alexandria Troas was a Roman colony and a key crossing point for Paul.",
-          "src": "wiki-Alexandria_Troas"
+          "src": "tobd-Troas"
         }
       ],
       "discussion": "Paul reminded the elders he had not hidden anything useful from them. What does faithful, open teaching look like for leaders?",
@@ -369,12 +369,12 @@
       "credit": "Photo: Bernard Gagnon, CC BY-SA 3.0 / Wikimedia Commons"
     },
     "src": {
-      "custom": "tobd-LordsDaythe",
+      "custom": "isbe-eutychus",
       "author": "tobd-ActsoftheApostlesBookofthe",
       "audience": "tobd-ActsoftheApostlesBookofthe",
       "timelineImmediate": "bsb-acts-20",
       "timelineBible": "bsb-acts-20",
-      "setting": "tobd-ActsoftheApostlesBookofthe"
+      "setting": "bsb-acts-20"
     }
   }
 }

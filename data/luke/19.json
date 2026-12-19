@@ -377,7 +377,7 @@
         {
           "h": "Archelaus",
           "t": "Herod's son traveled to Rome to claim a kingdom, much like the nobleman in the story.",
-          "src": "tobd-HerodHerodianFamily"
+          "src": "isbe-herod"
         }
       ],
       "customs": [
@@ -389,7 +389,7 @@
         {
           "h": "Cloaks on the Road",
           "t": "Spreading cloaks on the road honored a king, as when Jehu was crowned.",
-          "src": "tobd-Clothing"
+          "src": "bsb-2-kings-9"
         }
       ],
       "archaeology": [
@@ -513,7 +513,7 @@
       "audience": "bsb-luke-19",
       "timelineImmediate": "bsb-luke-19",
       "timelineBible": "bsb-luke-19",
-      "setting": "tobd-OlivesMountof"
+      "setting": "isbe-olives-mount-of"
     }
   }
 }

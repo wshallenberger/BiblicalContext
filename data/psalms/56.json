@@ -150,7 +150,7 @@
     {
      "h": "Skin bottles",
      "t": "Leather flasks.",
-     "src": "isbe-skin"
+     "src": "isbe-bottle"
     },
     {
      "h": "Royal records",
@@ -236,7 +236,7 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-56",
    "timelineBible": "bsb-psalms-56",
-   "setting": "tobd-Gath",
+   "setting": "bsb-psalms-56",
    "custom": "bsb-joshua-9"
   }
  }

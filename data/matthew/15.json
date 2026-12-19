@@ -443,12 +443,12 @@
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
     "biblePlacesRadius": 0.6,
     "src": {
-      "custom": "tobd-Corban",
+      "custom": "isbe-corban",
       "author": "tobd-MatthewGospelof",
       "audience": "tobd-MatthewGospelof",
       "timelineImmediate": "bsb-matthew-15",
       "timelineBible": "bsb-matthew-15",
-      "setting": "tobd-Tyre"
+      "setting": "tobd-Mishnah"
     }
   }
 }

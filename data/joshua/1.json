@@ -174,7 +174,7 @@
     {
      "h": "Meditating aloud",
      "t": "Reading was usually done aloud, even alone.",
-     "src": "bsb-joshua-1"
+     "src": "tobd-Education"
     }
    ],
    "archaeology": [
@@ -277,8 +277,8 @@
    "audience": "tobd-JoshuaBookof",
    "timelineImmediate": "bsb-joshua-1",
    "timelineBible": "bsb-joshua-1",
-   "setting": "tobd-JoshuaBookof",
-   "custom": "bsb-exodus-17"
+   "setting": "bsb-joshua-1",
+   "custom": "tobd-JoshuaPerson"
   }
  }
 }

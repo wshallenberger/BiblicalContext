@@ -170,14 +170,14 @@
     {
      "h": "Offerings by income",
      "t": "Bulls for the rich, birds for the poor.",
-     "src": "tobd-OfferingsandSacrifices"
+     "src": "bsb-leviticus-1"
     }
    ],
    "archaeology": [
     {
      "h": "Horned altars",
      "t": "Altars with four horns have been found at Beersheba, Dan and Megiddo.",
-     "src": "tobd-Horn"
+     "src": "tobd-Beersheba"
     },
     {
      "h": "Animal bones",
@@ -253,8 +253,8 @@
    "audience": "tobd-LeviticusBookof",
    "timelineImmediate": "bsb-leviticus-1",
    "timelineBible": "bsb-leviticus-1",
-   "setting": "tobd-LeviticusBookof",
-   "custom": "bsb-psalms-50"
+   "setting": "bsb-leviticus-1",
+   "custom": "isbe-sacrifice"
   }
  }
 }

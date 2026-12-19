@@ -198,7 +198,7 @@
     {
      "h": "The Hivite league",
      "t": "Gibeon and three nearby towns.",
-     "src": "isbe-hivite"
+     "src": "bsb-joshua-9"
     }
    ],
    "customs": [
@@ -210,7 +210,7 @@
     {
      "h": "Wineskins",
      "t": "Goatskins that cracked with age and were patched.",
-     "src": "tobd-Wineskins"
+     "src": "bsb-joshua-9"
     }
    ],
    "archaeology": [
@@ -303,7 +303,7 @@
    "audience": "tobd-JoshuaBookof",
    "timelineImmediate": "bsb-joshua-9",
    "timelineBible": "bsb-joshua-9",
-   "setting": "tobd-JoshuaBookof",
+   "setting": "bsb-joshua-9",
    "custom": "bsb-exodus-23"
   }
  }

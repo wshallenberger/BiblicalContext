@@ -185,7 +185,7 @@
     {
      "h": "Cheese making",
      "t": "Milk curdled in skins was a staple of herders.",
-     "src": "tobd-Cheese"
+     "src": "tobd-FoodandFoodPreparation"
     },
     {
      "h": "Sheol",
@@ -267,8 +267,8 @@
    "audience": "tobd-JobBookof",
    "timelineImmediate": "bsb-job-10",
    "timelineBible": "bsb-job-10",
-   "setting": "tobd-JobBookof",
-   "custom": "bsb-genesis-2"
+   "setting": "bsb-job-10",
+   "custom": "isbe-potter-pottery"
   }
  }
 }

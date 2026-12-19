@@ -159,7 +159,7 @@
     {
      "h": "A dead dog",
      "t": "The lowest self-description.",
-     "src": "tobd-DeadPlaceofthe"
+     "src": "isbe-dead"
     }
    ],
    "archaeology": [
@@ -256,7 +256,7 @@
    "audience": "tobd-SamuelBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-samuel-9",
    "timelineBible": "bsb-2-samuel-9",
-   "setting": "tobd-Jerusalem",
+   "setting": "bsb-2-samuel-9",
    "custom": "bsb-1-samuel-20"
   }
  }

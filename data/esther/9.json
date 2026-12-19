@@ -244,7 +244,7 @@
     {
      "h": "Gifts to the poor",
      "t": "Part of the feast from the start.",
-     "src": "tobd-SpiritualGifts"
+     "src": "tobd-EstherBookof"
     }
    ],
    "archaeology": [
@@ -256,7 +256,7 @@
     {
      "h": "Purim in 2 Maccabees",
      "t": "Called ‘Mordecai’s day’ by the second century BC (2 Maccabees 15:36).",
-     "src": "tobd-FeastsandFestivalsofIsrael"
+     "src": "isbe-purim-pur"
     }
    ],
    "discussion": "The day meant for sorrow became a day of joy and of giving to the poor (v.22). How can my celebrations include those who have little?",
@@ -344,7 +344,7 @@
    "audience": "tobd-EstherBookof",
    "timelineImmediate": "bsb-esther-9",
    "timelineBible": "bsb-esther-9",
-   "setting": "tobd-EstherBookof",
+   "setting": "bsb-esther-9",
    "custom": "bsb-1-samuel-15"
   }
  }

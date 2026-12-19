@@ -200,7 +200,7 @@
     {
      "h": "Feigned madness",
      "t": "David scratched the gate and drooled.",
-     "src": "isbe-mad-madness"
+     "src": "bsb-1-samuel-21"
     }
    ],
    "archaeology": [
@@ -288,8 +288,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-34",
    "timelineBible": "bsb-psalms-34",
-   "setting": "tobd-Gath",
-   "custom": "bsb-1-samuel-21"
+   "setting": "bsb-psalms-34",
+   "custom": "tobd-PsalmsBookof"
   }
  }
 }

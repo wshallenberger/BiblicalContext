@@ -138,14 +138,14 @@
     {
      "h": "Shepherds and lions",
      "t": "Shepherds shouted and banged to drive lions off the flock.",
-     "src": "tobd-Shepherd"
+     "src": "bsb-isaiah-31"
     }
    ],
    "archaeology": [
     {
      "h": "Assyrian lion reliefs",
      "t": "Kings of Assyria hunted lions as a royal show of power.",
-     "src": "tobd-AssyriaAssyrians"
+     "src": "tobd-Hunting"
     },
     {
      "h": "Egyptian chariots",
@@ -232,8 +232,8 @@
    "audience": "tobd-IsaiahBookof",
    "timelineImmediate": "bsb-isaiah-31",
    "timelineBible": "bsb-isaiah-31",
-   "setting": "tobd-Jerusalem",
-   "custom": "bsb-1-kings-10"
+   "setting": "bsb-isaiah-31",
+   "custom": "isbe-chariot"
   }
  }
 }

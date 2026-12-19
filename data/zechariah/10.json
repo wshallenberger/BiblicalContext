@@ -133,12 +133,12 @@
     {
      "h": "Scattered tribes",
      "t": "Israel’s northern tribes were deported by Assyria in 722 BC.",
-     "src": "tobd-DiasporaoftheJews"
+     "src": "tobd-ManassehTribeof"
     },
     {
      "h": "Diaspora",
      "t": "By Jesus’ day Jews lived throughout the Roman and Persian worlds.",
-     "src": "tobd-DiasporaoftheJews"
+     "src": "tobd-Judaism"
     }
    ],
    "customs": [
@@ -167,7 +167,7 @@
     {
      "h": "Sheepfolds",
      "t": "Stone enclosures for flocks dot the hills of Judah.",
-     "src": "web-ea1dedacc0"
+     "src": "isbe-sheepcote-sheepfold"
     }
    ],
    "discussion": "God says, “I will whistle for them to gather” (v.8). How do I recognise and answer the voice of the Shepherd?",
@@ -264,10 +264,10 @@
   },
   "src": {
    "author": "tobd-ZechariahBookof",
-   "audience": "tobd-ZechariahBookof",
+   "audience": "isbe-zechariah-book-of",
    "timelineImmediate": "bsb-zechariah-10",
    "timelineBible": "bsb-zechariah-10",
-   "setting": "tobd-Jerusalem",
+   "setting": "bsb-zechariah-10",
    "custom": "bsb-zechariah-10"
   }
  }

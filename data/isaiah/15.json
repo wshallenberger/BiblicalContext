@@ -150,7 +150,7 @@
     {
      "h": "Dhiban",
      "t": "Excavations at Dibon show its Iron Age walls and temple area.",
-     "src": "wiki-Dhiban,_Jordan"
+     "src": "tobd-Dibon"
     }
    ],
    "discussion": "Isaiah weeps over Moab, an old enemy (v.5). Can I grieve for people I find it hard to love?",
@@ -257,8 +257,8 @@
    "audience": "tobd-IsaiahBookof",
    "timelineImmediate": "bsb-isaiah-15",
    "timelineBible": "bsb-isaiah-15",
-   "setting": "tobd-IsaiahBookof",
-   "custom": "bsb-genesis-19"
+   "setting": "bsb-isaiah-15",
+   "custom": "tobd-MoabMoabites"
   }
  }
 }

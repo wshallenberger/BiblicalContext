@@ -222,7 +222,7 @@
     {
      "h": "Joshua renamed",
      "t": "Hoshea, salvation, became Joshua, the LORD saves.",
-     "src": "tobd-JoshuaPerson"
+     "src": "isbe-joshua-(2)"
     }
    ],
    "customs": [
@@ -241,7 +241,7 @@
     {
      "h": "Hebron",
      "t": "Tel Rumeida has walls from the Middle Bronze Age.",
-     "src": "tobd-HebronPlace"
+     "src": "wiki-Tel_Rumeida"
     },
     {
      "h": "Amarna letters",
@@ -360,7 +360,7 @@
    "audience": "tobd-NumbersBookof",
    "timelineImmediate": "bsb-numbers-13",
    "timelineBible": "bsb-numbers-13",
-   "setting": "tobd-NumbersBookof",
+   "setting": "bsb-numbers-13",
    "custom": "bsb-genesis-6"
   }
  }

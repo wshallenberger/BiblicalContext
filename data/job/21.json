@@ -221,7 +221,7 @@
     {
      "h": "Caravan news",
      "t": "Travelers carried reports between lands.",
-     "src": "tobd-Caravan"
+     "src": "isbe-caravan"
     },
     {
      "h": "Funerals",
@@ -323,7 +323,7 @@
    "audience": "tobd-JobBookof",
    "timelineImmediate": "bsb-job-21",
    "timelineBible": "bsb-job-21",
-   "setting": "tobd-JobBookof",
+   "setting": "bsb-job-21",
    "custom": "bsb-job-21"
   }
  }

@@ -182,12 +182,12 @@
     {
      "h": "Vassal language",
      "t": "“Your servant and your son.”",
-     "src": "tobd-GreekLanguage"
+     "src": "bsb-2-kings-16"
     },
     {
      "h": "An overlord’s altar",
      "t": "Honoring the great king’s customs.",
-     "src": "isbe-altar"
+     "src": "bsb-2-kings-16"
     }
    ],
    "archaeology": [
@@ -199,7 +199,7 @@
     {
      "h": "Tiglath-pileser’s list",
      "t": "Names ‘Jehoahaz of Judah’ (Ahaz) among tribute payers.",
-     "src": "tobd-TiglathPileser"
+     "src": "isbe-pekah"
     }
    ],
    "discussion": "Ahaz trusted Assyria’s king instead of God (v.7). What do I run to for security before I run to God?",
@@ -299,7 +299,7 @@
    "audience": "tobd-KingsBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-kings-16",
    "timelineBible": "bsb-2-kings-16",
-   "setting": "tobd-Damascus",
+   "setting": "bsb-2-kings-16",
    "custom": "bsb-leviticus-18"
   }
  }

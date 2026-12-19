@@ -249,7 +249,7 @@
     {
      "h": "Threshing floors",
      "t": "Flat rock floors where grain was beaten out after harvest.",
-     "src": "web-d94ee90d16"
+     "src": "tobd-Agriculture"
     },
     {
      "h": "Clay seals",
@@ -331,7 +331,7 @@
    "audience": "bsb-proverbs-1",
    "timelineImmediate": "bsb-proverbs-6",
    "timelineBible": "bsb-proverbs-6",
-   "setting": "tobd-Jerusalem",
+   "setting": "bsb-proverbs-6",
    "custom": "bsb-exodus-22"
   }
  }

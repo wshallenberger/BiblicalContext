@@ -213,12 +213,12 @@
     {
      "h": "Boundary markers",
      "t": "Fields and lands were marked by stones.",
-     "src": "bsb-numbers-34"
+     "src": "tobd-Landmark"
     },
     {
      "h": "Dividing by lot",
      "t": "Leaders oversaw the drawing.",
-     "src": "tobd-Lot"
+     "src": "bsb-numbers-34"
     }
    ],
    "archaeology": [
@@ -329,8 +329,8 @@
    "audience": "tobd-NumbersBookof",
    "timelineImmediate": "bsb-numbers-34",
    "timelineBible": "bsb-numbers-34",
-   "setting": "tobd-NumbersBookof",
-   "custom": "bsb-1-kings-8"
+   "setting": "bsb-numbers-34",
+   "custom": "tobd-BrookofEgypt"
   }
  }
 }

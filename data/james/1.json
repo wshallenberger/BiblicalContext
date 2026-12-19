@@ -178,7 +178,7 @@
     {
      "h": "James of Jerusalem",
      "t": "Paul calls James the Lord's brother and names him with Cephas and John as one who seemed to be a pillar of the church in Jerusalem (Galatians 1:19; 2:9). Josephus (Antiquities 20.200) says that a high priest named Ananus had James stoned, about AD 62.",
-     "src": "tobd-JamesPerson"
+     "src": "isbe-james-epistle-of"
     },
     {
      "h": "The Dispersion",
@@ -292,12 +292,12 @@
    "credit": "Photo: John S Y Lee, CC BY 2.0 / Wikimedia Commons"
   },
   "src": {
-   "custom": "tobd-Mirror",
+   "custom": "tobd-JamesLetterof",
    "author": "tobd-JamesLetterof",
    "audience": "tobd-JamesLetterof",
    "timelineImmediate": "bsb-james-1",
    "timelineBible": "bsb-james-1",
-   "setting": "tobd-Jerusalem"
+   "setting": "tobd-JamesLetterof"
   }
  }
 }

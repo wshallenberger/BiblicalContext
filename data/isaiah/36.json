@@ -178,7 +178,7 @@
     {
      "h": "The fall of Lachish",
      "t": "Shown on the walls of his palace at Nineveh.",
-     "src": "tobd-Lachish"
+     "src": "isbe-lachish"
     }
    ],
    "customs": [
@@ -197,12 +197,12 @@
     {
      "h": "The Taylor Prism",
      "t": "Sennacherib’s annals tell of Hezekiah shut up in Jerusalem.",
-     "src": "wiki-Sennacherib's_Annals"
+     "src": "tobd-NinevehNinevite"
     },
     {
      "h": "The Lachish reliefs",
      "t": "Show the siege and the captives led away.",
-     "src": "tobd-LachishLetters"
+     "src": "isbe-nineveh"
     }
    ],
    "discussion": "“What is the basis of this confidence of yours?” (v.4). If someone asked me that question in a crisis, what would my honest answer be?",
@@ -300,7 +300,7 @@
    "audience": "tobd-IsaiahBookof",
    "timelineImmediate": "bsb-isaiah-36",
    "timelineBible": "bsb-isaiah-36",
-   "setting": "tobd-IsaiahBookof",
+   "setting": "bsb-isaiah-36",
    "custom": "tobd-KingsBooksofFirstandSecond"
   }
  }

@@ -263,7 +263,7 @@
     {
      "h": "Cisterns",
      "t": "Bell-shaped plastered cisterns are found all over Judah.",
-     "src": "tobd-Cistern"
+     "src": "isbe-cistern-well-pool-aqueduct"
     },
     {
      "h": "Malkijah’s cistern",
@@ -341,8 +341,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-69",
    "timelineBible": "bsb-psalms-69",
-   "setting": "tobd-Jerusalem",
-   "custom": "bsb-jeremiah-38"
+   "setting": "bsb-psalms-69",
+   "custom": "isbe-gall"
   }
  }
 }

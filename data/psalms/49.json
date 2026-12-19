@@ -190,7 +190,7 @@
     {
      "h": "Royal tombs",
      "t": "Rock-cut tombs of Jerusalem’s rich in Silwan, about 800-600 BC.",
-     "src": "tobd-BurialBurialCustoms"
+     "src": "wiki-Silwan_necropolis"
     },
     {
      "h": "Shebna’s tomb",
@@ -264,8 +264,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-49",
    "timelineBible": "bsb-psalms-49",
-   "setting": "tobd-Jerusalem",
-   "custom": "bsb-exodus-21"
+   "setting": "bsb-psalms-49",
+   "custom": "tobd-Ransom"
   }
  }
 }

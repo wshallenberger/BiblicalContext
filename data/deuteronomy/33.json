@@ -213,7 +213,7 @@
     {
      "h": "Deathbed blessing",
      "t": "A father’s last words to his children.",
-     "src": "tobd-CupofBlessing"
+     "src": "tobd-NuziNuziTablets"
     },
     {
      "h": "Tribal callings",
@@ -321,7 +321,7 @@
    "audience": "tobd-DeuteronomyBookof",
    "timelineImmediate": "bsb-deuteronomy-33",
    "timelineBible": "bsb-deuteronomy-33",
-   "setting": "tobd-DeuteronomyBookof",
+   "setting": "bsb-deuteronomy-33",
    "custom": "bsb-genesis-49"
   }
  }

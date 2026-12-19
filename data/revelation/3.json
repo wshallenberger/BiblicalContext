@@ -162,7 +162,7 @@
     {
      "h": "Laodicea Wealth",
      "t": "After an earthquake in AD 60 the city refused imperial aid and rebuilt itself.",
-     "src": "tobd-LaodiceaLaodiceans"
+     "src": "isbe-laodicea"
     }
    ],
    "customs": [
@@ -280,12 +280,12 @@
    "credit": "Rigorius, CC BY-SA 4.0 / Wikimedia Commons"
   },
   "src": {
-   "custom": "tobd-Sardis",
+   "custom": "tobd-LaodiceaLaodiceans",
    "author": "tobd-RevelationBookof",
    "audience": "tobd-RevelationBookof",
    "timelineImmediate": "bsb-revelation-3",
    "timelineBible": "bsb-revelation-3",
-   "setting": "tobd-Sardis"
+   "setting": "bsb-revelation-3"
   }
  }
 }

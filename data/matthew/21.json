@@ -324,12 +324,12 @@
         {
           "h": "Donkey Ride",
           "t": "A king on a donkey meant peace, not war, unlike a king on a war horse.",
-          "src": "tobd-Donkey"
+          "src": "tobd-MatthewGospelof"
         },
         {
           "h": "Cloaks and Branches",
           "t": "Spreading cloaks and branches on the road honored a king.",
-          "src": "tobd-Clothing"
+          "src": "bsb-matthew-21"
         }
       ],
       "archaeology": [
@@ -438,12 +438,12 @@
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
     "src": {
-      "custom": "tobd-MoneyChanger",
+      "custom": "tobd-Coins",
       "author": "tobd-MatthewGospelof",
       "audience": "tobd-MatthewGospelof",
       "timelineImmediate": "bsb-matthew-21",
       "timelineBible": "bsb-matthew-21",
-      "setting": "tobd-OlivesMountof"
+      "setting": "isbe-olives-mount-of"
     }
   }
 }

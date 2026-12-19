@@ -238,7 +238,7 @@
     {
      "h": "Loan records",
      "t": "Clay tablets from Mesopotamia record loans of grain and silver with interest.",
-     "src": "tobd-Money"
+     "src": "tobd-Debt"
     }
    ],
    "discussion": "God hears the cry of the foreigner, the widow and the poor (vv.21-27). Who around me has no one to speak for them, and what would it look like to treat them as God does?",
@@ -309,8 +309,8 @@
    "audience": "tobd-ExodusBookof",
    "timelineImmediate": "bsb-exodus-22",
    "timelineBible": "bsb-exodus-22",
-   "setting": "tobd-MountSinai",
-   "custom": "bsb-exodus-22"
+   "setting": "bsb-exodus-22",
+   "custom": "tobd-CriminalLawandPunishment"
   }
  }
 }

@@ -258,7 +258,7 @@
     {
      "h": "Canaanite cities",
      "t": "Cities like Megiddo and Beth-shean stayed Canaanite into the Iron Age.",
-     "src": "tobd-LeviticalCities"
+     "src": "tobd-Taanach"
     }
    ],
    "discussion": "Israel did not drive out the Canaanites but used them as laborers. What compromise have I made because it seemed useful?",
@@ -391,8 +391,8 @@
    "audience": "tobd-JudgesBookof",
    "timelineImmediate": "bsb-judges-1",
    "timelineBible": "bsb-judges-1",
-   "setting": "tobd-Bezek",
-   "custom": "bsb-2-samuel-5"
+   "setting": "bsb-judges-1",
+   "custom": "tobd-AdoniBezek"
   }
  }
 }

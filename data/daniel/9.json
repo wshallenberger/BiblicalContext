@@ -222,7 +222,7 @@
     {
      "h": "The Cyrus Cylinder",
      "t": "Cyrus’s clay foundation text (539 BC) says he returned peoples and gods to their homes.",
-     "src": "tobd-CyrusCylinder"
+     "src": "tobd-CyrustheGreat"
     },
     {
      "h": "Daniel scrolls",
@@ -317,8 +317,8 @@
    "audience": "tobd-DanielBookof",
    "timelineImmediate": "bsb-daniel-9",
    "timelineBible": "bsb-daniel-9",
-   "setting": "tobd-Jerusalem",
-   "custom": "bsb-leviticus-26"
+   "setting": "bsb-daniel-9",
+   "custom": "isbe-ashes"
   }
  }
 }

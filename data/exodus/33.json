@@ -189,7 +189,7 @@
     {
      "h": "Mourning",
      "t": "Jewelry and fine clothes were put away in grief.",
-     "src": "tobd-Mourning"
+     "src": "bsb-exodus-33"
     },
     {
      "h": "Seeing a king’s face",
@@ -201,7 +201,7 @@
     {
      "h": "Jebel Musa",
      "t": "The granite peak honored as Mount Sinai since at least the 4th century AD.",
-     "src": "wiki-Mount_Sinai"
+     "src": "tobd-NumbersBookof"
     },
     {
      "h": "Elijah’s cave",
@@ -288,8 +288,8 @@
    "audience": "bsb-exodus-34",
    "timelineImmediate": "bsb-exodus-33",
    "timelineBible": "bsb-exodus-33",
-   "setting": "tobd-MountSinai",
-   "custom": "bsb-1-kings-19"
+   "setting": "bsb-exodus-33",
+   "custom": "isbe-tabernacle"
   }
  }
 }

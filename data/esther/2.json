@@ -177,12 +177,12 @@
     {
      "h": "The seventh year of Xerxes",
      "t": "Tebeth, about January 478 BC.",
-     "src": "tobd-Xerxes"
+     "src": "bsb-esther-2"
     },
     {
      "h": "Exiles from 597 BC",
      "t": "Mordecai’s family came with Jeconiah.",
-     "src": "tobd-DiasporaoftheJews"
+     "src": "bsb-esther-2"
     }
    ],
    "customs": [
@@ -316,8 +316,8 @@
    "audience": "bsb-esther-9",
    "timelineImmediate": "bsb-esther-2",
    "timelineBible": "bsb-esther-2",
-   "setting": "tobd-EstherBookof",
-   "custom": "bsb-esther-2"
+   "setting": "bsb-esther-2",
+   "custom": "isbe-esther"
   }
  }
 }

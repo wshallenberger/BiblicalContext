@@ -133,12 +133,12 @@
     {
      "h": "Moses’ death",
      "t": "At 120, with his strength undimmed.",
-     "src": "tobd-Moses"
+     "src": "bsb-deuteronomy-34"
     },
     {
      "h": "Joshua",
      "t": "Filled with the spirit of wisdom.",
-     "src": "isbe-joshua-(3)"
+     "src": "bsb-deuteronomy-34"
     }
    ],
    "customs": [
@@ -262,8 +262,8 @@
    "audience": "tobd-DeuteronomyBookof",
    "timelineImmediate": "bsb-deuteronomy-34",
    "timelineBible": "bsb-deuteronomy-34",
-   "setting": "tobd-DeuteronomyBookof",
-   "custom": "bsb-deuteronomy-34"
+   "setting": "bsb-deuteronomy-34",
+   "custom": "isbe-nebo-mount"
   }
  }
 }

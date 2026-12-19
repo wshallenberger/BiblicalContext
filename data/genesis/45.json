@@ -209,7 +209,7 @@
     {
      "h": "Weeping",
      "t": "Joseph weeps openly before his brothers; before, he hid his tears.",
-     "src": "tobd-OakofWeeping"
+     "src": "bsb-genesis-45"
     },
     {
      "h": "Gifts of clothing",
@@ -226,7 +226,7 @@
     {
      "h": "Egyptian carts",
      "t": "Two-wheeled carts appear in Egyptian tomb scenes.",
-     "src": "tobd-Ox"
+     "src": "isbe-cart"
     }
    ],
    "discussion": "Joseph said, “it was not you who sent me here, but God” (v.8), without pretending the wrong never happened (v.4). What would it take for me to see God’s purpose in what someone did to me, and still forgive them?",
@@ -306,8 +306,8 @@
    "audience": "tobd-GenesisBookof",
    "timelineImmediate": "bsb-genesis-45",
    "timelineBible": "bsb-genesis-45",
-   "setting": "tobd-GenesisBookof",
-   "custom": "tobd-Goshen"
+   "setting": "bsb-genesis-45",
+   "custom": "isbe-cart"
   }
  }
 }

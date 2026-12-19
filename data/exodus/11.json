@@ -149,7 +149,7 @@
     {
      "h": "Saddle querns",
      "t": "Grinding stones are found in houses across Egypt and Canaan.",
-     "src": "tobd-FoodandFoodPreparation"
+     "src": "tobd-Mill"
     },
     {
      "h": "Lahun treasure",
@@ -235,7 +235,7 @@
    "audience": "tobd-ExodusBookof",
    "timelineImmediate": "bsb-exodus-11",
    "timelineBible": "bsb-exodus-11",
-   "setting": "tobd-ExodusBookof",
+   "setting": "bsb-exodus-11",
    "custom": "bsb-exodus-11"
   }
  }

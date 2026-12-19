@@ -150,7 +150,7 @@
         {
           "h": "Roman Triumph",
           "t": "A general’s parade ended with captives, some of whom were executed. Paul says the apostles are at the end of the line.",
-          "src": "tobd-CorinthiansFirstLettertothe"
+          "src": "isbe-triumph"
         },
         {
           "h": "Timothy",
@@ -162,7 +162,7 @@
         {
           "h": "Steward",
           "t": "Often a trusted slave who ran the household. His job was faithfulness.",
-          "src": "web-9d0cd32bbd"
+          "src": "isbe-steward"
         },
         {
           "h": "Rod",
@@ -259,12 +259,12 @@
       "credit": "Photo: Zde, CC BY-SA 4.0 / Wikimedia Commons"
     },
     "src": {
-      "custom": "tobd-CaesarsHousehold",
+      "custom": "isbe-triumph",
       "author": "tobd-CorinthiansFirstLettertothe",
       "audience": "tobd-CorinthiansFirstLettertothe",
       "timelineImmediate": "bsb-1-corinthians-4",
       "timelineBible": "bsb-1-corinthians-4",
-      "setting": "tobd-Corinth"
+      "setting": "bsb-1-corinthians-4"
     }
   }
 }

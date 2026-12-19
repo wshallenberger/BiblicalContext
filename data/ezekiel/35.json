@@ -157,7 +157,7 @@
     {
      "h": "Blood feud",
      "t": "Hatred handed down from one generation to the next.",
-     "src": "tobd-AvengerofBlood"
+     "src": "bsb-ezekiel-35"
     },
     {
      "h": "Claiming land",
@@ -167,7 +167,7 @@
     {
      "h": "Boasting",
      "t": "Words of contempt spoken against God’s people.",
-     "src": "tobd-Boast"
+     "src": "bsb-ezekiel-35"
     }
    ],
    "archaeology": [
@@ -257,8 +257,8 @@
    "audience": "tobd-EzekielBookof",
    "timelineImmediate": "bsb-ezekiel-35",
    "timelineBible": "bsb-ezekiel-35",
-   "setting": "tobd-EzekielBookof",
-   "custom": "tobd-EdomEdomites"
+   "setting": "bsb-ezekiel-35",
+   "custom": "isbe-esau"
   }
  }
 }

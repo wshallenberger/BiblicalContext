@@ -162,7 +162,7 @@
     {
      "h": "Breaking fallow ground",
      "t": "Preparing hard soil for sowing.",
-     "src": "tobd-FallowDeer"
+     "src": "bsb-hosea-10"
     },
     {
      "h": "Sacred pillars",
@@ -174,7 +174,7 @@
     {
      "h": "Ox yokes",
      "t": "Wooden yokes like those used in ancient Israel survived in use into modern times.",
-     "src": "tobd-Ox"
+     "src": "tobd-Yoke"
     },
     {
      "h": "Bethel’s calf",
@@ -270,7 +270,7 @@
    "audience": "tobd-HoseaBookof",
    "timelineImmediate": "bsb-hosea-10",
    "timelineBible": "bsb-hosea-10",
-   "setting": "tobd-HoseaBookof",
+   "setting": "bsb-hosea-10",
    "custom": "bsb-deuteronomy-25"
   }
  }

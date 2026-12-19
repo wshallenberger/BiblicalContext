@@ -234,14 +234,14 @@
     {
      "h": "Leeches",
      "t": "Bloodsucking worms in pools and streams.",
-     "src": "bsb-proverbs-30"
+     "src": "tobd-Leech"
     }
    ],
    "archaeology": [
     {
      "h": "Tayma",
      "t": "The oasis of Tayma in north Arabia has inscriptions from the age of the kings of Judah.",
-     "src": "wiki-Tayma_stones"
+     "src": "isbe-tema"
     },
     {
      "h": "Rock hyrax",
@@ -328,8 +328,8 @@
    "audience": "bsb-proverbs-30",
    "timelineImmediate": "bsb-proverbs-30",
    "timelineBible": "bsb-proverbs-30",
-   "setting": "tobd-Massa",
-   "custom": "bsb-genesis-25"
+   "setting": "bsb-proverbs-30",
+   "custom": "tobd-Agur"
   }
  }
 }

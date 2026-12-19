@@ -226,14 +226,14 @@
     {
      "h": "Jehoiachin released",
      "t": "561 BC, in the first year of Amel-Marduk.",
-     "src": "tobd-Jehoiachin"
+     "src": "bsb-jeremiah-52"
     }
    ],
    "customs": [
     {
      "h": "Siege walls",
      "t": "An earth rampart built round a city to cut it off.",
-     "src": "isbe-siege"
+     "src": "bsb-jeremiah-52"
     },
     {
      "h": "Temple bronze",
@@ -243,14 +243,14 @@
     {
      "h": "The king’s table",
      "t": "A place there meant honour and a pension.",
-     "src": "bsb-jeremiah-52"
+     "src": "isbe-table"
     }
    ],
    "archaeology": [
     {
      "h": "The ration tablets",
      "t": "Tablets from Nebuchadnezzar’s palace list oil issued to ‘Ya’ukin, king of the land of Judah,’ and his five sons.",
-     "src": "web-e957faafec"
+     "src": "tobd-Jehoiachin"
     },
     {
      "h": "The burnt layer",
@@ -361,7 +361,7 @@
    "timelineImmediate": "bsb-jeremiah-52",
    "timelineBible": "bsb-jeremiah-52",
    "setting": "bsb-jeremiah-52",
-   "custom": "bsb-jeremiah-52"
+   "custom": "tobd-KingsBooksofFirstandSecond"
   }
  }
 }

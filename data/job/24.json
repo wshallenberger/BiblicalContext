@@ -185,7 +185,7 @@
     {
      "h": "Land theft",
      "t": "Moving boundary markers stole fields.",
-     "src": "bsb-job-24"
+     "src": "isbe-landmark"
     },
     {
      "h": "Debt slavery",
@@ -202,7 +202,7 @@
     {
      "h": "Mud-brick walls",
      "t": "Thieves dug through them at night.",
-     "src": "tobd-BrickBrickKiln"
+     "src": "bsb-job-24"
     }
    ],
    "archaeology": [
@@ -214,7 +214,7 @@
     {
      "h": "Winepresses",
      "t": "Rock-cut winepresses are found throughout the hill country.",
-     "src": "tobd-Winepress"
+     "src": "isbe-juttah-jutah"
     }
    ],
    "discussion": "Job sees the poor treading winepresses yet going thirsty (v.11). Whose labor do I benefit from without seeing the people behind it?",
@@ -283,8 +283,8 @@
    "audience": "tobd-JobBookof",
    "timelineImmediate": "bsb-job-24",
    "timelineBible": "bsb-job-24",
-   "setting": "tobd-JobBookof",
-   "custom": "bsb-deuteronomy-27"
+   "setting": "bsb-job-24",
+   "custom": "isbe-dig"
   }
  }
 }

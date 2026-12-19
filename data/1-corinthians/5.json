@@ -122,7 +122,7 @@
         {
           "h": "A Previous Letter",
           "t": "Paul wrote earlier, telling them not to associate with immoral people (v.9), and they misunderstood.",
-          "src": "tobd-CorinthiansFirstLettertothe"
+          "src": "bsb-1-corinthians-5"
         },
         {
           "h": "Roman Law",
@@ -139,7 +139,7 @@
         {
           "h": "Excommunication",
           "t": "The Jewish community could exclude a person. Paul asks the church to do the same.",
-          "src": "tobd-BanishBanishment"
+          "src": "tobd-CurseCursed"
         }
       ],
       "archaeology": [
@@ -219,12 +219,12 @@
       "credit": "Photo: George E. Koronaios, CC BY-SA 4.0 / Wikimedia Commons"
     },
     "src": {
-      "custom": "tobd-UnleavenedBread",
+      "custom": "tobd-BodyofChrist",
       "author": "tobd-CorinthiansFirstLettertothe",
       "audience": "tobd-CorinthiansFirstLettertothe",
       "timelineImmediate": "bsb-1-corinthians-5",
       "timelineBible": "bsb-1-corinthians-5",
-      "setting": "tobd-Corinth"
+      "setting": "bsb-1-corinthians-5"
     }
   }
 }

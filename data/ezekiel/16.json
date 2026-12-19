@@ -342,14 +342,14 @@
     {
      "h": "Foreign alliances",
      "t": "Judah’s kings sought help from Assyria (Ahaz), Babylon (Hezekiah’s envoys) and Egypt (Zedekiah).",
-     "src": "isbe-alliance"
+     "src": "tobd-Alliance"
     }
    ],
    "customs": [
     {
      "h": "Care of a newborn",
      "t": "Cutting the cord, washing, salting and swaddling.",
-     "src": "bsb-ezekiel-16"
+     "src": "isbe-salt"
     },
     {
      "h": "Spreading the cloak",
@@ -366,7 +366,7 @@
     {
      "h": "Ketef Hinnom amulets",
      "t": "Two tiny silver scrolls from about 600 BC, found in tombs above the Hinnom Valley, carry the priestly blessing of Numbers 6:24-26.",
-     "src": "wiki-Ketef_Hinnom_scrolls"
+     "src": "wiki-Ketef_Hinnom"
     },
     {
      "h": "Jewellery of Judah",
@@ -484,7 +484,7 @@
    "audience": "tobd-EzekielBookof",
    "timelineImmediate": "bsb-ezekiel-16",
    "timelineBible": "bsb-ezekiel-16",
-   "setting": "tobd-Jerusalem",
+   "setting": "bsb-ezekiel-16",
    "custom": "bsb-ruth-3"
   }
  }

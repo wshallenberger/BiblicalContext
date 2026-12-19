@@ -209,12 +209,12 @@
     {
      "h": "Mesopotamian rivers",
      "t": "The Tigris and Euphrates meet near Basra; the Pishon and Gihon are not known with certainty.",
-     "src": "tobd-TigrisRiver"
+     "src": "tobd-Water"
     },
     {
      "h": "Garden reliefs",
      "t": "Assyrian palace carvings show royal parks with streams and trees.",
-     "src": "tobd-AssyriaAssyrians"
+     "src": "isbe-garden"
     }
    ],
    "discussion": "God said, “It is not good for the man to be alone” (v.18), before anything in the world had gone wrong. Who in my life needs me not to leave them alone?",
@@ -287,7 +287,7 @@
    "audience": "tobd-GenesisBookof",
    "timelineImmediate": "bsb-genesis-2",
    "timelineBible": "bsb-genesis-2",
-   "setting": "tobd-GardenofEden",
+   "setting": "bsb-genesis-2",
    "custom": "bsb-numbers-3"
   }
  }

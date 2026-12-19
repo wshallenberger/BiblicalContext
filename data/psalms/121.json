@@ -142,7 +142,7 @@
     {
      "h": "Ketef Hinnom amulets",
      "t": "Silver scrolls from about 600 BC with the priestly blessing, ‘The LORD bless you and keep you.’",
-     "src": "wiki-Ketef_Hinnom_scrolls"
+     "src": "wiki-Ketef_Hinnom"
     },
     {
      "h": "Ancient roads",
@@ -212,7 +212,7 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-121",
    "timelineBible": "bsb-psalms-121",
-   "setting": "tobd-Jerusalem",
+   "setting": "bsb-psalms-121",
    "custom": "bsb-luke-10"
   }
  }

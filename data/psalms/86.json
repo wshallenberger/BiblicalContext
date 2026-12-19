@@ -183,7 +183,7 @@
     {
      "h": "Ketef Hinnom amulets",
      "t": "Silver scrolls from about 600 BC carry the priestly blessing, prayers worn for protection.",
-     "src": "wiki-Ketef_Hinnom_scrolls"
+     "src": "wiki-Ketef_Hinnom"
     }
    ],
    "discussion": "“Give me an undivided heart” (v.11). What pulls my heart in two directions right now?",
@@ -256,8 +256,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-86",
    "timelineBible": "bsb-psalms-86",
-   "setting": "tobd-Jerusalem",
-   "custom": "bsb-exodus-34"
+   "setting": "bsb-psalms-86",
+   "custom": "isbe-name"
   }
  }
 }

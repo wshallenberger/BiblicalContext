@@ -145,12 +145,12 @@
     {
      "h": "Tiglath-pileser III",
      "t": "The Assyrian king (745-727 BC) who began conquering the Levant; he calls Menahem of Samaria a tribute-payer.",
-     "src": "tobd-TiglathPileser"
+     "src": "isbe-tiglath-pileser"
     },
     {
      "h": "The Syro-Ephraimite war",
      "t": "Israel and Aram attacked Judah about 734 BC (Isaiah 7).",
-     "src": "bsb-isaiah-7"
+     "src": "isbe-alliance"
     }
    ],
    "customs": [
@@ -167,7 +167,7 @@
     {
      "h": "Alarm signals",
      "t": "Trumpets blown from hill towns.",
-     "src": "isbe-alarm"
+     "src": "bsb-hosea-5"
     }
    ],
    "archaeology": [
@@ -286,7 +286,7 @@
    "audience": "tobd-HoseaBookof",
    "timelineImmediate": "bsb-hosea-5",
    "timelineBible": "bsb-hosea-5",
-   "setting": "tobd-Gibeah",
+   "setting": "bsb-hosea-5",
    "custom": "bsb-deuteronomy-27"
   }
  }

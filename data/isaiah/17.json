@@ -158,7 +158,7 @@
     {
      "h": "Gardens of Adonis",
      "t": "Quick-growing plantings for a dying god.",
-     "src": "tobd-AdoniBezek"
+     "src": "isbe-adonis"
     }
    ],
    "archaeology": [
@@ -251,8 +251,8 @@
    "audience": "tobd-IsaiahBookof",
    "timelineImmediate": "bsb-isaiah-17",
    "timelineBible": "bsb-isaiah-17",
-   "setting": "tobd-Damascus",
-   "custom": "bsb-2-kings-16"
+   "setting": "bsb-isaiah-17",
+   "custom": "isbe-rezin"
   }
  }
 }

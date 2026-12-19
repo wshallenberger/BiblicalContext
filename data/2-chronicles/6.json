@@ -265,12 +265,12 @@
     {
      "h": "Hands spread out",
      "t": "A posture of prayer.",
-     "src": "tobd-Hand"
+     "src": "bsb-2-chronicles-6"
     },
     {
      "h": "Praying toward the temple",
      "t": "Practised even in exile.",
-     "src": "tobd-Temple"
+     "src": "isbe-hours-of-prayer"
     },
     {
      "h": "Oaths at the altar",
@@ -282,7 +282,7 @@
     {
      "h": "Royal platforms",
      "t": "Kings stood on raised platforms at ceremonies.",
-     "src": "tobd-Palace"
+     "src": "isbe-jehoash-joash"
     },
     {
      "h": "The Temple Mount",
@@ -372,8 +372,8 @@
    "audience": "tobd-ChroniclesBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-chronicles-6",
    "timelineBible": "bsb-2-chronicles-6",
-   "setting": "tobd-ChroniclesBooksofFirstandSecond",
-   "custom": "bsb-daniel-6"
+   "setting": "bsb-2-chronicles-6",
+   "custom": "tobd-Kneeling"
   }
  }
 }

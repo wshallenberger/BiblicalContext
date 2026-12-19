@@ -283,14 +283,14 @@
         {
           "h": "Roman Authority",
           "t": "Only Rome could execute, so the leaders brought Jesus to Pilate.",
-          "src": "tobd-PilatePontius"
+          "src": "bsb-john-18"
         }
       ],
       "customs": [
         {
           "h": "Charcoal Fire",
           "t": "People warmed themselves at night around fires of charcoal.",
-          "src": "tobd-Coal"
+          "src": "bsb-john-18"
         },
         {
           "h": "Passover",
@@ -307,7 +307,7 @@
         {
           "h": "Antonia Fortress",
           "t": "Roman soldiers were stationed in a fortress beside the temple.",
-          "src": "wiki-Antonia_Fortress"
+          "src": "tobd-ClaudiusLysias"
         }
       ],
       "discussion": "Pilate asked, \"What is truth?\" and left before an answer. Why do we sometimes ask questions we don't want answered?",
@@ -375,12 +375,12 @@
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
     "src": {
-      "custom": "tobd-Annas",
+      "custom": "tobd-PriestsandLevites",
       "author": "tobd-JohnGospelof",
       "audience": "tobd-JohnGospelof",
       "timelineImmediate": "bsb-john-18",
       "timelineBible": "bsb-john-18",
-      "setting": "tobd-Gethsemane"
+      "setting": "isbe-kidron-the-brook"
     }
   }
 }

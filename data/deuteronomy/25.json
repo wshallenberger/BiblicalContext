@@ -173,12 +173,12 @@
     {
      "h": "Threshing",
      "t": "Oxen trod or dragged sledges over grain.",
-     "src": "bsb-deuteronomy-25"
+     "src": "tobd-Agriculture"
     },
     {
      "h": "Levirate marriage",
      "t": "Keeping a dead brother’s name alive.",
-     "src": "tobd-MarriageMarriageCustoms"
+     "src": "bsb-deuteronomy-25"
     }
    ],
    "archaeology": [
@@ -273,7 +273,7 @@
    "timelineImmediate": "bsb-deuteronomy-25",
    "timelineBible": "bsb-deuteronomy-25",
    "setting": "bsb-deuteronomy-25",
-   "custom": "bsb-ruth-4"
+   "custom": "isbe-husbands-brother"
   }
  }
 }

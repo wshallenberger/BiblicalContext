@@ -142,7 +142,7 @@
         {
           "h": "The Critics",
           "t": "Some said Paul’s letters were weighty but his presence and speech were contemptible.",
-          "src": "tobd-CorinthiansSecondLettertothe"
+          "src": "bsb-2-corinthians-10"
         },
         {
           "h": "The Boundary",
@@ -159,14 +159,14 @@
         {
           "h": "Commendation",
           "t": "Visitors came with credentials, and Paul says that’s not the same as being commended by God.",
-          "src": "tobd-CorinthiansSecondLettertothe"
+          "src": "isbe-epistle"
         }
       ],
       "archaeology": [
         {
           "h": "Acrocorinth",
           "t": "The fortress hill above Corinth, which served as a stronghold for centuries.",
-          "src": "wiki-Acrocorinth"
+          "src": "tobd-Acrocorinth"
         },
         {
           "h": "Siege Ramps",
@@ -241,12 +241,12 @@
       "credit": "Photo: Carole Raddato, CC BY-SA 2.0 / Wikimedia Commons"
     },
     "src": {
-      "custom": "lex-abbott-smith",
+      "custom": "isbe-siege",
       "author": "tobd-CorinthiansSecondLettertothe",
       "audience": "tobd-CorinthiansSecondLettertothe",
       "timelineImmediate": "bsb-2-corinthians-10",
       "timelineBible": "bsb-2-corinthians-10",
-      "setting": "tobd-Corinth"
+      "setting": "bsb-2-corinthians-10"
     }
   }
 }

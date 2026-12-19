@@ -238,7 +238,7 @@
     {
      "h": "Fasting",
      "t": "“Humble yourselves” was kept as a day of fasting.",
-     "src": "tobd-FastFasting"
+     "src": "bsb-leviticus-16"
     }
    ],
    "archaeology": [
@@ -332,8 +332,8 @@
    "audience": "tobd-LeviticusBookof",
    "timelineImmediate": "bsb-leviticus-16",
    "timelineBible": "bsb-leviticus-16",
-   "setting": "tobd-LeviticusBookof",
-   "custom": "bsb-leviticus-16"
+   "setting": "bsb-leviticus-16",
+   "custom": "isbe-priest-high"
   }
  }
 }

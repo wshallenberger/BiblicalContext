@@ -222,14 +222,14 @@
     {
      "h": "Rock-cut winepresses",
      "t": "Grapes were trodden in a basin and the juice ran into a vat below.",
-     "src": "bsb-isaiah-5"
+     "src": "tobd-FoodandFoodPreparation"
     }
    ],
    "archaeology": [
     {
      "h": "Winepresses",
      "t": "Hundreds of rock-cut winepresses survive in the hills of Judah.",
-     "src": "tobd-Winepress"
+     "src": "isbe-juttah-jutah"
     },
     {
      "h": "Samaria ostraca",
@@ -315,7 +315,7 @@
    "audience": "isbe-isaiah-1-7",
    "timelineImmediate": "bsb-isaiah-5",
    "timelineBible": "bsb-isaiah-5",
-   "setting": "tobd-Jerusalem",
+   "setting": "bsb-isaiah-5",
    "custom": "bsb-2-samuel-12"
   }
  }

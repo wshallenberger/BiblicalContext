@@ -352,7 +352,7 @@
         {
           "h": "Roman Rule",
           "t": "Augustus rules the Mediterranean world, and Herod the Great governs Judea as Rome's client king.",
-          "src": "tobd-IsraelHistoryof"
+          "src": "isbe-augustus"
         },
         {
           "h": "Heavy Taxes",
@@ -369,7 +369,7 @@
         {
           "h": "Two Birds",
           "t": "Poorer families offered two birds instead of a lamb.",
-          "src": "tobd-OfferingsandSacrifices"
+          "src": "bsb-leviticus-12"
         }
       ],
       "timeline": [
@@ -492,12 +492,12 @@
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
     "src": {
-      "custom": "tobd-Inn",
+      "custom": "isbe-inn",
       "author": "tobd-LukeGospelof",
       "audience": "tobd-LukeGospelof",
       "timelineImmediate": "bsb-luke-2",
       "timelineBible": "bsb-luke-2",
-      "setting": "tobd-LukeGospelof"
+      "setting": "tobd-Nazareth"
     }
   }
 }

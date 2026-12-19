@@ -185,7 +185,7 @@
     {
      "h": "Third and seventh day",
      "t": "The unclean were sprinkled twice.",
-     "src": "tobd-LordsDaythe"
+     "src": "bsb-numbers-19"
     },
     {
      "h": "Hyssop",
@@ -202,7 +202,7 @@
     {
      "h": "Ritual baths",
      "t": "Stepped pools (mikvaot) are found all over Judea.",
-     "src": "tobd-BatheBathing"
+     "src": "wiki-Mikveh"
     }
    ],
    "discussion": "God gave a way to be clean again after touching death. What in my life feels marked by death or loss, and how does Christ make me clean?",
@@ -271,8 +271,8 @@
    "audience": "tobd-NumbersBookof",
    "timelineImmediate": "bsb-numbers-19",
    "timelineBible": "bsb-numbers-19",
-   "setting": "tobd-NumbersBookof",
-   "custom": "bsb-exodus-12"
+   "setting": "bsb-numbers-19",
+   "custom": "isbe-uncleanness"
   }
  }
 }

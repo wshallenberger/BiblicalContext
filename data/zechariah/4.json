@@ -163,14 +163,14 @@
     {
      "h": "Capstone",
      "t": "The final stone, laid with celebration.",
-     "src": "bsb-zechariah-4"
+     "src": "tobd-Arch"
     }
    ],
    "archaeology": [
     {
      "h": "Arch of Titus",
      "t": "Shows the menorah of Herod’s temple carried to Rome in AD 70.",
-     "src": "web-3857a68202"
+     "src": "tobd-Menorah"
     },
     {
      "h": "Oil presses",
@@ -255,7 +255,7 @@
    "audience": "tobd-ZechariahBookof",
    "timelineImmediate": "bsb-zechariah-4",
    "timelineBible": "bsb-zechariah-4",
-   "setting": "tobd-Jerusalem",
+   "setting": "bsb-zechariah-4",
    "custom": "tobd-LampLampstand"
   }
  }

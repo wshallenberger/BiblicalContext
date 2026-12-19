@@ -170,7 +170,7 @@
     {
      "h": "Assyria declining",
      "t": "Josiah’s reign coincided with Assyria’s collapse.",
-     "src": "tobd-AssyriaAssyrians"
+     "src": "tobd-IsraelHistoryof"
     }
    ],
    "customs": [
@@ -194,7 +194,7 @@
     {
      "h": "Ketef Hinnom amulets",
      "t": "Silver scrolls with the priestly blessing from about this time.",
-     "src": "wiki-Ketef_Hinnom_scrolls"
+     "src": "wiki-Ketef_Hinnom"
     },
     {
      "h": "Bullae of Josiah’s officials",
@@ -279,8 +279,8 @@
    "audience": "tobd-KingsBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-kings-22",
    "timelineBible": "bsb-2-kings-22",
-   "setting": "tobd-Jerusalem",
-   "custom": "bsb-2-kings-22"
+   "setting": "bsb-2-kings-22",
+   "custom": "isbe-deuteronomy"
   }
  }
 }

@@ -343,7 +343,7 @@
         {
           "h": "Salt",
           "t": "Salt preserved food and sealed covenants, so \"have salt\" meant staying faithful.",
-          "src": "tobd-CovenantofSalt"
+          "src": "isbe-covenant-of-salt"
         }
       ],
       "archaeology": [
@@ -424,7 +424,7 @@
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
     "biblePlacesRadius": 0.7,
     "src": {
-      "custom": "tobd-FeastsandFestivalsofIsrael",
+      "custom": "tobd-TabernaclesFeastof",
       "author": "tobd-MarkGospelof",
       "audience": "tobd-MarkGospelof",
       "timelineImmediate": "bsb-mark-9",

@@ -194,7 +194,7 @@
     {
      "h": "Unwalled villages",
      "t": "A sign of peace and security.",
-     "src": "isbe-village"
+     "src": "tobd-Perizzite"
     },
     {
      "h": "Holy war",
@@ -296,8 +296,8 @@
    "audience": "tobd-EzekielBookof",
    "timelineImmediate": "bsb-ezekiel-38",
    "timelineBible": "bsb-ezekiel-38",
-   "setting": "tobd-Magog",
-   "custom": "bsb-ezekiel-38"
+   "setting": "bsb-ezekiel-38",
+   "custom": "isbe-togarmah"
   }
  }
 }

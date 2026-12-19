@@ -306,7 +306,7 @@
     {
      "h": "Redemption price",
      "t": "Five shekels freed a firstborn son.",
-     "src": "tobd-RedeemerRedemption"
+     "src": "bsb-numbers-3"
     }
    ],
    "archaeology": [
@@ -391,7 +391,7 @@
    "audience": "tobd-NumbersBookof",
    "timelineImmediate": "bsb-numbers-3",
    "timelineBible": "bsb-numbers-3",
-   "setting": "tobd-NumbersBookof",
+   "setting": "bsb-numbers-3",
    "custom": "bsb-exodus-13"
   }
  }

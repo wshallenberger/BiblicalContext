@@ -213,7 +213,7 @@
     {
      "h": "Leaving in famine",
      "t": "Families moved to better land.",
-     "src": "tobd-Famine"
+     "src": "bsb-2-kings-8"
     },
     {
      "h": "Royal gifts",
@@ -230,7 +230,7 @@
     {
      "h": "Shalmaneser III",
      "t": "His inscriptions say ‘Hazael, son of nobody, seized the throne.’",
-     "src": "tobd-Shalmaneser"
+     "src": "tobd-Hazael"
     },
     {
      "h": "Hazael ivories",
@@ -365,7 +365,7 @@
    "audience": "tobd-KingsBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-kings-8",
    "timelineBible": "bsb-2-kings-8",
-   "setting": "tobd-Damascus",
+   "setting": "bsb-2-kings-8",
    "custom": "bsb-2-kings-8"
   }
  }

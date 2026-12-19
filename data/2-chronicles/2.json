@@ -162,14 +162,14 @@
     {
      "h": "Conscripted labour",
      "t": "Foreigners in the land set to work.",
-     "src": "bsb-2-chronicles-2"
+     "src": "tobd-Temple"
     }
    ],
    "customs": [
     {
      "h": "Letters between kings",
      "t": "Trade framed as gifts.",
-     "src": "tobd-LetterofJeremiah"
+     "src": "bsb-2-chronicles-2"
     },
     {
      "h": "Timber rafts",
@@ -191,7 +191,7 @@
     {
      "h": "Phoenician craftsmanship",
      "t": "Famous for metalwork, ivory and building.",
-     "src": "wiki-Phoenicia"
+     "src": "tobd-PhoeniciaPhoenicians"
     }
    ],
    "discussion": "Solomon built something great and still said God could not be contained by it. How do I keep my best efforts for God in proportion?",
@@ -282,8 +282,8 @@
    "audience": "tobd-ChroniclesBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-chronicles-2",
    "timelineBible": "bsb-2-chronicles-2",
-   "setting": "tobd-Tyre",
-   "custom": "bsb-exodus-31"
+   "setting": "bsb-2-chronicles-2",
+   "custom": "tobd-Joppa"
   }
  }
 }

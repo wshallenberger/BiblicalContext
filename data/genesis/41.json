@@ -318,7 +318,7 @@
     {
      "h": "On (Heliopolis)",
      "t": "The city of the sun god, home of Joseph’s father-in-law.",
-     "src": "tobd-Heliopolis"
+     "src": "tobd-Potiphera"
     }
    ],
    "customs": [
@@ -415,8 +415,8 @@
    "audience": "tobd-GenesisBookof",
    "timelineImmediate": "bsb-genesis-41",
    "timelineBible": "bsb-genesis-41",
-   "setting": "tobd-GenesisBookof",
-   "custom": "bsb-genesis-41"
+   "setting": "bsb-genesis-41",
+   "custom": "tobd-Potiphera"
   }
  }
 }

@@ -249,12 +249,12 @@
     {
      "h": "Thank offerings",
      "t": "A meal of thanks after rescue or healing.",
-     "src": "tobd-OfferingsandSacrifices"
+     "src": "bsb-leviticus-7"
     },
     {
      "h": "Waving the breast",
      "t": "Lifting it before God marked it as His.",
-     "src": "bsb-leviticus-7"
+     "src": "isbe-sacrifice"
     }
    ],
    "archaeology": [
@@ -337,8 +337,8 @@
    "audience": "tobd-LeviticusBookof",
    "timelineImmediate": "bsb-leviticus-7",
    "timelineBible": "bsb-leviticus-7",
-   "setting": "tobd-LeviticusBookof",
-   "custom": "bsb-leviticus-7"
+   "setting": "bsb-leviticus-7",
+   "custom": "isbe-leaven"
   }
  }
 }

@@ -282,12 +282,12 @@
     {
      "h": "Tax collectors",
      "t": "Officials sent to raise royal revenue.",
-     "src": "tobd-TaxTaxation"
+     "src": "bsb-daniel-11"
     },
     {
      "h": "Martyrdom",
      "t": "Faithful Jews died rather than abandon the law.",
-     "src": "bsb-daniel-11"
+     "src": "isbe-maccabees-books-of"
     }
    ],
    "archaeology": [
@@ -399,8 +399,8 @@
    "audience": "tobd-DanielBookof",
    "timelineImmediate": "bsb-daniel-11",
    "timelineBible": "bsb-daniel-11",
-   "setting": "tobd-Jerusalem",
-   "custom": "bsb-daniel-11"
+   "setting": "bsb-daniel-11",
+   "custom": "isbe-ptolemy"
   }
  }
 }

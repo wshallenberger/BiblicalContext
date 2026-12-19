@@ -210,7 +210,7 @@
     {
      "h": "Jews in Egypt",
      "t": "Settled from the border forts to the far south.",
-     "src": "tobd-DiasporaoftheJews"
+     "src": "isbe-egypt"
     }
    ],
    "customs": [
@@ -234,12 +234,12 @@
     {
      "h": "The Elephantine papyri",
      "t": "Letters of a Jewish colony in Upper Egypt, a century later, mention a temple of ‘Yahu’ there and other deities beside Him.",
-     "src": "tobd-ElephantinePapyri"
+     "src": "isbe-israel-history-of"
     },
     {
      "h": "Hophra (Apries)",
      "t": "His statues, and the record of his defeat by Amasis, survive.",
-     "src": "wiki-Apries"
+     "src": "isbe-pharaoh-hophra"
     }
    ],
    "discussion": "The people and the prophet explained the same history in opposite ways (vv.18, 23). What decides how I interpret the good and bad in my own life?",
@@ -343,7 +343,7 @@
    "timelineImmediate": "bsb-jeremiah-44",
    "timelineBible": "bsb-jeremiah-44",
    "setting": "bsb-jeremiah-44",
-   "custom": "bsb-jeremiah-44"
+   "custom": "tobd-Hophra"
   }
  }
 }

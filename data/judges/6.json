@@ -257,7 +257,7 @@
     {
      "h": "Threshing in a winepress",
      "t": "Hiding the harvest from raiders.",
-     "src": "tobd-Winepress"
+     "src": "bsb-judges-6"
     },
     {
      "h": "The fleece",
@@ -269,12 +269,12 @@
     {
      "h": "Camels",
      "t": "Domesticated camels spread across the region in this period.",
-     "src": "tobd-CamelsThorn"
+     "src": "tobd-Animals"
     },
     {
      "h": "Winepresses",
      "t": "Rock-cut presses are found throughout the hills.",
-     "src": "tobd-Winepress"
+     "src": "isbe-juttah-jutah"
     }
    ],
    "discussion": "God called Gideon a mighty man of valor while he was hiding. How does God see me differently than I see myself?",
@@ -359,7 +359,7 @@
    "audience": "tobd-JudgesBookof",
    "timelineImmediate": "bsb-judges-6",
    "timelineBible": "bsb-judges-6",
-   "setting": "tobd-JudgesBookof",
+   "setting": "bsb-judges-6",
    "custom": "bsb-judges-6"
   }
  }

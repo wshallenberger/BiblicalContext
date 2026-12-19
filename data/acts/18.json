@@ -193,7 +193,7 @@
         {
           "h": "Tentmaking",
           "t": "Leatherwork and tent cloth were a common trade for Tarsus natives.",
-          "src": "tobd-Tentmaker"
+          "src": "isbe-tent-maker"
         },
         {
           "h": "Shaved Head",
@@ -210,7 +210,7 @@
         {
           "h": "Bema at Corinth",
           "t": "The raised platform in the forum is where officials judged cases.",
-          "src": "wiki-Ancient_Corinth"
+          "src": "isbe-judgment-seat"
         }
       ],
       "discussion": "Paul worked at a trade and shared a home with Priscilla and Aquila. What does ministry look like when it is woven into ordinary work?",
@@ -331,12 +331,12 @@
       "credit": "Photo: George E. Koronaios, CC0 / Wikimedia Commons"
     },
     "src": {
-      "custom": "tobd-PriscillaandAquila",
+      "custom": "isbe-paul-the-apostle",
       "author": "tobd-ActsoftheApostlesBookofthe",
       "audience": "tobd-ActsoftheApostlesBookofthe",
       "timelineImmediate": "bsb-acts-18",
       "timelineBible": "bsb-acts-18",
-      "setting": "tobd-Corinth"
+      "setting": "isbe-paul-the-apostle"
     }
   }
 }

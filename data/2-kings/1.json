@@ -169,7 +169,7 @@
     {
      "h": "Consulting gods about sickness",
      "t": "Healing shrines were common.",
-     "src": "isbe-sick-sickness"
+     "src": "bsb-2-kings-1"
     },
     {
      "h": "Baal-zebub",
@@ -191,7 +191,7 @@
     {
      "h": "Ekron inscription",
      "t": "A royal dedication found in 1996 confirms the city’s name.",
-     "src": "tobd-Inscriptions"
+     "src": "wiki-Ekron_Royal_Dedicatory_Inscription"
     }
    ],
    "discussion": "Ahaziah looked everywhere but to God for answers (v.3). Where do I turn first when I am afraid or in trouble?",
@@ -287,8 +287,8 @@
    "audience": "tobd-KingsBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-kings-1",
    "timelineBible": "bsb-2-kings-1",
-   "setting": "tobd-Samaria",
-   "custom": "bsb-matthew-3"
+   "setting": "bsb-2-kings-1",
+   "custom": "isbe-baal-(1)"
   }
  }
 }

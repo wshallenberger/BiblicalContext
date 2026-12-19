@@ -263,7 +263,7 @@
         {
           "h": "Palm and Cloak",
           "t": "Spreading cloaks and leafy branches on the road honored a king.",
-          "src": "tobd-Clothing"
+          "src": "bsb-mark-11"
         },
         {
           "h": "Donkey",
@@ -380,12 +380,12 @@
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
     "src": {
-      "custom": "tobd-MoneyChanger",
+      "custom": "isbe-money-changers",
       "author": "tobd-MarkGospelof",
       "audience": "tobd-MarkGospelof",
       "timelineImmediate": "bsb-mark-11",
       "timelineBible": "bsb-mark-11",
-      "setting": "tobd-OlivesMountof"
+      "setting": "isbe-bethphage"
     }
   }
 }

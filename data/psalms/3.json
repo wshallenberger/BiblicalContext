@@ -130,7 +130,7 @@
     {
      "h": "Selah",
      "t": "A musical or reading mark, meaning unknown.",
-     "src": "bsb-psalms-3"
+     "src": "tobd-Selah"
     },
     {
      "h": "Lifting the head",
@@ -223,8 +223,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-3",
    "timelineBible": "bsb-psalms-3",
-   "setting": "tobd-Mahanaim",
-   "custom": "bsb-genesis-40"
+   "setting": "bsb-psalms-3",
+   "custom": "tobd-Selah"
   }
  }
 }

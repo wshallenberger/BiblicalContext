@@ -405,7 +405,7 @@
         {
           "h": "Passover Pardon",
           "t": "A prisoner was released at the festival, a gesture to calm the crowds.",
-          "src": "tobd-FeastsandFestivalsofIsrael"
+          "src": "bsb-matthew-27"
         },
         {
           "h": "Burial",
@@ -417,7 +417,7 @@
         {
           "h": "Heel Bone",
           "t": "A heel bone pierced by a nail was found in a Jerusalem tomb of this era.",
-          "src": "wiki-Yohanan"
+          "src": "wiki-Jehohanan"
         },
         {
           "h": "Pilate Stone",
@@ -518,12 +518,12 @@
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
     "biblePlacesRadius": 0.5,
     "src": {
-      "custom": "wiki-Barabbas",
+      "custom": "tobd-Barabbas",
       "author": "tobd-MatthewGospelof",
       "audience": "tobd-MatthewGospelof",
       "timelineImmediate": "bsb-matthew-27",
       "timelineBible": "bsb-matthew-27",
-      "setting": "tobd-Jerusalem"
+      "setting": "tobd-Temple"
     }
   }
 }

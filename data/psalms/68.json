@@ -240,7 +240,7 @@
     {
      "h": "Canaanite poetry",
      "t": "‘Rider on the clouds.’",
-     "src": "tobd-PoetryBiblical"
+     "src": "tobd-ArchaeologyandtheBible"
     }
    ],
    "customs": [
@@ -252,7 +252,7 @@
     {
      "h": "Tambourines",
      "t": "Women celebrating victory.",
-     "src": "bsb-psalms-68"
+     "src": "isbe-woman"
     }
    ],
    "archaeology": [
@@ -359,7 +359,7 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-68",
    "timelineBible": "bsb-psalms-68",
-   "setting": "tobd-MountSinai",
+   "setting": "bsb-psalms-68",
    "custom": "bsb-exodus-15"
   }
  }

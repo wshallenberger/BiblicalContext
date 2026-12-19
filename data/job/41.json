@@ -233,7 +233,7 @@
     {
      "h": "Fishing hooks and harpoons",
      "t": "Useless against Leviathan.",
-     "src": "bsb-job-41"
+     "src": "isbe-fish"
     },
     {
      "h": "Threshing sledges",
@@ -245,7 +245,7 @@
     {
      "h": "Crocodile River",
      "t": "The Nahal Taninim (‘Crocodile Stream’) in Israel had crocodiles until about 1900.",
-     "src": "tobd-NileRiver"
+     "src": "tobd-Sharon"
     },
     {
      "h": "Ugarit tablets",
@@ -320,7 +320,7 @@
    "timelineImmediate": "bsb-job-41",
    "timelineBible": "bsb-job-41",
    "setting": "bsb-job-41",
-   "custom": "bsb-job-41"
+   "custom": "isbe-leviathan"
   }
  }
 }

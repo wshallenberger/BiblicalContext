@@ -210,7 +210,7 @@
     {
      "h": "Gods and their land",
      "t": "Naaman carried soil home.",
-     "src": "tobd-AllotmentoftheLand"
+     "src": "bsb-2-kings-5"
     },
     {
      "h": "The temple of Rimmon",
@@ -329,8 +329,8 @@
    "audience": "tobd-KingsBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-kings-5",
    "timelineBible": "bsb-2-kings-5",
-   "setting": "tobd-KingsBooksofFirstandSecond",
-   "custom": "bsb-leviticus-13"
+   "setting": "bsb-2-kings-5",
+   "custom": "tobd-LeperLeprosy"
   }
  }
 }

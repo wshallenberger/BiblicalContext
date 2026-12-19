@@ -194,7 +194,7 @@
     {
      "h": "Blood and Sprinkling",
      "t": "At Sinai Moses sprinkled the book and the people with blood (Exodus 24:6-8). Hebrews 9:19-21 adds that the tent and its vessels were sprinkled too.",
-     "src": "tobd-OfferingsandSacrifices"
+     "src": "bsb-exodus-24"
     },
     {
      "h": "Will and Testament",
@@ -290,12 +290,12 @@
    "credit": "Photo: Ori229, CC BY-SA 3.0 / Wikimedia Commons"
   },
   "src": {
-   "custom": "tobd-AtonementDayof",
+   "custom": "tobd-PriestsandLevites",
    "author": "tobd-HebrewsLettertothe",
    "audience": "tobd-HebrewsLettertothe",
    "timelineImmediate": "bsb-hebrews-9",
    "timelineBible": "bsb-hebrews-9",
-   "setting": "tobd-MountSinai"
+   "setting": "bsb-hebrews-9"
   }
  }
 }

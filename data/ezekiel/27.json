@@ -234,7 +234,7 @@
     {
      "h": "Tarshish",
      "t": "Probably Tartessos in southern Spain, rich in silver.",
-     "src": "tobd-TarshishPlace"
+     "src": "isbe-metals"
     }
    ],
    "customs": [
@@ -258,12 +258,12 @@
     {
      "h": "Phoenician shipwrecks",
      "t": "Two Phoenician ships of about 750 BC found off Ashkelon still held hundreds of wine jars.",
-     "src": "wiki-Phoenician_shipwrecks_of_Mazarrón"
+     "src": "web-0b72334d56"
     },
     {
      "h": "Assyrian reliefs of ships",
      "t": "Reliefs from Nineveh show Phoenician galleys with rams and two banks of oars.",
-     "src": "wiki-Assyrian_Timber_Transportation_relief"
+     "src": "isbe-ships-and-boats"
     }
    ],
    "discussion": "Tyre said, “I am perfect in beauty” (v.3), and sank with all its cargo (v.27). What success am I tempted to build my identity on?",
@@ -367,8 +367,8 @@
    "audience": "tobd-EzekielBookof",
    "timelineImmediate": "bsb-ezekiel-27",
    "timelineBible": "bsb-ezekiel-27",
-   "setting": "tobd-Tyre",
-   "custom": "bsb-ezekiel-27"
+   "setting": "bsb-ezekiel-27",
+   "custom": "isbe-ships-and-boats"
   }
  }
 }

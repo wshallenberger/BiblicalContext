@@ -238,7 +238,7 @@
     {
      "h": "Temple Mount",
      "t": "The altar stood where the Dome of the Rock now is, by many accounts.",
-     "src": "tobd-OlivesMountof"
+     "src": "isbe-temple"
     }
    ],
    "discussion": "Every day began and ended with an offering. How could I mark the start and end of my days with God?",
@@ -303,8 +303,8 @@
    "audience": "tobd-NumbersBookof",
    "timelineImmediate": "bsb-numbers-28",
    "timelineBible": "bsb-numbers-28",
-   "setting": "tobd-NumbersBookof",
-   "custom": "bsb-acts-3"
+   "setting": "bsb-numbers-28",
+   "custom": "tobd-OfferingsandSacrifices"
   }
  }
 }

@@ -313,12 +313,12 @@
     {
      "h": "Mustering for war",
      "t": "Men of twenty and over were counted for the army.",
-     "src": "tobd-MusterGate"
+     "src": "bsb-numbers-1"
     },
     {
      "h": "Tribe, clan, family",
      "t": "Israel was organized in three levels of kinship.",
-     "src": "tobd-FamilyLifeandRelations"
+     "src": "isbe-family"
     }
    ],
    "archaeology": [
@@ -330,7 +330,7 @@
     {
      "h": "Eleph",
      "t": "The word for thousand may also mean a clan or unit.",
-     "src": "tobd-Haeleph"
+     "src": "isbe-exodus-the"
     }
    ],
    "discussion": "God counts His people by name, one by one. What does it mean to me that I am known by name and numbered among His people?",
@@ -402,7 +402,7 @@
    "audience": "tobd-NumbersBookof",
    "timelineImmediate": "bsb-numbers-1",
    "timelineBible": "bsb-numbers-1",
-   "setting": "tobd-NumbersBookof",
+   "setting": "bsb-numbers-1",
    "custom": "bsb-2-samuel-24"
   }
  }

@@ -191,7 +191,7 @@
     {
      "h": "The Palace Guard",
      "t": "Paul says his imprisonment became known to the whole palace guard (1:13). The Greek word can mean the emperor’s guard or a governor’s residence. Acts 28:16 says a soldier guarded Paul in Rome.",
-     "src": "tobd-PraetoriumPraetorianGuard"
+     "src": "isbe-praetorian-guard"
     }
    ],
    "customs": [
@@ -297,12 +297,12 @@
    "credit": "Photo: Ian W. Scott, CC BY-SA 3.0 / Wikimedia Commons"
   },
   "src": {
-   "custom": "wiki-Philippi",
+   "custom": "isbe-colony",
    "author": "tobd-PhilippiansLettertothe",
    "audience": "isbe-philippians-the-epistle-to-the",
    "timelineImmediate": "bsb-philippians-1",
    "timelineBible": "bsb-philippians-1",
-   "setting": "tobd-Philippi"
+   "setting": "tobd-PaultheApostle"
   }
  }
 }

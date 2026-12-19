@@ -141,12 +141,12 @@
     {
      "h": "Divorce certificates",
      "t": "A written document freed a wife to remarry.",
-     "src": "tobd-Divorce"
+     "src": "isbe-book"
     },
     {
      "h": "Pulling the beard",
      "t": "A grave insult to a man’s honor.",
-     "src": "tobd-Beard"
+     "src": "bsb-isaiah-50"
     }
    ],
    "archaeology": [
@@ -227,7 +227,7 @@
    "audience": "tobd-IsaiahBookof",
    "timelineImmediate": "bsb-isaiah-50",
    "timelineBible": "bsb-isaiah-50",
-   "setting": "tobd-Jerusalem",
+   "setting": "bsb-isaiah-50",
    "custom": "bsb-deuteronomy-24"
   }
  }

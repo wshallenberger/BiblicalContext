@@ -131,14 +131,14 @@
         {
           "h": "Claudius’s Edict",
           "t": "Jews were expelled from Rome around AD 49 for unrest, so Paul’s readers knew what official anger felt like.",
-          "src": "tobd-Inscriptions"
+          "src": "tobd-ChronologyoftheBibleNewTestament"
         }
       ],
       "customs": [
         {
           "h": "Taxes",
           "t": "Rome collected direct taxes (tribute) and indirect ones such as customs duties. Both are named in v.7.",
-          "src": "tobd-TaxTaxation"
+          "src": "isbe-tax-taxing"
         },
         {
           "h": "The Sword",
@@ -155,7 +155,7 @@
         {
           "h": "Imperial Portraits",
           "t": "Coins and statues of the emperor were everywhere, a constant reminder of who ruled.",
-          "src": "wiki-Roman_Imperial_Coinage"
+          "src": "tobd-Coins"
         }
       ],
       "discussion": "Paul says authorities are established by God. When have I struggled to respect a government, and how does Paul’s picture of love shape how I act?",
@@ -220,7 +220,7 @@
       "audience": "tobd-RomansLettertothe",
       "timelineImmediate": "bsb-romans-13",
       "timelineBible": "bsb-romans-13",
-      "setting": "tobd-RomeCityof"
+      "setting": "isbe-nero"
     }
   }
 }

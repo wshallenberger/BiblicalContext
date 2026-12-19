@@ -198,12 +198,12 @@
     {
      "h": "Behistun",
      "t": "Darius’s great inscription describes the revolts he crushed in 522-520 BC.",
-     "src": "wiki-Behistun_inscription"
+     "src": "tobd-Ecbatana"
     },
     {
      "h": "Persian roads",
      "t": "The Royal Road linked Susa with Sardis, with stations for messengers.",
-     "src": "tobd-PersiaPersians"
+     "src": "tobd-Communication"
     }
    ],
    "discussion": "God says, “Return to Me … and I will return to you” (v.3). What would returning to God look like for me today?",
@@ -277,8 +277,8 @@
    "audience": "tobd-ZechariahBookof",
    "timelineImmediate": "bsb-zechariah-1",
    "timelineBible": "bsb-zechariah-1",
-   "setting": "tobd-Jerusalem",
-   "custom": "bsb-jeremiah-25"
+   "setting": "bsb-zechariah-1",
+   "custom": "tobd-ZechariahBookof"
   }
  }
 }

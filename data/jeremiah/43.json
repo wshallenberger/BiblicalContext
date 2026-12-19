@@ -149,12 +149,12 @@
     {
      "h": "Brick pavements",
      "t": "Platforms of mud brick stood before public buildings.",
-     "src": "tobd-BrickBrickKiln"
+     "src": "bsb-jeremiah-43"
     },
     {
      "h": "Royal pavilions",
      "t": "A conqueror set up his throne and canopy at the gate.",
-     "src": "tobd-Pavilion"
+     "src": "bsb-jeremiah-43"
     },
     {
      "h": "Obelisks",
@@ -166,7 +166,7 @@
     {
      "h": "Tell Defenneh",
      "t": "Flinders Petrie excavated the fort in 1886 and found a large brick platform before it, in a building local people called ‘the palace of the Jew’s daughter.’",
-     "src": "wiki-Tahpanhes"
+     "src": "isbe-pharaoh-hophra"
     },
     {
      "h": "Heliopolis",
@@ -268,7 +268,7 @@
    "timelineImmediate": "bsb-jeremiah-43",
    "timelineBible": "bsb-jeremiah-43",
    "setting": "bsb-jeremiah-43",
-   "custom": "bsb-jeremiah-43"
+   "custom": "isbe-egypt"
   }
  }
 }

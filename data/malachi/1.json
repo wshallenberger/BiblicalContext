@@ -158,12 +158,12 @@
     {
      "h": "Gifts to governors",
      "t": "Officials expected good gifts.",
-     "src": "tobd-Governor"
+     "src": "bsb-malachi-1"
     },
     {
      "h": "Father and master",
      "t": "Owed honour and respect.",
-     "src": "tobd-Master"
+     "src": "bsb-malachi-1"
     }
    ],
    "archaeology": [
@@ -266,7 +266,7 @@
    "audience": "tobd-MalachiBookof",
    "timelineImmediate": "bsb-malachi-1",
    "timelineBible": "bsb-malachi-1",
-   "setting": "tobd-Jerusalem",
+   "setting": "bsb-malachi-1",
    "custom": "bsb-leviticus-22"
   }
  }

@@ -121,7 +121,7 @@
     {
      "h": "Temple instruments",
      "t": "Horn, harp, lyre, drum, flute, cymbals.",
-     "src": "tobd-MusicalInstruments"
+     "src": "bsb-psalms-150"
     },
     {
      "h": "Dancing in worship",
@@ -211,7 +211,7 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-150",
    "timelineBible": "bsb-psalms-150",
-   "setting": "tobd-Jerusalem",
+   "setting": "bsb-psalms-150",
    "custom": "bsb-1-chronicles-15"
   }
  }

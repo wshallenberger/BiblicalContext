@@ -185,7 +185,7 @@
     {
      "h": "Pilgrim feasts",
      "t": "Families traveled to worship together.",
-     "src": "tobd-FeastsandFestivalsofIsrael"
+     "src": "bsb-deuteronomy-16"
     },
     {
      "h": "Judges at the gate",
@@ -202,7 +202,7 @@
     {
      "h": "Gezer Calendar",
      "t": "A school text lists the farming months.",
-     "src": "tobd-CalendarsAncientandModern"
+     "src": "tobd-Gezer"
     }
    ],
    "discussion": "Deuteronomy puts joyful feasts and fair courts side by side. How do my worship and the way I treat people belong together?",
@@ -287,8 +287,8 @@
    "audience": "bsb-deuteronomy-12",
    "timelineImmediate": "bsb-deuteronomy-16",
    "timelineBible": "bsb-deuteronomy-16",
-   "setting": "tobd-Jerusalem",
-   "custom": "bsb-deuteronomy-16"
+   "setting": "bsb-deuteronomy-16",
+   "custom": "tobd-FeastsandFestivalsofIsrael"
   }
  }
 }

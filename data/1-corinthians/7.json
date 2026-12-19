@@ -235,7 +235,7 @@
         {
           "h": "Possible Famine",
           "t": "Claudius’s reign had food shortages, a possible “present distress.”",
-          "src": "tobd-Famine"
+          "src": "isbe-claudius"
         }
       ],
       "customs": [
@@ -247,7 +247,7 @@
         {
           "h": "Slavery",
           "t": "Paul says slaves should accept freedom if it comes, but not worry if it doesn’t.",
-          "src": "tobd-SlaveSlavery"
+          "src": "bsb-1-corinthians-7"
         }
       ],
       "archaeology": [
@@ -336,7 +336,7 @@
       "audience": "tobd-CorinthiansFirstLettertothe",
       "timelineImmediate": "bsb-1-corinthians-7",
       "timelineBible": "bsb-1-corinthians-7",
-      "setting": "tobd-Corinth"
+      "setting": "isbe-corinthians-first-epistle-to-the"
     }
   }
 }

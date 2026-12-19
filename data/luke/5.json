@@ -335,7 +335,7 @@
         {
           "h": "Fishing Trade",
           "t": "Fishing was a major Galilean trade, with crews working in partnership.",
-          "src": "tobd-PetertheApostle"
+          "src": "tobd-Animals"
         },
         {
           "h": "Tax Collectors",
@@ -347,7 +347,7 @@
         {
           "h": "Leprosy",
           "t": "A leper lived apart and was ritually unclean, so Jesus' touch broke a strong taboo.",
-          "src": "tobd-LeperLeprosy"
+          "src": "isbe-leper-leprosy"
         },
         {
           "h": "Roof Entry",
@@ -437,7 +437,7 @@
       "audience": "tobd-LukeGospelof",
       "timelineImmediate": "bsb-luke-5",
       "timelineBible": "bsb-luke-5",
-      "setting": "tobd-LukeGospelof"
+      "setting": "tobd-SeaofGalilee"
     }
   }
 }

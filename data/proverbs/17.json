@@ -202,14 +202,14 @@
     {
      "h": "Bought judges",
      "t": "Bribes twisted justice.",
-     "src": "tobd-JudgesBookof"
+     "src": "bsb-proverbs-17"
     }
    ],
    "customs": [
     {
      "h": "Feasts",
      "t": "Sacrificial meals filled the house.",
-     "src": "tobd-FeastsandFestivalsofIsrael"
+     "src": "bsb-proverbs-17"
     },
     {
      "h": "Friendship",
@@ -221,7 +221,7 @@
     {
      "h": "Silver hoards",
      "t": "Hoards of cut silver pieces (hacksilber) show silver used as money by weight.",
-     "src": "web-428a8b7e51"
+     "src": "wiki-Hacksilber"
     },
     {
      "h": "Water systems",
@@ -299,7 +299,7 @@
    "audience": "tobd-ProverbsBookof",
    "timelineImmediate": "bsb-proverbs-17",
    "timelineBible": "bsb-proverbs-17",
-   "setting": "tobd-Jerusalem",
+   "setting": "bsb-proverbs-17",
    "custom": "bsb-malachi-3"
   }
  }

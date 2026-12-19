@@ -130,19 +130,19 @@
     {
      "h": "Vine as emblem",
      "t": "Israel pictured as God’s vine.",
-     "src": "tobd-WildVine"
+     "src": "isbe-vine"
     }
    ],
    "archaeology": [
     {
      "h": "Winepresses",
      "t": "Rock-cut winepresses are found all over the hill country of Judah.",
-     "src": "tobd-Winepress"
+     "src": "isbe-juttah-jutah"
     },
     {
      "h": "Grape motifs",
      "t": "Later Jewish coins and the second temple’s golden vine used the vine as a national emblem.",
-     "src": "tobd-VinesVineyard"
+     "src": "isbe-vine"
     }
    ],
    "discussion": "A vine is valued only for its fruit (vv.2-5). What fruit is God looking for in my life, and what am I tempted to be proud of instead?",
@@ -201,8 +201,8 @@
    "audience": "tobd-EzekielBookof",
    "timelineImmediate": "bsb-ezekiel-15",
    "timelineBible": "bsb-ezekiel-15",
-   "setting": "tobd-Jerusalem",
-   "custom": "bsb-psalms-80"
+   "setting": "bsb-ezekiel-15",
+   "custom": "isbe-vine"
   }
  }
 }

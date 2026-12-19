@@ -173,7 +173,7 @@
     {
      "h": "The fall of Jerusalem",
      "t": "After a siege of about eighteen months, the Babylonians broke into the city in 586 BC and burned the temple a month later (2 Kings 25:1-9).",
-     "src": "tobd-Jerusalem"
+     "src": "bsb-2-kings-25"
     },
     {
      "h": "Exile",
@@ -307,8 +307,8 @@
    "audience": "tobd-LamentationsBookof",
    "timelineImmediate": "bsb-lamentations-1",
    "timelineBible": "bsb-lamentations-1",
-   "setting": "tobd-Jerusalem",
-   "custom": "bsb-lamentations-1"
+   "setting": "bsb-lamentations-1",
+   "custom": "isbe-lamentations-book-of"
   }
  }
 }

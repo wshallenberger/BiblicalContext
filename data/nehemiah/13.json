@@ -240,7 +240,7 @@
     {
      "h": "The language of Judah",
      "t": "Hebrew, being lost in mixed homes.",
-     "src": "tobd-HebrewLanguage"
+     "src": "bsb-nehemiah-13"
     }
    ],
    "archaeology": [
@@ -252,7 +252,7 @@
     {
      "h": "Wadi Daliyeh papyri",
      "t": "Documents of Samaria’s ruling family, including a later Sanballat.",
-     "src": "wiki-Hebrew_and_Aramaic_papyri"
+     "src": "tobd-Samaria"
     }
    ],
    "discussion": "Every promise of chapter 10 was broken by chapter 13. Where do I need more than a promise, a changed heart?",
@@ -379,8 +379,8 @@
    "audience": "tobd-NehemiahBookof",
    "timelineImmediate": "bsb-nehemiah-13",
    "timelineBible": "bsb-nehemiah-13",
-   "setting": "tobd-Jerusalem",
-   "custom": "bsb-nehemiah-13"
+   "setting": "bsb-nehemiah-13",
+   "custom": "tobd-NehemiahBookof"
   }
  }
 }

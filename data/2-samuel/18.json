@@ -229,12 +229,12 @@
     {
      "h": "The royal mule",
      "t": "Ridden by princes and kings.",
-     "src": "isbe-mule"
+     "src": "tobd-Animals"
     },
     {
      "h": "A heap of stones",
      "t": "The burial of an enemy or criminal.",
-     "src": "isbe-heap"
+     "src": "isbe-absalom-(1)"
     },
     {
      "h": "Runners",
@@ -246,7 +246,7 @@
     {
      "h": "Yad Avshalom",
      "t": "A 1st-century BC tomb in the Kidron valley, later named for Absalom.",
-     "src": "tobd-BurialBurialCustoms"
+     "src": "isbe-kings-vale"
     },
     {
      "h": "Gate chambers",
@@ -339,7 +339,7 @@
    "audience": "tobd-SamuelBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-samuel-18",
    "timelineBible": "bsb-2-samuel-18",
-   "setting": "tobd-SamuelBooksofFirstandSecond",
+   "setting": "bsb-2-samuel-18",
    "custom": "bsb-1-kings-1"
   }
  }

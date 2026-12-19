@@ -343,7 +343,7 @@
         {
           "h": "Temple Steps",
           "t": "Broad stairs on the south side led pilgrims up to the temple.",
-          "src": "wiki-Huldah_Gates"
+          "src": "wiki-Southern_Wall"
         }
       ],
       "discussion": "Jesus said, \"If anyone thirsts, let him come to me.\" What thirst does that speak to?",
@@ -420,12 +420,12 @@
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
     "src": {
-      "custom": "tobd-BoothsFeastof",
+      "custom": "tobd-FeastsandFestivalsofIsrael",
       "author": "tobd-JohnGospelof",
       "audience": "tobd-JohnGospelof",
       "timelineImmediate": "bsb-john-7",
       "timelineBible": "bsb-john-7",
-      "setting": "tobd-JohnGospelof"
+      "setting": "tobd-FeastsandFestivalsofIsrael"
     }
   }
 }

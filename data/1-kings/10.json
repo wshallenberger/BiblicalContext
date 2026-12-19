@@ -201,7 +201,7 @@
     {
      "h": "The incense road",
      "t": "Camel caravans from Arabia to the Mediterranean.",
-     "src": "tobd-Incense"
+     "src": "tobd-Caravan"
     },
     {
      "h": "Kue and Egypt",
@@ -218,7 +218,7 @@
     {
      "h": "Gifts between rulers",
      "t": "Gold and spices sealed agreements.",
-     "src": "bsb-1-kings-10"
+     "src": "tobd-AmarnaTablets"
     },
     {
      "h": "Lion thrones",
@@ -331,7 +331,7 @@
    "timelineImmediate": "bsb-1-kings-10",
    "timelineBible": "bsb-1-kings-10",
    "setting": "bsb-1-kings-10",
-   "custom": "bsb-genesis-49"
+   "custom": "tobd-ArabiaArabs"
   }
  }
 }

@@ -173,12 +173,12 @@
     {
      "h": "Royal building projects",
      "t": "Kings gathered materials for temples.",
-     "src": "tobd-BuildBuilding"
+     "src": "bsb-1-chronicles-22"
     },
     {
      "h": "Foreign stonecutters",
      "t": "Labour drawn from non-Israelites.",
-     "src": "tobd-Stonecutter"
+     "src": "bsb-1-chronicles-22"
     },
     {
      "h": "A name with meaning",
@@ -288,7 +288,7 @@
    "audience": "tobd-ChroniclesBooksofFirstandSecond",
    "timelineImmediate": "bsb-1-chronicles-22",
    "timelineBible": "bsb-1-chronicles-22",
-   "setting": "tobd-Jerusalem",
+   "setting": "bsb-1-chronicles-22",
    "custom": "bsb-1-chronicles-22"
   }
  }

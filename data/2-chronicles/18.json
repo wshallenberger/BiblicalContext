@@ -243,14 +243,14 @@
     {
      "h": "Iron horns",
      "t": "A prophet’s acted sign (v.10).",
-     "src": "tobd-Horn"
+     "src": "isbe-horn"
     }
    ],
    "archaeology": [
     {
      "h": "Samaria",
      "t": "Royal capital with ivory-decorated palaces.",
-     "src": "tobd-Samaria"
+     "src": "isbe-samaria-city-of"
     },
     {
      "h": "Ramoth-gilead",
@@ -341,8 +341,8 @@
    "audience": "tobd-ChroniclesBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-chronicles-18",
    "timelineBible": "bsb-2-chronicles-18",
-   "setting": "tobd-ChroniclesBooksofFirstandSecond",
-   "custom": "bsb-1-kings-22"
+   "setting": "bsb-2-chronicles-18",
+   "custom": "tobd-JehoshaphatPerson"
   }
  }
 }

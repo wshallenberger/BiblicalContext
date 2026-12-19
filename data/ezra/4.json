@@ -193,7 +193,7 @@
     {
      "h": "Hired counselors",
      "t": "Officials paid to lobby against Judah.",
-     "src": "tobd-CounselCounselor"
+     "src": "bsb-ezra-4"
     },
     {
      "h": "Aramaic letters",
@@ -210,7 +210,7 @@
     {
      "h": "Aramaic papyri",
      "t": "Letters in the same official style survive from Elephantine in Egypt.",
-     "src": "tobd-ElephantinePapyri"
+     "src": "isbe-aramaic-aramaic-language"
     },
     {
      "h": "Samaria",
@@ -312,7 +312,7 @@
    "audience": "tobd-EzraBookof",
    "timelineImmediate": "bsb-ezra-4",
    "timelineBible": "bsb-ezra-4",
-   "setting": "tobd-Jerusalem",
+   "setting": "bsb-ezra-4",
    "custom": "bsb-2-kings-17"
   }
  }

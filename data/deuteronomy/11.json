@@ -237,12 +237,12 @@
     {
      "h": "Baal myths",
      "t": "Texts from Ugarit make Baal the giver of rain.",
-     "src": "tobd-CreationMyths"
+     "src": "tobd-CanaanCanaanite"
     },
     {
      "h": "Cisterns",
      "t": "Plastered cisterns stored rainwater in the hills.",
-     "src": "tobd-Cistern"
+     "src": "tobd-Architecture"
     }
    ],
    "discussion": "The land made Israel look up for rain every year. What in my life reminds me daily that I depend on God?",
@@ -328,8 +328,8 @@
    "audience": "tobd-DeuteronomyBookof",
    "timelineImmediate": "bsb-deuteronomy-11",
    "timelineBible": "bsb-deuteronomy-11",
-   "setting": "tobd-DeuteronomyBookof",
-   "custom": "bsb-deuteronomy-11"
+   "setting": "bsb-deuteronomy-11",
+   "custom": "isbe-foot"
   }
  }
 }

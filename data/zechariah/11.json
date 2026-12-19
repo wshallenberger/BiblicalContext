@@ -165,7 +165,7 @@
     {
      "h": "Shepherd’s staff",
      "t": "Used to guide and count the sheep.",
-     "src": "tobd-Shepherd"
+     "src": "isbe-staff"
     },
     {
      "h": "Weighing silver",
@@ -286,10 +286,10 @@
   },
   "src": {
    "author": "tobd-ZechariahBookof",
-   "audience": "tobd-ZechariahBookof",
+   "audience": "isbe-zechariah-book-of",
    "timelineImmediate": "bsb-zechariah-11",
    "timelineBible": "bsb-zechariah-11",
-   "setting": "tobd-Jerusalem",
+   "setting": "bsb-zechariah-11",
    "custom": "bsb-jeremiah-13"
   }
  }

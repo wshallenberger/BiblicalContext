@@ -237,7 +237,7 @@
     {
      "h": "Tel Arad shrine",
      "t": "A Judean shrine with a standing stone and altars.",
-     "src": "wiki-Tel_Arad"
+     "src": "tobd-AradPlace"
     },
     {
      "h": "Shiloh",
@@ -319,8 +319,8 @@
    "audience": "bsb-deuteronomy-12",
    "timelineImmediate": "bsb-deuteronomy-12",
    "timelineBible": "bsb-deuteronomy-12",
-   "setting": "tobd-Jerusalem",
-   "custom": "bsb-deuteronomy-12"
+   "setting": "bsb-deuteronomy-12",
+   "custom": "tobd-KingsBooksofFirstandSecond"
   }
  }
 }

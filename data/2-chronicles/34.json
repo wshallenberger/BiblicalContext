@@ -217,12 +217,12 @@
     {
      "h": "Josiah’s thirty-one years",
      "t": "About 640-609 BC.",
-     "src": "tobd-Josiah"
+     "src": "bsb-2-chronicles-34"
     },
     {
      "h": "The book found",
      "t": "In his eighteenth year, about 622 BC.",
-     "src": "tobd-EstherBookof"
+     "src": "bsb-2-chronicles-34"
     }
    ],
    "customs": [
@@ -346,8 +346,8 @@
    "audience": "tobd-ChroniclesBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-chronicles-34",
    "timelineBible": "bsb-2-chronicles-34",
-   "setting": "tobd-Jerusalem",
-   "custom": "bsb-deuteronomy-28"
+   "setting": "bsb-2-chronicles-34",
+   "custom": "tobd-Temple"
   }
  }
 }

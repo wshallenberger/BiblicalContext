@@ -189,7 +189,7 @@
     {
      "h": "Megiddo stables",
      "t": "Pillared buildings once thought to be Solomon’s stables.",
-     "src": "wiki-Tel_Megiddo"
+     "src": "tobd-Animals"
     },
     {
      "h": "Hammurabi’s stele",
@@ -271,8 +271,8 @@
    "audience": "bsb-deuteronomy-12",
    "timelineImmediate": "bsb-deuteronomy-17",
    "timelineBible": "bsb-deuteronomy-17",
-   "setting": "tobd-Jerusalem",
-   "custom": "bsb-1-kings-10"
+   "setting": "bsb-deuteronomy-17",
+   "custom": "isbe-hammurabi-code-of"
   }
  }
 }

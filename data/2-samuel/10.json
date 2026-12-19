@@ -183,7 +183,7 @@
     {
      "h": "Hired armies",
      "t": "Small kingdoms rented their troops.",
-     "src": "isbe-army"
+     "src": "isbe-maacah"
     }
    ],
    "archaeology": [
@@ -195,7 +195,7 @@
     {
      "h": "The Amman Citadel",
      "t": "The acropolis of ancient Rabbah.",
-     "src": "wiki-Amman_Citadel_Inscription"
+     "src": "tobd-RabbahoftheAmmonites"
     }
    ],
    "discussion": "Hanun assumed the worst about David’s kindness (v.3). Do I treat other people’s good intentions with suspicion, and what does that cost?",
@@ -292,7 +292,7 @@
    "audience": "tobd-SamuelBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-samuel-10",
    "timelineBible": "bsb-2-samuel-10",
-   "setting": "tobd-RabbahoftheAmmonites",
+   "setting": "bsb-2-samuel-10",
    "custom": "bsb-1-samuel-11"
   }
  }

@@ -203,7 +203,7 @@
     {
      "h": "Temple armory",
      "t": "David’s weapons kept in the temple (v.10).",
-     "src": "tobd-ArmorandWeapons"
+     "src": "isbe-armory"
     }
    ],
    "discussion": "One aunt’s courage saved the line of David (v.2). What quiet act of courage might God be asking of me?",
@@ -288,8 +288,8 @@
    "audience": "tobd-KingsBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-kings-11",
    "timelineBible": "bsb-2-kings-11",
-   "setting": "tobd-Jerusalem",
-   "custom": "tobd-Queen"
+   "setting": "bsb-2-kings-11",
+   "custom": "isbe-athaliah"
   }
  }
 }

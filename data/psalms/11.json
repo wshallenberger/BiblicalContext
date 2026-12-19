@@ -131,7 +131,7 @@
     {
      "h": "Archery",
      "t": "Ambush from hiding.",
-     "src": "tobd-ArcherArchery"
+     "src": "bsb-psalms-11"
     }
    ],
    "archaeology": [
@@ -212,8 +212,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-11",
    "timelineBible": "bsb-psalms-11",
-   "setting": "tobd-Jerusalem",
-   "custom": "bsb-1-samuel-26"
+   "setting": "bsb-psalms-11",
+   "custom": "isbe-partridge"
   }
  }
 }

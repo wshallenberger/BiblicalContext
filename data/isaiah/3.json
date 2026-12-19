@@ -201,12 +201,12 @@
     {
      "h": "Anklets",
      "t": "Women wore metal anklets that chimed as they walked.",
-     "src": "bsb-isaiah-3"
+     "src": "isbe-anklet-ankle-chain"
     },
     {
      "h": "Crescent pendants",
      "t": "Moon-shaped charms worn for luck.",
-     "src": "bsb-isaiah-3"
+     "src": "isbe-necklace"
     }
    ],
    "archaeology": [
@@ -300,7 +300,7 @@
    "audience": "isbe-isaiah-1-7",
    "timelineImmediate": "bsb-isaiah-3",
    "timelineBible": "bsb-isaiah-3",
-   "setting": "tobd-Jerusalem",
+   "setting": "bsb-isaiah-3",
    "custom": "bsb-2-kings-16"
   }
  }

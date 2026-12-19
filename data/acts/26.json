@@ -209,7 +209,7 @@
         {
           "h": "Goads",
           "t": "Farmers prodded oxen with a sharp stick, and kicking back only hurt the ox.",
-          "src": "tobd-Goad"
+          "src": "isbe-goad"
         },
         {
           "h": "Standing in Chains",
@@ -319,12 +319,12 @@
       "credit": "Photo: Ian Scott, CC BY-SA 2.0 / Wikimedia Commons"
     },
     "src": {
-      "custom": "tobd-HerodHerodianFamily",
+      "custom": "isbe-kick",
       "author": "tobd-ActsoftheApostlesBookofthe",
       "audience": "tobd-ActsoftheApostlesBookofthe",
       "timelineImmediate": "bsb-acts-26",
       "timelineBible": "bsb-acts-26",
-      "setting": "tobd-Caesarea"
+      "setting": "isbe-festus-porcius"
     }
   }
 }

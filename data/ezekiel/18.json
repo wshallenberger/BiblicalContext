@@ -225,7 +225,7 @@
     {
      "h": "Pledges",
      "t": "A poor man’s cloak taken as security had to be returned before night.",
-     "src": "bsb-ezekiel-18"
+     "src": "tobd-AmosBookof"
     },
     {
      "h": "Interest",
@@ -242,7 +242,7 @@
     {
      "h": "Loan contracts",
      "t": "Babylonian business tablets from Nippur and elsewhere record loans at around 20 percent interest.",
-     "src": "tobd-Money"
+     "src": "isbe-interest"
     },
     {
      "h": "Grape cultivation",
@@ -337,7 +337,7 @@
    "audience": "tobd-EzekielBookof",
    "timelineImmediate": "bsb-ezekiel-18",
    "timelineBible": "bsb-ezekiel-18",
-   "setting": "tobd-EzekielBookof",
+   "setting": "bsb-ezekiel-18",
    "custom": "bsb-exodus-22"
   }
  }

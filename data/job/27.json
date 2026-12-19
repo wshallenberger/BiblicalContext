@@ -182,14 +182,14 @@
     {
      "h": "Field huts",
      "t": "Watchmen guarded crops from flimsy booths.",
-     "src": "bsb-job-27"
+     "src": "isbe-booth"
     }
    ],
    "customs": [
     {
      "h": "Clapping and hissing",
      "t": "Gestures of scorn at someone’s fall.",
-     "src": "bsb-job-27"
+     "src": "isbe-hiss"
     },
     {
      "h": "A moth’s cocoon",
@@ -275,7 +275,7 @@
    "audience": "tobd-JobBookof",
    "timelineImmediate": "bsb-job-27",
    "timelineBible": "bsb-job-27",
-   "setting": "tobd-JobBookof",
+   "setting": "bsb-job-27",
    "custom": "bsb-isaiah-1"
   }
  }
