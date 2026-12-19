@@ -5888,6 +5888,102 @@
   "hosea:14": [
    "ho_menologion",
    "ho_lily"
+  ],
+  "joel:1": [
+   "jl_tissotjoel",
+   "jl_locusts"
+  ],
+  "joel:2": [
+   "jl_elgreco",
+   "jl_shofar"
+  ],
+  "joel:3": [
+   "jl_michelangelojoel",
+   "jl_kidron"
+  ],
+  "amos:1": [
+   "am_doreamos",
+   "am_tekoa"
+  ],
+  "amos:2": [
+   "am_galleamos",
+   "am_sledge"
+  ],
+  "amos:3": [
+   "am_oostsanenamos",
+   "am_lionhunt"
+  ],
+  "amos:4": [
+   "am_florenceamos",
+   "am_bashan"
+  ],
+  "amos:5": [
+   "am_tissotamosd",
+   "am_banias"
+  ],
+  "amos:6": [
+   "am_syrlin",
+   "am_ivory"
+  ],
+  "amos:7": [
+   "am_tissotamos",
+   "am_plumb"
+  ],
+  "amos:8": [
+   "am_iconamos",
+   "am_figs"
+  ],
+  "amos:9": [
+   "am_melozzo",
+   "am_beersheba"
+  ],
+  "obadiah:1": [
+   "ob_tissotobadiah",
+   "ob_petra"
+  ],
+  "jonah:1": [
+   "jh_ripon",
+   "jh_jaffa"
+  ],
+  "jonah:2": [
+   "jh_lastman",
+   "jh_sarcophagus"
+  ],
+  "jonah:3": [
+   "jh_dorejonah",
+   "jh_mashki"
+  ],
+  "jonah:4": [
+   "jh_heemskerck",
+   "jh_ricinus"
+  ],
+  "micah:1": [
+   "mc_gracanica",
+   "mc_lachish"
+  ],
+  "micah:2": [
+   "mc_tissotmicah",
+   "mc_flock"
+  ],
+  "micah:3": [
+   "mc_gallemicah",
+   "mc_plough"
+  ],
+  "micah:4": [
+   "mc_tissotmicahd",
+   "mc_fig"
+  ],
+  "micah:5": [
+   "mc_magiherod",
+   "mc_bethlehem"
+  ],
+  "micah:6": [
+   "mc_iconmicah",
+   "mc_weights"
+  ],
+  "micah:7": [
+   "mc_doremicah",
+   "mc_sea"
   ]
  },
  "ac_ascmat": {
@@ -21575,5 +21671,389 @@
   "n": "Wild Madonna lilies in Wadi Kelah on Mount Carmel",
   "d": "Wild Madonna lilies in Wadi Kelah on Mount Carmel, Israel (2013). “I will be like the dew to Israel; he will blossom like the lily and take root like the cedars of Lebanon” (Hosea 14:5).",
   "a": "Photo: Gideon Pisanty, CC BY 3.0 / Wikimedia Commons"
+ },
+ "jl_tissotjoel": {
+  "k": "art",
+  "f": "Tissot_Drawing_405_Joel_Joel_1_1_for_Brunoff_392_Joël.jpg",
+  "c": "Joel, a pen-and-ink study by James Tissot (1902) for his Old Testament series, drawn for Joel 1:1. “This is the word of the LORD that came to Joel son of Pethuel” (Joel 1:1).",
+  "n": "Joel",
+  "d": "Joel, a pen-and-ink study by James Tissot (1902) for his Old Testament series, drawn for Joel 1:1. “This is the word of the LORD that came to Joel son of Pethuel” (Joel 1:1).",
+  "a": "James Tissot (1902), public domain / Wikimedia Commons"
+ },
+ "jl_elgreco": {
+  "k": "art",
+  "f": "Pentecostés_(El_Greco,_c._1600)_Prado.jpg",
+  "c": "Pentecost, by El Greco (about 1600, Prado, Madrid): the Spirit comes as tongues of fire on Mary and the apostles. Peter told the crowd that this was what Joel had spoken of. “And afterward, I will pour out My Spirit on all people” (Joel 2:28).",
+  "n": "Pentecost",
+  "d": "Pentecost, by El Greco (about 1600, Prado, Madrid): the Spirit comes as tongues of fire on Mary and the apostles. Peter told the crowd that this was what Joel had spoken of. “And afterward, I will pour out My Spirit on all people” (Joel 2:28).",
+  "a": "El Greco (about 1600), public domain / Wikimedia Commons"
+ },
+ "jl_michelangelojoel": {
+  "k": "art",
+  "f": "Michelangelo,_profeti,_Joel_01.jpg",
+  "c": "The prophet Joel reading a scroll, painted by Michelangelo on the Sistine Chapel ceiling (1509). “Proclaim this among the nations: ‘Prepare for war; rouse the mighty men’” (Joel 3:9).",
+  "n": "The prophet Joel reading a scroll",
+  "d": "The prophet Joel reading a scroll, painted by Michelangelo on the Sistine Chapel ceiling (1509). “Proclaim this among the nations: ‘Prepare for war; rouse the mighty men’” (Joel 3:9).",
+  "a": "Michelangelo (1509), public domain / Wikimedia Commons"
+ },
+ "jl_locusts": {
+  "k": "now",
+  "f": "Schistocerca_gregaria_swarm.jpg",
+  "c": "Desert locusts settled on a bush near the Red Sea coast of Sudan (2007). A swarm strips every green thing it lands on. “It has laid waste My grapevine and splintered My fig tree” (Joel 1:7).",
+  "n": "Desert locusts settled on a bush near the Red Sea coast of S",
+  "d": "Desert locusts settled on a bush near the Red Sea coast of Sudan (2007). A swarm strips every green thing it lands on. “It has laid waste My grapevine and splintered My fig tree” (Joel 1:7).",
+  "a": "Photo: ChriKo, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "jl_shofar": {
+  "k": "now",
+  "f": "Flickr_-_Government_Press_Office_(GPO)_-_Blowing_the_Shofar_at_the_Western_Wall_(cropped-01).jpg",
+  "c": "Blowing the shofar, the ram’s horn, at the Western Wall in Jerusalem on the eve of Rosh Hashanah (1998). “Blow the ram’s horn in Zion, consecrate a fast, proclaim a sacred assembly” (Joel 2:15).",
+  "n": "Blowing the shofar",
+  "d": "Blowing the shofar, the ram’s horn, at the Western Wall in Jerusalem on the eve of Rosh Hashanah (1998). “Blow the ram’s horn in Zion, consecrate a fast, proclaim a sacred assembly” (Joel 2:15).",
+  "a": "Photo: Avi Ohayon, Government Press Office (Israel), CC BY-SA 3.0 / Wikimedia Commons"
+ },
+ "jl_kidron": {
+  "k": "now",
+  "f": "Kidron_Valley_and_Surrounding_Landscape_East_of_Jerusalem.jpg",
+  "c": "The Kidron Valley between the Old City of Jerusalem and the Mount of Olives (2003). Since early times it has been called the Valley of Jehoshaphat. “Multitudes, multitudes in the valley of decision!” (Joel 3:14).",
+  "n": "The Kidron Valley between the Old City of Jerusalem and the ",
+  "d": "The Kidron Valley between the Old City of Jerusalem and the Mount of Olives (2003). Since early times it has been called the Valley of Jehoshaphat. “Multitudes, multitudes in the valley of decision!” (Joel 3:14).",
+  "a": "Photo: Yong Woo Park, CC0 / Wikimedia Commons"
+ },
+ "am_doreamos": {
+  "k": "art",
+  "f": "136.The_Prophet_Amos.jpg",
+  "c": "The Prophet Amos, by Gustave Doré (1866), from his illustrated Bible. The shepherd of Tekoa looks out over the land. “The LORD roars from Zion and raises His voice from Jerusalem” (Amos 1:2).",
+  "n": "The Prophet Amos",
+  "d": "The Prophet Amos, by Gustave Doré (1866), from his illustrated Bible. The shepherd of Tekoa looks out over the land. “The LORD roars from Zion and raises His voice from Jerusalem” (Amos 1:2).",
+  "a": "Gustave Doré (1866), public domain / Wikimedia Commons"
+ },
+ "am_galleamos": {
+  "k": "art",
+  "f": "Amos_Icones_Prophetarum_Veteris_Testamenti_(serietitel),_RP-P-1963-216.jpg",
+  "c": "Amos, engraved by Cornelis Galle I after Jan van der Straet (Antwerp, 1613, Rijksmuseum), from a series of the prophets. “For three transgressions of Israel, even four, I will not revoke My judgment” (Amos 2:6).",
+  "n": "Amos",
+  "d": "Amos, engraved by Cornelis Galle I after Jan van der Straet (Antwerp, 1613, Rijksmuseum), from a series of the prophets. “For three transgressions of Israel, even four, I will not revoke My judgment” (Amos 2:6).",
+  "a": "Cornelis Galle I after Jan van der Straet (1613), Rijksmuseum, public domain (CC0) / Wikimedia Commons"
+ },
+ "am_oostsanenamos": {
+  "k": "art",
+  "f": "De_profeet_Amos_De_Profeten_(serietitel),_RP-P-BI-6324.jpg",
+  "c": "The prophet Amos, a woodcut by Jacob Cornelisz van Oostsanen (1521-25, Rijksmuseum). “The lion has roared— who will not fear? The Lord GOD has spoken— who will not prophesy?” (Amos 3:8).",
+  "n": "The prophet Amos",
+  "d": "The prophet Amos, a woodcut by Jacob Cornelisz van Oostsanen (1521-25, Rijksmuseum). “The lion has roared— who will not fear? The Lord GOD has spoken— who will not prophesy?” (Amos 3:8).",
+  "a": "Jacob Cornelisz van Oostsanen (1521-25), Rijksmuseum, public domain (CC0) / Wikimedia Commons"
+ },
+ "am_florenceamos": {
+  "k": "art",
+  "f": "FlorenceBaptistery_Amos.png",
+  "c": "Amos in the 13th-century mosaics of the Baptistery of Florence. His scroll reads in Latin, ‘Prepare to meet your God, O Israel.’ “Therefore, that is what I will do to you, O Israel, and since I will do this to you, prepare to meet your God, O Israel!” (Amos 4:12).",
+  "n": "Amos in the 13th-century mosaics of the Baptistery of Floren",
+  "d": "Amos in the 13th-century mosaics of the Baptistery of Florence. His scroll reads in Latin, ‘Prepare to meet your God, O Israel.’ “Therefore, that is what I will do to you, O Israel, and since I will do this to you, prepare to meet your God, O Israel!” (Amos 4:12).",
+  "a": "Photo: SuzzaneMcg, CC BY 4.0 / Wikimedia Commons"
+ },
+ "am_tissotamosd": {
+  "k": "art",
+  "f": "Tissot_Drawing_406_Amos_Amos_5_6_for_Brunoff_393_Amos.jpg",
+  "c": "Amos, a pen-and-ink study by James Tissot (1902) for his Old Testament series, drawn for Amos 5:6. “Seek the LORD and live, or He will sweep like fire through the house of Joseph” (Amos 5:6).",
+  "n": "Amos",
+  "d": "Amos, a pen-and-ink study by James Tissot (1902) for his Old Testament series, drawn for Amos 5:6. “Seek the LORD and live, or He will sweep like fire through the house of Joseph” (Amos 5:6).",
+  "a": "James Tissot (1902), public domain / Wikimedia Commons"
+ },
+ "am_syrlin": {
+  "k": "art",
+  "f": "Blaubeuren_Chorgestühl_Prophet_Amos.jpg",
+  "c": "The prophet Amos, carved in wood by Jörg Syrlin the Younger for the choir stalls of Blaubeuren Abbey in Germany (1493). “Woe to those at ease in Zion and those secure on Mount Samaria” (Amos 6:1).",
+  "n": "The prophet Amos",
+  "d": "The prophet Amos, carved in wood by Jörg Syrlin the Younger for the choir stalls of Blaubeuren Abbey in Germany (1493). “Woe to those at ease in Zion and those secure on Mount Samaria” (Amos 6:1).",
+  "a": "Photo: Andreas Praefcke, CC BY 3.0 / Wikimedia Commons"
+ },
+ "am_tissotamos": {
+  "k": "art",
+  "f": "Tissot_Amos.jpg",
+  "c": "Amos, a gouache by James Tissot (about 1896-1902, Jewish Museum, New York), shown as a herdsman with his staff. “But the LORD took me from following the flock and said to me, ‘Go, prophesy to My people Israel.’” (Amos 7:15).",
+  "n": "Amos",
+  "d": "Amos, a gouache by James Tissot (about 1896-1902, Jewish Museum, New York), shown as a herdsman with his staff. “But the LORD took me from following the flock and said to me, ‘Go, prophesy to My people Israel.’” (Amos 7:15).",
+  "a": "James Tissot (about 1896-1902), public domain / Wikimedia Commons"
+ },
+ "am_iconamos": {
+  "k": "art",
+  "f": "Amos-prophet.jpg",
+  "c": "The prophet Amos, a Russian icon from the iconostasis of the Church of the Transfiguration at Kizhi (early 18th century). “I will send a famine on the land— not a famine of bread or a thirst for water, but a famine of hearing the words of the LORD” (Amos 8:11).",
+  "n": "The prophet Amos",
+  "d": "The prophet Amos, a Russian icon from the iconostasis of the Church of the Transfiguration at Kizhi (early 18th century). “I will send a famine on the land— not a famine of bread or a thirst for water, but a famine of hearing the words of the LORD” (Amos 8:11).",
+  "a": "Russian icon painter (early 18th century), public domain / Wikimedia Commons"
+ },
+ "am_melozzo": {
+  "k": "art",
+  "f": "Melozzo_da_forlì,_angeli_coi_simboli_della_passione_e_profeti,_1477_ca.,_profeta_amos_01.jpg",
+  "c": "The prophet Amos with his scroll, painted by Melozzo da Forlì in the Sacristy of St Mark, Basilica of Loreto (about 1477). “In that day I will restore the fallen tent of David” (Amos 9:11).",
+  "n": "The prophet Amos with his scroll",
+  "d": "The prophet Amos with his scroll, painted by Melozzo da Forlì in the Sacristy of St Mark, Basilica of Loreto (about 1477). “In that day I will restore the fallen tent of David” (Amos 9:11).",
+  "a": "Photo: Sailko, CC BY 3.0 / Wikimedia Commons"
+ },
+ "am_tekoa": {
+  "k": "now",
+  "f": "Tkoa-25530.jpg",
+  "c": "The road from Tekoa toward Nahal Tekoa, with Herodium on the horizon (2017). Amos came from this rough grazing land on the edge of the Judean wilderness. “These are the words of Amos, who was among the sheepherders of Tekoa” (Amos 1:1).",
+  "n": "The road from Tekoa toward Nahal Tekoa",
+  "d": "The road from Tekoa toward Nahal Tekoa, with Herodium on the horizon (2017). Amos came from this rough grazing land on the edge of the Judean wilderness. “These are the words of Amos, who was among the sheepherders of Tekoa” (Amos 1:1).",
+  "a": "Photo: Bukvoed, CC BY 4.0 / Wikimedia Commons"
+ },
+ "am_sledge": {
+  "k": "now",
+  "f": "Threshing_sledge.jpg",
+  "c": "A wooden threshing sledge set with sharp stones underneath, dragged over grain to separate it from the straw. Damascus had threshed Gilead “with sledges of iron” (Amos 1:3), and now God says of Israel, “I am about to crush you in your place as with a cart full of grain” (Amos 2:13).",
+  "n": "A wooden threshing sledge set with sharp stones underneath",
+  "d": "A wooden threshing sledge set with sharp stones underneath, dragged over grain to separate it from the straw. Damascus had threshed Gilead “with sledges of iron” (Amos 1:3), and now God says of Israel, “I am about to crush you in your place as with a cart full of grain” (Amos 2:13).",
+  "a": "Photo: Eitan F, CC BY 3.0 / Wikimedia Commons"
+ },
+ "am_lionhunt": {
+  "k": "dig",
+  "f": "Ashurbanipal's_lion-hunt_scene,_wall_relief,_7th_century_BC,_from_Nineveh,_the_British_Museum.jpg",
+  "c": "A lion attacking, in the lion hunt of King Ashurbanipal carved for his palace at Nineveh (about 645 BC, British Museum). Lions still lived in the thickets of Israel in Amos’s day. “Does a lion roar in the forest when he has no prey?” (Amos 3:4).",
+  "n": "A lion attacking",
+  "d": "A lion attacking, in the lion hunt of King Ashurbanipal carved for his palace at Nineveh (about 645 BC, British Museum). Lions still lived in the thickets of Israel in Amos’s day. “Does a lion roar in the forest when he has no prey?” (Amos 3:4).",
+  "a": "Photo: Osama Shukir Muhammed Amin, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "am_bashan": {
+  "k": "now",
+  "f": "132382_cattle_grazing_near_mount_bental_in_ramat_gan_PikiWiki_Israel.jpg",
+  "c": "Cattle grazing near Mount Bental on the Golan Heights (2025), the ancient land of Bashan, famous for its rich pastures and fat herds. “Hear this word, you cows of Bashan on Mount Samaria” (Amos 4:1).",
+  "n": "Cattle grazing near Mount Bental on the Golan Heights ",
+  "d": "Cattle grazing near Mount Bental on the Golan Heights (2025), the ancient land of Bashan, famous for its rich pastures and fat herds. “Hear this word, you cows of Bashan on Mount Samaria” (Amos 4:1).",
+  "a": "Photo: Shlomo Roded, PikiWiki Israel, CC BY 2.5 / Wikimedia Commons"
+ },
+ "am_banias": {
+  "k": "now",
+  "f": "The_Banias_Waterfall_מפלי_הבניאס.jpg",
+  "c": "The Banias waterfall, on one of the springs of the Jordan in northern Israel (2011). Most streams in Israel dry up in summer; this one keeps flowing. “But let justice roll on like a river, and righteousness like an ever-flowing stream” (Amos 5:24).",
+  "n": "The Banias waterfall",
+  "d": "The Banias waterfall, on one of the springs of the Jordan in northern Israel (2011). Most streams in Israel dry up in summer; this one keeps flowing. “But let justice roll on like a river, and righteousness like an ever-flowing stream” (Amos 5:24).",
+  "a": "Photo: CarmelH1, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "am_ivory": {
+  "k": "dig",
+  "f": "Samaria_ivories_-_woman_at_the_window_-_שנהבי_שומרון_-_אישה_בחלון.jpg",
+  "c": "An ivory furniture inlay from Samaria showing a woman at a window (9th-8th century BC, Israel Museum). Hundreds of carved ivory pieces were found in the royal quarter of Samaria. “You lie on beds inlaid with ivory, and lounge upon your couches” (Amos 6:4).",
+  "n": "An ivory furniture inlay from Samaria showing a woman at a w",
+  "d": "An ivory furniture inlay from Samaria showing a woman at a window (9th-8th century BC, Israel Museum). Hundreds of carved ivory pieces were found in the royal quarter of Samaria. “You lie on beds inlaid with ivory, and lounge upon your couches” (Amos 6:4).",
+  "a": "Photo: פעמי-עליון, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "am_plumb": {
+  "k": "now",
+  "f": "Plumb_bob.jpg",
+  "c": "A plumb bob hanging on its string. Builders used a weight like this to check that a wall stood straight. “Behold, the Lord was standing by a wall true to plumb, with a plumb line in His hand” (Amos 7:7).",
+  "n": "A plumb bob hanging on its string",
+  "d": "A plumb bob hanging on its string. Builders used a weight like this to check that a wall stood straight. “Behold, the Lord was standing by a wall true to plumb, with a plumb line in His hand” (Amos 7:7).",
+  "a": "Photo: Jim Thomas, CC BY-SA 3.0 / Wikimedia Commons"
+ },
+ "am_figs": {
+  "k": "dig",
+  "f": "Basket_of_Figs_Fresco.jpg",
+  "c": "A basket of ripe figs, painted on a wall of the Villa Poppaea at Oplontis near Pompeii (1st century AD). Summer fruit was the last crop of the year. “This is what the Lord GOD showed me: I saw a basket of summer fruit” (Amos 8:1).",
+  "n": "A basket of ripe figs",
+  "d": "A basket of ripe figs, painted on a wall of the Villa Poppaea at Oplontis near Pompeii (1st century AD). Summer fruit was the last crop of the year. “This is what the Lord GOD showed me: I saw a basket of summer fruit” (Amos 8:1).",
+  "a": "Roman painter (1st century AD), public domain / Wikimedia Commons"
+ },
+ "am_beersheba": {
+  "k": "dig",
+  "f": "Sandstone_Sacrificial_Altar,_Tel_Beersheba,_8th_C._BC_(29343946728).jpg",
+  "c": "A horned altar of dressed sandstone from Tel Beersheba (8th century BC, Israel Museum), rebuilt from blocks found reused in a later wall. Amos warned the pilgrims to Beersheba and the altars of Bethel. “I saw the Lord standing beside the altar” (Amos 9:1).",
+  "n": "A horned altar of dressed sandstone from Tel Beersheba ",
+  "d": "A horned altar of dressed sandstone from Tel Beersheba (8th century BC, Israel Museum), rebuilt from blocks found reused in a later wall. Amos warned the pilgrims to Beersheba and the altars of Bethel. “I saw the Lord standing beside the altar” (Amos 9:1).",
+  "a": "Photo: Gary Todd, CC0 / Wikimedia Commons"
+ },
+ "ob_tissotobadiah": {
+  "k": "art",
+  "f": "Obadiah_by_James_Tissot.jpg",
+  "c": "Obadiah, a gouache by James Tissot (about 1896-1902, Jewish Museum, New York). “This is the vision of Obadiah: This is what the Lord GOD says about Edom” (Obadiah 1:1).",
+  "n": "Obadiah",
+  "d": "Obadiah, a gouache by James Tissot (about 1896-1902, Jewish Museum, New York). “This is the vision of Obadiah: This is what the Lord GOD says about Edom” (Obadiah 1:1).",
+  "a": "James Tissot (about 1896-1902), public domain / Wikimedia Commons"
+ },
+ "ob_petra": {
+  "k": "now",
+  "f": "Petra_(Wadi_Musa)._El-Khazneh._Seen_from_cliffs_across_the_lower_Siq_LOC_matpc.03076.jpg",
+  "c": "The Khazneh at Petra, carved into the cliffs at the end of the narrow Siq, photographed from the rocks above (1920, Matson Collection). The cliffs of Edom seemed out of reach of any army. “The pride of your heart has deceived you, O dwellers in the clefts of the rocks whose habitation is the heights” (Obadiah 1:3).",
+  "n": "The Khazneh at Petra",
+  "d": "The Khazneh at Petra, carved into the cliffs at the end of the narrow Siq, photographed from the rocks above (1920, Matson Collection). The cliffs of Edom seemed out of reach of any army. “The pride of your heart has deceived you, O dwellers in the clefts of the rocks whose habitation is the heights” (Obadiah 1:3).",
+  "a": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+ },
+ "jh_ripon": {
+  "k": "art",
+  "f": "Ripon_Cathedral,_c15th_Misericords_22,_Jonah_is_thrown_overboard_-_geograph.org.uk_-_5935927.jpg",
+  "c": "Jonah thrown overboard into the mouth of the great fish, carved on a 15th-century misericord (a choir seat) in Ripon Cathedral, England. “At this, they picked up Jonah and cast him into the sea, and the raging sea grew calm” (Jonah 1:15).",
+  "n": "Jonah thrown overboard into the mouth of the great fish",
+  "d": "Jonah thrown overboard into the mouth of the great fish, carved on a 15th-century misericord (a choir seat) in Ripon Cathedral, England. “At this, they picked up Jonah and cast him into the sea, and the raging sea grew calm” (Jonah 1:15).",
+  "a": "Photo: Michael Garlick, CC BY-SA 2.0 / Wikimedia Commons"
+ },
+ "jh_lastman": {
+  "k": "art",
+  "f": "Pieter_Lastman_-_Jonah_and_the_Whale_-_Google_Art_Project.jpg",
+  "c": "Jonah and the Whale, by Pieter Lastman (1621, Museum Kunstpalast, Düsseldorf): the prophet is thrown out on the shore. “And the LORD commanded the fish, and it vomited Jonah onto dry land” (Jonah 2:10).",
+  "n": "Jonah and the Whale",
+  "d": "Jonah and the Whale, by Pieter Lastman (1621, Museum Kunstpalast, Düsseldorf): the prophet is thrown out on the shore. “And the LORD commanded the fish, and it vomited Jonah onto dry land” (Jonah 2:10).",
+  "a": "Pieter Lastman (1621), public domain / Wikimedia Commons"
+ },
+ "jh_dorejonah": {
+  "k": "art",
+  "f": "Dore_jonah.jpg",
+  "c": "Jonah preaching to the people of Nineveh, by Gustave Doré (1866), from his illustrated Bible. “Forty more days and Nineveh will be overturned!” (Jonah 3:4).",
+  "n": "Jonah preaching to the people of Nineveh",
+  "d": "Jonah preaching to the people of Nineveh, by Gustave Doré (1866), from his illustrated Bible. “Forty more days and Nineveh will be overturned!” (Jonah 3:4).",
+  "a": "Gustave Doré (1866), public domain / Wikimedia Commons"
+ },
+ "jh_heemskerck": {
+  "k": "art",
+  "f": "Maarten_van_Heemskerck_(Heemskerk_1498-Haarlem_1574)_-_Jonah_Under_His_Gourd_-_RCIN_405465_-_Royal_Collection.jpg",
+  "c": "Jonah Under His Gourd, by Maarten van Heemskerck (1561, Royal Collection), with Nineveh in the distance. “So the LORD God appointed a vine, and it grew up to provide shade over Jonah’s head” (Jonah 4:6).",
+  "n": "Jonah Under His Gourd",
+  "d": "Jonah Under His Gourd, by Maarten van Heemskerck (1561, Royal Collection), with Nineveh in the distance. “So the LORD God appointed a vine, and it grew up to provide shade over Jonah’s head” (Jonah 4:6).",
+  "a": "Maarten van Heemskerck (1561), public domain / Wikimedia Commons"
+ },
+ "jh_jaffa": {
+  "k": "now",
+  "f": "The_old_port_of_Jaffa_(4158583802).jpg",
+  "c": "The old port of Jaffa, the biblical Joppa, on the coast of Israel (2009). For centuries it was the harbour for Jerusalem. “He went down to Joppa and found a ship bound for Tarshish” (Jonah 1:3).",
+  "n": "The old port of Jaffa",
+  "d": "The old port of Jaffa, the biblical Joppa, on the coast of Israel (2009). For centuries it was the harbour for Jerusalem. “He went down to Joppa and found a ship bound for Tarshish” (Jonah 1:3).",
+  "a": "Photo: Alistair from Montreal, CC BY-SA 2.0 / Wikimedia Commons"
+ },
+ "jh_sarcophagus": {
+  "k": "dig",
+  "f": "Fronte_del_sarcofago_di_giona,_280-300_dc.,_da_necropoli_vaticana_01.JPG",
+  "c": "The front of a Christian sarcophagus from the Vatican necropolis (about AD 280-300, Museo Pio Cristiano), carved with the story of Jonah: thrown to the sea monster, cast up on land and resting under the vine. Early Christians saw in it a picture of resurrection. “But You raised my life from the pit, O LORD my God!” (Jonah 2:6).",
+  "n": "The front of a Christian sarcophagus from the Vatican necrop",
+  "d": "The front of a Christian sarcophagus from the Vatican necropolis (about AD 280-300, Museo Pio Cristiano), carved with the story of Jonah: thrown to the sea monster, cast up on land and resting under the vine. Early Christians saw in it a picture of resurrection. “But You raised my life from the pit, O LORD my God!” (Jonah 2:6).",
+  "a": "Photo: Sailko, CC BY 3.0 / Wikimedia Commons"
+ },
+ "jh_mashki": {
+  "k": "dig",
+  "f": "Nineveh_-_Mashki_Gate.jpg",
+  "c": "The Mashki Gate of Nineveh, a rebuilt gate in the city wall at Mosul, Iraq (2014). It was demolished in 2016 and is being restored. “Now Nineveh was an exceedingly great city, requiring a three-day journey” (Jonah 3:3).",
+  "n": "The Mashki Gate of Nineveh",
+  "d": "The Mashki Gate of Nineveh, a rebuilt gate in the city wall at Mosul, Iraq (2014). It was demolished in 2016 and is being restored. “Now Nineveh was an exceedingly great city, requiring a three-day journey” (Jonah 3:3).",
+  "a": "Photo: Omar Siddeeq Yousif, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "jh_ricinus": {
+  "k": "now",
+  "f": "Ricinus_March_2010-1.jpg",
+  "c": "Leaves and flowers of the castor-oil plant (Ricinus communis), a fast-growing shrub with broad leaves, often suggested as Jonah’s plant. “It sprang up in a night and perished in a night” (Jonah 4:10).",
+  "n": "Leaves and flowers of the castor-oil plant ",
+  "d": "Leaves and flowers of the castor-oil plant (Ricinus communis), a fast-growing shrub with broad leaves, often suggested as Jonah’s plant. “It sprang up in a night and perished in a night” (Jonah 4:10).",
+  "a": "Photo: Alvesgaspar, CC BY-SA 3.0 / Wikimedia Commons"
+ },
+ "mc_gracanica": {
+  "k": "art",
+  "f": "Prophet_Micah,_main_dome,_GRACANICA_4_IMG_7958.jpg",
+  "c": "The prophet Micah, a fresco in the main dome of Gračanica monastery, Kosovo (about 1320). “Hear, O peoples, all of you; listen, O earth, and everyone in it!” (Micah 1:2).",
+  "n": "The prophet Micah",
+  "d": "The prophet Micah, a fresco in the main dome of Gračanica monastery, Kosovo (about 1320). “Hear, O peoples, all of you; listen, O earth, and everyone in it!” (Micah 1:2).",
+  "a": "Photo: BLAGO Fund, CC BY 4.0 / Wikimedia Commons"
+ },
+ "mc_tissotmicah": {
+  "k": "art",
+  "f": "Micah_by_James_Tissot.jpg",
+  "c": "Micah, a gouache by James Tissot (about 1896-1902, Jewish Museum, New York). “Woe to those who devise iniquity and plot evil on their beds!” (Micah 2:1).",
+  "n": "Micah",
+  "d": "Micah, a gouache by James Tissot (about 1896-1902, Jewish Museum, New York). “Woe to those who devise iniquity and plot evil on their beds!” (Micah 2:1).",
+  "a": "James Tissot (about 1896-1902), public domain / Wikimedia Commons"
+ },
+ "mc_gallemicah": {
+  "k": "art",
+  "f": "Micha_Icones_Prophetarum_Veteris_Testamenti_(serietitel),_RP-P-1963-219.jpg",
+  "c": "Micah, engraved by Cornelis Galle I after Jan van der Straet (Antwerp, 1613, Rijksmuseum), from a series of the prophets. “As for me, however, I am filled with power by the Spirit of the LORD, with justice and courage” (Micah 3:8).",
+  "n": "Micah",
+  "d": "Micah, engraved by Cornelis Galle I after Jan van der Straet (Antwerp, 1613, Rijksmuseum), from a series of the prophets. “As for me, however, I am filled with power by the Spirit of the LORD, with justice and courage” (Micah 3:8).",
+  "a": "Cornelis Galle I after Jan van der Straet (1613), Rijksmuseum, public domain (CC0) / Wikimedia Commons"
+ },
+ "mc_tissotmicahd": {
+  "k": "art",
+  "f": "Tissot_Drawing_409_Micah_Micah_4_1_for_Brunoff_396_Michée.jpg",
+  "c": "Micah, a pen-and-ink study by James Tissot (1902) for his Old Testament series, drawn for Micah 4:1. “In the last days the mountain of the house of the LORD will be established as the chief of the mountains” (Micah 4:1).",
+  "n": "Micah",
+  "d": "Micah, a pen-and-ink study by James Tissot (1902) for his Old Testament series, drawn for Micah 4:1. “In the last days the mountain of the house of the LORD will be established as the chief of the mountains” (Micah 4:1).",
+  "a": "James Tissot (1902), public domain / Wikimedia Commons"
+ },
+ "mc_magiherod": {
+  "k": "art",
+  "f": "Magi_&_Herod_Codex_Aureus_Epternacensis.jpg",
+  "c": "The Magi before King Herod, in the Golden Gospels of Echternach (about 1030-50, Germanisches Nationalmuseum, Nuremberg). Herod’s scholars answered from Micah that the Messiah would be born in Bethlehem. “But you, Bethlehem Ephrathah, who are small among the clans of Judah, out of you will come forth for Me One to be ruler over Israel” (Micah 5:2).",
+  "n": "The Magi before King Herod",
+  "d": "The Magi before King Herod, in the Golden Gospels of Echternach (about 1030-50, Germanisches Nationalmuseum, Nuremberg). Herod’s scholars answered from Micah that the Messiah would be born in Bethlehem. “But you, Bethlehem Ephrathah, who are small among the clans of Judah, out of you will come forth for Me One to be ruler over Israel” (Micah 5:2).",
+  "a": "Echternach illuminators (11th century), public domain / Wikimedia Commons"
+ },
+ "mc_iconmicah": {
+  "k": "art",
+  "f": "Micah_(Annunciation_cathedral_in_Moscow).jpg",
+  "c": "The prophet Micah, a detail of a mid-16th-century icon in the Cathedral of the Annunciation, Moscow Kremlin. “He has shown you, O man, what is good” (Micah 6:8).",
+  "n": "The prophet Micah",
+  "d": "The prophet Micah, a detail of a mid-16th-century icon in the Cathedral of the Annunciation, Moscow Kremlin. “He has shown you, O man, what is good” (Micah 6:8).",
+  "a": "Russian icon painter (mid-16th century), public domain / Wikimedia Commons"
+ },
+ "mc_doremicah": {
+  "k": "art",
+  "f": "139.Micah_Exhorts_the_Israelites_to_Repent.jpg",
+  "c": "Micah Exhorts the Israelites to Repent, by Gustave Doré (1866), from his illustrated Bible. “But as for me, I will look to the LORD; I will wait for the God of my salvation” (Micah 7:7).",
+  "n": "Micah Exhorts the Israelites to Repent",
+  "d": "Micah Exhorts the Israelites to Repent, by Gustave Doré (1866), from his illustrated Bible. “But as for me, I will look to the LORD; I will wait for the God of my salvation” (Micah 7:7).",
+  "a": "Gustave Doré (1866), public domain / Wikimedia Commons"
+ },
+ "mc_lachish": {
+  "k": "dig",
+  "f": "Lachish_Relief,_British_Museum.jpg",
+  "c": "Families of Lachish leave their town with their belongings after the Assyrian siege of 701 BC: part of the Lachish reliefs from Sennacherib’s palace at Nineveh (British Museum). Micah’s home lay close by. “Harness your chariot horses, O dweller of Lachish” (Micah 1:13).",
+  "n": "Families of Lachish leave their town with their belongings a",
+  "d": "Families of Lachish leave their town with their belongings after the Assyrian siege of 701 BC: part of the Lachish reliefs from Sennacherib’s palace at Nineveh (British Museum). Micah’s home lay close by. “Harness your chariot horses, O dweller of Lachish” (Micah 1:13).",
+  "a": "Photo: Mike Peel, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "mc_flock": {
+  "k": "now",
+  "f": "Shepherd_with_flock_near_Bethlehem._LOC_matpc.14106.jpg",
+  "c": "A shepherd with his flock in the Judean hills, in an early 20th-century photograph (Matson Collection). “I will bring them together like sheep in a pen, like a flock in the midst of its pasture” (Micah 2:12).",
+  "n": "A shepherd with his flock in the Judean hills",
+  "d": "A shepherd with his flock in the Judean hills, in an early 20th-century photograph (Matson Collection). “I will bring them together like sheep in a pen, like a flock in the midst of its pasture” (Micah 2:12).",
+  "a": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+ },
+ "mc_plough": {
+  "k": "now",
+  "f": "Kefr_et_Tur,_the_village_on_the_summit_of_Olivet,_from_the_so-called_\"Crusaders'_Field,\"_where_an_ox_and_an_ass_yoked_together_are_dragging_a_primitive_plough_(NYPL_b10607452-80316).jpg",
+  "c": "A primitive plough pulled by an ox and a donkey, in a 19th-century print. Micah warned that the holy city would become farmland. “Therefore, because of you, Zion will be plowed like a field” (Micah 3:12).",
+  "n": "A primitive plough pulled by an ox and a donkey",
+  "d": "A primitive plough pulled by an ox and a donkey, in a 19th-century print. Micah warned that the holy city would become farmland. “Therefore, because of you, Zion will be plowed like a field” (Micah 3:12).",
+  "a": "Picturesque Palestine (1881), New York Public Library, public domain / Wikimedia Commons"
+ },
+ "mc_fig": {
+  "k": "now",
+  "f": "Fig_tree,_Jerusalem.jpg",
+  "c": "A fig tree in Jerusalem (2016). A vine and a fig tree of one’s own were a picture of peace and plenty. “And each man will sit under his own vine and under his own fig tree, with no one to frighten him” (Micah 4:4).",
+  "n": "A fig tree in Jerusalem ",
+  "d": "A fig tree in Jerusalem (2016). A vine and a fig tree of one’s own were a picture of peace and plenty. “And each man will sit under his own vine and under his own fig tree, with no one to frighten him” (Micah 4:4).",
+  "a": "Photo: יעל י, CC BY-SA 4.0 / Wikimedia Commons"
+ },
+ "mc_bethlehem": {
+  "k": "now",
+  "f": "Bethlehem_and_surroundings._General_view_of_Bethlehem._LOC_matpc.00970.jpg",
+  "c": "Bethlehem, in an early 20th-century photograph (Matson Collection). The small town was the home of David and, as Micah foretold, the birthplace of the Messiah. “One whose origins are of old, from the days of eternity” (Micah 5:2).",
+  "n": "Bethlehem",
+  "d": "Bethlehem, in an early 20th-century photograph (Matson Collection). The small town was the home of David and, as Micah foretold, the birthplace of the Messiah. “One whose origins are of old, from the days of eternity” (Micah 5:2).",
+  "a": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+ },
+ "mc_weights": {
+  "k": "dig",
+  "f": "Judaean_weights._Israel_Museum,_Jerusalem.JPG",
+  "c": "Stone weights from the kingdom of Judah (Israel Museum, Jerusalem), marked for the shekel and its parts. A merchant could cheat with weights that were too heavy or too light. “Can I excuse dishonest scales or bags of false weights?” (Micah 6:11).",
+  "n": "Stone weights from the kingdom of Judah ",
+  "d": "Stone weights from the kingdom of Judah (Israel Museum, Jerusalem), marked for the shekel and its parts. A merchant could cheat with weights that were too heavy or too light. “Can I excuse dishonest scales or bags of false weights?” (Micah 6:11).",
+  "a": "Photo: Chamberi, CC BY-SA 3.0 / Wikimedia Commons"
+ },
+ "mc_sea": {
+  "k": "now",
+  "f": "20160427_April_2016_in_Israel_50.jpg",
+  "c": "Evening over the Mediterranean Sea from the coast of Israel (2016). “He will again have compassion on us; He will vanquish our iniquities. You will cast out all our sins into the depths of the sea” (Micah 7:19).",
+  "n": "Evening over the Mediterranean Sea from the coast of Israel ",
+  "d": "Evening over the Mediterranean Sea from the coast of Israel (2016). “He will again have compassion on us; He will vanquish our iniquities. You will cast out all our sins into the depths of the sea” (Micah 7:19).",
+  "a": "Photo: Rakoon, CC0 / Wikimedia Commons"
  }
 }
