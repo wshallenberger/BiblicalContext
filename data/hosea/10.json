@@ -145,19 +145,19 @@
     {
      "h": "Prosperity under Jeroboam II",
      "t": "Israel’s wealth grew in the 8th century BC (Amos 6:4-6).",
-     "src": "tobd-Jeroboam"
+     "src": "isbe-jeroboam"
     },
     {
      "h": "Samaria’s king",
      "t": "Hoshea, the last king, was taken prisoner by Assyria about 724 BC.",
-     "src": "tobd-Samaria"
+     "src": "isbe-samaria-city-of"
     }
    ],
    "customs": [
     {
      "h": "Threshing heifers",
      "t": "Allowed to eat while they worked.",
-     "src": "tobd-Heifer"
+     "src": "isbe-heifer"
     },
     {
      "h": "Breaking fallow ground",
@@ -167,7 +167,7 @@
     {
      "h": "Sacred pillars",
      "t": "Standing stones at shrines.",
-     "src": "bsb-hosea-10"
+     "src": "isbe-plain-of-the-pillar"
     }
    ],
    "archaeology": [
@@ -266,7 +266,7 @@
    "credit": "Picturesque Palestine (1881), New York Public Library, public domain / Wikimedia Commons"
   },
   "src": {
-   "author": "tobd-HoseaBookof",
+   "author": "isbe-hosea",
    "audience": "tobd-HoseaBookof",
    "timelineImmediate": "bsb-hosea-10",
    "timelineBible": "bsb-hosea-10",

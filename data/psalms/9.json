@@ -166,7 +166,7 @@
     {
      "h": "Psalm numbering",
      "t": "Greek and Latin Bibles join Psalms 9 and 10.",
-     "src": "tobd-PsalmsBookof"
+     "src": "isbe-psalms-book-of"
     },
     {
      "h": "Nations around Israel",
@@ -183,7 +183,7 @@
     {
      "h": "City gates",
      "t": "Praise declared in the gates of Zion (v.14).",
-     "src": "bsb-psalms-9"
+     "src": "isbe-fortification-fort-fortified-cities-fortress"
     }
    ],
    "archaeology": [
@@ -265,7 +265,7 @@
    "timelineImmediate": "bsb-psalms-9",
    "timelineBible": "bsb-psalms-9",
    "setting": "tobd-Jerusalem",
-   "custom": "bsb-psalms-9"
+   "custom": "isbe-poetry-hebrew"
   }
  }
 }

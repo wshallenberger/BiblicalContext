@@ -142,14 +142,14 @@
     {
      "h": "Uzziah’s leprosy",
      "t": "He lived his last years in a separate house (2 Kings 15:5).",
-     "src": "tobd-Uzziah"
+     "src": "isbe-uzziah-(azariah)"
     }
    ],
    "customs": [
     {
      "h": "Covering the face",
      "t": "A sign of reverence before a king or God.",
-     "src": "tobd-CoveringoftheHead"
+     "src": "isbe-face"
     },
     {
      "h": "Coals from the altar",
@@ -234,7 +234,7 @@
   },
   "src": {
    "author": "tobd-IsaiahBookof",
-   "audience": "tobd-IsaiahBookof",
+   "audience": "isbe-isaiah-1-7",
    "timelineImmediate": "bsb-isaiah-6",
    "timelineBible": "bsb-isaiah-6",
    "setting": "tobd-Jerusalem",

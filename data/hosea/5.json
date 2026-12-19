@@ -167,14 +167,14 @@
     {
      "h": "Alarm signals",
      "t": "Trumpets blown from hill towns.",
-     "src": "bsb-hosea-5"
+     "src": "isbe-alarm"
     }
    ],
    "archaeology": [
     {
      "h": "Tiglath-pileser’s annals",
      "t": "Assyrian annals list Menahem of Samaria paying tribute about 738 BC.",
-     "src": "tobd-TiglathPileser"
+     "src": "isbe-tiglath-pileser"
     },
     {
      "h": "The Black Obelisk",
@@ -282,7 +282,7 @@
    "credit": "Photo: Osama Shukir Muhammed Amin, CC BY-SA 4.0 / Wikimedia Commons"
   },
   "src": {
-   "author": "tobd-HoseaBookof",
+   "author": "isbe-hosea",
    "audience": "tobd-HoseaBookof",
    "timelineImmediate": "bsb-hosea-5",
    "timelineBible": "bsb-hosea-5",

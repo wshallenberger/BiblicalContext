@@ -6,7 +6,7 @@
   'use strict';
   var REG = null, regP = null, PICS = null, picsP = null, BOOK = {}, bookP = {};
   var CHK_KEY = 'db_srccheck_v1';
-  var SHORT = { 'Tyndale Open Bible Dictionary': 'Tyndale Bible Dictionary', 'The Bible (Berean Standard Bible)': 'The Bible', 'STEPBible (TBESG lexicon)': 'Abbott-Smith lexicon' };
+  var SHORT = { 'Tyndale Open Bible Dictionary': 'Tyndale Bible Dictionary', 'International Standard Bible Encyclopedia (1915)': 'Bible Encyclopedia (ISBE, 1915)', 'The Bible (Berean Standard Bible)': 'The Bible', 'STEPBible (TBESG lexicon)': 'Abbott-Smith lexicon' };
   var CATS = ['Archaeology', 'History', 'Customs', 'Background', 'Setting', 'Scripture', 'Words', 'Pictures'];
   var state = { q: '', cat: 'All', shown: 40 };
 

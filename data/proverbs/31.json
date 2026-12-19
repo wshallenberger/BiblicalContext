@@ -209,7 +209,7 @@
     {
      "h": "Queen mothers",
      "t": "Kings’ mothers had real influence (1 Kings 2:19).",
-     "src": "tobd-Queen"
+     "src": "isbe-queen-mother"
     },
     {
      "h": "Household trade",
@@ -221,7 +221,7 @@
     {
      "h": "Spinning",
      "t": "Wool and flax spun with distaff and spindle.",
-     "src": "tobd-SpinnerSpinning"
+     "src": "isbe-spinning"
     },
     {
      "h": "The acrostic",
@@ -321,7 +321,7 @@
   },
   "src": {
    "author": "tobd-ProverbsBookof",
-   "audience": "tobd-ProverbsBookof",
+   "audience": "isbe-proverb",
    "timelineImmediate": "bsb-proverbs-31",
    "timelineBible": "bsb-proverbs-31",
    "setting": "tobd-Massa",

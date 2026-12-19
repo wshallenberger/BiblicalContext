@@ -177,7 +177,7 @@
     {
      "h": "Lepers outside the gate",
      "t": "Excluded from the city.",
-     "src": "tobd-LeperLeprosy"
+     "src": "isbe-leper-leprosy"
     },
     {
      "h": "The gate market",
@@ -187,7 +187,7 @@
     {
      "h": "Seah and shekel",
      "t": "Measures of grain and silver.",
-     "src": "tobd-HalfShekelTax"
+     "src": "isbe-shekel"
     }
    ],
    "archaeology": [

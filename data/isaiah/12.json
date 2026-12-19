@@ -121,12 +121,12 @@
     {
      "h": "Drawing water",
      "t": "A daily chore, here turned into a picture of joy.",
-     "src": "bsb-isaiah-12"
+     "src": "isbe-drawer-of-water"
     },
     {
      "h": "Songs of victory",
      "t": "Sung after deliverance, like the songs of Moses and Miriam.",
-     "src": "tobd-DeborahSongof"
+     "src": "isbe-moses-song-of"
     }
    ],
    "archaeology": [
@@ -215,7 +215,7 @@
   },
   "src": {
    "author": "tobd-IsaiahBookof",
-   "audience": "tobd-IsaiahBookof",
+   "audience": "isbe-isaiah-1-7",
    "timelineImmediate": "bsb-isaiah-12",
    "timelineBible": "bsb-isaiah-12",
    "setting": "tobd-IsaiahBookof",
