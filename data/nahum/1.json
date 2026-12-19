@@ -1,0 +1,290 @@
+{
+ "book": "Nahum",
+ "chapter": 1,
+ "title": "The LORD Is Good, a Stronghold",
+ "translation": "BSB",
+ "verses": [
+  {
+   "num": 1,
+   "text": "This is the burden against Nineveh, the book of the vision of Nahum the Elkoshite:"
+  },
+  {
+   "num": 2,
+   "text": "The LORD is a jealous and avenging God; the LORD is avenging and full of wrath. The LORD takes vengeance on His foes and reserves wrath for His enemies."
+  },
+  {
+   "num": 3,
+   "text": "The LORD is slow to anger and great in power; the LORD will by no means leave the guilty unpunished. His path is in the whirlwind and storm, and clouds are the dust beneath His feet."
+  },
+  {
+   "num": 4,
+   "text": "He rebukes the sea and dries it up; He makes all the rivers run dry. Bashan and Carmel wither, and the flower of Lebanon wilts."
+  },
+  {
+   "num": 5,
+   "text": "The mountains quake before Him, and the hills melt away; the earth trembles at His presence— the world and all its dwellers."
+  },
+  {
+   "num": 6,
+   "text": "Who can withstand His indignation? Who can endure His burning anger? His wrath is poured out like fire; even rocks are shattered before Him."
+  },
+  {
+   "num": 7,
+   "text": "The LORD is good, a stronghold in the day of distress; He cares for those who trust in Him."
+  },
+  {
+   "num": 8,
+   "text": "But with an overwhelming flood He will make an end of Nineveh and pursue His enemies into darkness."
+  },
+  {
+   "num": 9,
+   "text": "Whatever you plot against the LORD, He will bring to an end. Affliction will not rise up a second time."
+  },
+  {
+   "num": 10,
+   "text": "For they will be entangled as with thorns and consumed like the drink of a drunkard— like stubble that is fully dry."
+  },
+  {
+   "num": 11,
+   "text": "From you, O Nineveh, comes forth a plotter of evil against the LORD, a counselor of wickedness."
+  },
+  {
+   "num": 12,
+   "text": "This is what the LORD says: \"Though they are allied and numerous, yet they will be cut down and pass away. Though I have afflicted you, O Judah, I will afflict you no longer."
+  },
+  {
+   "num": 13,
+   "text": "For I will now break their yoke from your neck and tear away your shackles.\""
+  },
+  {
+   "num": 14,
+   "text": "The LORD has issued a command concerning you, O Nineveh: \"There will be no descendants to carry on your name. I will cut off the carved image and cast idol from the house of your gods; I will prepare your grave, for you are contemptible.\""
+  },
+  {
+   "num": 15,
+   "text": "Look to the mountains— the feet of one who brings good news, who proclaims peace! Celebrate your feasts, O Judah; fulfill your vows. For the wicked will never again march through you; they will be utterly cut off."
+  }
+ ],
+ "context": {
+  "author": "Nahum the Elkoshite, a prophet of Judah. He wrote after Assyria sacked Thebes in Egypt (663 BC) and before Nineveh fell to the Babylonians and Medes in 612 BC, probably in the reign of Josiah. His name means ‘comfort.’",
+  "genre": "Prophetic oracle against Nineveh (Nahum 1-3)",
+  "audience": "Judah, under the shadow of Assyria",
+  "mapLabel": "ASSYRIA AND JUDAH",
+  "setting": "Nahum’s book is “the burden against Nineveh” (v.1), the capital of Assyria, which had destroyed Israel and terrorised Judah for a century. It opens with a hymn to God as the just Judge: “The LORD is a jealous and avenging God” (v.2), yet “The LORD is slow to anger and great in power; the LORD will by no means leave the guilty unpunished” (v.3). Storm, sea and mountains tremble at His coming: “Who can withstand His indignation?” (v.6). Then, in the middle of the storm, comfort: “The LORD is good, a stronghold in the day of distress; He cares for those who trust in Him” (v.7). Nineveh will be ended by an overwhelming flood (v.8). To Judah God says, “For I will now break their yoke from your neck and tear away your shackles” (v.13). The chapter ends with a messenger running over the hills with the news: “Look to the mountains— the feet of one who brings good news, who proclaims peace!” (v.15).",
+  "custom": "The opening hymn is partly an acrostic, each line beginning with the next letter of the Hebrew alphabet. God’s ‘jealousy’ is the zeal of a husband for his covenant partner, not petty envy. Assyrian kings placed heavy yokes of tribute on conquered nations; Judah paid tribute from Ahaz to Manasseh. Elkosh, Nahum’s home, is unknown; some link it with Capernaum (‘village of Nahum’) in Galilee.",
+  "timelineImmediate": "Chapter 2 begins, “One who scatters advances against you, O Nineveh. Guard the fortress!” (Nahum 2:1).",
+  "timelineBible": "Verse 3 echoes God’s words to Moses, “slow to anger” yet not leaving the guilty unpunished (Exodus 34:6-7), the same words that made Jonah angry when God spared Nineveh a century before (Jonah 4:2). Isaiah uses the same picture: “How beautiful on the mountains are the feet of those who bring good news” (Isaiah 52:7), and Paul applies it to preachers of the gospel (Romans 10:15). The psalmist sings, “God is our refuge and strength, an ever-present help in times of trouble” (Psalm 46:1).",
+  "translation": [
+   {
+    "english": "jealous",
+    "greek": "קַנּוֹא (qanno)",
+    "verseRef": "v.2",
+    "meaning": "Jealous, zealous for what rightly belongs to Him.",
+    "gloss": "Jealous",
+    "strongs": "H7072",
+    "lang": "Hebrew"
+   },
+   {
+    "english": "stronghold",
+    "greek": "מָעוֹז (maoz)",
+    "verseRef": "v.7",
+    "meaning": "A place of safety, fortress, refuge.",
+    "gloss": "Stronghold",
+    "strongs": "H4581",
+    "lang": "Hebrew"
+   },
+   {
+    "english": "brings good news",
+    "greek": "בָּשַׂר (basar)",
+    "verseRef": "v.15",
+    "meaning": "To bring good news, announce glad tidings.",
+    "gloss": "To bring news",
+    "strongs": "H1319",
+    "lang": "Hebrew"
+   }
+  ],
+  "gospelParallels": [
+   {
+    "ref": "Romans 10:13-15",
+    "note": "Beautiful feet that bring good news."
+   },
+   {
+    "ref": "Romans 12:17-21",
+    "note": "Leave room for God’s wrath."
+   },
+   {
+    "ref": "2 Thessalonians 1:5-8",
+    "note": "God will repay those who afflict."
+   }
+  ],
+  "otBackground": [
+   {
+    "ref": "Exodus 34:6-7",
+    "note": "Slow to anger, yet just."
+   },
+   {
+    "ref": "Isaiah 52:7-10",
+    "note": "The feet of those who bring good news."
+   },
+   {
+    "ref": "Jonah 3:10",
+    "note": "Nineveh spared a century earlier."
+   }
+  ],
+  "mapCoords": {
+   "lat": 36.359,
+   "lng": 43.152,
+   "zoom": 6,
+   "placeName": "Nineveh, capital of Assyria"
+  },
+  "overview": {
+   "summary": "Nahum announces God’s judgment on Nineveh. The LORD is jealous and avenging, slow to anger but sure to punish the guilty, and all creation trembles before Him. Yet He is good, a stronghold for those who trust Him. He will make an end of Nineveh, break Assyria’s yoke from Judah, and a messenger brings the good news of peace.",
+   "settingLine": "Judah, longing to be free of Assyria, about 650-615 BC.",
+   "placeName": "Nineveh, capital of Assyria",
+   "history": [
+    {
+     "h": "Assyria",
+     "t": "The empire that destroyed Samaria in 722 BC and besieged Jerusalem in 701 BC."
+    },
+    {
+     "h": "Tribute",
+     "t": "Judah paid heavy tribute to Assyria for much of the 7th century BC."
+    }
+   ],
+   "customs": [
+    {
+     "h": "Acrostic poem",
+     "t": "Lines beginning with successive letters of the alphabet."
+    },
+    {
+     "h": "Yoke and shackles",
+     "t": "Pictures of a subject nation."
+    },
+    {
+     "h": "Herald on the hills",
+     "t": "A runner bringing news from the battlefield."
+    }
+   ],
+   "archaeology": [
+    {
+     "h": "Esarhaddon’s treaties",
+     "t": "Assyrian vassal treaties bound subject kings by fearsome oaths."
+    },
+    {
+     "h": "Prism of Esarhaddon",
+     "t": "Lists Manasseh of Judah among the kings who sent building materials to Nineveh."
+    }
+   ],
+   "discussion": "“The LORD is good, a stronghold in the day of distress” (v.7). What does it mean to me that God is both just and a refuge?",
+   "book": "The book of Nahum · 3 chapters. A poem of judgment on Nineveh, capital of cruel Assyria, and good news for Judah: “The LORD is good, a stronghold in the day of distress” (Nahum 1:7).",
+   "author": "Nahum the Elkoshite",
+   "genre": "Prophecy against a nation, in vivid poetry",
+   "audience": "Judah, oppressed for a century by Assyria",
+   "refNotes": {
+    "Jonah 3:10": "Nineveh’s earlier repentance",
+    "Isaiah 52:7-10": "The herald on the mountains",
+    "Psalm 46:1-3": "God our refuge in trouble"
+   },
+   "peoplePlaces": [
+    {
+     "n": "Nahum the Elkoshite",
+     "d": "The prophet"
+    },
+    {
+     "n": "Nineveh",
+     "d": "Assyria’s capital"
+    },
+    {
+     "n": "Judah",
+     "d": "Freed from the yoke"
+    }
+   ],
+   "timeline": [
+    {
+     "when": "v.1-8",
+     "label": "The LORD, avenging and good"
+    },
+    {
+     "when": "v.9-14",
+     "label": "Nineveh’s end, Judah’s release"
+    },
+    {
+     "when": "v.15",
+     "label": "Good news on the mountains"
+    }
+   ]
+  },
+  "biblePlaces": [
+   {
+    "name": "Nineveh, capital of Assyria",
+    "lat": 36.359,
+    "lng": 43.152,
+    "verses": [
+     1,
+     8,
+     11,
+     14
+    ],
+    "slug": "nineveh"
+   },
+   {
+    "name": "Elkosh (location unknown; one tradition places it at Capernaum)",
+    "lat": 32.88,
+    "lng": 35.57,
+    "verses": [
+     1
+    ],
+    "slug": "elkosh"
+   },
+   {
+    "name": "Bashan (the Golan)",
+    "lat": 32.95,
+    "lng": 35.8,
+    "verses": [
+     4
+    ],
+    "slug": "bashan"
+   },
+   {
+    "name": "Mount Carmel",
+    "lat": 32.669,
+    "lng": 35.087,
+    "verses": [
+     4
+    ],
+    "slug": "mount-carmel"
+   },
+   {
+    "name": "Lebanon",
+    "lat": 34.24,
+    "lng": 36.05,
+    "verses": [
+     4
+    ],
+    "slug": "lebanon"
+   },
+   {
+    "name": "Jerusalem",
+    "lat": 31.7735,
+    "lng": 35.2357,
+    "verses": [
+     15
+    ],
+    "slug": "jerusalem"
+   }
+  ],
+  "biblePlacesCredit": "Place positions are approximate.",
+  "biblePlacesRadius": 0.8,
+  "sparkNotes": "The LORD is a jealous and avenging God; the LORD is avenging and full of wrath. The LORD takes vengeance on His foes and reserves wrath for His enemies. The LORD is slow to anger and great in power; the LORD will by no means leave the guilty unpunished. His path is in the whirlwind and storm, and clouds are the dust beneath His feet. The LORD is good, a stronghold in the day of distress; He cares for those who trust in Him. But with an overwhelming flood He will make an end of Nineveh and pursue His enemies into darkness. Whatever you plot against the LORD, He will bring to an end. Affliction will not rise up a second time. For I will now break their yoke from your neck and tear away your shackles. Look to the mountains— the feet of one who brings good news, who proclaims peace! Celebrate your feasts, O Judah; fulfill your vows. For the wicked will never again march through you; they will be utterly cut off.",
+  "historicalImage": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tissot_Drawing_410_Nahum_Nahum_1_9_for_Brunoff_397_Nahum.jpg",
+   "caption": "Nahum, a pen-and-ink study by James Tissot (1902) for his Old Testament series, drawn for Nahum 1:9. “Whatever you plot against the LORD, He will bring to an end” (Nahum 1:9).",
+   "credit": "James Tissot (1902), public domain / Wikimedia Commons"
+  },
+  "currentImage": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nergal_gate_in_Nineveh.JPG",
+   "caption": "The rebuilt Nergal Gate in the walls of Nineveh, at Mosul in Iraq (2008). Sennacherib surrounded his capital with a wall about 12 km long; it still fell in 612 BC. “But with an overwhelming flood He will make an end of Nineveh” (Nahum 1:8).",
+   "credit": "JoAnn S. Makinano, U.S. Air Force, public domain / Wikimedia Commons"
+  }
+ }
+}
