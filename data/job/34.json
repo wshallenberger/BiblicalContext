@@ -232,27 +232,32 @@
    "history": [
     {
      "h": "Unaccountable kings",
-     "t": "Few ancient rulers answered to anyone."
+     "t": "Few ancient rulers answered to anyone.",
+     "src": "bsb-job-34"
     },
     {
      "h": "The cry of the poor",
-     "t": "Laws protected the weak in principle."
+     "t": "Laws protected the weak in principle.",
+     "src": "bsb-job-34"
     }
    ],
    "customs": [
     {
      "h": "“Far be it!”",
-     "t": "An oath-like denial."
+     "t": "An oath-like denial.",
+     "src": "bsb-job-34"
     },
     {
      "h": "Clapping hands",
-     "t": "A gesture of scorn."
+     "t": "A gesture of scorn.",
+     "src": "bsb-job-34"
     }
    ],
    "archaeology": [
     {
      "h": "Law codes",
-     "t": "Hammurabi claimed to give justice to the orphan and widow."
+     "t": "Hammurabi claimed to give justice to the orphan and widow.",
+     "src": "tobd-CriminalLawandPunishment"
     },
     {
      "h": "Royal inscriptions",
@@ -313,12 +318,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Blake_-_Book_of_Job,_Plate_12,_The_Wrath_of_Elihu_-_B1978.43.1514_-_Yale_Center_for_British_Art.jpg",
    "caption": "The Wrath of Elihu, by William Blake (1825, Plate 12). The young Elihu speaks under the night sky: “I am young in years, while you are old” (Job 32:6).",
-   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 12, Yale Center for British Art, public domain / Wikimedia Commons"
+   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 12, Yale Center for British Art, CC0 / Wikimedia Commons"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_an_Asiatic_lion_at_Gir_National_Park_02.jpg",
    "caption": "An Asiatic lion, the kind once found from Arabia to India. “Can you hunt the prey for a lioness?” (Job 38:39).",
    "credit": "Photo: Rohit Sharma, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-34",
+   "timelineBible": "bsb-job-34",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-job-34"
   }
  }
 }

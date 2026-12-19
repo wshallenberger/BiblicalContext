@@ -184,27 +184,32 @@
    "history": [
     {
      "h": "Gilgal",
-     "t": "Israel’s first camp in the land (Joshua 4:19)."
+     "t": "Israel’s first camp in the land (Joshua 4:19).",
+     "src": "tobd-Gilgal"
     },
     {
      "h": "The deliverers",
-     "t": "Gideon, Barak, Jephthah and Samuel."
+     "t": "Gideon, Barak, Jephthah and Samuel.",
+     "src": "tobd-DeliveranceDeliverer"
     }
    ],
    "customs": [
     {
      "h": "A public accounting",
-     "t": "A leader’s honesty witnessed."
+     "t": "A leader’s honesty witnessed.",
+     "src": "bsb-1-samuel-12"
     },
     {
      "h": "Rain at harvest",
-     "t": "Rare and harmful in the dry season."
+     "t": "Rare and harmful in the dry season.",
+     "src": "tobd-LatterRain"
     }
    ],
    "archaeology": [
     {
      "h": "Gilgal",
-     "t": "Its site near Jericho is not certain."
+     "t": "Its site near Jericho is not certain.",
+     "src": "tobd-Gilgal"
     },
     {
      "h": "Threshing season",
@@ -271,6 +276,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PikiWiki_Israel_38200_Agriculture_in_Israel.JPG",
    "caption": "Ripe wheat in Israel in June. The wheat harvest comes in early summer, when rain almost never falls, which is why thunder and rain at Samuel’s word frightened the people: “Is it not the wheat harvest today?” (1 Samuel 12:17).",
    "credit": "Photo: Zachi Dvira, CC BY 2.5 / PikiWiki Israel / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-samuel-12",
+   "timelineBible": "bsb-1-samuel-12",
+   "setting": "tobd-SamuelBooksofFirstandSecond",
+   "custom": "bsb-joshua-4"
   }
  }
 }

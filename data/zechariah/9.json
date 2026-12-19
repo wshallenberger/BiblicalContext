@@ -152,35 +152,42 @@
    "history": [
     {
      "h": "Alexander the Great",
-     "t": "Took Tyre and Gaza in 332 BC, matching verses 1-8."
+     "t": "Took Tyre and Gaza in 332 BC, matching verses 1-8.",
+     "src": "tobd-Alexander"
     },
     {
      "h": "Triumphal entry",
-     "t": "Jesus rode into Jerusalem on a donkey about AD 30."
+     "t": "Jesus rode into Jerusalem on a donkey about AD 30.",
+     "src": "tobd-TriumphalEntry"
     }
    ],
    "customs": [
     {
      "h": "Donkey",
-     "t": "The mount of a king in peace."
+     "t": "The mount of a king in peace.",
+     "src": "tobd-Donkey"
     },
     {
      "h": "Cisterns",
-     "t": "Empty pits used as prisons."
+     "t": "Empty pits used as prisons.",
+     "src": "tobd-Cistern"
     },
     {
      "h": "Sprinkling bowls",
-     "t": "Bowls of blood at the altar."
+     "t": "Bowls of blood at the altar.",
+     "src": "bsb-zechariah-9"
     }
    ],
    "archaeology": [
     {
      "h": "Tyre’s causeway",
-     "t": "Alexander built a causeway to the island city; it became a permanent isthmus."
+     "t": "Alexander built a causeway to the island city; it became a permanent isthmus.",
+     "src": "tobd-Tyre"
     },
     {
      "h": "Coins of Tyre",
-     "t": "Silver shekels of Tyre circulated widely in Judea."
+     "t": "Silver shekels of Tyre circulated widely in Judea.",
+     "src": "tobd-Coins"
     }
    ],
    "discussion": "Zechariah’s King comes “humble and riding on a donkey” (v.9). What does it say about Jesus that He chose to enter Jerusalem this way?",
@@ -320,6 +327,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Man_with_donkey,_near_Dead_Sea,_American_Colony_Photo_Dept.,_ca._1919.jpg",
    "caption": "A man with his donkey in the hills near the Dead Sea, about 1919 (American Colony Photo Department). A donkey was the mount of a peaceful king, not a warrior. “humble and riding on a donkey, on a colt, the foal of a donkey” (Zechariah 9:9).",
    "credit": "American Colony, Jerusalem (about 1919), public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ZechariahBookof",
+   "audience": "tobd-ZechariahBookof",
+   "timelineImmediate": "bsb-zechariah-9",
+   "timelineBible": "bsb-zechariah-9",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-1-kings-1"
   }
  }
 }

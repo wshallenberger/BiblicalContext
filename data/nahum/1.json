@@ -144,35 +144,42 @@
    "history": [
     {
      "h": "Assyria",
-     "t": "The empire that destroyed Samaria in 722 BC and besieged Jerusalem in 701 BC."
+     "t": "The empire that destroyed Samaria in 722 BC and besieged Jerusalem in 701 BC.",
+     "src": "tobd-AssyriaAssyrians"
     },
     {
      "h": "Tribute",
-     "t": "Judah paid heavy tribute to Assyria for much of the 7th century BC."
+     "t": "Judah paid heavy tribute to Assyria for much of the 7th century BC.",
+     "src": "tobd-Hoshea"
     }
    ],
    "customs": [
     {
      "h": "Acrostic poem",
-     "t": "Lines beginning with successive letters of the alphabet."
+     "t": "Lines beginning with successive letters of the alphabet.",
+     "src": "tobd-Acrostic"
     },
     {
      "h": "Yoke and shackles",
-     "t": "Pictures of a subject nation."
+     "t": "Pictures of a subject nation.",
+     "src": "tobd-Yoke"
     },
     {
      "h": "Herald on the hills",
-     "t": "A runner bringing news from the battlefield."
+     "t": "A runner bringing news from the battlefield.",
+     "src": "bsb-nahum-1"
     }
    ],
    "archaeology": [
     {
      "h": "Esarhaddon’s treaties",
-     "t": "Assyrian vassal treaties bound subject kings by fearsome oaths."
+     "t": "Assyrian vassal treaties bound subject kings by fearsome oaths.",
+     "src": "wiki-Esarhaddon's_Treaty_with_Ba'al_of_Tyre"
     },
     {
      "h": "Prism of Esarhaddon",
-     "t": "Lists Manasseh of Judah among the kings who sent building materials to Nineveh."
+     "t": "Lists Manasseh of Judah among the kings who sent building materials to Nineveh.",
+     "src": "tobd-Esarhaddon"
     }
    ],
    "discussion": "“The LORD is good, a stronghold in the day of distress” (v.7). What does it mean to me that God is both just and a refuge?",
@@ -285,6 +292,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nergal_gate_in_Nineveh.JPG",
    "caption": "The rebuilt Nergal Gate in the walls of Nineveh, at Mosul in Iraq (2008). Sennacherib surrounded his capital with a wall about 12 km long; it still fell in 612 BC. “But with an overwhelming flood He will make an end of Nineveh” (Nahum 1:8).",
    "credit": "JoAnn S. Makinano, U.S. Air Force, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NahumBookof",
+   "audience": "tobd-NahumBookof",
+   "timelineImmediate": "bsb-nahum-1",
+   "timelineBible": "bsb-nahum-1",
+   "setting": "tobd-NahumBookof",
+   "custom": "bsb-nahum-1"
   }
  }
 }

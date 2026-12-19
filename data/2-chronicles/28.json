@@ -192,35 +192,42 @@
    "history": [
     {
      "h": "The Syro-Ephraimite war",
-     "t": "Aram and Israel against Judah, about 734 BC."
+     "t": "Aram and Israel against Judah, about 734 BC.",
+     "src": "tobd-Ephraimite"
     },
     {
      "h": "Tiglath-pileser III",
-     "t": "Ahaz became his vassal."
+     "t": "Ahaz became his vassal.",
+     "src": "tobd-TiglathPileser"
     }
    ],
    "customs": [
     {
      "h": "Child sacrifice",
-     "t": "Forbidden as the worst of abominations."
+     "t": "Forbidden as the worst of abominations.",
+     "src": "bsb-2-chronicles-28"
     },
     {
      "h": "Vassal treaties",
-     "t": "Tribute for protection."
+     "t": "Tribute for protection.",
+     "src": "bsb-2-chronicles-28"
     },
     {
      "h": "Street-corner altars",
-     "t": "Idolatry everywhere in Jerusalem."
+     "t": "Idolatry everywhere in Jerusalem.",
+     "src": "tobd-CornerGate"
     }
    ],
    "archaeology": [
     {
      "h": "Tiglath-pileser’s annals",
-     "t": "Name ‘Jehoahaz of Judah’ among tribute payers."
+     "t": "Name ‘Jehoahaz of Judah’ among tribute payers.",
+     "src": "tobd-TiglathPileser"
     },
     {
      "h": "A seal of Ahaz",
-     "t": "A clay seal impression reading ‘Ahaz son of Jotham, king of Judah.’"
+     "t": "A clay seal impression reading ‘Ahaz son of Jotham, king of Judah.’",
+     "src": "tobd-Ahaz"
     }
    ],
    "discussion": "In his distress Ahaz turned further from God (v.22). When trouble comes, which way do I turn?",
@@ -331,6 +338,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jericho_-_Elisha%27s_Fountain1.jpg",
    "caption": "Elisha’s Spring at Jericho (2012). The freed captives were brought on donkeys “to Jericho, the City of Palms, to their brothers” (2 Chronicles 28:15).",
    "credit": "Photo: Tamar Hayardeni, CC BY 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-28",
+   "timelineBible": "bsb-2-chronicles-28",
+   "setting": "tobd-Jericho",
+   "custom": "bsb-leviticus-18"
   }
  }
 }

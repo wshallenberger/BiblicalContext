@@ -188,27 +188,32 @@
     },
     {
      "h": "Jeremiah’s good and bad figs",
-     "t": "Jeremiah also said the hope lay with the exiles, not with those in Jerusalem (Jeremiah 24:1-7)."
+     "t": "Jeremiah also said the hope lay with the exiles, not with those in Jerusalem (Jeremiah 24:1-7).",
+     "src": "tobd-JeremiahPerson"
     }
    ],
    "customs": [
     {
      "h": "Cooking pots",
-     "t": "Large pots for stewing meat at feasts."
+     "t": "Large pots for stewing meat at feasts.",
+     "src": "bsb-ezekiel-11"
     },
     {
      "h": "Leaders at the gate",
-     "t": "City councils met in the gateway."
+     "t": "City councils met in the gateway.",
+     "src": "tobd-WaterGate"
     },
     {
      "h": "Inheritance of land",
-     "t": "Land belonged to families; the exiles’ fields were taken by others."
+     "t": "Land belonged to families; the exiles’ fields were taken by others.",
+     "src": "tobd-Inheritance"
     }
    ],
    "archaeology": [
     {
      "h": "The Mount of Olives",
-     "t": "Its slopes have been a Jewish burial ground for three thousand years."
+     "t": "Its slopes have been a Jewish burial ground for three thousand years.",
+     "src": "tobd-CorruptionMountof"
     },
     {
      "h": "Bronze cauldrons",
@@ -295,6 +300,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2013-Aerial-Mount_of_Olives.jpg",
    "caption": "The Mount of Olives from the air (2013), across the Kidron Valley east of Jerusalem’s old city. “And the glory of the LORD rose up from within the city and stood over the mountain east of the city” (Ezekiel 11:23).",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-11",
+   "timelineBible": "bsb-ezekiel-11",
+   "setting": "tobd-EzekielBookof",
+   "custom": "bsb-ezekiel-11"
   }
  }
 }

@@ -176,27 +176,32 @@
    "history": [
     {
      "h": "Bochim",
-     "t": "‘Weepers,’ a place of mourning."
+     "t": "‘Weepers,’ a place of mourning.",
+     "src": "tobd-Bochim"
     },
     {
      "h": "A new generation",
-     "t": "Israel after Joshua and the elders."
+     "t": "Israel after Joshua and the elders.",
+     "src": "tobd-JoshuaBookof"
     }
    ],
    "customs": [
     {
      "h": "Baal and the Ashtoreths",
-     "t": "Canaanite gods of storm and fertility."
+     "t": "Canaanite gods of storm and fertility.",
+     "src": "tobd-BaalIdol"
     },
     {
      "h": "Judges as deliverers",
-     "t": "Leaders raised up in a crisis."
+     "t": "Leaders raised up in a crisis.",
+     "src": "tobd-JudgesBookof"
     }
    ],
    "archaeology": [
     {
      "h": "Ugarit texts",
-     "t": "Tablets from Ugarit describe Baal as storm god."
+     "t": "Tablets from Ugarit describe Baal as storm god.",
+     "src": "wiki-Ugaritic_texts"
     },
     {
      "h": "Cult figurines",
@@ -284,6 +289,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kh._Tibneh_(Thamnachar).jpg",
    "caption": "Khirbet Tibneh in the hills of Ephraim, often identified with Joshua’s town. “They buried him in the land of his inheritance, at Timnath-heres” (Judges 2:9).",
    "credit": "Photo: Scholasate, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JudgesBookof",
+   "audience": "tobd-JudgesBookof",
+   "timelineImmediate": "bsb-judges-2",
+   "timelineBible": "bsb-judges-2",
+   "setting": "tobd-Bochim",
+   "custom": "bsb-judges-2"
   }
  }
 }

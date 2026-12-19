@@ -184,21 +184,25 @@
    "history": [
     {
      "h": "Egyptian names",
-     "t": "Moses is related to the names Thutmose and Ramesses."
+     "t": "Moses is related to the names Thutmose and Ramesses.",
+     "src": "tobd-EgyptEgyptian"
     },
     {
      "h": "Foreign children at court",
-     "t": "Princes from abroad were raised in the royal nursery."
+     "t": "Princes from abroad were raised in the royal nursery.",
+     "src": "bsb-exodus-2"
     }
    ],
    "customs": [
     {
      "h": "Papyrus",
-     "t": "Baskets and boats were woven from the reeds and sealed with pitch."
+     "t": "Baskets and boats were woven from the reeds and sealed with pitch.",
+     "src": "bsb-exodus-2"
     },
     {
      "h": "Wells",
-     "t": "Shepherd girls and rival herders met at the well."
+     "t": "Shepherd girls and rival herders met at the well.",
+     "src": "bsb-exodus-2"
     }
    ],
    "archaeology": [
@@ -208,7 +212,8 @@
     },
     {
      "h": "Midian",
-     "t": "Painted Midianite pottery is found east of the Gulf of Aqaba and at Timna."
+     "t": "Painted Midianite pottery is found east of the Gulf of Aqaba and at Timna.",
+     "src": "tobd-MidianMidianite"
     }
    ],
    "discussion": "Moses tried to rescue his people his own way and had to run (vv.11-15). God then spent forty years preparing him in the desert. What might God be teaching me in a season that feels like exile?",
@@ -283,6 +288,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cyperus_papyrus_kz11.jpg",
    "caption": "The papyrus plant (Cyperus papyrus), which once grew thick along the Nile. Moses’ mother “got him a papyrus basket and coated it with tar and pitch” and hid it among the reeds (Exodus 2:3).",
    "credit": "Photo: Krzysztof Ziarnek, Kenraiz, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-2",
+   "timelineBible": "bsb-exodus-2",
+   "setting": "tobd-ExodusBookof",
+   "custom": "bsb-genesis-25"
   }
  }
 }

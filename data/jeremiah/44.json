@@ -204,35 +204,42 @@
    "history": [
     {
      "h": "Pharaoh Hophra",
-     "t": "Overthrown by Amasis about 570 BC."
+     "t": "Overthrown by Amasis about 570 BC.",
+     "src": "tobd-Hophra"
     },
     {
      "h": "Jews in Egypt",
-     "t": "Settled from the border forts to the far south."
+     "t": "Settled from the border forts to the far south.",
+     "src": "tobd-DiasporaoftheJews"
     }
    ],
    "customs": [
     {
      "h": "Household worship",
-     "t": "Whole families took part: children gathered wood, fathers lit fires, women kneaded dough (7:18)."
+     "t": "Whole families took part: children gathered wood, fathers lit fires, women kneaded dough (7:18).",
+     "src": "tobd-CaesarsHousehold"
     },
     {
      "h": "Vows",
-     "t": "A vow to a god was considered binding."
+     "t": "A vow to a god was considered binding.",
+     "src": "tobd-VowVows"
     },
     {
      "h": "Drink offerings",
-     "t": "Wine poured out before an image."
+     "t": "Wine poured out before an image.",
+     "src": "tobd-OfferingsandSacrifices"
     }
    ],
    "archaeology": [
     {
      "h": "The Elephantine papyri",
-     "t": "Letters of a Jewish colony in Upper Egypt, a century later, mention a temple of ‘Yahu’ there and other deities beside Him."
+     "t": "Letters of a Jewish colony in Upper Egypt, a century later, mention a temple of ‘Yahu’ there and other deities beside Him.",
+     "src": "tobd-ElephantinePapyri"
     },
     {
      "h": "Hophra (Apries)",
-     "t": "His statues, and the record of his defeat by Amasis, survive."
+     "t": "His statues, and the record of his defeat by Amasis, survive.",
+     "src": "wiki-Apries"
     }
    ],
    "discussion": "The people and the prophet explained the same history in opposite ways (vv.18, 23). What decides how I interpret the good and bad in my own life?",
@@ -329,6 +336,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Head_of_Apries,_Dynasty_26,_circa_589-570_BCE,_Museo_Civico_Archeologico,_Bologna,_Italy.jpg",
    "caption": "A head of Pharaoh Apries, the Hophra of the Bible, who reigned 589-570 BC (Museo Civico Archeologico, Bologna). His fall was to be the sign that God’s word, not the people’s, would stand: they “will know whose word will stand, Mine or theirs!” (Jeremiah 44:28).",
    "credit": "Photo: SpeakingArch, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-44",
+   "timelineBible": "bsb-jeremiah-44",
+   "setting": "tobd-Memphis",
+   "custom": "bsb-jeremiah-44"
   }
  }
 }

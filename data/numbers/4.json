@@ -280,21 +280,25 @@
    "history": [
     {
      "h": "Ark on shoulders",
-     "t": "The Kohathites had no carts; they carried by hand (7:9)."
+     "t": "The Kohathites had no carts; they carried by hand (7:9).",
+     "src": "tobd-ArkoftheCovenant"
     },
     {
      "h": "Eleazar and Ithamar",
-     "t": "Aaron’s sons oversaw the Levite clans."
+     "t": "Aaron’s sons oversaw the Levite clans.",
+     "src": "tobd-Eleazar"
     }
    ],
    "customs": [
     {
      "h": "Thirty years",
-     "t": "The age of full service in many callings."
+     "t": "The age of full service in many callings.",
+     "src": "bsb-numbers-4"
     },
     {
      "h": "Wrapped in blue",
-     "t": "The ark traveled covered from view."
+     "t": "The ark traveled covered from view.",
+     "src": "bsb-numbers-4"
     }
    ],
    "archaeology": [
@@ -372,7 +376,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MakhteshGadolAcacia.jpg",
    "caption": "An acacia tree in the Negev. The ark and the altars were carried on poles of acacia wood; the Kohathites bore them on their shoulders (Numbers 7:9).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Wilson44691 at English Wikipedia, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-4",
+   "timelineBible": "bsb-numbers-4",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-luke-3"
   }
  }
 }

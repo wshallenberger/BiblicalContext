@@ -180,21 +180,25 @@
    "history": [
     {
      "h": "Hippopotamus hunts",
-     "t": "Egyptian art shows pharaohs spearing hippos."
+     "t": "Egyptian art shows pharaohs spearing hippos.",
+     "src": "tobd-Hunting"
     },
     {
      "h": "Marshes",
-     "t": "The Nile delta and the Jordan valley had lotus and reed marshes."
+     "t": "The Nile delta and the Jordan valley had lotus and reed marshes.",
+     "src": "tobd-MarshHen"
     }
    ],
    "customs": [
     {
      "h": "Hand over the mouth",
-     "t": "Silence in awe."
+     "t": "Silence in awe.",
+     "src": "bsb-job-40"
     },
     {
      "h": "Bronze and iron",
-     "t": "The strongest materials known."
+     "t": "The strongest materials known.",
+     "src": "bsb-job-40"
     }
    ],
    "archaeology": [
@@ -261,12 +265,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Blake_-_Book_of_Job,_Plate_15,_Behemoth_and_Leviathan_-_B1978.43.1517_-_Yale_Center_for_British_Art.jpg",
    "caption": "Behemoth and Leviathan, by William Blake (1825, Plate 15). God points Job to the two great beasts of land and sea (Job 40:15-41:34).",
-   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 15, Yale Center for British Art, public domain / Wikimedia Commons"
+   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 15, Yale Center for British Art, CC0 / Wikimedia Commons"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hippopotamus_amphibius_Whipsnade_Zoo.jpg",
    "caption": "Hippopotamuses. Many readers think Behemoth, who “lies under the lotus plants, hidden among the reeds” (Job 40:21), is the hippopotamus, then found in the Nile.",
    "credit": "Photo: William Warby, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-40",
+   "timelineBible": "bsb-job-40",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-job-40"
   }
  }
 }

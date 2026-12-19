@@ -121,31 +121,37 @@
    "history": [
     {
      "h": "The exodus",
-     "t": "God’s right hand at the sea."
+     "t": "God’s right hand at the sea.",
+     "src": "tobd-Exodusthe"
     },
     {
      "h": "Joy to the World",
-     "t": "Watts’ carol on this psalm."
+     "t": "Watts’ carol on this psalm.",
+     "src": "tobd-Joy"
     }
    ],
    "customs": [
     {
      "h": "Trumpets and horns",
-     "t": "Sounded at coronations."
+     "t": "Sounded at coronations.",
+     "src": "tobd-Horn"
     },
     {
      "h": "Clapping",
-     "t": "Applause for a new king."
+     "t": "Applause for a new king.",
+     "src": "bsb-psalms-98"
     }
    ],
    "archaeology": [
     {
      "h": "The Arch of Titus",
-     "t": "A relief in Rome shows the Temple’s silver trumpets carried off in AD 70."
+     "t": "A relief in Rome shows the Temple’s silver trumpets carried off in AD 70.",
+     "src": "wiki-Arch_of_Titus"
     },
     {
      "h": "The trumpeting stone",
-     "t": "A stone from the Temple Mount inscribed ‘to the place of trumpeting.’"
+     "t": "A stone from the Temple Mount inscribed ‘to the place of trumpeting.’",
+     "src": "wiki-Trumpeting_Place_inscription"
     }
    ],
    "discussion": "Even the mountains “sing together for joy” (v.8). What helps me praise God with my whole self, not just my lips?",
@@ -207,7 +213,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shofar-16-Zachi-Evenor.jpg",
    "caption": "A ram’s horn shofar. “shout for joy before the LORD, the King” (Psalm 98:6).",
-   "credit": "Zachi Evenor, CC BY / Wikimedia Commons"
+   "credit": "Zachi Evenor, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-98",
+   "timelineBible": "bsb-psalms-98",
+   "setting": "tobd-Jerusalem",
+   "custom": "tobd-NumbersBookof"
   }
  }
 }

@@ -124,31 +124,37 @@
    "history": [
     {
      "h": "Joseph’s double share",
-     "t": "Ephraim and Manasseh each became a tribe."
+     "t": "Ephraim and Manasseh each became a tribe.",
+     "src": "tobd-Joseph"
     },
     {
      "h": "Gezer",
-     "t": "Stayed Canaanite until Solomon."
+     "t": "Stayed Canaanite until Solomon.",
+     "src": "tobd-Gezer"
     }
    ],
    "customs": [
     {
      "h": "The younger first",
-     "t": "Ephraim was blessed above his elder brother."
+     "t": "Ephraim was blessed above his elder brother.",
+     "src": "bsb-joshua-16"
     },
     {
      "h": "Forced labor",
-     "t": "Conquered peoples were made to work."
+     "t": "Conquered peoples were made to work.",
+     "src": "tobd-TaxTaxation"
     }
    ],
    "archaeology": [
     {
      "h": "Tel Gezer",
-     "t": "Standing stones and a later gate attributed to Solomon."
+     "t": "Standing stones and a later gate attributed to Solomon.",
+     "src": "wiki-Gezer"
     },
     {
      "h": "The Gezer calendar",
-     "t": "An early Hebrew inscription found at Gezer."
+     "t": "An early Hebrew inscription found at Gezer.",
+     "src": "tobd-Gezer"
     }
    ],
    "discussion": "Ephraim let the Canaanites stay because they were useful. What do I tolerate because it is convenient?",
@@ -239,6 +245,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tel-Gezer-387.jpg",
    "caption": "Tel Gezer (2012). Ephraim “did not drive out the Canaanites who lived in Gezer” (Joshua 16:10), who stayed among them as forced laborers.",
    "credit": "Photo: Bukvoed, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JoshuaBookof",
+   "audience": "tobd-JoshuaBookof",
+   "timelineImmediate": "bsb-joshua-16",
+   "timelineBible": "bsb-joshua-16",
+   "setting": "tobd-Gezer",
+   "custom": "bsb-genesis-48"
   }
  }
 }

@@ -152,27 +152,32 @@
    "history": [
     {
      "h": "Royal oaths",
-     "t": "Servants swore loyalty to the king."
+     "t": "Servants swore loyalty to the king.",
+     "src": "tobd-Oath"
     },
     {
      "h": "Delayed justice",
-     "t": "Slow courts embolden evil."
+     "t": "Slow courts embolden evil.",
+     "src": "bsb-ecclesiastes-8"
     }
    ],
    "customs": [
     {
      "h": "Court manners",
-     "t": "Do not rush out of the king’s presence."
+     "t": "Do not rush out of the king’s presence.",
+     "src": "tobd-CourtsandTrials"
     },
     {
      "h": "Funerals",
-     "t": "The great were buried with honor."
+     "t": "The great were buried with honor.",
+     "src": "tobd-FuneralCustoms"
     }
    ],
    "archaeology": [
     {
      "h": "Loyalty oaths",
-     "t": "Assyrian treaty tablets made vassals swear loyalty to the king before the gods."
+     "t": "Assyrian treaty tablets made vassals swear loyalty to the king before the gods.",
+     "src": "tobd-Oath"
     },
     {
      "h": "Royal tombs",
@@ -242,7 +247,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
    "caption": "The Temple Mount and the ridge of the City of David running south from it, seen from the air. Solomon’s palace and the Temple stood on this ridge.",
-   "credit": "Photo: Godot13 / Wikimedia Commons"
+   "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EcclesiastesBookof",
+   "audience": "tobd-EcclesiastesBookof",
+   "timelineImmediate": "bsb-ecclesiastes-8",
+   "timelineBible": "bsb-ecclesiastes-8",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-deuteronomy-20"
   }
  }
 }

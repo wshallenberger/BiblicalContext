@@ -212,21 +212,25 @@
     },
     {
      "h": "Babylon",
-     "t": "An ancient kingdom, now reborn under Nabopolassar and Nebuchadnezzar."
+     "t": "An ancient kingdom, now reborn under Nabopolassar and Nebuchadnezzar.",
+     "src": "tobd-BabylonBabylonia"
     }
    ],
    "customs": [
     {
      "h": "Oaths",
-     "t": "Sworn by the life of the LORD."
+     "t": "Sworn by the life of the LORD.",
+     "src": "tobd-Oath"
     },
     {
      "h": "City squares",
-     "t": "Open places at the gates for trade and justice."
+     "t": "Open places at the gates for trade and justice.",
+     "src": "bsb-jeremiah-5"
     },
     {
      "h": "Bird traps",
-     "t": "Fowlers’ cages and snares picture the rich trapping the poor (vv.26-27)."
+     "t": "Fowlers’ cages and snares picture the rich trapping the poor (vv.26-27).",
+     "src": "tobd-Birds"
     }
    ],
    "archaeology": [
@@ -236,7 +240,8 @@
     },
     {
      "h": "Seals of officials",
-     "t": "Many clay sealings name the royal officers of these years."
+     "t": "Many clay sealings name the royal officers of these years.",
+     "src": "tobd-CylinderSeals"
     }
    ],
    "discussion": "“My people love it so” (v.31). When do I prefer a comfortable message to a true one?",
@@ -301,6 +306,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem_panorama_early_twentieth_century.jpg",
    "caption": "Jerusalem in an early 20th-century panorama. “Go up and down the streets of Jerusalem. Look now and take note; search her squares. If you can find a single person, anyone who acts justly” (Jeremiah 5:1).",
    "credit": "American Colony Photo Dept., public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-5",
+   "timelineBible": "bsb-jeremiah-5",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-genesis-18"
   }
  }
 }

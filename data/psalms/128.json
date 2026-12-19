@@ -109,21 +109,25 @@
    "history": [
     {
      "h": "Pilgrims at the feasts",
-     "t": "Families traveling together."
+     "t": "Families traveling together.",
+     "src": "bsb-psalms-128"
     },
     {
      "h": "Priestly blessings",
-     "t": "Spoken from the sanctuary."
+     "t": "Spoken from the sanctuary.",
+     "src": "tobd-BlessBlessing"
     }
    ],
    "customs": [
     {
      "h": "Olive trees",
-     "t": "Shoots growing around old trunks."
+     "t": "Shoots growing around old trunks.",
+     "src": "bsb-psalms-128"
     },
     {
      "h": "Family meals",
-     "t": "Sitting around the table."
+     "t": "Sitting around the table.",
+     "src": "tobd-MealsSignificanceof"
     }
    ],
    "archaeology": [
@@ -192,6 +196,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/One_of_the_oldest_olive_trees_in_the_Garden_of_Gethsemane..jpg",
    "caption": "An ancient olive tree on the Mount of Olives. “your sons like olive shoots sitting around your table” (Psalm 128:3).",
    "credit": "Photo: Bogdan Kosar, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-128",
+   "timelineBible": "bsb-psalms-128",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-proverbs-17"
   }
  }
 }

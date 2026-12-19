@@ -184,31 +184,37 @@
    "history": [
     {
      "h": "The Servant Songs",
-     "t": "Named by Bernhard Duhm in 1892."
+     "t": "Named by Bernhard Duhm in 1892.",
+     "src": "tobd-MosesSongof"
     },
     {
      "h": "Who is the Servant?",
-     "t": "Israel, a prophet, a king, or the Messiah: debated since ancient times."
+     "t": "Israel, a prophet, a king, or the Messiah: debated since ancient times.",
+     "src": "tobd-ServantoftheLord"
     }
    ],
    "customs": [
     {
      "h": "Reeds",
-     "t": "Used for pens, measuring rods and walking sticks."
+     "t": "Used for pens, measuring rods and walking sticks.",
+     "src": "tobd-SeaofReeds"
     },
     {
      "h": "Flax wicks",
-     "t": "Burned in small clay oil lamps."
+     "t": "Burned in small clay oil lamps.",
+     "src": "bsb-isaiah-42"
     }
    ],
    "archaeology": [
     {
      "h": "Oil lamps",
-     "t": "Thousands of clay lamps survive from Iron Age Judah."
+     "t": "Thousands of clay lamps survive from Iron Age Judah.",
+     "src": "tobd-LampLampstand"
     },
     {
      "h": "The Great Isaiah Scroll",
-     "t": "Has the Servant Songs a thousand years earlier than other copies."
+     "t": "Has the Servant Songs a thousand years earlier than other copies.",
+     "src": "tobd-IsaiahBookof"
     }
    ],
    "discussion": "“A bruised reed He will not break and a smoldering wick He will not extinguish” (v.3). Where do I feel like a bruised reed, and what does it mean that Jesus handles me this gently?",
@@ -282,6 +288,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yardenit.jpg",
    "caption": "The Jordan River at Yardenit, near where it leaves the Sea of Galilee, lined with reeds and trees. At His baptism in the Jordan the voice from heaven spoke of Jesus in the words of the first Servant Song. “A bruised reed He will not break” (Isaiah 42:3).",
    "credit": "Photo: Star Mississippi, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-42",
+   "timelineBible": "bsb-isaiah-42",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "bsb-isaiah-42"
   }
  }
 }

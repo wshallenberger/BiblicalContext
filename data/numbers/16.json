@@ -284,27 +284,32 @@
    "history": [
     {
      "h": "Korah",
-     "t": "Moses’ cousin, a Kohathite Levite."
+     "t": "Moses’ cousin, a Kohathite Levite.",
+     "src": "tobd-Korah"
     },
     {
      "h": "Reuben’s grievance",
-     "t": "The firstborn tribe had lost first place."
+     "t": "The firstborn tribe had lost first place.",
+     "src": "tobd-ReubenPerson"
     }
    ],
    "customs": [
     {
      "h": "Censers",
-     "t": "Pans of coals for burning incense."
+     "t": "Pans of coals for burning incense.",
+     "src": "tobd-Censer"
     },
     {
      "h": "Falling facedown",
-     "t": "Moses’ first response was prayer."
+     "t": "Moses’ first response was prayer.",
+     "src": "bsb-numbers-16"
     }
    ],
    "archaeology": [
     {
      "h": "Arabah faults",
-     "t": "The Jordan rift is an active fault zone with sinkholes."
+     "t": "The Jordan rift is an active fault zone with sinkholes.",
+     "src": "tobd-Arabah"
     },
     {
      "h": "Bronze plating",
@@ -376,6 +381,14 @@
    "caption": "The Death of Korah, Dathan and Abiram, by Gustave Doré (1866). “The earth opened its mouth and swallowed them and their households” (Numbers 16:32).",
    "credit": "Gustave Doré (1866), public domain / Wikimedia Commons",
    "kind": "art"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-16",
+   "timelineBible": "bsb-numbers-16",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-exodus-19"
   }
  }
 }

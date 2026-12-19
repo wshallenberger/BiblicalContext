@@ -212,35 +212,42 @@
    "history": [
     {
      "h": "The exile community",
-     "t": "Settled in villages near Nippur and Babylon."
+     "t": "Settled in villages near Nippur and Babylon.",
+     "src": "bsb-jeremiah-29"
     },
     {
      "h": "Diplomatic mail",
-     "t": "Zedekiah’s envoys carried the letter to Nebuchadnezzar’s court."
+     "t": "Zedekiah’s envoys carried the letter to Nebuchadnezzar’s court.",
+     "src": "bsb-jeremiah-29"
     }
    ],
    "customs": [
     {
      "h": "Letters",
-     "t": "Written on papyrus or leather, rolled and sealed."
+     "t": "Written on papyrus or leather, rolled and sealed.",
+     "src": "tobd-EphesiansLettertothe"
     },
     {
      "h": "Gardens",
-     "t": "Babylonia’s irrigated plots gave fruit and vegetables."
+     "t": "Babylonia’s irrigated plots gave fruit and vegetables.",
+     "src": "tobd-KingsGarden"
     },
     {
      "h": "Execution by fire",
-     "t": "A Babylonian punishment (v.22; Daniel 3:6)."
+     "t": "A Babylonian punishment (v.22; Daniel 3:6).",
+     "src": "bsb-daniel-3"
     }
    ],
    "archaeology": [
     {
      "h": "Al-Yahudu tablets",
-     "t": "Cuneiform records show Judean families owning land, paying taxes and keeping Hebrew names for generations."
+     "t": "Cuneiform records show Judean families owning land, paying taxes and keeping Hebrew names for generations.",
+     "src": "wiki-Al-Yahudu_Tablets"
     },
     {
      "h": "The Murashu archive",
-     "t": "Later business tablets from Nippur name many Jews."
+     "t": "Later business tablets from Nippur name many Jews.",
+     "src": "wiki-Murashu_family"
     }
    ],
    "discussion": "God told the exiles to invest in a place they did not want to be. What would it mean to “seek the prosperity of the city” (v.7) where God has put me?",
@@ -324,6 +331,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Iraq._River_scenes_on_the_Euphrates_taken_at_Hilla._%27By_the_rivers_of_Babylon.%27_An_opalescent_river_scene_LOC_matpc.16128.jpg",
    "caption": "The Euphrates at Hilla, near the ruins of Babylon, in 1932 (Matson Collection). The exiles lived along these waterways. “Build houses and settle down. Plant gardens and eat their produce” (Jeremiah 29:5).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-29",
+   "timelineBible": "bsb-jeremiah-29",
+   "setting": "tobd-JeremiahBookof",
+   "custom": "tobd-Elasah"
   }
  }
 }

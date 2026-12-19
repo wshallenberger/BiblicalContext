@@ -373,31 +373,37 @@
    "history": [
     {
      "h": "Shiloh’s fall",
-     "t": "The ark captured by the Philistines."
+     "t": "The ark captured by the Philistines.",
+     "src": "tobd-Shiloh"
     },
     {
      "h": "David chosen",
-     "t": "From the sheepfolds."
+     "t": "From the sheepfolds.",
+     "src": "bsb-psalms-78"
     }
    ],
    "customs": [
     {
      "h": "Teaching children",
-     "t": "Each generation told the next."
+     "t": "Each generation told the next.",
+     "src": "tobd-JesusChristTeachingsof"
     },
     {
      "h": "Parables",
-     "t": "Lessons from history."
+     "t": "Lessons from history.",
+     "src": "tobd-MatthewGospelof"
     }
    ],
    "archaeology": [
     {
      "h": "Tel Shiloh",
-     "t": "Excavations found Iron Age storerooms and signs of destruction about 1050 BC."
+     "t": "Excavations found Iron Age storerooms and signs of destruction about 1050 BC.",
+     "src": "tobd-Shiloh"
     },
     {
      "h": "Tanis",
-     "t": "Zoan in the Nile Delta, a later royal capital of Egypt."
+     "t": "Zoan in the Nile Delta, a later royal capital of Egypt.",
+     "src": "wiki-Tanis"
     }
    ],
    "discussion": "The psalm was written so the next generation would not repeat their fathers’ mistakes (vv.6-8). What lessons from my own story should I pass on?",
@@ -480,12 +486,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalms_Scroll.jpg",
    "caption": "Part of the Great Psalms Scroll (11Q5) from Qumran Cave 11, copied in the first half of the first century AD. More copies of the Psalms were found among the Dead Sea Scrolls than of any other book.",
-   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/116930_ancient_shiloh_site_shiloh_PikiWiki_Israel.jpg",
    "caption": "Tel Shiloh in the hill country of Ephraim, where the tabernacle stood in the days of the judges. “He abandoned the tabernacle of Shiloh, the tent He had pitched among men” (Psalm 78:60).",
    "credit": "Zeev Stein / PikiWiki Israel, CC BY 2.5 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-78",
+   "timelineBible": "bsb-psalms-78",
+   "setting": "tobd-Shiloh",
+   "custom": "bsb-1-samuel-4"
   }
  }
 }

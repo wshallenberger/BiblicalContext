@@ -216,21 +216,25 @@
    "history": [
     {
      "h": "Desert hospitality",
-     "t": "A sacred duty to strangers."
+     "t": "A sacred duty to strangers.",
+     "src": "tobd-Hospitality"
     },
     {
      "h": "The cities of the plain",
-     "t": "Their outcry reaches heaven."
+     "t": "Their outcry reaches heaven.",
+     "src": "tobd-CitiesofthePlain"
     }
    ],
    "customs": [
     {
      "h": "Washing feet",
-     "t": "The first kindness to a traveler."
+     "t": "The first kindness to a traveler.",
+     "src": "bsb-genesis-18"
     },
     {
      "h": "Bargaining",
-     "t": "The ordinary way to reach terms."
+     "t": "The ordinary way to reach terms.",
+     "src": "bsb-genesis-18"
     }
    ],
    "archaeology": [
@@ -316,6 +320,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oak_of_Mamre_1.jpg",
    "caption": "The traditional site of Mamre near Hebron (Ramat el-Khalil). “The LORD appeared to Abraham by the Oaks of Mamre in the heat of the day, while he was sitting at the entrance of his tent” (Genesis 18:1). Herod walled the site, and Constantine built a church there in the 4th century.",
    "credit": "Photo: Copper Kettle, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-18",
+   "timelineBible": "bsb-genesis-18",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-genesis-18"
   }
  }
 }

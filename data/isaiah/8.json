@@ -172,27 +172,32 @@
    "history": [
     {
      "h": "Damascus and Samaria",
-     "t": "Plundered by Assyria in 732 and 722 BC."
+     "t": "Plundered by Assyria in 732 and 722 BC.",
+     "src": "tobd-Damascus"
     },
     {
      "h": "Isaiah’s disciples",
-     "t": "A circle that kept and passed on his words."
+     "t": "A circle that kept and passed on his words.",
+     "src": "tobd-IsaiahBookof"
     }
    ],
    "customs": [
     {
      "h": "Witnessed documents",
-     "t": "Writing before witnesses made a record binding."
+     "t": "Writing before witnesses made a record binding.",
+     "src": "bsb-isaiah-8"
     },
     {
      "h": "Necromancy",
-     "t": "Mediums claimed to raise the dead, who “whisper and mutter.”"
+     "t": "Mediums claimed to raise the dead, who “whisper and mutter.”",
+     "src": "bsb-isaiah-8"
     }
    ],
    "archaeology": [
     {
      "h": "The Siloam channel",
-     "t": "An older open channel carried water from Gihon along the Kidron valley before Hezekiah’s tunnel."
+     "t": "An older open channel carried water from Gihon along the Kidron valley before Hezekiah’s tunnel.",
+     "src": "wiki-Siloam_tunnel"
     },
     {
      "h": "A seal of Isaiah?",
@@ -288,6 +293,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PikiWiki_Israel_71717_the_siloam_pool.jpg",
    "caption": "The Pool of Siloam, photographed by Félix Bonfils in the 1870s. Before Hezekiah’s tunnel, a channel brought water quietly along the Kidron valley from the Gihon spring: “this people has rejected the gently flowing waters of Shiloah” (Isaiah 8:6).",
    "credit": "Félix Bonfils (1870s), public domain / PikiWiki / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-8",
+   "timelineBible": "bsb-isaiah-8",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "tobd-MaherShalalHashBaz"
   }
  }
 }

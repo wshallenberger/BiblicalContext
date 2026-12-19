@@ -148,31 +148,37 @@
    "history": [
     {
      "h": "Amalek",
-     "t": "Raiders of the desert south, enemies of Israel until Saul and David."
+     "t": "Raiders of the desert south, enemies of Israel until Saul and David.",
+     "src": "tobd-AmalekAmalekites"
     },
     {
      "h": "Writing",
-     "t": "The first command in the Bible to write something down."
+     "t": "The first command in the Bible to write something down.",
+     "src": "tobd-Writing"
     }
    ],
    "customs": [
     {
      "h": "Raised hands",
-     "t": "Hands lifted in prayer, or a staff lifted as a signal."
+     "t": "Hands lifted in prayer, or a staff lifted as a signal.",
+     "src": "tobd-Hand"
     },
     {
      "h": "Banners",
-     "t": "Poles with emblems marked a rallying point in battle."
+     "t": "Poles with emblems marked a rallying point in battle.",
+     "src": "bsb-exodus-17"
     }
    ],
    "archaeology": [
     {
      "h": "Wadi Feiran",
-     "t": "An oasis valley in southern Sinai, traditionally Rephidim."
+     "t": "An oasis valley in southern Sinai, traditionally Rephidim.",
+     "src": "wiki-Wadi_Feiran"
     },
     {
      "h": "Proto-Sinaitic writing",
-     "t": "Early alphabet inscriptions were cut by workers at the Sinai turquoise mines."
+     "t": "Early alphabet inscriptions were cut by workers at the Sinai turquoise mines.",
+     "src": "wiki-Proto-Sinaitic_script"
     }
    ],
    "discussion": "Moses could not hold up his hands alone; Aaron and Hur held them steady (v.12). Whose hands do I need to hold up right now, and who holds up mine?",
@@ -256,6 +262,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi_Feiran_997009324723105171.jpg",
    "caption": "Wadi Feiran in southern Sinai, photographed by Boris Carmi in 1967 (National Library of Israel). An old tradition places Rephidim here, where Israel found no water and fought Amalek (Exodus 17:1, 8).",
    "credit": "Photo: Boris Carmi, National Library of Israel, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-17",
+   "timelineBible": "bsb-exodus-17",
+   "setting": "tobd-Rephidim",
+   "custom": "bsb-genesis-36"
   }
  }
 }

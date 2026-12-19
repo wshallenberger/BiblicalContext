@@ -140,31 +140,37 @@
    "history": [
     {
      "h": "Ancient cosmology",
-     "t": "The world was pictured as a disk over the waters."
+     "t": "The world was pictured as a disk over the waters.",
+     "src": "bsb-job-26"
     },
     {
      "h": "Zaphon",
-     "t": "The north, the mountain of the Canaanite gods."
+     "t": "The north, the mountain of the Canaanite gods.",
+     "src": "tobd-Zaphon"
     }
    ],
    "customs": [
     {
      "h": "The horizon",
-     "t": "A circle drawn on the waters."
+     "t": "A circle drawn on the waters.",
+     "src": "bsb-job-26"
     },
     {
      "h": "Rahab",
-     "t": "A name for the sea monster."
+     "t": "A name for the sea monster.",
+     "src": "tobd-RahabMonster"
     }
    ],
    "archaeology": [
     {
      "h": "Ugarit",
-     "t": "Baal’s palace on Mount Zaphon and his fight with the sea god Yam."
+     "t": "Baal’s palace on Mount Zaphon and his fight with the sea god Yam.",
+     "src": "tobd-Ugarit"
     },
     {
      "h": "Babylonian world map",
-     "t": "A clay map from Babylon shows the earth as a disk ringed by water."
+     "t": "A clay map from Babylon shows the earth as a disk ringed by water.",
+     "src": "wiki-Babylonian_Map_of_the_World"
     }
    ],
    "discussion": "“These are but the fringes of His ways” (v.14). What small glimpses of God’s greatness do I see, and what might they tell me about what I cannot see?",
@@ -221,12 +227,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Blake_-_Book_of_Job,_Plate_14,_When_the_Morning_Stars_Sang_Together_-_B1978.43.1516_-_Yale_Center_for_British_Art.jpg",
    "caption": "When the Morning Stars Sang Together, by William Blake (1825, Plate 14). God shows Job the creation, “while the morning stars sang together and all the sons of God shouted for joy” (Job 38:7).",
-   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 14, Yale Center for British Art, public domain / Wikimedia Commons"
+   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 14, Yale Center for British Art, CC0 / Wikimedia Commons"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moab_Mountains_sunrise.jpg",
    "caption": "Sunrise over the mountains east of the Dead Sea. “In your days, have you commanded the morning or assigned the dawn its place?” (Job 38:12).",
    "credit": "Photo: רדיומן, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-26",
+   "timelineBible": "bsb-job-26",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-proverbs-8"
   }
  }
 }

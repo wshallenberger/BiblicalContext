@@ -148,31 +148,37 @@
    "history": [
     {
      "h": "Moses to the leaders",
-     "t": "The law is given to the tribal heads."
+     "t": "The law is given to the tribal heads.",
+     "src": "tobd-Moses"
     },
     {
      "h": "Hannah",
-     "t": "Her husband let her vow stand (1 Samuel 1:23)."
+     "t": "Her husband let her vow stand (1 Samuel 1:23).",
+     "src": "tobd-Hannah"
     }
    ],
    "customs": [
     {
      "h": "Vows",
-     "t": "Promised gifts if God answered prayer."
+     "t": "Promised gifts if God answered prayer.",
+     "src": "tobd-VowVows"
     },
     {
      "h": "One day to object",
-     "t": "Silence meant consent."
+     "t": "Silence meant consent.",
+     "src": "tobd-AtonementDayof"
     }
    ],
    "archaeology": [
     {
      "h": "Votive offerings",
-     "t": "Gifts given to fulfill vows are found at many shrines."
+     "t": "Gifts given to fulfill vows are found at many shrines.",
+     "src": "tobd-OfferingsandSacrifices"
     },
     {
      "h": "Oath texts",
-     "t": "Mesopotamian contracts invoke the gods."
+     "t": "Mesopotamian contracts invoke the gods.",
+     "src": "tobd-Oath"
     }
    ],
    "discussion": "God takes my words seriously. Are there promises I have made, to God or to others, that I need to keep?",
@@ -239,6 +245,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cylinder_seal_MET_1999,325,012.jpg",
    "caption": "An Old Babylonian cylinder seal (early 2nd millennium BC, Metropolitan Museum of Art). Seals bound agreements. Numbers 30 treats a vow to God as binding, though a father or husband could cancel a woman’s vow on the day he heard it.",
    "credit": "Metropolitan Museum of Art, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-30",
+   "timelineBible": "bsb-numbers-30",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-numbers-30"
   }
  }
 }

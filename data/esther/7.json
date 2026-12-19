@@ -124,31 +124,37 @@
    "history": [
     {
      "h": "The second banquet",
-     "t": "The day after the first."
+     "t": "The day after the first.",
+     "src": "tobd-Banquet"
     },
     {
      "h": "Esther’s secret told",
-     "t": "After about five years as queen."
+     "t": "After about five years as queen.",
+     "src": "tobd-EstherBookof"
     }
    ],
    "customs": [
     {
      "h": "Reclining at banquets",
-     "t": "Guests lay on couches."
+     "t": "Guests lay on couches.",
+     "src": "tobd-Banquet"
     },
     {
      "h": "Covering the face",
-     "t": "The mark of a condemned man."
+     "t": "The mark of a condemned man.",
+     "src": "tobd-Mourning"
     },
     {
      "h": "Court eunuchs",
-     "t": "Attendants who knew the palace’s business."
+     "t": "Attendants who knew the palace’s business.",
+     "src": "tobd-Eunuch"
     }
    ],
    "archaeology": [
     {
      "h": "The palace garden",
-     "t": "Persian palaces were set in walled gardens, the origin of the word ‘paradise.’"
+     "t": "Persian palaces were set in walled gardens, the origin of the word ‘paradise.’",
+     "src": "tobd-Palace"
     },
     {
      "h": "Gold and silver couches",
@@ -223,6 +229,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Achaemenid_Golden_Rhyton.jpg",
    "caption": "A gold drinking vessel (rhyton) of the Persian period, the kind of tableware used at royal banquets. “As they drank their wine on that second day, the king asked once more, ‘Queen Esther, what is your petition?’” (Esther 7:2).",
    "credit": "Photo: Nasser-sadeghi, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EstherBookof",
+   "audience": "tobd-EstherBookof",
+   "timelineImmediate": "bsb-esther-7",
+   "timelineBible": "bsb-esther-7",
+   "setting": "tobd-EstherBookof",
+   "custom": "bsb-esther-7"
   }
  }
 }

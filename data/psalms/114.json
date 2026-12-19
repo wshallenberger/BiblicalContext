@@ -116,31 +116,37 @@
    "history": [
     {
      "h": "The Red Sea",
-     "t": "The start of the journey."
+     "t": "The start of the journey.",
+     "src": "tobd-MediterraneanSea"
     },
     {
      "h": "The Jordan",
-     "t": "The end of the journey."
+     "t": "The end of the journey.",
+     "src": "tobd-JordanRiver"
     }
    ],
    "customs": [
     {
      "h": "Passover Hallel",
-     "t": "Sung before the meal."
+     "t": "Sung before the meal.",
+     "src": "tobd-Hallel"
     },
     {
      "h": "Personifying nature",
-     "t": "Mountains dancing like animals."
+     "t": "Mountains dancing like animals.",
+     "src": "bsb-psalms-114"
     }
    ],
    "archaeology": [
     {
      "h": "The Jordan at flood",
-     "t": "The river overflows its banks in spring (Joshua 3:15); landslides have blocked it near Adam in recorded history."
+     "t": "The river overflows its banks in spring (Joshua 3:15); landslides have blocked it near Adam in recorded history.",
+     "src": "tobd-FordsoftheJordan"
     },
     {
      "h": "Desert flint",
-     "t": "Flint tools and nodules are found all over Sinai and the Negev."
+     "t": "Flint tools and nodules are found all over Sinai and the Negev.",
+     "src": "tobd-Flint"
     }
    ],
    "discussion": "The poet asks the sea, “Why was it… that you fled?” (v.5). How would I answer that question about God’s presence in my life?",
@@ -224,7 +230,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jordan_River_(5418351509).jpg",
    "caption": "The Jordan River. “The sea observed and fled; the Jordan turned back” (Psalm 114:3).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Bill Rice, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-114",
+   "timelineBible": "bsb-psalms-114",
+   "setting": "tobd-PsalmsBookof",
+   "custom": "bsb-exodus-14"
   }
  }
 }

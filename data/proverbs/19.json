@@ -200,21 +200,25 @@
    "history": [
     {
      "h": "Debt release",
-     "t": "Debts were canceled every seventh year."
+     "t": "Debts were canceled every seventh year.",
+     "src": "tobd-Debt"
     },
     {
      "h": "Family wealth",
-     "t": "Houses and land came from fathers."
+     "t": "Houses and land came from fathers.",
+     "src": "tobd-Wealth"
     }
    ],
    "customs": [
     {
      "h": "Shared dish",
-     "t": "People ate from a common bowl with their hands."
+     "t": "People ate from a common bowl with their hands.",
+     "src": "tobd-Dish"
     },
     {
      "h": "Witnesses",
-     "t": "False witnesses faced the penalty they intended."
+     "t": "False witnesses faced the penalty they intended.",
+     "src": "bsb-proverbs-19"
     }
    ],
    "archaeology": [
@@ -291,6 +295,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/One_of_the_oldest_olive_trees_in_the_Garden_of_Gethsemane..jpg",
    "caption": "An ancient olive tree in the Garden of Gethsemane, at the foot of the Mount of Olives in Jerusalem. Farming pictures of trees, fields, vineyards and harvests run all through Proverbs.",
    "credit": "Photo: Bogdan Kosar, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ProverbsBookof",
+   "audience": "tobd-ProverbsBookof",
+   "timelineImmediate": "bsb-proverbs-19",
+   "timelineBible": "bsb-proverbs-19",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-deuteronomy-15"
   }
  }
 }

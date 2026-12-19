@@ -188,31 +188,37 @@
    "history": [
     {
      "h": "Royal building",
-     "t": "Kings boasted of palaces, gardens and water works."
+     "t": "Kings boasted of palaces, gardens and water works.",
+     "src": "bsb-ecclesiastes-2"
     },
     {
      "h": "Solomon’s riches",
-     "t": "Gold, horses, wives (1 Kings 10-11)."
+     "t": "Gold, horses, wives (1 Kings 10-11).",
+     "src": "tobd-SolomonPerson"
     }
    ],
    "customs": [
     {
      "h": "Pardes",
-     "t": "A Persian word for park, later paradise."
+     "t": "A Persian word for park, later paradise.",
+     "src": "bsb-ecclesiastes-2"
     },
     {
      "h": "Singers",
-     "t": "Royal courts kept musicians."
+     "t": "Royal courts kept musicians.",
+     "src": "tobd-Singer"
     }
    ],
    "archaeology": [
     {
      "h": "Pools of Siloam",
-     "t": "Pools at the south end of the City of David watered the king’s gardens."
+     "t": "Pools at the south end of the City of David watered the king’s gardens.",
+     "src": "tobd-KingsPool"
     },
     {
      "h": "Solomon’s Pools",
-     "t": "Three large reservoirs south of Bethlehem bear Solomon’s name by tradition; they were built much later."
+     "t": "Three large reservoirs south of Bethlehem bear Solomon’s name by tradition; they were built much later.",
+     "src": "tobd-SolomonPoolsof"
     }
    ],
    "discussion": "The Teacher had everything his eyes desired and still found no gain (vv.10-11). What would I chase if I could have anything, and what does this chapter say about it?",
@@ -274,7 +280,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City_of_David_-_Pool_of_Siloam_IMG_5918.JPG",
    "caption": "The Pool of Siloam at the south end of the City of David. The king’s gardens lay near here (Nehemiah 3:15), the kind of place the Teacher means: “I built reservoirs to water my groves” (Ecclesiastes 2:6). The steps seen today are from the time of Jesus.",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Deror_avi, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EcclesiastesBookof",
+   "audience": "tobd-EcclesiastesBookof",
+   "timelineImmediate": "bsb-ecclesiastes-2",
+   "timelineBible": "bsb-ecclesiastes-2",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-nehemiah-3"
   }
  }
 }

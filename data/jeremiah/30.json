@@ -180,31 +180,37 @@
    "history": [
     {
      "h": "A book of hope",
-     "t": "Written before the city fell, to be read afterward."
+     "t": "Written before the city fell, to be read afterward.",
+     "src": "tobd-JeremiahBookof"
     },
     {
      "h": "North and south",
-     "t": "The promise includes the long-lost northern tribes."
+     "t": "The promise includes the long-lost northern tribes.",
+     "src": "tobd-NorthNorthCountry"
     }
    ],
    "customs": [
     {
      "h": "Scrolls",
-     "t": "Sheets of papyrus or leather joined and rolled."
+     "t": "Sheets of papyrus or leather joined and rolled.",
+     "src": "tobd-DeadSeaScrolls"
     },
     {
      "h": "City mounds",
-     "t": "Towns were rebuilt on the levelled ruins of the old."
+     "t": "Towns were rebuilt on the levelled ruins of the old.",
+     "src": "bsb-jeremiah-30"
     },
     {
      "h": "Healing wounds",
-     "t": "Bandages, oil and balm (v.13)."
+     "t": "Bandages, oil and balm (v.13).",
+     "src": "bsb-jeremiah-30"
     }
    ],
    "archaeology": [
     {
      "h": "Tells",
-     "t": "The layered mounds of Israel’s ancient towns show cities rebuilt again and again on their ruins."
+     "t": "The layered mounds of Israel’s ancient towns show cities rebuilt again and again on their ruins.",
+     "src": "tobd-Tell"
     },
     {
      "h": "Jerusalem rebuilt",
@@ -278,6 +284,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_Mount_(Aerial_view,_2007)_01.jpg",
    "caption": "The Temple Mount in Jerusalem from the air. The city was destroyed in 586 BC and rebuilt on the same ground, as promised: “the city will be rebuilt on her own ruins, and the palace will stand in its rightful place” (Jeremiah 30:18).",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-30",
+   "timelineBible": "bsb-jeremiah-30",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-jeremiah-30"
   }
  }
 }

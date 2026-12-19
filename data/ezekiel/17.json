@@ -184,31 +184,37 @@
     },
     {
      "h": "Zedekiah’s revolt",
-     "t": "About 589 BC Zedekiah rebelled, trusting in Egypt; Babylon besieged Jerusalem from January 588 BC."
+     "t": "About 589 BC Zedekiah rebelled, trusting in Egypt; Babylon besieged Jerusalem from January 588 BC.",
+     "src": "tobd-Zedekiah"
     }
    ],
    "customs": [
     {
      "h": "Vassal treaties",
-     "t": "A lesser king swore loyalty under oath to a great king."
+     "t": "A lesser king swore loyalty under oath to a great king.",
+     "src": "bsb-ezekiel-17"
     },
     {
      "h": "Cedars of Lebanon",
-     "t": "Royal timber for palaces and temples."
+     "t": "Royal timber for palaces and temples.",
+     "src": "tobd-Lebanon"
     },
     {
      "h": "Riddles",
-     "t": "Puzzles posed for listeners to solve."
+     "t": "Puzzles posed for listeners to solve.",
+     "src": "bsb-ezekiel-17"
     }
    ],
    "archaeology": [
     {
      "h": "The Babylonian Chronicle",
-     "t": "A cuneiform tablet records that Nebuchadnezzar captured Jerusalem on 2 Adar (16 March) 597 BC and appointed a king of his own choice."
+     "t": "A cuneiform tablet records that Nebuchadnezzar captured Jerusalem on 2 Adar (16 March) 597 BC and appointed a king of his own choice.",
+     "src": "wiki-Babylonian_Chronicles"
     },
     {
      "h": "Jehoiachin’s rations",
-     "t": "Tablets from Babylon list oil rations for ‘Yaukin, king of the land of Yahud.’"
+     "t": "Tablets from Babylon list oil rations for ‘Yaukin, king of the land of Yahud.’",
+     "src": "tobd-Jehoiachin"
     }
    ],
    "discussion": "God says, “I bring the tall tree down and make the low tree tall” (v.24). Where am I relying on being tall, and where do I need to trust Him to raise what is low?",
@@ -301,6 +307,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_cuneiform_inscription_highlights_the_conquest_of_Jerusalem_and_the_surrender_of_Jehoiakim,_king_of_Judah,_in_597_BCE._From_Babylon,_Iraq.jpg",
    "caption": "The Babylonian Chronicle for 605-594 BC (British Museum). It records that Nebuchadnezzar captured ‘the city of Judah,’ seized its king and set up a king of his own choice in March 597 BC. “the king of Babylon came to Jerusalem, carried off its king and officials, and brought them back with him to Babylon” (Ezekiel 17:12).",
    "credit": "Photo: Osama Shukir Muhammed Amin, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-17",
+   "timelineBible": "bsb-ezekiel-17",
+   "setting": "tobd-Lebanon",
+   "custom": "bsb-2-chronicles-36"
   }
  }
 }

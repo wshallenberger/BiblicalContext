@@ -136,25 +136,30 @@
    "history": [
     {
      "h": "Exile",
-     "t": "Judah was taken to Babylon in 597 and 586 BC."
+     "t": "Judah was taken to Babylon in 597 and 586 BC.",
+     "src": "tobd-Jehoiachin"
     },
     {
      "h": "Return",
-     "t": "Cyrus let the exiles go home in 538 BC."
+     "t": "Cyrus let the exiles go home in 538 BC.",
+     "src": "tobd-PostexilicPeriod"
     }
    ],
    "customs": [
     {
      "h": "Plowshares",
-     "t": "Iron blades reforged from swords."
+     "t": "Iron blades reforged from swords.",
+     "src": "bsb-micah-4"
     },
     {
      "h": "Vine and fig tree",
-     "t": "A picture of peace and plenty."
+     "t": "A picture of peace and plenty.",
+     "src": "bsb-micah-4"
     },
     {
      "h": "Pilgrimage",
-     "t": "Going up to the house of the LORD."
+     "t": "Going up to the house of the LORD.",
+     "src": "bsb-micah-4"
     }
    ],
    "archaeology": [
@@ -164,7 +169,8 @@
     },
     {
      "h": "Migdal-eder",
-     "t": "A tower of the flock near Bethlehem is mentioned in Genesis 35:21."
+     "t": "A tower of the flock near Bethlehem is mentioned in Genesis 35:21.",
+     "src": "tobd-EderPlace"
     }
    ],
    "discussion": "Micah pictures “each man will sit under his own vine and under his own fig tree, with no one to frighten him” (v.4). What would it look like for me to help someone feel that kind of safety?",
@@ -240,6 +246,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fig_tree,_Jerusalem.jpg",
    "caption": "A fig tree in Jerusalem (2016). A vine and a fig tree of one’s own were a picture of peace and plenty. “And each man will sit under his own vine and under his own fig tree, with no one to frighten him” (Micah 4:4).",
    "credit": "Photo: יעל י, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-MicahBookof",
+   "audience": "tobd-MicahBookof",
+   "timelineImmediate": "bsb-micah-4",
+   "timelineBible": "bsb-micah-4",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-isaiah-2"
   }
  }
 }

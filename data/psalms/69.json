@@ -238,31 +238,37 @@
    "history": [
     {
      "h": "Psalms of the Passion",
-     "t": "Psalms 22 and 69."
+     "t": "Psalms 22 and 69.",
+     "src": "tobd-PsalmsBookof"
     },
     {
      "h": "Zeal for the Temple",
-     "t": "Costly loyalty."
+     "t": "Costly loyalty.",
+     "src": "bsb-psalms-69"
     }
    ],
    "customs": [
     {
      "h": "Muddy cisterns",
-     "t": "Deadly pits."
+     "t": "Deadly pits.",
+     "src": "tobd-Cistern"
     },
     {
      "h": "Gall and sour wine",
-     "t": "Bitter drinks."
+     "t": "Bitter drinks.",
+     "src": "tobd-Wine"
     }
    ],
    "archaeology": [
     {
      "h": "Cisterns",
-     "t": "Bell-shaped plastered cisterns are found all over Judah."
+     "t": "Bell-shaped plastered cisterns are found all over Judah.",
+     "src": "tobd-Cistern"
     },
     {
      "h": "Malkijah’s cistern",
-     "t": "The cistern of Jeremiah 38:6 has not been identified."
+     "t": "The cistern of Jeremiah 38:6 has not been identified.",
+     "src": "tobd-Cistern"
     }
    ],
    "discussion": "The psalmist was hurt because of his loyalty to God (vv.7-9). Have I ever paid a price for faithfulness? How does this psalm help me pray in that?",
@@ -329,6 +335,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_10th_century_Stepped_Stone_Structure-ViewC_(3782447127).jpg",
    "caption": "The Stepped Stone Structure on the City of David, the hill David captured and made his capital (2 Samuel 5:6-9). Many archaeologists date it to the 10th or 9th century BC; the dating is debated.",
    "credit": "Photo: Wikimedia Commons, CC BY-SA 2.0"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-69",
+   "timelineBible": "bsb-psalms-69",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-jeremiah-38"
   }
  }
 }

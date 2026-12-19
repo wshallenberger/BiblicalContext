@@ -172,21 +172,25 @@
     },
     {
      "h": "The land of the north",
-     "t": "Babylon, reached by the northern road."
+     "t": "Babylon, reached by the northern road.",
+     "src": "tobd-AllotmentoftheLand"
     }
    ],
    "customs": [
     {
      "h": "Marriage",
-     "t": "Expected of every man; celibacy was almost unknown."
+     "t": "Expected of every man; celibacy was almost unknown.",
+     "src": "tobd-MarriageMarriageCustoms"
     },
     {
      "h": "Funeral meals",
-     "t": "Neighbours fed and comforted mourners."
+     "t": "Neighbours fed and comforted mourners.",
+     "src": "tobd-FuneralCustoms"
     },
     {
      "h": "Wedding feasts",
-     "t": "Lasting a week, with music and procession."
+     "t": "Lasting a week, with music and procession.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     }
    ],
    "archaeology": [
@@ -196,7 +200,8 @@
     },
     {
      "h": "Mourning scenes",
-     "t": "Ancient carvings from the region show mourners with shaved heads and torn clothes."
+     "t": "Ancient carvings from the region show mourners with shaved heads and torn clothes.",
+     "src": "tobd-Mourning"
     }
    ],
    "discussion": "Jeremiah’s way of life was part of his message. What does the way I live say about what I believe is coming?",
@@ -270,6 +275,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kidron_Valley_Jerusalem.jpg",
    "caption": "The Kidron Valley east of Jerusalem, lined with tombs. Jeremiah was told, “Do not enter a house where there is a funeral meal. Do not go to mourn or show sympathy” (Jeremiah 16:5).",
    "credit": "Photo: Radosław Botev, CC BY 3.0 PL / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-16",
+   "timelineBible": "bsb-jeremiah-16",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-jeremiah-16"
   }
  }
 }

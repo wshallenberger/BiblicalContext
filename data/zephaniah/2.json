@@ -144,35 +144,42 @@
    "history": [
     {
      "h": "Philistia",
-     "t": "Gaza, Ashkelon, Ashdod and Ekron dominated the coast."
+     "t": "Gaza, Ashkelon, Ashdod and Ekron dominated the coast.",
+     "src": "tobd-PhilistiaPhilistines"
     },
     {
      "h": "Nineveh",
-     "t": "Fell in 612 BC, within twenty years of Zephaniah’s words."
+     "t": "Fell in 612 BC, within twenty years of Zephaniah’s words.",
+     "src": "tobd-NinevehNinevite"
     }
    ],
    "customs": [
     {
      "h": "Pastures and folds",
-     "t": "Ruined cities turned into grazing land."
+     "t": "Ruined cities turned into grazing land.",
+     "src": "bsb-zephaniah-2"
     },
     {
      "h": "Salt pits",
-     "t": "The barren Dead Sea area near Moab."
+     "t": "The barren Dead Sea area near Moab.",
+     "src": "tobd-CityofSalt"
     },
     {
      "h": "Owls in ruins",
-     "t": "Wild birds roosting where people lived."
+     "t": "Wild birds roosting where people lived.",
+     "src": "bsb-zephaniah-2"
     }
    ],
    "archaeology": [
     {
      "h": "Ashkelon destruction",
-     "t": "Excavations show Nebuchadnezzar destroyed Ashkelon in 604 BC."
+     "t": "Excavations show Nebuchadnezzar destroyed Ashkelon in 604 BC.",
+     "src": "tobd-Ashkelon"
     },
     {
      "h": "Ekron inscription",
-     "t": "A royal dedication from Ekron (7th century BC) names its kings."
+     "t": "A royal dedication from Ekron (7th century BC) names its kings.",
+     "src": "tobd-Inscriptions"
     }
    ],
    "discussion": "Zephaniah says, “Seek righteousness; seek humility” (v.3). What would it look like for me to seek humility on purpose this week?",
@@ -303,6 +310,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruins_at_Askalon._June_1921._matpc.09269.jpg",
    "caption": "Ruins at Ashkelon on the coast, photographed by the American Colony in Jerusalem (1921). Ashkelon was one of the five Philistine cities. “For Gaza will be abandoned, and Ashkelon left in ruins” (Zephaniah 2:4).",
    "credit": "American Colony Photo Department (1921), public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ZephaniahBookof",
+   "audience": "tobd-ZephaniahBookof",
+   "timelineImmediate": "bsb-zephaniah-2",
+   "timelineBible": "bsb-zephaniah-2",
+   "setting": "tobd-Ashkelon",
+   "custom": "bsb-zephaniah-2"
   }
  }
 }

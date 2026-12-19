@@ -148,35 +148,42 @@
    "history": [
     {
      "h": "Solomon’s trade",
-     "t": "Ships and caravans brought spices from Arabia and beyond (1 Kings 10:10, 22)."
+     "t": "Ships and caravans brought spices from Arabia and beyond (1 Kings 10:10, 22).",
+     "src": "tobd-SolomonPerson"
     },
     {
      "h": "Royal gardens",
-     "t": "Kings of the ancient Near East planted walled gardens with rare trees."
+     "t": "Kings of the ancient Near East planted walled gardens with rare trees.",
+     "src": "tobd-KingsGarden"
     }
    ],
    "customs": [
     {
      "h": "The bridal veil",
-     "t": "Worn by the bride until the wedding night."
+     "t": "Worn by the bride until the wedding night.",
+     "src": "tobd-MarriageMarriageCustoms"
     },
     {
      "h": "Praise songs",
-     "t": "Poems describing the bride or groom, sung at weddings."
+     "t": "Poems describing the bride or groom, sung at weddings.",
+     "src": "tobd-DeborahSongof"
     },
     {
      "h": "Walled gardens",
-     "t": "Locked and watered from a private spring."
+     "t": "Locked and watered from a private spring.",
+     "src": "tobd-KingsGarden"
     }
    ],
    "archaeology": [
     {
      "h": "Ramat Rahel",
-     "t": "Excavations of a royal garden near Jerusalem found pollen of imported trees, including citron and cedar."
+     "t": "Excavations of a royal garden near Jerusalem found pollen of imported trees, including citron and cedar.",
+     "src": "wiki-Ramat_Rachel"
     },
     {
      "h": "Egyptian love songs",
-     "t": "Papyri of about 1300-1100 BC hold love poems that call the beloved ‘sister’ and ‘brother.’"
+     "t": "Papyri of about 1300-1100 BC hold love poems that call the beloved ‘sister’ and ‘brother.’",
+     "src": "tobd-SongofSolomon"
     }
    ],
    "discussion": "“You are altogether beautiful, my darling; in you there is no flaw” (v.7). How could words of honest praise strengthen a marriage or a friendship I know?",
@@ -269,7 +276,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermonsnow.jpg",
    "caption": "Snow-capped Mount Hermon, which the Amorites called Senir (Deuteronomy 3:9). “Descend from the peak of Amana, from the summits of Senir and Hermon” (Song of Solomon 4:8).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Almog, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SongofSolomon",
+   "audience": "tobd-SongofSolomon",
+   "timelineImmediate": "bsb-song-of-solomon-4",
+   "timelineBible": "bsb-song-of-solomon-4",
+   "setting": "tobd-HermonMount",
+   "custom": "bsb-deuteronomy-3"
   }
  }
 }

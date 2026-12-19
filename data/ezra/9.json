@@ -144,35 +144,42 @@
    "history": [
     {
      "h": "Four months after arrival",
-     "t": "The ninth month of the same year (10:9)."
+     "t": "The ninth month of the same year (10:9).",
+     "src": "bsb-ezra-9"
     },
     {
      "h": "Slaves under Persia",
-     "t": "Free to worship, but still subjects (v.9)."
+     "t": "Free to worship, but still subjects (v.9).",
+     "src": "tobd-PersiaPersians"
     }
    ],
    "customs": [
     {
      "h": "Tearing clothes and hair",
-     "t": "Signs of grief and horror."
+     "t": "Signs of grief and horror.",
+     "src": "tobd-Clothing"
     },
     {
      "h": "The evening offering",
-     "t": "About three in the afternoon, an hour of prayer."
+     "t": "About three in the afternoon, an hour of prayer.",
+     "src": "tobd-OfferingsandSacrifices"
     },
     {
      "h": "A tent peg",
-     "t": "A picture of a secure place."
+     "t": "A picture of a secure place.",
+     "src": "bsb-ezra-9"
     }
    ],
    "archaeology": [
     {
      "h": "Elephantine",
-     "t": "Papyri from a Jewish colony in Egypt show intermarriage and mixed worship in this same century."
+     "t": "Papyri from a Jewish colony in Egypt show intermarriage and mixed worship in this same century.",
+     "src": "tobd-ElephantinePapyri"
     },
     {
      "h": "The second temple court",
-     "t": "Where Ezra prayed in public."
+     "t": "Where Ezra prayed in public.",
+     "src": "tobd-Temple"
     }
    ],
    "discussion": "Ezra said “our iniquities” (v.6), not ‘their iniquities.’ How do I pray for the sins of my church, family or nation?",
@@ -248,6 +255,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_Mount_(Aerial_view,_2007)_01.jpg",
    "caption": "The Temple Mount in Jerusalem from the air. Ezra thanked God for “new life to rebuild the house of our God and repair its ruins” (Ezra 9:9).",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzraBookof",
+   "audience": "tobd-EzraBookof",
+   "timelineImmediate": "bsb-ezra-9",
+   "timelineBible": "bsb-ezra-9",
+   "setting": "tobd-EzraBookof",
+   "custom": "bsb-deuteronomy-7"
   }
  }
 }

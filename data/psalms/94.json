@@ -176,7 +176,8 @@
    "history": [
     {
      "h": "Unjust rulers",
-     "t": "Condemned by the prophets."
+     "t": "Condemned by the prophets.",
+     "src": "tobd-RuleroftheSynagogue"
     },
     {
      "h": "A weekday psalm",
@@ -186,21 +187,25 @@
    "customs": [
     {
      "h": "Widows and orphans",
-     "t": "Without defenders in court."
+     "t": "Without defenders in court.",
+     "src": "tobd-Widow"
     },
     {
      "h": "Law by decree",
-     "t": "Oppression made legal."
+     "t": "Oppression made legal.",
+     "src": "bsb-psalms-94"
     }
    ],
    "archaeology": [
     {
      "h": "Hammurabi’s stele",
-     "t": "Its epilogue claims justice for the orphan and the widow."
+     "t": "Its epilogue claims justice for the orphan and the widow.",
+     "src": "tobd-HammurabiLawCodeof"
     },
     {
      "h": "The weighing of the heart",
-     "t": "Egyptian Books of the Dead show the heart weighed before the judges of the dead."
+     "t": "Egyptian Books of the Dead show the heart weighed before the judges of the dead.",
+     "src": "wiki-Weighing_of_souls"
     }
    ],
    "discussion": "“When anxiety overwhelms me, Your consolation delights my soul” (v.19). What consolations from God have met me in anxious times?",
@@ -257,12 +262,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalms_Scroll.jpg",
    "caption": "Part of the Great Psalms Scroll (11Q5) from Qumran Cave 11, copied in the first half of the first century AD. More copies of the Psalms were found among the Dead Sea Scrolls than of any other book.",
-   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_10th_century_Stepped_Stone_Structure-ViewC_(3782447127).jpg",
    "caption": "The Stepped Stone Structure on the City of David, the hill David captured and made his capital (2 Samuel 5:6-9). Many archaeologists date it to the 10th or 9th century BC; the dating is debated.",
    "credit": "Photo: Wikimedia Commons, CC BY-SA 2.0"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-94",
+   "timelineBible": "bsb-psalms-94",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-deuteronomy-32"
   }
  }
 }

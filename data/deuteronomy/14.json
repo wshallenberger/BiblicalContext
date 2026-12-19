@@ -200,27 +200,32 @@
    "history": [
     {
      "h": "Three-year tithe",
-     "t": "Kept in the towns for the needy."
+     "t": "Kept in the towns for the needy.",
+     "src": "tobd-TitheTithing"
     },
     {
      "h": "Food laws",
-     "t": "Repeated from Leviticus 11."
+     "t": "Repeated from Leviticus 11.",
+     "src": "tobd-FoodandFoodPreparation"
     }
    ],
    "customs": [
     {
      "h": "Mourning cuts",
-     "t": "Canaanites gashed themselves in grief."
+     "t": "Canaanites gashed themselves in grief.",
+     "src": "tobd-Mourning"
     },
     {
      "h": "Meat and milk",
-     "t": "The root of Jewish separation of meat and dairy."
+     "t": "The root of Jewish separation of meat and dairy.",
+     "src": "bsb-deuteronomy-14"
     }
    ],
    "archaeology": [
     {
      "h": "Ugarit texts",
-     "t": "El cuts himself in mourning for Baal."
+     "t": "El cuts himself in mourning for Baal.",
+     "src": "wiki-Ugaritic_texts"
     },
     {
      "h": "Storage jars",
@@ -292,6 +297,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Model_granary_with_workers_and_a_scribe,_wood_-_Museo_Egizio_Turin_S_8651_p01.jpg",
    "caption": "A model granary with workers from an Egyptian tomb (Middle Kingdom). “You must be sure to set aside a tenth of all the produce brought forth each year from your fields” (Deuteronomy 14:22).",
    "credit": "Museo Egizio, Turin, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-14",
+   "timelineBible": "bsb-deuteronomy-14",
+   "setting": "tobd-DeuteronomyBookof",
+   "custom": "tobd-Mourning"
   }
  }
 }

@@ -188,31 +188,37 @@
    "history": [
     {
      "h": "Joshua 8",
-     "t": "The ceremony was carried out after Ai."
+     "t": "The ceremony was carried out after Ai.",
+     "src": "bsb-joshua-8"
     },
     {
      "h": "Shechem",
-     "t": "Where Abraham first built an altar in Canaan."
+     "t": "Where Abraham first built an altar in Canaan.",
+     "src": "tobd-ShechemPlace"
     }
    ],
    "customs": [
     {
      "h": "Plastered stones",
-     "t": "Writing in ink on lime plaster."
+     "t": "Writing in ink on lime plaster.",
+     "src": "bsb-deuteronomy-27"
     },
     {
      "h": "Amen",
-     "t": "The people agreed aloud to each curse."
+     "t": "The people agreed aloud to each curse.",
+     "src": "tobd-Amen"
     }
    ],
    "archaeology": [
     {
      "h": "Mount Ebal site",
-     "t": "Zertal argued it was an early Israelite altar; others disagree."
+     "t": "Zertal argued it was an early Israelite altar; others disagree.",
+     "src": "tobd-GerizimMount"
     },
     {
      "h": "Deir Alla text",
-     "t": "Also written on plaster, about 800 BC."
+     "t": "Also written on plaster, about 800 BC.",
+     "src": "wiki-Deir_Alla_inscription"
     }
    ],
    "discussion": "The curses were for sins done in secret. What do I do when no one can see that I would not do in front of others?",
@@ -289,6 +295,14 @@
    "caption": "The stone structure on Mount Ebal excavated by Adam Zertal in the 1980s (2012). Zertal argued it was an early Israelite altar like the one in Deuteronomy 27:5-6; others think it was a watchtower or farmstead.",
    "credit": "Photo: Elad Tzur, CC BY 3.0 / Wikimedia Commons",
    "kind": "dig"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-27",
+   "timelineBible": "bsb-deuteronomy-27",
+   "setting": "tobd-DeuteronomyBookof",
+   "custom": "bsb-joshua-8"
   }
  }
 }

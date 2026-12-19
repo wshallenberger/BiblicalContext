@@ -204,31 +204,37 @@
    "history": [
     {
      "h": "Josiah’s sons",
-     "t": "Jehoahaz, Jehoiakim and Zedekiah, with Jehoiakim’s son Jehoiachin between."
+     "t": "Jehoahaz, Jehoiakim and Zedekiah, with Jehoiakim’s son Jehoiachin between.",
+     "src": "bsb-jeremiah-22"
     },
     {
      "h": "Tribute to Egypt",
-     "t": "Jehoiakim paid Neco a hundred talents of silver and one of gold."
+     "t": "Jehoiakim paid Neco a hundred talents of silver and one of gold.",
+     "src": "bsb-jeremiah-22"
     }
    ],
    "customs": [
     {
      "h": "Forced labour",
-     "t": "Kings could conscript workers; the Law required wages (Leviticus 19:13)."
+     "t": "Kings could conscript workers; the Law required wages (Leviticus 19:13).",
+     "src": "bsb-leviticus-19"
     },
     {
      "h": "Royal laments",
-     "t": "Mourners cried ‘Alas, my brother!’ for a dead king."
+     "t": "Mourners cried ‘Alas, my brother!’ for a dead king.",
+     "src": "bsb-jeremiah-22"
     },
     {
      "h": "Signet rings",
-     "t": "Pressed into clay to seal documents."
+     "t": "Pressed into clay to seal documents.",
+     "src": "bsb-jeremiah-22"
     }
    ],
    "archaeology": [
     {
      "h": "Ramat Rahel",
-     "t": "A palace with fine stonework and red-painted window rails stood here in the last years of Judah; some link it with Jehoiakim."
+     "t": "A palace with fine stonework and red-painted window rails stood here in the last years of Judah; some link it with Jehoiakim.",
+     "src": "wiki-Ramat_Rachel"
     },
     {
      "h": "The ration tablets",
@@ -335,6 +341,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cedars_of_God_(Lebanon_cedar_forest),_Lebanon.jpg",
    "caption": "The Cedars of God in the Kadisha valley of Lebanon (2008). Jehoiakim panelled his new palace with this wood, and Jeremiah asked him, “Does it make you a king to excel in cedar?” (Jeremiah 22:15).",
    "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-22",
+   "timelineBible": "bsb-jeremiah-22",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-kings-23"
   }
  }
 }

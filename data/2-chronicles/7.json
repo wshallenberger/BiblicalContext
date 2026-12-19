@@ -172,7 +172,8 @@
    "history": [
     {
      "h": "Fourteen days of feasting",
-     "t": "The dedication and the Feast of Tabernacles."
+     "t": "The dedication and the Feast of Tabernacles.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     },
     {
      "h": "The warning fulfilled",
@@ -182,25 +183,30 @@
    "customs": [
     {
      "h": "Fire from heaven",
-     "t": "God’s acceptance."
+     "t": "God’s acceptance.",
+     "src": "tobd-Heaven"
     },
     {
      "h": "Bowing on the pavement",
-     "t": "Faces to the ground."
+     "t": "Faces to the ground.",
+     "src": "tobd-Pavement"
     },
     {
      "h": "An eighth-day assembly",
-     "t": "Closing the feast."
+     "t": "Closing the feast.",
+     "src": "tobd-DayoftheLord"
     }
    ],
    "archaeology": [
     {
      "h": "Ancient temple courtyards",
-     "t": "Paved courts where crowds gathered."
+     "t": "Paved courts where crowds gathered.",
+     "src": "tobd-GuardCourtyardofthe"
     },
     {
      "h": "Lebo-hamath to the Brook of Egypt",
-     "t": "The northern and southern limits of Solomon’s land."
+     "t": "The northern and southern limits of Solomon’s land.",
+     "src": "tobd-HamathEntranceof"
     }
    ],
    "discussion": "God’s promise begins, “if My people... humble themselves” (v.14). What would humbling myself before God look like this week?",
@@ -279,12 +285,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalm_118_11Q5.jpg",
    "caption": "Psalm 118 in a Dead Sea Scroll from Qumran (11Q5). Its refrain was sung at the temple’s dedication: “For He is good; His loving devotion endures forever” (2 Chronicles 7:3).",
-   "credit": "Israel Antiquities Authority, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_Mount_(Aerial_view,_2007)_01.jpg",
    "caption": "The Temple Mount in Jerusalem from the air. God answered Solomon, “I have heard your prayer and have chosen this place for Myself as a house of sacrifice” (2 Chronicles 7:12).",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-7",
+   "timelineBible": "bsb-2-chronicles-7",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "bsb-leviticus-9"
   }
  }
 }

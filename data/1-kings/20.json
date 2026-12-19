@@ -256,35 +256,42 @@
    "history": [
     {
      "h": "Ben-hadad II",
-     "t": "King of Damascus, also called Hadadezer in Assyrian records."
+     "t": "King of Damascus, also called Hadadezer in Assyrian records.",
+     "src": "tobd-BenHadad"
     },
     {
      "h": "The battle of Qarqar",
-     "t": "853 BC, when Ahab and Damascus fought together against Assyria."
+     "t": "853 BC, when Ahab and Damascus fought together against Assyria.",
+     "src": "tobd-Orontes"
     }
    ],
    "customs": [
     {
      "h": "Gods of territory",
-     "t": "Gods tied to hills or plains."
+     "t": "Gods tied to hills or plains.",
+     "src": "tobd-GodsandGoddesses"
     },
     {
      "h": "Sackcloth and ropes",
-     "t": "The dress of surrender."
+     "t": "The dress of surrender.",
+     "src": "tobd-Sackcloth"
     },
     {
      "h": "“My brother”",
-     "t": "The language of treaty partners."
+     "t": "The language of treaty partners.",
+     "src": "tobd-Brother"
     }
    ],
    "archaeology": [
     {
      "h": "Kurkh Monolith",
-     "t": "Shalmaneser III names ‘Ahab the Israelite’ with 2,000 chariots at Qarqar."
+     "t": "Shalmaneser III names ‘Ahab the Israelite’ with 2,000 chariots at Qarqar.",
+     "src": "wiki-Kurkh_Monoliths"
     },
     {
      "h": "Market streets",
-     "t": "Ahab won the right to bazaars in Damascus (v.34)."
+     "t": "Ahab won the right to bazaars in Damascus (v.34).",
+     "src": "tobd-MarketMarketplace"
     }
    ],
    "discussion": "Ahab won battles God gave him but did not follow God (vv.13, 34). Can I enjoy God’s blessings and still not really listen to Him?",
@@ -377,6 +384,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Umayyad_Mosque,_Damascus,_Syria.jpg",
    "caption": "The Umayyad Mosque in Damascus, built on the site of a temple used since Aramean times. Ben-hadad of Damascus besieged Samaria, and after Aphek Ahab let him go: “I will restore the cities my father took from your father” (1 Kings 20:34).",
    "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-kings-20",
+   "timelineBible": "bsb-1-kings-20",
+   "setting": "tobd-Aphek",
+   "custom": "bsb-2-samuel-12"
   }
  }
 }

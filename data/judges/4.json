@@ -180,31 +180,37 @@
    "history": [
     {
      "h": "Jabin and Sisera",
-     "t": "King of Hazor and his general."
+     "t": "King of Hazor and his general.",
+     "src": "tobd-Sisera"
     },
     {
      "h": "Heber the Kenite",
-     "t": "Who had made peace with Jabin."
+     "t": "Who had made peace with Jabin.",
+     "src": "tobd-Heber"
     }
    ],
    "customs": [
     {
      "h": "A judge under a palm",
-     "t": "Disputes heard in the open."
+     "t": "Disputes heard in the open.",
+     "src": "tobd-Judge"
     },
     {
      "h": "Women’s tent work",
-     "t": "Women pitched the tents."
+     "t": "Women pitched the tents.",
+     "src": "tobd-Work"
     }
    ],
    "archaeology": [
     {
      "h": "Tel Hazor",
-     "t": "A great Canaanite city in the north."
+     "t": "A great Canaanite city in the north.",
+     "src": "tobd-Hazor"
     },
     {
      "h": "Mount Tabor",
-     "t": "A steep isolated hill above the plain."
+     "t": "A steep isolated hill above the plain.",
+     "src": "tobd-TaborMount"
     }
    ],
    "discussion": "Barak would not go without Deborah. Whose faith has strengthened mine, and whose could mine strengthen?",
@@ -315,6 +321,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AN_AERIAL_VIEW_OF_MOUNT_TABOR_1D3G8100_ITAMAR_GRINBERG_IMOT_(14480068065).jpg",
    "caption": "Mount Tabor rising from the plain (2011). Deborah told Barak, “Go and march to Mount Tabor, taking with you ten thousand men of Naphtali and Zebulun” (Judges 4:6).",
    "credit": "Photo: Itamar Grinberg, Israel Ministry of Tourism, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JudgesBookof",
+   "audience": "tobd-JudgesBookof",
+   "timelineImmediate": "bsb-judges-4",
+   "timelineBible": "bsb-judges-4",
+   "setting": "tobd-TaborMount",
+   "custom": "tobd-Deborah"
   }
  }
 }

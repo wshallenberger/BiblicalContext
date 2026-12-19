@@ -140,31 +140,37 @@
    "history": [
     {
      "h": "The fall of Damascus",
-     "t": "732 BC, to Tiglath-pileser III."
+     "t": "732 BC, to Tiglath-pileser III.",
+     "src": "tobd-Damascus"
     },
     {
      "h": "Rezin",
-     "t": "The last king of Aram, killed by the Assyrians."
+     "t": "The last king of Aram, killed by the Assyrians.",
+     "src": "tobd-Rezin"
     }
    ],
    "customs": [
     {
      "h": "Gleaning",
-     "t": "Olives left on the high branches were left for the poor."
+     "t": "Olives left on the high branches were left for the poor.",
+     "src": "tobd-GleanGleaning"
     },
     {
      "h": "Gardens of Adonis",
-     "t": "Quick-growing plantings for a dying god."
+     "t": "Quick-growing plantings for a dying god.",
+     "src": "tobd-AdoniBezek"
     }
    ],
    "archaeology": [
     {
      "h": "Tiglath-pileser’s records",
-     "t": "Describe the siege of Damascus and its gardens cut down."
+     "t": "Describe the siege of Damascus and its gardens cut down.",
+     "src": "tobd-TiglathPileser"
     },
     {
      "h": "Aramaic inscriptions",
-     "t": "Kings of Aram left inscriptions such as the Tel Dan stele."
+     "t": "Kings of Aram left inscriptions such as the Tel Dan stele.",
+     "src": "tobd-Aramaic"
     }
    ],
    "discussion": "Israel “failed to remember the Rock of your refuge” (v.10) and planted exotic gardens instead. What do I plant my hopes in when I forget God?",
@@ -239,6 +245,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Umayyad_Mosque,_Damascus,_Syria.jpg",
    "caption": "The Umayyad Mosque in the old city of Damascus, built on the site of a Roman temple, which stood where the temple of Hadad, the god of Aram, had stood before it. Damascus was the capital of Aram in Isaiah’s day (Isaiah 17:1-3).",
    "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-17",
+   "timelineBible": "bsb-isaiah-17",
+   "setting": "tobd-Damascus",
+   "custom": "bsb-2-kings-16"
   }
  }
 }

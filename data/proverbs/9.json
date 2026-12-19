@@ -156,21 +156,25 @@
    "history": [
     {
      "h": "Great houses",
-     "t": "Wealthy homes had pillared halls."
+     "t": "Wealthy homes had pillared halls.",
+     "src": "bsb-proverbs-9"
     },
     {
      "h": "Royal feasts",
-     "t": "Solomon’s table was famous (1 Kings 4:22-23)."
+     "t": "Solomon’s table was famous (1 Kings 4:22-23).",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     }
    ],
    "customs": [
     {
      "h": "Mixed wine",
-     "t": "Wine was mixed with water or spices."
+     "t": "Wine was mixed with water or spices.",
+     "src": "tobd-Wine"
     },
     {
      "h": "Sending servants",
-     "t": "The rich sent servants to invite guests."
+     "t": "The rich sent servants to invite guests.",
+     "src": "bsb-proverbs-9"
     }
    ],
    "archaeology": [
@@ -247,6 +251,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AERIAL_VIEW_OF_TEL_MEGIDDO_(7723470910).jpg",
    "caption": "The mound of Megiddo above the Jezreel Valley. Large Iron Age buildings with rows of stone pillars were found here; Wisdom’s house of seven pillars (9:1) is a picture of a grand house like these.",
    "credit": "Photo: Israel Tourism, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ProverbsBookof",
+   "audience": "tobd-ProverbsBookof",
+   "timelineImmediate": "bsb-proverbs-9",
+   "timelineBible": "bsb-proverbs-9",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-matthew-22"
   }
  }
 }

@@ -188,35 +188,42 @@
    "history": [
     {
      "h": "The siege tightens",
-     "t": "Houses and palaces were demolished to strengthen the wall."
+     "t": "Houses and palaces were demolished to strengthen the wall.",
+     "src": "bsb-jeremiah-33"
     },
     {
      "h": "The end of the monarchy",
-     "t": "Zedekiah was the last king of David’s line to reign."
+     "t": "Zedekiah was the last king of David’s line to reign.",
+     "src": "bsb-jeremiah-33"
     }
    ],
    "customs": [
     {
      "h": "Siege defences",
-     "t": "Rubble and timber raised the wall opposite the ramps."
+     "t": "Rubble and timber raised the wall opposite the ramps.",
+     "src": "bsb-jeremiah-33"
     },
     {
      "h": "Thank offerings",
-     "t": "Brought to the temple with the song of verse 11."
+     "t": "Brought to the temple with the song of verse 11.",
+     "src": "tobd-OfferingsandSacrifices"
     },
     {
      "h": "Counting flocks",
-     "t": "Sheep passed under the shepherd’s hand to be counted (v.13)."
+     "t": "Sheep passed under the shepherd’s hand to be counted (v.13).",
+     "src": "bsb-jeremiah-33"
     }
    ],
    "archaeology": [
     {
      "h": "The Broad Wall",
-     "t": "In Jerusalem, an earlier king’s wall was built straight through houses, as Isaiah 22:10 describes."
+     "t": "In Jerusalem, an earlier king’s wall was built straight through houses, as Isaiah 22:10 describes.",
+     "src": "wiki-Broad_Wall_(Jerusalem)"
     },
     {
      "h": "Siege ramps",
-     "t": "The Assyrian ramp at Lachish shows what the defenders faced."
+     "t": "The Assyrian ramp at Lachish shows what the defenders faced.",
+     "src": "wiki-Siege_of_Lachish"
     }
    ],
    "discussion": "“Call to Me, and I will answer” (v.3) was said to a man in prison. What do I need to call to God about today?",
@@ -287,6 +294,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Views_from_the_Mount_of_Olives_20180704.jpg",
    "caption": "Jerusalem from the Mount of Olives (2018). Of the city about to fall God said, “So this city will bring Me renown, joy, praise, and glory before all the nations of the earth” (Jeremiah 33:9).",
    "credit": "Photo: Suicasmo, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-33",
+   "timelineBible": "bsb-jeremiah-33",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-jeremiah-33"
   }
  }
 }

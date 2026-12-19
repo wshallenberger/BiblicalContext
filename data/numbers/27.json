@@ -176,31 +176,37 @@
    "history": [
     {
      "h": "Five sisters",
-     "t": "Of the tribe of Manasseh, clan of Hepher."
+     "t": "Of the tribe of Manasseh, clan of Hepher.",
+     "src": "tobd-BrothersandSisters"
     },
     {
      "h": "Joshua",
-     "t": "Moses’ aide since the exodus."
+     "t": "Moses’ aide since the exodus.",
+     "src": "tobd-JoshuaBookof"
     }
    ],
    "customs": [
     {
      "h": "Land and name",
-     "t": "Land kept a family’s name alive."
+     "t": "Land kept a family’s name alive.",
+     "src": "bsb-numbers-27"
     },
     {
      "h": "The Urim",
-     "t": "Used by the priest to seek God’s answer."
+     "t": "Used by the priest to seek God’s answer.",
+     "src": "tobd-UrimandThummim"
     }
    ],
    "archaeology": [
     {
      "h": "Samaria ostraca",
-     "t": "Name districts called Hoglah and Noah."
+     "t": "Name districts called Hoglah and Noah.",
+     "src": "wiki-Samaria_Ostraca"
     },
     {
      "h": "Tirzah",
-     "t": "Tell el-Farah North, capital of early Israel."
+     "t": "Tell el-Farah North, capital of early Israel.",
+     "src": "tobd-TirzahPlace"
     }
    ],
    "discussion": "The sisters asked God for what seemed impossible and were heard. Moses asked for the people’s sake, not his own. What should I be bold enough to ask God for?",
@@ -287,6 +293,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drone_Aerial_View_of_the_Acropolis_and_Palace_Site_of_King_Omri_in_Samaria_Sebastia.jpg",
    "caption": "The summit of Samaria from the air. Ostraca found here, from the 8th century BC, name districts called Hoglah and Noah, the same names as two of Zelophehad’s daughters (Numbers 27:1), probably clan lands of Manasseh.",
    "credit": "Photo: Yong Woo Park, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-27",
+   "timelineBible": "bsb-numbers-27",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-numbers-27"
   }
  }
 }

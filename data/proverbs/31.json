@@ -208,21 +208,25 @@
    "history": [
     {
      "h": "Queen mothers",
-     "t": "Kings’ mothers had real influence (1 Kings 2:19)."
+     "t": "Kings’ mothers had real influence (1 Kings 2:19).",
+     "src": "tobd-Queen"
     },
     {
      "h": "Household trade",
-     "t": "Homes made and sold cloth."
+     "t": "Homes made and sold cloth.",
+     "src": "bsb-proverbs-31"
     }
    ],
    "customs": [
     {
      "h": "Spinning",
-     "t": "Wool and flax spun with distaff and spindle."
+     "t": "Wool and flax spun with distaff and spindle.",
+     "src": "tobd-SpinnerSpinning"
     },
     {
      "h": "The acrostic",
-     "t": "Verses start with each Hebrew letter in turn."
+     "t": "Verses start with each Hebrew letter in turn.",
+     "src": "tobd-Acrostic"
     }
    ],
    "archaeology": [
@@ -232,7 +236,8 @@
     },
     {
      "h": "Spindle whorls",
-     "t": "Small stone and bone whorls from spindles are common finds."
+     "t": "Small stone and bone whorls from spindles are common finds.",
+     "src": "wiki-Spindle_whorl"
     }
    ],
    "discussion": "The book ends with a woman who “fears the LORD” (v.30), the theme it began with in 1:7. What would it look like for the fear of the LORD to show up in the everyday work of my home?",
@@ -312,6 +317,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Storage_jars,_Qumran,_2019_(01).jpg",
    "caption": "Storage jars of the kind that held the Dead Sea Scrolls. Two fragmentary copies of Proverbs (4Q102 and 4Q103) were among the scrolls found near Qumran.",
    "credit": "Photo: Bahnfrend, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ProverbsBookof",
+   "audience": "tobd-ProverbsBookof",
+   "timelineImmediate": "bsb-proverbs-31",
+   "timelineBible": "bsb-proverbs-31",
+   "setting": "tobd-Massa",
+   "custom": "bsb-ruth-3"
   }
  }
 }

@@ -144,35 +144,42 @@
    "history": [
     {
      "h": "David’s house",
-     "t": "By Amos’s day the kingdom was split and David’s line ruled only Judah."
+     "t": "By Amos’s day the kingdom was split and David’s line ruled only Judah.",
+     "src": "tobd-David"
     },
     {
      "h": "Caphtor",
-     "t": "Crete, from which the Philistines came."
+     "t": "Crete, from which the Philistines came.",
+     "src": "tobd-CaphtorCaphtorimCaphtorites"
     }
    ],
    "customs": [
     {
      "h": "Pillars and thresholds",
-     "t": "The structure of a temple."
+     "t": "The structure of a temple.",
+     "src": "tobd-PillarofFireandCloud"
     },
     {
      "h": "Sieving grain",
-     "t": "Shaking grain to clean it."
+     "t": "Shaking grain to clean it.",
+     "src": "bsb-amos-9"
     },
     {
      "h": "Booths",
-     "t": "Shelters of branches, as at the harvest feast."
+     "t": "Shelters of branches, as at the harvest feast.",
+     "src": "tobd-Booth"
     }
    ],
    "archaeology": [
     {
      "h": "Horned altars",
-     "t": "Altars with four horns have been found at Dan and Beersheba."
+     "t": "Altars with four horns have been found at Dan and Beersheba.",
+     "src": "tobd-Horn"
     },
     {
      "h": "Philistine origins",
-     "t": "Philistine pottery shows links with the Aegean world, including Crete."
+     "t": "Philistine pottery shows links with the Aegean world, including Crete.",
+     "src": "wiki-Philistines"
     }
    ],
    "discussion": "God says that in the shaking, “not a pebble will reach the ground” (v.9). How does it help me to know that God keeps what is His even through hard times?",
@@ -265,6 +272,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandstone_Sacrificial_Altar,_Tel_Beersheba,_8th_C._BC_(29343946728).jpg",
    "caption": "A horned altar of dressed sandstone from Tel Beersheba (8th century BC, Israel Museum), rebuilt from blocks found reused in a later wall. Amos warned the pilgrims to Beersheba and the altars of Bethel. “I saw the Lord standing beside the altar” (Amos 9:1).",
    "credit": "Photo: Gary Todd, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-AmosBookof",
+   "audience": "tobd-AmosBookof",
+   "timelineImmediate": "bsb-amos-9",
+   "timelineBible": "bsb-amos-9",
+   "setting": "tobd-AmosBookof",
+   "custom": "bsb-amos-9"
   }
  }
 }

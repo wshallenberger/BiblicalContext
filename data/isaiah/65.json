@@ -184,21 +184,25 @@
    "history": [
     {
      "h": "Gad and Meni",
-     "t": "Gods of fortune and fate worshiped in Syria and Arabia."
+     "t": "Gods of fortune and fate worshiped in Syria and Arabia.",
+     "src": "tobd-Meni"
     },
     {
      "h": "Life spans",
-     "t": "Many children died young in the ancient world."
+     "t": "Many children died young in the ancient world.",
+     "src": "bsb-isaiah-65"
     }
    ],
    "customs": [
     {
      "h": "Grape clusters",
-     "t": "Even a small cluster was kept for its juice."
+     "t": "Even a small cluster was kept for its juice.",
+     "src": "bsb-isaiah-65"
     },
     {
      "h": "Houses and vineyards",
-     "t": "Years of work, often lost to war."
+     "t": "Years of work, often lost to war.",
+     "src": "tobd-VinesVineyard"
     }
    ],
    "archaeology": [
@@ -283,6 +287,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cluster_of_grapes_from_Lakhish,_Israel.jpg",
    "caption": "A cluster of grapes ripening near Lachish in the Judean lowlands. “As the new wine is found in a cluster of grapes, and men say, ‘Do not destroy it, for it contains a blessing,’ so I will act on behalf of My servants” (Isaiah 65:8).",
    "credit": "Photo: Simone.cza, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-65",
+   "timelineBible": "bsb-isaiah-65",
+   "setting": "tobd-Jerusalem",
+   "custom": "tobd-Destiny"
   }
  }
 }

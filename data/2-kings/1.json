@@ -156,35 +156,42 @@
    "history": [
     {
      "h": "Moab’s revolt",
-     "t": "Recorded from Moab’s side on the Mesha Stele."
+     "t": "Recorded from Moab’s side on the Mesha Stele.",
+     "src": "tobd-MoabMoabites"
     },
     {
      "h": "Ahaziah",
-     "t": "Reigned two years, about 853-852 BC."
+     "t": "Reigned two years, about 853-852 BC.",
+     "src": "tobd-Ahaziah"
     }
    ],
    "customs": [
     {
      "h": "Consulting gods about sickness",
-     "t": "Healing shrines were common."
+     "t": "Healing shrines were common.",
+     "src": "bsb-2-kings-1"
     },
     {
      "h": "Baal-zebub",
-     "t": "‘Lord of the fly,’ the god of Ekron."
+     "t": "‘Lord of the fly,’ the god of Ekron.",
+     "src": "tobd-BaalZebub"
     },
     {
      "h": "The prophet’s dress",
-     "t": "Hair cloak and leather belt."
+     "t": "Hair cloak and leather belt.",
+     "src": "tobd-JohntheBaptist"
     }
    ],
    "archaeology": [
     {
      "h": "Tel Miqne (Ekron)",
-     "t": "A large Philistine city with olive-oil presses and a temple."
+     "t": "A large Philistine city with olive-oil presses and a temple.",
+     "src": "wiki-Ekron"
     },
     {
      "h": "Ekron inscription",
-     "t": "A royal dedication found in 1996 confirms the city’s name."
+     "t": "A royal dedication found in 1996 confirms the city’s name.",
+     "src": "tobd-Inscriptions"
     }
    ],
    "discussion": "Ahaziah looked everywhere but to God for answers (v.3). Where do I turn first when I am afraid or in trouble?",
@@ -274,6 +281,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ekron001.jpg",
    "caption": "Tel Miqne, the mound of ancient Ekron in the Philistine plain (2010). Injured in a fall, Ahaziah sent to ask “Baal-zebub, the god of Ekron, whether I will recover from this injury” (2 Kings 1:2).",
    "credit": "Photo: Ori~, attribution / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-kings-1",
+   "timelineBible": "bsb-2-kings-1",
+   "setting": "tobd-Samaria",
+   "custom": "bsb-matthew-3"
   }
  }
 }

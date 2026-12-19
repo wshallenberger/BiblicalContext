@@ -256,27 +256,32 @@
    "history": [
     {
      "h": "Seven times",
-     "t": "The phrase of obedience is repeated seven times in the garments."
+     "t": "The phrase of obedience is repeated seven times in the garments.",
+     "src": "bsb-exodus-39"
     },
     {
      "h": "Echoes of creation",
-     "t": "Seeing, finishing and blessing, as in Genesis 1-2."
+     "t": "Seeing, finishing and blessing, as in Genesis 1-2.",
+     "src": "bsb-genesis-1"
     }
    ],
    "customs": [
     {
      "h": "Gold thread",
-     "t": "Beaten foil cut into strips and woven into cloth."
+     "t": "Beaten foil cut into strips and woven into cloth.",
+     "src": "bsb-exodus-39"
     },
     {
      "h": "Blessing workers",
-     "t": "A leader’s blessing marked work well done."
+     "t": "A leader’s blessing marked work well done.",
+     "src": "bsb-exodus-39"
     }
    ],
    "archaeology": [
     {
      "h": "Gold cloth",
-     "t": "Fragments of cloth with gold thread survive from Egyptian royal tombs."
+     "t": "Fragments of cloth with gold thread survive from Egyptian royal tombs.",
+     "src": "tobd-ClothandClothManufacturing"
     },
     {
      "h": "Engraved gems",
@@ -345,6 +350,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jewelry_chest_of_Sithathoryunet_MET_DP311768.jpg",
    "caption": "The jewelry chest of Princess Sithathoryunet, from Lahun (about 1887-1813 BC, Metropolitan Museum of Art), from a tomb rich in gold and gem jewelry. The craftsmen “mounted the onyx stones in gold filigree settings” (Exodus 39:6).",
    "credit": "Metropolitan Museum of Art, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-39",
+   "timelineBible": "bsb-exodus-39",
+   "setting": "tobd-MountSinai",
+   "custom": "bsb-genesis-1"
   }
  }
 }

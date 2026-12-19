@@ -140,7 +140,8 @@
    "history": [
     {
      "h": "Josiah’s reform",
-     "t": "In 622 BC Josiah destroyed high places from Geba to Beersheba (2 Kings 23:8)."
+     "t": "In 622 BC Josiah destroyed high places from Geba to Beersheba (2 Kings 23:8).",
+     "src": "tobd-Josiah"
     },
     {
      "h": "A relapse",
@@ -150,15 +151,18 @@
    "customs": [
     {
      "h": "High places",
-     "t": "Hilltop shrines with altars and standing stones."
+     "t": "Hilltop shrines with altars and standing stones.",
+     "src": "tobd-HighPlace"
     },
     {
      "h": "Incense altars",
-     "t": "Small stone altars for burning incense."
+     "t": "Small stone altars for burning incense.",
+     "src": "tobd-Altar"
     },
     {
      "h": "Clapping and stamping",
-     "t": "Gestures of grief or scorn."
+     "t": "Gestures of grief or scorn.",
+     "src": "bsb-ezekiel-6"
     }
    ],
    "archaeology": [
@@ -168,7 +172,8 @@
     },
     {
      "h": "Incense altars",
-     "t": "Small horned limestone incense altars have been found at Megiddo, Arad and elsewhere."
+     "t": "Small horned limestone incense altars have been found at Megiddo, Arad and elsewhere.",
+     "src": "tobd-Incense"
     }
    ],
    "discussion": "God says the survivors “will remember Me—how I have been grieved” (v.9). How does it change my view of sin to know that it grieves God?",
@@ -240,6 +245,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Holy_Land_2022_(1)_P623_Tel_Dan_Sacred_Precinct.jpg",
    "caption": "The sacred precinct at Tel Dan in northern Israel (2022), the platform and altar area often linked with the shrine Jeroboam built there. Ezekiel spoke against such high places all over the land: “I am about to bring a sword against you, and I will destroy your high places” (Ezekiel 6:3).",
    "credit": "Photo: Fallaner, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-6",
+   "timelineBible": "bsb-ezekiel-6",
+   "setting": "tobd-EzekielBookof",
+   "custom": "bsb-deuteronomy-12"
   }
  }
 }

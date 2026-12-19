@@ -224,27 +224,32 @@
    "history": [
     {
      "h": "Leaders accountable",
-     "t": "The priest and leaders bore heavier responsibility."
+     "t": "The priest and leaders bore heavier responsibility.",
+     "src": "bsb-leviticus-4"
     },
     {
      "h": "Purification",
-     "t": "Sin was seen as defiling God’s house, which needed cleansing."
+     "t": "Sin was seen as defiling God’s house, which needed cleansing.",
+     "src": "tobd-Purification"
     }
    ],
    "customs": [
     {
      "h": "Blood on the horns",
-     "t": "The altar’s four corners were smeared with blood."
+     "t": "The altar’s four corners were smeared with blood.",
+     "src": "tobd-Horn"
     },
     {
      "h": "Burning outside the camp",
-     "t": "Some carcasses were burned at the ash heap."
+     "t": "Some carcasses were burned at the ash heap.",
+     "src": "bsb-leviticus-4"
     }
    ],
    "archaeology": [
     {
      "h": "Altar horns",
-     "t": "The horned altar from Beersheba was reassembled from its stones."
+     "t": "The horned altar from Beersheba was reassembled from its stones.",
+     "src": "tobd-Horn"
     },
     {
      "h": "Ash heaps",
@@ -314,6 +319,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PikiWiki_Israel_36695_Tel_Beer_Sheva.JPG",
    "caption": "Tel Be’er Sheva. A four-horned altar of cut stones (8th century BC) was found here, about three cubits high. In the sin offering the priest put the blood “on the horns of the altar of burnt offering” (Leviticus 4:25).",
    "credit": "Photo: Moshe David, PikiWiki Israel, CC BY 2.5 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-LeviticusBookof",
+   "audience": "tobd-LeviticusBookof",
+   "timelineImmediate": "bsb-leviticus-4",
+   "timelineBible": "bsb-leviticus-4",
+   "setting": "tobd-LeviticusBookof",
+   "custom": "bsb-numbers-15"
   }
  }
 }

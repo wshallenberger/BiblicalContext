@@ -220,21 +220,25 @@
    "history": [
     {
      "h": "Judah first",
-     "t": "Judah leads on the east side and on the march."
+     "t": "Judah leads on the east side and on the march.",
+     "src": "tobd-JudahTribeof"
     },
     {
      "h": "Same order to march",
-     "t": "The camp set out in the order it camped."
+     "t": "The camp set out in the order it camped.",
+     "src": "tobd-NumbersBookof"
     }
    ],
    "customs": [
     {
      "h": "Army camps",
-     "t": "Royal camps were square, with the king’s tent at the center."
+     "t": "Royal camps were square, with the king’s tent at the center.",
+     "src": "bsb-numbers-2"
     },
     {
      "h": "Banners",
-     "t": "Each tribe and family had its own sign."
+     "t": "Each tribe and family had its own sign.",
+     "src": "bsb-numbers-2"
     }
    ],
    "archaeology": [
@@ -313,6 +317,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stiftshuette_Modell_Timnapark.jpg",
    "caption": "A full-size model of the tabernacle in Timna Park in the Negev (2011). The tribes camped on all four sides of the Tent of Meeting, with the Levites in an inner ring around it (Numbers 2).",
    "credit": "Photo: Ruk7, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-2",
+   "timelineBible": "bsb-numbers-2",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-genesis-49"
   }
  }
 }

@@ -164,21 +164,25 @@
    "history": [
     {
      "h": "Exile and return",
-     "t": "Foreseen centuries before."
+     "t": "Foreseen centuries before.",
+     "src": "bsb-deuteronomy-30"
     },
     {
      "h": "Nehemiah",
-     "t": "Prayed these promises in Persia."
+     "t": "Prayed these promises in Persia.",
+     "src": "bsb-deuteronomy-30"
     }
    ],
    "customs": [
     {
      "h": "Witnesses",
-     "t": "Treaties named gods as witnesses."
+     "t": "Treaties named gods as witnesses.",
+     "src": "bsb-deuteronomy-30"
     },
     {
      "h": "Choice",
-     "t": "The covenant demanded a decision."
+     "t": "The covenant demanded a decision.",
+     "src": "bsb-deuteronomy-30"
     }
    ],
    "archaeology": [
@@ -188,7 +192,8 @@
     },
     {
      "h": "Persian decrees",
-     "t": "The Cyrus Cylinder shows exiles allowed home."
+     "t": "The Cyrus Cylinder shows exiles allowed home.",
+     "src": "tobd-PersiaPersians"
     }
    ],
    "discussion": "Moses says God’s word is not far away; it is near, in my mouth and heart. What choice for life is in front of me today?",
@@ -260,6 +265,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Jordan_Valley_or_Plain_of_Jericho.jpg",
    "caption": "The Jordan valley, or plain of Jericho, from the road down from Jerusalem (about 1910). Moses set the choice before Israel as they waited to “cross the Jordan to enter and possess” the land (Deuteronomy 30:18).",
    "credit": "Oregon State University Special Collections, no known restrictions / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-30",
+   "timelineBible": "bsb-deuteronomy-30",
+   "setting": "tobd-DeuteronomyBookof",
+   "custom": "bsb-jeremiah-31"
   }
  }
 }

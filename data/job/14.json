@@ -172,27 +172,32 @@
    "history": [
     {
      "h": "Ancient views of death",
-     "t": "Most nations pictured a shadowy underworld with no return."
+     "t": "Most nations pictured a shadowy underworld with no return.",
+     "src": "tobd-Death"
     },
     {
      "h": "Hard service",
-     "t": "Soldiers waited for relief from duty."
+     "t": "Soldiers waited for relief from duty.",
+     "src": "bsb-job-14"
     }
    ],
    "customs": [
     {
      "h": "Sealed bags",
-     "t": "Money or records were sealed in bags."
+     "t": "Money or records were sealed in bags.",
+     "src": "bsb-job-14"
     },
     {
      "h": "Sprouting stumps",
-     "t": "Olive trees regrow from their roots."
+     "t": "Olive trees regrow from their roots.",
+     "src": "bsb-job-14"
     }
    ],
    "archaeology": [
     {
      "h": "Ancient olive trees",
-     "t": "Some living olive trees in Israel sprout from roots centuries old."
+     "t": "Some living olive trees in Israel sprout from roots centuries old.",
+     "src": "wiki-Olive"
     },
     {
      "h": "Tomb benches",
@@ -257,12 +262,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Blake_-_Book_of_Job,_Plate_1,_Job_and_His_Family_-_B1978.43.1503_-_Yale_Center_for_British_Art.jpg",
    "caption": "Job and His Family, by William Blake (Illustrations of the Book of Job, 1825, Plate 1). Job and his wife pray under a great tree with their children around them, their flocks resting and instruments hanging unused. Blake wrote around it: “Our Father which art in Heaven.”",
-   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 1, Yale Center for British Art, public domain / Wikimedia Commons"
+   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 1, Yale Center for British Art, CC0 / Wikimedia Commons"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Snow_in_mount_hermon,_Golan_Heights.jpg",
    "caption": "Snow on Mount Hermon. “Have you entered the storehouses of snow?” (Job 38:22).",
    "credit": "Photo: Someone35, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-14",
+   "timelineBible": "bsb-job-14",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-job-14"
   }
  }
 }

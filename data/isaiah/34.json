@@ -152,21 +152,25 @@
    "history": [
     {
      "h": "Edom and Judah",
-     "t": "Old rivals; Edom rejoiced when Jerusalem fell in 586 BC."
+     "t": "Old rivals; Edom rejoiced when Jerusalem fell in 586 BC.",
+     "src": "tobd-EdomEdomites"
     },
     {
      "h": "Idumea",
-     "t": "Edomites later settled in southern Judah; Herod was an Idumean."
+     "t": "Edomites later settled in southern Judah; Herod was an Idumean.",
+     "src": "tobd-IdumaeaIdumeaIdumeans"
     }
    ],
    "customs": [
     {
      "h": "A measuring line",
-     "t": "Used to lay out buildings; here, to mark out ruin."
+     "t": "Used to lay out buildings; here, to mark out ruin.",
+     "src": "tobd-WeightsandMeasures"
     },
     {
      "h": "Scrolls",
-     "t": "Books were rolled up when finished and stored away."
+     "t": "Books were rolled up when finished and stored away.",
+     "src": "tobd-DeadSeaScrolls"
     }
    ],
    "archaeology": [
@@ -252,6 +256,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edom_mtns.JPG",
    "caption": "The mountains of Edom seen across the Dead Sea from its western shore. Edom lay in these heights south and east of the sea, with Bozrah as its capital: “For the LORD has a sacrifice in Bozrah, a great slaughter in the land of Edom” (Isaiah 34:6).",
    "credit": "Photo: Felagund, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-34",
+   "timelineBible": "bsb-isaiah-34",
+   "setting": "tobd-Bozrah",
+   "custom": "bsb-genesis-36"
   }
  }
 }

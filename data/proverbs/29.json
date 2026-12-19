@@ -192,27 +192,32 @@
    "history": [
     {
      "h": "Prophets in Judah",
-     "t": "Isaiah and Micah spoke in Hezekiah’s time."
+     "t": "Isaiah and Micah spoke in Hezekiah’s time.",
+     "src": "bsb-proverbs-29"
     },
     {
      "h": "Just kings",
-     "t": "The king’s justice made a land stable."
+     "t": "The king’s justice made a land stable.",
+     "src": "tobd-KingsBooksofFirstandSecond"
     }
    ],
    "customs": [
     {
      "h": "Bird snares",
-     "t": "Traps of string and wood caught birds."
+     "t": "Traps of string and wood caught birds.",
+     "src": "tobd-Birds"
     },
     {
      "h": "Household servants",
-     "t": "Servants lived as part of the family."
+     "t": "Servants lived as part of the family.",
+     "src": "tobd-Household"
     }
    ],
    "archaeology": [
     {
      "h": "Isaiah’s seal?",
-     "t": "A clay seal impression found on the Ophel and announced in 2018 may name Isaiah the prophet; the reading is debated."
+     "t": "A clay seal impression found on the Ophel and announced in 2018 may name Isaiah the prophet; the reading is debated.",
+     "src": "wiki-Isaiah_bulla"
     },
     {
      "h": "Bird traps",
@@ -283,6 +288,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013-Aerial-Temple_Mount_03.jpg",
    "caption": "The Temple Mount and the Old City of Jerusalem from the air, the royal city of Solomon and, later, of Hezekiah.",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ProverbsBookof",
+   "audience": "tobd-ProverbsBookof",
+   "timelineImmediate": "bsb-proverbs-29",
+   "timelineBible": "bsb-proverbs-29",
+   "setting": "tobd-Jerusalem",
+   "custom": "tobd-VisionVisions"
   }
  }
 }

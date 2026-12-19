@@ -176,35 +176,42 @@
    "history": [
     {
      "h": "The Book of the Law",
-     "t": "Found in the temple in 622 BC (2 Kings 22)."
+     "t": "Found in the temple in 622 BC (2 Kings 22).",
+     "src": "tobd-Book"
     },
     {
      "h": "Local shrines closed",
-     "t": "Josiah’s reform centred worship in Jerusalem."
+     "t": "Josiah’s reform centred worship in Jerusalem.",
+     "src": "bsb-jeremiah-11"
     }
    ],
    "customs": [
     {
      "h": "Covenant curses",
-     "t": "Read aloud with the people answering Amen."
+     "t": "Read aloud with the people answering Amen.",
+     "src": "tobd-Covenant"
     },
     {
      "h": "Olive trees",
-     "t": "A picture of Israel, green and fruitful."
+     "t": "A picture of Israel, green and fruitful.",
+     "src": "bsb-jeremiah-11"
     },
     {
      "h": "Family honour",
-     "t": "A kinsman who brought shame could be silenced by his own clan."
+     "t": "A kinsman who brought shame could be silenced by his own clan.",
+     "src": "bsb-jeremiah-11"
     }
    ],
    "archaeology": [
     {
      "h": "Anata",
-     "t": "The village north-east of Jerusalem keeps the name of Anathoth."
+     "t": "The village north-east of Jerusalem keeps the name of Anathoth.",
+     "src": "wiki-'Anata"
     },
     {
      "h": "Arad",
-     "t": "A Judean temple at the fort of Arad was deliberately closed and buried under the later kings, perhaps in a reform like this."
+     "t": "A Judean temple at the fort of Arad was deliberately closed and buried under the later kings, perhaps in a reform like this.",
+     "src": "tobd-AradPlace"
     }
    ],
    "discussion": "Jeremiah was opposed by those closest to him. How should I respond when doing right costs me at home?",
@@ -280,6 +287,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anata_from_the_air.jpg",
    "caption": "Anata from the air in 1931 (American Colony photographers). The village north-east of Jerusalem keeps the name of Anathoth, Jeremiah’s home, whose men said, “You must not prophesy in the name of the LORD, or you will die by our hand” (Jeremiah 11:21).",
    "credit": "American Colony Photo Department (1931), public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-11",
+   "timelineBible": "bsb-jeremiah-11",
+   "setting": "tobd-JeremiahBookof",
+   "custom": "bsb-2-kings-23"
   }
  }
 }

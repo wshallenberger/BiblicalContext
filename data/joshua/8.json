@@ -224,31 +224,37 @@
    "history": [
     {
      "h": "Ai and Bethel",
-     "t": "Neighboring towns; Bethel’s men joined the chase."
+     "t": "Neighboring towns; Bethel’s men joined the chase.",
+     "src": "tobd-BethelPlaceBethelite"
     },
     {
      "h": "Shechem",
-     "t": "Abraham’s first altar in Canaan was at Shechem."
+     "t": "Abraham’s first altar in Canaan was at Shechem.",
+     "src": "tobd-ShechemPlace"
     }
    ],
    "customs": [
     {
      "h": "Feigned retreat",
-     "t": "A common ruse to draw out a garrison."
+     "t": "A common ruse to draw out a garrison.",
+     "src": "bsb-joshua-8"
     },
     {
      "h": "Plastered stones",
-     "t": "Writing on plaster was known in the region."
+     "t": "Writing on plaster was known in the region.",
+     "src": "bsb-joshua-8"
     }
    ],
    "archaeology": [
     {
      "h": "Mount Ebal structure",
-     "t": "Adam Zertal excavated a stone structure there in the 1980s."
+     "t": "Adam Zertal excavated a stone structure there in the 1980s.",
+     "src": "tobd-EbalMount"
     },
     {
      "h": "Et-Tell and Khirbet el-Maqatir",
-     "t": "Two proposed sites for Ai."
+     "t": "Two proposed sites for Ai.",
+     "src": "wiki-Khirbet_el-Maqatir"
     }
    ],
    "discussion": "After the victory, Joshua stopped to read God’s word to everyone. How could I make time for God’s word after a busy season?",
@@ -337,6 +343,14 @@
    "caption": "The stone structure on Mount Ebal excavated by Adam Zertal in the 1980s (2012). After Ai, “Joshua built an altar on Mount Ebal to the LORD, the God of Israel” (Joshua 8:30); whether this structure is that altar is debated.",
    "credit": "Photo: Elad Tzur, CC BY 3.0 / Wikimedia Commons",
    "kind": "dig"
+  },
+  "src": {
+   "author": "tobd-JoshuaBookof",
+   "audience": "tobd-JoshuaBookof",
+   "timelineImmediate": "bsb-joshua-8",
+   "timelineBible": "bsb-joshua-8",
+   "setting": "tobd-Ai",
+   "custom": "bsb-exodus-17"
   }
  }
 }

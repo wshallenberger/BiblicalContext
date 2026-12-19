@@ -357,31 +357,37 @@
    "history": [
     {
      "h": "Jeremiah’s sufferings",
-     "t": "Jeremiah was beaten, put in stocks, imprisoned and let down into a muddy cistern (Jeremiah 20:2; 37:15; 38:6)."
+     "t": "Jeremiah was beaten, put in stocks, imprisoned and let down into a muddy cistern (Jeremiah 20:2; 37:15; 38:6).",
+     "src": "tobd-JeremiahBookof"
     },
     {
      "h": "The exile",
-     "t": "The prophets promised that it would end after seventy years (Jeremiah 29:10)."
+     "t": "The prophets promised that it would end after seventy years (Jeremiah 29:10).",
+     "src": "bsb-jeremiah-29"
     }
    ],
    "customs": [
     {
      "h": "The yoke",
-     "t": "A wooden beam on the necks of oxen."
+     "t": "A wooden beam on the necks of oxen.",
+     "src": "tobd-Yoke"
     },
     {
      "h": "Cisterns",
-     "t": "Pits cut in rock to store rainwater, also used as prisons."
+     "t": "Pits cut in rock to store rainwater, also used as prisons.",
+     "src": "tobd-Cistern"
     },
     {
      "h": "Sitting in silence",
-     "t": "Mourners sat on the ground and did not speak (Job 2:13)."
+     "t": "Mourners sat on the ground and did not speak (Job 2:13).",
+     "src": "bsb-job-2"
     }
    ],
    "archaeology": [
     {
      "h": "Cisterns in Jerusalem",
-     "t": "Many bell-shaped rock-cut cisterns from the time of the kings have been found in and around Jerusalem."
+     "t": "Many bell-shaped rock-cut cisterns from the time of the kings have been found in and around Jerusalem.",
+     "src": "tobd-Jerusalem"
     },
     {
      "h": "A triple acrostic",
@@ -454,6 +460,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PikiWiki_Israel_85100_sunrise_in_the_judean_desert.jpg",
    "caption": "Sunrise in the Judean Desert, east of Jerusalem (2022). In the middle of the book the poet remembers God’s mercies: “They are new every morning; great is Your faithfulness!” (Lamentations 3:23).",
    "credit": "Photo: Ze’ev Stein, PikiWiki Israel, CC BY 2.5 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-LamentationsBookof",
+   "audience": "tobd-LamentationsBookof",
+   "timelineImmediate": "bsb-lamentations-3",
+   "timelineBible": "bsb-lamentations-3",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-jeremiah-38"
   }
  }
 }

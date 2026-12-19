@@ -144,25 +144,30 @@
    "history": [
     {
      "h": "Prosperity under Jeroboam II",
-     "t": "Israel’s wealth grew in the 8th century BC (Amos 6:4-6)."
+     "t": "Israel’s wealth grew in the 8th century BC (Amos 6:4-6).",
+     "src": "tobd-Jeroboam"
     },
     {
      "h": "Samaria’s king",
-     "t": "Hoshea, the last king, was taken prisoner by Assyria about 724 BC."
+     "t": "Hoshea, the last king, was taken prisoner by Assyria about 724 BC.",
+     "src": "tobd-Samaria"
     }
    ],
    "customs": [
     {
      "h": "Threshing heifers",
-     "t": "Allowed to eat while they worked."
+     "t": "Allowed to eat while they worked.",
+     "src": "tobd-Heifer"
     },
     {
      "h": "Breaking fallow ground",
-     "t": "Preparing hard soil for sowing."
+     "t": "Preparing hard soil for sowing.",
+     "src": "tobd-FallowDeer"
     },
     {
      "h": "Sacred pillars",
-     "t": "Standing stones at shrines."
+     "t": "Standing stones at shrines.",
+     "src": "bsb-hosea-10"
     }
    ],
    "archaeology": [
@@ -172,7 +177,8 @@
     },
     {
      "h": "Bethel’s calf",
-     "t": "No calf image has been found, but bull figurines from the region show the imagery."
+     "t": "No calf image has been found, but bull figurines from the region show the imagery.",
+     "src": "tobd-CalfGolden"
     }
    ],
    "discussion": "“break up your unplowed ground. For it is time to seek the LORD” (v.12). What hardened ground in my heart needs breaking up?",
@@ -257,6 +263,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kefr_et_Tur,_the_village_on_the_summit_of_Olivet,_from_the_so-called_%22Crusaders%27_Field,%22_where_an_ox_and_an_ass_yoked_together_are_dragging_a_primitive_plough_(NYPL_b10607452-80316).jpg",
    "caption": "A primitive plough pulled by an ox and a donkey, in a 19th-century print. Hosea pictures Israel put to the yoke: “I will harness Ephraim, Judah will plow, and Jacob will break the hard ground” (Hosea 10:11).",
    "credit": "Picturesque Palestine (1881), New York Public Library, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-HoseaBookof",
+   "audience": "tobd-HoseaBookof",
+   "timelineImmediate": "bsb-hosea-10",
+   "timelineBible": "bsb-hosea-10",
+   "setting": "tobd-HoseaBookof",
+   "custom": "bsb-deuteronomy-25"
   }
  }
 }

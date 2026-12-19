@@ -208,25 +208,30 @@
    "history": [
     {
      "h": "Three families of singers",
-     "t": "Asaph, Heman and Jeduthun."
+     "t": "Asaph, Heman and Jeduthun.",
+     "src": "tobd-Singer"
     },
     {
      "h": "The singers after the exile",
-     "t": "Asaph’s descendants were among those who returned (Ezra 2:41)."
+     "t": "Asaph’s descendants were among those who returned (Ezra 2:41).",
+     "src": "tobd-Singer"
     }
    ],
    "customs": [
     {
      "h": "Prophesying in song",
-     "t": "Declaring God’s word with music."
+     "t": "Declaring God’s word with music.",
+     "src": "tobd-DeborahSongof"
     },
     {
      "h": "Twenty-four groups",
-     "t": "Matching the priests’ divisions."
+     "t": "Matching the priests’ divisions.",
+     "src": "bsb-1-chronicles-25"
     },
     {
      "h": "Teacher and pupil",
-     "t": "Music handed on by training."
+     "t": "Music handed on by training.",
+     "src": "bsb-1-chronicles-25"
     }
    ],
    "archaeology": [
@@ -236,7 +241,8 @@
     },
     {
      "h": "Psalm titles",
-     "t": "Name Asaph, Heman and Jeduthun."
+     "t": "Name Asaph, Heman and Jeduthun.",
+     "src": "tobd-PsalmsBookof"
     }
    ],
    "discussion": "The singers were trained and skilled, and they served God with it. What skill could I develop and offer back to God?",
@@ -305,6 +311,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kinnor_played_before_a_king.jpg",
    "caption": "A player of the lyre (kinnor) before a seated ruler, drawn from an ivory carving found at Megiddo (about 1350-1150 BC). The temple singers were “trained and skillful in the songs of the LORD” (1 Chronicles 25:7).",
    "credit": "Ivory from Megiddo, drawing, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-chronicles-25",
+   "timelineBible": "bsb-1-chronicles-25",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "bsb-psalms-50"
   }
  }
 }

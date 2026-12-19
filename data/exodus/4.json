@@ -208,21 +208,25 @@
    "history": [
     {
      "h": "The royal cobra",
-     "t": "Pharaoh wore the uraeus, a rearing cobra, on his crown."
+     "t": "Pharaoh wore the uraeus, a rearing cobra, on his crown.",
+     "src": "bsb-exodus-4"
     },
     {
      "h": "Spokesmen",
-     "t": "Kings and envoys spoke through official speakers."
+     "t": "Kings and envoys spoke through official speakers.",
+     "src": "bsb-exodus-4"
     }
    ],
    "customs": [
     {
      "h": "Shepherd’s staff",
-     "t": "A tool, a weapon and a mark of authority."
+     "t": "A tool, a weapon and a mark of authority.",
+     "src": "bsb-exodus-4"
     },
     {
      "h": "Circumcision",
-     "t": "The sign of the covenant with Abraham’s family."
+     "t": "The sign of the covenant with Abraham’s family.",
+     "src": "tobd-Circumcision"
     }
    ],
    "archaeology": [
@@ -316,6 +320,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_Thomas_Daniell_-_Summit_of_Mount_Sinai_or_Jebel_Musa_-_B1977.14.4637_-_Yale_Center_for_British_Art.jpg",
    "caption": "The Summit of Mount Sinai, or Jebel Musa, a watercolor by Edward Thomas Daniell (1840, Yale Center for British Art). Aaron went out to meet his brother “at the mountain of God and kissed him” (Exodus 4:27).",
    "credit": "Edward Thomas Daniell (1840), Yale Center for British Art, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-4",
+   "timelineBible": "bsb-exodus-4",
+   "setting": "tobd-ExodusBookof",
+   "custom": "bsb-leviticus-13"
   }
  }
 }

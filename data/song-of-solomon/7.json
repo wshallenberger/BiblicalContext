@@ -136,35 +136,42 @@
    "history": [
     {
      "h": "Solomon’s reach",
-     "t": "His rule ran north toward the Euphrates and over the lands east of the Jordan (1 Kings 4:21-24)."
+     "t": "His rule ran north toward the Euphrates and over the lands east of the Jordan (1 Kings 4:21-24).",
+     "src": "bsb-1-kings-4"
     },
     {
      "h": "Heshbon",
-     "t": "Once the city of Sihon king of the Amorites (Numbers 21:26)."
+     "t": "Once the city of Sihon king of the Amorites (Numbers 21:26).",
+     "src": "tobd-Heshbon"
     }
    ],
    "customs": [
     {
      "h": "Sandals",
-     "t": "Fine sandals marked a woman of rank."
+     "t": "Fine sandals marked a woman of rank.",
+     "src": "bsb-song-of-solomon-7"
     },
     {
      "h": "Blended wine",
-     "t": "Wine was mixed with spices or water in a bowl before serving."
+     "t": "Wine was mixed with spices or water in a bowl before serving.",
+     "src": "tobd-Wine"
     },
     {
      "h": "Stored fruit",
-     "t": "Dried and fresh fruits were kept over the door or on the roof."
+     "t": "Dried and fresh fruits were kept over the door or on the roof.",
+     "src": "bsb-song-of-solomon-7"
     }
    ],
    "archaeology": [
     {
      "h": "The Heshbon reservoir",
-     "t": "Excavations at Tell Hesban in Jordan uncovered a large plastered reservoir of the Iron Age."
+     "t": "Excavations at Tell Hesban in Jordan uncovered a large plastered reservoir of the Iron Age.",
+     "src": "wiki-Heshbon"
     },
     {
      "h": "Ivory towers",
-     "t": "Ivory inlay decorated palaces; Ahab built an ‘ivory house’ (1 Kings 22:39)."
+     "t": "Ivory inlay decorated palaces; Ahab built an ‘ivory house’ (1 Kings 22:39).",
+     "src": "tobd-Ivory"
     }
    ],
    "discussion": "“I belong to my beloved, and his desire is for me” (v.10). What difference does it make to know I am wanted, not only needed?",
@@ -256,6 +263,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haifa_University_-_View_from_Mount_Carmel,_April_2024_16.jpg",
    "caption": "On the Carmel ridge above Haifa (2024), the wooded range that runs out to the sea. “Your head crowns you like Mount Carmel” (Song of Solomon 7:5).",
    "credit": "Photo: Chenspec, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SongofSolomon",
+   "audience": "tobd-SongofSolomon",
+   "timelineImmediate": "bsb-song-of-solomon-7",
+   "timelineBible": "bsb-song-of-solomon-7",
+   "setting": "tobd-SongofSolomon",
+   "custom": "bsb-genesis-30"
   }
  }
 }

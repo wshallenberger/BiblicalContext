@@ -212,31 +212,37 @@
    "history": [
     {
      "h": "Seventy nations",
-     "t": "The whole known world as one family."
+     "t": "The whole known world as one family.",
+     "src": "tobd-Nations"
     },
     {
      "h": "Nimrod",
-     "t": "Founder of Babylon and Nineveh."
+     "t": "Founder of Babylon and Nineveh.",
+     "src": "tobd-Nimrod"
     }
    ],
    "customs": [
     {
      "h": "Family trees",
-     "t": "Peoples described as fathers and sons."
+     "t": "Peoples described as fathers and sons.",
+     "src": "tobd-FamilyLifeandRelations"
     },
     {
      "h": "Land and language",
-     "t": "The four marks of a nation (v.31)."
+     "t": "The four marks of a nation (v.31).",
+     "src": "tobd-HebrewLanguage"
     }
    ],
    "archaeology": [
     {
      "h": "Uruk",
-     "t": "Erech (Uruk) was one of the world’s first great cities, about 3500-3000 BC."
+     "t": "Erech (Uruk) was one of the world’s first great cities, about 3500-3000 BC.",
+     "src": "wiki-Uruk"
     },
     {
      "h": "Nineveh",
-     "t": "The mounds of Nineveh at Mosul hold the palaces of Assyrian kings."
+     "t": "The mounds of Nineveh at Mosul hold the palaces of Assyrian kings.",
+     "src": "tobd-NinevehNinevite"
     }
    ],
    "discussion": "Every nation on this list comes from one family (v.32). How does that shape the way I see people from other nations and languages?",
@@ -317,6 +323,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruins_of_Babylon,_Mesopotamia,_Iraq.jpg",
    "caption": "Rebuilt walls among the ruins of Babylon on the Euphrates, south of Baghdad. Babylon (Hebrew Babel), “in the land of Shinar,” is the first city named in Nimrod’s kingdom (Genesis 10:10).",
    "credit": "Photo: Osama Shukir Muhammed Amin, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-10",
+   "timelineBible": "bsb-genesis-10",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-genesis-10"
   }
  }
 }

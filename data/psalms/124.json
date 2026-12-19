@@ -117,21 +117,25 @@
    "history": [
     {
      "h": "Narrow escapes",
-     "t": "From Egypt, Assyria and others."
+     "t": "From Egypt, Assyria and others.",
+     "src": "bsb-psalms-124"
     },
     {
      "h": "Reformed worship",
-     "t": "Opens with v.8."
+     "t": "Opens with v.8.",
+     "src": "tobd-Josiah"
     }
    ],
    "customs": [
     {
      "h": "Flash floods",
-     "t": "Wadis that fill in minutes."
+     "t": "Wadis that fill in minutes.",
+     "src": "bsb-psalms-124"
     },
     {
      "h": "Bird nets",
-     "t": "Spring traps and clap-nets."
+     "t": "Spring traps and clap-nets.",
+     "src": "tobd-Birds"
     }
    ],
    "archaeology": [
@@ -141,7 +145,8 @@
     },
     {
      "h": "Wadi channels",
-     "t": "Dry stream beds across the Judean desert show the force of winter floods."
+     "t": "Dry stream beds across the Judean desert show the force of winter floods.",
+     "src": "tobd-ChannelsoftheSea"
     }
    ],
    "discussion": "“If the LORD had not been on our side” (v.1). What would my story look like without God’s help? Let me name one rescue.",
@@ -199,7 +204,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jordan_River_(5418351509).jpg",
    "caption": "The Jordan River. In spring it overflows its banks (Joshua 3:15). “then the torrent would have overwhelmed us” (Psalm 124:4).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Bill Rice, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-124",
+   "timelineBible": "bsb-psalms-124",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-psalms-124"
   }
  }
 }

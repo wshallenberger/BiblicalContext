@@ -220,21 +220,25 @@
    "history": [
     {
      "h": "Caravan news",
-     "t": "Travelers carried reports between lands."
+     "t": "Travelers carried reports between lands.",
+     "src": "tobd-Caravan"
     },
     {
      "h": "Funerals",
-     "t": "The rich were buried with great processions."
+     "t": "The rich were buried with great processions.",
+     "src": "tobd-FuneralCustoms"
     }
    ],
    "customs": [
     {
      "h": "Hand over the mouth",
-     "t": "Stunned silence."
+     "t": "Stunned silence.",
+     "src": "bsb-job-21"
     },
     {
      "h": "Instruments",
-     "t": "Tambourine, lyre and flute at feasts."
+     "t": "Tambourine, lyre and flute at feasts.",
+     "src": "tobd-MusicalInstruments"
     }
    ],
    "archaeology": [
@@ -311,6 +315,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bedouin_life_in_Trans-Jordan._Guests_in_the_sheik%27s_tent_LOC_matpc.15659.jpg",
    "caption": "Guests in a sheikh’s tent in Transjordan, about 1920 (Matson Photograph Collection). Job was a great man of the East whose tent was open to strangers (Job 31:32).",
    "credit": "Matson Photograph Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-21",
+   "timelineBible": "bsb-job-21",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-job-21"
   }
  }
 }

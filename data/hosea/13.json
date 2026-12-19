@@ -148,25 +148,30 @@
    "history": [
     {
      "h": "The siege of Samaria",
-     "t": "Shalmaneser V besieged Samaria for three years; it fell in 722 BC (2 Kings 17:5-6)."
+     "t": "Shalmaneser V besieged Samaria for three years; it fell in 722 BC (2 Kings 17:5-6).",
+     "src": "tobd-Samaria"
     },
     {
      "h": "Ephraim’s greatness",
-     "t": "Ephraim had been the leading tribe of the north since Joshua and Jeroboam."
+     "t": "Ephraim had been the leading tribe of the north since Joshua and Jeroboam.",
+     "src": "tobd-EphraimTribeof"
     }
    ],
    "customs": [
     {
      "h": "Kissing idols",
-     "t": "A gesture of worship."
+     "t": "A gesture of worship.",
+     "src": "tobd-KissKissofPeace"
     },
     {
      "h": "Winnowing chaff",
-     "t": "Grain tossed in the wind at the threshing floor."
+     "t": "Grain tossed in the wind at the threshing floor.",
+     "src": "tobd-Chaff"
     },
     {
      "h": "Wild animals",
-     "t": "Lions, leopards and bears once lived in Israel."
+     "t": "Lions, leopards and bears once lived in Israel.",
+     "src": "tobd-Animals"
     }
    ],
    "archaeology": [
@@ -176,7 +181,8 @@
     },
     {
      "h": "Sargon’s inscriptions",
-     "t": "Sargon II claims to have deported 27,290 people from Samaria."
+     "t": "Sargon II claims to have deported 27,290 people from Samaria.",
+     "src": "tobd-Sargon"
     }
    ],
    "discussion": "Israel “became satisfied” and “forgot Me” (v.6). When are my comfortable seasons the ones when I forget God?",
@@ -245,6 +251,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arabian_Leopard,_Sharjah.jpg",
    "caption": "An Arabian leopard. Leopards survived in the Judean desert into recent times. “So like a lion I will pounce on them; like a leopard I will lurk by the path” (Hosea 13:7).",
    "credit": "Photo: Alexandermcnabb, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-HoseaBookof",
+   "audience": "tobd-HoseaBookof",
+   "timelineImmediate": "bsb-hosea-13",
+   "timelineBible": "bsb-hosea-13",
+   "setting": "tobd-Samaria",
+   "custom": "bsb-1-kings-19"
   }
  }
 }

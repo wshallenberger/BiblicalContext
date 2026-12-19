@@ -220,27 +220,32 @@
     },
     {
      "h": "Eltekeh",
-     "t": "Where Sennacherib says he defeated the Egyptian army in 701 BC."
+     "t": "Where Sennacherib says he defeated the Egyptian army in 701 BC.",
+     "src": "tobd-Eltekeh"
     }
    ],
    "customs": [
     {
      "h": "Pack animals",
-     "t": "Gifts for allies were carried on donkeys and camels."
+     "t": "Gifts for allies were carried on donkeys and camels.",
+     "src": "tobd-Animals"
     },
     {
      "h": "Writing as witness",
-     "t": "A written prophecy proved later that God had spoken."
+     "t": "A written prophecy proved later that God had spoken.",
+     "src": "tobd-Witness"
     }
    ],
    "archaeology": [
     {
      "h": "Sennacherib’s annals",
-     "t": "Tell of the battle of Eltekeh against Egypt and Cush."
+     "t": "Tell of the battle of Eltekeh against Egypt and Cush.",
+     "src": "wiki-Sennacherib's_Annals"
     },
     {
      "h": "Tanis",
-     "t": "Excavations at Zoan in the eastern Nile delta."
+     "t": "Excavations at Zoan in the eastern Nile delta.",
+     "src": "wiki-Tanis"
     }
    ],
    "discussion": "“By repentance and rest you would be saved…but you were not willing” (v.15). What am I rushing to fix on my own that God is asking me to bring to Him and rest?",
@@ -323,6 +328,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chariot_of_Tutankhamun.jpg",
    "caption": "A chariot from the tomb of Tutankhamun (about 1325 BC, Egyptian Museum, Cairo). Egypt’s horses and chariots tempted Judah, but Isaiah warned: “‘We will ride swift horses,’ but your pursuers will be faster” (Isaiah 30:16).",
    "credit": "Photo: Heidi Kontkanen, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-30",
+   "timelineBible": "bsb-isaiah-30",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-psalms-87"
   }
  }
 }

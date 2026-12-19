@@ -204,35 +204,42 @@
    "history": [
     {
      "h": "David’s forty years",
-     "t": "Seven in Hebron, thirty-three in Jerusalem (v.27)."
+     "t": "Seven in Hebron, thirty-three in Jerusalem (v.27).",
+     "src": "tobd-David"
     },
     {
      "h": "Solomon anointed again",
-     "t": "Publicly, before all Israel (v.22)."
+     "t": "Publicly, before all Israel (v.22).",
+     "src": "tobd-SolomonPerson"
     }
    ],
    "customs": [
     {
      "h": "Freewill offerings",
-     "t": "Gifts given gladly."
+     "t": "Gifts given gladly.",
+     "src": "tobd-OfferingsandSacrifices"
     },
     {
      "h": "Darics",
-     "t": "Persian coins of the writer’s day."
+     "t": "Persian coins of the writer’s day.",
+     "src": "tobd-Coins"
     },
     {
      "h": "The throne of the LORD",
-     "t": "The king ruled for God."
+     "t": "The king ruled for God.",
+     "src": "tobd-ChroniclesBooksofFirstandSecond"
     }
    ],
    "archaeology": [
     {
      "h": "Gold of Ophir",
-     "t": "Ophir was famed for fine gold; an ostracon from Tell Qasile mentions it."
+     "t": "Ophir was famed for fine gold; an ostracon from Tell Qasile mentions it.",
+     "src": "tobd-OphirPlace"
     },
     {
      "h": "Persian darics",
-     "t": "Gold coins showing the Persian king as an archer."
+     "t": "Gold coins showing the Persian king as an archer.",
+     "src": "wiki-Daric"
     }
    ],
    "discussion": "David said, “from Your own hand we have given to You” (v.14). How would my giving change if I really believed everything I have came from God?",
@@ -319,6 +326,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Views_from_the_Mount_of_Olives_20180704.jpg",
    "caption": "Jerusalem from the Mount of Olives (2018). There David’s long reign ended: “He died at a ripe old age, full of years, riches, and honor” (1 Chronicles 29:28).",
    "credit": "Photo: Suicasmo, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-chronicles-29",
+   "timelineBible": "bsb-1-chronicles-29",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-exodus-36"
   }
  }
 }

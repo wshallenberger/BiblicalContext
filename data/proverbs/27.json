@@ -192,21 +192,25 @@
    "history": [
     {
      "h": "Hill country flocks",
-     "t": "Sheep and goats were the family wealth."
+     "t": "Sheep and goats were the family wealth.",
+     "src": "tobd-AmoritesHillCountryMountofthe"
     },
     {
      "h": "Iron tools",
-     "t": "Iron spread through Israel from about 1000 BC."
+     "t": "Iron spread through Israel from about 1000 BC.",
+     "src": "tobd-Iron"
     }
    ],
    "customs": [
     {
      "h": "Shepherds",
-     "t": "Knew each animal by sight."
+     "t": "Knew each animal by sight.",
+     "src": "tobd-Shepherd"
     },
     {
      "h": "Kisses",
-     "t": "A greeting between friends."
+     "t": "A greeting between friends.",
+     "src": "tobd-KissKissofPeace"
     }
    ],
    "archaeology": [
@@ -283,6 +287,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AERIAL_VIEW_OF_TEL_MEGIDDO_(7723470910).jpg",
    "caption": "The mound of Megiddo above the Jezreel Valley. Solomon fortified Megiddo, Hazor and Gezer (1 Kings 9:15), and his officers ran the kingdom from towns like these.",
    "credit": "Photo: Israel Tourism, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ProverbsBookof",
+   "audience": "tobd-ProverbsBookof",
+   "timelineImmediate": "bsb-proverbs-27",
+   "timelineBible": "bsb-proverbs-27",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-john-10"
   }
  }
 }

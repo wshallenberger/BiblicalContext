@@ -164,31 +164,37 @@
    "history": [
     {
      "h": "Seminomads",
-     "t": "Herders moving between towns and pasture."
+     "t": "Herders moving between towns and pasture.",
+     "src": "bsb-genesis-12"
     },
     {
      "h": "Famine",
-     "t": "Canaan depended on rain; Egypt on the Nile."
+     "t": "Canaan depended on rain; Egypt on the Nile.",
+     "src": "tobd-Famine"
     }
    ],
    "customs": [
     {
      "h": "Altars",
-     "t": "Abram marks the land with worship."
+     "t": "Abram marks the land with worship.",
+     "src": "tobd-Altar"
     },
     {
      "h": "Half-sister",
-     "t": "Sarai was his father’s daughter (20:12)."
+     "t": "Sarai was his father’s daughter (20:12).",
+     "src": "tobd-GenesisBookof"
     }
    ],
    "archaeology": [
     {
      "h": "Beni Hasan painting",
-     "t": "A tomb painting of about 1890 BC shows Semitic travelers with donkeys arriving in Egypt."
+     "t": "A tomb painting of about 1890 BC shows Semitic travelers with donkeys arriving in Egypt.",
+     "src": "wiki-Beni_Hasan"
     },
     {
      "h": "Tell Balata",
-     "t": "The mound of ancient Shechem, with Middle Bronze Age walls and a temple."
+     "t": "The mound of ancient Shechem, with Middle Bronze Age walls and a temple.",
+     "src": "wiki-Tell_Balata"
     }
    ],
    "discussion": "Abram went “without knowing where he was going” (Hebrews 11:8). What step of trust is God asking of me before He shows me the whole path?",
@@ -291,6 +297,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shechem_and_Mount_Gerizim_(4879170359).jpg",
    "caption": "Shechem (Nablus) in the pass below Mount Gerizim, in a lantern slide from about 1915. Abram’s first stop in Canaan was “the site of the Oak of Moreh at Shechem,” where he built his first altar (Genesis 12:6-7).",
    "credit": "Oregon State University Special Collections, no known copyright restrictions / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-12",
+   "timelineBible": "bsb-genesis-12",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-genesis-12"
   }
  }
 }

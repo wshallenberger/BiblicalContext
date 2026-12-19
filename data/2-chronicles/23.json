@@ -168,35 +168,42 @@
    "history": [
     {
      "h": "The end of Athaliah",
-     "t": "About 835 BC."
+     "t": "About 835 BC.",
+     "src": "tobd-Athaliah"
     },
     {
      "h": "Baal’s temple",
-     "t": "Torn down, and Mattan its priest killed."
+     "t": "Torn down, and Mattan its priest killed.",
+     "src": "tobd-BaalHazor"
     }
    ],
    "customs": [
     {
      "h": "Sabbath shifts",
-     "t": "Priests coming on and off duty."
+     "t": "Priests coming on and off duty.",
+     "src": "tobd-SabbathCovertforthe"
     },
     {
      "h": "Crown and Testimony",
-     "t": "Signs of a covenant king."
+     "t": "Signs of a covenant king.",
+     "src": "tobd-Crown"
     },
     {
      "h": "“Long live the king!”",
-     "t": "The acclamation of a new reign."
+     "t": "The acclamation of a new reign.",
+     "src": "bsb-2-chronicles-23"
     }
    ],
    "archaeology": [
     {
      "h": "The City of David",
-     "t": "The palace lay between the old city and the temple."
+     "t": "The palace lay between the old city and the temple.",
+     "src": "tobd-DavidCityof"
     },
     {
      "h": "David’s weapons",
-     "t": "Stored in the temple (v.9)."
+     "t": "Stored in the temple (v.9).",
+     "src": "tobd-ArmorandWeapons"
     }
    ],
    "discussion": "Jehoiada waited six years and then acted with courage (v.1). How do I know when it is time to wait and when it is time to act?",
@@ -276,6 +283,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Remote_view_from_Mount_of_Olives_of_the_Stepped_Stone_Structure_in_the_City_of_David.jpg",
    "caption": "The City of David seen from the Mount of Olives (2007). After Athaliah’s death “they brought the king down from the house of the LORD and entered the royal palace through the Upper Gate” (2 Chronicles 23:20).",
    "credit": "Photo: Chris Yunker, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-23",
+   "timelineBible": "bsb-2-chronicles-23",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "bsb-deuteronomy-17"
   }
  }
 }

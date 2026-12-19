@@ -189,31 +189,37 @@
    "history": [
     {
      "h": "Child sacrifice",
-     "t": "Practiced by neighbors; forbidden in Israel."
+     "t": "Practiced by neighbors; forbidden in Israel.",
+     "src": "tobd-FamilyLifeandRelations"
     },
     {
      "h": "Moriah",
-     "t": "Later the temple mountain (2 Chronicles 3:1)."
+     "t": "Later the temple mountain (2 Chronicles 3:1).",
+     "src": "tobd-Moriah"
     }
    ],
    "customs": [
     {
      "h": "Three days’ journey",
-     "t": "Time to turn back, and he does not."
+     "t": "Time to turn back, and he does not.",
+     "src": "bsb-genesis-22"
     },
     {
      "h": "The ram",
-     "t": "A substitute provided by God."
+     "t": "A substitute provided by God.",
+     "src": "tobd-RamsHorn"
     }
    ],
    "archaeology": [
     {
      "h": "Tophet of Carthage",
-     "t": "A Phoenician burial ground of infant urns, often linked with child sacrifice, though this is debated."
+     "t": "A Phoenician burial ground of infant urns, often linked with child sacrifice, though this is debated.",
+     "src": "wiki-Carthage_tophet"
     },
     {
      "h": "Temple Mount",
-     "t": "The rock under the Dome of the Rock is traditionally the place of the binding."
+     "t": "The rock under the Dome of the Rock is traditionally the place of the binding.",
+     "src": "tobd-OlivesMountof"
     }
    ],
    "discussion": "Abraham told Isaac, “God Himself will provide the lamb” (v.8). What am I holding so tightly that I would struggle to trust God with it?",
@@ -288,6 +294,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/601.Mount_Moriah.El-Aqsa_Mosque%26Dome_of_the_Rock.Jerusalem.jpg",
    "caption": "The Temple Mount in Jerusalem with the Dome of the Rock. Solomon built the temple “on Mount Moriah” (2 Chronicles 3:1), and Jewish tradition connects it with the mountain in “the land of Moriah” where Abraham was told to offer Isaac (Genesis 22:2).",
    "credit": "Photo: Oleg Moro, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-22",
+   "timelineBible": "bsb-genesis-22",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-2-kings-3"
   }
  }
 }

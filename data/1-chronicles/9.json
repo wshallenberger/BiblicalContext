@@ -260,35 +260,42 @@
    "history": [
     {
      "h": "The return",
-     "t": "The first exiles came home from Babylon in 538 BC."
+     "t": "The first exiles came home from Babylon in 538 BC.",
+     "src": "tobd-NetophahNetophathite"
     },
     {
      "h": "Gatekeepers since David",
-     "t": "Appointed by David and Samuel (v.22)."
+     "t": "Appointed by David and Samuel (v.22).",
+     "src": "tobd-Gatekeepers"
     }
    ],
    "customs": [
     {
      "h": "Proving one’s family",
-     "t": "Needed for temple service after the exile."
+     "t": "Needed for temple service after the exile.",
+     "src": "tobd-FamilyLifeandRelations"
     },
     {
      "h": "Gatekeepers",
-     "t": "Levites who guarded and opened the house."
+     "t": "Levites who guarded and opened the house.",
+     "src": "tobd-Gatekeepers"
     },
     {
      "h": "Weekly turns",
-     "t": "Families came from the villages for seven days."
+     "t": "Families came from the villages for seven days.",
+     "src": "tobd-FirstDayoftheWeek"
     }
    ],
    "archaeology": [
     {
      "h": "The Second Temple",
-     "t": "Rebuilt under Zerubbabel and finished in 516 BC."
+     "t": "Rebuilt under Zerubbabel and finished in 516 BC.",
+     "src": "tobd-Temple"
     },
     {
      "h": "Gibeon",
-     "t": "Home of Saul’s ancestors (v.35)."
+     "t": "Home of Saul’s ancestors (v.35).",
+     "src": "tobd-GibeonGibeonites"
     }
    ],
    "discussion": "The gatekeepers opened God’s house every morning. What small, faithful task could be my way of serving God today?",
@@ -381,6 +388,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_steps_that_led_to_the_Second_Temple,_and_now_to_The_Dome_of_the_Rock_(10805218213).jpg",
    "caption": "Steps on the Temple Mount in Jerusalem. Chapter 9 names the families who came home from Babylon and lived in Jerusalem, among them the gatekeepers “responsible for guarding it and opening it every morning” (1 Chronicles 9:27).",
    "credit": "Photo: Jorge Láscar, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-chronicles-9",
+   "timelineBible": "bsb-1-chronicles-9",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-ezra-2"
   }
  }
 }

@@ -232,31 +232,37 @@
    "history": [
     {
      "h": "The Zered",
-     "t": "By its crossing the old generation had died."
+     "t": "By its crossing the old generation had died.",
+     "src": "tobd-Zered"
     },
     {
      "h": "Sihon of Heshbon",
-     "t": "An Amorite king who had taken land from Moab."
+     "t": "An Amorite king who had taken land from Moab.",
+     "src": "tobd-Heshbon"
     }
    ],
    "customs": [
     {
      "h": "Paying for water",
-     "t": "Wells belonged to those who dug them."
+     "t": "Wells belonged to those who dug them.",
+     "src": "tobd-Water"
     },
     {
      "h": "Lands from the gods",
-     "t": "Nations believed their gods gave them land."
+     "t": "Nations believed their gods gave them land.",
+     "src": "tobd-AllotmentoftheLand"
     }
    ],
    "archaeology": [
     {
      "h": "Mesha Stele",
-     "t": "Moab’s king speaks of his land and of Israel."
+     "t": "Moab’s king speaks of his land and of Israel.",
+     "src": "tobd-MeshaPerson"
     },
     {
      "h": "Tell Hesban",
-     "t": "Excavated as biblical Heshbon."
+     "t": "Excavated as biblical Heshbon.",
+     "src": "wiki-Heshbon"
     }
    ],
    "discussion": "God told Israel to leave alone what He had given to others. How do I respect what God has given to other people?",
@@ -352,6 +358,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi_Mujib_Jordan.jpg",
    "caption": "Wadi Mujib, the biblical Arnon, in Jordan. God said, “Arise, set out, and cross the Arnon Valley” (Deuteronomy 2:24), and gave Israel the land of Sihon.",
    "credit": "Photo: Salwa Farwaneh Dameh, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-2",
+   "timelineBible": "bsb-deuteronomy-2",
+   "setting": "tobd-DeuteronomyBookof",
+   "custom": "bsb-genesis-19"
   }
  }
 }

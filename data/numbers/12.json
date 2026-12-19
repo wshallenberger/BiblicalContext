@@ -148,21 +148,25 @@
    "history": [
     {
      "h": "Miriam",
-     "t": "The sister who watched over baby Moses (Exodus 2:4)."
+     "t": "The sister who watched over baby Moses (Exodus 2:4).",
+     "src": "tobd-Miriam"
     },
     {
      "h": "Cush",
-     "t": "The land south of Egypt."
+     "t": "The land south of Egypt.",
+     "src": "tobd-CushPlace"
     }
    ],
    "customs": [
     {
      "h": "Spitting in the face",
-     "t": "A public shame lasting seven days."
+     "t": "A public shame lasting seven days.",
+     "src": "bsb-numbers-12"
     },
     {
      "h": "Outside the camp",
-     "t": "Those with skin disease lived apart."
+     "t": "Those with skin disease lived apart.",
+     "src": "bsb-numbers-12"
     }
    ],
    "archaeology": [
@@ -250,6 +254,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NachalParan1.jpg",
    "caption": "A dry wadi of Nahal Paran in the Negev. After Hazeroth “the people set out from Hazeroth and camped in the Wilderness of Paran” (Numbers 12:16), and from there Moses sent the spies.",
    "credit": "Photo: Wilson44691, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-12",
+   "timelineBible": "bsb-numbers-12",
+   "setting": "tobd-Hazeroth",
+   "custom": "bsb-exodus-2"
   }
  }
 }

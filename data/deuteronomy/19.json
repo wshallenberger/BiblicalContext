@@ -168,31 +168,37 @@
    "history": [
     {
      "h": "Three more cities",
-     "t": "Kedesh, Shechem and Hebron (Joshua 20:7)."
+     "t": "Kedesh, Shechem and Hebron (Joshua 20:7).",
+     "src": "tobd-CitiesofRefuge"
     },
     {
      "h": "Roads to refuge",
-     "t": "The way to safety had to be clear."
+     "t": "The way to safety had to be clear.",
+     "src": "tobd-CitiesofRefuge"
     }
    ],
    "customs": [
     {
      "h": "Eye for eye",
-     "t": "A limit on punishment for judges."
+     "t": "A limit on punishment for judges.",
+     "src": "bsb-deuteronomy-19"
     },
     {
      "h": "Boundary stones",
-     "t": "Moving one was theft of land."
+     "t": "Moving one was theft of land.",
+     "src": "tobd-StonesPrecious"
     }
    ],
    "archaeology": [
     {
      "h": "Kudurru stones",
-     "t": "Babylonian boundary stones carry curses on movers."
+     "t": "Babylonian boundary stones carry curses on movers.",
+     "src": "wiki-Kudurru"
     },
     {
      "h": "Hammurabi’s laws",
-     "t": "Also use ‘eye for eye.’"
+     "t": "Also use ‘eye for eye.’",
+     "src": "tobd-HammurabiLawCodeof"
     }
    ],
    "discussion": "God made sure accidents were not punished as murder, and lies in court were punished. How careful am I about what I say against others?",
@@ -265,6 +271,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Babylonian_Kassite_Kudurru_Boundary_Stone_Louvre_Museum.jpg",
    "caption": "A Babylonian kudurru, a carved boundary stone recording a grant of land (Kassite period, Louvre). Such stones carried curses on anyone who moved them. “You must not move your neighbor’s boundary marker” (Deuteronomy 19:14).",
    "credit": "Photo: Ywpark2003, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-19",
+   "timelineBible": "bsb-deuteronomy-19",
+   "setting": "tobd-DeuteronomyBookof",
+   "custom": "bsb-deuteronomy-19"
   }
  }
 }

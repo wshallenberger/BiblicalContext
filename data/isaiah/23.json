@@ -156,31 +156,37 @@
    "history": [
     {
      "h": "Tyre’s colonies",
-     "t": "Phoenician traders founded Carthage and sailed to Spain."
+     "t": "Phoenician traders founded Carthage and sailed to Spain.",
+     "src": "tobd-Tyre"
     },
     {
      "h": "Alexander’s siege",
-     "t": "In 332 BC he built a causeway to the island and took the city."
+     "t": "In 332 BC he built a causeway to the island and took the city.",
+     "src": "tobd-Tyre"
     }
    ],
    "customs": [
     {
      "h": "Tyrian purple",
-     "t": "A costly dye from sea snails, worn by kings."
+     "t": "A costly dye from sea snails, worn by kings.",
+     "src": "tobd-Purple"
     },
     {
      "h": "Seafaring trade",
-     "t": "Grain, metals and cloth moved across the Mediterranean."
+     "t": "Grain, metals and cloth moved across the Mediterranean.",
+     "src": "bsb-isaiah-23"
     }
    ],
    "archaeology": [
     {
      "h": "Tyre’s causeway",
-     "t": "Alexander’s mole silted up and joined the island to the mainland."
+     "t": "Alexander’s mole silted up and joined the island to the mainland.",
+     "src": "tobd-Tyre"
     },
     {
      "h": "Phoenician ships",
-     "t": "Assyrian reliefs show Phoenician galleys fleeing from Tyre."
+     "t": "Assyrian reliefs show Phoenician galleys fleeing from Tyre.",
+     "src": "tobd-PhoeniciaPhoenicians"
     }
    ],
    "discussion": "God humbled Tyre to bring down “all its glorious beauty” (v.9). How do I keep success and wealth from becoming my pride?",
@@ -266,6 +272,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Port,_Tyre,_Lebanon.jpg",
    "caption": "The harbor of Tyre in Lebanon today. Ancient Tyre stood on an island off the coast and traded across the whole Mediterranean: “Tyre, the bestower of crowns, whose traders are princes” (Isaiah 23:8).",
    "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-23",
+   "timelineBible": "bsb-isaiah-23",
+   "setting": "tobd-Tyre",
+   "custom": "bsb-isaiah-23"
   }
  }
 }

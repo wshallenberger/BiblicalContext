@@ -168,21 +168,25 @@
    "history": [
     {
      "h": "Molech worship",
-     "t": "Practiced in the Valley of Hinnom before the exile."
+     "t": "Practiced in the Valley of Hinnom before the exile.",
+     "src": "bsb-isaiah-57"
     },
     {
      "h": "Hilltop shrines",
-     "t": "High places persisted despite reforms."
+     "t": "High places persisted despite reforms.",
+     "src": "bsb-isaiah-57"
     }
    ],
    "customs": [
     {
      "h": "Sacred trees",
-     "t": "Large oaks and terebinths were sites of worship."
+     "t": "Large oaks and terebinths were sites of worship.",
+     "src": "bsb-isaiah-57"
     },
     {
      "h": "Smooth stones",
-     "t": "Stones from the wadi used as cult objects."
+     "t": "Stones from the wadi used as cult objects.",
+     "src": "tobd-StonesPrecious"
     }
    ],
    "archaeology": [
@@ -192,7 +196,8 @@
     },
     {
      "h": "Child burials at Carthage",
-     "t": "The Tophet there may show child sacrifice in Phoenician religion (debated)."
+     "t": "The Tophet there may show child sacrifice in Phoenician religion (debated).",
+     "src": "wiki-Ancient_Carthage"
     }
    ],
    "discussion": "God dwells “with the oppressed and humble in spirit” (v.15). What would it look like for me to come to God humbly today?",
@@ -255,6 +260,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pistacia_terebinthus_20150813a.jpg",
    "caption": "A terebinth tree (Pistacia terebinthus) with its red fruit. Large terebinths and oaks were landmarks in the hills of Israel and places of pagan worship. Isaiah condemns those “who burn with lust among the oaks, under every luxuriant tree” (Isaiah 57:5).",
    "credit": "Photo: Luis Fernández García, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-57",
+   "timelineBible": "bsb-isaiah-57",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-kings-17"
   }
  }
 }

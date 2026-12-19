@@ -172,39 +172,47 @@
    "history": [
     {
      "h": "The Gibeonite treaty",
-     "t": "Sworn in Joshua’s day."
+     "t": "Sworn in Joshua’s day.",
+     "src": "bsb-2-samuel-21"
     },
     {
      "h": "Rizpah",
-     "t": "Saul’s concubine, mother of Armoni and Mephibosheth."
+     "t": "Saul’s concubine, mother of Armoni and Mephibosheth.",
+     "src": "tobd-Rizpah"
     },
     {
      "h": "The giants of Gath",
-     "t": "Descendants of Rapha."
+     "t": "Descendants of Rapha.",
+     "src": "tobd-Giants"
     }
    ],
    "customs": [
     {
      "h": "Blood guilt",
-     "t": "Bloodshed had to be answered."
+     "t": "Bloodshed had to be answered.",
+     "src": "tobd-Bloodguilt"
     },
     {
      "h": "Unburied bodies",
-     "t": "The worst disgrace."
+     "t": "The worst disgrace.",
+     "src": "bsb-2-samuel-21"
     },
     {
      "h": "Burial in the family tomb",
-     "t": "An honor restored to Saul’s house."
+     "t": "An honor restored to Saul’s house.",
+     "src": "tobd-BurialBurialCustoms"
     }
    ],
    "archaeology": [
     {
      "h": "Gibeon (el-Jib)",
-     "t": "Its pool and wine cellars were excavated."
+     "t": "Its pool and wine cellars were excavated.",
+     "src": "tobd-GibeonGibeonites"
     },
     {
      "h": "Gath (Tell es-Safi)",
-     "t": "A large Philistine city, excavated since 1996."
+     "t": "A large Philistine city, excavated since 1996.",
+     "src": "wiki-Tell_es-Safi"
     }
    ],
    "discussion": "Rizpah kept watch for months over those she loved (v.10). Who needs my faithful presence even when I cannot fix their situation?",
@@ -321,6 +329,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PikiWiki_Israel_71363_el_jib_givon.jpg",
    "caption": "The village of el-Jib on the hill of ancient Gibeon (1968). Saul had tried to wipe out the Gibeonites despite Israel’s oath to them (Joshua 9:15), and in David’s day “the Gibeonites were not Israelites, but a remnant of the Amorites” (2 Samuel 21:2).",
    "credit": "Photo: Roni Kenigsberg (PikiWiki Israel), CC BY 2.5 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-samuel-21",
+   "timelineBible": "bsb-2-samuel-21",
+   "setting": "tobd-SamuelBooksofFirstandSecond",
+   "custom": "bsb-joshua-9"
   }
  }
 }

@@ -164,21 +164,25 @@
    "history": [
     {
      "h": "Timnah",
-     "t": "A border town between Dan and Philistia."
+     "t": "A border town between Dan and Philistia.",
+     "src": "tobd-TimnahPlace"
     },
     {
      "h": "Ashkelon",
-     "t": "A Philistine port city."
+     "t": "A Philistine port city.",
+     "src": "tobd-Ashkelon"
     }
    ],
    "customs": [
     {
      "h": "A seven-day wedding feast",
-     "t": "With companions for the groom."
+     "t": "With companions for the groom.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     },
     {
      "h": "Riddles",
-     "t": "A game of wit with stakes."
+     "t": "A game of wit with stakes.",
+     "src": "bsb-judges-14"
     }
    ],
    "archaeology": [
@@ -188,7 +192,8 @@
     },
     {
      "h": "Philistine cities",
-     "t": "Ashkelon, Ashdod, Ekron, Gath and Gaza."
+     "t": "Ashkelon, Ashdod, Ekron, Gath and Gaza.",
+     "src": "wiki-Philistines"
     }
    ],
    "discussion": "Samson chose what was “pleasing to my eyes.” What do I choose by sight instead of by what pleases God?",
@@ -276,6 +281,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tel-Batash-654.jpg",
    "caption": "The Sorek stream at Tel Batash, ancient Timnah (2019). “Then Samson went down to Timnah with his father and mother and came to the vineyards of Timnah” (Judges 14:5).",
    "credit": "Photo: Bukvoed, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JudgesBookof",
+   "audience": "tobd-JudgesBookof",
+   "timelineImmediate": "bsb-judges-14",
+   "timelineBible": "bsb-judges-14",
+   "setting": "tobd-JudgesBookof",
+   "custom": "bsb-judges-14"
   }
  }
 }

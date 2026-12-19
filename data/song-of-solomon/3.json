@@ -128,35 +128,42 @@
    "history": [
     {
      "h": "Solomon’s court",
-     "t": "His reign brought cedar from Lebanon and gold, silver and spices by trade."
+     "t": "His reign brought cedar from Lebanon and gold, silver and spices by trade.",
+     "src": "tobd-SolomonPerson"
     },
     {
      "h": "The queen mother",
-     "t": "Bathsheba held a place of honour at court (1 Kings 2:19)."
+     "t": "Bathsheba held a place of honour at court (1 Kings 2:19).",
+     "src": "tobd-Queen"
     }
    ],
    "customs": [
     {
      "h": "Night watchmen",
-     "t": "Guards patrolled the walls and streets."
+     "t": "Guards patrolled the walls and streets.",
+     "src": "tobd-Night"
     },
     {
      "h": "Wedding processions",
-     "t": "The bride was escorted with music, lamps and friends."
+     "t": "The bride was escorted with music, lamps and friends.",
+     "src": "bsb-song-of-solomon-3"
     },
     {
      "h": "Wedding crowns",
-     "t": "Garlands or crowns were worn by the couple."
+     "t": "Garlands or crowns were worn by the couple.",
+     "src": "tobd-Crown"
     }
    ],
    "archaeology": [
     {
      "h": "Frankincense and myrrh",
-     "t": "Resins from south Arabia and east Africa, carried north by camel caravan."
+     "t": "Resins from south Arabia and east Africa, carried north by camel caravan.",
+     "src": "tobd-Frankincense"
     },
     {
      "h": "Royal purple",
-     "t": "Heaps of crushed murex shells mark ancient dye works on the Phoenician coast."
+     "t": "Heaps of crushed murex shells mark ancient dye works on the Phoenician coast.",
+     "src": "wiki-Tyrian_purple"
     }
    ],
    "discussion": "She held him “and would not let go” (v.4). What do I hold on to like that, and what does it show about what I love?",
@@ -236,6 +243,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem_from_Mount_Of_Olives_at_night.jpg",
    "caption": "Jerusalem at night from the Mount of Olives. “I will arise now and go about the city, through the streets and squares. I will seek the one I love” (Song of Solomon 3:2).",
    "credit": "Photo: EvgeniT, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SongofSolomon",
+   "audience": "tobd-SongofSolomon",
+   "timelineImmediate": "bsb-song-of-solomon-3",
+   "timelineBible": "bsb-song-of-solomon-3",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-song-of-solomon-3"
   }
  }
 }

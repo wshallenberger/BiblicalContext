@@ -188,27 +188,32 @@
     },
     {
      "h": "Tiglath-pileser III",
-     "t": "Took Damascus in 732 BC after Ahaz paid him."
+     "t": "Took Damascus in 732 BC after Ahaz paid him.",
+     "src": "tobd-Immanuel"
     }
    ],
    "customs": [
     {
      "h": "Names as messages",
-     "t": "Isaiah’s sons carried names that preached: Shear-jashub, “a remnant will return.”"
+     "t": "Isaiah’s sons carried names that preached: Shear-jashub, “a remnant will return.”",
+     "src": "tobd-NamesSignificanceof"
     },
     {
      "h": "Curds and honey",
-     "t": "Simple food of herders when farmland goes wild."
+     "t": "Simple food of herders when farmland goes wild.",
+     "src": "tobd-Honey"
     }
    ],
    "archaeology": [
     {
      "h": "Tiglath-pileser’s annals",
-     "t": "They list Jehoahaz (Ahaz) of Judah among kings who paid tribute."
+     "t": "They list Jehoahaz (Ahaz) of Judah among kings who paid tribute.",
+     "src": "tobd-TiglathPileser"
     },
     {
      "h": "Ahaz’s seal",
-     "t": "A clay seal impression names Ahaz son of Jotham, king of Judah."
+     "t": "A clay seal impression names Ahaz son of Jotham, king of Judah.",
+     "src": "tobd-Ahaz"
     }
    ],
    "discussion": "Ahaz sounded pious, “I will not test the LORD” (v.12), while trusting Assyria. Where might I use spiritual words to cover a decision I have already made without God?",
@@ -301,6 +306,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tiglath-Pileser_III_Nimrud_Louvre_AO19853.jpg",
    "caption": "Tiglath-pileser III, king of Assyria (745-727 BC), on a relief from his palace at Nimrud (Louvre). Ahaz asked him for help against Aram and Israel (2 Kings 16:7), the very help Isaiah warned against: “He will bring the king of Assyria” (Isaiah 7:17).",
    "credit": "Public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-7",
+   "timelineBible": "bsb-isaiah-7",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "bsb-2-kings-16"
   }
  }
 }

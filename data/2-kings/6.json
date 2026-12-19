@@ -216,35 +216,42 @@
    "history": [
     {
      "h": "Ben-hadad’s siege",
-     "t": "Aram pressed Israel hard in Joram’s reign."
+     "t": "Aram pressed Israel hard in Joram’s reign.",
+     "src": "tobd-BenHadad"
     },
     {
      "h": "Elisha’s influence",
-     "t": "The prophet advised the king in war."
+     "t": "The prophet advised the king in war.",
+     "src": "tobd-Elisha"
     }
    ],
    "customs": [
     {
      "h": "Borrowed tools",
-     "t": "Iron was costly."
+     "t": "Iron was costly.",
+     "src": "bsb-2-kings-6"
     },
     {
      "h": "Prisoners of war",
-     "t": "Usually killed or enslaved, not fed."
+     "t": "Usually killed or enslaved, not fed.",
+     "src": "bsb-2-kings-6"
     },
     {
      "h": "Siege prices",
-     "t": "Even unclean food sold at huge prices."
+     "t": "Even unclean food sold at huge prices.",
+     "src": "bsb-2-kings-6"
     }
    ],
    "archaeology": [
     {
      "h": "Tel Dothan",
-     "t": "Iron Age remains on a mound beside the north road."
+     "t": "Iron Age remains on a mound beside the north road.",
+     "src": "tobd-Dothan"
     },
     {
      "h": "Siege reliefs",
-     "t": "Assyrian reliefs show besieged cities and their sufferings."
+     "t": "Assyrian reliefs show besieged cities and their sufferings.",
+     "src": "wiki-Lachish_reliefs"
     }
    ],
    "discussion": "Elisha’s servant saw only the enemy until God opened his eyes (v.17). What would I see differently if I could see God’s help around me?",
@@ -338,6 +345,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tel_Dothan_28.JPG",
    "caption": "At Tel Dothan in northern Samaria (2014). The king of Aram heard, “Elisha is in Dothan” (2 Kings 6:13), and surrounded the town by night; but Elisha’s servant saw “the hills were full of horses and chariots of fire” (6:17).",
    "credit": "Photo: Daniel Ventura, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-kings-6",
+   "timelineBible": "bsb-2-kings-6",
+   "setting": "tobd-Dothan",
+   "custom": "bsb-deuteronomy-28"
   }
  }
 }

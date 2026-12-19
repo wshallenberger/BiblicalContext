@@ -204,21 +204,25 @@
    "history": [
     {
      "h": "Land and debt",
-     "t": "Small farmers lost their land to wealthy creditors in the 8th century BC."
+     "t": "Small farmers lost their land to wealthy creditors in the 8th century BC.",
+     "src": "tobd-Debt"
     },
     {
      "h": "Assyria’s army",
-     "t": "Well organized, fast and feared across the region."
+     "t": "Well organized, fast and feared across the region.",
+     "src": "tobd-AssyriaAssyrians"
     }
    ],
    "customs": [
     {
      "h": "Vineyard watchtowers",
-     "t": "Stone towers where a guard lived at harvest."
+     "t": "Stone towers where a guard lived at harvest.",
+     "src": "tobd-Watchtower"
     },
     {
      "h": "Rock-cut winepresses",
-     "t": "Grapes were trodden in a basin and the juice ran into a vat below."
+     "t": "Grapes were trodden in a basin and the juice ran into a vat below.",
+     "src": "bsb-isaiah-5"
     }
    ],
    "archaeology": [
@@ -228,7 +232,8 @@
     },
     {
      "h": "Samaria ostraca",
-     "t": "Records of wine and oil sent to the royal court in the 8th century BC."
+     "t": "Records of wine and oil sent to the royal court in the 8th century BC.",
+     "src": "wiki-Samaria_Ostraca"
     }
    ],
    "discussion": "God did everything for His vineyard and still found sour fruit (v.4). What fruit would God find if He looked at my life this week?",
@@ -303,6 +308,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ancient_winepress_near_Jerusalem,_Israel.jpg",
    "caption": "An ancient rock-cut winepress in the hills near Jerusalem. Grapes were trodden in the upper basin and the juice ran down into a vat. The owner of the vineyard “dug out a winepress as well” (Isaiah 5:2).",
    "credit": "Photo: Tombah, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-5",
+   "timelineBible": "bsb-isaiah-5",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-samuel-12"
   }
  }
 }

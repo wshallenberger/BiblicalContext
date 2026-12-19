@@ -176,7 +176,8 @@
    "history": [
     {
      "h": "Daniel at the Babylonian court",
-     "t": "Daniel was taken to Babylon in 605 BC and rose high under Nebuchadnezzar (Daniel 1-2)."
+     "t": "Daniel was taken to Babylon in 605 BC and rose high under Nebuchadnezzar (Daniel 1-2).",
+     "src": "tobd-DanielAdditionsto"
     },
     {
      "h": "Survivors of the fall",
@@ -186,25 +187,30 @@
    "customs": [
     {
      "h": "Consulting a prophet",
-     "t": "Elders came to ask God’s will through a prophet."
+     "t": "Elders came to ask God’s will through a prophet.",
+     "src": "bsb-ezekiel-14"
     },
     {
      "h": "Four judgments",
-     "t": "Sword, famine, wild beasts and plague were the covenant curses."
+     "t": "Sword, famine, wild beasts and plague were the covenant curses.",
+     "src": "tobd-LastJudgment"
     },
     {
      "h": "Proverbs and signs",
-     "t": "A person punished became a byword."
+     "t": "A person punished became a byword.",
+     "src": "tobd-ProverbsBookof"
     }
    ],
    "archaeology": [
     {
      "h": "The Aqhat epic",
-     "t": "Clay tablets from Ugarit (14th-13th century BC) tell of Danel, a just ruler who judged the cause of the widow and the orphan."
+     "t": "Clay tablets from Ugarit (14th-13th century BC) tell of Danel, a just ruler who judged the cause of the widow and the orphan.",
+     "src": "wiki-Tale_of_Aqhat"
     },
     {
      "h": "Daniel scrolls",
-     "t": "Eight copies of Daniel were found among the Dead Sea Scrolls."
+     "t": "Eight copies of Daniel were found among the Dead Sea Scrolls.",
+     "src": "tobd-DanielBookof"
     }
    ],
    "discussion": "The elders came to ask God’s guidance with “idols in their hearts” (v.3). What loyalty in my heart might be competing with God when I ask Him for help?",
@@ -287,6 +293,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Danel_epic_AO17323_img_0160.jpg",
    "caption": "A clay tablet of the Aqhat epic from Ugarit in Syria (14th-13th century BC, Louvre). It tells of Danel, a just ruler who judged the cause of the widow and the orphan; some think Ezekiel’s Daniel is this ancient hero, others the Daniel of his own day. “even if these three men—Noah, Daniel, and Job—were in it” (Ezekiel 14:14).",
    "credit": "Photo: Rama, CC BY-SA 2.0 fr / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-14",
+   "timelineBible": "bsb-ezekiel-14",
+   "setting": "tobd-EzekielBookof",
+   "custom": "bsb-daniel-2"
   }
  }
 }

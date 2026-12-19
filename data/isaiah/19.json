@@ -184,31 +184,37 @@
    "history": [
     {
      "h": "Divided Egypt",
-     "t": "Several rival dynasties ruled at once in the 8th century BC."
+     "t": "Several rival dynasties ruled at once in the 8th century BC.",
+     "src": "tobd-EgyptEgyptian"
     },
     {
      "h": "Jews in Egypt",
-     "t": "A Jewish colony at Elephantine built a temple to YHW in the 5th century BC."
+     "t": "A Jewish colony at Elephantine built a temple to YHW in the 5th century BC.",
+     "src": "tobd-DiasporaoftheJews"
     }
    ],
    "customs": [
     {
      "h": "The Nile flood",
-     "t": "Every year it watered and fertilized the fields."
+     "t": "Every year it watered and fertilized the fields.",
+     "src": "tobd-NileRiver"
     },
     {
      "h": "Egyptian linen",
-     "t": "Fine linen was Egypt’s famous export."
+     "t": "Fine linen was Egypt’s famous export.",
+     "src": "tobd-EgyptEgyptian"
     }
    ],
    "archaeology": [
     {
      "h": "Elephantine papyri",
-     "t": "Letters of a Jewish community at Aswan, 5th century BC."
+     "t": "Letters of a Jewish community at Aswan, 5th century BC.",
+     "src": "tobd-ElephantinePapyri"
     },
     {
      "h": "Tanis",
-     "t": "Royal tombs and temples of the delta capital Zoan."
+     "t": "Royal tombs and temples of the delta capital Zoan.",
+     "src": "wiki-Tanis"
     }
    ],
    "discussion": "God strikes Egypt “but heal them” (v.22), and calls them “My people” (v.25). Who do I find it hard to imagine God blessing?",
@@ -293,6 +299,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aswan,_Elephantine,_felucca,_Egypt,_Oct_2004.jpg",
    "caption": "A felucca under sail on the Nile at Aswan. Egypt’s life depended on the river, and Isaiah warns, “The waters of the Nile will dry up, and the riverbed will be parched and empty” (Isaiah 19:5).",
    "credit": "Photo: Przemyslaw Idzkiewicz, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-19",
+   "timelineBible": "bsb-isaiah-19",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "bsb-isaiah-19"
   }
  }
 }

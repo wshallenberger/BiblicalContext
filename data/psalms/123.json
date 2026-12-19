@@ -101,21 +101,25 @@
    "history": [
     {
      "h": "After the exile",
-     "t": "Mocked by neighbors."
+     "t": "Mocked by neighbors.",
+     "src": "bsb-psalms-123"
     },
     {
      "h": "Nehemiah’s wall",
-     "t": "Built under scorn."
+     "t": "Built under scorn.",
+     "src": "tobd-NehemiahBookof"
     }
    ],
    "customs": [
     {
      "h": "Household servants",
-     "t": "Watching for a signal."
+     "t": "Watching for a signal.",
+     "src": "tobd-Household"
     },
     {
      "h": "Looking up",
-     "t": "A posture of prayer."
+     "t": "A posture of prayer.",
+     "src": "bsb-psalms-123"
     }
    ],
    "archaeology": [
@@ -125,7 +129,8 @@
     },
     {
      "h": "Persian-period Jerusalem",
-     "t": "Excavations show a small city after the return from exile."
+     "t": "Excavations show a small city after the return from exile.",
+     "src": "tobd-PostexilicPeriod"
     }
    ],
    "discussion": "Servants watch their master’s hand for the smallest signal (v.2). How closely am I watching for God’s direction?",
@@ -178,12 +183,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalms_Scroll.jpg",
    "caption": "Part of the Great Psalms Scroll (11Q5) from Qumran Cave 11, copied in the first half of the first century AD. More copies of the Psalms were found among the Dead Sea Scrolls than of any other book.",
-   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_Mount_(Aerial_view,_2007)_01.jpg",
    "caption": "The Temple Mount in Jerusalem. “I lift up my eyes to You, the One enthroned in heaven” (Psalm 123:1).",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-123",
+   "timelineBible": "bsb-psalms-123",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-nehemiah-2"
   }
  }
 }

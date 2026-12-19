@@ -196,25 +196,30 @@
    "history": [
     {
      "h": "Belshazzar’s first year",
-     "t": "About 553 BC, when Nabonidus left Belshazzar in charge of Babylon."
+     "t": "About 553 BC, when Nabonidus left Belshazzar in charge of Babylon.",
+     "src": "tobd-Belshazzar"
     },
     {
      "h": "Antiochus IV",
-     "t": "The Seleucid king Antiochus IV (175-164 BC) persecuted the Jews; many see him in the little horn."
+     "t": "The Seleucid king Antiochus IV (175-164 BC) persecuted the Jews; many see him in the little horn.",
+     "src": "tobd-AntiochusIv"
     }
    ],
    "customs": [
     {
      "h": "Composite beasts",
-     "t": "Winged lions and griffins in Near Eastern art."
+     "t": "Winged lions and griffins in Near Eastern art.",
+     "src": "bsb-daniel-7"
     },
     {
      "h": "Horns",
-     "t": "Symbols of strength and of kings."
+     "t": "Symbols of strength and of kings.",
+     "src": "tobd-Horn"
     },
     {
      "h": "Heavenly court",
-     "t": "God as judge enthroned among His servants."
+     "t": "God as judge enthroned among His servants.",
+     "src": "tobd-CourtsandTrials"
     }
    ],
    "archaeology": [
@@ -224,7 +229,8 @@
     },
     {
      "h": "Daniel at Qumran",
-     "t": "Eight copies of Daniel were found among the Dead Sea Scrolls, some within about 50 years of the book’s final form."
+     "t": "Eight copies of Daniel were found among the Dead Sea Scrolls, some within about 50 years of the book’s final form.",
+     "src": "tobd-DanielBookof"
     }
    ],
    "discussion": "In the middle of the beasts Daniel sees “thrones were set in place, and the Ancient of Days took His seat” (v.9). How does God’s throne change the way I see the powers of my own day?",
@@ -293,6 +299,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frieze_of_Griffins,_circa_510_BC,_Apadana,_west_courtyard_of_the_palace,_Susa,_Iran_Susa,_Iran,_Louvre_Museum_(12251831946).jpg",
    "caption": "Winged griffin-lions in glazed brick from the palace of Darius I at Susa (about 510 BC, Louvre). Daniel’s beasts are like these mixed creatures of Near Eastern art. “The first beast was like a lion, and it had the wings of an eagle” (Daniel 7:4).",
    "credit": "Photo: Following Hadrian, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DanielBookof",
+   "audience": "tobd-DanielBookof",
+   "timelineImmediate": "bsb-daniel-7",
+   "timelineBible": "bsb-daniel-7",
+   "setting": "tobd-DanielBookof",
+   "custom": "bsb-daniel-7"
   }
  }
 }

@@ -172,31 +172,37 @@
    "history": [
     {
      "h": "The name YHWH",
-     "t": "Later readers said Adonai, Lord, rather than speak it."
+     "t": "Later readers said Adonai, Lord, rather than speak it.",
+     "src": "tobd-YahwehYhwh"
     },
     {
      "h": "Sinai tradition",
-     "t": "Christians honored Jebel Musa as the site from the 4th century."
+     "t": "Christians honored Jebel Musa as the site from the 4th century.",
+     "src": "tobd-SinaSinai"
     }
    ],
    "customs": [
     {
      "h": "Bare feet",
-     "t": "Sandals came off on holy ground."
+     "t": "Sandals came off on holy ground.",
+     "src": "bsb-exodus-3"
     },
     {
      "h": "Milk and honey",
-     "t": "Rich pasture and wild honey meant plenty."
+     "t": "Rich pasture and wild honey meant plenty.",
+     "src": "tobd-Honey"
     }
    ],
    "archaeology": [
     {
      "h": "St Catherine’s",
-     "t": "A monastery built under Justinian in the 6th century stands at the foot of Jebel Musa."
+     "t": "A monastery built under Justinian in the 6th century stands at the foot of Jebel Musa.",
+     "src": "wiki-Saint_Catherine's_Monastery"
     },
     {
      "h": "Shasu of Yahu",
-     "t": "Egyptian lists of about 1400 BC name nomads of a land called Yahu, south of Canaan."
+     "t": "Egyptian lists of about 1400 BC name nomads of a land called Yahu, south of Canaan.",
+     "src": "wiki-Shasu"
     }
    ],
    "discussion": "Moses asked, “Who am I?” and God answered with who He is: “I will surely be with you” (vv.11-12). When I feel unqualified, do I look at myself or at the One who sends me?",
@@ -280,6 +286,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Burning_Bush_at_Saint_Catherine's_Monastery,_Sinai,_2020.jpg",
    "caption": "The bush venerated as the burning bush, in the courtyard of St Catherine’s Monastery at the foot of Jebel Musa in Sinai (2020). The monastery has kept the site since the 6th century; Exodus calls the mountain “Horeb, the mountain of God” (Exodus 3:1).",
    "credit": "Photo: Middle East Minorities, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-3",
+   "timelineBible": "bsb-exodus-3",
+   "setting": "tobd-ExodusBookof",
+   "custom": "bsb-exodus-3"
   }
  }
 }

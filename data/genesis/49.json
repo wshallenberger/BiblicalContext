@@ -216,31 +216,37 @@
    "history": [
     {
      "h": "The twelve tribes",
-     "t": "Each son’s word looks ahead to his tribe in the land."
+     "t": "Each son’s word looks ahead to his tribe in the land.",
+     "src": "bsb-genesis-49"
     },
     {
      "h": "Judah",
-     "t": "The tribe of David and the kings of Jerusalem."
+     "t": "The tribe of David and the kings of Jerusalem.",
+     "src": "tobd-JudahTribeof"
     }
    ],
    "customs": [
     {
      "h": "Last words",
-     "t": "A father’s final blessing shaped his sons’ futures."
+     "t": "A father’s final blessing shaped his sons’ futures.",
+     "src": "tobd-SevenLastSayingsofJesus"
     },
     {
      "h": "Burial with the fathers",
-     "t": "Machpelah holds Abraham, Isaac and their wives."
+     "t": "Machpelah holds Abraham, Isaac and their wives.",
+     "src": "tobd-BurialBurialCustoms"
     }
    ],
    "archaeology": [
     {
      "h": "Machpelah",
-     "t": "The traditional tomb in Hebron, under a Herodian enclosure."
+     "t": "The traditional tomb in Hebron, under a Herodian enclosure.",
+     "src": "tobd-Machpelah"
     },
     {
      "h": "Lion of Judah",
-     "t": "The lion appears on seals of Judah’s royal officials."
+     "t": "The lion appears on seals of Judah’s royal officials.",
+     "src": "tobd-LionoftheTribeofJudah"
     }
    ],
    "discussion": "In the middle of blessing his sons, Jacob stopped to pray, “I await Your salvation, O LORD” (v.18). What am I waiting on God for, as I look at the people I love?",
@@ -315,6 +321,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cave_of_the_Patriarchs,_Hebron_2007.jpg",
    "caption": "The building over the Cave of the Patriarchs (Machpelah) in Hebron. Its great stone enclosure was built by Herod the Great in the 1st century BC; tradition holds that Abraham, Sarah, Isaac, Rebekah, Jacob and Leah lie in the cave below (Genesis 49:29-32).",
    "credit": "Photo: eman, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-49",
+   "timelineBible": "bsb-genesis-49",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-ezekiel-21"
   }
  }
 }

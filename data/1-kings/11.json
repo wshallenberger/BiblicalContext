@@ -256,35 +256,42 @@
    "history": [
     {
      "h": "Adversaries",
-     "t": "Hadad of Edom and Rezon of Damascus troubled Solomon’s reign."
+     "t": "Hadad of Edom and Rezon of Damascus troubled Solomon’s reign.",
+     "src": "bsb-1-kings-11"
     },
     {
      "h": "Shishak of Egypt",
-     "t": "Jeroboam’s refuge (v.40), the pharaoh Sheshonq I."
+     "t": "Jeroboam’s refuge (v.40), the pharaoh Sheshonq I.",
+     "src": "tobd-Shishak"
     }
    ],
    "customs": [
     {
      "h": "Diplomatic marriages",
-     "t": "Princesses sealed treaties."
+     "t": "Princesses sealed treaties.",
+     "src": "bsb-1-kings-11"
     },
     {
      "h": "Foreign gods",
-     "t": "Each wife brought her own worship."
+     "t": "Each wife brought her own worship.",
+     "src": "tobd-GodsandGoddesses"
     },
     {
      "h": "An acted prophecy",
-     "t": "A torn cloak, twelve pieces."
+     "t": "A torn cloak, twelve pieces.",
+     "src": "bsb-1-kings-11"
     }
    ],
    "archaeology": [
     {
      "h": "Sheshonq I",
-     "t": "His victory relief at Karnak lists towns in Israel and Judah."
+     "t": "His victory relief at Karnak lists towns in Israel and Judah.",
+     "src": "wiki-Shoshenq_I"
     },
     {
      "h": "Chemosh",
-     "t": "Named on the Mesha Stele as Moab’s god."
+     "t": "Named on the Mesha Stele as Moab’s god.",
+     "src": "wiki-Chemosh"
     }
    ],
    "discussion": "Solomon’s heart was turned away slowly, “when Solomon grew old” (v.4). What small compromises could, over years, pull my heart away from God?",
@@ -405,6 +412,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Views_from_the_Mount_of_Olives_20180704.jpg",
    "caption": "Jerusalem from the Mount of Olives (2018). “On a hill east of Jerusalem, Solomon built a high place for Chemosh the abomination of Moab and for Molech the abomination of the Ammonites” (1 Kings 11:7).",
    "credit": "Photo: Suicasmo, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-kings-11",
+   "timelineBible": "bsb-1-kings-11",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-kings-23"
   }
  }
 }

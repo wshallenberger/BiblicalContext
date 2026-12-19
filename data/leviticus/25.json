@@ -304,21 +304,25 @@
    "history": [
     {
      "h": "Debt release",
-     "t": "Mesopotamian kings also proclaimed releases of debts."
+     "t": "Mesopotamian kings also proclaimed releases of debts.",
+     "src": "tobd-Debt"
     },
     {
      "h": "The Liberty Bell",
-     "t": "Its inscription quotes verse 10."
+     "t": "Its inscription quotes verse 10.",
+     "src": "tobd-Bell"
     }
    ],
    "customs": [
     {
      "h": "Land as inheritance",
-     "t": "Family land was held for generations."
+     "t": "Family land was held for generations.",
+     "src": "tobd-Inheritance"
     },
     {
      "h": "The ram’s horn",
-     "t": "Blown to announce feasts and release."
+     "t": "Blown to announce feasts and release.",
+     "src": "tobd-Horn"
     }
    ],
    "archaeology": [
@@ -328,7 +332,8 @@
     },
     {
      "h": "Boundary stones",
-     "t": "Moving a landmark was a serious crime."
+     "t": "Moving a landmark was a serious crime.",
+     "src": "wiki-Boundary_Stones"
     }
    ],
    "discussion": "God says of the land, “it is Mine” (v.23). How would I treat what I own, and people who are struggling, if I really believed it all belongs to God?",
@@ -402,7 +407,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Liberty_Bell_2008.jpg",
    "caption": "The Liberty Bell in Philadelphia (2008). Cast in 1752, it carries the words of Leviticus 25:10 in the King James Version: ‘Proclaim LIBERTY throughout all the Land unto all the Inhabitants thereof.’ Abolitionists later gave it its name.",
-   "credit": "Photo: Tony the Misfit, CC BY-SA 2.0 / Wikimedia Commons"
+   "credit": "Photo: Tony the Misfit, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-LeviticusBookof",
+   "audience": "tobd-LeviticusBookof",
+   "timelineImmediate": "bsb-leviticus-25",
+   "timelineBible": "bsb-leviticus-25",
+   "setting": "tobd-LeviticusBookof",
+   "custom": "bsb-ruth-4"
   }
  }
 }

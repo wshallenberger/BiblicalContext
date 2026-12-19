@@ -184,27 +184,32 @@
    "history": [
     {
      "h": "Jabesh-gilead",
-     "t": "A town east of the Jordan later rescued by Saul."
+     "t": "A town east of the Jordan later rescued by Saul.",
+     "src": "tobd-JabeshJabeshGileadPlace"
     },
     {
      "h": "The feast at Shiloh",
-     "t": "A yearly feast to the LORD."
+     "t": "A yearly feast to the LORD.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     }
    ],
    "customs": [
     {
      "h": "Oaths",
-     "t": "Binding promises before God."
+     "t": "Binding promises before God.",
+     "src": "tobd-Oath"
     },
     {
      "h": "Vineyard dances",
-     "t": "Women danced at harvest festivals."
+     "t": "Women danced at harvest festivals.",
+     "src": "tobd-VinesVineyard"
     }
    ],
    "archaeology": [
     {
      "h": "Tel Shiloh",
-     "t": "Israel’s sanctuary in the time of the judges."
+     "t": "Israel’s sanctuary in the time of the judges.",
+     "src": "tobd-Shiloh"
     },
     {
      "h": "Storage jars",
@@ -312,6 +317,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shiloh_view_IMG_3147.JPG",
    "caption": "Vineyards near Shiloh (2019). The Benjamites were told, “Go, hide in the vineyards” (Judges 21:20).",
    "credit": "Photo: Deror Avi, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JudgesBookof",
+   "audience": "tobd-JudgesBookof",
+   "timelineImmediate": "bsb-judges-21",
+   "timelineBible": "bsb-judges-21",
+   "setting": "tobd-Shiloh",
+   "custom": "bsb-1-samuel-11"
   }
  }
 }

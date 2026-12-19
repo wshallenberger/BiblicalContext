@@ -160,25 +160,30 @@
    "history": [
     {
      "h": "A temple prepared, not built",
-     "t": "David gathers; Solomon builds."
+     "t": "David gathers; Solomon builds.",
+     "src": "tobd-Temple"
     },
     {
      "h": "Phoenician help",
-     "t": "Sidon and Tyre supplied cedar."
+     "t": "Sidon and Tyre supplied cedar.",
+     "src": "tobd-PhoeniciaPhoenicians"
     }
    ],
    "customs": [
     {
      "h": "Royal building projects",
-     "t": "Kings gathered materials for temples."
+     "t": "Kings gathered materials for temples.",
+     "src": "tobd-BuildBuilding"
     },
     {
      "h": "Foreign stonecutters",
-     "t": "Labour drawn from non-Israelites."
+     "t": "Labour drawn from non-Israelites.",
+     "src": "tobd-Stonecutter"
     },
     {
      "h": "A name with meaning",
-     "t": "Solomon, the man of peace."
+     "t": "Solomon, the man of peace.",
+     "src": "bsb-1-chronicles-22"
     }
    ],
    "archaeology": [
@@ -188,7 +193,8 @@
     },
     {
      "h": "Phoenician craftsmanship",
-     "t": "Tyre’s builders were famed across the Mediterranean."
+     "t": "Tyre’s builders were famed across the Mediterranean.",
+     "src": "wiki-Phoenicia"
     }
    ],
    "discussion": "David prepared for a work he would never see finished. What could I do now that will help someone else serve God after me?",
@@ -275,6 +281,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Port,_Tyre,_Lebanon.jpg",
    "caption": "The harbour of Tyre in Lebanon. Its merchants traded cedar from the mountains; “the Sidonians and Tyrians had brought a large quantity of cedar logs to David” (1 Chronicles 22:4).",
    "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-chronicles-22",
+   "timelineBible": "bsb-1-chronicles-22",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-1-chronicles-22"
   }
  }
 }

@@ -156,35 +156,42 @@
    "history": [
     {
      "h": "Seven months",
-     "t": "Gedaliah governed only from the fall of the city to the seventh month."
+     "t": "Gedaliah governed only from the fall of the city to the seventh month.",
+     "src": "tobd-SevenLastSayingsofJesus"
     },
     {
      "h": "Northern pilgrims",
-     "t": "Worshippers from the former northern kingdom still came to Jerusalem."
+     "t": "Worshippers from the former northern kingdom still came to Jerusalem.",
+     "src": "bsb-jeremiah-41"
     }
    ],
    "customs": [
     {
      "h": "Hospitality",
-     "t": "Sharing a meal bound host and guest to peace."
+     "t": "Sharing a meal bound host and guest to peace.",
+     "src": "tobd-Hospitality"
     },
     {
      "h": "Mourning rites",
-     "t": "Shaved beards, torn clothes and gashes (v.5)."
+     "t": "Shaved beards, torn clothes and gashes (v.5).",
+     "src": "tobd-Mourning"
     },
     {
      "h": "Cisterns",
-     "t": "A large defensive cistern, dug by King Asa, became a grave (v.9)."
+     "t": "A large defensive cistern, dug by King Asa, became a grave (v.9).",
+     "src": "tobd-Cistern"
     }
    ],
    "archaeology": [
     {
      "h": "The pool of Gibeon",
-     "t": "A rock-cut pool 37 feet across with a spiral stair was excavated at el-Jib."
+     "t": "A rock-cut pool 37 feet across with a spiral stair was excavated at el-Jib.",
+     "src": "tobd-GibeonGibeonites"
     },
     {
      "h": "Tell en-Nasbeh",
-     "t": "Mizpah’s walls and cisterns fit the account."
+     "t": "Mizpah’s walls and cisterns fit the account.",
+     "src": "wiki-Tell_en-Nasbeh"
     }
    ],
    "discussion": "This chapter has plenty of religion and no listening to God. What happens in a family, church or nation when people stop asking what God says?",
@@ -285,6 +292,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Pool_of_Gibeon.png",
    "caption": "The great rock-cut pool at Gibeon (el-Jib), north of Jerusalem. Johanan’s men “went to fight Ishmael son of Nethaniah. And they found him near the great pool in Gibeon” (Jeremiah 41:12).",
    "credit": "Photo: Natritmeyer, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-41",
+   "timelineBible": "bsb-jeremiah-41",
+   "setting": "tobd-Mizpah",
+   "custom": "bsb-zechariah-7"
   }
  }
 }

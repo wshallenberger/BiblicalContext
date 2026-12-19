@@ -188,31 +188,37 @@
    "history": [
     {
      "h": "Elephantine",
-     "t": "A Jewish colony with a temple near Aswan in the 5th century BC."
+     "t": "A Jewish colony with a temple near Aswan in the 5th century BC.",
+     "src": "tobd-ElephantinePapyri"
     },
     {
      "h": "The scattering",
-     "t": "Exiles lived in Babylon, Egypt and beyond."
+     "t": "Exiles lived in Babylon, Egypt and beyond.",
+     "src": "bsb-isaiah-49"
     }
    ],
    "customs": [
     {
      "h": "Polished arrows",
-     "t": "Kept in a quiver until the right moment."
+     "t": "Kept in a quiver until the right moment.",
+     "src": "bsb-isaiah-49"
     },
     {
      "h": "Nursing mothers",
-     "t": "Babies were nursed for two or three years."
+     "t": "Babies were nursed for two or three years.",
+     "src": "bsb-isaiah-49"
     }
    ],
    "archaeology": [
     {
      "h": "The Elephantine papyri",
-     "t": "Letters of a Jewish community in Egypt, 5th century BC."
+     "t": "Letters of a Jewish community in Egypt, 5th century BC.",
+     "src": "tobd-ElephantinePapyri"
     },
     {
      "h": "Jar handles with seals",
-     "t": "Show names written on objects as marks of ownership."
+     "t": "Show names written on objects as marks of ownership.",
+     "src": "tobd-Seal"
     }
    ],
    "discussion": "“I have inscribed you on the palms of My hands” (v.16). When I feel forgotten, what would it mean to remember that God cannot forget me?",
@@ -286,6 +292,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Along_the_Mediterranean_coast,_southward._Caesarea,_village_and_bay._Acts_10-1,_23-33_LOC_matpc.23002.jpg",
    "caption": "The Mediterranean coast at Caesarea (Matson Collection, mid-20th century). To Israel the sea led to the far-off ‘islands’ and coastlands of the west. “Listen to Me, O islands; pay attention, O distant peoples” (Isaiah 49:1).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-49",
+   "timelineBible": "bsb-isaiah-49",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-isaiah-49"
   }
  }
 }

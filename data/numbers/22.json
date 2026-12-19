@@ -248,31 +248,37 @@
    "history": [
     {
      "h": "Balak son of Zippor",
-     "t": "King of Moab when Israel arrived."
+     "t": "King of Moab when Israel arrived.",
+     "src": "tobd-Balak"
     },
     {
      "h": "Moab and Midian",
-     "t": "Their elders joined to hire Balaam."
+     "t": "Their elders joined to hire Balaam.",
+     "src": "tobd-MidianMidianite"
     }
    ],
    "customs": [
     {
      "h": "Hired curses",
-     "t": "Kings paid seers to curse enemies."
+     "t": "Kings paid seers to curse enemies.",
+     "src": "tobd-CurseCursed"
     },
     {
      "h": "Fees for divination",
-     "t": "Balaam worked for pay."
+     "t": "Balaam worked for pay.",
+     "src": "bsb-numbers-22"
     }
    ],
    "archaeology": [
     {
      "h": "Deir Alla inscription",
-     "t": "An 8th-century BC text names Balaam son of Beor."
+     "t": "An 8th-century BC text names Balaam son of Beor.",
+     "src": "wiki-Deir_Alla_inscription"
     },
     {
      "h": "Execration texts",
-     "t": "Egyptian curse pots name foreign kings."
+     "t": "Egyptian curse pots name foreign kings.",
+     "src": "tobd-ExecrationTexts"
     }
    ],
    "discussion": "The donkey saw what the seer could not. What might God be trying to show me that I am too stubborn or too busy to see?",
@@ -359,6 +365,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi_Mujib_Jordan.jpg",
    "caption": "Wadi Mujib, the biblical Arnon, cutting through the plateau of Moab. Balak met Balaam “at the Moabite city on the Arnon border, at the edge of his territory” (Numbers 22:36).",
    "credit": "Photo: Salwa Farwaneh Dameh, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-22",
+   "timelineBible": "bsb-numbers-22",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-numbers-22"
   }
  }
 }

@@ -176,27 +176,32 @@
    "history": [
     {
      "h": "Double portion",
-     "t": "The firstborn received twice the share."
+     "t": "The firstborn received twice the share.",
+     "src": "bsb-deuteronomy-21"
     },
     {
      "h": "Hung on a tree",
-     "t": "A public display after execution."
+     "t": "A public display after execution.",
+     "src": "bsb-deuteronomy-21"
     }
    ],
    "customs": [
     {
      "h": "Blood guilt",
-     "t": "Unsolved killings defiled the land."
+     "t": "Unsolved killings defiled the land.",
+     "src": "tobd-Blood"
     },
     {
      "h": "Elders at the gate",
-     "t": "Family cases came before the town’s elders."
+     "t": "Family cases came before the town’s elders.",
+     "src": "tobd-Elder"
     }
    ],
    "archaeology": [
     {
      "h": "Hittite law",
-     "t": "The nearest town answered for an unsolved death."
+     "t": "The nearest town answered for an unsolved death.",
+     "src": "tobd-CriminalLawandPunishment"
     },
     {
      "h": "Town gates",
@@ -276,6 +281,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Judea_1_by_David_Shankbone.jpg",
    "caption": "Open country in the Judean hills. If a murdered man was found lying in a field and no one knew who did it, the elders of the nearest town had to make atonement (Deuteronomy 21:1-9).",
    "credit": "David Shankbone, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-21",
+   "timelineBible": "bsb-deuteronomy-21",
+   "setting": "tobd-DeuteronomyBookof",
+   "custom": "bsb-deuteronomy-21"
   }
  }
 }

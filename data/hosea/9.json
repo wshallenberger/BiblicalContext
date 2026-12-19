@@ -156,31 +156,37 @@
     },
     {
      "h": "Gilgal",
-     "t": "Saul was made king at Gilgal (1 Samuel 11:15); later it became a corrupt shrine."
+     "t": "Saul was made king at Gilgal (1 Samuel 11:15); later it became a corrupt shrine.",
+     "src": "tobd-Gilgal"
     }
    ],
    "customs": [
     {
      "h": "Threshing floors",
-     "t": "Where grain was beaten out and celebrated."
+     "t": "Where grain was beaten out and celebrated.",
+     "src": "tobd-Agriculture"
     },
     {
      "h": "Bread of mourners",
-     "t": "Food made unclean by contact with death."
+     "t": "Food made unclean by contact with death.",
+     "src": "tobd-UnleavenedBread"
     },
     {
      "h": "Early figs",
-     "t": "The first ripe figs, a special delight."
+     "t": "The first ripe figs, a special delight.",
+     "src": "bsb-hosea-9"
     }
    ],
    "archaeology": [
     {
      "h": "Gibeah",
-     "t": "Tell el-Ful, north of Jerusalem, is usually identified with Gibeah of Saul."
+     "t": "Tell el-Ful, north of Jerusalem, is usually identified with Gibeah of Saul.",
+     "src": "tobd-Gibeah"
     },
     {
      "h": "Assyrian deportations",
-     "t": "Palace reliefs show families led away with their goods by Assyrian soldiers."
+     "t": "Palace reliefs show families led away with their goods by Assyrian soldiers.",
+     "src": "tobd-AssyriaAssyrians"
     }
    ],
    "discussion": "God remembers, “I found Israel like grapes in the wilderness” (v.10). What first drew me to God, and have I drifted from it?",
@@ -282,6 +288,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Air_views_of_Palestine._Various_points_of_interest_around_Jerusalem._Tell_el-Ful._Indentified_(i.e.,_identified)_as_Gibeah_of_Saul._I_Sam._10-_26_LOC_matpc.22167.jpg",
    "caption": "Tell el-Ful, north of Jerusalem, usually identified as Gibeah, from the air (1931, Matson Collection). “They have deeply corrupted themselves as in the days of Gibeah” (Hosea 9:9).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-HoseaBookof",
+   "audience": "tobd-HoseaBookof",
+   "timelineImmediate": "bsb-hosea-9",
+   "timelineBible": "bsb-hosea-9",
+   "setting": "tobd-Gibeah",
+   "custom": "bsb-judges-19"
   }
  }
 }

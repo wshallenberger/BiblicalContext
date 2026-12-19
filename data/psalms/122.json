@@ -121,31 +121,37 @@
    "history": [
     {
      "h": "David’s Jerusalem",
-     "t": "Capital of the united tribes."
+     "t": "Capital of the united tribes.",
+     "src": "tobd-Jerusalem"
     },
     {
      "h": "Pilgrim feasts",
-     "t": "The tribes go up."
+     "t": "The tribes go up.",
+     "src": "bsb-psalms-122"
     }
    ],
    "customs": [
     {
      "h": "City gates",
-     "t": "Where pilgrims entered."
+     "t": "Where pilgrims entered.",
+     "src": "bsb-psalms-122"
     },
     {
      "h": "Greeting of peace",
-     "t": "Shalom spoken at meeting."
+     "t": "Shalom spoken at meeting.",
+     "src": "tobd-Peace"
     }
    ],
    "archaeology": [
     {
      "h": "Jerusalem’s walls",
-     "t": "Remains of the Iron Age city wall, such as the Broad Wall built in Hezekiah’s time."
+     "t": "Remains of the Iron Age city wall, such as the Broad Wall built in Hezekiah’s time.",
+     "src": "tobd-JerusalemNew"
     },
     {
      "h": "The Gihon water system",
-     "t": "The spring that let Jerusalem survive sieges."
+     "t": "The spring that let Jerusalem survive sieges.",
+     "src": "tobd-GihonSpringof"
     }
    ],
    "discussion": "The pilgrim prays for the city’s peace “For the sake of my brothers and friends” (v.8). Whose peace am I praying for, for the sake of the people I love?",
@@ -208,6 +214,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_steps_that_led_to_the_Second_Temple,_and_now_to_The_Dome_of_the_Rock_(10805218213).jpg",
    "caption": "Steps on the Temple Mount in Jerusalem, leading up to the Dome of the Rock where the Temple once stood. “Our feet are standing in your gates, O Jerusalem” (Psalm 122:2).",
    "credit": "Photo: Jorge Láscar, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-122",
+   "timelineBible": "bsb-psalms-122",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-deuteronomy-16"
   }
  }
 }

@@ -108,27 +108,32 @@
    "history": [
     {
      "h": "The Psalter",
-     "t": "150 psalms in five books."
+     "t": "150 psalms in five books.",
+     "src": "tobd-PsalmsBookof"
     },
     {
      "h": "A doorway",
-     "t": "Psalms 1 and 2 introduce the whole book."
+     "t": "Psalms 1 and 2 introduce the whole book.",
+     "src": "bsb-psalms-1"
     }
    ],
    "customs": [
     {
      "h": "Winnowing",
-     "t": "Chaff blown away from grain."
+     "t": "Chaff blown away from grain.",
+     "src": "tobd-Agriculture"
     },
     {
      "h": "Meditating",
-     "t": "Reading aloud in a low voice."
+     "t": "Reading aloud in a low voice.",
+     "src": "bsb-psalms-1"
     }
    ],
    "archaeology": [
     {
      "h": "Qumran Psalms scrolls",
-     "t": "More than thirty copies of Psalms were found among the Dead Sea Scrolls."
+     "t": "More than thirty copies of Psalms were found among the Dead Sea Scrolls.",
+     "src": "tobd-Psalm151"
     },
     {
      "h": "Threshing floors",
@@ -189,12 +194,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalms_Scroll.jpg",
    "caption": "Part of the Great Psalms Scroll (11Q5) from Qumran Cave 11, copied in the first half of the first century AD. More copies of the Psalms were found among the Dead Sea Scrolls than of any other book.",
-   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jordan_River_(5418351509).jpg",
    "caption": "The Jordan River. “He is like a tree planted by streams of water” (Psalm 1:3). David crossed the Jordan when he fled from Absalom (2 Samuel 17:22).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Bill Rice, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-1",
+   "timelineBible": "bsb-psalms-1",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-matthew-3"
   }
  }
 }

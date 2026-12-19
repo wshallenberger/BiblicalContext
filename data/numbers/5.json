@@ -208,27 +208,32 @@
    "history": [
     {
      "h": "Outside the camp",
-     "t": "Lepers lived alone outside the camp."
+     "t": "Lepers lived alone outside the camp.",
+     "src": "bsb-numbers-5"
     },
     {
      "h": "Restitution",
-     "t": "Wrongs were confessed and repaid, plus a fifth."
+     "t": "Wrongs were confessed and repaid, plus a fifth.",
+     "src": "bsb-numbers-5"
     }
    ],
    "customs": [
     {
      "h": "Ordeals",
-     "t": "Hammurabi’s laws sent an accused wife into the river."
+     "t": "Hammurabi’s laws sent an accused wife into the river.",
+     "src": "tobd-JealousyOrdealof"
     },
     {
      "h": "Ink in water",
-     "t": "The written curse was washed into the water she drank."
+     "t": "The written curse was washed into the water she drank.",
+     "src": "tobd-BitternessorJealousyWaterof"
     }
    ],
    "archaeology": [
     {
      "h": "Hammurabi’s stele",
-     "t": "His law code, about 1750 BC, is in the Louvre."
+     "t": "His law code, about 1750 BC, is in the Louvre.",
+     "src": "tobd-HammurabiLawCodeof"
     },
     {
      "h": "Clay vessels",
@@ -299,6 +304,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mirror_with_a_Handle_in_the_Shape_of_a_Young_Woman_MET_66.99.25_03.jpg",
    "caption": "A bronze mirror from Egypt (about 1550-1391 BC, Metropolitan Museum of Art). The tabernacle basin was made of bronze mirrors; in Numbers 5 the priest takes “holy water in a clay jar” (Numbers 5:17) for the test of a wife accused of unfaithfulness.",
    "credit": "Metropolitan Museum of Art, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-5",
+   "timelineBible": "bsb-numbers-5",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-numbers-5"
   }
  }
 }

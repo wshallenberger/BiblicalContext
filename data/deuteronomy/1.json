@@ -268,31 +268,37 @@
    "history": [
     {
      "h": "The fortieth year",
-     "t": "Moses speaks in the eleventh month of the last year."
+     "t": "Moses speaks in the eleventh month of the last year.",
+     "src": "bsb-deuteronomy-1"
     },
     {
      "h": "Eleven days",
-     "t": "The direct road from Horeb to Kadesh took eleven days."
+     "t": "The direct road from Horeb to Kadesh took eleven days.",
+     "src": "bsb-deuteronomy-1"
     }
    ],
    "customs": [
     {
      "h": "Treaty form",
-     "t": "Ancient treaties began with the history of the relationship."
+     "t": "Ancient treaties began with the history of the relationship.",
+     "src": "bsb-deuteronomy-1"
     },
     {
      "h": "Judges",
-     "t": "Elders judged cases at the gate."
+     "t": "Elders judged cases at the gate.",
+     "src": "bsb-deuteronomy-1"
     }
    ],
    "archaeology": [
     {
      "h": "Hittite treaties",
-     "t": "Treaties from the 14th-13th century BC follow a similar outline."
+     "t": "Treaties from the 14th-13th century BC follow a similar outline.",
+     "src": "wiki-Egyptian–Hittite_peace_treaty"
     },
     {
      "h": "Kadesh-barnea",
-     "t": "Ein el-Qudeirat has the strongest spring in northern Sinai."
+     "t": "Ein el-Qudeirat has the strongest spring in northern Sinai.",
+     "src": "tobd-KadeshKadeshBarnea"
     }
    ],
    "discussion": "Moses starts by remembering what God had done. When I look back on my life, where can I see God carrying me?",
@@ -384,6 +390,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%EC%97%AC%EB%A6%AC%EA%B3%A0_%EB%A7%9E%EC%9D%80%ED%8E%B8_%EB%AA%A8%EC%95%95_%ED%8F%89%EC%A7%80_%EC%95%9E_%EC%9A%94%EB%8B%A8_%EA%B0%95.jpg",
    "caption": "The Jordan River at the plains of Moab, across from Jericho (2007). Moses spoke Deuteronomy “On the east side of the Jordan in the land of Moab” (Deuteronomy 1:5).",
    "credit": "Photo: Yong Woo Park, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-1",
+   "timelineBible": "bsb-deuteronomy-1",
+   "setting": "tobd-DeuteronomyBookof",
+   "custom": "bsb-deuteronomy-1"
   }
  }
 }

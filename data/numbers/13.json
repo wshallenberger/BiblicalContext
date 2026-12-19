@@ -216,31 +216,37 @@
    "history": [
     {
      "h": "Forty days",
-     "t": "The spies traveled from the Negev to the far north."
+     "t": "The spies traveled from the Negev to the far north.",
+     "src": "bsb-numbers-13"
     },
     {
      "h": "Joshua renamed",
-     "t": "Hoshea, salvation, became Joshua, the LORD saves."
+     "t": "Hoshea, salvation, became Joshua, the LORD saves.",
+     "src": "tobd-JoshuaPerson"
     }
    ],
    "customs": [
     {
      "h": "Scouts",
-     "t": "Armies sent spies ahead to count and look."
+     "t": "Armies sent spies ahead to count and look.",
+     "src": "bsb-numbers-13"
     },
     {
      "h": "First grapes",
-     "t": "Ripe in July and August."
+     "t": "Ripe in July and August.",
+     "src": "bsb-numbers-13"
     }
    ],
    "archaeology": [
     {
      "h": "Hebron",
-     "t": "Tel Rumeida has walls from the Middle Bronze Age."
+     "t": "Tel Rumeida has walls from the Middle Bronze Age.",
+     "src": "tobd-HebronPlace"
     },
     {
      "h": "Amarna letters",
-     "t": "Show Canaan’s city-kings about 1350 BC."
+     "t": "Show Canaan’s city-kings about 1350 BC.",
+     "src": "tobd-AmarnaTablets"
     }
    ],
    "discussion": "The spies saw the same land as Caleb but saw themselves as grasshoppers. Where am I measuring a problem by my size instead of God’s?",
@@ -348,6 +354,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oak_of_Mamre_1.jpg",
    "caption": "The traditional site of Mamre near Hebron. The spies “went up through the Negev and came to Hebron” (Numbers 13:22), where the descendants of Anak lived.",
    "credit": "Photo: Copper Kettle, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-13",
+   "timelineBible": "bsb-numbers-13",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-genesis-6"
   }
  }
 }

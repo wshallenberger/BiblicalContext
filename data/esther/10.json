@@ -100,27 +100,32 @@
     },
     {
      "h": "Royal annals",
-     "t": "The chronicles of Media and Persia, now lost."
+     "t": "The chronicles of Media and Persia, now lost.",
+     "src": "bsb-esther-10"
     }
    ],
    "customs": [
     {
      "h": "Tribute",
-     "t": "Taxes laid on land and coast."
+     "t": "Taxes laid on land and coast.",
+     "src": "tobd-Jehoiakim"
     },
     {
      "h": "Closing notices",
-     "t": "A formula like those in Kings."
+     "t": "A formula like those in Kings.",
+     "src": "bsb-esther-10"
     },
     {
      "h": "Second to the king",
-     "t": "The office of chief minister."
+     "t": "The office of chief minister.",
+     "src": "tobd-GenesisBookof"
     }
    ],
    "archaeology": [
     {
      "h": "The shrine at Hamadan",
-     "t": "Traditionally the tomb of Esther and Mordecai."
+     "t": "Traditionally the tomb of Esther and Mordecai.",
+     "src": "wiki-Tomb_of_Esther_and_Mordechai"
     },
     {
      "h": "Persian tribute lists",
@@ -194,6 +199,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tomb_of_Esther_and_Mordechai_exterior.jpg",
    "caption": "The shrine in Hamadan, Iran, traditionally called the tomb of Esther and Mordecai, a place of pilgrimage for Persian Jews. Mordecai is remembered as “seeking the good of his people and speaking peace to all his countrymen” (Esther 10:3).",
    "credit": "Photo: Nick Taylor, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EstherBookof",
+   "audience": "tobd-EstherBookof",
+   "timelineImmediate": "bsb-esther-10",
+   "timelineBible": "bsb-esther-10",
+   "setting": "tobd-EstherBookof",
+   "custom": "bsb-esther-10"
   }
  }
 }

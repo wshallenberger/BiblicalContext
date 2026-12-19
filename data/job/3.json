@@ -188,27 +188,32 @@
    "history": [
     {
      "h": "Laments in the ancient world",
-     "t": "Egypt and Babylon have poems of men who long for death."
+     "t": "Egypt and Babylon have poems of men who long for death.",
+     "src": "bsb-job-3"
     },
     {
      "h": "Leviathan in Canaan",
-     "t": "Ugaritic poems tell of Lotan, the twisting serpent."
+     "t": "Ugaritic poems tell of Lotan, the twisting serpent.",
+     "src": "bsb-job-3"
     }
    ],
    "customs": [
     {
      "h": "Cursing a day",
-     "t": "A way to say ‘I wish I had never been.’"
+     "t": "A way to say ‘I wish I had never been.’",
+     "src": "tobd-CurseCursed"
     },
     {
      "h": "Sheol",
-     "t": "The shadowy place of the dead, where all are equal."
+     "t": "The shadowy place of the dead, where all are equal.",
+     "src": "tobd-Sheol"
     }
    ],
    "archaeology": [
     {
      "h": "Ugarit",
-     "t": "Tablets from Ugarit (about 1400-1200 BC) name Lotan, the sea dragon."
+     "t": "Tablets from Ugarit (about 1400-1200 BC) name Lotan, the sea dragon.",
+     "src": "tobd-Ugarit"
     },
     {
      "h": "Babylonian laments",
@@ -269,12 +274,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Blake_-_Book_of_Job,_Plate_8,_Job%27s_Despair_-_B1978.43.1510_-_Yale_Center_for_British_Art.jpg",
    "caption": "Job’s Despair, by William Blake (1825, Plate 8). Job lifts his arms and curses the day he was born while his wife and friends bow their heads (Job 3).",
-   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 8, Yale Center for British Art, public domain / Wikimedia Commons"
+   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 8, Yale Center for British Art, CC0 / Wikimedia Commons"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dead_Sea_shore.jpg",
    "caption": "The Dead Sea shore between Ein Bokek and Neve Zohar. “I have become like dust and ashes” (Job 30:19).",
    "credit": "Photo: Tiia Monto, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-3",
+   "timelineBible": "bsb-job-3",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-jeremiah-20"
   }
  }
 }

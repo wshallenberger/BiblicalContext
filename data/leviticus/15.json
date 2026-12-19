@@ -216,31 +216,37 @@
    "history": [
     {
      "h": "Ordinary life",
-     "t": "These rules touched every household."
+     "t": "These rules touched every household.",
+     "src": "tobd-Life"
     },
     {
      "h": "The mikveh",
-     "t": "Later Jewish ritual baths grew from washing in fresh water."
+     "t": "Later Jewish ritual baths grew from washing in fresh water.",
+     "src": "bsb-leviticus-15"
     }
    ],
    "customs": [
     {
      "h": "Washing until evening",
-     "t": "Most uncleanness ended at sunset."
+     "t": "Most uncleanness ended at sunset.",
+     "src": "bsb-leviticus-15"
     },
     {
      "h": "Bedding and saddles",
-     "t": "Things sat or lain on carried uncleanness."
+     "t": "Things sat or lain on carried uncleanness.",
+     "src": "bsb-leviticus-15"
     }
    ],
    "archaeology": [
     {
      "h": "Mikvehs",
-     "t": "Hundreds of stepped ritual baths from Jesus’ time are known in Judea."
+     "t": "Hundreds of stepped ritual baths from Jesus’ time are known in Judea.",
+     "src": "wiki-Mikveh"
     },
     {
      "h": "Stone vessels",
-     "t": "Stone cups were used because stone could not become unclean."
+     "t": "Stone cups were used because stone could not become unclean.",
+     "src": "wiki-Stone_vessels_in_ancient_Egypt"
     }
    ],
    "discussion": "The woman with bleeding was made clean by touching Jesus. What do I need to bring to Him that I have hidden out of shame?",
@@ -306,6 +312,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacob%27s_well.jpg",
    "caption": "Jacob’s Well near ancient Shechem. Cleansing from a discharge ended when a man would “bathe himself in fresh water” (Leviticus 15:13), literally living water, from a spring or well.",
    "credit": "Photo: Granke, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-LeviticusBookof",
+   "audience": "tobd-LeviticusBookof",
+   "timelineImmediate": "bsb-leviticus-15",
+   "timelineBible": "bsb-leviticus-15",
+   "setting": "tobd-LeviticusBookof",
+   "custom": "bsb-leviticus-15"
   }
  }
 }

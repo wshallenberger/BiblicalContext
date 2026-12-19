@@ -172,31 +172,37 @@
    "history": [
     {
      "h": "Ramesses II",
-     "t": "Rameses is usually linked with his delta capital, Pi-Ramesses."
+     "t": "Rameses is usually linked with his delta capital, Pi-Ramesses.",
+     "src": "bsb-exodus-1"
     },
     {
      "h": "Hyksos",
-     "t": "Earlier rulers from Canaan had held the delta until they were driven out."
+     "t": "Earlier rulers from Canaan had held the delta until they were driven out.",
+     "src": "tobd-Hyksos"
     }
    ],
    "customs": [
     {
      "h": "Labor gangs",
-     "t": "Workers met daily quotas under overseers."
+     "t": "Workers met daily quotas under overseers.",
+     "src": "bsb-exodus-1"
     },
     {
      "h": "Midwives",
-     "t": "Women helped mothers give birth on a pair of stones."
+     "t": "Women helped mothers give birth on a pair of stones.",
+     "src": "bsb-exodus-1"
     }
    ],
    "archaeology": [
     {
      "h": "Qantir",
-     "t": "Palaces, workshops and stables of Pi-Ramesses lie under the fields."
+     "t": "Palaces, workshops and stables of Pi-Ramesses lie under the fields.",
+     "src": "wiki-Qantir"
     },
     {
      "h": "Tell el-Retaba",
-     "t": "A fortified town on the eastern edge of the delta, a candidate for Pithom."
+     "t": "A fortified town on the eastern edge of the delta, a candidate for Pithom.",
+     "src": "wiki-Tell_er-Retaba"
     }
    ],
    "discussion": "Shiphrah and Puah feared God more than the most powerful man in the world (v.17). Where am I being asked to go along with something I know is wrong?",
@@ -288,6 +294,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kolossalstatue_Qantir.JPG",
    "caption": "The feet of a colossal statue of Ramesses II in the fields at Qantir, in the eastern Nile delta. Qantir is the site of Pi-Ramesses, the great city of Ramesses II, and many identify it with Rameses, one of the store cities Israel built (Exodus 1:11).",
    "credit": "Photo: Iri-en-achti, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-1",
+   "timelineBible": "bsb-exodus-1",
+   "setting": "tobd-ExodusBookof",
+   "custom": "bsb-exodus-1"
   }
  }
 }

@@ -145,31 +145,37 @@
    "history": [
     {
      "h": "David pursued",
-     "t": "Enemies tracked him down."
+     "t": "Enemies tracked him down.",
+     "src": "tobd-David"
     },
     {
      "h": "Cherubim",
-     "t": "Winged figures over the ark."
+     "t": "Winged figures over the ark.",
+     "src": "tobd-CherubCherubim"
     }
    ],
    "customs": [
     {
      "h": "The apple of the eye",
-     "t": "The pupil, guarded by instinct."
+     "t": "The pupil, guarded by instinct.",
+     "src": "tobd-AppleAppleTree"
     },
     {
      "h": "Sheltering wings",
-     "t": "A mother bird over her young."
+     "t": "A mother bird over her young.",
+     "src": "bsb-psalms-17"
     }
    ],
    "archaeology": [
     {
      "h": "Cherub ivories",
-     "t": "Winged figures on ivories from Samaria and Nimrud."
+     "t": "Winged figures on ivories from Samaria and Nimrud.",
+     "src": "tobd-CherubCherubim"
     },
     {
      "h": "Lions",
-     "t": "Lions lived in Israel until the Middle Ages."
+     "t": "Lions lived in Israel until the Middle Ages.",
+     "src": "tobd-LionoftheTribeofJudah"
     }
    ],
    "discussion": "David’s enemies have their portion in this life; David’s is God’s face (vv.14-15). What am I really hoping to be satisfied by?",
@@ -232,6 +238,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/One_of_the_oldest_olive_trees_in_the_Garden_of_Gethsemane..jpg",
    "caption": "An ancient olive tree in the Garden of Gethsemane, at the foot of the Mount of Olives in Jerusalem. Farming pictures of trees, fields, vineyards and harvests run all through Proverbs.",
    "credit": "Photo: Bogdan Kosar, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-17",
+   "timelineBible": "bsb-psalms-17",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-psalms-17"
   }
  }
 }

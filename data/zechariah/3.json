@@ -124,35 +124,42 @@
    "history": [
     {
      "h": "Joshua son of Jehozadak",
-     "t": "The first high priest after the exile (Ezra 3:2)."
+     "t": "The first high priest after the exile (Ezra 3:2).",
+     "src": "tobd-JoshuaPerson"
     },
     {
      "h": "Day of Atonement",
-     "t": "When the high priest made atonement for the nation."
+     "t": "When the high priest made atonement for the nation.",
+     "src": "tobd-AtonementDayof"
     }
    ],
    "customs": [
     {
      "h": "High priest’s turban",
-     "t": "Inscribed ‘HOLY TO THE LORD.’"
+     "t": "Inscribed ‘HOLY TO THE LORD.’",
+     "src": "tobd-PriestsandLevites"
     },
     {
      "h": "Courtroom",
-     "t": "An accuser stood at the right hand of the accused."
+     "t": "An accuser stood at the right hand of the accused.",
+     "src": "bsb-zechariah-3"
     },
     {
      "h": "Vine and fig tree",
-     "t": "A picture of peace and plenty."
+     "t": "A picture of peace and plenty.",
+     "src": "bsb-zechariah-3"
     }
    ],
    "archaeology": [
     {
      "h": "Priestly blessing amulets",
-     "t": "Silver scrolls from Ketef Hinnom (about 600 BC) carry the priestly blessing."
+     "t": "Silver scrolls from Ketef Hinnom (about 600 BC) carry the priestly blessing.",
+     "src": "wiki-Priestly_Blessing"
     },
     {
      "h": "Stone inscriptions",
-     "t": "Engraved stones marked buildings and dedications in Persian-period Judah."
+     "t": "Engraved stones marked buildings and dedications in Persian-period Judah.",
+     "src": "tobd-Inscriptions"
     }
    ],
    "discussion": "God says, “See, I have removed your iniquity, and I will clothe you with splendid robes” (v.4). How does it feel to know God answers the accuser for me?",
@@ -221,6 +228,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A_shoot_shall_come_up_from_the_stump_of_Jesse_(5767839870).jpg",
    "caption": "A new olive shoot growing from an old stump at Ashkelon (2011). The prophets used such a shoot as a picture of the coming king from David’s line. “For behold, I am going to bring My servant, the Branch” (Zechariah 3:8).",
    "credit": "Photo: Ian Scott, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ZechariahBookof",
+   "audience": "tobd-ZechariahBookof",
+   "timelineImmediate": "bsb-zechariah-3",
+   "timelineBible": "bsb-zechariah-3",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-leviticus-16"
   }
  }
 }

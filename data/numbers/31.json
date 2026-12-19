@@ -300,27 +300,32 @@
    "history": [
     {
      "h": "Moses’ last battle",
-     "t": "His death would follow (v.2)."
+     "t": "His death would follow (v.2).",
+     "src": "tobd-Moses"
     },
     {
      "h": "Balaam’s counsel",
-     "t": "He had planned the sin at Peor (v.16)."
+     "t": "He had planned the sin at Peor (v.16).",
+     "src": "tobd-Balaam"
     }
    ],
    "customs": [
     {
      "h": "Cleansing after war",
-     "t": "Soldiers were purified for seven days."
+     "t": "Soldiers were purified for seven days.",
+     "src": "tobd-WarHoly"
     },
     {
      "h": "Shared plunder",
-     "t": "Half to the army, half to the people."
+     "t": "Half to the army, half to the people.",
+     "src": "bsb-numbers-31"
     }
    ],
    "archaeology": [
     {
      "h": "Timna shrine",
-     "t": "Midianites reused an Egyptian shrine at Timna."
+     "t": "Midianites reused an Egyptian shrine at Timna.",
+     "src": "wiki-Timna_Valley"
     },
     {
      "h": "Qurayyah ware",
@@ -403,6 +408,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Timna_Timna-Tal_Hathor-Tempel_1.JPG",
    "caption": "The shrine at the foot of Solomon’s Pillars in the Timna valley (2014). Built by Egyptian miners, it was later used by Midianites, who left a tent shrine and a small copper snake. Numbers 31 tells of Israel’s war against Midian.",
    "credit": "Photo: Zairon, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-31",
+   "timelineBible": "bsb-numbers-31",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-1-samuel-30"
   }
  }
 }

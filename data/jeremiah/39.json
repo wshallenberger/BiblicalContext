@@ -160,27 +160,32 @@
     },
     {
      "h": "Nebuzaradan",
-     "t": "Captain of Nebuchadnezzar’s guard, who carried out the deportation."
+     "t": "Captain of Nebuchadnezzar’s guard, who carried out the deportation.",
+     "src": "tobd-Nebuzaradan"
     }
    ],
    "customs": [
     {
      "h": "Sitting in the gate",
-     "t": "The victors took over the seat of government."
+     "t": "The victors took over the seat of government.",
+     "src": "tobd-DungGate"
     },
     {
      "h": "Deportation",
-     "t": "The skilled and the leaders were removed; the poor were left to farm."
+     "t": "The skilled and the leaders were removed; the poor were left to farm.",
+     "src": "bsb-jeremiah-39"
     },
     {
      "h": "Blinding rebels",
-     "t": "A punishment for oath-breakers."
+     "t": "A punishment for oath-breakers.",
+     "src": "bsb-jeremiah-39"
     }
    ],
    "archaeology": [
     {
      "h": "The Nebo-Sarsekim tablet",
-     "t": "A Babylonian receipt of 595 BC names Nabu-sharrussu-ukin, chief court official of Nebuchadnezzar, the man of verse 3."
+     "t": "A Babylonian receipt of 595 BC names Nabu-sharrussu-ukin, chief court official of Nebuchadnezzar, the man of verse 3.",
+     "src": "tobd-SarsechimSarsekim"
     },
     {
      "h": "The burned city",
@@ -291,6 +296,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Administrative_tablet_Nabu-sharrussu-ukin_BM_114789.jpg",
    "caption": "A Babylonian clay tablet of 595 BC (British Museum) recording a gift of gold to a temple by Nabu-sharrussu-ukin, chief court official of Nebuchadnezzar. He is the officer named among those who took their seats in the conquered city: “Nebo-sarsekim the Rabsaris” (Jeremiah 39:3).",
    "credit": "Photo: Zunkir, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-39",
+   "timelineBible": "bsb-jeremiah-39",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-jeremiah-39"
   }
  }
 }

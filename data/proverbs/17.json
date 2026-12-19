@@ -196,21 +196,25 @@
    "history": [
     {
      "h": "Refining",
-     "t": "Silver was purified in a crucible."
+     "t": "Silver was purified in a crucible.",
+     "src": "tobd-MineralsandMetals"
     },
     {
      "h": "Bought judges",
-     "t": "Bribes twisted justice."
+     "t": "Bribes twisted justice.",
+     "src": "tobd-JudgesBookof"
     }
    ],
    "customs": [
     {
      "h": "Feasts",
-     "t": "Sacrificial meals filled the house."
+     "t": "Sacrificial meals filled the house.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     },
     {
      "h": "Friendship",
-     "t": "Loyalty was tested in hard times."
+     "t": "Loyalty was tested in hard times.",
+     "src": "bsb-proverbs-17"
     }
    ],
    "archaeology": [
@@ -287,6 +291,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_10th_century_Stepped_Stone_Structure-ViewC_(3782447127).jpg",
    "caption": "The Stepped Stone Structure on the east slope of the City of David, the oldest part of Jerusalem. Many archaeologists date it to the 10th or 9th century BC, the age of David and Solomon, though the dating is debated.",
    "credit": "Photo: Wikimedia Commons, CC BY-SA 2.0"
+  },
+  "src": {
+   "author": "tobd-ProverbsBookof",
+   "audience": "tobd-ProverbsBookof",
+   "timelineImmediate": "bsb-proverbs-17",
+   "timelineBible": "bsb-proverbs-17",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-malachi-3"
   }
  }
 }

@@ -148,35 +148,42 @@
    "history": [
     {
      "h": "The province of Judah",
-     "t": "Babylon appointed a Judean governor over those who remained."
+     "t": "Babylon appointed a Judean governor over those who remained.",
+     "src": "tobd-JudahTribeof"
     },
     {
      "h": "Ammon",
-     "t": "King Baalis had been part of the anti-Babylonian plot of chapter 27."
+     "t": "King Baalis had been part of the anti-Babylonian plot of chapter 27.",
+     "src": "tobd-AmmonAmmonites"
     }
    ],
    "customs": [
     {
      "h": "Chain gangs",
-     "t": "Captives were marched north bound together."
+     "t": "Captives were marched north bound together.",
+     "src": "bsb-jeremiah-40"
     },
     {
      "h": "Summer fruit",
-     "t": "Figs, grapes and olives were gathered from August to October."
+     "t": "Figs, grapes and olives were gathered from August to October.",
+     "src": "tobd-Harvest"
     },
     {
      "h": "Oaths",
-     "t": "A governor swore to protect those who submitted."
+     "t": "A governor swore to protect those who submitted.",
+     "src": "tobd-Oath"
     }
    ],
    "archaeology": [
     {
      "h": "Tell en-Nasbeh",
-     "t": "Excavated 1926-35; unlike Jerusalem it was not destroyed in 586 BC, and a seal found there reads ‘Jaazaniah, servant of the king’ (see v.8)."
+     "t": "Excavated 1926-35; unlike Jerusalem it was not destroyed in 586 BC, and a seal found there reads ‘Jaazaniah, servant of the king’ (see v.8).",
+     "src": "wiki-Tell_en-Nasbeh"
     },
     {
      "h": "The Baalis seal",
-     "t": "A sealing from Tell el-Umeiri in Jordan names ‘Baal-yasha,’ king of the Ammonites."
+     "t": "A sealing from Tell el-Umeiri in Jordan names ‘Baal-yasha,’ king of the Ammonites.",
+     "src": "wiki-Baalis"
     }
    ],
    "discussion": "Jeremiah turned down comfort in Babylon to stay with a broken people (v.6). Where is God asking me to stay when leaving would be easier?",
@@ -270,6 +277,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Excavations_at_Tell_el-Nasbeh,_%27Mizpah%3F%27_Tell_el-Nasbeh,_%27Mizpah%3F%27_LOC_matpc.05505.jpg",
    "caption": "Excavations at Tell en-Nasbeh in 1926 (Matson Collection), the mound north of Jerusalem that is probably Mizpah, seat of the governor after the city fell. “So Jeremiah went to Gedaliah son of Ahikam at Mizpah and stayed with him among the people who were left in the land” (Jeremiah 40:6).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-40",
+   "timelineBible": "bsb-jeremiah-40",
+   "setting": "tobd-Mizpah",
+   "custom": "bsb-jeremiah-40"
   }
  }
 }

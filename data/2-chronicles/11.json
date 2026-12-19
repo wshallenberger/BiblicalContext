@@ -176,35 +176,42 @@
    "history": [
     {
      "h": "Fifteen fortified cities",
-     "t": "Guarding Judah’s roads (vv.6-10)."
+     "t": "Guarding Judah’s roads (vv.6-10).",
+     "src": "bsb-2-chronicles-11"
     },
     {
      "h": "Priests from the north",
-     "t": "Rejected by Jeroboam (v.14)."
+     "t": "Rejected by Jeroboam (v.14).",
+     "src": "tobd-PriestsandLevites"
     }
    ],
    "customs": [
     {
      "h": "A ring of forts",
-     "t": "Supplied with food, oil, wine and weapons."
+     "t": "Supplied with food, oil, wine and weapons.",
+     "src": "tobd-FortFortification"
     },
     {
      "h": "Royal sons as governors",
-     "t": "Spread among the fortified towns."
+     "t": "Spread among the fortified towns.",
+     "src": "bsb-2-chronicles-11"
     },
     {
      "h": "Goat demons",
-     "t": "Idols of Jeroboam’s shrines."
+     "t": "Idols of Jeroboam’s shrines.",
+     "src": "tobd-DemonPossession"
     }
    ],
    "archaeology": [
     {
      "h": "Lachish",
-     "t": "Tell ed-Duweir, with massive gate and walls of the kings’ era."
+     "t": "Tell ed-Duweir, with massive gate and walls of the kings’ era.",
+     "src": "tobd-Lachish"
     },
     {
      "h": "Azekah and Mareshah",
-     "t": "Hill forts of the Shephelah."
+     "t": "Hill forts of the Shephelah.",
+     "src": "tobd-Azekah"
     }
    ],
    "discussion": "Faithful people moved to Jerusalem to “seek the LORD their God” (v.16). What have I been willing to leave behind to keep seeking God?",
@@ -310,6 +317,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Six-chambered_gate_at_Lachish_2_(19039477584).jpg",
    "caption": "The gate complex at Lachish (2011), one of Rehoboam’s fortified cities. “He strengthened their fortresses and put officers in them, with supplies of food, oil, and wine” (2 Chronicles 11:11).",
    "credit": "Photo: Ian Scott, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-11",
+   "timelineBible": "bsb-2-chronicles-11",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-chronicles-11"
   }
  }
 }

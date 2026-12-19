@@ -136,35 +136,42 @@
    "history": [
     {
      "h": "Disasters",
-     "t": "Assyrian records note plague and revolt in the 760s BC."
+     "t": "Assyrian records note plague and revolt in the 760s BC.",
+     "src": "bsb-amos-4"
     },
     {
      "h": "Gilgal",
-     "t": "Where Israel first camped in Canaan, later a sanctuary of the north."
+     "t": "Where Israel first camped in Canaan, later a sanctuary of the north.",
+     "src": "tobd-Gilgal"
     }
    ],
    "customs": [
     {
      "h": "Tithes",
-     "t": "A tenth of produce given at the sanctuary."
+     "t": "A tenth of produce given at the sanctuary.",
+     "src": "tobd-TitheTithing"
     },
     {
      "h": "Leavened offerings",
-     "t": "Leaven was forbidden on the altar (Leviticus 2:11)."
+     "t": "Leaven was forbidden on the altar (Leviticus 2:11).",
+     "src": "tobd-OfferingsandSacrifices"
     },
     {
      "h": "Captives on hooks",
-     "t": "Led away by ropes and rings."
+     "t": "Led away by ropes and rings.",
+     "src": "bsb-amos-4"
     }
    ],
    "archaeology": [
     {
      "h": "Assyrian reliefs",
-     "t": "Reliefs show captives led by ropes fastened to rings."
+     "t": "Reliefs show captives led by ropes fastened to rings.",
+     "src": "tobd-AssyriaAssyrians"
     },
     {
      "h": "Bethel",
-     "t": "The site of Beitin, north of Jerusalem, has remains from the Israelite period."
+     "t": "The site of Beitin, north of Jerusalem, has remains from the Israelite period.",
+     "src": "tobd-BethelPlaceBethelite"
     }
    ],
    "discussion": "Five times God says, “yet you did not return to Me.” What warnings in my life have I explained away instead of turning to God?",
@@ -269,6 +276,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/132382_cattle_grazing_near_mount_bental_in_ramat_gan_PikiWiki_Israel.jpg",
    "caption": "Cattle grazing near Mount Bental on the Golan Heights (2025), the ancient land of Bashan, famous for its rich pastures and fat herds. “Hear this word, you cows of Bashan on Mount Samaria” (Amos 4:1).",
    "credit": "Photo: Shlomo Roded, PikiWiki Israel, CC BY 2.5 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-AmosBookof",
+   "audience": "tobd-AmosBookof",
+   "timelineImmediate": "bsb-amos-4",
+   "timelineBible": "bsb-amos-4",
+   "setting": "tobd-Samaria",
+   "custom": "bsb-deuteronomy-32"
   }
  }
 }

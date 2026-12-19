@@ -228,31 +228,37 @@
    "history": [
     {
      "h": "One in ten",
-     "t": "A tithe of the population moved into the city."
+     "t": "A tithe of the population moved into the city.",
+     "src": "tobd-CommandmentstheTen"
     },
     {
      "h": "From Beersheba to Hinnom",
-     "t": "The extent of Judah’s settlement."
+     "t": "The extent of Judah’s settlement.",
+     "src": "tobd-Beersheba"
     }
    ],
    "customs": [
     {
      "h": "Casting lots",
-     "t": "Leaving the choice to God."
+     "t": "Leaving the choice to God.",
+     "src": "tobd-LotsCastingof"
     },
     {
      "h": "Blessing volunteers",
-     "t": "Public honour for those who moved."
+     "t": "Public honour for those who moved.",
+     "src": "bsb-nehemiah-11"
     },
     {
      "h": "Royal support for singers",
-     "t": "A daily provision by the king’s order."
+     "t": "A daily provision by the king’s order.",
+     "src": "bsb-nehemiah-11"
     }
    ],
    "archaeology": [
     {
      "h": "Persian-period Judah",
-     "t": "Surveys show a small, thinly settled province."
+     "t": "Surveys show a small, thinly settled province.",
+     "src": "tobd-PostexilicPeriod"
     },
     {
      "h": "Jar stamps",
@@ -337,6 +343,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem_panorama_early_twentieth_century.jpg",
    "caption": "Jerusalem in an early 20th-century panorama. “And the people blessed all the men who volunteered to live in Jerusalem” (Nehemiah 11:2).",
    "credit": "American Colony Photo Dept., public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NehemiahBookof",
+   "audience": "tobd-NehemiahBookof",
+   "timelineImmediate": "bsb-nehemiah-11",
+   "timelineBible": "bsb-nehemiah-11",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-nehemiah-11"
   }
  }
 }

@@ -112,7 +112,8 @@
    "history": [
     {
      "h": "Kushite pharaohs",
-     "t": "Ruled Egypt as the 25th Dynasty from about 744 to 656 BC."
+     "t": "Ruled Egypt as the 25th Dynasty from about 744 to 656 BC.",
+     "src": "tobd-Pharaoh"
     },
     {
      "h": "Taharqa",
@@ -122,21 +123,25 @@
    "customs": [
     {
      "h": "Papyrus boats",
-     "t": "Bundles of reeds lashed together."
+     "t": "Bundles of reeds lashed together.",
+     "src": "bsb-isaiah-18"
     },
     {
      "h": "Envoys",
-     "t": "Kings sent messengers to build alliances."
+     "t": "Kings sent messengers to build alliances.",
+     "src": "bsb-isaiah-18"
     }
    ],
    "archaeology": [
     {
      "h": "Pyramids of Kush",
-     "t": "Kushite kings were buried under steep pyramids at el-Kurru, Nuri and later Meroë."
+     "t": "Kushite kings were buried under steep pyramids at el-Kurru, Nuri and later Meroë.",
+     "src": "wiki-Nubian_pyramids"
     },
     {
      "h": "Taharqa statues",
-     "t": "Statues and temples of Taharqa survive in Sudan and Egypt."
+     "t": "Statues and temples of Taharqa survive in Sudan and Egypt.",
+     "src": "wiki-Taharqa"
     }
    ],
    "discussion": "God says, “I will quietly look on” (v.4) while the nations rush to make alliances. When am I tempted to rush ahead instead of waiting for God?",
@@ -210,6 +215,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sudan_Meroe_Pyramids_2001.JPG",
    "caption": "The pyramids of Meroë in Sudan, royal tombs of the later kingdom of Cush. Isaiah addresses “the land of whirring wings along the rivers of Cush” (Isaiah 18:1).",
    "credit": "Photo: B. N. Chagny, CC BY-SA 1.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-18",
+   "timelineBible": "bsb-isaiah-18",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "bsb-isaiah-18"
   }
  }
 }

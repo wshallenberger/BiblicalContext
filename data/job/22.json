@@ -204,31 +204,37 @@
    "history": [
     {
      "h": "Ophir gold",
-     "t": "Solomon’s ships brought gold from Ophir."
+     "t": "Solomon’s ships brought gold from Ophir.",
+     "src": "tobd-OphirPlace"
     },
     {
      "h": "Pledges",
-     "t": "A cloak could be taken as security for a loan."
+     "t": "A cloak could be taken as security for a loan.",
+     "src": "bsb-job-22"
     }
    ],
    "customs": [
     {
      "h": "Hospitality",
-     "t": "Water and bread for the traveler were a sacred duty."
+     "t": "Water and bread for the traveler were a sacred duty.",
+     "src": "tobd-Hospitality"
     },
     {
      "h": "Widows and orphans",
-     "t": "The most vulnerable, protected by law."
+     "t": "The most vulnerable, protected by law.",
+     "src": "tobd-Widow"
     }
    ],
    "archaeology": [
     {
      "h": "Tell Qasile ostracon",
-     "t": "A potsherd from near Tel Aviv reads ‘gold of Ophir to Beth-horon, 30 shekels.’"
+     "t": "A potsherd from near Tel Aviv reads ‘gold of Ophir to Beth-horon, 30 shekels.’",
+     "src": "wiki-Tel_Qasile_ostraca"
     },
     {
      "h": "Gold jewelry",
-     "t": "Gold rings and earrings were stored wealth."
+     "t": "Gold rings and earrings were stored wealth.",
+     "src": "tobd-JewelryJewels"
     }
    ],
    "discussion": "Eliphaz invents sins to make his theory fit (vv.6-9). When have I bent the facts about someone to fit what I already believed?",
@@ -309,6 +315,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edom_mtns.JPG",
    "caption": "The mountains of Edom seen from the Dead Sea. Lamentations 4:21 speaks of “O Daughter of Edom, you who dwell in the land of Uz,” and Eliphaz came from Teman, an Edomite town (Job 2:11).",
    "credit": "Photo: Felagund, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-22",
+   "timelineBible": "bsb-job-22",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-exodus-22"
   }
  }
 }

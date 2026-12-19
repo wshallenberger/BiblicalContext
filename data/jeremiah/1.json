@@ -160,35 +160,42 @@
    "history": [
     {
      "h": "Josiah’s reign",
-     "t": "640-609 BC; his reforms began about this time."
+     "t": "640-609 BC; his reforms began about this time.",
+     "src": "tobd-Josiah"
     },
     {
      "h": "Assyria in decline",
-     "t": "The empire that had ruled the region was collapsing, and Babylon was rising."
+     "t": "The empire that had ruled the region was collapsing, and Babylon was rising.",
+     "src": "tobd-AssyriaAssyrians"
     }
    ],
    "customs": [
     {
      "h": "Priestly towns",
-     "t": "Priests lived in towns set aside for them and served at the temple by turns."
+     "t": "Priests lived in towns set aside for them and served at the temple by turns.",
+     "src": "tobd-PriestsandLevites"
     },
     {
      "h": "Prophetic visions",
-     "t": "Everyday sights became messages."
+     "t": "Everyday sights became messages.",
+     "src": "tobd-VisionVisions"
     },
     {
      "h": "Cooking pots",
-     "t": "A wide pot on a fire, tipping over, spills toward one side."
+     "t": "A wide pot on a fire, tipping over, spills toward one side.",
+     "src": "bsb-jeremiah-1"
     }
    ],
    "archaeology": [
     {
      "h": "Anathoth",
-     "t": "The name survives at the village of Anata; the ancient town was probably at nearby Ras el-Kharrubeh."
+     "t": "The name survives at the village of Anata; the ancient town was probably at nearby Ras el-Kharrubeh.",
+     "src": "tobd-AnathothPlaceAnathothite"
     },
     {
      "h": "The Babylonian Chronicles",
-     "t": "Clay tablets recording year by year the rise of Babylon in Jeremiah’s lifetime."
+     "t": "Clay tablets recording year by year the rise of Babylon in Jeremiah’s lifetime.",
+     "src": "wiki-Babylonian_Chronicles"
     }
    ],
    "discussion": "Jeremiah said, “I am only a child” (v.6), and God answered, “I am with you” (v.8). What task do I avoid because I feel unable, and what does God’s answer change?",
@@ -267,6 +274,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Almond_tree_in_blossom_(Israel).jpg",
    "caption": "An almond tree in blossom in the Elah valley of Israel (2020). The almond flowers first, while it is still winter. “I see a branch of an almond tree,” Jeremiah said, and God answered, “I am watching over My word to accomplish it” (Jeremiah 1:12).",
    "credit": "Photo: Davidbena, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-1",
+   "timelineBible": "bsb-jeremiah-1",
+   "setting": "tobd-JeremiahBookof",
+   "custom": "bsb-joshua-21"
   }
  }
 }

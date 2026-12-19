@@ -128,31 +128,37 @@
    "history": [
     {
      "h": "The fall of Jerusalem",
-     "t": "Six years after this vision the Babylonians broke into the city (2 Kings 25:1-10)."
+     "t": "Six years after this vision the Babylonians broke into the city (2 Kings 25:1-10).",
+     "src": "tobd-Jerusalem"
     },
     {
      "h": "Those spared",
-     "t": "Jeremiah, Baruch and Ebed-melech were among those kept alive (Jeremiah 39:11-18)."
+     "t": "Jeremiah, Baruch and Ebed-melech were among those kept alive (Jeremiah 39:11-18).",
+     "src": "bsb-jeremiah-39"
     }
    ],
    "customs": [
     {
      "h": "Scribes’ kits",
-     "t": "Writing cases with reed pens and ink, worn at the waist."
+     "t": "Writing cases with reed pens and ink, worn at the waist.",
+     "src": "bsb-ezekiel-9"
     },
     {
      "h": "Linen",
-     "t": "The dress of priests and heavenly messengers."
+     "t": "The dress of priests and heavenly messengers.",
+     "src": "bsb-ezekiel-9"
     },
     {
      "h": "Signs on the forehead",
-     "t": "Marks of ownership or protection."
+     "t": "Marks of ownership or protection.",
+     "src": "tobd-Sign"
     }
    ],
    "archaeology": [
     {
      "h": "The old Hebrew tav",
-     "t": "In inscriptions of the 8th-6th centuries BC, such as the Siloam inscription, tav is written like an X."
+     "t": "In inscriptions of the 8th-6th centuries BC, such as the Siloam inscription, tav is written like an X.",
+     "src": "wiki-Hebrew_alphabet"
     },
     {
      "h": "Writing kits",
@@ -237,6 +243,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Scribal_palette_with_ink_cavities_and_pens,_wood_-_Museo_Egizio_(Turin)_C_6221_p01.jpg",
    "caption": "A wooden scribe’s palette with wells for ink and reed pens (Egyptian Museum, Turin). Scribes carried such kits at the belt, like the man in Ezekiel’s vision: “another man clothed in linen who had a writing kit at his side” (Ezekiel 9:2).",
    "credit": "Photo: Museo Egizio, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-9",
+   "timelineBible": "bsb-ezekiel-9",
+   "setting": "tobd-EzekielBookof",
+   "custom": "bsb-leviticus-16"
   }
  }
 }

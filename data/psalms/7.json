@@ -153,27 +153,32 @@
    "history": [
     {
      "h": "Cush the Benjamite",
-     "t": "Unknown; perhaps one of Saul’s supporters."
+     "t": "Unknown; perhaps one of Saul’s supporters.",
+     "src": "tobd-CushPerson"
     },
     {
      "h": "Saul’s tribe",
-     "t": "Benjamites resented David."
+     "t": "Benjamites resented David.",
+     "src": "tobd-BenjaminTribeof"
     }
    ],
    "customs": [
     {
      "h": "Oaths of innocence",
-     "t": "Calling down a curse if guilty."
+     "t": "Calling down a curse if guilty.",
+     "src": "tobd-Oath"
     },
     {
      "h": "Shiggaion",
-     "t": "A rare word, perhaps an emotional song."
+     "t": "A rare word, perhaps an emotional song.",
+     "src": "bsb-psalms-7"
     }
    ],
    "archaeology": [
     {
      "h": "Gibeah of Saul",
-     "t": "Saul’s hometown in Benjamin, north of Jerusalem (Tell el-Ful)."
+     "t": "Saul’s hometown in Benjamin, north of Jerusalem (Tell el-Ful).",
+     "src": "tobd-Saul"
     },
     {
      "h": "Bows and arrows",
@@ -240,6 +245,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_10th_century_Stepped_Stone_Structure-ViewC_(3782447127).jpg",
    "caption": "The Stepped Stone Structure on the City of David, the hill David captured and made his capital (2 Samuel 5:6-9). Many archaeologists date it to the 10th or 9th century BC; the dating is debated.",
    "credit": "Photo: Wikimedia Commons, CC BY-SA 2.0"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-7",
+   "timelineBible": "bsb-psalms-7",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-numbers-5"
   }
  }
 }

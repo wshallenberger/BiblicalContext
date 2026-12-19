@@ -156,31 +156,37 @@
    "history": [
     {
      "h": "Herders’ quarrels",
-     "t": "Wells and pasture were always contested."
+     "t": "Wells and pasture were always contested.",
+     "src": "bsb-genesis-13"
     },
     {
      "h": "The cities of the plain",
-     "t": "Sodom and its neighbors near the Dead Sea."
+     "t": "Sodom and its neighbors near the Dead Sea.",
+     "src": "tobd-CitiesofthePlain"
     }
    ],
    "customs": [
     {
      "h": "First choice",
-     "t": "Abram the elder gives up his right."
+     "t": "Abram the elder gives up his right.",
+     "src": "bsb-genesis-13"
     },
     {
      "h": "Sacred trees",
-     "t": "Great trees marked meeting places."
+     "t": "Great trees marked meeting places.",
+     "src": "bsb-genesis-13"
     }
    ],
    "archaeology": [
     {
      "h": "Bab edh-Dhra and Numeira",
-     "t": "Early Bronze Age towns by the Dead Sea, burned and abandoned; one proposal for Sodom and Gomorrah."
+     "t": "Early Bronze Age towns by the Dead Sea, burned and abandoned; one proposal for Sodom and Gomorrah.",
+     "src": "wiki-Bab_edh-Dhra"
     },
     {
      "h": "Mamre",
-     "t": "Herod built a walled enclosure at the traditional site near Hebron."
+     "t": "Herod built a walled enclosure at the traditional site near Hebron.",
+     "src": "tobd-MamrePlace"
     }
    ],
    "discussion": "Abram gave Lot first choice to keep peace (v.9), and God then showed Abram the whole land (v.14). Where could I give up my right for the sake of peace?",
@@ -274,6 +280,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Overhead_view_from_Mount_Nebo_of_the_Dead_Sea_and_Jordan_Valley_area.jpg",
    "caption": "The Jordan valley and the north end of the Dead Sea, seen from Mount Nebo. Lot “saw that the whole plain of the Jordan… was well watered” (Genesis 13:10) and chose it for himself.",
    "credit": "Photo: Mohammad hajeer, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-13",
+   "timelineBible": "bsb-genesis-13",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-genesis-13"
   }
  }
 }

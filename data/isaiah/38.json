@@ -172,31 +172,37 @@
    "history": [
     {
      "h": "Hezekiah’s reign",
-     "t": "Twenty-nine years, about 715-686 BC."
+     "t": "Twenty-nine years, about 715-686 BC.",
+     "src": "tobd-Hezekiah"
     },
     {
      "h": "Manasseh",
-     "t": "Born in the added years; he reigned after Hezekiah (2 Kings 21:1)."
+     "t": "Born in the added years; he reigned after Hezekiah (2 Kings 21:1).",
+     "src": "tobd-ManassehPerson"
     }
    ],
    "customs": [
     {
      "h": "Pressed figs",
-     "t": "Used as a poultice on boils."
+     "t": "Used as a poultice on boils.",
+     "src": "bsb-isaiah-38"
     },
     {
      "h": "Shadows on steps",
-     "t": "Stairs could show the time like a sundial."
+     "t": "Stairs could show the time like a sundial.",
+     "src": "bsb-isaiah-38"
     }
    ],
    "archaeology": [
     {
      "h": "Ancient sundials",
-     "t": "Egyptian shadow clocks and step dials measured the hours."
+     "t": "Egyptian shadow clocks and step dials measured the hours.",
+     "src": "tobd-CalendarsAncientandModern"
     },
     {
      "h": "Hezekiah’s seal",
-     "t": "A clay seal impression with his name was found near the temple mount (announced in 2015)."
+     "t": "A clay seal impression with his name was found near the temple mount (announced in 2015).",
+     "src": "tobd-Seal"
     }
    ],
    "discussion": "“You have cast all my sins behind Your back” (v.17). Is there a sin God has forgiven that I keep picking up again?",
@@ -261,6 +267,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bowl_of_Ahaz_refracting_scaphe_sundial,_by_Georg_Hartman,_Nuremberg,_c._1525-1564_-_Putnam_Gallery_-_Harvard_University_-_DSC07927.jpg",
    "caption": "A gilded ‘Bowl of Ahaz’ sundial made by Georg Hartmann in Nuremberg in the 16th century (Harvard University). Filled with water, the bowl bends the light so that the shadow seems to move backward, a scientific curiosity named after Isaiah 38: “So the sunlight went back the ten steps it had descended” (Isaiah 38:8).",
    "credit": "Photo: Daderot, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-38",
+   "timelineBible": "bsb-isaiah-38",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-kings-18"
   }
  }
 }

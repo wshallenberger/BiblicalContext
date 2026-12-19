@@ -268,35 +268,42 @@
    "history": [
     {
      "h": "Jezebel’s purge",
-     "t": "She had killed the LORD’s prophets (v.4)."
+     "t": "She had killed the LORD’s prophets (v.4).",
+     "src": "tobd-Jezebel"
     },
     {
      "h": "Obadiah",
-     "t": "A God-fearing official in Ahab’s court."
+     "t": "A God-fearing official in Ahab’s court.",
+     "src": "tobd-ObadiahPerson"
     }
    ],
    "customs": [
     {
      "h": "Gashing the body",
-     "t": "A pagan rite of prayer and mourning."
+     "t": "A pagan rite of prayer and mourning.",
+     "src": "bsb-1-kings-18"
     },
     {
      "h": "Twelve stones",
-     "t": "One for each tribe."
+     "t": "One for each tribe.",
+     "src": "tobd-StonesPrecious"
     },
     {
      "h": "The royal herald",
-     "t": "Running before the king’s chariot."
+     "t": "Running before the king’s chariot.",
+     "src": "bsb-1-kings-18"
     }
    ],
    "archaeology": [
     {
      "h": "El-Muhraqa",
-     "t": "The traditional site of the contest, with a view over the Jezreel valley."
+     "t": "The traditional site of the contest, with a view over the Jezreel valley.",
+     "src": "wiki-Mount_Carmel"
     },
     {
      "h": "Baal of Ugarit",
-     "t": "Texts and figures show Baal holding a thunderbolt."
+     "t": "Texts and figures show Baal holding a thunderbolt.",
+     "src": "wiki-Ugarit"
     }
    ],
    "discussion": "Elijah asked, “How long will you waver between two opinions?” (v.21). Where am I trying to keep one foot with God and one foot somewhere else?",
@@ -403,6 +410,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haifa_University_-_View_from_Mount_Carmel,_April_2024_16.jpg",
    "caption": "On the Carmel ridge above Haifa (2024). On this mountain range Elijah faced the prophets of Baal, and the people cried, “The LORD, He is God! The LORD, He is God!” (1 Kings 18:39).",
    "credit": "Photo: Chenspec, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-kings-18",
+   "timelineBible": "bsb-1-kings-18",
+   "setting": "tobd-KingsBooksofFirstandSecond",
+   "custom": "bsb-deuteronomy-14"
   }
  }
 }

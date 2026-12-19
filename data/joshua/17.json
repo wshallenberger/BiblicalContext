@@ -156,27 +156,32 @@
    "history": [
     {
      "h": "Machir",
-     "t": "Manasseh’s firstborn, who received Gilead."
+     "t": "Manasseh’s firstborn, who received Gilead.",
+     "src": "tobd-Machir"
     },
     {
      "h": "Five daughters",
-     "t": "Mahlah, Noah, Hoglah, Milcah and Tirzah."
+     "t": "Mahlah, Noah, Hoglah, Milcah and Tirzah.",
+     "src": "bsb-joshua-17"
     }
    ],
    "customs": [
     {
      "h": "Daughters inheriting",
-     "t": "A new law for families without sons."
+     "t": "A new law for families without sons.",
+     "src": "bsb-joshua-17"
     },
     {
      "h": "Clearing forest",
-     "t": "New villages were cut out of the woods."
+     "t": "New villages were cut out of the woods.",
+     "src": "tobd-EphraimForestof"
     }
    ],
    "archaeology": [
     {
      "h": "Samaria ostraca",
-     "t": "Name clans called Hoglah and Noah."
+     "t": "Name clans called Hoglah and Noah.",
+     "src": "wiki-Samaria_Ostraca"
     },
     {
      "h": "Iron Age villages",
@@ -269,6 +274,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shechem_and_Mount_Gerizim_(4879170359).jpg",
    "caption": "Shechem in the pass below Mount Gerizim, about 1915. Shechem and the hills around it fell to Manasseh and Ephraim (Joshua 17:2, 7).",
    "credit": "Oregon State University Special Collections, no known copyright restrictions / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JoshuaBookof",
+   "audience": "tobd-JoshuaBookof",
+   "timelineImmediate": "bsb-joshua-17",
+   "timelineBible": "bsb-joshua-17",
+   "setting": "tobd-JoshuaBookof",
+   "custom": "bsb-numbers-27"
   }
  }
 }

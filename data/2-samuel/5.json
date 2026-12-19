@@ -193,43 +193,52 @@
    "history": [
     {
      "h": "Jerusalem before David",
-     "t": "A Jebusite city, mentioned in Egyptian letters of the 14th century BC."
+     "t": "A Jebusite city, mentioned in Egyptian letters of the 14th century BC.",
+     "src": "tobd-CityofDavid"
     },
     {
      "h": "Forty years",
-     "t": "Seven and a half at Hebron, 33 in Jerusalem (v.5)."
+     "t": "Seven and a half at Hebron, 33 in Jerusalem (v.5).",
+     "src": "bsb-2-samuel-5"
     },
     {
      "h": "Hiram of Tyre",
-     "t": "Phoenician king and trading partner."
+     "t": "Phoenician king and trading partner.",
+     "src": "tobd-Hiram"
     }
    ],
    "customs": [
     {
      "h": "A covenant with the king",
-     "t": "The elders made terms with David before the LORD."
+     "t": "The elders made terms with David before the LORD.",
+     "src": "tobd-Covenant"
     },
     {
      "h": "Cedar of Lebanon",
-     "t": "The prized timber for palaces and temples."
+     "t": "The prized timber for palaces and temples.",
+     "src": "tobd-Lebanon"
     },
     {
      "h": "Asking the LORD",
-     "t": "David inquired before each battle."
+     "t": "David inquired before each battle.",
+     "src": "bsb-2-samuel-5"
     }
    ],
    "archaeology": [
     {
      "h": "The Stepped Stone Structure",
-     "t": "A huge terraced wall on the east slope of the City of David."
+     "t": "A huge terraced wall on the east slope of the City of David.",
+     "src": "wiki-Stepped_Stone_Structure"
     },
     {
      "h": "Warren’s Shaft",
-     "t": "An ancient water system above the Gihon spring."
+     "t": "An ancient water system above the Gihon spring.",
+     "src": "wiki-Warren's_Shaft"
     },
     {
      "h": "The Large Stone Structure",
-     "t": "Proposed by Eilat Mazar as David’s palace; its date is debated."
+     "t": "Proposed by Eilat Mazar as David’s palace; its date is debated.",
+     "src": "wiki-Large_Stone_Structure"
     }
    ],
    "discussion": "“David realized that the LORD had established him as king over Israel and had exalted his kingdom for the sake of His people Israel” (v.12). Do I see the good things I have as gifts from God for the sake of others?",
@@ -336,6 +345,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City_of_David_-_Warren%27s_Shaft_IMG_5868.JPG",
    "caption": "The tunnel leading to Warren’s Shaft in the City of David, part of the ancient water system above the Gihon spring. David told his men, “Whoever attacks the Jebusites must use the water shaft” (2 Samuel 5:8); which shaft he meant is debated.",
    "credit": "Photo: Deror_avi, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-samuel-5",
+   "timelineBible": "bsb-2-samuel-5",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-samuel-5"
   }
  }
 }

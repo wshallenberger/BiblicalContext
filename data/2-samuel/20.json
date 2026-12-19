@@ -188,35 +188,42 @@
    "history": [
     {
      "h": "Sheba son of Bichri",
-     "t": "A Benjamite who led a northern revolt."
+     "t": "A Benjamite who led a northern revolt.",
+     "src": "tobd-BichriBichriteBicri"
     },
     {
      "h": "David’s second list of officials",
-     "t": "Including Adoniram over forced labor."
+     "t": "Including Adoniram over forced labor.",
+     "src": "tobd-ChroniclesBooksofFirstandSecond"
     }
    ],
    "customs": [
     {
      "h": "Every man to his tent",
-     "t": "The call to reject a king."
+     "t": "The call to reject a king.",
+     "src": "bsb-2-samuel-20"
     },
     {
      "h": "A kinsman’s kiss",
-     "t": "Taking the beard in greeting."
+     "t": "Taking the beard in greeting.",
+     "src": "tobd-KissKissofPeace"
     },
     {
      "h": "Siege ramps",
-     "t": "Earth piled against a city wall."
+     "t": "Earth piled against a city wall.",
+     "src": "bsb-2-samuel-20"
     }
    ],
    "archaeology": [
     {
      "h": "Tel Abel Beth Maacah",
-     "t": "A large northern tell excavated since 2013."
+     "t": "A large northern tell excavated since 2013.",
+     "src": "tobd-AbelPlace"
     },
     {
      "h": "The Lachish siege ramp",
-     "t": "An Assyrian ramp that still survives."
+     "t": "An Assyrian ramp that still survives.",
+     "src": "tobd-LachishLetters"
     }
    ],
    "discussion": "One wise woman’s words saved a whole city (v.22). Where could a calm, wise word from me turn away harm?",
@@ -324,6 +331,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/View_of_Tell_Abil_el-Qame%E1%B8%A5_-_Tel_Abel_Beth_Maacah,_looking_southeast.JPG",
    "caption": "Tel Abel Beth Maacah in the far north of Israel, looking southeast over the Hula valley (2013). Sheba was trapped here until a wise woman spoke from the wall: “I am among the peaceable and faithful in Israel” (2 Samuel 20:19).",
    "credit": "Photo: Moshechn, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-samuel-20",
+   "timelineBible": "bsb-2-samuel-20",
+   "setting": "tobd-SamuelBooksofFirstandSecond",
+   "custom": "bsb-1-kings-12"
   }
  }
 }

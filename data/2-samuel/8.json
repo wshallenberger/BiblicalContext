@@ -165,35 +165,42 @@
    "history": [
     {
      "h": "Hadadezer of Zobah",
-     "t": "The leading Aramean king of the day."
+     "t": "The leading Aramean king of the day.",
+     "src": "tobd-Zobah"
     },
     {
      "h": "David’s officials",
-     "t": "The first royal court of Israel."
+     "t": "The first royal court of Israel.",
+     "src": "tobd-David"
     }
    ],
    "customs": [
     {
      "h": "Hamstrung horses",
-     "t": "Chariot horses put out of action."
+     "t": "Chariot horses put out of action.",
+     "src": "bsb-2-samuel-8"
     },
     {
      "h": "Tribute",
-     "t": "Subject kings paid yearly gifts."
+     "t": "Subject kings paid yearly gifts.",
+     "src": "bsb-2-samuel-8"
     },
     {
      "h": "A foreign bodyguard",
-     "t": "Cherethites and Pelethites."
+     "t": "Cherethites and Pelethites.",
+     "src": "bsb-2-samuel-8"
     }
    ],
    "archaeology": [
     {
      "h": "The Mesha Stele",
-     "t": "A later Moabite king boasts of freeing Moab from Israel."
+     "t": "A later Moabite king boasts of freeing Moab from Israel.",
+     "src": "tobd-MeshaPerson"
     },
     {
      "h": "Khirbet Qeiyafa",
-     "t": "A fortified Judean town of about 1000 BC."
+     "t": "A fortified Judean town of about 1000 BC.",
+     "src": "wiki-Khirbet_Qeiyafa"
     }
    ],
    "discussion": "David dedicated the spoils of victory to the LORD (v.11). What successes in my life do I need to give back to God instead of keeping for myself?",
@@ -301,6 +308,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mesha_stele_(Louvre,_AO_5066).jpg",
    "caption": "The Mesha Stele (about 840 BC, Louvre, Paris), in which a later king of Moab boasts of freeing his land from Israel. In David’s day “the Moabites became subject to David and brought him tribute” (2 Samuel 8:2).",
    "credit": "Photo: Tangopaso, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-samuel-8",
+   "timelineBible": "bsb-2-samuel-8",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-1-samuel-22"
   }
  }
 }

@@ -140,25 +140,30 @@
    "history": [
     {
      "h": "Zerubbabel",
-     "t": "Governor of Judah and descendant of David."
+     "t": "Governor of Judah and descendant of David.",
+     "src": "tobd-Zerubbabel"
     },
     {
      "h": "515 BC",
-     "t": "The temple was completed in the sixth year of Darius."
+     "t": "The temple was completed in the sixth year of Darius.",
+     "src": "tobd-Darius"
     }
    ],
    "customs": [
     {
      "h": "Menorah",
-     "t": "A seven-branched lamp in God’s house."
+     "t": "A seven-branched lamp in God’s house.",
+     "src": "tobd-Menorah"
     },
     {
      "h": "Olive oil",
-     "t": "Fuel for lamps and oil for anointing."
+     "t": "Fuel for lamps and oil for anointing.",
+     "src": "tobd-Oil"
     },
     {
      "h": "Capstone",
-     "t": "The final stone, laid with celebration."
+     "t": "The final stone, laid with celebration.",
+     "src": "bsb-zechariah-4"
     }
    ],
    "archaeology": [
@@ -168,7 +173,8 @@
     },
     {
      "h": "Oil presses",
-     "t": "Olive presses are common finds in Judah’s villages."
+     "t": "Olive presses are common finds in Judah’s villages.",
+     "src": "tobd-Oil"
     }
    ],
    "discussion": "“For who has despised the day of small things?” (v.10). What small beginning in my life or church might God be pleased with?",
@@ -242,6 +248,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carrying_off_the_Menorah_from_the_Temple_in_Jerusalem_depicted_on_a_frieze_on_the_Arch_of_Titus_in_the_Forum_Romanum.JPG",
    "caption": "Roman soldiers carry the golden lampstand of the temple in triumph, on the Arch of Titus in Rome (about AD 81), after Jerusalem fell in AD 70. “I see a solid gold lampstand,” I replied, “with a bowl at the top and seven lamps on it” (Zechariah 4:2).",
    "credit": "Photo: Laurel Lodged, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ZechariahBookof",
+   "audience": "tobd-ZechariahBookof",
+   "timelineImmediate": "bsb-zechariah-4",
+   "timelineBible": "bsb-zechariah-4",
+   "setting": "tobd-Jerusalem",
+   "custom": "tobd-LampLampstand"
   }
  }
 }

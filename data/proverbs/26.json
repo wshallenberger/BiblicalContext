@@ -196,21 +196,25 @@
    "history": [
     {
      "h": "Messengers",
-     "t": "News traveled by runners."
+     "t": "News traveled by runners.",
+     "src": "tobd-Messenger"
     },
     {
      "h": "Lions",
-     "t": "Lived in the Jordan thickets."
+     "t": "Lived in the Jordan thickets.",
+     "src": "tobd-LionoftheTribeofJudah"
     }
    ],
    "customs": [
     {
      "h": "Dogs",
-     "t": "Scavengers, not pets."
+     "t": "Scavengers, not pets.",
+     "src": "bsb-proverbs-26"
     },
     {
      "h": "Glazed pottery",
-     "t": "Clay coated to look like silver."
+     "t": "Clay coated to look like silver.",
+     "src": "tobd-Pottery"
     }
    ],
    "archaeology": [
@@ -220,7 +224,8 @@
     },
     {
      "h": "Lion seal",
-     "t": "The seal of Shema, servant of Jeroboam, from Megiddo shows a roaring lion."
+     "t": "The seal of Shema, servant of Jeroboam, from Megiddo shows a roaring lion.",
+     "src": "tobd-Seal"
     }
    ],
    "discussion": "Verses 4 and 5 give opposite advice side by side. How can both be true, and how do I know which one fits a situation?",
@@ -287,6 +292,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013-Aerial-Temple_Mount_03.jpg",
    "caption": "The Temple Mount and the Old City of Jerusalem from the air, the royal city of Solomon and, later, of Hezekiah.",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ProverbsBookof",
+   "audience": "tobd-ProverbsBookof",
+   "timelineImmediate": "bsb-proverbs-26",
+   "timelineBible": "bsb-proverbs-26",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-jeremiah-49"
   }
  }
 }

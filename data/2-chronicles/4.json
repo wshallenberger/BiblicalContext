@@ -172,25 +172,30 @@
    "history": [
     {
      "h": "Huram the craftsman",
-     "t": "Finished all the bronze work (v.11)."
+     "t": "Finished all the bronze work (v.11).",
+     "src": "tobd-Huram"
     },
     {
      "h": "Bronze from David’s wars",
-     "t": "Compare 1 Chronicles 18:8."
+     "t": "Compare 1 Chronicles 18:8.",
+     "src": "bsb-1-chronicles-18"
     }
    ],
    "customs": [
     {
      "h": "The Sea",
-     "t": "Water for the priests’ washing."
+     "t": "Water for the priests’ washing.",
+     "src": "tobd-BronzeSea"
     },
     {
      "h": "Ten lampstands",
-     "t": "Where the tabernacle had one."
+     "t": "Where the tabernacle had one.",
+     "src": "tobd-LampLampstand"
     },
     {
      "h": "Clay molds",
-     "t": "Casting in the Jordan valley."
+     "t": "Casting in the Jordan valley.",
+     "src": "bsb-2-chronicles-4"
     }
    ],
    "archaeology": [
@@ -200,7 +205,8 @@
     },
     {
      "h": "Succoth",
-     "t": "Tell Deir Alla in the Jordan valley, with evidence of metalworking."
+     "t": "Tell Deir Alla in the Jordan valley, with evidence of metalworking.",
+     "src": "tobd-Succoth"
     }
    ],
    "discussion": "Every furnishing had a purpose in worship. Which part of my daily life could be ‘furnished’ for meeting God?",
@@ -271,6 +277,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ain_Dara_temple_front_side_right_of_entrance_03_sphinx_0559.jpg",
    "caption": "The temple of ‘Ain Dara in northern Syria (10th-8th century BC), with lion and sphinx carvings at its entrance. Its plan of porch, hall and inner shrine is the closest known parallel to Solomon’s temple.",
    "credit": "Photo: Dosseman, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-4",
+   "timelineBible": "bsb-2-chronicles-4",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "tobd-BronzeSea"
   }
  }
 }

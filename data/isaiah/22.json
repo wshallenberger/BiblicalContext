@@ -184,31 +184,37 @@
    "history": [
     {
      "h": "Hezekiah’s defenses",
-     "t": "The Siloam tunnel and the Broad Wall were built before 701 BC."
+     "t": "The Siloam tunnel and the Broad Wall were built before 701 BC.",
+     "src": "tobd-Hezekiah"
     },
     {
      "h": "Shebna and Eliakim",
-     "t": "Both appear in the account of Sennacherib’s siege."
+     "t": "Both appear in the account of Sennacherib’s siege.",
+     "src": "tobd-Shebna"
     }
    ],
    "customs": [
     {
      "h": "Rock-cut tombs",
-     "t": "Wealthy families carved tombs in the cliffs of the Kidron."
+     "t": "Wealthy families carved tombs in the cliffs of the Kidron.",
+     "src": "bsb-isaiah-22"
     },
     {
      "h": "Keys of office",
-     "t": "Large wooden keys carried on the shoulder."
+     "t": "Large wooden keys carried on the shoulder.",
+     "src": "tobd-KeysoftheKingdom"
     }
    ],
    "archaeology": [
     {
      "h": "The Royal Steward inscription",
-     "t": "A tomb lintel from Silwan, now in the British Museum."
+     "t": "A tomb lintel from Silwan, now in the British Museum.",
+     "src": "wiki-Royal_Steward_inscription"
     },
     {
      "h": "The Siloam inscription",
-     "t": "Carved in Hezekiah’s tunnel where the two crews met."
+     "t": "Carved in Hezekiah’s tunnel where the two crews met.",
+     "src": "tobd-SiloamPoolof"
     }
    ],
    "discussion": "Jerusalem did everything to defend itself “but you did not look to the One who made it” (v.11). Where am I busy preparing without praying?",
@@ -294,6 +300,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hezekiah%27s_Broad_Wall_(3622125215).jpg",
    "caption": "The Broad Wall in Jerusalem’s Jewish Quarter, about 7 m thick, built in a hurry in the late 8th century BC, probably under Hezekiah before the Assyrian invasion. Houses were cut through to build it, as Isaiah says: “You counted the houses of Jerusalem and tore them down to strengthen the wall” (Isaiah 22:10).",
    "credit": "Photo: Ian Scott, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-22",
+   "timelineBible": "bsb-isaiah-22",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-1-kings-7"
   }
  }
 }

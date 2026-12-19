@@ -256,31 +256,37 @@
    "history": [
     {
      "h": "Adoni-zedek of Jerusalem",
-     "t": "Leader of the southern alliance."
+     "t": "Leader of the southern alliance.",
+     "src": "tobd-AdoniZedek"
     },
     {
      "h": "Lachish and Hebron",
-     "t": "Major cities of the south."
+     "t": "Major cities of the south.",
+     "src": "tobd-Lachish"
     }
    ],
    "customs": [
     {
      "h": "A foot on the neck",
-     "t": "A sign of total victory."
+     "t": "A sign of total victory.",
+     "src": "bsb-joshua-10"
     },
     {
      "h": "A cave as a prison",
-     "t": "The kings were sealed in with large stones."
+     "t": "The kings were sealed in with large stones.",
+     "src": "tobd-SpiritsinPrison"
     }
    ],
    "archaeology": [
     {
      "h": "Amarna letters",
-     "t": "Abdi-Heba of Jerusalem wrote to Pharaoh for help."
+     "t": "Abdi-Heba of Jerusalem wrote to Pharaoh for help.",
+     "src": "tobd-LetterWritingAncient"
     },
     {
      "h": "Tel Lachish",
-     "t": "One of the largest mounds in Judah."
+     "t": "One of the largest mounds in Judah.",
+     "src": "wiki-Tel_Lachish"
     }
    ],
    "discussion": "Joshua asked God for something no one had ever asked. What bold prayer do I hesitate to pray?",
@@ -419,6 +425,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jaffa_to_Jerusalem._Valley_of_Ajalon._Joshua_10-12-15_LOC_matpc.22719.jpg",
    "caption": "The Valley of Aijalon on the road from Jaffa to Jerusalem (Matson Collection, 1950-77). Down this valley Joshua chased the five kings, and prayed, “O sun, stand still over Gibeon, O moon, over the Valley of Aijalon” (Joshua 10:12).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JoshuaBookof",
+   "audience": "tobd-JoshuaBookof",
+   "timelineImmediate": "bsb-joshua-10",
+   "timelineBible": "bsb-joshua-10",
+   "setting": "tobd-JoshuaBookof",
+   "custom": "bsb-genesis-14"
   }
  }
 }

@@ -192,31 +192,37 @@
    "history": [
     {
      "h": "The last years of Judah",
-     "t": "Zedekiah’s court was divided between Babylon and Egypt, and many trusted false prophets."
+     "t": "Zedekiah’s court was divided between Babylon and Egypt, and many trusted false prophets.",
+     "src": "bsb-ezekiel-7"
     },
     {
      "h": "The temple treasures",
-     "t": "Babylon took gold and bronze from the temple in 597 and 586 BC (2 Kings 24:13; 25:13-17)."
+     "t": "Babylon took gold and bronze from the temple in 597 and 586 BC (2 Kings 24:13; 25:13-17).",
+     "src": "tobd-Temple"
     }
    ],
    "customs": [
     {
      "h": "Selling land",
-     "t": "Land returned to its family in the Jubilee."
+     "t": "Land returned to its family in the Jubilee.",
+     "src": "bsb-ezekiel-7"
     },
     {
      "h": "The shofar",
-     "t": "The ram’s horn blown to call the army."
+     "t": "The ram’s horn blown to call the army.",
+     "src": "bsb-ezekiel-7"
     },
     {
      "h": "Throwing away silver",
-     "t": "In panic, treasure seemed worthless."
+     "t": "In panic, treasure seemed worthless.",
+     "src": "bsb-ezekiel-7"
     }
    ],
    "archaeology": [
     {
      "h": "The Lachish letters",
-     "t": "Ostraca written in Judah’s last months show officers watching for signals as Babylon advanced."
+     "t": "Ostraca written in Judah’s last months show officers watching for signals as Babylon advanced.",
+     "src": "tobd-LachishLetters"
     },
     {
      "h": "Silver hoards",
@@ -299,6 +305,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lachish_III_obv.JPG",
    "caption": "A replica of Lachish Letter III, one of the messages written in ink on potsherds by a Judean officer about 588 BC and found in the burned gate of Lachish. They come from the last months before the end Ezekiel announced: “the land is full of crimes of bloodshed, and the city is full of violence” (Ezekiel 7:23).",
    "credit": "Photo: NenyaAleks, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-7",
+   "timelineBible": "bsb-ezekiel-7",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-leviticus-25"
   }
  }
 }

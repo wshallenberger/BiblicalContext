@@ -172,35 +172,42 @@
    "history": [
     {
      "h": "Abijah’s three years",
-     "t": "About 913-911 BC."
+     "t": "About 913-911 BC.",
+     "src": "tobd-Abijah"
     },
     {
      "h": "Bethel taken",
-     "t": "Jeroboam’s shrine city (v.19)."
+     "t": "Jeroboam’s shrine city (v.19).",
+     "src": "tobd-BethelPlaceBethelite"
     }
    ],
    "customs": [
     {
      "h": "A covenant of salt",
-     "t": "Permanent and binding."
+     "t": "Permanent and binding.",
+     "src": "tobd-CovenantofSalt"
     },
     {
      "h": "Speeches before battle",
-     "t": "A challenge to the enemy."
+     "t": "A challenge to the enemy.",
+     "src": "bsb-2-chronicles-13"
     },
     {
      "h": "Trumpets in war",
-     "t": "A call to God and to battle."
+     "t": "A call to God and to battle.",
+     "src": "tobd-WaroftheSonsofLightagainsttheSonsofDarkness"
     }
    ],
    "archaeology": [
     {
      "h": "Bethel",
-     "t": "Beitin, site of Jeroboam’s calf shrine."
+     "t": "Beitin, site of Jeroboam’s calf shrine.",
+     "src": "tobd-BethelPlaceBethelite"
     },
     {
      "h": "Zemaraim",
-     "t": "Location uncertain, near Bethel."
+     "t": "Location uncertain, near Bethel.",
+     "src": "tobd-Zemaraim"
     }
    ],
    "discussion": "Judah, surrounded, “cried out to the LORD” (v.14). When I feel ambushed, what is my first cry?",
@@ -279,6 +286,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bethel_from_the_South_(4879201735).jpg",
    "caption": "Bethel seen from the south, in a lantern-slide photograph of about 1915. After his victory, “Abijah pursued Jeroboam and captured some cities from him: Bethel, Jeshanah, and Ephron” (2 Chronicles 13:19).",
    "credit": "Oregon State University Special Collections, no known restrictions / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-13",
+   "timelineBible": "bsb-2-chronicles-13",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "bsb-numbers-18"
   }
  }
 }

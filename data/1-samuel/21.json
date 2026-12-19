@@ -153,31 +153,37 @@
    "history": [
     {
      "h": "Nob",
-     "t": "The priests’ town after Shiloh."
+     "t": "The priests’ town after Shiloh.",
+     "src": "tobd-Nob"
     },
     {
      "h": "Psalms 34 and 56",
-     "t": "Linked by their titles to this flight."
+     "t": "Linked by their titles to this flight.",
+     "src": "tobd-PsalmsBookof"
     }
    ],
    "customs": [
     {
      "h": "The Bread of the Presence",
-     "t": "Twelve loaves set before God each Sabbath."
+     "t": "Twelve loaves set before God each Sabbath.",
+     "src": "tobd-BreadofthePresence"
     },
     {
      "h": "Soldiers kept clean",
-     "t": "Abstaining from women on campaign."
+     "t": "Abstaining from women on campaign.",
+     "src": "bsb-1-samuel-21"
     },
     {
      "h": "Feigned madness",
-     "t": "The insane were left alone."
+     "t": "The insane were left alone.",
+     "src": "bsb-1-samuel-21"
     }
    ],
    "archaeology": [
     {
      "h": "Tell es-Safi",
-     "t": "Gath, a large Philistine city of the 10th century BC."
+     "t": "Gath, a large Philistine city of the 10th century BC.",
+     "src": "wiki-Tell_es-Safi"
     },
     {
      "h": "Iron swords",
@@ -260,6 +266,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/120626_tel_tzfit_-_biblical_gat_PikiWiki_Israel.jpg",
    "caption": "Tell es-Safi, biblical Gath, on a hill above the Elah valley. Excavations have uncovered a large Philistine city of the 10th-9th centuries BC. David fled here to Achish king of Gath and pretended to be insane (1 Samuel 21:10-15).",
    "credit": "Photo: Shlomo Roded, CC BY 2.5 / PikiWiki Israel / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-samuel-21",
+   "timelineBible": "bsb-1-samuel-21",
+   "setting": "tobd-Nob",
+   "custom": "tobd-Nob"
   }
  }
 }

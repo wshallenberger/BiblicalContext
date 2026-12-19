@@ -176,27 +176,32 @@
    "history": [
     {
      "h": "One year later",
-     "t": "The first anniversary of the exodus."
+     "t": "The first anniversary of the exodus.",
+     "src": "tobd-IsraelHistoryof"
     },
     {
      "h": "Hezekiah",
-     "t": "Used the second-month Passover centuries later."
+     "t": "Used the second-month Passover centuries later.",
+     "src": "tobd-Hezekiah"
     }
    ],
    "customs": [
     {
      "h": "Bitter herbs",
-     "t": "Eaten with the lamb to recall slavery."
+     "t": "Eaten with the lamb to recall slavery.",
+     "src": "tobd-BitterHerbs"
     },
     {
      "h": "No bone broken",
-     "t": "The lamb was eaten whole."
+     "t": "The lamb was eaten whole.",
+     "src": "tobd-Bone"
     }
    ],
    "archaeology": [
     {
      "h": "Samaritan Passover",
-     "t": "Samaritans still slaughter lambs on Mount Gerizim."
+     "t": "Samaritans still slaughter lambs on Mount Gerizim.",
+     "src": "tobd-Samaritans"
     },
     {
      "h": "Desert travel",
@@ -266,6 +271,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_Thomas_Daniell_-_Summit_of_Mount_Sinai_or_Jebel_Musa_-_B1977.14.4637_-_Yale_Center_for_British_Art.jpg",
    "caption": "The Summit of Mount Sinai, or Jebel Musa, a watercolor by Edward Thomas Daniell (1840, Yale Center for British Art). Israel kept its second Passover in the Wilderness of Sinai, and the cloud over the tabernacle told them when to move (Numbers 9:15-23).",
    "credit": "Edward Thomas Daniell (1840), Yale Center for British Art, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-9",
+   "timelineBible": "bsb-numbers-9",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-2-chronicles-30"
   }
  }
 }

@@ -168,31 +168,37 @@
    "history": [
     {
      "h": "Oil lamps",
-     "t": "Clay lamps burned olive oil through the night."
+     "t": "Clay lamps burned olive oil through the night.",
+     "src": "tobd-LampLampstand"
     },
     {
      "h": "Death as a king",
-     "t": "Canaanite poems speak of Mot, the god of death."
+     "t": "Canaanite poems speak of Mot, the god of death.",
+     "src": "tobd-SinuntoDeath"
     }
    ],
    "customs": [
     {
      "h": "Hunting traps",
-     "t": "Nets, snares and pits caught birds and game."
+     "t": "Nets, snares and pits caught birds and game.",
+     "src": "tobd-Hunting"
     },
     {
      "h": "A name in the land",
-     "t": "Children kept a man’s name alive."
+     "t": "Children kept a man’s name alive.",
+     "src": "bsb-job-18"
     }
    ],
    "archaeology": [
     {
      "h": "Clay lamps",
-     "t": "Thousands of pinched clay oil lamps have been found in the region."
+     "t": "Thousands of pinched clay oil lamps have been found in the region.",
+     "src": "tobd-LampLampstand"
     },
     {
      "h": "Ugarit",
-     "t": "Tablets describe Mot swallowing his victims."
+     "t": "Tablets describe Mot swallowing his victims.",
+     "src": "tobd-Ugarit"
     }
    ],
    "discussion": "Every curse Bildad describes has already fallen on Job. When have I assumed that hard circumstances must mean someone deserved them?",
@@ -264,6 +270,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Siq,_Petra,_Jordan5.jpg",
    "caption": "The Siq, the narrow gorge into Petra in the mountains of Edom. “He has blocked my way so I cannot pass” (Job 19:8).",
    "credit": "Photo: Diego Delso, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-18",
+   "timelineBible": "bsb-job-18",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-job-18"
   }
  }
 }

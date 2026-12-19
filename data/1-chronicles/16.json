@@ -256,35 +256,42 @@
    "history": [
     {
      "h": "Two places of worship",
-     "t": "The ark in Jerusalem, the tabernacle at Gibeon."
+     "t": "The ark in Jerusalem, the tabernacle at Gibeon.",
+     "src": "tobd-Worship"
     },
     {
      "h": "The beginning of temple song",
-     "t": "Asaph’s family led it for centuries (Ezra 2:41)."
+     "t": "Asaph’s family led it for centuries (Ezra 2:41).",
+     "src": "tobd-SongofSolomon"
     }
    ],
    "customs": [
     {
      "h": "Peace offerings",
-     "t": "Shared meals before God."
+     "t": "Shared meals before God.",
+     "src": "tobd-OfferingsandSacrifices"
     },
     {
      "h": "Gifts of food",
-     "t": "Bread, dates and raisins for all."
+     "t": "Bread, dates and raisins for all.",
+     "src": "tobd-FoodandFoodPreparation"
     },
     {
      "h": "A refrain",
-     "t": "His loving devotion endures forever."
+     "t": "His loving devotion endures forever.",
+     "src": "bsb-1-chronicles-16"
     }
    ],
    "archaeology": [
     {
      "h": "The Psalms scrolls",
-     "t": "Copies of these psalms were found at Qumran."
+     "t": "Copies of these psalms were found at Qumran.",
+     "src": "tobd-Psalm151"
     },
     {
      "h": "Gibeon",
-     "t": "el-Jib, north-west of Jerusalem."
+     "t": "el-Jib, north-west of Jerusalem.",
+     "src": "tobd-GibeonGibeonites"
     }
    ],
    "discussion": "The song moves from giving thanks to telling the nations to praying for rescue. Which of those three does my own prayer most need today?",
@@ -366,7 +373,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalms_Scroll.jpg",
    "caption": "Part of the Great Psalms Scroll (11Q5) from Qumran Cave 11, first century AD. David’s song in 1 Chronicles 16 is made of parts of Psalms 105, 96 and 106.",
-   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons (public domain)"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-chronicles-16",
+   "timelineBible": "bsb-1-chronicles-16",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-psalms-105"
   }
  }
 }

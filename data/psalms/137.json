@@ -120,31 +120,37 @@
    "history": [
     {
      "h": "The exile",
-     "t": "Judah taken to Babylon in 597 and 586 BC."
+     "t": "Judah taken to Babylon in 597 and 586 BC.",
+     "src": "tobd-Jehoiachin"
     },
     {
      "h": "Edom’s betrayal",
-     "t": "Cheering the destruction."
+     "t": "Cheering the destruction.",
+     "src": "bsb-psalms-137"
     }
    ],
    "customs": [
     {
      "h": "Harps and lyres",
-     "t": "The Levites’ instruments."
+     "t": "The Levites’ instruments.",
+     "src": "tobd-Harp"
     },
     {
      "h": "Oaths",
-     "t": "Calling a curse on oneself."
+     "t": "Calling a curse on oneself.",
+     "src": "tobd-Oath"
     }
    ],
    "archaeology": [
     {
      "h": "The Ishtar Gate",
-     "t": "Nebuchadnezzar’s gate of blue glazed bricks, now in Berlin."
+     "t": "Nebuchadnezzar’s gate of blue glazed bricks, now in Berlin.",
+     "src": "wiki-Ishtar_Gate"
     },
     {
      "h": "Al-Yahudu tablets",
-     "t": "Babylonian tablets from ‘the town of Judah,’ a village of Judean exiles, from the 6th and 5th centuries BC."
+     "t": "Babylonian tablets from ‘the town of Judah,’ a village of Judean exiles, from the 6th and 5th centuries BC.",
+     "src": "wiki-Al-Yahudu_Tablets"
     }
    ],
    "discussion": "The psalmist pours out his rage to God instead of acting on it. What anger do I need to bring honestly to God and leave with Him?",
@@ -230,6 +236,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ishtar_Gate_at_Berlin_Museum.jpg",
    "caption": "The Ishtar Gate of Babylon, built by Nebuchadnezzar II about 575 BC, reconstructed in the Pergamon Museum in Berlin. The exiles of Psalm 137 lived in this city.",
    "credit": "Rictor Norton, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-137",
+   "timelineBible": "bsb-psalms-137",
+   "setting": "tobd-PsalmsBookof",
+   "custom": "bsb-ezekiel-1"
   }
  }
 }

@@ -181,21 +181,25 @@
    "history": [
     {
      "h": "David’s life",
-     "t": "A king who knew he was fully seen."
+     "t": "A king who knew he was fully seen.",
+     "src": "tobd-David"
     },
     {
      "h": "Hebrew wisdom",
-     "t": "Wonder at God’s knowledge."
+     "t": "Wonder at God’s knowledge.",
+     "src": "tobd-Wisdom"
     }
    ],
    "customs": [
     {
      "h": "Weaving",
-     "t": "A loom picture for the forming of a baby."
+     "t": "A loom picture for the forming of a baby.",
+     "src": "bsb-psalms-139"
     },
     {
      "h": "Books of record",
-     "t": "Kings kept written records."
+     "t": "Kings kept written records.",
+     "src": "tobd-KingsBooksofFirstandSecond"
     }
    ],
    "archaeology": [
@@ -205,7 +209,8 @@
     },
     {
      "h": "Scrolls and seals",
-     "t": "Sealed papyrus documents (bullae) show how records were kept."
+     "t": "Sealed papyrus documents (bullae) show how records were kept.",
+     "src": "tobd-Seal"
     }
    ],
    "discussion": "“Search me, O God, and know my heart” (v.23). What would I want God to search in me today?",
@@ -271,7 +276,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Moses.jpg",
    "caption": "The mountains of Sinai from Jebel Musa under a red sky. “If I rise on the wings of the dawn, if I settle by the farthest sea, even there Your hand will guide me” (Psalm 139:9-10).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Mohammed Moussa, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-139",
+   "timelineBible": "bsb-psalms-139",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-psalms-139"
   }
  }
 }

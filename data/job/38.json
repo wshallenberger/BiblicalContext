@@ -248,31 +248,37 @@
    "history": [
     {
      "h": "Creation myths",
-     "t": "Neighbors told of gods fighting the sea."
+     "t": "Neighbors told of gods fighting the sea.",
+     "src": "tobd-CreationMyths"
     },
     {
      "h": "Foundation rites",
-     "t": "Cornerstones were laid with singing."
+     "t": "Cornerstones were laid with singing.",
+     "src": "bsb-job-38"
     }
    ],
    "customs": [
     {
      "h": "Swaddling",
-     "t": "Babies were wrapped tightly in cloth bands."
+     "t": "Babies were wrapped tightly in cloth bands.",
+     "src": "tobd-SwaddlingClothes"
     },
     {
      "h": "Storehouses",
-     "t": "Grain and goods were kept in storerooms."
+     "t": "Grain and goods were kept in storerooms.",
+     "src": "bsb-job-38"
     }
    ],
    "archaeology": [
     {
      "h": "Foundation deposits",
-     "t": "Kings buried tablets and offerings under temple cornerstones."
+     "t": "Kings buried tablets and offerings under temple cornerstones.",
+     "src": "wiki-Foundation_deposit"
     },
     {
      "h": "Star lists",
-     "t": "Babylonian tablets (MUL.APIN) list the constellations."
+     "t": "Babylonian tablets (MUL.APIN) list the constellations.",
+     "src": "tobd-StarintheEast"
     }
    ],
    "discussion": "God answers Job with questions, not explanations (v.4). How does seeing God’s greatness change my questions, even when it does not answer them?",
@@ -333,12 +339,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Blake_-_Book_of_Job,_Plate_14,_When_the_Morning_Stars_Sang_Together_-_B1978.43.1516_-_Yale_Center_for_British_Art.jpg",
    "caption": "When the Morning Stars Sang Together, by William Blake (1825, Plate 14). God shows Job the creation, “while the morning stars sang together and all the sons of God shouted for joy” (Job 38:7).",
-   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 14, Yale Center for British Art, public domain / Wikimedia Commons"
+   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 14, Yale Center for British Art, CC0 / Wikimedia Commons"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Pleiades_-_Messier_45_-_Seven_Sisters.jpg",
    "caption": "The Pleiades star cluster. “Can you bind the chains of the Pleiades or loosen the belt of Orion?” (Job 38:31).",
    "credit": "Photo: Thedarksideobservatory, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-38",
+   "timelineBible": "bsb-job-38",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-ezra-3"
   }
  }
 }

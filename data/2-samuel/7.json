@@ -209,35 +209,42 @@
    "history": [
     {
      "h": "Nathan the prophet",
-     "t": "Adviser and royal historian (1 Chronicles 29:29)."
+     "t": "Adviser and royal historian (1 Chronicles 29:29).",
+     "src": "tobd-Nathan"
     },
     {
      "h": "A dynasty of about 400 years",
-     "t": "David’s line ruled Judah until 586 BC."
+     "t": "David’s line ruled Judah until 586 BC.",
+     "src": "tobd-KingsBooksofFirstandSecond"
     }
    ],
    "customs": [
     {
      "h": "Temple-building kings",
-     "t": "Victorious kings built houses for their gods."
+     "t": "Victorious kings built houses for their gods.",
+     "src": "tobd-Temple"
     },
     {
      "h": "A royal grant",
-     "t": "A great king’s gift to a faithful servant’s heirs."
+     "t": "A great king’s gift to a faithful servant’s heirs.",
+     "src": "bsb-2-samuel-7"
     },
     {
      "h": "Father and son",
-     "t": "The language of the king’s relation to God."
+     "t": "The language of the king’s relation to God.",
+     "src": "tobd-SonofGod"
     }
    ],
    "archaeology": [
     {
      "h": "The Tel Dan Stele",
-     "t": "An Aramaic inscription naming the “House of David.”"
+     "t": "An Aramaic inscription naming the “House of David.”",
+     "src": "wiki-Tel_Dan_stele"
     },
     {
      "h": "Cedar of Lebanon",
-     "t": "Cedar beams lined royal buildings."
+     "t": "Cedar beams lined royal buildings.",
+     "src": "tobd-Lebanon"
     }
    ],
    "discussion": "“Who am I, O Lord GOD…that You have brought me this far?” (v.18). What has God done for me that I need to stop and thank Him for?",
@@ -304,6 +311,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JRSLM_300116_Tel_Dan_Stele_01.jpg",
    "caption": "The Tel Dan Stele in the Israel Museum, an Aramaic victory inscription of the 9th century BC that names the “House of David,” the earliest mention of David outside the Bible. Nathan promised, “Your house and kingdom will endure forever before Me” (2 Samuel 7:16).",
    "credit": "Photo: Oren Rozen, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-samuel-7",
+   "timelineBible": "bsb-2-samuel-7",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-psalms-89"
   }
  }
 }

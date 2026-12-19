@@ -216,27 +216,32 @@
    "history": [
     {
      "h": "Kings and justice",
-     "t": "The king judged and kept fair weights."
+     "t": "The king judged and kept fair weights.",
+     "src": "tobd-KingsBooksofFirstandSecond"
     },
     {
      "h": "Seeking God’s will",
-     "t": "Lots and the Urim and Thummim."
+     "t": "Lots and the Urim and Thummim.",
+     "src": "tobd-EphodGarment"
     }
    ],
    "customs": [
     {
      "h": "Casting lots",
-     "t": "Stones thrown into a fold of cloth."
+     "t": "Stones thrown into a fold of cloth.",
+     "src": "tobd-LotsCastingof"
     },
     {
      "h": "Gray hair",
-     "t": "Old age was honored."
+     "t": "Old age was honored.",
+     "src": "tobd-Color"
     }
    ],
    "archaeology": [
     {
      "h": "Royal seals",
-     "t": "Seal impressions reading lmlk (meaning belonging to the king) are stamped on jar handles from Judah."
+     "t": "Seal impressions reading lmlk (meaning belonging to the king) are stamped on jar handles from Judah.",
+     "src": "tobd-Seal"
     },
     {
      "h": "Honeycomb",
@@ -307,6 +312,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AERIAL_VIEW_OF_TEL_MEGIDDO_(7723470910).jpg",
    "caption": "The mound of Megiddo above the Jezreel Valley. Solomon fortified Megiddo, Hazor and Gezer (1 Kings 9:15), and his officers ran the kingdom from towns like these.",
    "credit": "Photo: Israel Tourism, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ProverbsBookof",
+   "audience": "tobd-ProverbsBookof",
+   "timelineImmediate": "bsb-proverbs-16",
+   "timelineBible": "bsb-proverbs-16",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-joshua-18"
   }
  }
 }

@@ -269,25 +269,30 @@
    "history": [
     {
      "h": "Samuel’s death",
-     "t": "Mourned by all Israel and buried at Ramah."
+     "t": "Mourned by all Israel and buried at Ramah.",
+     "src": "tobd-SamuelPerson"
     },
     {
      "h": "David’s wives",
-     "t": "Ahinoam of Jezreel and Abigail of Carmel."
+     "t": "Ahinoam of Jezreel and Abigail of Carmel.",
+     "src": "bsb-1-samuel-25"
     }
    ],
    "customs": [
     {
      "h": "Shearing festivals",
-     "t": "Times of feasting and gifts."
+     "t": "Times of feasting and gifts.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     },
     {
      "h": "Protection payments",
-     "t": "Bands guarding flocks expected a share."
+     "t": "Bands guarding flocks expected a share.",
+     "src": "bsb-1-samuel-25"
     },
     {
      "h": "Raisin and fig cakes",
-     "t": "Pressed fruit for travel."
+     "t": "Pressed fruit for travel.",
+     "src": "tobd-RaisinCake"
     }
    ],
    "archaeology": [
@@ -390,6 +395,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shepherd_with_flock_near_Bethlehem._LOC_matpc.14106.jpg",
    "caption": "A shepherd and his flock near Bethlehem, 1925 (Matson Collection). Nabal was a rich sheep owner with three thousand sheep, “which he was shearing in Carmel” when David sent his men (1 Samuel 25:2).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-samuel-25",
+   "timelineBible": "bsb-1-samuel-25",
+   "setting": "tobd-SamuelBooksofFirstandSecond",
+   "custom": "bsb-2-samuel-13"
   }
  }
 }

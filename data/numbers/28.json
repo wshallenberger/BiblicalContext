@@ -208,31 +208,37 @@
    "history": [
     {
      "h": "Daily since Sinai",
-     "t": "The lamb was offered at the tabernacle every day."
+     "t": "The lamb was offered at the tabernacle every day.",
+     "src": "tobd-SinaSinai"
     },
     {
      "h": "Stopped in 70",
-     "t": "The daily offering ceased when Rome destroyed the temple."
+     "t": "The daily offering ceased when Rome destroyed the temple.",
+     "src": "bsb-numbers-28"
     }
    ],
    "customs": [
     {
      "h": "Morning and evening",
-     "t": "The day framed by offerings."
+     "t": "The day framed by offerings.",
+     "src": "bsb-numbers-28"
     },
     {
      "h": "New moons",
-     "t": "Each month began with a feast."
+     "t": "Each month began with a feast.",
+     "src": "tobd-Moon"
     }
    ],
    "archaeology": [
     {
      "h": "Ugarit ritual texts",
-     "t": "Tablets list offerings for each day of the month."
+     "t": "Tablets list offerings for each day of the month.",
+     "src": "wiki-Ugaritic_texts"
     },
     {
      "h": "Temple Mount",
-     "t": "The altar stood where the Dome of the Rock now is, by many accounts."
+     "t": "The altar stood where the Dome of the Rock now is, by many accounts.",
+     "src": "tobd-OlivesMountof"
     }
    ],
    "discussion": "Every day began and ended with an offering. How could I mark the start and end of my days with God?",
@@ -291,6 +297,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Samaritan_Passover_on_Mt._Gerizim._Samaritan_family_eating_the_sacrifice._LOC_matpc.01862.jpg",
    "caption": "A Samaritan family eating the Passover lamb on Mount Gerizim, about 1900 (Matson Collection). Numbers 28 sets the Passover on “the fourteenth day of the first month” (Numbers 28:16), with offerings for each day of Unleavened Bread.",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-28",
+   "timelineBible": "bsb-numbers-28",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-acts-3"
   }
  }
 }

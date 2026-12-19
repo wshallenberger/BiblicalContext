@@ -160,25 +160,30 @@
    "history": [
     {
      "h": "Jonadab son of Rechab",
-     "t": "An ally of King Jehu, about 840 BC."
+     "t": "An ally of King Jehu, about 840 BC.",
+     "src": "tobd-Jonadab"
     },
     {
      "h": "Raids on Judah",
-     "t": "Babylonian and Aramean troops drove the nomads into the city."
+     "t": "Babylonian and Aramean troops drove the nomads into the city.",
+     "src": "bsb-jeremiah-35"
     }
    ],
    "customs": [
     {
      "h": "Clan rules",
-     "t": "Families passed on a way of life from father to son."
+     "t": "Families passed on a way of life from father to son.",
+     "src": "bsb-jeremiah-35"
     },
     {
      "h": "Tent-dwelling",
-     "t": "Herdsmen moved with their flocks and owned no land."
+     "t": "Herdsmen moved with their flocks and owned no land.",
+     "src": "tobd-HomesandDwellings"
     },
     {
      "h": "Temple chambers",
-     "t": "Side rooms used by officials and their families."
+     "t": "Side rooms used by officials and their families.",
+     "src": "tobd-Temple"
     }
    ],
    "archaeology": [
@@ -188,7 +193,8 @@
     },
     {
      "h": "Wine jars",
-     "t": "Stamped jar handles show how central wine was to Judah’s economy."
+     "t": "Stamped jar handles show how central wine was to Judah’s economy.",
+     "src": "tobd-Wine"
     }
    ],
    "discussion": "The Rechabites kept a hard rule out of loyalty to a man long dead. How does my obedience to the living God compare?",
@@ -271,6 +277,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sinai._Wady_Feiran,_Bedouin_tents_LOC_matpc.23014.jpg",
    "caption": "Bedouin tents in Wadi Feiran, Sinai (Matson Collection). The Rechabites had been told, “you must live in tents all your lives, so that you may live a long time in the land where you wander” (Jeremiah 35:7).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-35",
+   "timelineBible": "bsb-jeremiah-35",
+   "setting": "tobd-JeremiahBookof",
+   "custom": "bsb-2-kings-10"
   }
  }
 }

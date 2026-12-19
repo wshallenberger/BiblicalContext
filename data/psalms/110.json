@@ -113,31 +113,37 @@
    "history": [
     {
      "h": "Melchizedek",
-     "t": "King of Salem in Abraham’s day."
+     "t": "King of Salem in Abraham’s day.",
+     "src": "tobd-Melchizedek"
     },
     {
      "h": "Jesus’ ascension",
-     "t": "Seated at God’s right hand."
+     "t": "Seated at God’s right hand.",
+     "src": "tobd-AscensionofChrist"
     }
    ],
    "customs": [
     {
      "h": "The right hand",
-     "t": "The place of honor."
+     "t": "The place of honor.",
+     "src": "tobd-Hand"
     },
     {
      "h": "Enemies as footstool",
-     "t": "Kings set their feet on conquered foes."
+     "t": "Kings set their feet on conquered foes.",
+     "src": "tobd-Footstool"
     }
    ],
    "archaeology": [
     {
      "h": "Tutankhamun’s footstool",
-     "t": "A footstool from his tomb is carved with bound enemies under the king’s feet."
+     "t": "A footstool from his tomb is carved with bound enemies under the king’s feet.",
+     "src": "wiki-Tutankhamun"
     },
     {
      "h": "Assyrian reliefs",
-     "t": "Show kings with their feet on the necks of defeated rulers."
+     "t": "Show kings with their feet on the necks of defeated rulers.",
+     "src": "tobd-AssyriaAssyrians"
     }
    ],
    "discussion": "Jesus is both King and Priest. Do I tend to think of Him more as the One who rules me, or the One who prays for me? What changes when I hold both?",
@@ -194,12 +200,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalms_Scroll.jpg",
    "caption": "Part of the Great Psalms Scroll (11Q5) from Qumran Cave 11, copied in the first half of the first century AD. More copies of the Psalms were found among the Dead Sea Scrolls than of any other book.",
-   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_Mount_(Aerial_view,_2007)_01.jpg",
    "caption": "The Temple Mount in Jerusalem, ancient Salem. “The LORD extends Your mighty scepter from Zion” (Psalm 110:2).",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-110",
+   "timelineBible": "bsb-psalms-110",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-1-kings-2"
   }
  }
 }

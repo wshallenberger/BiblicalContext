@@ -268,31 +268,37 @@
    "history": [
     {
      "h": "Treaty curses",
-     "t": "Assyrian treaties list curses for breaking them."
+     "t": "Assyrian treaties list curses for breaking them.",
+     "src": "tobd-CurseCursed"
     },
     {
      "h": "The exile",
-     "t": "Judah was taken to Babylon in 586 BC."
+     "t": "Judah was taken to Babylon in 586 BC.",
+     "src": "tobd-Jehoiachin"
     }
    ],
    "customs": [
     {
      "h": "Rain in season",
-     "t": "Farming in Canaan depended on autumn and spring rains."
+     "t": "Farming in Canaan depended on autumn and spring rains.",
+     "src": "tobd-LatterRain"
     },
     {
      "h": "Sabbath years",
-     "t": "Neglected Sabbaths were paid back in exile."
+     "t": "Neglected Sabbaths were paid back in exile.",
+     "src": "tobd-Sabbath"
     }
    ],
    "archaeology": [
     {
      "h": "Esarhaddon’s treaties",
-     "t": "Vassal treaties of 672 BC end with long curse lists."
+     "t": "Vassal treaties of 672 BC end with long curse lists.",
+     "src": "wiki-Esarhaddon's_Treaty_with_Ba'al_of_Tyre"
     },
     {
      "h": "Lachish destroyed",
-     "t": "Burn layers mark Babylon’s conquest of Judah."
+     "t": "Burn layers mark Babylon’s conquest of Judah.",
+     "src": "tobd-LachishLetters"
     }
    ],
    "discussion": "Even in exile God says, “I will remember My covenant” (v.42). When I have wandered, what draws me back to God?",
@@ -367,6 +373,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lachish_Relief,_British_Museum.jpg",
    "caption": "The Lachish reliefs from Sennacherib’s palace at Nineveh (about 700 BC, British Museum), with captives led away from a captured city of Judah. Leviticus 26 warns, “I will scatter you among the nations” (Leviticus 26:33).",
    "credit": "Photo: Mike Peel, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-LeviticusBookof",
+   "audience": "tobd-LeviticusBookof",
+   "timelineImmediate": "bsb-leviticus-26",
+   "timelineBible": "bsb-leviticus-26",
+   "setting": "tobd-LeviticusBookof",
+   "custom": "bsb-leviticus-26"
   }
  }
 }

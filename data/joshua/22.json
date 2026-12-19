@@ -220,31 +220,37 @@
    "history": [
     {
      "h": "Phinehas",
-     "t": "Son of Eleazar, zealous at Peor."
+     "t": "Son of Eleazar, zealous at Peor.",
+     "src": "tobd-Phinehas"
     },
     {
      "h": "The Jordan gorge",
-     "t": "A natural divide between the tribes."
+     "t": "A natural divide between the tribes.",
+     "src": "tobd-JordanRiver"
     }
    ],
    "customs": [
     {
      "h": "One altar",
-     "t": "Sacrifice only where God chose."
+     "t": "Sacrifice only where God chose.",
+     "src": "tobd-Altar"
     },
     {
      "h": "Memorial altars",
-     "t": "An altar could stand as a sign, not for offerings."
+     "t": "An altar could stand as a sign, not for offerings.",
+     "src": "tobd-Memorial"
     }
    ],
    "archaeology": [
     {
      "h": "Geliloth",
-     "t": "Its site by the Jordan is unknown."
+     "t": "Its site by the Jordan is unknown.",
+     "src": "tobd-Geliloth"
     },
     {
      "h": "Altars of stone",
-     "t": "Large altars are known from Arad and elsewhere."
+     "t": "Large altars are known from Arad and elsewhere.",
+     "src": "tobd-BohanStoneof"
     }
    ],
    "discussion": "Israel nearly went to war over a misunderstanding. When do I need to ask questions before I react?",
@@ -330,6 +336,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%EC%97%AC%EB%A6%AC%EA%B3%A0_%EB%A7%9E%EC%9D%80%ED%8E%B8_%EB%AA%A8%EC%95%95_%ED%8F%89%EC%A7%80_%EC%95%9E_%EC%9A%94%EB%8B%A8_%EA%B0%95.jpg",
    "caption": "The Jordan River near the plains of Moab (2007). The eastern tribes built “an imposing altar there by the Jordan” (Joshua 22:10) as a witness that they too belonged to the LORD.",
    "credit": "Photo: Yong Woo Park, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JoshuaBookof",
+   "audience": "tobd-JoshuaBookof",
+   "timelineImmediate": "bsb-joshua-22",
+   "timelineBible": "bsb-joshua-22",
+   "setting": "tobd-JoshuaBookof",
+   "custom": "bsb-deuteronomy-12"
   }
  }
 }

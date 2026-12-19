@@ -152,35 +152,42 @@
    "history": [
     {
      "h": "Zedekiah’s rebellion",
-     "t": "Zedekiah broke his oath to Nebuchadnezzar, and Babylon besieged Jerusalem from 588 BC (2 Kings 24:20; 25:1)."
+     "t": "Zedekiah broke his oath to Nebuchadnezzar, and Babylon besieged Jerusalem from 588 BC (2 Kings 24:20; 25:1).",
+     "src": "tobd-Zedekiah"
     },
     {
      "h": "The famine",
-     "t": "By the end of the siege there was no food in the city (2 Kings 25:3)."
+     "t": "By the end of the siege there was no food in the city (2 Kings 25:3).",
+     "src": "tobd-Famine"
     }
    ],
    "customs": [
     {
      "h": "Clay bricks",
-     "t": "Moulded of clay and straw and sometimes stamped."
+     "t": "Moulded of clay and straw and sometimes stamped.",
+     "src": "tobd-BrickBrickKiln"
     },
     {
      "h": "Siege works",
-     "t": "Ramps, walls and rams to breach a city."
+     "t": "Ramps, walls and rams to breach a city.",
+     "src": "bsb-ezekiel-4"
     },
     {
      "h": "Dung fuel",
-     "t": "Dried animal dung was burned for cooking."
+     "t": "Dried animal dung was burned for cooking.",
+     "src": "tobd-DovesDung"
     }
    ],
    "archaeology": [
     {
      "h": "Nebuchadnezzar’s bricks",
-     "t": "Bricks from Babylon are stamped with Nebuchadnezzar’s name and titles."
+     "t": "Bricks from Babylon are stamped with Nebuchadnezzar’s name and titles.",
+     "src": "tobd-BrickBrickKiln"
     },
     {
      "h": "The Lachish siege ramp",
-     "t": "The Assyrian siege ramp of 701 BC still stands against the mound of Lachish."
+     "t": "The Assyrian siege ramp of 701 BC still stands against the mound of Lachish.",
+     "src": "tobd-LachishLetters"
     }
    ],
    "discussion": "Ezekiel told God honestly what he could not bear (v.14), and God answered. What would I tell God honestly about what He is asking of me?",
@@ -247,6 +254,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Clay_brick_inscribed_with_the_name_of_Nebuchadnezzar_II,_604-562_BCE,_from_Babylon,_Iraq._Pergamon_Museum.jpg",
    "caption": "A clay brick stamped with the name and titles of Nebuchadnezzar II, from Babylon (604-562 BC, Vorderasiatisches Museum, Berlin). Ezekiel drew Jerusalem under siege on a brick: “take a brick, place it before you, and draw on it the city of Jerusalem” (Ezekiel 4:1).",
    "credit": "Photo: Osama Shukir Muhammed Amin, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-4",
+   "timelineBible": "bsb-ezekiel-4",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-deuteronomy-23"
   }
  }
 }

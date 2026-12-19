@@ -220,31 +220,37 @@
    "history": [
     {
      "h": "Midian",
-     "t": "Keturah’s son, ancestor of the Midianites."
+     "t": "Keturah’s son, ancestor of the Midianites.",
+     "src": "tobd-MidianMidianite"
     },
     {
      "h": "Edom",
-     "t": "Esau’s people, south of the Dead Sea."
+     "t": "Esau’s people, south of the Dead Sea.",
+     "src": "tobd-EdomEdomites"
     }
    ],
    "customs": [
     {
      "h": "The birthright",
-     "t": "A double share to the firstborn."
+     "t": "A double share to the firstborn.",
+     "src": "tobd-Birthright"
     },
     {
      "h": "Gathered to his people",
-     "t": "Death as joining the ancestors."
+     "t": "Death as joining the ancestors.",
+     "src": "bsb-genesis-25"
     }
    ],
    "archaeology": [
     {
      "h": "Nuzi tablet",
-     "t": "A contract records a man selling his inheritance rights to his brother for three sheep."
+     "t": "A contract records a man selling his inheritance rights to his brother for three sheep.",
+     "src": "tobd-NuziNuziTablets"
     },
     {
      "h": "The Cave of the Patriarchs",
-     "t": "The traditional tomb of Abraham at Hebron."
+     "t": "The traditional tomb of Abraham at Hebron.",
+     "src": "wiki-Cave_of_the_Patriarchs"
     }
    ],
    "discussion": "Esau traded something lasting for a meal because he was hungry (v.32). What lasting thing am I tempted to trade for something I want right now?",
@@ -312,12 +318,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hendrick_ter_Brugghen_-_Esau_Selling_His_Birthright_-_WGA22163.jpg",
    "caption": "Esau Selling His Birthright, by Hendrick ter Brugghen (about 1625, Thyssen-Bornemisza Museum, Madrid). “Jacob gave some bread and lentil stew to Esau, who ate and drank and then got up and went away. Thus Esau despised his birthright” (Genesis 25:34).",
-   "credit": "Hendrick ter Brugghen (about 1625) / Wikimedia Commons"
+   "credit": "Hendrick ter Brugghen (about 1625), public domain / Wikimedia Commons"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hebron_Cave_of_the_Patriarchs.jpg",
    "caption": "The Cave of the Patriarchs in Hebron from the south. “His sons Isaac and Ishmael buried him in the cave of Machpelah near Mamre” (Genesis 25:9). The Herodian walls stand over the cave; the building on top has been a church and a mosque, and now holds both a mosque and a synagogue.",
    "credit": "Photo: Djampa, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-25",
+   "timelineBible": "bsb-genesis-25",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-deuteronomy-21"
   }
  }
 }

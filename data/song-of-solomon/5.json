@@ -148,31 +148,37 @@
    "history": [
     {
      "h": "City life",
-     "t": "Jerusalem in Solomon’s time was a walled city with gates shut at night."
+     "t": "Jerusalem in Solomon’s time was a walled city with gates shut at night.",
+     "src": "bsb-song-of-solomon-5"
     },
     {
      "h": "Luxury goods",
-     "t": "Gold, ivory and precious stones came to Solomon’s court by sea trade (1 Kings 10:22)."
+     "t": "Gold, ivory and precious stones came to Solomon’s court by sea trade (1 Kings 10:22).",
+     "src": "bsb-1-kings-10"
     }
    ],
    "customs": [
     {
      "h": "Doors and bolts",
-     "t": "Barred from inside; a hand could reach through a hole to the latch."
+     "t": "Barred from inside; a hand could reach through a hole to the latch.",
+     "src": "bsb-song-of-solomon-5"
     },
     {
      "h": "Washing feet",
-     "t": "Done before sleep."
+     "t": "Done before sleep.",
+     "src": "bsb-song-of-solomon-5"
     },
     {
      "h": "Perfumed oil",
-     "t": "Myrrh in oil was used on the body and hands."
+     "t": "Myrrh in oil was used on the body and hands.",
+     "src": "tobd-Oil"
     }
    ],
    "archaeology": [
     {
      "h": "Ivory carving",
-     "t": "Carved ivory panels from Samaria and Nimrud, inlaid with coloured glass and stones, show the craft behind verse 14."
+     "t": "Carved ivory panels from Samaria and Nimrud, inlaid with coloured glass and stones, show the craft behind verse 14.",
+     "src": "wiki-Ivory"
     },
     {
      "h": "Door fittings",
@@ -260,6 +266,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_City_Walls_and_Tower_of_David_in_Jerusalem_(2019)_03.jpg",
    "caption": "The walls of Jerusalem’s Old City near the Tower of David (2019). Today’s walls are Ottoman, much later than the Song. “I encountered the watchmen on their rounds of the city” (Song of Solomon 5:7).",
    "credit": "Photo: Pudelek, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SongofSolomon",
+   "audience": "tobd-SongofSolomon",
+   "timelineImmediate": "bsb-song-of-solomon-5",
+   "timelineBible": "bsb-song-of-solomon-5",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-song-of-solomon-5"
   }
  }
 }

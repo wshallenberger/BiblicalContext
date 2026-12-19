@@ -168,21 +168,25 @@
    "history": [
     {
      "h": "Resurrection hope",
-     "t": "One of the earliest clear promises of bodily resurrection."
+     "t": "One of the earliest clear promises of bodily resurrection.",
+     "src": "tobd-Hope"
     },
     {
      "h": "Raphael’s Isaiah",
-     "t": "Painted in Rome in 1511-12, with verses of this chapter on his scroll."
+     "t": "Painted in Rome in 1511-12, with verses of this chapter on his scroll.",
+     "src": "tobd-Raphael"
     }
    ],
    "customs": [
     {
      "h": "City gates",
-     "t": "Opened for a victorious king or a returning people."
+     "t": "Opened for a victorious king or a returning people.",
+     "src": "bsb-isaiah-26"
     },
     {
      "h": "Dew",
-     "t": "The only water many crops get in summer."
+     "t": "The only water many crops get in summer.",
+     "src": "tobd-Dew"
     }
    ],
    "archaeology": [
@@ -192,7 +196,8 @@
     },
     {
      "h": "Ketef Hinnom",
-     "t": "Tombs where silver amulets with the priestly blessing were found."
+     "t": "Tombs where silver amulets with the priestly blessing were found.",
+     "src": "wiki-Ketef_Hinnom"
     }
    ],
    "discussion": "“You will keep in perfect peace the steadfast of mind, because he trusts in You” (v.3). What would it look like to keep my mind steady on God today?",
@@ -266,6 +271,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Great_Isaiah_Scroll_MS_A_(1QIsa)_-_Google_Art_Project.jpg",
    "caption": "The Great Isaiah Scroll from Qumran (1QIsaᵃ, about 125 BC, Israel Museum), copied a century before Jesus. Its text of Isaiah 26 holds one of the Old Testament’s clearest promises of resurrection: “Your dead will live; their bodies will rise” (Isaiah 26:19).",
    "credit": "Israel Museum, public domain / Google Art Project / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-26",
+   "timelineBible": "bsb-isaiah-26",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-daniel-12"
   }
  }
 }

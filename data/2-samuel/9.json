@@ -136,25 +136,30 @@
    "history": [
     {
      "h": "Machir of Lo-debar",
-     "t": "A wealthy man of Gilead who sheltered Mephibosheth."
+     "t": "A wealthy man of Gilead who sheltered Mephibosheth.",
+     "src": "tobd-Machir"
     },
     {
      "h": "Saul’s estate",
-     "t": "Restored and farmed by Ziba’s household."
+     "t": "Restored and farmed by Ziba’s household.",
+     "src": "bsb-2-samuel-9"
     }
    ],
    "customs": [
     {
      "h": "Purging the old dynasty",
-     "t": "New kings often killed rival families."
+     "t": "New kings often killed rival families.",
+     "src": "bsb-2-samuel-9"
     },
     {
      "h": "The king’s table",
-     "t": "A place of honor and support."
+     "t": "A place of honor and support.",
+     "src": "tobd-SamuelBooksofFirstandSecond"
     },
     {
      "h": "A dead dog",
-     "t": "The lowest self-description."
+     "t": "The lowest self-description.",
+     "src": "tobd-DeadPlaceofthe"
     }
    ],
    "archaeology": [
@@ -164,7 +169,8 @@
     },
     {
      "h": "The Large Stone Structure",
-     "t": "A possible palace on the summit of the City of David."
+     "t": "A possible palace on the summit of the City of David.",
+     "src": "tobd-SerpentsStone"
     }
    ],
    "discussion": "“Do not be afraid” (v.7). Do I believe that God receives me with kindness, or do I still come to Him like a dead dog expecting judgment?",
@@ -243,6 +249,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Large_Stone_Structure_Jerusalem_(30182).jpg",
    "caption": "Walls of the Large Stone Structure at the top of the City of David, which its excavator, Eilat Mazar, proposed was David’s palace; others date it differently. Mephibosheth was given a place there: “you will always eat at my table” (2 Samuel 9:7).",
    "credit": "Photo: Rhododendrites, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-samuel-9",
+   "timelineBible": "bsb-2-samuel-9",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-1-samuel-20"
   }
  }
 }

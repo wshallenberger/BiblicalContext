@@ -192,31 +192,37 @@
    "history": [
     {
      "h": "After the fall of Samaria",
-     "t": "Northern Israelites under Assyrian rule."
+     "t": "Northern Israelites under Assyrian rule.",
+     "src": "tobd-Samaria"
     },
     {
      "h": "A feast like Solomon’s",
-     "t": "Fourteen days of joy."
+     "t": "Fourteen days of joy.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     }
    ],
    "customs": [
     {
      "h": "A second-month Passover",
-     "t": "Allowed by Numbers 9."
+     "t": "Allowed by Numbers 9.",
+     "src": "tobd-SamuelBooksofFirstandSecond"
     },
     {
      "h": "Royal couriers",
-     "t": "Carrying letters through the land."
+     "t": "Carrying letters through the land.",
+     "src": "bsb-2-chronicles-30"
     },
     {
      "h": "Ritual purity",
-     "t": "Required to eat the Passover."
+     "t": "Required to eat the Passover.",
+     "src": "bsb-2-chronicles-30"
     }
    ],
    "archaeology": [
     {
      "h": "Assyrian provinces",
-     "t": "Samaria became an Assyrian province after 722 BC."
+     "t": "Samaria became an Assyrian province after 722 BC.",
+     "src": "tobd-AssyriaAssyrians"
     },
     {
      "h": "Jerusalem’s growth",
@@ -318,6 +324,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tel_Dan_-_Israelite_Gate.jpg",
    "caption": "The Israelite gate at Tel Dan in the far north. Hezekiah’s invitation went “throughout Israel, from Beersheba to Dan” (2 Chronicles 30:5).",
    "credit": "Photo: Adrianlw, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-30",
+   "timelineBible": "bsb-2-chronicles-30",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-numbers-9"
   }
  }
 }

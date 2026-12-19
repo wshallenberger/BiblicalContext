@@ -140,35 +140,42 @@
    "history": [
     {
      "h": "Asa’s forty-one years",
-     "t": "About 911-870 BC."
+     "t": "About 911-870 BC.",
+     "src": "tobd-Asa"
     },
     {
      "h": "Ben-hadad",
-     "t": "King of Aram in Damascus."
+     "t": "King of Aram in Damascus.",
+     "src": "tobd-BenHadad"
     }
    ],
    "customs": [
     {
      "h": "A blockade",
-     "t": "Fortifying Ramah to cut off Judah."
+     "t": "Fortifying Ramah to cut off Judah.",
+     "src": "bsb-2-chronicles-16"
     },
     {
      "h": "Bought allies",
-     "t": "Treasure for treaties."
+     "t": "Treasure for treaties.",
+     "src": "bsb-2-chronicles-16"
     },
     {
      "h": "Burial with spices",
-     "t": "A great fire in his honour."
+     "t": "A great fire in his honour.",
+     "src": "tobd-BurialBurialCustoms"
     }
    ],
    "archaeology": [
     {
      "h": "Mizpah",
-     "t": "Tell en-Nasbeh, with a massive wall."
+     "t": "Tell en-Nasbeh, with a massive wall.",
+     "src": "tobd-Mizpah"
     },
     {
      "h": "Damascus",
-     "t": "Capital of the Aramean kingdom."
+     "t": "Capital of the Aramean kingdom.",
+     "src": "tobd-Damascus"
     }
    ],
    "discussion": "Asa once relied on God and later relied on others. Where am I tempted to lean on something other than God?",
@@ -275,6 +282,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/View_of_Tell_Abil_el-Qame%E1%B8%A5_-_Tel_Abel_Beth_Maacah,_looking_southeast.JPG",
    "caption": "Tel Abel Beth Maacah above the Hula valley (2013). Paid with temple silver, Ben-hadad conquered “Ijon, Dan, Abel-maim, and all the store cities of Naphtali” (2 Chronicles 16:4).",
    "credit": "Photo: Moshechn, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-16",
+   "timelineBible": "bsb-2-chronicles-16",
+   "setting": "tobd-Ramah",
+   "custom": "bsb-2-chronicles-16"
   }
  }
 }

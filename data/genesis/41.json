@@ -312,31 +312,37 @@
    "history": [
     {
      "h": "The Nile flood",
-     "t": "Egypt’s harvest depended on the yearly rise of the river."
+     "t": "Egypt’s harvest depended on the yearly rise of the river.",
+     "src": "tobd-NileRiver"
     },
     {
      "h": "On (Heliopolis)",
-     "t": "The city of the sun god, home of Joseph’s father-in-law."
+     "t": "The city of the sun god, home of Joseph’s father-in-law.",
+     "src": "tobd-Heliopolis"
     }
    ],
    "customs": [
     {
      "h": "Signet ring",
-     "t": "The seal of Pharaoh’s authority."
+     "t": "The seal of Pharaoh’s authority.",
+     "src": "tobd-HaggaiBookof"
     },
     {
      "h": "Gold collar",
-     "t": "Egyptian kings rewarded officials with gold."
+     "t": "Egyptian kings rewarded officials with gold.",
+     "src": "bsb-genesis-41"
     }
    ],
    "archaeology": [
     {
      "h": "Famine Stela",
-     "t": "Tells of seven years of low Nile under King Djoser."
+     "t": "Tells of seven years of low Nile under King Djoser.",
+     "src": "wiki-Famine_Stela"
     },
     {
      "h": "Granaries",
-     "t": "Models and paintings show grain stored and counted by scribes."
+     "t": "Models and paintings show grain stored and counted by scribes.",
+     "src": "wiki-Joseph's_granaries"
     }
    ],
    "discussion": "Joseph named his son Ephraim, “God has made me fruitful in the land of my affliction” (v.52). Where has God made something grow in a hard place in my life?",
@@ -403,6 +409,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/On_the_Nile_River_near_Luxor_Egypt_-_panoramio.jpg",
    "caption": "The Nile near Luxor. Egypt’s harvests rose and fell with the river’s yearly flood, and Pharaoh dreamed he was “standing on the bank of the Nile” when seven cows came up out of it (Genesis 41:17-18).",
    "credit": "Photo: The Erica Chang, CC BY 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-41",
+   "timelineBible": "bsb-genesis-41",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-genesis-41"
   }
  }
 }

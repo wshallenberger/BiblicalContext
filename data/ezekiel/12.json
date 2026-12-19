@@ -200,31 +200,37 @@
     },
     {
      "h": "His fate",
-     "t": "He was blinded at Riblah and died a prisoner in Babylon (Jeremiah 52:11)."
+     "t": "He was blinded at Riblah and died a prisoner in Babylon (Jeremiah 52:11).",
+     "src": "bsb-jeremiah-52"
     }
    ],
    "customs": [
     {
      "h": "Mud-brick walls",
-     "t": "Easy to dig through."
+     "t": "Easy to dig through.",
+     "src": "tobd-BrickBrickKiln"
     },
     {
      "h": "Exile’s bundle",
-     "t": "A sack carried on the shoulder."
+     "t": "A sack carried on the shoulder.",
+     "src": "bsb-ezekiel-12"
     },
     {
      "h": "Covering the face",
-     "t": "A sign of grief and shame."
+     "t": "A sign of grief and shame.",
+     "src": "tobd-CoveringoftheHead"
     }
    ],
    "archaeology": [
     {
      "h": "The Lachish reliefs",
-     "t": "Reliefs from Sennacherib’s palace at Nineveh show the people of Lachish led away in 701 BC with bundles and carts."
+     "t": "Reliefs from Sennacherib’s palace at Nineveh show the people of Lachish led away in 701 BC with bundles and carts.",
+     "src": "wiki-Lachish_reliefs"
     },
     {
      "h": "Riblah",
-     "t": "Riblah on the Orontes was Nebuchadnezzar’s field headquarters in Syria."
+     "t": "Riblah on the Orontes was Nebuchadnezzar’s field headquarters in Syria.",
+     "src": "tobd-Riblah"
     }
    ],
    "discussion": "The people said, “The vision that he sees is for many years from now” (v.27). How do I put off God’s word by telling myself it is for later?",
@@ -312,6 +318,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Iraq_(Babylonia)._Kifl,_shrine_to_Ezekiel_LOC_matpc.23038.jpg",
    "caption": "The shrine at Al-Kifl near Babylon, honoured for centuries by Jews and Muslims as the tomb of Ezekiel, in the early 20th century (Matson Collection). “For I have made you a sign to the house of Israel” (Ezekiel 12:6).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-12",
+   "timelineBible": "bsb-ezekiel-12",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-kings-25"
   }
  }
 }

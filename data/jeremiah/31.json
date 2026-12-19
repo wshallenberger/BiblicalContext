@@ -244,35 +244,42 @@
    "history": [
     {
      "h": "Ramah",
-     "t": "The assembly point for captives in 586 BC."
+     "t": "The assembly point for captives in 586 BC.",
+     "src": "tobd-Ramah"
     },
     {
      "h": "The lost north",
-     "t": "Ephraim had been in exile since 722 BC."
+     "t": "Ephraim had been in exile since 722 BC.",
+     "src": "tobd-NorthNorthCountry"
     }
    ],
    "customs": [
     {
      "h": "Covenants",
-     "t": "Solemn agreements sealed with sacrifice."
+     "t": "Solemn agreements sealed with sacrifice.",
+     "src": "tobd-CovenanttheNew"
     },
     {
      "h": "Tambourines and dancing",
-     "t": "Women led the celebration of victory and harvest."
+     "t": "Women led the celebration of victory and harvest.",
+     "src": "bsb-jeremiah-31"
     },
     {
      "h": "Teaching the Law",
-     "t": "Priests and parents were the teachers; the new covenant promises more."
+     "t": "Priests and parents were the teachers; the new covenant promises more.",
+     "src": "tobd-CriminalLawandPunishment"
     }
    ],
    "archaeology": [
     {
      "h": "Rachel’s Tomb",
-     "t": "A site near Bethlehem has been honoured as her grave since at least the 4th century AD."
+     "t": "A site near Bethlehem has been honoured as her grave since at least the 4th century AD.",
+     "src": "tobd-RachelsTomb"
     },
     {
      "h": "Er-Ram",
-     "t": "The village north of Jerusalem keeps the name of Ramah."
+     "t": "The village north of Jerusalem keeps the name of Ramah.",
+     "src": "tobd-RamsHorn"
     }
    ],
    "discussion": "God promises to “remember their sins no more” (v.34). Do I live as someone whose sins God has chosen not to remember?",
@@ -363,6 +370,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bethlehem_rachel_tomb_1880.jpg",
    "caption": "Rachel’s Tomb on the road to Bethlehem, in an engraving of about 1880. The Bible remembers her burial both near Bethlehem (Genesis 35:19) and near Ramah (1 Samuel 10:2). To her God says, “So there is hope for your future, declares the LORD, and your children will return to their own land” (Jeremiah 31:17).",
    "credit": "From Stanley Lane-Poole (about 1880), public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-31",
+   "timelineBible": "bsb-jeremiah-31",
+   "setting": "tobd-Ramah",
+   "custom": "bsb-1-samuel-10"
   }
  }
 }

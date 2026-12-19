@@ -196,31 +196,37 @@
    "history": [
     {
      "h": "Israel’s fall",
-     "t": "Samaria fell to Assyria in 722 BC."
+     "t": "Samaria fell to Assyria in 722 BC.",
+     "src": "tobd-IsraelHistoryof"
     },
     {
      "h": "Unstable thrones",
-     "t": "The north had many kings in a short time."
+     "t": "The north had many kings in a short time.",
+     "src": "bsb-proverbs-28"
     }
    ],
    "customs": [
     {
      "h": "Interest",
-     "t": "Forbidden on loans to the poor."
+     "t": "Forbidden on loans to the poor.",
+     "src": "tobd-HammurabiLawCodeof"
     },
     {
      "h": "Heavy taxes",
-     "t": "Kings could crush the poor."
+     "t": "Kings could crush the poor.",
+     "src": "tobd-TaxTaxation"
     }
    ],
    "archaeology": [
     {
      "h": "Lachish reliefs",
-     "t": "Assyrian wall carvings show the siege of Lachish in Hezekiah’s day, 701 BC."
+     "t": "Assyrian wall carvings show the siege of Lachish in Hezekiah’s day, 701 BC.",
+     "src": "tobd-LachishLetters"
     },
     {
      "h": "Samaria ostraca",
-     "t": "Potsherds from Samaria record shipments of wine and oil to the palace."
+     "t": "Potsherds from Samaria record shipments of wine and oil to the palace.",
+     "src": "wiki-Samaria_Ostraca"
     }
    ],
    "discussion": "“He who conceals his sins will not prosper, but whoever confesses and renounces them will find mercy” (v.13). What makes confessing hard, and what has it given me when I did?",
@@ -287,6 +293,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013-Aerial-Temple_Mount_03.jpg",
    "caption": "The Temple Mount and the Old City of Jerusalem from the air, the royal city of Solomon and, later, of Hezekiah.",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ProverbsBookof",
+   "audience": "tobd-ProverbsBookof",
+   "timelineImmediate": "bsb-proverbs-28",
+   "timelineBible": "bsb-proverbs-28",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-kings-15"
   }
  }
 }

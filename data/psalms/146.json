@@ -124,21 +124,25 @@
    "history": [
     {
      "h": "Kings who failed",
-     "t": "From Saul to Zedekiah."
+     "t": "From Saul to Zedekiah.",
+     "src": "tobd-KingsBooksofFirstandSecond"
     },
     {
      "h": "Jesus’ ministry",
-     "t": "The works of v.8 fulfilled."
+     "t": "The works of v.8 fulfilled.",
+     "src": "tobd-HealHealing"
     }
    ],
    "customs": [
     {
      "h": "Royal patrons",
-     "t": "Seeking favor from the powerful."
+     "t": "Seeking favor from the powerful.",
+     "src": "bsb-psalms-146"
     },
     {
      "h": "Care for the vulnerable",
-     "t": "Commanded in the Law."
+     "t": "Commanded in the Law.",
+     "src": "bsb-psalms-146"
     }
    ],
    "archaeology": [
@@ -148,7 +152,8 @@
     },
     {
      "h": "Prisoner reliefs",
-     "t": "Assyrian reliefs of captives in fetters."
+     "t": "Assyrian reliefs of captives in fetters.",
+     "src": "wiki-Lachish_reliefs"
     }
    ],
    "discussion": "“Put not your trust in princes” (v.3). Whom or what am I tempted to trust more than God?",
@@ -205,12 +210,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalms_Scroll.jpg",
    "caption": "Part of the Great Psalms Scroll (11Q5) from Qumran Cave 11, copied in the first half of the first century AD. More copies of the Psalms were found among the Dead Sea Scrolls than of any other book.",
-   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_Mount_(Aerial_view,_2007)_01.jpg",
    "caption": "The Temple Mount in Jerusalem. “The LORD reigns forever, your God, O Zion, for all generations. Hallelujah!” (Psalm 146:10).",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-146",
+   "timelineBible": "bsb-psalms-146",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-deuteronomy-10"
   }
  }
 }

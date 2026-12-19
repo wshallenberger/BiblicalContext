@@ -172,31 +172,37 @@
    "history": [
     {
      "h": "The Ways of Horus",
-     "t": "Egypt’s fortified road to Canaan along the coast."
+     "t": "Egypt’s fortified road to Canaan along the coast.",
+     "src": "tobd-Horus"
     },
     {
      "h": "Joseph’s bones",
-     "t": "Carried for forty years and buried at Shechem (Joshua 24:32)."
+     "t": "Carried for forty years and buried at Shechem (Joshua 24:32).",
+     "src": "tobd-Joseph"
     }
    ],
    "customs": [
     {
      "h": "Tefillin",
-     "t": "Later Jews bound these verses on arm and head for prayer."
+     "t": "Later Jews bound these verses on arm and head for prayer.",
+     "src": "bsb-exodus-13"
     },
     {
      "h": "Redeeming sons",
-     "t": "A payment bought back each firstborn son (Numbers 18:16)."
+     "t": "A payment bought back each firstborn son (Numbers 18:16).",
+     "src": "bsb-numbers-18"
     }
    ],
    "archaeology": [
     {
      "h": "Tell Hebua",
-     "t": "The great border fortress of Tjaru on the coast road."
+     "t": "The great border fortress of Tjaru on the coast road.",
+     "src": "wiki-Tel_Habuwa"
     },
     {
      "h": "Seti I at Karnak",
-     "t": "Temple reliefs map the forts and wells of the road to Canaan."
+     "t": "Temple reliefs map the forts and wells of the road to Canaan.",
+     "src": "wiki-Seti_I"
     }
    ],
    "discussion": "God chose the longer road because He knew the people were not ready for war (v.17). Where might God be leading me the long way round for my good?",
@@ -279,6 +285,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gulf_of_Suez_from_orbit_2007.JPG",
    "caption": "The Gulf of Suez and the Sinai peninsula seen from orbit. God led Israel not by the coast road to Canaan but “around by the way of the wilderness toward the Red Sea” (Exodus 13:18).",
    "credit": "NASA, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-13",
+   "timelineBible": "bsb-exodus-13",
+   "setting": "tobd-Etham",
+   "custom": "bsb-exodus-13"
   }
  }
 }

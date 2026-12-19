@@ -204,25 +204,30 @@
    "history": [
     {
      "h": "Jonathan and David",
-     "t": "A covenant that would bind their families."
+     "t": "A covenant that would bind their families.",
+     "src": "tobd-David"
     },
     {
      "h": "Merab and Michal",
-     "t": "Saul’s two daughters."
+     "t": "Saul’s two daughters.",
+     "src": "tobd-Michal"
     }
    ],
    "customs": [
     {
      "h": "A robe and weapons given",
-     "t": "A sign of honor and succession."
+     "t": "A sign of honor and succession.",
+     "src": "tobd-ArmorandWeapons"
     },
     {
      "h": "Victory songs",
-     "t": "Women dancing with tambourines."
+     "t": "Women dancing with tambourines.",
+     "src": "tobd-DeborahSongof"
     },
     {
      "h": "The bride-price",
-     "t": "Paid to the bride’s family."
+     "t": "Paid to the bride’s family.",
+     "src": "tobd-MarriageMarriageCustoms"
     }
    ],
    "archaeology": [
@@ -306,6 +311,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kinnor_played_before_a_king.jpg",
    "caption": "A player of the lyre (kinnor) before a seated ruler, drawn from an ivory carving found at Megiddo (about 1350-1150 BC). This is the instrument David played: “David would pick up his harp and play” (1 Samuel 16:23).",
    "credit": "Ivory from Megiddo, drawing, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-samuel-18",
+   "timelineBible": "bsb-1-samuel-18",
+   "setting": "tobd-SamuelBooksofFirstandSecond",
+   "custom": "bsb-2-samuel-9"
   }
  }
 }

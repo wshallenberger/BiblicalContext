@@ -164,31 +164,37 @@
    "history": [
     {
      "h": "Shechem",
-     "t": "A walled city in the pass between Mount Ebal and Mount Gerizim."
+     "t": "A walled city in the pass between Mount Ebal and Mount Gerizim.",
+     "src": "tobd-ShechemPlace"
     },
     {
      "h": "Edom",
-     "t": "Esau returns to Seir, the land of his descendants."
+     "t": "Esau returns to Seir, the land of his descendants.",
+     "src": "tobd-EdomEdomites"
     }
    ],
    "customs": [
     {
      "h": "Sevenfold bow",
-     "t": "The bow of a servant before a great lord."
+     "t": "The bow of a servant before a great lord.",
+     "src": "bsb-genesis-33"
     },
     {
      "h": "Buying land",
-     "t": "Silver weighed out for a plot made a lasting claim."
+     "t": "Silver weighed out for a plot made a lasting claim.",
+     "src": "bsb-genesis-33"
     }
    ],
    "archaeology": [
     {
      "h": "Amarna letters",
-     "t": "Canaanite rulers wrote that they fell at Pharaoh’s feet seven times and seven times."
+     "t": "Canaanite rulers wrote that they fell at Pharaoh’s feet seven times and seven times.",
+     "src": "tobd-LetterWritingAncient"
     },
     {
      "h": "Tell Balata",
-     "t": "The ruins of Shechem, with its great gate and temple."
+     "t": "The ruins of Shechem, with its great gate and temple.",
+     "src": "wiki-Tell_Balata"
     }
    ],
    "discussion": "Jacob expected an army and was met with an embrace (v.4). Is there someone I have been dreading meeting who might be readier to forgive than I think?",
@@ -280,6 +286,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tell_Deir_Alla_Archaeological_Site.jpg",
    "caption": "Tell Deir Alla in the Jordan valley, often identified with Succoth, where Jacob built a house and shelters for his livestock (Genesis 33:17).",
    "credit": "Photo: Mohammad hajeer, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-33",
+   "timelineBible": "bsb-genesis-33",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-genesis-33"
   }
  }
 }

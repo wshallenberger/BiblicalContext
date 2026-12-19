@@ -300,25 +300,30 @@
    "history": [
     {
      "h": "A book for returned exiles",
-     "t": "Chronicles was probably written in the 400s or 300s BC, after the return from Babylon."
+     "t": "Chronicles was probably written in the 400s or 300s BC, after the return from Babylon.",
+     "src": "tobd-JoelBookof"
     },
     {
      "h": "Built from Genesis",
-     "t": "Every name in this chapter is drawn from the genealogies of Genesis."
+     "t": "Every name in this chapter is drawn from the genealogies of Genesis.",
+     "src": "tobd-GenesisBookof"
     }
    ],
    "customs": [
     {
      "h": "Genealogy as history",
-     "t": "Family lists kept a people’s memory and rights."
+     "t": "Family lists kept a people’s memory and rights.",
+     "src": "tobd-GenealogyofJesusChrist"
     },
     {
      "h": "Side branches first",
-     "t": "Each list ends with the chosen line."
+     "t": "Each list ends with the chosen line.",
+     "src": "tobd-Branch"
     },
     {
      "h": "Edom’s early kings",
-     "t": "Edom had kings before Israel did (v.43)."
+     "t": "Edom had kings before Israel did (v.43).",
+     "src": "tobd-EdomEdomites"
     }
    ],
    "archaeology": [
@@ -328,7 +333,8 @@
     },
     {
      "h": "Edom",
-     "t": "Edom’s land lay south-east of the Dead Sea; its capital in later times was Bozrah (v.44)."
+     "t": "Edom’s land lay south-east of the Dead Sea; its capital in later times was Bozrah (v.44).",
+     "src": "tobd-EdomEdomites"
     }
    ],
    "discussion": "Chronicles starts with Adam, not with Israel. What does it mean for me that God’s story with His people begins with the whole human family?",
@@ -417,6 +423,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Euphrates_River_by_Dura-Europus,_Syria._(V)_(5532991132).jpg",
    "caption": "The Euphrates River below Dura-Europos in Syria. The first chapter of Chronicles moves through the peoples of the ancient Near East, from “The sons of Shem: Elam, Asshur, Arphaxad, Lud, and Aram” (1 Chronicles 1:17) to Abraham.",
    "credit": "Photo: Erik Hermans / ISAW, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-chronicles-1",
+   "timelineBible": "bsb-1-chronicles-1",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "bsb-genesis-5"
   }
  }
 }

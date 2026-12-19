@@ -304,35 +304,42 @@
    "history": [
     {
      "h": "Judah first",
-     "t": "The royal tribe is listed before all the others."
+     "t": "The royal tribe is listed before all the others.",
+     "src": "tobd-JudahTribeof"
     },
     {
      "h": "David’s sisters",
-     "t": "Zeruiah and Abigail were mothers of his commanders."
+     "t": "Zeruiah and Abigail were mothers of his commanders.",
+     "src": "bsb-1-chronicles-2"
     }
    ],
    "customs": [
     {
      "h": "“Father” of a town",
-     "t": "A clan leader or founder of a settlement."
+     "t": "A clan leader or founder of a settlement.",
+     "src": "bsb-1-chronicles-2"
     },
     {
      "h": "Foreigners in the family",
-     "t": "Canaanite, Ishmaelite and Egyptian members."
+     "t": "Canaanite, Ishmaelite and Egyptian members.",
+     "src": "tobd-Foreigner"
     },
     {
      "h": "Names and puns",
-     "t": "Achar sounds like “trouble.”"
+     "t": "Achar sounds like “trouble.”",
+     "src": "bsb-1-chronicles-2"
     }
    ],
    "archaeology": [
     {
      "h": "Bethlehem",
-     "t": "A small town in the hills 9 km south of Jerusalem."
+     "t": "A small town in the hills 9 km south of Jerusalem.",
+     "src": "tobd-Bethlehem"
     },
     {
      "h": "Kenites and Rechabites",
-     "t": "Desert clans that joined Judah (v.55)."
+     "t": "Desert clans that joined Judah (v.55).",
+     "src": "wiki-Rechabites"
     }
    ],
    "discussion": "David was the seventh son, the youngest. Where do I overlook people, or myself, because we do not look like the obvious choice?",
@@ -435,6 +442,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bethlehem_and_surroundings._General_view_of_Bethlehem._LOC_matpc.00971.jpg",
    "caption": "Bethlehem about 1900 (Matson Collection). The town of Boaz and Jesse, the home of the clan from which came “David seventh” (1 Chronicles 2:15).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-chronicles-2",
+   "timelineBible": "bsb-1-chronicles-2",
+   "setting": "tobd-Bethlehem",
+   "custom": "bsb-1-chronicles-2"
   }
  }
 }

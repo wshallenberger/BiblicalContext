@@ -156,35 +156,42 @@
    "history": [
     {
      "h": "Babylon named",
-     "t": "After Carchemish in 605 BC the foe from the north had a name."
+     "t": "After Carchemish in 605 BC the foe from the north had a name.",
+     "src": "tobd-NamesSignificanceof"
     },
     {
      "h": "Temple police",
-     "t": "Priests kept order and could punish offenders."
+     "t": "Priests kept order and could punish offenders.",
+     "src": "bsb-jeremiah-20"
     }
    ],
    "customs": [
     {
      "h": "The stocks",
-     "t": "A frame that locked a prisoner in a twisted position."
+     "t": "A frame that locked a prisoner in a twisted position.",
+     "src": "bsb-jeremiah-20"
     },
     {
      "h": "Renaming",
-     "t": "A new name declared a person’s fate."
+     "t": "A new name declared a person’s fate.",
+     "src": "bsb-jeremiah-20"
     },
     {
      "h": "Birth announcements",
-     "t": "A messenger brought the father the news of a son (v.15)."
+     "t": "A messenger brought the father the news of a son (v.15).",
+     "src": "tobd-VirginBirthofJesus"
     }
    ],
    "archaeology": [
     {
      "h": "The Immer bulla",
-     "t": "A clay sealing with the priestly family name Immer was found in soil from the Temple Mount."
+     "t": "A clay sealing with the priestly family name Immer was found in soil from the Temple Mount.",
+     "src": "wiki-Temple_Mount_Sifting_Project"
     },
     {
      "h": "Temple gates",
-     "t": "The Benjamin Gate faced north, toward the territory of Benjamin and Anathoth."
+     "t": "The Benjamin Gate faced north, toward the territory of Benjamin and Anathoth.",
+     "src": "tobd-Temple"
     }
    ],
    "discussion": "Jeremiah’s prayer holds praise (v.13) next to despair (v.14). What does that tell me about what God allows me to bring to Him?",
@@ -263,6 +270,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
    "caption": "The Temple Mount from the south (2013). On its north side stood the gate where Jeremiah was locked up: Pashhur “had Jeremiah the prophet beaten and put in the stocks at the Upper Gate of Benjamin, which was by the house of the LORD” (Jeremiah 20:2).",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-20",
+   "timelineBible": "bsb-jeremiah-20",
+   "setting": "tobd-JeremiahBookof",
+   "custom": "bsb-jeremiah-20"
   }
  }
 }

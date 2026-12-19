@@ -236,21 +236,25 @@
    "history": [
     {
      "h": "Forced labor",
-     "t": "Most ancient temples were built with taxes and forced labor."
+     "t": "Most ancient temples were built with taxes and forced labor.",
+     "src": "bsb-exodus-36"
     },
     {
      "h": "Skills from Egypt",
-     "t": "Israel’s craftsmen had learned in one of the great workshops of the world."
+     "t": "Israel’s craftsmen had learned in one of the great workshops of the world.",
+     "src": "tobd-EgyptEgyptian"
     }
    ],
    "customs": [
     {
      "h": "Goat hair",
-     "t": "Spun into coarse, rain-shedding tent cloth."
+     "t": "Spun into coarse, rain-shedding tent cloth.",
+     "src": "bsb-exodus-36"
     },
     {
      "h": "Proclamations",
-     "t": "Messages were cried aloud through the camp."
+     "t": "Messages were cried aloud through the camp.",
+     "src": "bsb-exodus-36"
     }
    ],
    "archaeology": [
@@ -325,6 +329,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sinai._Wady_Feiran,_Bedouin_tents_LOC_matpc.23014.jpg",
    "caption": "Bedouin tents under the trees in Wadi Feiran (Matson Collection), woven from black goat hair. The tabernacle’s outer tent was made of “curtains of goat hair” (Exodus 36:14).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-36",
+   "timelineBible": "bsb-exodus-36",
+   "setting": "tobd-MountSinai",
+   "custom": "bsb-exodus-36"
   }
  }
 }

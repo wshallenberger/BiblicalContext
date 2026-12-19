@@ -153,27 +153,32 @@
    "history": [
     {
      "h": "Forty years in the wilderness",
-     "t": "A whole generation died."
+     "t": "A whole generation died.",
+     "src": "tobd-ZinWildernessof"
     },
     {
      "h": "Moses at 120",
-     "t": "His death on Mount Nebo."
+     "t": "His death on Mount Nebo.",
+     "src": "tobd-Moses"
     }
    ],
    "customs": [
     {
      "h": "Night watches",
-     "t": "The night divided into watches."
+     "t": "The night divided into watches.",
+     "src": "tobd-Watch"
     },
     {
      "h": "Counting days",
-     "t": "A short life measured in years."
+     "t": "A short life measured in years.",
+     "src": "tobd-LastDays"
     }
    ],
    "archaeology": [
     {
      "h": "Wilderness camps",
-     "t": "Few remains survive of nomads’ camps in Sinai, so the route of the wandering is debated."
+     "t": "Few remains survive of nomads’ camps in Sinai, so the route of the wandering is debated.",
+     "src": "tobd-WildernessWanderings"
     },
     {
      "h": "Egyptian lifespans",
@@ -239,7 +244,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Moses.jpg",
    "caption": "The granite peaks around Jebel Musa, the traditional Mount Sinai. “Before the mountains were born… from everlasting to everlasting You are God” (Psalm 90:2).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Mohammed Moussa, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-90",
+   "timelineBible": "bsb-psalms-90",
+   "setting": "tobd-MountSinai",
+   "custom": "bsb-judges-7"
   }
  }
 }

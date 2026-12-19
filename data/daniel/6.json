@@ -196,25 +196,30 @@
    "history": [
     {
      "h": "Persian satraps",
-     "t": "The Persian empire was divided into large provinces ruled by satraps."
+     "t": "The Persian empire was divided into large provinces ruled by satraps.",
+     "src": "tobd-Satrap"
     },
     {
      "h": "Darius the Mede",
-     "t": "Not yet identified in other records; Daniel says he received the kingdom at sixty-two (5:31)."
+     "t": "Not yet identified in other records; Daniel says he received the kingdom at sixty-two (5:31).",
+     "src": "tobd-Darius"
     }
    ],
    "customs": [
     {
      "h": "Unchangeable laws",
-     "t": "A sealed royal decree could not be revoked (Esther 8:8)."
+     "t": "A sealed royal decree could not be revoked (Esther 8:8).",
+     "src": "bsb-esther-8"
     },
     {
      "h": "Prayer toward Jerusalem",
-     "t": "Facing the temple city in prayer."
+     "t": "Facing the temple city in prayer.",
+     "src": "tobd-PrayerofManasseh"
     },
     {
      "h": "Royal lions",
-     "t": "Kept for hunts and display."
+     "t": "Kept for hunts and display.",
+     "src": "tobd-LionoftheTribeofJudah"
     }
    ],
    "archaeology": [
@@ -302,6 +307,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lion_and_bull_relief_on_the_southern_staircase_of_the_Palace_of_Darius,_Persepolis,_Iran_(46947460595).jpg",
    "caption": "A lion attacking a bull, on a stairway of the palace of Darius at Persepolis (about 500 BC). The lion was a royal symbol of the Persian kings. “My God sent His angel and shut the mouths of the lions” (Daniel 6:22).",
    "credit": "Photo: Carole Raddato, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DanielBookof",
+   "audience": "tobd-DanielBookof",
+   "timelineImmediate": "bsb-daniel-6",
+   "timelineBible": "bsb-daniel-6",
+   "setting": "tobd-DanielBookof",
+   "custom": "bsb-1-kings-8"
   }
  }
 }

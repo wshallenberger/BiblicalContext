@@ -132,21 +132,25 @@
    "history": [
     {
      "h": "Moses’ death",
-     "t": "At 120, with his strength undimmed."
+     "t": "At 120, with his strength undimmed.",
+     "src": "tobd-Moses"
     },
     {
      "h": "Joshua",
-     "t": "Filled with the spirit of wisdom."
+     "t": "Filled with the spirit of wisdom.",
+     "src": "bsb-deuteronomy-34"
     }
    ],
    "customs": [
     {
      "h": "Thirty days’ mourning",
-     "t": "As for Aaron."
+     "t": "As for Aaron.",
+     "src": "tobd-Mourning"
     },
     {
      "h": "An unknown grave",
-     "t": "God Himself buried Moses."
+     "t": "God Himself buried Moses.",
+     "src": "bsb-deuteronomy-34"
     }
    ],
    "archaeology": [
@@ -156,7 +160,8 @@
     },
     {
      "h": "View from Nebo",
-     "t": "Jericho and the Dead Sea are visible below."
+     "t": "Jericho and the Dead Sea are visible below.",
+     "src": "tobd-NeboMount"
     }
    ],
    "discussion": "Moses saw the land but did not enter it, yet he finished faithfully. How do I want to finish what God has given me to do?",
@@ -250,6 +255,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Palm_farms_in_Jericho.jpg",
    "caption": "Date palm plantations at Jericho (2021). From Nebo God showed Moses “the Valley of Jericho (the City of Palms) all the way to Zoar” (Deuteronomy 34:3).",
    "credit": "Photo: MohmmadRjab, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-34",
+   "timelineBible": "bsb-deuteronomy-34",
+   "setting": "tobd-DeuteronomyBookof",
+   "custom": "bsb-deuteronomy-34"
   }
  }
 }

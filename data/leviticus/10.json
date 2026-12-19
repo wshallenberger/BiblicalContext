@@ -164,21 +164,25 @@
    "history": [
     {
      "h": "The same day",
-     "t": "The tragedy follows the fire of chapter 9 at once."
+     "t": "The tragedy follows the fire of chapter 9 at once.",
+     "src": "tobd-DayoftheLord"
     },
     {
      "h": "Eleazar and Ithamar",
-     "t": "The priestly line continued through the two younger sons."
+     "t": "The priestly line continued through the two younger sons.",
+     "src": "tobd-Eleazar"
     }
    ],
    "customs": [
     {
      "h": "Censers",
-     "t": "Firepans carried coals for burning incense."
+     "t": "Firepans carried coals for burning incense.",
+     "src": "tobd-Censer"
     },
     {
      "h": "Mourning customs",
-     "t": "Loose hair and torn clothes showed grief."
+     "t": "Loose hair and torn clothes showed grief.",
+     "src": "tobd-FuneralCustoms"
     }
    ],
    "archaeology": [
@@ -188,7 +192,8 @@
     },
     {
      "h": "Censers",
-     "t": "Bronze firepans have been found at Dan near the altar."
+     "t": "Bronze firepans have been found at Dan near the altar.",
+     "src": "tobd-Censer"
     }
    ],
    "discussion": "“To those who come near Me I will show My holiness” (v.3). How do I hold together God’s welcome and His holiness when I come to worship?",
@@ -254,6 +259,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/General_Wendjebauendjed%27s_cups_from_Tanis_by_John_Campana.jpg",
    "caption": "Gold and silver cups from Tanis (about 1000 BC, Egyptian Museum, Cairo). Right after Nadab and Abihu died, God told Aaron, “You and your sons are not to drink wine or strong drink when you enter the Tent of Meeting” (Leviticus 10:9).",
    "credit": "Photo: John Campana, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-LeviticusBookof",
+   "audience": "tobd-LeviticusBookof",
+   "timelineImmediate": "bsb-leviticus-10",
+   "timelineBible": "bsb-leviticus-10",
+   "setting": "tobd-LeviticusBookof",
+   "custom": "bsb-exodus-24"
   }
  }
 }

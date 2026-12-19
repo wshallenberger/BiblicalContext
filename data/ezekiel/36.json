@@ -236,25 +236,30 @@
    "history": [
     {
      "h": "Edom’s claim",
-     "t": "After 586 BC Edom and others took over parts of Judah (Ezekiel 35:10)."
+     "t": "After 586 BC Edom and others took over parts of Judah (Ezekiel 35:10).",
+     "src": "tobd-EdomEdomites"
     },
     {
      "h": "The return",
-     "t": "From 538 BC exiles returned under Cyrus and rebuilt towns and the temple (Ezra 1-6)."
+     "t": "From 538 BC exiles returned under Cyrus and rebuilt towns and the temple (Ezra 1-6).",
+     "src": "bsb-ezra-1"
     }
    ],
    "customs": [
     {
      "h": "Ritual washing",
-     "t": "Sprinkling with water to cleanse impurity."
+     "t": "Sprinkling with water to cleanse impurity.",
+     "src": "bsb-ezekiel-36"
     },
     {
      "h": "Heart of stone",
-     "t": "A heart that cannot respond."
+     "t": "A heart that cannot respond.",
+     "src": "bsb-ezekiel-36"
     },
     {
      "h": "Covenant formula",
-     "t": "My people, your God."
+     "t": "My people, your God.",
+     "src": "tobd-Covenant"
     }
    ],
    "archaeology": [
@@ -264,7 +269,8 @@
     },
     {
      "h": "Mikvaot",
-     "t": "Later Jewish ritual baths, found by the hundred around Jerusalem, show how central washing was to purity."
+     "t": "Later Jewish ritual baths, found by the hundred around Jerusalem, show how central washing was to purity.",
+     "src": "wiki-Mikva'ot"
     }
    ],
    "discussion": "God says, “I will put My Spirit within you and cause you to walk in My statutes” (v.27). Where do I need God to change me from the inside rather than just trying harder?",
@@ -335,6 +341,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Judea_1_by_David_Shankbone.jpg",
    "caption": "The bare hills of the Judean desert, east of Jerusalem. God promises the empty land a future: “But you, O mountains of Israel, will produce branches and bear fruit for My people Israel” (Ezekiel 36:8).",
    "credit": "David Shankbone, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-36",
+   "timelineBible": "bsb-ezekiel-36",
+   "setting": "tobd-EzekielBookof",
+   "custom": "bsb-numbers-19"
   }
  }
 }

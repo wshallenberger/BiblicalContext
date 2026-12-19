@@ -172,31 +172,37 @@
    "history": [
     {
      "h": "Babylon’s rise",
-     "t": "Became the leading empire after Assyria fell in 612 BC."
+     "t": "Became the leading empire after Assyria fell in 612 BC.",
+     "src": "tobd-BabylonBabylonia"
     },
     {
      "h": "Cyrus and the Medes",
-     "t": "Took Babylon without a battle in 539 BC."
+     "t": "Took Babylon without a battle in 539 BC.",
+     "src": "tobd-MedesMediaMedian"
     }
    ],
    "customs": [
     {
      "h": "A banner on a bare hill",
-     "t": "A signal to gather troops."
+     "t": "A signal to gather troops.",
+     "src": "bsb-isaiah-13"
     },
     {
      "h": "The gold of Ophir",
-     "t": "Proverbial for the finest gold."
+     "t": "Proverbial for the finest gold.",
+     "src": "tobd-OphirPlace"
     }
    ],
    "archaeology": [
     {
      "h": "The Cyrus Cylinder",
-     "t": "Cyrus’s own account of taking Babylon, in the British Museum."
+     "t": "Cyrus’s own account of taking Babylon, in the British Museum.",
+     "src": "tobd-CyrusCylinder"
     },
     {
      "h": "The Ishtar Gate",
-     "t": "Rebuilt in Berlin from its glazed bricks."
+     "t": "Rebuilt in Berlin from its glazed bricks.",
+     "src": "wiki-Ishtar_Gate"
     }
    ],
    "discussion": "Babylon looked permanent, “the jewel of the kingdoms” (v.19). What powers in my world look unshakable, and how does this chapter change how I see them?",
@@ -262,6 +268,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ishtar_gate_in_Pergamon_museum.jpg",
    "caption": "The Ishtar Gate of Babylon, rebuilt in the Pergamon Museum, Berlin, from its glazed bricks (about 575 BC). Under Nebuchadnezzar Babylon was the greatest city in the world, “the jewel of the kingdoms” (Isaiah 13:19).",
    "credit": "Photo: Avishai Teicher, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-13",
+   "timelineBible": "bsb-isaiah-13",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "bsb-isaiah-13"
   }
  }
 }

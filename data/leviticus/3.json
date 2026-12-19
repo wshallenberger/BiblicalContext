@@ -152,21 +152,25 @@
    "history": [
     {
      "h": "Meat as a feast",
-     "t": "Most families ate meat only at sacrifices and festivals."
+     "t": "Most families ate meat only at sacrifices and festivals.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     },
     {
      "h": "Shared sacrifice",
-     "t": "Many ancient peoples ate meals in the presence of their gods."
+     "t": "Many ancient peoples ate meals in the presence of their gods.",
+     "src": "bsb-leviticus-3"
     }
    ],
    "customs": [
     {
      "h": "Broad-tailed sheep",
-     "t": "Their heavy fat tails were prized."
+     "t": "Their heavy fat tails were prized.",
+     "src": "bsb-leviticus-3"
     },
     {
      "h": "Thanks and vows",
-     "t": "Peace offerings marked answered prayers and kept promises."
+     "t": "Peace offerings marked answered prayers and kept promises.",
+     "src": "tobd-VowVows"
     }
    ],
    "archaeology": [
@@ -241,6 +245,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Banquet_scene,_painting_on_straw_and_mud,_Thebes,_New_Kingdom,_18th_Dynasty,_c._1400_BCE_-_Nelson-Atkins_Museum_of_Art_-_DSC08157.JPG",
    "caption": "A banquet scene painted in a tomb at Thebes (about 1400 BC, Nelson-Atkins Museum of Art). The peace offering was a shared meal: the fat burned for God, portions for the priest, and the rest eaten by the worshiper and his household.",
    "credit": "Photo: Daderot, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-LeviticusBookof",
+   "audience": "tobd-LeviticusBookof",
+   "timelineImmediate": "bsb-leviticus-3",
+   "timelineBible": "bsb-leviticus-3",
+   "setting": "tobd-LeviticusBookof",
+   "custom": "bsb-deuteronomy-12"
   }
  }
 }

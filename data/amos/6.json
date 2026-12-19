@@ -140,31 +140,37 @@
    "history": [
     {
      "h": "Calneh and Hamath",
-     "t": "Syrian kingdoms conquered by Assyria in the 8th century BC."
+     "t": "Syrian kingdoms conquered by Assyria in the 8th century BC.",
+     "src": "tobd-Calneh"
     },
     {
      "h": "Lo-debar and Karnaim",
-     "t": "Towns in Gilead and Bashan won by Jeroboam II."
+     "t": "Towns in Gilead and Bashan won by Jeroboam II.",
+     "src": "tobd-AshterothKarnaim"
     }
    ],
    "customs": [
     {
      "h": "Marzeah",
-     "t": "An exclusive banquet of drinking and music."
+     "t": "An exclusive banquet of drinking and music.",
+     "src": "bsb-amos-6"
     },
     {
      "h": "Anointing oil",
-     "t": "Fine oils used for beauty and pleasure."
+     "t": "Fine oils used for beauty and pleasure.",
+     "src": "tobd-Oil"
     },
     {
      "h": "Couches",
-     "t": "Reclining at meals, a mark of wealth."
+     "t": "Reclining at meals, a mark of wealth.",
+     "src": "tobd-Furniture"
     }
    ],
    "archaeology": [
     {
      "h": "Samaria ivories",
-     "t": "Carved ivory panels from beds and couches were found in Samaria’s palace quarter."
+     "t": "Carved ivory panels from beds and couches were found in Samaria’s palace quarter.",
+     "src": "wiki-Samaria_(ancient_city)"
     },
     {
      "h": "Marzeah texts",
@@ -261,6 +267,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Samaria_ivories_-_woman_at_the_window_-_%D7%A9%D7%A0%D7%94%D7%91%D7%99_%D7%A9%D7%95%D7%9E%D7%A8%D7%95%D7%9F_-_%D7%90%D7%99%D7%A9%D7%94_%D7%91%D7%97%D7%9C%D7%95%D7%9F.jpg",
    "caption": "An ivory furniture inlay from Samaria showing a woman at a window (9th-8th century BC, Israel Museum). Hundreds of carved ivory pieces were found in the royal quarter of Samaria. “You lie on beds inlaid with ivory, and lounge upon your couches” (Amos 6:4).",
    "credit": "Photo: פעמי-עליון, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-AmosBookof",
+   "audience": "tobd-AmosBookof",
+   "timelineImmediate": "bsb-amos-6",
+   "timelineBible": "bsb-amos-6",
+   "setting": "tobd-Samaria",
+   "custom": "bsb-amos-6"
   }
  }
 }

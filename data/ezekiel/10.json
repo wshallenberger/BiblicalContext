@@ -172,25 +172,30 @@
    "history": [
     {
      "h": "Solomon’s temple",
-     "t": "Built about 960 BC and burned by the Babylonians in 586 BC."
+     "t": "Built about 960 BC and burned by the Babylonians in 586 BC.",
+     "src": "tobd-Temple"
     },
     {
      "h": "The ark",
-     "t": "It is never mentioned after the fall of Jerusalem; Jeremiah says it would not be remade (Jeremiah 3:16)."
+     "t": "It is never mentioned after the fall of Jerusalem; Jeremiah says it would not be remade (Jeremiah 3:16).",
+     "src": "tobd-ArkoftheCovenant"
     }
    ],
    "customs": [
     {
      "h": "Cherubim in the temple",
-     "t": "Two olive-wood cherubim covered with gold, 10 cubits high, stood in the inner sanctuary (1 Kings 6:23-28)."
+     "t": "Two olive-wood cherubim covered with gold, 10 cubits high, stood in the inner sanctuary (1 Kings 6:23-28).",
+     "src": "tobd-CherubCherubim"
     },
     {
      "h": "The east gate",
-     "t": "The temple faced east, toward the rising sun."
+     "t": "The temple faced east, toward the rising sun.",
+     "src": "tobd-PotsherdGate"
     },
     {
      "h": "Coals from the altar",
-     "t": "Fire from God’s altar purified or judged (Isaiah 6:6-7)."
+     "t": "Fire from God’s altar purified or judged (Isaiah 6:6-7).",
+     "src": "tobd-Coal"
     }
    ],
    "archaeology": [
@@ -200,7 +205,8 @@
     },
     {
      "h": "Ivory cherubs",
-     "t": "Carved ivories from Samaria and Nimrud show winged sphinx-like creatures of the kind called cherubim."
+     "t": "Carved ivories from Samaria and Nimrud show winged sphinx-like creatures of the kind called cherubim.",
+     "src": "tobd-CherubCherubim"
     }
    ],
    "discussion": "The glory left slowly, stopping at the threshold and the gate (vv.4, 18-19). What does that suggest about God’s patience before judgment?",
@@ -278,6 +284,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lamassu_du_palais_de_Khorsabad,_Mus%C3%A9e_du_Louvre.jpg",
    "caption": "A winged bull with a human head that guarded a gate of Sargon II’s palace at Khorsabad (about 710 BC, Louvre). The Hebrew cherub may be related to the Akkadian word for such guardians. “I knew that they were cherubim” (Ezekiel 10:20).",
    "credit": "Photo: Hugo Rota, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-10",
+   "timelineBible": "bsb-ezekiel-10",
+   "setting": "tobd-EzekielBookof",
+   "custom": "bsb-psalms-80"
   }
  }
 }

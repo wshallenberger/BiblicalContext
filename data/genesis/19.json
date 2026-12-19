@@ -236,31 +236,37 @@
    "history": [
     {
      "h": "The city gate",
-     "t": "Where elders judged and traded."
+     "t": "Where elders judged and traded.",
+     "src": "tobd-WaterGate"
     },
     {
      "h": "Moab and Ammon",
-     "t": "Peoples east of the Jordan."
+     "t": "Peoples east of the Jordan.",
+     "src": "tobd-AmmonAmmonites"
     }
    ],
    "customs": [
     {
      "h": "A guest’s protection",
-     "t": "A host was bound to protect those under his roof."
+     "t": "A host was bound to protect those under his roof.",
+     "src": "bsb-genesis-19"
     },
     {
      "h": "Salt pillars",
-     "t": "Salt formations stand by the Dead Sea."
+     "t": "Salt formations stand by the Dead Sea.",
+     "src": "tobd-CityofSalt"
     }
    ],
    "archaeology": [
     {
      "h": "Mount Sodom",
-     "t": "A ridge of rock salt at the south end of the Dead Sea, with pillars and caves."
+     "t": "A ridge of rock salt at the south end of the Dead Sea, with pillars and caves.",
+     "src": "wiki-Mount_Sodom"
     },
     {
      "h": "Tall el-Hammam",
-     "t": "A large Bronze Age city north of the Dead Sea; some excavators argue it was Sodom, a claim many dispute."
+     "t": "A large Bronze Age city north of the Dead Sea; some excavators argue it was Sodom, a claim many dispute.",
+     "src": "wiki-Tell_el-Hammam"
     }
    ],
    "discussion": "The angels took Lot’s hand when he hesitated (v.16), and his wife looked back (v.26). What am I reluctant to leave behind that God is leading me away from?",
@@ -345,6 +351,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bab_edh-Dhra_gate_overlooking_south_end_dead_sea_2014.jpg",
    "caption": "The Early Bronze Age town gate at Bab edh-Dhra, looking toward the south end of the Dead Sea. It is one proposed site for Sodom; Tall el-Hammam north of the Dead Sea is another. Genesis does not say exactly where the cities of the plain stood.",
    "credit": "Photo: Deg777, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-19",
+   "timelineBible": "bsb-genesis-19",
+   "setting": "tobd-SodomandGomorrah",
+   "custom": "bsb-ruth-4"
   }
  }
 }

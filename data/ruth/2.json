@@ -194,25 +194,30 @@
    "history": [
     {
      "h": "Harvest time",
-     "t": "Barley in April, wheat by early summer."
+     "t": "Barley in April, wheat by early summer.",
+     "src": "tobd-Harvest"
     },
     {
      "h": "Clans and land",
-     "t": "Each family kept its share of the land from generation to generation (Leviticus 25:23)."
+     "t": "Each family kept its share of the land from generation to generation (Leviticus 25:23).",
+     "src": "bsb-leviticus-25"
     }
    ],
    "customs": [
     {
      "h": "Gleaning",
-     "t": "The poor gathered what the reapers left."
+     "t": "The poor gathered what the reapers left.",
+     "src": "tobd-GleanGleaning"
     },
     {
      "h": "The kinsman-redeemer",
-     "t": "The near relative who bought back land and protected the family."
+     "t": "The near relative who bought back land and protected the family.",
+     "src": "tobd-Kinsman"
     },
     {
      "h": "An ephah",
-     "t": "About 22 liters of grain."
+     "t": "About 22 liters of grain.",
+     "src": "tobd-EphahPerson"
     }
    ],
    "archaeology": [
@@ -301,6 +306,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bethlehem_and_surroundings._A_reaper_in_the_Fields_of_Boaz._A_typical_picturesque_subject_LOC_matpc.02613.jpg",
    "caption": "A reaper in the traditional Fields of Boaz near Bethlehem, about 1920 (Matson Collection). The grain was cut by hand and tied in sheaves, and gleaners followed behind, as Ruth did: she “gleaned after the harvesters” (Ruth 2:3).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-RuthBookof",
+   "audience": "tobd-RuthBookof",
+   "timelineImmediate": "bsb-ruth-2",
+   "timelineBible": "bsb-ruth-2",
+   "setting": "tobd-RuthBookof",
+   "custom": "bsb-leviticus-19"
   }
  }
 }

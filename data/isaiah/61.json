@@ -128,21 +128,25 @@
    "history": [
     {
      "h": "The Jubilee",
-     "t": "Every fiftieth year, liberty for slaves and land returned (Leviticus 25)."
+     "t": "Every fiftieth year, liberty for slaves and land returned (Leviticus 25).",
+     "src": "tobd-JubileeYear"
     },
     {
      "h": "Jesus at Nazareth",
-     "t": "Read this passage in the synagogue (Luke 4)."
+     "t": "Read this passage in the synagogue (Luke 4).",
+     "src": "tobd-Nazareth"
     }
    ],
    "customs": [
     {
      "h": "Ashes and crowns",
-     "t": "Ashes for mourning; a festive headdress for weddings."
+     "t": "Ashes for mourning; a festive headdress for weddings.",
+     "src": "tobd-Ashes"
     },
     {
      "h": "Oil of joy",
-     "t": "Olive oil on the skin for feasts."
+     "t": "Olive oil on the skin for feasts.",
+     "src": "tobd-Oil"
     }
    ],
    "archaeology": [
@@ -217,6 +221,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nazareth._General_view_from_the_southeast_LOC_matpc.12639.jpg",
    "caption": "Nazareth from the southeast in 1945 (Matson Collection), the hill town where Jesus grew up and read Isaiah 61 in the synagogue (Luke 4:16-21).",
    "credit": "Matson Collection (1945), Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-61",
+   "timelineBible": "bsb-isaiah-61",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "bsb-leviticus-25"
   }
  }
 }

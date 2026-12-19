@@ -144,25 +144,30 @@
    "history": [
     {
      "h": "Bethlehem",
-     "t": "David’s birthplace; the Messiah was born there about 5 BC."
+     "t": "David’s birthplace; the Messiah was born there about 5 BC.",
+     "src": "tobd-Bethlehem"
     },
     {
      "h": "Assyria",
-     "t": "The threat of Micah’s day, which besieged Jerusalem in 701 BC."
+     "t": "The threat of Micah’s day, which besieged Jerusalem in 701 BC.",
+     "src": "tobd-AssyriaAssyrians"
     }
    ],
    "customs": [
     {
      "h": "Ephrathah",
-     "t": "The clan and district of Bethlehem."
+     "t": "The clan and district of Bethlehem.",
+     "src": "tobd-CalebEphrathah"
     },
     {
      "h": "Striking the cheek",
-     "t": "A grave insult."
+     "t": "A grave insult.",
+     "src": "bsb-micah-5"
     },
     {
      "h": "Asherah poles",
-     "t": "Wooden cult objects of a Canaanite goddess."
+     "t": "Wooden cult objects of a Canaanite goddess.",
+     "src": "tobd-CanaaniteDeitiesandReligion"
     }
    ],
    "archaeology": [
@@ -172,7 +177,8 @@
     },
     {
      "h": "Church of the Nativity",
-     "t": "Built in the 4th century over the cave traditionally linked with Jesus’ birth."
+     "t": "Built in the 4th century over the cave traditionally linked with Jesus’ birth.",
+     "src": "wiki-Church_of_the_Nativity"
     }
    ],
    "discussion": "God chose Bethlehem, “small among the clans of Judah” (v.2). Where am I tempted to think I am too small for God to use?",
@@ -260,6 +266,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bethlehem_and_surroundings._General_view_of_Bethlehem._LOC_matpc.00970.jpg",
    "caption": "Bethlehem, in an early 20th-century photograph (Matson Collection). The small town was the home of David and, as Micah foretold, the birthplace of the Messiah. “One whose origins are of old, from the days of eternity” (Micah 5:2).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-MicahBookof",
+   "audience": "tobd-MicahBookof",
+   "timelineImmediate": "bsb-micah-5",
+   "timelineBible": "bsb-micah-5",
+   "setting": "tobd-Bethlehem",
+   "custom": "bsb-ruth-4"
   }
  }
 }

@@ -129,31 +129,37 @@
    "history": [
     {
      "h": "Baal worship",
-     "t": "The Canaanite storm god."
+     "t": "The Canaanite storm god.",
+     "src": "tobd-BaalBerith"
     },
     {
      "h": "Ugarit",
-     "t": "Its texts share the psalm’s storm language."
+     "t": "Its texts share the psalm’s storm language.",
+     "src": "tobd-Ugarit"
     }
    ],
    "customs": [
     {
      "h": "Cedars",
-     "t": "Lebanon’s great timber trees."
+     "t": "Lebanon’s great timber trees.",
+     "src": "tobd-Lebanon"
     },
     {
      "h": "Seven",
-     "t": "The voice of the LORD seven times."
+     "t": "The voice of the LORD seven times.",
+     "src": "tobd-SevenLastSayingsofJesus"
     }
    ],
    "archaeology": [
     {
      "h": "Ugaritic tablets",
-     "t": "Baal myths from Ras Shamra in Syria, about 1300 BC."
+     "t": "Baal myths from Ras Shamra in Syria, about 1300 BC.",
+     "src": "wiki-Ugaritic_texts"
     },
     {
      "h": "Baal stele",
-     "t": "A carved Baal with a thunderbolt club, from Ugarit, now in the Louvre."
+     "t": "A carved Baal with a thunderbolt club, from Ugarit, now in the Louvre.",
+     "src": "wiki-Baal_with_Thunderbolt"
     }
    ],
    "discussion": "The storm that terrifies the land is God’s voice, and it ends in “peace” (v.11). How does God’s power become comfort for His people?",
@@ -240,12 +246,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalms_Scroll.jpg",
    "caption": "Part of the Great Psalms Scroll (11Q5) from Qumran Cave 11, copied in the first half of the first century AD. More copies of the Psalms were found among the Dead Sea Scrolls than of any other book.",
-   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cedars01(js).jpg",
    "caption": "The ancient grove of cedars of Lebanon at Bsharri, in the mountains of northern Lebanon. “The voice of the LORD breaks the cedars; the LORD shatters the cedars of Lebanon” (Psalm 29:5).",
-   "credit": "Jerzy Strzelecki / Wikimedia Commons"
+   "credit": "Jerzy Strzelecki, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-29",
+   "timelineBible": "bsb-psalms-29",
+   "setting": "tobd-Lebanon",
+   "custom": "bsb-psalms-29"
   }
  }
 }

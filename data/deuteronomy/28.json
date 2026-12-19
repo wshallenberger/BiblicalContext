@@ -356,31 +356,37 @@
    "history": [
     {
      "h": "Assyria",
-     "t": "Took the northern tribes into exile in 722 BC."
+     "t": "Took the northern tribes into exile in 722 BC.",
+     "src": "tobd-AssyriaAssyrians"
     },
     {
      "h": "Babylon",
-     "t": "Destroyed Jerusalem in 586 BC."
+     "t": "Destroyed Jerusalem in 586 BC.",
+     "src": "tobd-BabylonBabylonia"
     }
    ],
    "customs": [
     {
      "h": "Treaty curses",
-     "t": "Treaties ended with curses on traitors."
+     "t": "Treaties ended with curses on traitors.",
+     "src": "tobd-CurseCursed"
     },
     {
      "h": "Siege",
-     "t": "Long sieges brought famine and horror."
+     "t": "Long sieges brought famine and horror.",
+     "src": "bsb-deuteronomy-28"
     }
    ],
    "archaeology": [
     {
      "h": "Esarhaddon’s treaties",
-     "t": "Assyrian curses closely match some in Deuteronomy 28."
+     "t": "Assyrian curses closely match some in Deuteronomy 28.",
+     "src": "tobd-Esarhaddon"
     },
     {
      "h": "Kadesh treaty",
-     "t": "Egyptian and Hittite kings swore before their gods."
+     "t": "Egyptian and Hittite kings swore before their gods.",
+     "src": "wiki-Egyptian–Hittite_peace_treaty"
     }
    ],
    "discussion": "The curses came because Israel did not serve God “with joy and gladness of heart.” What would it look like for me to serve God gladly?",
@@ -450,6 +456,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kadesh_Treaty,_written_in_Akkadian._1269_BCE._From_Bo%C4%9Fazk%C3%B6y,_Turkey._Clay_tablet._Museum_of_the_Ancient_Orient,_Istanbul,_Turkey.jpg",
    "caption": "The treaty between Ramesses II and the Hittite king Hattusili III, in Akkadian on a clay tablet (1269 BC, Istanbul Archaeology Museums). Ancient treaties ended with blessings for those who kept them and curses for those who broke them, as Deuteronomy 28 does.",
    "credit": "Photo: Osama Shukir Muhammed Amin, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-28",
+   "timelineBible": "bsb-deuteronomy-28",
+   "setting": "tobd-DeuteronomyBookof",
+   "custom": "bsb-deuteronomy-28"
   }
  }
 }

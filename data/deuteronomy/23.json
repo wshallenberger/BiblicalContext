@@ -184,27 +184,32 @@
    "history": [
     {
      "h": "Moab and Balaam",
-     "t": "Moab hired Balaam to curse Israel."
+     "t": "Moab hired Balaam to curse Israel.",
+     "src": "tobd-MoabMoabites"
     },
     {
      "h": "Edom and Egypt",
-     "t": "A brother and a host."
+     "t": "A brother and a host.",
+     "src": "tobd-EdomEdomites"
     }
    ],
    "customs": [
     {
      "h": "Runaway slaves",
-     "t": "Other codes forced their return."
+     "t": "Other codes forced their return.",
+     "src": "bsb-deuteronomy-23"
     },
     {
      "h": "Interest",
-     "t": "Literally ‘a bite’ out of the poor."
+     "t": "Literally ‘a bite’ out of the poor.",
+     "src": "bsb-deuteronomy-23"
     }
    ],
    "archaeology": [
     {
      "h": "Hammurabi’s laws",
-     "t": "Hiding a runaway slave was punishable by death."
+     "t": "Hiding a runaway slave was punishable by death.",
+     "src": "tobd-HammurabiLawCodeof"
     },
     {
      "h": "Loan contracts",
@@ -288,6 +293,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ancient_winepress_near_Jerusalem,_Israel.jpg",
    "caption": "An ancient winepress cut in the rock near Jerusalem. A neighbor could eat grapes from a vineyard as he passed, “but you must not put any in your basket” (Deuteronomy 23:24).",
    "credit": "Photo: Tombah, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-23",
+   "timelineBible": "bsb-deuteronomy-23",
+   "setting": "tobd-DeuteronomyBookof",
+   "custom": "bsb-deuteronomy-23"
   }
  }
 }

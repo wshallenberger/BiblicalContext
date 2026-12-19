@@ -153,31 +153,37 @@
    "history": [
     {
      "h": "Michal",
-     "t": "Saul’s daughter, David’s wife."
+     "t": "Saul’s daughter, David’s wife.",
+     "src": "tobd-Michal"
     },
     {
      "h": "Saul’s jealousy",
-     "t": "He tried to kill David many times."
+     "t": "He tried to kill David many times.",
+     "src": "tobd-Saul"
     }
    ],
    "customs": [
     {
      "h": "Town dogs",
-     "t": "Scavengers at night."
+     "t": "Scavengers at night.",
+     "src": "tobd-Animals"
     },
     {
      "h": "Wall windows",
-     "t": "Houses built into walls."
+     "t": "Houses built into walls.",
+     "src": "bsb-psalms-59"
     }
    ],
    "archaeology": [
     {
      "h": "Tell el-Ful",
-     "t": "Gibeah of Saul, with a fortress from Iron Age Israel."
+     "t": "Gibeah of Saul, with a fortress from Iron Age Israel.",
+     "src": "tobd-Tell"
     },
     {
      "h": "Teraphim",
-     "t": "Household idols like the one Michal used have been found in many sites."
+     "t": "Household idols like the one Michal used have been found in many sites.",
+     "src": "tobd-Teraphim"
     }
    ],
    "discussion": "“I will keep watch for You” (v.9). When danger watches me, what does it mean for me to watch for God?",
@@ -240,6 +246,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_10th_century_Stepped_Stone_Structure-ViewC_(3782447127).jpg",
    "caption": "The Stepped Stone Structure on the City of David, the hill David captured and made his capital (2 Samuel 5:6-9). Many archaeologists date it to the 10th or 9th century BC; the dating is debated.",
    "credit": "Photo: Wikimedia Commons, CC BY-SA 2.0"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-59",
+   "timelineBible": "bsb-psalms-59",
+   "setting": "tobd-PsalmsBookof",
+   "custom": "bsb-1-kings-14"
   }
  }
 }

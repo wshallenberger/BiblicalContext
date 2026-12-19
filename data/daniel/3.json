@@ -208,31 +208,37 @@
     },
     {
      "h": "The three friends",
-     "t": "They had been made administrators of the province of Babylon (2:49)."
+     "t": "They had been made administrators of the province of Babylon (2:49).",
+     "src": "bsb-daniel-3"
     }
    ],
    "customs": [
     {
      "h": "Royal statues",
-     "t": "Kings set up images of themselves or their gods."
+     "t": "Kings set up images of themselves or their gods.",
+     "src": "bsb-daniel-3"
     },
     {
      "h": "Court music",
-     "t": "Horn, flute, zither, lyre, harp and pipes."
+     "t": "Horn, flute, zither, lyre, harp and pipes.",
+     "src": "tobd-Music"
     },
     {
      "h": "Furnaces",
-     "t": "Brick kilns used for firing bricks."
+     "t": "Brick kilns used for firing bricks.",
+     "src": "tobd-Furnace"
     }
    ],
    "archaeology": [
     {
      "h": "The Priscilla catacomb",
-     "t": "A 3rd-century painting in Rome’s Catacomb of Priscilla shows the three young men in the furnace, one of the earliest Christian pictures."
+     "t": "A 3rd-century painting in Rome’s Catacomb of Priscilla shows the three young men in the furnace, one of the earliest Christian pictures.",
+     "src": "wiki-Catacomb_of_Priscilla"
     },
     {
      "h": "Tell Dura",
-     "t": "Several sites called Dura are known near Babylon; the exact plain is uncertain."
+     "t": "Several sites called Dura are known near Babylon; the exact plain is uncertain.",
+     "src": "tobd-DuraPlainof"
     }
    ],
    "discussion": "“But even if He does not” (v.18). What does it look like to trust God when I don’t know how He will answer?",
@@ -315,6 +321,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Babylon_lion_2.jpg",
    "caption": "The basalt Lion of Babylon, standing over a fallen man, in the ruins of Babylon (2016). Its date is uncertain, but it shows the city’s taste for monumental statues. “King Nebuchadnezzar made a golden statue sixty cubits high and six cubits wide” (Daniel 3:1).",
    "credit": "Photo: Hamody al-iraqi, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DanielBookof",
+   "audience": "tobd-DanielBookof",
+   "timelineImmediate": "bsb-daniel-3",
+   "timelineBible": "bsb-daniel-3",
+   "setting": "tobd-DanielBookof",
+   "custom": "bsb-daniel-3"
   }
  }
 }

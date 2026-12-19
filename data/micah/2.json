@@ -140,27 +140,32 @@
     },
     {
      "h": "Remnant",
-     "t": "After Assyria’s invasions, only part of Judah survived."
+     "t": "After Assyria’s invasions, only part of Judah survived.",
+     "src": "tobd-Remnant"
     }
    ],
    "customs": [
     {
      "h": "Family inheritance",
-     "t": "Land handed down within the clan."
+     "t": "Land handed down within the clan.",
+     "src": "tobd-Inheritance"
     },
     {
      "h": "Dividing by lot",
-     "t": "Land shared out in the assembly."
+     "t": "Land shared out in the assembly.",
+     "src": "tobd-Lot"
     },
     {
      "h": "Sheepfold",
-     "t": "A pen of stones or branches for the night."
+     "t": "A pen of stones or branches for the night.",
+     "src": "bsb-micah-2"
     }
    ],
    "archaeology": [
     {
      "h": "Four-room houses",
-     "t": "Typical Israelite family homes with courtyards and rooms for animals and storage."
+     "t": "Typical Israelite family homes with courtyards and rooms for animals and storage.",
+     "src": "wiki-Four-room_house"
     },
     {
      "h": "Large estates",
@@ -229,6 +234,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shepherd_with_flock_near_Bethlehem._LOC_matpc.14106.jpg",
    "caption": "A shepherd with his flock in the Judean hills, in an early 20th-century photograph (Matson Collection). “I will bring them together like sheep in a pen, like a flock in the midst of its pasture” (Micah 2:12).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-MicahBookof",
+   "audience": "tobd-MicahBookof",
+   "timelineImmediate": "bsb-micah-2",
+   "timelineBible": "bsb-micah-2",
+   "setting": "tobd-Jerusalem",
+   "custom": "tobd-Inheritance"
   }
  }
 }

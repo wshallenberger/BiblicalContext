@@ -164,21 +164,25 @@
    "history": [
     {
      "h": "The men of Judah",
-     "t": "Who handed Samson over."
+     "t": "Who handed Samson over.",
+     "src": "tobd-JudahTribeof"
     },
     {
      "h": "Twenty years",
-     "t": "Samson judged in the days of the Philistines."
+     "t": "Samson judged in the days of the Philistines.",
+     "src": "bsb-judges-15"
     }
    ],
    "customs": [
     {
      "h": "Harvest and fire",
-     "t": "Dry fields burned quickly."
+     "t": "Dry fields burned quickly.",
+     "src": "tobd-LakeofFire"
     },
     {
      "h": "Revenge",
-     "t": "Each act answered with a greater one."
+     "t": "Each act answered with a greater one.",
+     "src": "bsb-judges-15"
     }
    ],
    "archaeology": [
@@ -188,7 +192,8 @@
     },
     {
      "h": "Sea Peoples",
-     "t": "Egyptian reliefs show the Philistines with feathered helmets."
+     "t": "Egyptian reliefs show the Philistines with feathered helmets.",
+     "src": "tobd-MediterraneanSea"
     }
    ],
    "discussion": "Samson cried out to God only when he was desperate. What would it look like for me to call on God before I reach the end of my strength?",
@@ -268,6 +273,14 @@
    "caption": "Sea Peoples with feathered headdresses, drawn from the reliefs of Ramesses III at Medinet Habu in Egypt (about 1175 BC). The Philistines were among these peoples.",
    "credit": "Drawing: Oltau, CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "dig"
+  },
+  "src": {
+   "author": "tobd-JudgesBookof",
+   "audience": "tobd-JudgesBookof",
+   "timelineImmediate": "bsb-judges-15",
+   "timelineBible": "bsb-judges-15",
+   "setting": "tobd-JudgesBookof",
+   "custom": "bsb-judges-15"
   }
  }
 }

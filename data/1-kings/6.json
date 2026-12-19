@@ -236,31 +236,37 @@
    "history": [
     {
      "h": "480 years",
-     "t": "From the exodus to Solomon’s fourth year."
+     "t": "From the exodus to Solomon’s fourth year.",
+     "src": "tobd-ConquestandAllotmentoftheLand"
     },
     {
      "h": "Seven years building",
-     "t": "From the second month of year four to the eighth month of year eleven."
+     "t": "From the second month of year four to the eighth month of year eleven.",
+     "src": "bsb-1-kings-6"
     }
    ],
    "customs": [
     {
      "h": "Three-part temple",
-     "t": "Porch, main hall and inner room."
+     "t": "Porch, main hall and inner room.",
+     "src": "tobd-Temple"
     },
     {
      "h": "Silent building",
-     "t": "Stones dressed at the quarry."
+     "t": "Stones dressed at the quarry.",
+     "src": "bsb-1-kings-6"
     },
     {
      "h": "Cherubim",
-     "t": "Winged guardians of holy space."
+     "t": "Winged guardians of holy space.",
+     "src": "tobd-CherubCherubim"
     }
    ],
    "archaeology": [
     {
      "h": "Ain Dara temple",
-     "t": "A Syrian temple with the same three-part plan."
+     "t": "A Syrian temple with the same three-part plan.",
+     "src": "wiki-Ain_Dara_(archaeological_site)"
     },
     {
      "h": "No remains",
@@ -333,6 +339,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ain_Dara_temple_front_side_right_of_entrance_03_sphinx_0559.jpg",
    "caption": "The entrance of the temple at Ain Dara in northern Syria (photographed 2010, before its damage in 2018). Its porch, main hall and inner room follow the same three-part plan as Solomon’s temple, though it was built for other gods.",
    "credit": "Photo: Dosseman, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-kings-6",
+   "timelineBible": "bsb-1-kings-6",
+   "setting": "tobd-KingsBooksofFirstandSecond",
+   "custom": "bsb-exodus-25"
   }
  }
 }

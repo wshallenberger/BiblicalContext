@@ -176,7 +176,8 @@
    "history": [
     {
      "h": "Peoples of the north",
-     "t": "Assyrian records describe the Mushki (Meshech), Tabal (Tubal) and Gimirrai (Gomer, the Cimmerians) on their northern frontier."
+     "t": "Assyrian records describe the Mushki (Meshech), Tabal (Tubal) and Gimirrai (Gomer, the Cimmerians) on their northern frontier.",
+     "src": "bsb-ezekiel-38"
     },
     {
      "h": "Scythians",
@@ -186,25 +187,30 @@
    "customs": [
     {
      "h": "Hooks in the jaw",
-     "t": "Captives and beasts led by hooks."
+     "t": "Captives and beasts led by hooks.",
+     "src": "bsb-ezekiel-38"
     },
     {
      "h": "Unwalled villages",
-     "t": "A sign of peace and security."
+     "t": "A sign of peace and security.",
+     "src": "bsb-ezekiel-38"
     },
     {
      "h": "Holy war",
-     "t": "God fights for His people with storm and earthquake."
+     "t": "God fights for His people with storm and earthquake.",
+     "src": "tobd-WarHoly"
     }
    ],
    "archaeology": [
     {
      "h": "Scythian gold",
-     "t": "Gold from the Kul-Oba kurgan in Crimea (4th century BC) shows Scythian warriors of the northern steppe."
+     "t": "Gold from the Kul-Oba kurgan in Crimea (4th century BC) shows Scythian warriors of the northern steppe.",
+     "src": "wiki-Scythians"
     },
     {
      "h": "Tabal inscriptions",
-     "t": "Hieroglyphic Luwian inscriptions from central Turkey name kings of Tabal."
+     "t": "Hieroglyphic Luwian inscriptions from central Turkey name kings of Tabal.",
+     "src": "wiki-Tabal_(state)"
     }
    ],
    "discussion": "Gog says, “I will go up against a land of unwalled villages” (v.11), but God turns his plan into His own glory (v.23). How does this chapter help me trust God against threats I can see coming?",
@@ -283,6 +289,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vas_d%27or_amb_representaci%C3%B3_d%27escites,_kurgan_de_Kul-Oba,_segona_meitat_del_segle_IV_aC.JPG",
    "caption": "A gold vessel showing Scythian warriors, from the Kul-Oba burial mound in Crimea (4th century BC, Hermitage). Horsemen of the northern steppe were the terror of the ancient world. “you will come from your place out of the far north—you and many peoples with you, all riding horses” (Ezekiel 38:15).",
    "credit": "Photo: Joanbanjo, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-38",
+   "timelineBible": "bsb-ezekiel-38",
+   "setting": "tobd-Magog",
+   "custom": "bsb-ezekiel-38"
   }
  }
 }

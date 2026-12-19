@@ -208,21 +208,25 @@
    "history": [
     {
      "h": "Laish",
-     "t": "A Canaanite city at the source of the Jordan."
+     "t": "A Canaanite city at the source of the Jordan.",
+     "src": "tobd-LaishPlace"
     },
     {
      "h": "Jonathan son of Gershom",
-     "t": "A grandson of Moses."
+     "t": "A grandson of Moses.",
+     "src": "tobd-Jonathan"
     }
    ],
    "customs": [
     {
      "h": "Scouts and oracles",
-     "t": "Seeking a sign before a campaign."
+     "t": "Seeking a sign before a campaign.",
+     "src": "bsb-judges-18"
     },
     {
      "h": "Tribal shrines",
-     "t": "Local sanctuaries rivaled Shiloh."
+     "t": "Local sanctuaries rivaled Shiloh.",
+     "src": "bsb-judges-18"
     }
    ],
    "archaeology": [
@@ -232,7 +236,8 @@
     },
     {
      "h": "The high place at Dan",
-     "t": "A large later sanctuary was excavated there."
+     "t": "A large later sanctuary was excavated there.",
+     "src": "tobd-DanPlace"
     }
    ],
    "discussion": "The priest went where the pay was better. What tempts me to follow what benefits me most rather than what is right?",
@@ -333,6 +338,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tel_Dan_-_Canaanite_Gate.jpg",
    "caption": "The Middle Bronze Age gate at Tel Dan, ancient Laish. The Danites “named it Dan, after their forefather Dan … though the city was formerly named Laish” (Judges 18:29).",
    "credit": "Photo: Adrianlw, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JudgesBookof",
+   "audience": "tobd-JudgesBookof",
+   "timelineImmediate": "bsb-judges-18",
+   "timelineBible": "bsb-judges-18",
+   "setting": "tobd-JudgesBookof",
+   "custom": "bsb-joshua-19"
   }
  }
 }

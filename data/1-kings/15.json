@@ -220,35 +220,42 @@
    "history": [
     {
      "h": "Asa",
-     "t": "Reigned about 911-870 BC."
+     "t": "Reigned about 911-870 BC.",
+     "src": "tobd-Asa"
     },
     {
      "h": "Ben-hadad I",
-     "t": "King of Aram-Damascus, raiding northern Israel."
+     "t": "King of Aram-Damascus, raiding northern Israel.",
+     "src": "tobd-BenHadad"
     }
    ],
    "customs": [
     {
      "h": "The queen mother",
-     "t": "An office with real power."
+     "t": "An office with real power.",
+     "src": "tobd-Queen"
     },
     {
      "h": "Border forts",
-     "t": "Ramah, Geba and Mizpah guarded the roads."
+     "t": "Ramah, Geba and Mizpah guarded the roads.",
+     "src": "tobd-FortFortification"
     },
     {
      "h": "Regnal formulas",
-     "t": "Age, years, mother and verdict."
+     "t": "Age, years, mother and verdict.",
+     "src": "tobd-KingsBooksofFirstandSecond"
     }
    ],
    "archaeology": [
     {
      "h": "Tell en-Nasbeh",
-     "t": "Probably Mizpah, with a massive wall of this period."
+     "t": "Probably Mizpah, with a massive wall of this period.",
+     "src": "wiki-Tell_en-Nasbeh"
     },
     {
      "h": "Abel-beth-maacah",
-     "t": "One of the northern towns Ben-hadad struck (v.20)."
+     "t": "One of the northern towns Ben-hadad struck (v.20).",
+     "src": "tobd-AbelPlace"
     }
    ],
    "discussion": "Asa removed idols from his own family (v.13). Is there something close to home that God is asking me to give up for His sake?",
@@ -373,6 +380,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/View_of_Tell_Abil_el-Qame%E1%B8%A5_-_Tel_Abel_Beth_Maacah,_looking_southeast.JPG",
    "caption": "Tel Abel Beth Maacah above the Hula valley (2013). Paid with temple silver, Ben-hadad of Aram struck “Ijon, Dan, Abel-beth-maacah, and the whole land of Naphtali, including the region of Chinnereth” (1 Kings 15:20).",
    "credit": "Photo: Moshechn, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-kings-15",
+   "timelineBible": "bsb-1-kings-15",
+   "setting": "tobd-KingsBooksofFirstandSecond",
+   "custom": "bsb-2-chronicles-16"
   }
  }
 }

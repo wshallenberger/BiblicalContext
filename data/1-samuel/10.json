@@ -192,25 +192,30 @@
    "history": [
     {
      "h": "Three signs",
-     "t": "Rachel’s tomb, the Oak of Tabor, Gibeah of God."
+     "t": "Rachel’s tomb, the Oak of Tabor, Gibeah of God.",
+     "src": "bsb-1-samuel-10"
     },
     {
      "h": "Philistine outposts",
-     "t": "Garrisons even at Gibeah (v.5)."
+     "t": "Garrisons even at Gibeah (v.5).",
+     "src": "bsb-1-samuel-10"
     }
    ],
    "customs": [
     {
      "h": "Anointing with oil",
-     "t": "Setting apart a king."
+     "t": "Setting apart a king.",
+     "src": "tobd-Anoint"
     },
     {
      "h": "Bands of prophets",
-     "t": "Music and inspired praise."
+     "t": "Music and inspired praise.",
+     "src": "tobd-SonsoftheProphets"
     },
     {
      "h": "Choosing by lot",
-     "t": "Leaving the choice to God."
+     "t": "Leaving the choice to God.",
+     "src": "tobd-Lot"
     }
    ],
    "archaeology": [
@@ -220,7 +225,8 @@
     },
     {
      "h": "Tell el-Ful",
-     "t": "A fortress on the hill, perhaps Saul’s."
+     "t": "A fortress on the hill, perhaps Saul’s.",
+     "src": "tobd-Tell"
     }
    ],
    "discussion": "“God changed Saul’s heart” (v.9). Saul received a new heart and the Spirit, yet hid among the baggage. What keeps me from stepping into what God has called me to?",
@@ -322,6 +328,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Air_views_of_Palestine._Various_points_of_interest_around_Jerusalem._Tell_el-Ful._Indentified_(i.e.,_identified)_as_Gibeah_of_Saul._I_Sam._10-_26_LOC_matpc.22167.jpg",
    "caption": "Tell el-Ful north of Jerusalem from the air, 1931 (Matson Collection), identified with Gibeah of Saul. After his choice by lot, “Saul also went to his home in Gibeah” (1 Samuel 10:26).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-samuel-10",
+   "timelineBible": "bsb-1-samuel-10",
+   "setting": "tobd-SamuelBooksofFirstandSecond",
+   "custom": "tobd-Anoint"
   }
  }
 }

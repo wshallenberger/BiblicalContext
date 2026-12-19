@@ -108,21 +108,25 @@
    "history": [
     {
      "h": "After war",
-     "t": "The Syro-Ephraimite and Assyrian wars cost Judah many men."
+     "t": "The Syro-Ephraimite and Assyrian wars cost Judah many men.",
+     "src": "bsb-isaiah-4"
     },
     {
      "h": "The remnant",
-     "t": "Isaiah’s son was named Shear-jashub, “a remnant will return” (7:3)."
+     "t": "Isaiah’s son was named Shear-jashub, “a remnant will return” (7:3).",
+     "src": "tobd-Remnant"
     }
    ],
    "customs": [
     {
      "h": "Called by your name",
-     "t": "A woman belonged to the household of the man whose name she bore."
+     "t": "A woman belonged to the household of the man whose name she bore.",
+     "src": "bsb-isaiah-4"
     },
     {
      "h": "Registers",
-     "t": "Cities kept lists of citizens."
+     "t": "Cities kept lists of citizens.",
+     "src": "bsb-isaiah-4"
     }
    ],
    "archaeology": [
@@ -198,6 +202,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem_panorama_early_twentieth_century.jpg",
    "caption": "Jerusalem from the southeast in the early 20th century (American Colony Photo Department), with the walls and the Temple Mount. Isaiah promises that God will create “over all of Mount Zion…a cloud of smoke by day and a glowing flame of fire by night” (Isaiah 4:5).",
    "credit": "American Colony Photo Dept., public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-4",
+   "timelineBible": "bsb-isaiah-4",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "bsb-jeremiah-23"
   }
  }
 }

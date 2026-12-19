@@ -128,31 +128,37 @@
    "history": [
     {
      "h": "Massah and Meribah",
-     "t": "Water from the rock."
+     "t": "Water from the rock.",
+     "src": "tobd-MassahandMeribah"
     },
     {
      "h": "Forty years",
-     "t": "A generation shut out of Canaan."
+     "t": "A generation shut out of Canaan.",
+     "src": "bsb-psalms-95"
     }
    ],
    "customs": [
     {
      "h": "Kneeling in worship",
-     "t": "Bowing before the King."
+     "t": "Bowing before the King.",
+     "src": "tobd-Kneeling"
     },
     {
      "h": "The Venite",
-     "t": "Psalm 95 at morning prayer."
+     "t": "Psalm 95 at morning prayer.",
+     "src": "bsb-psalms-95"
     }
    ],
    "archaeology": [
     {
      "h": "Wadi Feiran",
-     "t": "The traditional Rephidim, an oasis valley in southern Sinai."
+     "t": "The traditional Rephidim, an oasis valley in southern Sinai.",
+     "src": "wiki-Wadi_Feiran"
     },
     {
      "h": "The Black Obelisk",
-     "t": "Shows Jehu of Israel bowing to the ground before Shalmaneser III."
+     "t": "Shows Jehu of Israel bowing to the ground before Shalmaneser III.",
+     "src": "tobd-BlackObelisk"
     }
    ],
    "discussion": "The warning is about “Today” (v.7). Where is God speaking to me today that I am tempted to put off?",
@@ -221,12 +227,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalms_Scroll.jpg",
    "caption": "Part of the Great Psalms Scroll (11Q5) from Qumran Cave 11, copied in the first half of the first century AD. More copies of the Psalms were found among the Dead Sea Scrolls than of any other book.",
-   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Moses.jpg",
    "caption": "The mountains of southern Sinai, the wilderness where Israel wandered. “do not harden your hearts as you did at Meribah, in the day at Massah in the wilderness” (Psalm 95:8).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Mohammed Moussa, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-95",
+   "timelineBible": "bsb-psalms-95",
+   "setting": "tobd-MassahandMeribah",
+   "custom": "tobd-Rephidim"
   }
  }
 }

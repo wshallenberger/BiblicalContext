@@ -136,27 +136,32 @@
    "history": [
     {
      "h": "The covenant with David",
-     "t": "Promised a king forever (2 Samuel 7)."
+     "t": "Promised a king forever (2 Samuel 7).",
+     "src": "tobd-CovenantofSalt"
     },
     {
      "h": "The going out",
-     "t": "The return from Babylon pictured as a joyful procession."
+     "t": "The return from Babylon pictured as a joyful procession.",
+     "src": "bsb-isaiah-55"
     }
    ],
    "customs": [
     {
      "h": "Water sellers",
-     "t": "Called out in the streets with skins of water."
+     "t": "Called out in the streets with skins of water.",
+     "src": "tobd-Water"
     },
     {
      "h": "Rain and snow",
-     "t": "Winter rains made the spring harvest possible."
+     "t": "Winter rains made the spring harvest possible.",
+     "src": "tobd-LatterRain"
     }
    ],
    "archaeology": [
     {
      "h": "Market weights and scales",
-     "t": "Used to weigh silver for buying in ancient markets."
+     "t": "Used to weigh silver for buying in ancient markets.",
+     "src": "tobd-WeightsandMeasures"
     },
     {
      "h": "Myrtle",
@@ -223,6 +228,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Myrtus_communis_buds.jpg",
    "caption": "Myrtle, a fragrant evergreen shrub of the hills of Israel, in bud. “Instead of the thornbush, a cypress will grow, and instead of the brier, a myrtle will spring up” (Isaiah 55:13).",
    "credit": "Photo: Júlio Reis, CC BY-SA 2.5 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-55",
+   "timelineBible": "bsb-isaiah-55",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-samuel-7"
   }
  }
 }

@@ -144,31 +144,37 @@
    "history": [
     {
      "h": "The temple vessels",
-     "t": "Returned by Cyrus (Ezra 1:7-11)."
+     "t": "Returned by Cyrus (Ezra 1:7-11).",
+     "src": "tobd-Temple"
     },
     {
      "h": "Runners",
-     "t": "Carried news of victory from the battlefield."
+     "t": "Carried news of victory from the battlefield.",
+     "src": "bsb-isaiah-52"
     }
    ],
    "customs": [
     {
      "h": "Watchmen",
-     "t": "Stood on the walls and announced who was coming."
+     "t": "Stood on the walls and announced who was coming.",
+     "src": "bsb-isaiah-52"
     },
     {
      "h": "Sprinkling",
-     "t": "Priests sprinkled blood or water to cleanse."
+     "t": "Priests sprinkled blood or water to cleanse.",
+     "src": "bsb-isaiah-52"
     }
    ],
    "archaeology": [
     {
      "h": "Jerusalem’s hills",
-     "t": "The city is ringed by higher ground to the east and south."
+     "t": "The city is ringed by higher ground to the east and south.",
+     "src": "tobd-Jerusalem"
     },
     {
      "h": "The Isaiah Scroll",
-     "t": "Has 52:13-53:12 complete, from about 125 BC."
+     "t": "Has 52:13-53:12 complete, from about 125 BC.",
+     "src": "wiki-Isaiah_Scroll"
     }
    ],
    "discussion": "“How beautiful on the mountains are the feet of those who bring good news” (v.7). Who brought the good news to me, and who could I bring it to?",
@@ -253,6 +259,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem._From_the_Mount_of_Olives._(NBY_440307).jpg",
    "caption": "Jerusalem from the Mount of Olives, a postcard of the early 1900s. Messengers came over these hills with news for the watchmen on the walls. “How beautiful on the mountains are the feet of those who bring good news…who say to Zion, ‘Your God reigns!’” (Isaiah 52:7).",
    "credit": "Raphael Tuck and Sons postcard (1900s), public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-52",
+   "timelineBible": "bsb-isaiah-52",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "bsb-ezra-1"
   }
  }
 }

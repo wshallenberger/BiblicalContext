@@ -224,31 +224,37 @@
    "history": [
     {
      "h": "The tribes after the exile",
-     "t": "Most returning exiles came from Judah, Benjamin and Levi (Ezra 1:5)."
+     "t": "Most returning exiles came from Judah, Benjamin and Levi (Ezra 1:5).",
+     "src": "bsb-ezra-1"
     },
     {
      "h": "Jerusalem rebuilt",
-     "t": "Nehemiah rebuilt the walls of Jerusalem in 445 BC (Nehemiah 6:15)."
+     "t": "Nehemiah rebuilt the walls of Jerusalem in 445 BC (Nehemiah 6:15).",
+     "src": "tobd-Jerusalem"
     }
    ],
    "customs": [
     {
      "h": "Tribal inheritance",
-     "t": "Land divided by lot among the tribes."
+     "t": "Land divided by lot among the tribes.",
+     "src": "tobd-Inheritance"
     },
     {
      "h": "City gates",
-     "t": "Gates named for places or groups."
+     "t": "Gates named for places or groups.",
+     "src": "bsb-ezekiel-48"
     },
     {
      "h": "New names",
-     "t": "A new name marks a new identity."
+     "t": "A new name marks a new identity.",
+     "src": "tobd-NamesSignificanceof"
     }
    ],
    "archaeology": [
     {
      "h": "Jerusalem’s gates",
-     "t": "Today’s Old City has eight gates in its Ottoman walls; Nehemiah 3 names about ten gates of his day."
+     "t": "Today’s Old City has eight gates in its Ottoman walls; Nehemiah 3 names about ten gates of his day.",
+     "src": "tobd-JerusalemNew"
     },
     {
      "h": "Tribal boundary lists",
@@ -353,6 +359,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem_panorama_early_twentieth_century.jpg",
    "caption": "Jerusalem in an early 20th-century panorama. Ezekiel never names the city of his vision; its gates bear the names of all the tribes: “the gates of the city will be named after the tribes of Israel” (Ezekiel 48:31).",
    "credit": "American Colony Photo Dept., public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-48",
+   "timelineBible": "bsb-ezekiel-48",
+   "setting": "tobd-EzekielBookof",
+   "custom": "bsb-ezekiel-48"
   }
  }
 }

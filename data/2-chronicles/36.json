@@ -176,43 +176,52 @@
    "history": [
     {
      "h": "Deportations",
-     "t": "605, 597 and 586 BC."
+     "t": "605, 597 and 586 BC.",
+     "src": "tobd-HoseaBookof"
     },
     {
      "h": "The fall of Babylon",
-     "t": "To Cyrus in 539 BC."
+     "t": "To Cyrus in 539 BC.",
+     "src": "tobd-BabylonBabylonia"
     },
     {
      "h": "Cyrus’s decree",
-     "t": "538 BC."
+     "t": "538 BC.",
+     "src": "tobd-CyrusCylinder"
     }
    ],
    "customs": [
     {
      "h": "Vassal kings renamed",
-     "t": "Eliakim became Jehoiakim (v.4)."
+     "t": "Eliakim became Jehoiakim (v.4).",
+     "src": "tobd-KingsBooksofFirstandSecond"
     },
     {
      "h": "Temple treasures as trophies",
-     "t": "Placed in the victor’s temple (v.7)."
+     "t": "Placed in the victor’s temple (v.7).",
+     "src": "tobd-Temple"
     },
     {
      "h": "Land Sabbaths",
-     "t": "Rest every seventh year."
+     "t": "Rest every seventh year.",
+     "src": "tobd-Sabbath"
     }
    ],
    "archaeology": [
     {
      "h": "The Babylonian Chronicle",
-     "t": "Records Nebuchadnezzar taking Jerusalem in 597 BC."
+     "t": "Records Nebuchadnezzar taking Jerusalem in 597 BC.",
+     "src": "wiki-Babylonian_Chronicles"
     },
     {
      "h": "The Cyrus Cylinder",
-     "t": "Cyrus’s policy of letting peoples return."
+     "t": "Cyrus’s policy of letting peoples return.",
+     "src": "tobd-CyrusCylinder"
     },
     {
      "h": "Burnt layers in Jerusalem",
-     "t": "Ash and arrowheads from 586 BC."
+     "t": "Ash and arrowheads from 586 BC.",
+     "src": "tobd-JerusalemNew"
     }
    ],
    "discussion": "Chronicles ends with “may he go up” (v.23). Where is God inviting me to go up and rebuild?",
@@ -315,6 +324,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_cuneiform_inscription_highlights_the_conquest_of_Jerusalem_and_the_surrender_of_Jehoiakim,_king_of_Judah,_in_597_BCE._From_Babylon,_Iraq.jpg",
    "caption": "The Babylonian Chronicle for 605-594 BC (British Museum), which records Nebuchadnezzar’s capture of Jerusalem in 597 BC. “In the spring, King Nebuchadnezzar summoned Jehoiachin and brought him to Babylon” (2 Chronicles 36:10).",
    "credit": "Photo: Osama Shukir Muhammed Amin, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-36",
+   "timelineBible": "bsb-2-chronicles-36",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "bsb-jeremiah-25"
   }
  }
 }

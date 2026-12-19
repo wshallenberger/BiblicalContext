@@ -168,25 +168,30 @@
    "history": [
     {
      "h": "Heaps for five months",
-     "t": "From the third to the seventh month."
+     "t": "From the third to the seventh month.",
+     "src": "bsb-2-chronicles-31"
     },
     {
      "h": "Azariah the chief priest",
-     "t": "Of the house of Zadok."
+     "t": "Of the house of Zadok.",
+     "src": "tobd-Azariah"
     }
    ],
    "customs": [
     {
      "h": "Firstfruits",
-     "t": "The first and best of the harvest."
+     "t": "The first and best of the harvest.",
+     "src": "tobd-Firstfruits"
     },
     {
      "h": "The tithe",
-     "t": "A tenth for the Levites."
+     "t": "A tenth for the Levites.",
+     "src": "tobd-TitheTithing"
     },
     {
      "h": "Temple storerooms",
-     "t": "Built to hold the gifts."
+     "t": "Built to hold the gifts.",
+     "src": "bsb-2-chronicles-31"
     }
    ],
    "archaeology": [
@@ -196,7 +201,8 @@
     },
     {
      "h": "The Arad shrine",
-     "t": "A sanctuary outside Jerusalem that went out of use."
+     "t": "A sanctuary outside Jerusalem that went out of use.",
+     "src": "tobd-AradPlace"
     }
    ],
    "discussion": "Hezekiah did everything “in order to seek his God” (v.21). What work could I do this week as a way of seeking God?",
@@ -266,6 +272,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PikiWiki_Israel_38200_Agriculture_in_Israel.JPG",
    "caption": "Ripe wheat in Israel in early summer. The people “generously provided the firstfruits of the grain, new wine, oil, and honey” (2 Chronicles 31:5).",
    "credit": "Photo: Zachi Dvira, CC BY 2.5 / PikiWiki Israel / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-31",
+   "timelineBible": "bsb-2-chronicles-31",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-numbers-18"
   }
  }
 }

@@ -176,25 +176,30 @@
    "history": [
     {
      "h": "Enemies on every side",
-     "t": "Samaria, Ammon, the Arabs and Ashdod."
+     "t": "Samaria, Ammon, the Arabs and Ashdod.",
+     "src": "bsb-nehemiah-4"
     },
     {
      "h": "The wall at half height",
-     "t": "The whole circuit joined (v.6)."
+     "t": "The whole circuit joined (v.6).",
+     "src": "bsb-nehemiah-4"
     }
    ],
    "customs": [
     {
      "h": "Mockery before an army",
-     "t": "Sanballat’s speech to the troops of Samaria."
+     "t": "Sanballat’s speech to the troops of Samaria.",
+     "src": "bsb-nehemiah-4"
     },
     {
      "h": "The horn signal",
-     "t": "To rally defenders along a long wall."
+     "t": "To rally defenders along a long wall.",
+     "src": "bsb-nehemiah-4"
     },
     {
      "h": "Sleeping in their clothes",
-     "t": "Ready through the night."
+     "t": "Ready through the night.",
+     "src": "tobd-Clothing"
     }
    ],
    "archaeology": [
@@ -301,6 +306,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_City_Walls_and_Tower_of_David_in_Jerusalem_(2019)_03.jpg",
    "caption": "The walls of Jerusalem’s Old City near the Tower of David (2019). Today’s walls are Ottoman, from the 1500s, on a different line from Nehemiah’s, but they show what a walled city meant. “So we rebuilt the wall until all of it was joined together up to half its height, for the people had a mind to work” (Nehemiah 4:6).",
    "credit": "Photo: Pudelek, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NehemiahBookof",
+   "audience": "tobd-NehemiahBookof",
+   "timelineImmediate": "bsb-nehemiah-4",
+   "timelineBible": "bsb-nehemiah-4",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-nehemiah-4"
   }
  }
 }

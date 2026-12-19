@@ -133,27 +133,32 @@
    "history": [
     {
      "h": "Penitential psalms",
-     "t": "The seventh and last."
+     "t": "The seventh and last.",
+     "src": "tobd-PsalmsBookof"
     },
     {
      "h": "David pursued",
-     "t": "Perhaps by Absalom (the Greek title says so)."
+     "t": "Perhaps by Absalom (the Greek title says so).",
+     "src": "tobd-David"
     }
    ],
    "customs": [
     {
      "h": "Morning hope",
-     "t": "Help expected at dawn."
+     "t": "Help expected at dawn.",
+     "src": "tobd-MorningStar"
     },
     {
      "h": "Stretched-out hands",
-     "t": "Prayer and longing."
+     "t": "Prayer and longing.",
+     "src": "tobd-Hand"
     }
    ],
    "archaeology": [
     {
      "h": "Cisterns",
-     "t": "Plastered cisterns stored rain for the long dry season."
+     "t": "Plastered cisterns stored rain for the long dry season.",
+     "src": "tobd-Cistern"
     },
     {
      "h": "Cracked earth",
@@ -220,6 +225,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Judea_1_by_David_Shankbone.jpg",
    "caption": "The dry hills of the Judean wilderness. “my soul thirsts for You like a parched land” (Psalm 143:6).",
    "credit": "David Shankbone, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-143",
+   "timelineBible": "bsb-psalms-143",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-psalms-143"
   }
  }
 }

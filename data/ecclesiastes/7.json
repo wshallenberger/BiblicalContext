@@ -200,21 +200,25 @@
    "history": [
     {
      "h": "Mourning customs",
-     "t": "Seven days of grief in the house of the dead."
+     "t": "Seven days of grief in the house of the dead.",
+     "src": "tobd-FuneralCustoms"
     },
     {
      "h": "Royal advisers",
-     "t": "Wise men stronger than rulers."
+     "t": "Wise men stronger than rulers.",
+     "src": "bsb-ecclesiastes-7"
     }
    ],
    "customs": [
     {
      "h": "Perfume",
-     "t": "Precious oil for feasts and burials."
+     "t": "Precious oil for feasts and burials.",
+     "src": "tobd-Perfume"
     },
     {
      "h": "Thorn fires",
-     "t": "Quick, noisy and soon gone."
+     "t": "Quick, noisy and soon gone.",
+     "src": "tobd-CamelsThorn"
     }
    ],
    "archaeology": [
@@ -224,7 +228,8 @@
     },
     {
      "h": "Ein Gedi",
-     "t": "An ancient perfume and balsam industry was based at Ein Gedi by the Dead Sea."
+     "t": "An ancient perfume and balsam industry was based at Ein Gedi by the Dead Sea.",
+     "src": "tobd-EnGedi"
     }
    ],
    "discussion": "“It is better to enter a house of mourning than a house of feasting” (v.2). What have times of grief taught me that good times never did?",
@@ -286,7 +291,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hezir_tomb.JPG",
    "caption": "The rock-cut tomb of the priestly family of Hezir in the Kidron Valley, Jerusalem (2nd century BC). “Man goes to his eternal home and mourners walk the streets” (Ecclesiastes 12:5).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Wikimedia Commons contributor, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EcclesiastesBookof",
+   "audience": "tobd-EcclesiastesBookof",
+   "timelineImmediate": "bsb-ecclesiastes-7",
+   "timelineBible": "bsb-ecclesiastes-7",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-genesis-50"
   }
  }
 }

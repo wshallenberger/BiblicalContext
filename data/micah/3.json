@@ -132,31 +132,37 @@
    "history": [
     {
      "h": "Hezekiah",
-     "t": "Repented after Micah’s warning, and Jerusalem was spared in 701 BC."
+     "t": "Repented after Micah’s warning, and Jerusalem was spared in 701 BC.",
+     "src": "tobd-Hezekiah"
     },
     {
      "h": "586 BC",
-     "t": "Babylon finally destroyed Jerusalem and the temple."
+     "t": "Babylon finally destroyed Jerusalem and the temple.",
+     "src": "tobd-Esarhaddon"
     }
    ],
    "customs": [
     {
      "h": "Gifts to prophets",
-     "t": "Payments that could corrupt the message."
+     "t": "Payments that could corrupt the message.",
+     "src": "bsb-micah-3"
     },
     {
      "h": "Divination",
-     "t": "Seeking hidden knowledge by signs."
+     "t": "Seeking hidden knowledge by signs.",
+     "src": "bsb-micah-3"
     },
     {
      "h": "Leaders at the gate",
-     "t": "Judges who heard cases."
+     "t": "Judges who heard cases.",
+     "src": "tobd-DungGate"
     }
    ],
    "archaeology": [
     {
      "h": "Hezekiah’s Jerusalem",
-     "t": "Hezekiah’s broad wall and tunnel show Jerusalem preparing for Assyria’s attack."
+     "t": "Hezekiah’s broad wall and tunnel show Jerusalem preparing for Assyria’s attack.",
+     "src": "tobd-Hezekiah"
     },
     {
      "h": "Bullae",
@@ -226,6 +232,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kefr_et_Tur,_the_village_on_the_summit_of_Olivet,_from_the_so-called_%22Crusaders%27_Field,%22_where_an_ox_and_an_ass_yoked_together_are_dragging_a_primitive_plough_(NYPL_b10607452-80316).jpg",
    "caption": "A primitive plough pulled by an ox and a donkey, in a 19th-century print. Micah warned that the holy city would become farmland. “Therefore, because of you, Zion will be plowed like a field” (Micah 3:12).",
    "credit": "Picturesque Palestine (1881), New York Public Library, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-MicahBookof",
+   "audience": "tobd-MicahBookof",
+   "timelineImmediate": "bsb-micah-3",
+   "timelineBible": "bsb-micah-3",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-1-samuel-9"
   }
  }
 }

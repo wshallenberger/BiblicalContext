@@ -276,21 +276,25 @@
    "history": [
     {
      "h": "The golden calf",
-     "t": "At Horeb (Exodus 32)."
+     "t": "At Horeb (Exodus 32).",
+     "src": "tobd-CalfGolden"
     },
     {
      "h": "Exile",
-     "t": "Scattered among the nations."
+     "t": "Scattered among the nations.",
+     "src": "tobd-KingsBooksofFirstandSecond"
     }
    ],
    "customs": [
     {
      "h": "Standing in the breach",
-     "t": "A defender filling a gap in the wall."
+     "t": "A defender filling a gap in the wall.",
+     "src": "bsb-psalms-106"
     },
     {
      "h": "Child sacrifice",
-     "t": "Condemned in the Law and the prophets."
+     "t": "Condemned in the Law and the prophets.",
+     "src": "bsb-psalms-106"
     }
    ],
    "archaeology": [
@@ -300,7 +304,8 @@
     },
     {
      "h": "The Valley of Hinnom",
-     "t": "The valley south of Jerusalem linked with child sacrifice to Molech."
+     "t": "The valley south of Jerusalem linked with child sacrifice to Molech.",
+     "src": "tobd-JehoshaphatValleyof"
     }
    ],
    "discussion": "“Yet He saved them for the sake of His name” (v.8). How does God’s mercy despite repeated failure change how I confess my own sin?",
@@ -401,7 +406,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Moses.jpg",
    "caption": "The granite mountains around Jebel Musa, the traditional Mount Sinai (Horeb). “At Horeb they made a calf and worshiped a molten image” (Psalm 106:19).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Mohammed Moussa, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-106",
+   "timelineBible": "bsb-psalms-106",
+   "setting": "tobd-MountSinai",
+   "custom": "bsb-2-kings-23"
   }
  }
 }

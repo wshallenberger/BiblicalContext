@@ -188,27 +188,32 @@
    "history": [
     {
      "h": "Farmers and herders",
-     "t": "Two ways of life side by side."
+     "t": "Two ways of life side by side.",
+     "src": "bsb-genesis-4"
     },
     {
      "h": "Bronze and iron",
-     "t": "Tubal-cain forges tools of both."
+     "t": "Tubal-cain forges tools of both.",
+     "src": "tobd-MineralsandMetals"
     }
    ],
    "customs": [
     {
      "h": "Firstborn offerings",
-     "t": "The best of the flock belonged to God."
+     "t": "The best of the flock belonged to God.",
+     "src": "tobd-OfferingsandSacrifices"
     },
     {
      "h": "Blood vengeance",
-     "t": "A clan avenged its dead."
+     "t": "A clan avenged its dead.",
+     "src": "tobd-AvengerofBlood"
     }
    ],
    "archaeology": [
     {
      "h": "Early cities",
-     "t": "Walled towns like Jericho appear thousands of years before writing."
+     "t": "Walled towns like Jericho appear thousands of years before writing.",
+     "src": "tobd-LeviticalCities"
     },
     {
      "h": "The lyre and pipe",
@@ -286,6 +291,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Judea_1_by_David_Shankbone.jpg",
    "caption": "Bare hills of the Judean desert. After Cain killed his brother, God told him, “When you till the ground, it will no longer yield its produce to you. You will be a fugitive and a wanderer on the earth” (Genesis 4:12).",
    "credit": "David Shankbone, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-4",
+   "timelineBible": "bsb-genesis-4",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-exodus-13"
   }
  }
 }

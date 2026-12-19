@@ -192,31 +192,37 @@
    "history": [
     {
      "h": "Uriah the Hittite",
-     "t": "One of David’s thirty mighty men."
+     "t": "One of David’s thirty mighty men.",
+     "src": "tobd-Uriah"
     },
     {
      "h": "Eliam and Ahithophel",
-     "t": "Bathsheba’s father and grandfather."
+     "t": "Bathsheba’s father and grandfather.",
+     "src": "tobd-Eliam"
     }
    ],
    "customs": [
     {
      "h": "The season of war",
-     "t": "Kings campaigned in spring."
+     "t": "Kings campaigned in spring.",
+     "src": "tobd-WarHoly"
     },
     {
      "h": "Flat roofs",
-     "t": "Places to walk, sleep and work."
+     "t": "Places to walk, sleep and work.",
+     "src": "bsb-2-samuel-11"
     },
     {
      "h": "Soldiers’ abstinence",
-     "t": "Men on campaign kept apart from their wives."
+     "t": "Men on campaign kept apart from their wives.",
+     "src": "bsb-2-samuel-11"
     }
    ],
    "archaeology": [
     {
      "h": "Rabbah’s walls",
-     "t": "The Amman Citadel stands on the ancient acropolis."
+     "t": "The Amman Citadel stands on the ancient acropolis.",
+     "src": "tobd-RabbahoftheAmmonites"
     },
     {
      "h": "Iron Age houses",
@@ -302,6 +308,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amman_Citadel.jpg",
    "caption": "The Citadel hill of Amman, ancient Rabbah of the Ammonites, above the modern city. Uriah was placed “at the front of the fiercest battle” (2 Samuel 11:15) against these walls.",
    "credit": "Photo: David Bjorgen, CC BY 2.5 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-samuel-11",
+   "timelineBible": "bsb-2-samuel-11",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-1-samuel-21"
   }
  }
 }

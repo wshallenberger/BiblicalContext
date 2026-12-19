@@ -168,31 +168,37 @@
    "history": [
     {
      "h": "Phoenician slave trade",
-     "t": "Tyre and Sidon traded captives across the Mediterranean (Ezekiel 27:13)."
+     "t": "Tyre and Sidon traded captives across the Mediterranean (Ezekiel 27:13).",
+     "src": "bsb-ezekiel-27"
     },
     {
      "h": "Greeks",
-     "t": "Ionian Greeks are named in Assyrian records from the 8th century BC."
+     "t": "Ionian Greeks are named in Assyrian records from the 8th century BC.",
+     "src": "tobd-GreekLanguage"
     }
    ],
    "customs": [
     {
      "h": "Plowshares",
-     "t": "Iron blades that could be reforged as weapons."
+     "t": "Iron blades that could be reforged as weapons.",
+     "src": "bsb-joel-3"
     },
     {
      "h": "Winepress",
-     "t": "Grapes trodden by foot in a rock-cut vat."
+     "t": "Grapes trodden by foot in a rock-cut vat.",
+     "src": "tobd-Winepress"
     },
     {
      "h": "Casting lots",
-     "t": "Captives divided among victors by lot."
+     "t": "Captives divided among victors by lot.",
+     "src": "tobd-LotsCastingof"
     }
    ],
    "archaeology": [
     {
      "h": "Kidron tombs",
-     "t": "Monumental tombs of the 1st century BC line the Kidron, the traditional Valley of Jehoshaphat."
+     "t": "Monumental tombs of the 1st century BC line the Kidron, the traditional Valley of Jehoshaphat.",
+     "src": "tobd-Kidron"
     },
     {
      "h": "Winepresses",
@@ -329,6 +335,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kidron_Valley_and_Surrounding_Landscape_East_of_Jerusalem.jpg",
    "caption": "The Kidron Valley between the Old City of Jerusalem and the Mount of Olives (2003). Since early times it has been called the Valley of Jehoshaphat. “Multitudes, multitudes in the valley of decision!” (Joel 3:14).",
    "credit": "Photo: Yong Woo Park, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JoelBookof",
+   "audience": "tobd-JoelBookof",
+   "timelineImmediate": "bsb-joel-3",
+   "timelineBible": "bsb-joel-3",
+   "setting": "tobd-JoelBookof",
+   "custom": "bsb-ezekiel-27"
   }
  }
 }

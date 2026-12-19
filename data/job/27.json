@@ -176,27 +176,32 @@
    "history": [
     {
      "h": "Oaths",
-     "t": "“As God lives” staked one’s life on the truth."
+     "t": "“As God lives” staked one’s life on the truth.",
+     "src": "tobd-Oath"
     },
     {
      "h": "Field huts",
-     "t": "Watchmen guarded crops from flimsy booths."
+     "t": "Watchmen guarded crops from flimsy booths.",
+     "src": "bsb-job-27"
     }
    ],
    "customs": [
     {
      "h": "Clapping and hissing",
-     "t": "Gestures of scorn at someone’s fall."
+     "t": "Gestures of scorn at someone’s fall.",
+     "src": "bsb-job-27"
     },
     {
      "h": "A moth’s cocoon",
-     "t": "A picture of a house that will not last."
+     "t": "A picture of a house that will not last.",
+     "src": "bsb-job-27"
     }
    ],
    "archaeology": [
     {
      "h": "Watchtowers",
-     "t": "Stone field towers and booths dot the hills of Judea."
+     "t": "Stone field towers and booths dot the hills of Judea.",
+     "src": "tobd-Watchtower"
     },
     {
      "h": "Wardrobes",
@@ -263,6 +268,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Petra_in_Transjordan._Mountains_of_Edom_and_the_%27Arabah_Plain_LOC_matpc.01688.jpg",
    "caption": "The mountains of Edom and the Arabah plain from Petra, about 1900 (Matson Photograph Collection, Library of Congress).",
    "credit": "Matson Photograph Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-27",
+   "timelineBible": "bsb-job-27",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-isaiah-1"
   }
  }
 }

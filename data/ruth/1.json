@@ -181,39 +181,47 @@
    "history": [
     {
      "h": "The days of the judges",
-     "t": "Israel without a king, a time of chaos (Judges 21:25)."
+     "t": "Israel without a king, a time of chaos (Judges 21:25).",
+     "src": "bsb-judges-21"
     },
     {
      "h": "Moab and Israel",
-     "t": "Neighbors and old enemies, from Balaam to Eglon."
+     "t": "Neighbors and old enemies, from Balaam to Eglon.",
+     "src": "tobd-MoabMoabites"
     },
     {
      "h": "A date",
-     "t": "Three generations before David, about 1100 BC."
+     "t": "Three generations before David, about 1100 BC.",
+     "src": "tobd-ChroniclesBooksofFirstandSecond"
     }
    ],
    "customs": [
     {
      "h": "Widows",
-     "t": "Without a husband or son, a widow had no one to provide for her."
+     "t": "Without a husband or son, a widow had no one to provide for her.",
+     "src": "tobd-Widow"
     },
     {
      "h": "Sending them home",
-     "t": "To their mothers’ houses, to marry again."
+     "t": "To their mothers’ houses, to marry again.",
+     "src": "bsb-ruth-1"
     },
     {
      "h": "Names",
-     "t": "Naomi means pleasant; Mara means bitter."
+     "t": "Naomi means pleasant; Mara means bitter.",
+     "src": "tobd-NamesSignificanceof"
     }
    ],
    "archaeology": [
     {
      "h": "The Mesha Stele",
-     "t": "A Moabite king’s inscription, about 840 BC."
+     "t": "A Moabite king’s inscription, about 840 BC.",
+     "src": "tobd-MeshaPerson"
     },
     {
      "h": "Rachel’s Tomb",
-     "t": "A shrine on the road just north of Bethlehem."
+     "t": "A shrine on the road just north of Bethlehem.",
+     "src": "tobd-Rachel"
     }
    ],
    "discussion": "“Your people will be my people, and your God will be my God” (v.16). What did Ruth give up, and what did she gain? What would it look like for me to belong to God with that kind of loyalty?",
@@ -310,6 +318,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dead_Sea_and_Mountains_of_Moab_from_wilderness_of_Judea_LOC_matpc.05367.jpg",
    "caption": "The Dead Sea and the mountains of Moab seen from the wilderness of Judea (Matson Collection, early 20th century). When famine struck Bethlehem, Elimelech took his family over to the highlands on the far side: they “went to reside in the land of Moab” (Ruth 1:1).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-RuthBookof",
+   "audience": "tobd-RuthBookof",
+   "timelineImmediate": "bsb-ruth-1",
+   "timelineBible": "bsb-ruth-1",
+   "setting": "tobd-RuthBookof",
+   "custom": "bsb-genesis-19"
   }
  }
 }

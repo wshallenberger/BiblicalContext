@@ -172,31 +172,37 @@
    "history": [
     {
      "h": "Sennacherib’s campaign",
-     "t": "His annals claim 46 walled towns of Judah."
+     "t": "His annals claim 46 walled towns of Judah.",
+     "src": "tobd-Sennacherib"
     },
     {
      "h": "The fall of Lachish",
-     "t": "Shown on the walls of his palace at Nineveh."
+     "t": "Shown on the walls of his palace at Nineveh.",
+     "src": "tobd-Lachish"
     }
    ],
    "customs": [
     {
      "h": "Aramaic and Hebrew",
-     "t": "Diplomats spoke Aramaic; the people spoke Hebrew."
+     "t": "Diplomats spoke Aramaic; the people spoke Hebrew.",
+     "src": "tobd-Aramaic"
     },
     {
      "h": "Torn clothes",
-     "t": "A sign of grief and alarm."
+     "t": "A sign of grief and alarm.",
+     "src": "bsb-isaiah-36"
     }
    ],
    "archaeology": [
     {
      "h": "The Taylor Prism",
-     "t": "Sennacherib’s annals tell of Hezekiah shut up in Jerusalem."
+     "t": "Sennacherib’s annals tell of Hezekiah shut up in Jerusalem.",
+     "src": "wiki-Sennacherib's_Annals"
     },
     {
      "h": "The Lachish reliefs",
-     "t": "Show the siege and the captives led away."
+     "t": "Show the siege and the captives led away.",
+     "src": "tobd-LachishLetters"
     }
    ],
    "discussion": "“What is the basis of this confidence of yours?” (v.4). If someone asked me that question in a crisis, what would my honest answer be?",
@@ -288,6 +294,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Taylor_Prism,_British_Museum.jpg",
    "caption": "The Taylor Prism (British Museum), a six-sided clay prism with the annals of Sennacherib, written about 691 BC. It tells of his campaign of 701 BC: he took 46 walled cities of Judah and shut up Hezekiah in Jerusalem ‘like a bird in a cage.’ Isaiah: “Sennacherib king of Assyria attacked and captured all the fortified cities of Judah” (Isaiah 36:1).",
    "credit": "Photo: Gary Todd, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-36",
+   "timelineBible": "bsb-isaiah-36",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "tobd-KingsBooksofFirstandSecond"
   }
  }
 }

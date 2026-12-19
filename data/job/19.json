@@ -200,31 +200,37 @@
    "history": [
     {
      "h": "The go’el",
-     "t": "A kinsman who redeemed land, freed slaves and avenged blood."
+     "t": "A kinsman who redeemed land, freed slaves and avenged blood.",
+     "src": "bsb-job-19"
     },
     {
      "h": "Siege ramps",
-     "t": "Armies built earth ramps against city walls."
+     "t": "Armies built earth ramps against city walls.",
+     "src": "bsb-job-19"
     }
    ],
    "customs": [
     {
      "h": "Inscriptions",
-     "t": "Letters chiseled in stone and filled with lead."
+     "t": "Letters chiseled in stone and filled with lead.",
+     "src": "tobd-Inscriptions"
     },
     {
      "h": "Family duty",
-     "t": "Kin were bound to help one another."
+     "t": "Kin were bound to help one another.",
+     "src": "tobd-FamilyLifeandRelations"
     }
    ],
    "archaeology": [
     {
      "h": "The Behistun inscription",
-     "t": "Darius carved his words high on a cliff in Iran (about 520 BC)."
+     "t": "Darius carved his words high on a cliff in Iran (about 520 BC).",
+     "src": "tobd-Inscriptions"
     },
     {
      "h": "Lachish siege ramp",
-     "t": "An Assyrian siege ramp from 701 BC still stands at Lachish."
+     "t": "An Assyrian siege ramp from 701 BC still stands at Lachish.",
+     "src": "tobd-LachishLetters"
     }
    ],
    "discussion": "From his lowest point Job says, “I know that my Redeemer lives” (v.25). What do I know about God that I can hold on to when everything else is gone?",
@@ -281,12 +287,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Blake_-_Book_of_Job,_Plate_17,_The_Vision_of_Christ_-_B1978.43.1519_-_Yale_Center_for_British_Art.jpg",
    "caption": "The Vision of Christ, by William Blake (1825, Plate 17). Blake pictures Job’s words, “My ears had heard of You, but now my eyes have seen You” (Job 42:5), as a vision of God in the form of Christ.",
-   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 17, Yale Center for British Art, public domain / Wikimedia Commons"
+   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 17, Yale Center for British Art, CC0 / Wikimedia Commons"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Siq,_Petra,_Jordan5.jpg",
    "caption": "The Siq, the narrow gorge into Petra in the mountains of Edom. “He has blocked my way so I cannot pass” (Job 19:8).",
    "credit": "Photo: Diego Delso, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-19",
+   "timelineBible": "bsb-job-19",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-leviticus-25"
   }
  }
 }

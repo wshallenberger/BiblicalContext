@@ -212,35 +212,42 @@
    "history": [
     {
      "h": "Two rebels",
-     "t": "Judah and Ammon both plotted against Babylon (Jeremiah 27:3)."
+     "t": "Judah and Ammon both plotted against Babylon (Jeremiah 27:3).",
+     "src": "bsb-jeremiah-27"
     },
     {
      "h": "Rabbah",
-     "t": "Babylon dealt with Ammon about 582 BC, when Josephus says Nebuchadnezzar campaigned against Ammon and Moab."
+     "t": "Babylon dealt with Ammon about 582 BC, when Josephus says Nebuchadnezzar campaigned against Ammon and Moab.",
+     "src": "tobd-RabbahoftheAmmonites"
     }
    ],
    "customs": [
     {
      "h": "Belomancy",
-     "t": "Drawing marked arrows from a quiver."
+     "t": "Drawing marked arrows from a quiver.",
+     "src": "bsb-ezekiel-21"
     },
     {
      "h": "Teraphim",
-     "t": "Household gods consulted for guidance."
+     "t": "Household gods consulted for guidance.",
+     "src": "tobd-Teraphim"
     },
     {
      "h": "Liver omens",
-     "t": "Reading the shape of a sheep’s liver."
+     "t": "Reading the shape of a sheep’s liver.",
+     "src": "tobd-Liver"
     }
    ],
    "archaeology": [
     {
      "h": "Clay liver models",
-     "t": "Clay models of sheep livers, marked with omens, have been found at Babylon, Mari and Hazor."
+     "t": "Clay models of sheep livers, marked with omens, have been found at Babylon, Mari and Hazor.",
+     "src": "tobd-Liver"
     },
     {
      "h": "Babylonian omen collections",
-     "t": "Long omen series such as Barutu list thousands of liver signs and their meanings."
+     "t": "Long omen series such as Barutu list thousands of liver signs and their meanings.",
+     "src": "wiki-Babylonian_astrology"
     }
    ],
    "discussion": "The crown would stay empty “until the arrival of Him to whom it belongs” (v.27). How does it help in dark times to know God keeps His promises even when they seem lost?",
@@ -324,6 +331,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Inscribed_model_of_a_sheep_liver_-_BM.jpg",
    "caption": "A clay model of a sheep’s liver inscribed with omens, used to teach Babylonian diviners (Old Babylonian period, probably from Sippar, British Museum). At the crossroads the king of Babylon “shakes the arrows, he consults the idols, he examines the liver” (Ezekiel 21:21).",
    "credit": "Photo: Zunkir, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-21",
+   "timelineBible": "bsb-ezekiel-21",
+   "setting": "tobd-RabbahoftheAmmonites",
+   "custom": "bsb-ezekiel-21"
   }
  }
 }

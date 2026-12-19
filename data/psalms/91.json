@@ -148,21 +148,25 @@
    "history": [
     {
      "h": "Plague in Israel",
-     "t": "Like the plague after David’s census (2 Samuel 24)."
+     "t": "Like the plague after David’s census (2 Samuel 24).",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     },
     {
      "h": "Temptation of Jesus",
-     "t": "Satan quotes vv.11-12."
+     "t": "Satan quotes vv.11-12.",
+     "src": "bsb-psalms-91"
     }
    ],
    "customs": [
     {
      "h": "Fowlers’ traps",
-     "t": "Nets and snares for birds."
+     "t": "Nets and snares for birds.",
+     "src": "tobd-Fowler"
     },
     {
      "h": "Night prayers",
-     "t": "Recited for protection."
+     "t": "Recited for protection.",
+     "src": "tobd-LordsPrayerthe"
     }
    ],
    "archaeology": [
@@ -229,12 +233,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalms_Scroll.jpg",
    "caption": "Part of the Great Psalms Scroll (11Q5) from Qumran Cave 11, copied in the first half of the first century AD. More copies of the Psalms were found among the Dead Sea Scrolls than of any other book.",
-   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Roman_siege_ramp_seen_from_the_hilltop,_Masada_(15444361849).jpg",
    "caption": "The view down from the fortress of Masada above the Dead Sea. Its name comes from metsudah, the word for “fortress” in Psalm 91:2: “You are my refuge and my fortress, my God, in whom I trust.”",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Carole Raddato, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-91",
+   "timelineBible": "bsb-psalms-91",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-amos-3"
   }
  }
 }

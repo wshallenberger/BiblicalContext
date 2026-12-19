@@ -212,31 +212,37 @@
    "history": [
     {
      "h": "375 sayings",
-     "t": "The collection runs to 22:16."
+     "t": "The collection runs to 22:16.",
+     "src": "tobd-IAmSayings"
     },
     {
      "h": "Solomon’s fame",
-     "t": "His wisdom drew visitors from far away."
+     "t": "His wisdom drew visitors from far away.",
+     "src": "tobd-SolomonPerson"
     }
    ],
    "customs": [
     {
      "h": "Harvest time",
-     "t": "Every hand was needed in the field."
+     "t": "Every hand was needed in the field.",
+     "src": "tobd-Alms"
     },
     {
      "h": "Oral wisdom",
-     "t": "Short sayings were memorized and repeated."
+     "t": "Short sayings were memorized and repeated.",
+     "src": "tobd-WisdomLiterature"
     }
    ],
    "archaeology": [
     {
      "h": "The Gezer calendar",
-     "t": "A 10th-century BC limestone tablet, perhaps a student’s writing exercise, lists the farming months."
+     "t": "A 10th-century BC limestone tablet, perhaps a student’s writing exercise, lists the farming months.",
+     "src": "tobd-Gezer"
     },
     {
      "h": "Ostraca",
-     "t": "Notes on potsherds show reading and writing in Israel’s towns."
+     "t": "Notes on potsherds show reading and writing in Israel’s towns.",
+     "src": "wiki-Ostracon"
     }
    ],
    "discussion": "Almost half of chapter 10 is about speech. Which of these sayings about the tongue do I most need this week?",
@@ -303,6 +309,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_Mount_(Aerial_view,_2007)_01.jpg",
    "caption": "The Temple Mount in Jerusalem from the air. Solomon built the first Temple on this hill (1 Kings 6), in the city where his proverbs were first collected.",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ProverbsBookof",
+   "audience": "tobd-ProverbsBookof",
+   "timelineImmediate": "bsb-proverbs-10",
+   "timelineBible": "bsb-proverbs-10",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-proverbs-10"
   }
  }
 }

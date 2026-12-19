@@ -136,35 +136,42 @@
    "history": [
     {
      "h": "Daniel’s old age",
-     "t": "Daniel was taken to Babylon as a youth in 605 BC; this vision came about 70 years later."
+     "t": "Daniel was taken to Babylon as a youth in 605 BC; this vision came about 70 years later.",
+     "src": "tobd-DanielAdditionsto"
     },
     {
      "h": "Resurrection hope",
-     "t": "By the time of Jesus most Jews, especially Pharisees, believed in the resurrection of the dead."
+     "t": "By the time of Jesus most Jews, especially Pharisees, believed in the resurrection of the dead.",
+     "src": "tobd-Hope"
     }
    ],
    "customs": [
     {
      "h": "Sealing books",
-     "t": "Closing a scroll to keep it until its time."
+     "t": "Closing a scroll to keep it until its time.",
+     "src": "tobd-RevelationBookof"
     },
     {
      "h": "Swearing with raised hands",
-     "t": "A solemn oath to heaven."
+     "t": "A solemn oath to heaven.",
+     "src": "bsb-daniel-12"
     },
     {
      "h": "Sleep as death",
-     "t": "The dead pictured as sleepers."
+     "t": "The dead pictured as sleepers.",
+     "src": "tobd-Sleep"
     }
    ],
    "archaeology": [
     {
      "h": "The Tomb of Daniel",
-     "t": "A shrine at Shush (Susa) in Iran has honoured Daniel’s tomb since at least the 12th century, when Benjamin of Tudela described it."
+     "t": "A shrine at Shush (Susa) in Iran has honoured Daniel’s tomb since at least the 12th century, when Benjamin of Tudela described it.",
+     "src": "wiki-Tomb_of_Daniel"
     },
     {
      "h": "The book of Daniel at Qumran",
-     "t": "The Dead Sea Scrolls include fragments of all twelve chapters."
+     "t": "The Dead Sea Scrolls include fragments of all twelve chapters.",
+     "src": "tobd-DanielBookof"
     }
    ],
    "discussion": "Daniel admitted, “I heard, but I did not understand” (v.8), and was told to go on his way. How can I live faithfully when I don’t understand everything about the future?",
@@ -243,6 +250,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tomb_of_Daniel_-_Susa_-Iran.jpg",
    "caption": "The shrine of the Tomb of Daniel at Shush (Susa) in Iran, honoured by Jews and Muslims for centuries. The book ends with a promise to the old prophet: “You will rest, and will arise to your inheritance at the end of the days” (Daniel 12:13).",
    "credit": "Photo: Sadeq rashidi fard, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DanielBookof",
+   "audience": "tobd-DanielBookof",
+   "timelineImmediate": "bsb-daniel-12",
+   "timelineBible": "bsb-daniel-12",
+   "setting": "tobd-Susa",
+   "custom": "bsb-genesis-3"
   }
  }
 }

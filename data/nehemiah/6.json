@@ -164,31 +164,37 @@
     },
     {
      "h": "Tobiah’s marriage ties",
-     "t": "Links with leading families in Judah."
+     "t": "Links with leading families in Judah.",
+     "src": "tobd-Tobiah"
     }
    ],
    "customs": [
     {
      "h": "An unsealed letter",
-     "t": "Meant to be read along the way."
+     "t": "Meant to be read along the way.",
+     "src": "tobd-EphesiansLettertothe"
     },
     {
      "h": "Hired prophets",
-     "t": "Paid to give a false word."
+     "t": "Paid to give a false word.",
+     "src": "tobd-ProphetsFalse"
     },
     {
      "h": "Sanctuary in the temple",
-     "t": "Forbidden to a layman."
+     "t": "Forbidden to a layman.",
+     "src": "tobd-Temple"
     }
    ],
    "archaeology": [
     {
      "h": "The Elephantine papyri",
-     "t": "Name Sanballat as governor of Samaria and his sons Delaiah and Shelemiah."
+     "t": "Name Sanballat as governor of Samaria and his sons Delaiah and Shelemiah.",
+     "src": "tobd-ElephantinePapyri"
     },
     {
      "h": "The Tobiad estate",
-     "t": "The family’s later palace stands at Iraq al-Amir in Jordan, with ‘Tobiah’ carved in the rock."
+     "t": "The family’s later palace stands at Iraq al-Amir in Jordan, with ‘Tobiah’ carved in the rock.",
+     "src": "wiki-Tobiads"
     }
    ],
    "discussion": "“I am doing a great work and cannot come down” (v.3). What invitations do I need to decline to stay with what God has given me?",
@@ -281,6 +287,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Walls_of_Jerusalem_viewing_north.jpg",
    "caption": "Looking along the walls of Jerusalem’s Old City (2022). “So the wall was completed in fifty-two days, on the twenty-fifth of Elul” (Nehemiah 6:15).",
    "credit": "Photo: DGtal, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NehemiahBookof",
+   "audience": "tobd-NehemiahBookof",
+   "timelineImmediate": "bsb-nehemiah-6",
+   "timelineBible": "bsb-nehemiah-6",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-ezra-4"
   }
  }
 }

@@ -200,21 +200,25 @@
     },
     {
      "h": "Return and reunion",
-     "t": "The returning exiles saw themselves as all Israel, offering twelve sacrifices for the twelve tribes (Ezra 6:17)."
+     "t": "The returning exiles saw themselves as all Israel, offering twelve sacrifices for the twelve tribes (Ezra 6:17).",
+     "src": "bsb-ezra-6"
     }
    ],
    "customs": [
     {
      "h": "Unburied bones",
-     "t": "The worst shame for the dead."
+     "t": "The worst shame for the dead.",
+     "src": "bsb-ezekiel-37"
     },
     {
      "h": "Breath and spirit",
-     "t": "One Hebrew word for both."
+     "t": "One Hebrew word for both.",
+     "src": "tobd-SpiritofGod"
     },
     {
      "h": "Writing on rods",
-     "t": "Names of tribes on staffs."
+     "t": "Names of tribes on staffs.",
+     "src": "bsb-ezekiel-37"
     }
    ],
    "archaeology": [
@@ -224,7 +228,8 @@
     },
     {
      "h": "The Knesset Menorah",
-     "t": "A modern bronze menorah in Jerusalem shows this vision among scenes of Jewish history."
+     "t": "A modern bronze menorah in Jerusalem shows this vision among scenes of Jewish history.",
+     "src": "wiki-Knesset_Menorah"
     }
    ],
    "discussion": "God asked, “Son of man, can these bones come to life?” (v.3). What in my life or church feels like dry bones, and what would it mean to speak God’s word to it?",
@@ -306,6 +311,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Knesset_Menorah_Hazon_P5200014.JPG",
    "caption": "A panel of the Knesset Menorah in Jerusalem, Benno Elkan’s bronze of scenes from Jewish history (1956), showing Ezekiel’s vision of the dry bones. “Dry bones, hear the word of the LORD!” (Ezekiel 37:4).",
    "credit": "Photo: Deror avi, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-37",
+   "timelineBible": "bsb-ezekiel-37",
+   "setting": "tobd-EzekielBookof",
+   "custom": "tobd-SpiritofGod"
   }
  }
 }

@@ -176,31 +176,37 @@
    "history": [
     {
      "h": "Court officials",
-     "t": "Cupbearers and bakers served in Pharaoh’s household."
+     "t": "Cupbearers and bakers served in Pharaoh’s household.",
+     "src": "tobd-CourtsandTrials"
     },
     {
      "h": "Birthday feasts",
-     "t": "Royal celebrations brought pardons and punishments."
+     "t": "Royal celebrations brought pardons and punishments.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     }
    ],
    "customs": [
     {
      "h": "Dreams",
-     "t": "Egyptians kept books for interpreting dreams."
+     "t": "Egyptians kept books for interpreting dreams.",
+     "src": "tobd-Dreams"
     },
     {
      "h": "Shaving",
-     "t": "Egyptians were clean-shaven; Joseph shaves before meeting Pharaoh in chapter 41."
+     "t": "Egyptians were clean-shaven; Joseph shaves before meeting Pharaoh in chapter 41.",
+     "src": "bsb-genesis-40"
     }
    ],
    "archaeology": [
     {
      "h": "Dream book",
-     "t": "Papyrus Chester Beatty III lists dreams and their meanings."
+     "t": "Papyrus Chester Beatty III lists dreams and their meanings.",
+     "src": "tobd-DanielBookof"
     },
     {
      "h": "Meketre’s models",
-     "t": "Tomb models show Egyptian bakers and brewers at work."
+     "t": "Tomb models show Egyptian bakers and brewers at work.",
+     "src": "wiki-Meketre"
     }
    ],
    "discussion": "Joseph asked to be remembered and was forgotten for two more years (vv.14, 23). How do I keep doing faithful work when the people I helped forget me?",
@@ -266,6 +272,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Model_Bakery_and_Brewery_from_the_Tomb_of_Meketre_MET_DT208237.jpg",
    "caption": "A model bakery and brewery from the tomb of Meketre (about 1981-1975 BC, Metropolitan Museum of Art). Pharaoh’s chief baker dreamed of three baskets of “all sorts of baked goods for Pharaoh” on his head (Genesis 40:17).",
    "credit": "Metropolitan Museum of Art, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-40",
+   "timelineBible": "bsb-genesis-40",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-nehemiah-1"
   }
  }
 }

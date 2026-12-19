@@ -234,31 +234,37 @@
    "history": [
     {
      "h": "The ark’s journeys",
-     "t": "From Sinai to Zion."
+     "t": "From Sinai to Zion.",
+     "src": "tobd-ArkoftheCovenant"
     },
     {
      "h": "Canaanite poetry",
-     "t": "‘Rider on the clouds.’"
+     "t": "‘Rider on the clouds.’",
+     "src": "tobd-PoetryBiblical"
     }
    ],
    "customs": [
     {
      "h": "Victory processions",
-     "t": "Captives and tribute."
+     "t": "Captives and tribute.",
+     "src": "bsb-psalms-68"
     },
     {
      "h": "Tambourines",
-     "t": "Women celebrating victory."
+     "t": "Women celebrating victory.",
+     "src": "bsb-psalms-68"
     }
    ],
    "archaeology": [
     {
      "h": "Ugaritic texts",
-     "t": "Call Baal ‘rider on the clouds.’"
+     "t": "Call Baal ‘rider on the clouds.’",
+     "src": "wiki-Ugaritic_texts"
     },
     {
      "h": "Kuntillet Ajrud",
-     "t": "An 8th-century BC Sinai way station with inscriptions naming YHWH of Teman."
+     "t": "An 8th-century BC Sinai way station with inscriptions naming YHWH of Teman.",
+     "src": "wiki-Kuntillet_Ajrud_inscriptions"
     }
    ],
    "discussion": "God is “a father of the fatherless” (v.5). Who around me lacks a family, and “God settles the lonely in families” (v.6): how might He want to do that through me?",
@@ -341,12 +347,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalms_Scroll.jpg",
    "caption": "Part of the Great Psalms Scroll (11Q5) from Qumran Cave 11, copied in the first half of the first century AD. More copies of the Psalms were found among the Dead Sea Scrolls than of any other book.",
-   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Moses.jpg",
    "caption": "The view from the summit of Jebel Musa, the traditional Mount Sinai. “The earth shook and the heavens poured down rain before God, the One on Sinai” (Psalm 68:8).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Mohammed Moussa, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-68",
+   "timelineBible": "bsb-psalms-68",
+   "setting": "tobd-MountSinai",
+   "custom": "bsb-exodus-15"
   }
  }
 }

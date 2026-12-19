@@ -164,25 +164,30 @@
    "history": [
     {
      "h": "Babylon’s fall",
-     "t": "Cyrus of Persia took Babylon in 539 BC."
+     "t": "Cyrus of Persia took Babylon in 539 BC.",
+     "src": "tobd-BabylonBabylonia"
     },
     {
      "h": "Luther",
-     "t": "Habakkuk 2:4, through Romans 1:17, shaped Martin Luther’s understanding of grace."
+     "t": "Habakkuk 2:4, through Romans 1:17, shaped Martin Luther’s understanding of grace.",
+     "src": "bsb-habakkuk-2"
     }
    ],
    "customs": [
     {
      "h": "Watchman",
-     "t": "A guard on the wall looking for news."
+     "t": "A guard on the wall looking for news.",
+     "src": "tobd-Watchman"
     },
     {
      "h": "Public tablets",
-     "t": "Messages written large for all to read."
+     "t": "Messages written large for all to read.",
+     "src": "tobd-AmarnaTablets"
     },
     {
      "h": "Gold-plated idols",
-     "t": "Wooden images covered with metal."
+     "t": "Wooden images covered with metal.",
+     "src": "tobd-IdolsIdolatry"
     }
    ],
    "archaeology": [
@@ -192,7 +197,8 @@
     },
     {
      "h": "Dead Sea Scrolls",
-     "t": "A Qumran commentary on Habakkuk 1-2 (1QpHab) applies it to the community’s own day."
+     "t": "A Qumran commentary on Habakkuk 1-2 (1QpHab) applies it to the community’s own day.",
+     "src": "tobd-DeadSeaScrolls"
     }
    ],
    "discussion": "God says, “the righteous will live by faith” (v.4). What would it look like for me to trust God while I wait for answers I don’t yet have?",
@@ -286,6 +292,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agricultural_watchtower_(%22Shomera%22)_near_Jerusalem,_Israel.jpg",
    "caption": "An ancient stone watchtower in the fields near Jerusalem (2023). Watchmen kept guard from such towers. “I will stand at my guard post and station myself on the ramparts. I will watch to see what He will say to me” (Habakkuk 2:1).",
    "credit": "Photo: Tombah, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-HabakkukBookof",
+   "audience": "tobd-HabakkukBookof",
+   "timelineImmediate": "bsb-habakkuk-2",
+   "timelineBible": "bsb-habakkuk-2",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-habakkuk-2"
   }
  }
 }

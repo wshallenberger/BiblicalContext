@@ -240,31 +240,37 @@
    "history": [
     {
      "h": "David’s sons",
-     "t": "Amnon, Chileab, Absalom, Adonijah, Shephatiah and Ithream."
+     "t": "Amnon, Chileab, Absalom, Adonijah, Shephatiah and Ithream.",
+     "src": "tobd-David"
     },
     {
      "h": "From Dan to Beersheba",
-     "t": "All Israel, north to south."
+     "t": "All Israel, north to south.",
+     "src": "tobd-DanTribeof"
     }
    ],
    "customs": [
     {
      "h": "The king’s concubine",
-     "t": "Taking her claimed the throne."
+     "t": "Taking her claimed the throne.",
+     "src": "tobd-Abishag"
     },
     {
      "h": "The city gate",
-     "t": "Where public business was done."
+     "t": "Where public business was done.",
+     "src": "tobd-WaterGate"
     },
     {
      "h": "Mourning a leader",
-     "t": "Sackcloth, fasting and walking behind the bier."
+     "t": "Sackcloth, fasting and walking behind the bier.",
+     "src": "tobd-Mourning"
     }
    ],
    "archaeology": [
     {
      "h": "Hebron’s walls",
-     "t": "Middle Bronze Age walls still stand on Tel Rumeida."
+     "t": "Middle Bronze Age walls still stand on Tel Rumeida.",
+     "src": "tobd-HebronPlace"
     },
     {
      "h": "Gate chambers",
@@ -356,6 +362,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Travel_2_Palestine,_Shepherd_at_Tel_Rumeida,_Hebron.jpg",
    "caption": "A shepherd and his flock on Tel Rumeida, the hill of ancient Hebron (2013). David reigned here over Judah for seven and a half years, and “sons were born to David in Hebron” (2 Samuel 3:2).",
    "credit": "Photo: Travel 2 Palestine, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-samuel-3",
+   "timelineBible": "bsb-2-samuel-3",
+   "setting": "tobd-SamuelBooksofFirstandSecond",
+   "custom": "bsb-1-kings-2"
   }
  }
 }

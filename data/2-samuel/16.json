@@ -176,35 +176,42 @@
    "history": [
     {
      "h": "Shimei son of Gera",
-     "t": "A Benjamite of Saul’s clan."
+     "t": "A Benjamite of Saul’s clan.",
+     "src": "tobd-Shimei"
     },
     {
      "h": "Ahithophel’s fame",
-     "t": "His advice was treated like an oracle."
+     "t": "His advice was treated like an oracle.",
+     "src": "tobd-Ahithophel"
     }
    ],
    "customs": [
     {
      "h": "Throwing stones and dust",
-     "t": "A public curse."
+     "t": "A public curse.",
+     "src": "bsb-2-samuel-16"
     },
     {
      "h": "The king’s concubines",
-     "t": "Taking them claimed the throne."
+     "t": "Taking them claimed the throne.",
+     "src": "tobd-ConcubinageConcubines"
     },
     {
      "h": "Supplies for the road",
-     "t": "Bread, raisins and summer fruit."
+     "t": "Bread, raisins and summer fruit.",
+     "src": "bsb-2-samuel-16"
     }
    ],
    "archaeology": [
     {
      "h": "The road to Jericho",
-     "t": "The ancient route from Jerusalem down to the Jordan."
+     "t": "The ancient route from Jerusalem down to the Jordan.",
+     "src": "wiki-Jericho"
     },
     {
      "h": "Bahurim",
-     "t": "Probably Ras et-Tmim, east of Mount Scopus."
+     "t": "Probably Ras et-Tmim, east of Mount Scopus.",
+     "src": "tobd-BaharumBaharumiteBahurim"
     }
    ],
    "discussion": "David let Shimei curse him and left the outcome to God (vv.11-12). How do I respond when I am criticized unfairly?",
@@ -295,6 +302,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Views_from_the_Mount_of_Olives_20180704.jpg",
    "caption": "Jerusalem from the Mount of Olives (2018). David went up this slope weeping and “had gone a little beyond the summit” (2 Samuel 16:1) when Ziba met him.",
    "credit": "Photo: Suicasmo, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-samuel-16",
+   "timelineBible": "bsb-2-samuel-16",
+   "setting": "tobd-SamuelBooksofFirstandSecond",
+   "custom": "tobd-BaharumBaharumiteBahurim"
   }
  }
 }

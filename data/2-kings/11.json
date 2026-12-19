@@ -168,25 +168,30 @@
    "history": [
     {
      "h": "Athaliah",
-     "t": "Ruled Judah about 841-835 BC."
+     "t": "Ruled Judah about 841-835 BC.",
+     "src": "tobd-Athaliah"
     },
     {
      "h": "Joash",
-     "t": "King at seven years old, about 835 BC."
+     "t": "King at seven years old, about 835 BC.",
+     "src": "tobd-Joash"
     }
    ],
    "customs": [
     {
      "h": "A queen alone",
-     "t": "Unheard of in Judah."
+     "t": "Unheard of in Judah.",
+     "src": "tobd-QueenofHeaven"
     },
     {
      "h": "The Sabbath guard change",
-     "t": "Cover for the coup."
+     "t": "Cover for the coup.",
+     "src": "tobd-SabbathCovertforthe"
     },
     {
      "h": "The covenant renewed",
-     "t": "At the new king’s accession."
+     "t": "At the new king’s accession.",
+     "src": "tobd-Covenant"
     }
    ],
    "archaeology": [
@@ -275,6 +280,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
    "caption": "The Temple Mount from the south (2013). For six years the boy Joash was hidden “in the house of the LORD” while Athaliah ruled (2 Kings 11:3).",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-kings-11",
+   "timelineBible": "bsb-2-kings-11",
+   "setting": "tobd-Jerusalem",
+   "custom": "tobd-Queen"
   }
  }
 }

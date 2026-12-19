@@ -156,31 +156,37 @@
    "history": [
     {
      "h": "Tola of Issachar",
-     "t": "Judged twenty-three years."
+     "t": "Judged twenty-three years.",
+     "src": "tobd-Tola"
     },
     {
      "h": "Jair the Gileadite",
-     "t": "Judged twenty-two years."
+     "t": "Judged twenty-two years.",
+     "src": "tobd-Jair"
     }
    ],
    "customs": [
     {
      "h": "Riding donkeys",
-     "t": "A sign of rank."
+     "t": "A sign of rank.",
+     "src": "tobd-Donkey"
     },
     {
      "h": "Putting away idols",
-     "t": "Removing household gods as a sign of repentance."
+     "t": "Removing household gods as a sign of repentance.",
+     "src": "tobd-IdolsIdolatry"
     }
    ],
    "archaeology": [
     {
      "h": "Philistine pottery",
-     "t": "Painted Philistine ware appears on the coast in the 12th century BC."
+     "t": "Painted Philistine ware appears on the coast in the 12th century BC.",
+     "src": "tobd-Pottery"
     },
     {
      "h": "Ammon",
-     "t": "The Ammonite kingdom centered on Rabbah, modern Amman."
+     "t": "The Ammonite kingdom centered on Rabbah, modern Amman.",
+     "src": "tobd-AmmonAmmonites"
     }
    ],
    "discussion": "God’s soul ‘was short’ with Israel’s misery. How does knowing God feels for me change the way I come to Him?",
@@ -267,6 +273,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Philistine_Painted_Pottery_Bowl_for_Mixing_Wine,_12th-11th_Century_BC_(42312469995).jpg",
    "caption": "A painted Philistine bowl for mixing wine, 12th-11th century BC. In the days of Jephthah God “sold them into the hands of the Philistines and Ammonites” (Judges 10:7).",
    "credit": "Photo: Gary Todd, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JudgesBookof",
+   "audience": "tobd-JudgesBookof",
+   "timelineImmediate": "bsb-judges-10",
+   "timelineBible": "bsb-judges-10",
+   "setting": "tobd-JudgesBookof",
+   "custom": "bsb-judges-10"
   }
  }
 }

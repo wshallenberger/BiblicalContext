@@ -168,25 +168,30 @@
    "history": [
     {
      "h": "Nebuchadnezzar’s siege",
-     "t": "Josephus, citing Phoenician records, says Nebuchadnezzar besieged Tyre for thirteen years, about 586-573 BC."
+     "t": "Josephus, citing Phoenician records, says Nebuchadnezzar besieged Tyre for thirteen years, about 586-573 BC.",
+     "src": "tobd-NebuchadnezzarNebuchadrezzar"
     },
     {
      "h": "Alexander the Great",
-     "t": "In 332 BC Alexander built a causeway from the ruins of mainland Tyre to reach the island, and took it after seven months."
+     "t": "In 332 BC Alexander built a causeway from the ruins of mainland Tyre to reach the island, and took it after seven months.",
+     "src": "tobd-Alexander"
     }
    ],
    "customs": [
     {
      "h": "Island cities",
-     "t": "Phoenician ports used offshore islands for defence."
+     "t": "Phoenician ports used offshore islands for defence.",
+     "src": "bsb-ezekiel-26"
     },
     {
      "h": "Drying nets",
-     "t": "Fishermen spread nets on flat rocks."
+     "t": "Fishermen spread nets on flat rocks.",
+     "src": "bsb-ezekiel-26"
     },
     {
      "h": "Laments for cities",
-     "t": "Mourning songs for fallen cities."
+     "t": "Mourning songs for fallen cities.",
+     "src": "bsb-ezekiel-26"
     }
    ],
    "archaeology": [
@@ -196,7 +201,8 @@
     },
     {
      "h": "Roman Tyre",
-     "t": "The ruins visible today, including a huge hippodrome and colonnaded street, are mostly Roman and Byzantine."
+     "t": "The ruins visible today, including a huge hippodrome and colonnaded street, are mostly Roman and Byzantine.",
+     "src": "wiki-Tyre,_Lebanon"
     }
    ],
    "discussion": "Tyre looked at Jerusalem’s ruin and thought, “now that she lies in ruins I will be filled” (v.2). When have I seen someone else’s loss mainly as my gain?",
@@ -276,6 +282,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tyre_hippodrome_01.jpg",
    "caption": "The Roman hippodrome at Tyre, one of the largest in the Roman world. The ruins seen at Tyre today are from much later times; the Phoenician city lies beneath them and under the sea. “They will demolish your walls, tear down your beautiful homes, and throw your stones and timber and soil into the water” (Ezekiel 26:12).",
    "credit": "Photo: Carole Raddato, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-26",
+   "timelineBible": "bsb-ezekiel-26",
+   "setting": "tobd-Tyre",
+   "custom": "bsb-ezekiel-26"
   }
  }
 }

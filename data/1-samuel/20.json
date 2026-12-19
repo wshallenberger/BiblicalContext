@@ -252,35 +252,42 @@
    "history": [
     {
      "h": "Mephibosheth",
-     "t": "Jonathan’s son, later cared for by David."
+     "t": "Jonathan’s son, later cared for by David.",
+     "src": "tobd-Mephibosheth"
     },
     {
      "h": "Abner",
-     "t": "Saul’s cousin and commander, at his side."
+     "t": "Saul’s cousin and commander, at his side.",
+     "src": "tobd-Abner"
     }
    ],
    "customs": [
     {
      "h": "The New Moon feast",
-     "t": "A monthly holy day at the king’s table."
+     "t": "A monthly holy day at the king’s table.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     },
     {
      "h": "Seating by rank",
-     "t": "Saul by the wall, Abner beside him."
+     "t": "Saul by the wall, Abner beside him.",
+     "src": "tobd-MosesSeat"
     },
     {
      "h": "Bowing three times",
-     "t": "Deep respect."
+     "t": "Deep respect.",
+     "src": "bsb-1-samuel-20"
     }
    ],
    "archaeology": [
     {
      "h": "Arrowheads",
-     "t": "Bronze and iron arrowheads from Iron Age sites."
+     "t": "Bronze and iron arrowheads from Iron Age sites.",
+     "src": "wiki-Phoenician_arrowheads"
     },
     {
      "h": "Banqueting scenes",
-     "t": "Ivories from Megiddo show a king feasting."
+     "t": "Ivories from Megiddo show a king feasting.",
+     "src": "tobd-Banquet"
     }
    ],
    "discussion": "Jonathan gave up his own claim to the throne out of love for David and trust in God’s choice. What would it look like for me to rejoice in God’s plan for someone else even when it costs me?",
@@ -363,6 +370,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arrowheads._Israel_Museum,_Jerusalem.JPG",
    "caption": "Bronze and iron arrowheads found in Jerusalem (Israel Museum). Jonathan used arrows as a signal to warn David: “Isn’t the arrow beyond you?” (1 Samuel 20:37).",
    "credit": "Photo: Chamberi, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-samuel-20",
+   "timelineBible": "bsb-1-samuel-20",
+   "setting": "tobd-SamuelBooksofFirstandSecond",
+   "custom": "bsb-numbers-28"
   }
  }
 }

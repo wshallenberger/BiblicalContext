@@ -408,35 +408,42 @@
    "history": [
     {
      "h": "The high priests",
-     "t": "From Aaron to Jehozadak, taken to Babylon in 586 BC."
+     "t": "From Aaron to Jehozadak, taken to Babylon in 586 BC.",
+     "src": "tobd-PriestsandLevites"
     },
     {
      "h": "David’s singers",
-     "t": "Appointed after the ark came to Jerusalem (v.31)."
+     "t": "Appointed after the ark came to Jerusalem (v.31).",
+     "src": "tobd-Singer"
     }
    ],
    "customs": [
     {
      "h": "Priests and Levites",
-     "t": "Only Aaron’s sons offered sacrifices."
+     "t": "Only Aaron’s sons offered sacrifices.",
+     "src": "tobd-PriestsandLevites"
     },
     {
      "h": "Levite towns",
-     "t": "Forty-eight towns with pasturelands."
+     "t": "Forty-eight towns with pasturelands.",
+     "src": "bsb-1-chronicles-6"
     },
     {
      "h": "Cities of refuge",
-     "t": "Hebron was one (v.57)."
+     "t": "Hebron was one (v.57).",
+     "src": "tobd-CitiesofRefuge"
     }
    ],
    "archaeology": [
     {
      "h": "Hebron",
-     "t": "A priestly town and a city of refuge."
+     "t": "A priestly town and a city of refuge.",
+     "src": "tobd-HebronPlace"
     },
     {
      "h": "Psalm titles",
-     "t": "Asaph, Heman and Ethan are named in Psalms 50, 73-83, 88 and 89."
+     "t": "Asaph, Heman and Ethan are named in Psalms 50, 73-83, 88 and 89.",
+     "src": "tobd-PsalmsBookof"
     }
    ],
    "discussion": "God gave the Levites no land but placed them among all the tribes. Where has God placed me to serve the people around me?",
@@ -529,6 +536,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Rich,_Olive_Trees_on_Tel_Rumeida,_Hebron_(102).jpg",
    "caption": "Olive trees on Tel Rumeida, the hill of ancient Hebron. Hebron was given to the priests: “They were given Hebron in the land of Judah and its surrounding pasturelands” (1 Chronicles 6:55).",
    "credit": "Photo: Paul Rich, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-chronicles-6",
+   "timelineBible": "bsb-1-chronicles-6",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "bsb-numbers-35"
   }
  }
 }

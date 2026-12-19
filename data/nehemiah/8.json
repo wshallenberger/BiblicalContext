@@ -169,27 +169,32 @@
     },
     {
      "h": "Ezra and Nehemiah together",
-     "t": "Thirteen years after Ezra’s arrival."
+     "t": "Thirteen years after Ezra’s arrival.",
+     "src": "tobd-EzraBookof"
     }
    ],
    "customs": [
     {
      "h": "Standing for the reading",
-     "t": "Honour for God’s word."
+     "t": "Honour for God’s word.",
+     "src": "bsb-nehemiah-8"
     },
     {
      "h": "Explaining the text",
-     "t": "Perhaps translating into Aramaic."
+     "t": "Perhaps translating into Aramaic.",
+     "src": "tobd-BibleManuscriptsandTextoftheNewTestament"
     },
     {
      "h": "Booths of branches",
-     "t": "Olive, myrtle and palm on the rooftops."
+     "t": "Olive, myrtle and palm on the rooftops.",
+     "src": "tobd-Branch"
     }
    ],
    "archaeology": [
     {
      "h": "The Water Gate",
-     "t": "On the east side, above the Gihon spring."
+     "t": "On the east side, above the Gihon spring.",
+     "src": "tobd-WaterGate"
     },
     {
      "h": "Ancient synagogues",
@@ -273,6 +278,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JerusalemSukka.JPG",
    "caption": "A sukkah (booth) on a rooftop in Jerusalem during the Feast of Tabernacles (2012). “And the people went out, brought back branches, and made booths on their own rooftops, in their courtyards” (Nehemiah 8:16).",
    "credit": "Photo: Gilabrand, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NehemiahBookof",
+   "audience": "tobd-NehemiahBookof",
+   "timelineImmediate": "bsb-nehemiah-8",
+   "timelineBible": "bsb-nehemiah-8",
+   "setting": "tobd-NehemiahBookof",
+   "custom": "tobd-FeastsandFestivalsofIsrael"
   }
  }
 }

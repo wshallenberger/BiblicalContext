@@ -105,31 +105,37 @@
    "history": [
     {
      "h": "Persian rule",
-     "t": "The scepter of the wicked over the land."
+     "t": "The scepter of the wicked over the land.",
+     "src": "tobd-PersiaPersians"
     },
     {
      "h": "Elisha at Dothan",
-     "t": "Surrounded by God’s army."
+     "t": "Surrounded by God’s army.",
+     "src": "tobd-Dothan"
     }
    ],
    "customs": [
     {
      "h": "Pilgrims’ first view",
-     "t": "The city among the hills."
+     "t": "The city among the hills.",
+     "src": "bsb-psalms-125"
     },
     {
      "h": "Blessing of peace",
-     "t": "Shalom on Israel."
+     "t": "Shalom on Israel.",
+     "src": "tobd-Peace"
     }
    ],
    "archaeology": [
     {
      "h": "The Mount of Olives",
-     "t": "An ancient Jewish cemetery covers its slopes facing the Temple Mount."
+     "t": "An ancient Jewish cemetery covers its slopes facing the Temple Mount.",
+     "src": "tobd-OlivesMountof"
     },
     {
      "h": "Jerusalem’s topography",
-     "t": "The Kidron and Hinnom valleys and the hills around them."
+     "t": "The Kidron and Hinnom valleys and the hills around them.",
+     "src": "tobd-Jerusalem"
     }
    ],
    "discussion": "“As the mountains surround Jerusalem, so the LORD surrounds His people” (v.2). Where do I need to remember that God is all around me?",
@@ -186,12 +192,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalms_Scroll.jpg",
    "caption": "Part of the Great Psalms Scroll (11Q5) from Qumran Cave 11, copied in the first half of the first century AD. More copies of the Psalms were found among the Dead Sea Scrolls than of any other book.",
-   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/One_of_the_oldest_olive_trees_in_the_Garden_of_Gethsemane..jpg",
    "caption": "An ancient olive tree on the Mount of Olives, one of the hills that ring Jerusalem. “As the mountains surround Jerusalem, so the LORD surrounds His people” (Psalm 125:2).",
    "credit": "Photo: Bogdan Kosar, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-125",
+   "timelineBible": "bsb-psalms-125",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-psalms-125"
   }
  }
 }

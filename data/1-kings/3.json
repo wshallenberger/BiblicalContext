@@ -196,31 +196,37 @@
    "history": [
     {
      "h": "Alliance with Egypt",
-     "t": "Pharaoh’s daughter married to Solomon (v.1)."
+     "t": "Pharaoh’s daughter married to Solomon (v.1).",
+     "src": "tobd-Alliance"
     },
     {
      "h": "Before the temple",
-     "t": "Worship at high places was still the norm (v.2)."
+     "t": "Worship at high places was still the norm (v.2).",
+     "src": "tobd-Temple"
     }
    ],
    "customs": [
     {
      "h": "High places",
-     "t": "Hilltop shrines for sacrifice."
+     "t": "Hilltop shrines for sacrifice.",
+     "src": "tobd-HighPlace"
     },
     {
      "h": "A thousand burnt offerings",
-     "t": "A royal-scale act of worship."
+     "t": "A royal-scale act of worship.",
+     "src": "tobd-OfferingsandSacrifices"
     },
     {
      "h": "The king as judge",
-     "t": "Anyone could bring a case to him."
+     "t": "Anyone could bring a case to him.",
+     "src": "tobd-King"
     }
    ],
    "archaeology": [
     {
      "h": "Gibeon (el-Jib)",
-     "t": "Excavated with its great pool and wine cellars."
+     "t": "Excavated with its great pool and wine cellars.",
+     "src": "tobd-GibeonGibeonites"
     },
     {
      "h": "Egyptian royal marriages",
@@ -313,6 +319,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Pool_of_Gibeon.png",
    "caption": "The great rock-cut pool at Gibeon (el-Jib), north of Jerusalem. Gibeon was “the great high place,” where Solomon offered a thousand burnt offerings and the LORD appeared to him in a dream (1 Kings 3:4-5).",
    "credit": "Photo: Natritmeyer, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-kings-3",
+   "timelineBible": "bsb-1-kings-3",
+   "setting": "tobd-KingsBooksofFirstandSecond",
+   "custom": "bsb-deuteronomy-12"
   }
  }
 }

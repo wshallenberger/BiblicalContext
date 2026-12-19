@@ -188,21 +188,25 @@
     },
     {
      "h": "An Assyrian vassal",
-     "t": "Named in the records of Esarhaddon and Ashurbanipal."
+     "t": "Named in the records of Esarhaddon and Ashurbanipal.",
+     "src": "tobd-AssyriaAssyrians"
     }
    ],
    "customs": [
     {
      "h": "Worship of the host of heaven",
-     "t": "Sun, moon and stars."
+     "t": "Sun, moon and stars.",
+     "src": "tobd-HostHostofHeaven"
     },
     {
      "h": "Divination and sorcery",
-     "t": "Forbidden by the law."
+     "t": "Forbidden by the law.",
+     "src": "tobd-Sorcery"
     },
     {
      "h": "Captives with hooks",
-     "t": "Shown in Assyrian art."
+     "t": "Shown in Assyrian art.",
+     "src": "bsb-2-chronicles-33"
     }
    ],
    "archaeology": [
@@ -212,7 +216,8 @@
     },
     {
      "h": "The Hinnom valley",
-     "t": "Where children were sacrificed at Topheth."
+     "t": "Where children were sacrificed at Topheth.",
+     "src": "tobd-JehoshaphatValleyof"
     }
    ],
    "discussion": "God heard even Manasseh (v.13). Is there anyone, including me, I have thought too far gone for God’s mercy?",
@@ -300,6 +305,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-Hinnom-Kidron-Old-City-323.jpg",
    "caption": "The Hinnom valley below Mount Zion (2022). Manasseh “sacrificed his sons in the fire in the Valley of Hinnom” (2 Chronicles 33:6).",
    "credit": "Photo: Bukvoed, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-33",
+   "timelineBible": "bsb-2-chronicles-33",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-chronicles-33"
   }
  }
 }

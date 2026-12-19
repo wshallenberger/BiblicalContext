@@ -160,35 +160,42 @@
    "history": [
     {
      "h": "Jehoshaphat’s twenty-five years",
-     "t": "About 873-848 BC."
+     "t": "About 873-848 BC.",
+     "src": "tobd-JehoshaphatValleyof"
     },
     {
      "h": "A teaching mission",
-     "t": "In his third year (v.7)."
+     "t": "In his third year (v.7).",
+     "src": "tobd-JesusChristTeachingsof"
     }
    ],
    "customs": [
     {
      "h": "Levites as teachers",
-     "t": "Of the law of Moses."
+     "t": "Of the law of Moses.",
+     "src": "tobd-Teacher"
     },
     {
      "h": "Tribute of flocks",
-     "t": "From the Arabs (v.11)."
+     "t": "From the Arabs (v.11).",
+     "src": "bsb-2-chronicles-17"
     },
     {
      "h": "Royal store cities",
-     "t": "Supplies for the army."
+     "t": "Supplies for the army.",
+     "src": "bsb-2-chronicles-17"
     }
    ],
    "archaeology": [
     {
      "h": "Scrolls",
-     "t": "Biblical scrolls from Qumran show how the law was copied."
+     "t": "Biblical scrolls from Qumran show how the law was copied.",
+     "src": "tobd-DeadSeaScrolls"
     },
     {
      "h": "Judah’s forts",
-     "t": "Fortresses in the Negev and Shephelah."
+     "t": "Fortresses in the Negev and Shephelah.",
+     "src": "tobd-FortFortification"
     }
    ],
    "discussion": "Jehoshaphat sent teachers so people could know God’s word. Who taught me the Bible, and whom could I help in the same way?",
@@ -247,12 +254,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalms_Scroll.jpg",
    "caption": "Part of the Great Psalms Scroll (11Q5) from Qumran, copied in the first century AD. Scrolls like this show how God’s word was carried and read; Jehoshaphat’s teachers “taught throughout Judah, taking with them the Book of the Law of the LORD” (2 Chronicles 17:9).",
-   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Qumran_Caves.jpg",
    "caption": "The caves at Qumran above the Dead Sea, where the Dead Sea Scrolls were found. Jehoshaphat’s officials and Levites “went throughout the towns of Judah and taught the people” (2 Chronicles 17:9).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Grauesel, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-17",
+   "timelineBible": "bsb-2-chronicles-17",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-deuteronomy-33"
   }
  }
 }

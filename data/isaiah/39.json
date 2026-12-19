@@ -116,31 +116,37 @@
    "history": [
     {
      "h": "Merodach-baladan",
-     "t": "A Chaldean king who fought Assyria for Babylon."
+     "t": "A Chaldean king who fought Assyria for Babylon.",
+     "src": "tobd-MerodachBaladan"
     },
     {
      "h": "Exile to Babylon",
-     "t": "Treasures and royals taken in 597 and 586 BC."
+     "t": "Treasures and royals taken in 597 and 586 BC.",
+     "src": "tobd-BabylonBabylonia"
     }
    ],
    "customs": [
     {
      "h": "Royal gifts",
-     "t": "Envoys brought letters and gifts to open friendship."
+     "t": "Envoys brought letters and gifts to open friendship.",
+     "src": "tobd-SpiritualGifts"
     },
     {
      "h": "Showing the treasury",
-     "t": "A sign of power and a hint of alliance."
+     "t": "A sign of power and a hint of alliance.",
+     "src": "bsb-isaiah-39"
     }
    ],
    "archaeology": [
     {
      "h": "Merodach-baladan’s boundary stone",
-     "t": "Shows him granting land to an official (Berlin)."
+     "t": "Shows him granting land to an official (Berlin).",
+     "src": "tobd-MerodachBaladan"
     },
     {
      "h": "Hezekiah’s tunnel",
-     "t": "Cut to bring water into the city before the Assyrian attack."
+     "t": "Cut to bring water into the city before the Assyrian attack.",
+     "src": "tobd-Hezekiah"
     }
    ],
    "discussion": "“They have seen everything in my palace” (v.4). What am I tempted to show off, and what would it look like to point people to God instead?",
@@ -217,6 +223,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Siloam_Inscription_from_Hezekiahs_Tunnel_Istanbul_Archaeology_Museums.jpg",
    "caption": "The Siloam Inscription (Istanbul Archaeology Museums), carved where Hezekiah’s tunnel workers met in the rock under the City of David. It tells how the two teams heard each other’s voices and broke through, and the water flowed into the pool. The tunnel was among the works of Hezekiah’s reign (2 Kings 20:20), the king who showed the envoys “all that was found in his storehouses” (Isaiah 39:2).",
    "credit": "Photo: Yong Woo Park, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-39",
+   "timelineBible": "bsb-isaiah-39",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "tobd-ChaldeaChaldeans"
   }
  }
 }

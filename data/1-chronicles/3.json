@@ -180,35 +180,42 @@
    "history": [
     {
      "h": "Seven and a half years in Hebron",
-     "t": "Thirty-three in Jerusalem (v.4)."
+     "t": "Thirty-three in Jerusalem (v.4).",
+     "src": "tobd-HebronPlace"
     },
     {
      "h": "Zerubbabel",
-     "t": "Governor of Judah who led the return in 538 BC and rebuilt the temple."
+     "t": "Governor of Judah who led the return in 538 BC and rebuilt the temple.",
+     "src": "tobd-Zerubbabel"
     }
    ],
    "customs": [
     {
      "h": "Royal marriages",
-     "t": "Wives from neighbouring courts sealed alliances."
+     "t": "Wives from neighbouring courts sealed alliances.",
+     "src": "bsb-1-chronicles-3"
     },
     {
      "h": "Only Judah’s kings",
-     "t": "The northern kings are left out."
+     "t": "The northern kings are left out.",
+     "src": "tobd-KingsBooksofFirstandSecond"
     },
     {
      "h": "The line after the exile",
-     "t": "The family is followed for generations."
+     "t": "The family is followed for generations.",
+     "src": "bsb-1-chronicles-3"
     }
    ],
    "archaeology": [
     {
      "h": "The Jehoiachin ration tablets",
-     "t": "Babylonian lists of food for the captive king and his sons."
+     "t": "Babylonian lists of food for the captive king and his sons.",
+     "src": "tobd-Jehoiachin"
     },
     {
      "h": "Hebron",
-     "t": "David’s first capital, 30 km south of Jerusalem."
+     "t": "David’s first capital, 30 km south of Jerusalem.",
+     "src": "tobd-HebronPlace"
     }
    ],
    "discussion": "The list keeps going after “the captive” (v.17). Where do I need to remember that God’s promises can outlast my worst losses?",
@@ -305,6 +312,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jehoiachin_Ration_Tablet.JPG",
    "caption": "A Babylonian ration tablet (about 592 BC) listing oil for ‘Ya’ukin, king of the land of Yahud,’ that is Jehoiachin. Chronicles names him in David’s line: “The descendants of Jeconiah the captive” (1 Chronicles 3:17).",
    "credit": "Photo: Scallaham, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-chronicles-3",
+   "timelineBible": "bsb-1-chronicles-3",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-1-chronicles-3"
   }
  }
 }

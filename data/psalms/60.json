@@ -133,27 +133,32 @@
    "history": [
     {
      "h": "Aram-zobah",
-     "t": "An Aramean kingdom north of Damascus."
+     "t": "An Aramean kingdom north of Damascus.",
+     "src": "tobd-AramNaharaim"
     },
     {
      "h": "The Valley of Salt",
-     "t": "South of the Dead Sea, near Edom."
+     "t": "South of the Dead Sea, near Edom.",
+     "src": "tobd-SaltValleyof"
     }
    ],
    "customs": [
     {
      "h": "Tossing a sandal",
-     "t": "Claiming land."
+     "t": "Claiming land.",
+     "src": "bsb-psalms-60"
     },
     {
      "h": "Washbasins",
-     "t": "Lowly household pots."
+     "t": "Lowly household pots.",
+     "src": "bsb-psalms-60"
     }
    ],
    "archaeology": [
     {
      "h": "Tel Dan Stele",
-     "t": "An Aramean king’s inscription naming the “House of David,” about 840 BC."
+     "t": "An Aramean king’s inscription naming the “House of David,” about 840 BC.",
+     "src": "wiki-Tel_Dan_stele"
     },
     {
      "h": "Edomite copper mines",
@@ -231,7 +236,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Roman_siege_ramp_seen_from_the_hilltop,_Masada_(15444361849).jpg",
    "caption": "The Judean wilderness above the Dead Sea from Masada. Beyond the Dead Sea to the south and east lay Moab and Edom, the lands God claims in Psalm 60:8: “Moab is My washbasin; upon Edom I toss My sandal.”",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Carole Raddato, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-60",
+   "timelineBible": "bsb-psalms-60",
+   "setting": "tobd-PsalmsBookof",
+   "custom": "bsb-ruth-4"
   }
  }
 }

@@ -352,27 +352,32 @@
     },
     {
      "h": "The ark’s journey",
-     "t": "From Sinai, through Shiloh and Kiriath-jearim, to the City of David and now the temple."
+     "t": "From Sinai, through Shiloh and Kiriath-jearim, to the City of David and now the temple.",
+     "src": "tobd-ArkoftheCovenant"
     }
    ],
    "customs": [
     {
      "h": "The Feast of Tabernacles",
-     "t": "The seventh-month harvest feast."
+     "t": "The seventh-month harvest feast.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     },
     {
      "h": "Hands spread toward heaven",
-     "t": "A posture of prayer."
+     "t": "A posture of prayer.",
+     "src": "tobd-Heaven"
     },
     {
      "h": "Praying toward the temple",
-     "t": "Later practice of Jews far away."
+     "t": "Later practice of Jews far away.",
+     "src": "tobd-Temple"
     }
    ],
    "archaeology": [
     {
      "h": "Temple Mount",
-     "t": "The site is not open to excavation."
+     "t": "The site is not open to excavation.",
+     "src": "tobd-OlivesMountof"
     },
     {
      "h": "Ark imagery",
@@ -459,6 +464,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
    "caption": "The Temple Mount from the south (2013). Solomon’s temple stood on this hill above the City of David; at its dedication “the cloud filled the house of the LORD” (1 Kings 8:10).",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-kings-8",
+   "timelineBible": "bsb-1-kings-8",
+   "setting": "tobd-KingsBooksofFirstandSecond",
+   "custom": "bsb-exodus-25"
   }
  }
 }

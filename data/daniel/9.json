@@ -202,25 +202,30 @@
    "customs": [
     {
      "h": "Sackcloth and ashes",
-     "t": "Signs of grief and repentance."
+     "t": "Signs of grief and repentance.",
+     "src": "tobd-Ashes"
     },
     {
      "h": "The evening sacrifice",
-     "t": "A fixed time of prayer even in exile."
+     "t": "A fixed time of prayer even in exile.",
+     "src": "bsb-daniel-9"
     },
     {
      "h": "Sevens",
-     "t": "Units of seven years, like sabbath years."
+     "t": "Units of seven years, like sabbath years.",
+     "src": "bsb-daniel-9"
     }
    ],
    "archaeology": [
     {
      "h": "The Cyrus Cylinder",
-     "t": "Cyrus’s clay foundation text (539 BC) says he returned peoples and gods to their homes."
+     "t": "Cyrus’s clay foundation text (539 BC) says he returned peoples and gods to their homes.",
+     "src": "tobd-CyrusCylinder"
     },
     {
      "h": "Daniel scrolls",
-     "t": "Copies of Daniel from Qumran include parts of chapter 9."
+     "t": "Copies of Daniel from Qumran include parts of chapter 9.",
+     "src": "tobd-DanielBookof"
     }
    ],
    "discussion": "Daniel prayed “because of Your great compassion,” not his own righteousness (v.18). How would praying on God’s mercy rather than my record change my prayers?",
@@ -304,6 +309,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cyrus_Cylinder_-_British_Museum_-_Joy_of_Museums.jpg",
    "caption": "The Cyrus Cylinder (about 539 BC, British Museum), a clay foundation text in which Cyrus says he returned gods and peoples to their homes. Daniel prayed in the first year of the new Persian rule, knowing that Jerusalem’s desolation “would last seventy years” (Daniel 9:2).",
    "credit": "Photo: Joyofmuseums, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DanielBookof",
+   "audience": "tobd-DanielBookof",
+   "timelineImmediate": "bsb-daniel-9",
+   "timelineBible": "bsb-daniel-9",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-leviticus-26"
   }
  }
 }

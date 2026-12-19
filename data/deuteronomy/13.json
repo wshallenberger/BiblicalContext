@@ -156,31 +156,37 @@
    "history": [
     {
      "h": "Testing",
-     "t": "God allows false signs to test Israel’s love."
+     "t": "God allows false signs to test Israel’s love.",
+     "src": "tobd-Test"
     },
     {
      "h": "Loyalty",
-     "t": "The covenant demanded undivided loyalty."
+     "t": "The covenant demanded undivided loyalty.",
+     "src": "bsb-deuteronomy-13"
     }
    ],
    "customs": [
     {
      "h": "Treaty loyalty",
-     "t": "Vassals had to report plots, even by family."
+     "t": "Vassals had to report plots, even by family.",
+     "src": "bsb-deuteronomy-13"
     },
     {
      "h": "Investigation",
-     "t": "Charges had to be proved before judgment."
+     "t": "Charges had to be proved before judgment.",
+     "src": "bsb-deuteronomy-13"
     }
    ],
    "archaeology": [
     {
      "h": "Esarhaddon’s treaties",
-     "t": "Assyrian treaties (672 BC) have similar loyalty clauses."
+     "t": "Assyrian treaties (672 BC) have similar loyalty clauses.",
+     "src": "tobd-Esarhaddon"
     },
     {
      "h": "Baal figures",
-     "t": "Bronze figures of Baal were common in Canaan."
+     "t": "Bronze figures of Baal were common in Canaan.",
+     "src": "tobd-BamothBamothBaal"
     }
    ],
    "discussion": "A true sign could still lead the wrong way. How do I test what I hear against God’s word, even from people I love?",
@@ -252,6 +258,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Baal_Ugarit_Louvre_AO17329.jpg",
    "caption": "A bronze figure of Baal with raised arm from Ugarit (14th-12th century BC, Louvre). Deuteronomy 13 tells Israel not to follow anyone, even family, who says, “Let us go and worship other gods” (Deuteronomy 13:6).",
    "credit": "Photo: Jastrow, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-13",
+   "timelineBible": "bsb-deuteronomy-13",
+   "setting": "tobd-DeuteronomyBookof",
+   "custom": "bsb-deuteronomy-13"
   }
  }
 }

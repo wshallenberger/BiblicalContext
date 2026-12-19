@@ -220,35 +220,42 @@
    "history": [
     {
      "h": "Jehoiakim",
-     "t": "Made king by Pharaoh Neco in 609 BC after Josiah’s death; he undid his father’s reform."
+     "t": "Made king by Pharaoh Neco in 609 BC after Josiah’s death; he undid his father’s reform.",
+     "src": "tobd-Jehoiakim"
     },
     {
      "h": "Shiloh destroyed",
-     "t": "About 1050 BC, in the days of Eli and Samuel."
+     "t": "About 1050 BC, in the days of Eli and Samuel.",
+     "src": "tobd-Shiloh"
     }
    ],
    "customs": [
     {
      "h": "Temple gates",
-     "t": "Worshippers gathered at the gates on feast days."
+     "t": "Worshippers gathered at the gates on feast days.",
+     "src": "tobd-Temple"
     },
     {
      "h": "Offering cakes",
-     "t": "Cakes stamped with the image of a goddess (v.18; 44:19)."
+     "t": "Cakes stamped with the image of a goddess (v.18; 44:19).",
+     "src": "tobd-OfferingsandSacrifices"
     },
     {
      "h": "Child sacrifice",
-     "t": "A Canaanite rite, forbidden in the Law (Leviticus 18:21)."
+     "t": "A Canaanite rite, forbidden in the Law (Leviticus 18:21).",
+     "src": "bsb-leviticus-18"
     }
    ],
    "archaeology": [
     {
      "h": "Tel Shiloh",
-     "t": "Excavations found a destruction by fire in the 11th century BC."
+     "t": "Excavations found a destruction by fire in the 11th century BC.",
+     "src": "tobd-Shiloh"
     },
     {
      "h": "The Hinnom valley",
-     "t": "The valley still curves round the south-west of the Old City."
+     "t": "The valley still curves round the south-west of the Old City.",
+     "src": "tobd-JehoshaphatValleyof"
     }
    ],
    "discussion": "They said, “the temple of the LORD” (v.4), as if the place would save them. What do I lean on in place of obeying God?",
@@ -336,6 +343,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tel_Shiloh_(biblical_site)_2017.jpg",
    "caption": "Tel Shiloh, where the tabernacle stood before there was a temple (2017). “But go now to the place in Shiloh where I first made a dwelling for My Name, and see what I did to it because of the wickedness of My people Israel” (Jeremiah 7:12).",
    "credit": "Photo: Deg777, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-7",
+   "timelineBible": "bsb-jeremiah-7",
+   "setting": "tobd-JeremiahBookof",
+   "custom": "bsb-1-samuel-4"
   }
  }
 }

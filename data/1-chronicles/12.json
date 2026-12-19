@@ -244,35 +244,42 @@
    "history": [
     {
      "h": "David’s growing army",
-     "t": "Men joined “day after day” (v.22)."
+     "t": "Men joined “day after day” (v.22).",
+     "src": "tobd-David"
     },
     {
      "h": "Every tribe at Hebron",
-     "t": "Even Saul’s kinsmen of Benjamin (v.29)."
+     "t": "Even Saul’s kinsmen of Benjamin (v.29).",
+     "src": "tobd-HebronPlace"
     }
    ],
    "customs": [
     {
      "h": "Ambidextrous archers",
-     "t": "Sling and bow with either hand."
+     "t": "Sling and bow with either hand.",
+     "src": "bsb-1-chronicles-12"
     },
     {
      "h": "Crossing in flood",
-     "t": "The Jordan in spring."
+     "t": "The Jordan in spring.",
+     "src": "tobd-FordsoftheJordan"
     },
     {
      "h": "A feast of welcome",
-     "t": "Three days with food from the tribes."
+     "t": "Three days with food from the tribes.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     }
    ],
    "archaeology": [
     {
      "h": "Ziklag",
-     "t": "Its site is debated; Tel Sera and Khirbet a-Ra’i have been proposed."
+     "t": "Its site is debated; Tel Sera and Khirbet a-Ra’i have been proposed.",
+     "src": "tobd-Ziklag"
     },
     {
      "h": "Hebron",
-     "t": "Tel Rumeida, with walls from the Bronze Age."
+     "t": "Tel Rumeida, with walls from the Bronze Age.",
+     "src": "tobd-HebronPlace"
     }
    ],
    "discussion": "The men of Issachar “understood the times and knew what Israel should do” (v.32). What would it look like for me to understand my own times wisely?",
@@ -360,6 +367,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Travel_2_Palestine,_Shepherd_at_Tel_Rumeida,_Hebron.jpg",
    "caption": "A shepherd on Tel Rumeida, the mound of ancient Hebron. Thousands from every tribe “came to Hebron fully determined to make David king over all Israel” (1 Chronicles 12:38).",
    "credit": "Photo: Travel 2 Palestine, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-chronicles-12",
+   "timelineBible": "bsb-1-chronicles-12",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "bsb-judges-3"
   }
  }
 }

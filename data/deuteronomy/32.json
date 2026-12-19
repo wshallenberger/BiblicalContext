@@ -292,21 +292,25 @@
    "history": [
     {
      "h": "A song for memory",
-     "t": "Taught so Israel would not forget."
+     "t": "Taught so Israel would not forget.",
+     "src": "tobd-MosesSongof"
     },
     {
      "h": "Nebo",
-     "t": "Moses is sent up to see the land and die."
+     "t": "Moses is sent up to see the land and die.",
+     "src": "tobd-NeboMount"
     }
    ],
    "customs": [
     {
      "h": "Covenant lawsuit",
-     "t": "Heaven and earth called as witnesses."
+     "t": "Heaven and earth called as witnesses.",
+     "src": "tobd-Covenant"
     },
     {
      "h": "The Rock",
-     "t": "A name for God used again and again."
+     "t": "A name for God used again and again.",
+     "src": "tobd-PetertheApostle"
     }
    ],
    "archaeology": [
@@ -316,7 +320,8 @@
     },
     {
      "h": "Qumran Deuteronomy",
-     "t": "A scroll of this song reads ‘sons of God’ in verse 8."
+     "t": "A scroll of this song reads ‘sons of God’ in verse 8.",
+     "src": "tobd-Qumran"
     }
    ],
    "discussion": "God carried Israel like an eagle carrying its young. When have I felt carried by God?",
@@ -399,6 +404,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Griffon_vulture_at_Gamla_nature_reserve.jpg",
    "caption": "A griffon vulture over the Gamla nature reserve on the Golan (2015). The Hebrew nesher means a great bird of prey, often the griffon vulture. God cared for Israel “As an eagle stirs up its nest and hovers over its young” (Deuteronomy 32:11).",
    "credit": "Photo: MinoZig, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-32",
+   "timelineBible": "bsb-deuteronomy-32",
+   "setting": "tobd-DeuteronomyBookof",
+   "custom": "bsb-deuteronomy-32"
   }
  }
 }

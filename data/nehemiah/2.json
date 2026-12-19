@@ -168,31 +168,37 @@
     },
     {
      "h": "An earlier order reversed",
-     "t": "Artaxerxes had stopped the rebuilding (Ezra 4:21)."
+     "t": "Artaxerxes had stopped the rebuilding (Ezra 4:21).",
+     "src": "bsb-ezra-4"
     }
    ],
    "customs": [
     {
      "h": "Sadness before the king",
-     "t": "A risk for any servant."
+     "t": "A risk for any servant.",
+     "src": "bsb-nehemiah-2"
     },
     {
      "h": "Royal letters",
-     "t": "Safe passage and a grant of timber."
+     "t": "Safe passage and a grant of timber.",
+     "src": "tobd-JamesLetterof"
     },
     {
      "h": "A night inspection",
-     "t": "Gathering facts before speaking."
+     "t": "Gathering facts before speaking.",
+     "src": "tobd-Night"
     }
    ],
    "archaeology": [
     {
      "h": "Sanballat in the papyri",
-     "t": "An Elephantine letter of 407 BC names ‘Sanballat governor of Samaria.’"
+     "t": "An Elephantine letter of 407 BC names ‘Sanballat governor of Samaria.’",
+     "src": "tobd-Sanballat"
     },
     {
      "h": "Geshem’s bowl",
-     "t": "A silver bowl from Egypt names ‘Qainu son of Gashmu, king of Qedar.’"
+     "t": "A silver bowl from Egypt names ‘Qainu son of Gashmu, king of Qedar.’",
+     "src": "tobd-Geshem"
     }
    ],
    "discussion": "Nehemiah prayed in the gap between a question and his answer (v.4). How can I build a habit of quick prayer in the middle of ordinary conversations?",
@@ -285,6 +291,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Achaemenid_Golden_Rhyton.jpg",
    "caption": "A gold drinking vessel (rhyton) of the Persian period. Nehemiah’s post put him at the king’s side: “when wine was set before him, I took the wine and gave it to the king” (Nehemiah 2:1).",
    "credit": "Photo: Nasser-sadeghi, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NehemiahBookof",
+   "audience": "tobd-NehemiahBookof",
+   "timelineImmediate": "bsb-nehemiah-2",
+   "timelineBible": "bsb-nehemiah-2",
+   "setting": "tobd-NehemiahBookof",
+   "custom": "bsb-ezra-4"
   }
  }
 }

@@ -156,25 +156,30 @@
    "history": [
     {
      "h": "Josiah",
-     "t": "King of Judah (640-609 BC), who led a great reform in 622 BC."
+     "t": "King of Judah (640-609 BC), who led a great reform in 622 BC.",
+     "src": "tobd-Josiah"
     },
     {
      "h": "Manasseh",
-     "t": "Josiah’s grandfather, who reigned 55 years and promoted idolatry."
+     "t": "Josiah’s grandfather, who reigned 55 years and promoted idolatry.",
+     "src": "tobd-ManassehPerson"
     }
    ],
    "customs": [
     {
      "h": "Rooftop worship",
-     "t": "Offerings to the stars on flat roofs."
+     "t": "Offerings to the stars on flat roofs.",
+     "src": "bsb-zephaniah-1"
     },
     {
      "h": "Foreign clothes",
-     "t": "A sign of adopting foreign gods and ways."
+     "t": "A sign of adopting foreign gods and ways.",
+     "src": "tobd-Clothing"
     },
     {
      "h": "City quarters",
-     "t": "Markets in the Fish Gate and the Hollow."
+     "t": "Markets in the Fish Gate and the Hollow.",
+     "src": "tobd-FishGate"
     }
    ],
    "archaeology": [
@@ -184,7 +189,8 @@
     },
     {
      "h": "Broad Wall",
-     "t": "Remains of Jerusalem’s expanded western quarter from Hezekiah’s time."
+     "t": "Remains of Jerusalem’s expanded western quarter from Hezekiah’s time.",
+     "src": "wiki-Broad_Wall_(Jerusalem)"
     }
    ],
    "discussion": "God will punish those who say, “The LORD will do nothing, either good or bad” (v.12). Where am I tempted to live as if God is not involved?",
@@ -251,6 +257,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Six-chambered_gate_at_Lachish_2_(19039477584).jpg",
    "caption": "The six-chambered gate of Lachish, one of Judah’s great fortified cities (2015). Gates and corner towers were the strongest points of a city’s defence. “a day of horn blast and battle cry against the fortified cities, and against the high corner towers” (Zephaniah 1:16).",
    "credit": "Photo: Ian Scott, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ZephaniahBookof",
+   "audience": "tobd-ZephaniahBookof",
+   "timelineImmediate": "bsb-zephaniah-1",
+   "timelineBible": "bsb-zephaniah-1",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-kings-21"
   }
  }
 }

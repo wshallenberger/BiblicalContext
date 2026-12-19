@@ -300,21 +300,25 @@
    "history": [
     {
      "h": "A year at Sinai",
-     "t": "Israel arrived in the third month of the first year (Exodus 19:1)."
+     "t": "Israel arrived in the third month of the first year (Exodus 19:1).",
+     "src": "tobd-SinaSinai"
     },
     {
      "h": "Two censuses",
-     "t": "Chapters 1 and 26 count two generations."
+     "t": "Chapters 1 and 26 count two generations.",
+     "src": "bsb-numbers-1"
     }
    ],
    "customs": [
     {
      "h": "Mustering for war",
-     "t": "Men of twenty and over were counted for the army."
+     "t": "Men of twenty and over were counted for the army.",
+     "src": "tobd-MusterGate"
     },
     {
      "h": "Tribe, clan, family",
-     "t": "Israel was organized in three levels of kinship."
+     "t": "Israel was organized in three levels of kinship.",
+     "src": "tobd-FamilyLifeandRelations"
     }
    ],
    "archaeology": [
@@ -390,6 +394,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Sinai_morning_01.jpg",
    "caption": "Morning on Jebel Musa, the traditional Mount Sinai (2008). Israel camped below the mountain for about a year before the census of Numbers 1.",
    "credit": "Photo: Abraham, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-1",
+   "timelineBible": "bsb-numbers-1",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-2-samuel-24"
   }
  }
 }

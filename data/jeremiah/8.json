@@ -172,31 +172,37 @@
    "history": [
     {
      "h": "The road from Dan",
-     "t": "Israel’s northern border town, the first to hear an invader."
+     "t": "Israel’s northern border town, the first to hear an invader.",
+     "src": "tobd-DanTribeof"
     },
     {
      "h": "Scribes",
-     "t": "A professional class in the royal and temple service."
+     "t": "A professional class in the royal and temple service.",
+     "src": "bsb-jeremiah-8"
     }
    ],
    "customs": [
     {
      "h": "Burial",
-     "t": "A decent grave mattered greatly; exposure was a curse."
+     "t": "A decent grave mattered greatly; exposure was a curse.",
+     "src": "tobd-BurialBurialCustoms"
     },
     {
      "h": "Bird migration",
-     "t": "Israel lies on one of the world’s great flyways."
+     "t": "Israel lies on one of the world’s great flyways.",
+     "src": "tobd-Birds"
     },
     {
      "h": "Balm",
-     "t": "A resin used on wounds and traded abroad."
+     "t": "A resin used on wounds and traded abroad.",
+     "src": "tobd-GileadBalmof"
     }
    ],
    "archaeology": [
     {
      "h": "Tel Dan",
-     "t": "The gate and high place of Israel’s northern city have been excavated."
+     "t": "The gate and high place of Israel’s northern city have been excavated.",
+     "src": "tobd-DanPlace"
     },
     {
      "h": "Scribal seals",
@@ -287,6 +293,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Whitestorkflock.jpg",
    "caption": "White storks on autumn migration over Israel, which lies on their route between Europe and Africa. “Even the stork in the sky knows her appointed seasons” (Jeremiah 8:7).",
    "credit": "Photo: Henrike Mühlichen, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-8",
+   "timelineBible": "bsb-jeremiah-8",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-genesis-37"
   }
  }
 }

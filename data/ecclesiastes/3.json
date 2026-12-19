@@ -172,27 +172,32 @@
    "history": [
     {
      "h": "Courts and justice",
-     "t": "Wickedness even in the place of judgment."
+     "t": "Wickedness even in the place of judgment.",
+     "src": "tobd-CourtsandTrials"
     },
     {
      "h": "Farming year",
-     "t": "Planting and uprooting set the calendar."
+     "t": "Planting and uprooting set the calendar.",
+     "src": "bsb-ecclesiastes-3"
     }
    ],
    "customs": [
     {
      "h": "Tearing clothes",
-     "t": "A sign of grief."
+     "t": "A sign of grief.",
+     "src": "tobd-Mourning"
     },
     {
      "h": "Pairs of opposites",
-     "t": "A Hebrew way to say “everything.”"
+     "t": "A Hebrew way to say “everything.”",
+     "src": "bsb-ecclesiastes-3"
     }
    ],
    "archaeology": [
     {
      "h": "The Gezer calendar",
-     "t": "A 10th-century BC tablet lists the months of planting, harvest and pruning."
+     "t": "A 10th-century BC tablet lists the months of planting, harvest and pruning.",
+     "src": "tobd-CalendarsAncientandModern"
     },
     {
      "h": "Threshing floors",
@@ -259,6 +264,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/One_of_the_oldest_olive_trees_in_the_Garden_of_Gethsemane..jpg",
    "caption": "An ancient olive tree in the Garden of Gethsemane, at the foot of the Mount of Olives in Jerusalem. Farming pictures of trees, fields, vineyards and harvests run all through Proverbs.",
    "credit": "Photo: Bogdan Kosar, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EcclesiastesBookof",
+   "audience": "tobd-EcclesiastesBookof",
+   "timelineImmediate": "bsb-ecclesiastes-3",
+   "timelineBible": "bsb-ecclesiastes-3",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-ecclesiastes-3"
   }
  }
 }

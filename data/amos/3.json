@@ -144,35 +144,42 @@
    "history": [
     {
      "h": "Samaria",
-     "t": "Capital of Israel since Omri (about 880 BC), on a hill overlooking the coastal plain."
+     "t": "Capital of Israel since Omri (about 880 BC), on a hill overlooking the coastal plain.",
+     "src": "tobd-Samaria"
     },
     {
      "h": "Bethel",
-     "t": "The royal sanctuary of the northern kingdom."
+     "t": "The royal sanctuary of the northern kingdom.",
+     "src": "tobd-BethelPlaceBethelite"
     }
    ],
    "customs": [
     {
      "h": "Shepherd’s proof",
-     "t": "Remains of a lost sheep brought to the owner."
+     "t": "Remains of a lost sheep brought to the owner.",
+     "src": "tobd-Shepherd"
     },
     {
      "h": "Altar horns",
-     "t": "Corner projections, a place of refuge."
+     "t": "Corner projections, a place of refuge.",
+     "src": "tobd-Horn"
     },
     {
      "h": "Winter and summer houses",
-     "t": "A mark of great wealth."
+     "t": "A mark of great wealth.",
+     "src": "bsb-amos-3"
     }
    ],
    "archaeology": [
     {
      "h": "Samaria ivories",
-     "t": "Over 500 ivory fragments were found in the royal quarter of Samaria."
+     "t": "Over 500 ivory fragments were found in the royal quarter of Samaria.",
+     "src": "wiki-Samaria_(ancient_city)"
     },
     {
      "h": "Horned altars",
-     "t": "Four-horned altars have been found at Beersheba, Dan and Megiddo."
+     "t": "Four-horned altars have been found at Beersheba, Dan and Megiddo.",
+     "src": "tobd-Horn"
     }
    ],
    "discussion": "God says, “Only you have I known from all the families of the earth; therefore I will punish you” (v.2). How does being loved by God raise the stakes of how I live?",
@@ -266,6 +273,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ashurbanipal%27s_lion-hunt_scene,_wall_relief,_7th_century_BC,_from_Nineveh,_the_British_Museum.jpg",
    "caption": "A lion attacking, in the lion hunt of King Ashurbanipal carved for his palace at Nineveh (about 645 BC, British Museum). Lions still lived in the thickets of Israel in Amos’s day. “Does a lion roar in the forest when he has no prey?” (Amos 3:4).",
    "credit": "Photo: Osama Shukir Muhammed Amin, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-AmosBookof",
+   "audience": "tobd-AmosBookof",
+   "timelineImmediate": "bsb-amos-3",
+   "timelineBible": "bsb-amos-3",
+   "setting": "tobd-Samaria",
+   "custom": "bsb-exodus-22"
   }
  }
 }

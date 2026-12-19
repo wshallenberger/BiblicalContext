@@ -168,31 +168,37 @@
    "history": [
     {
      "h": "Horned altars",
-     "t": "Altars with horns have been found at Beersheba, Megiddo, Dan and Ekron."
+     "t": "Altars with horns have been found at Beersheba, Megiddo, Dan and Ekron.",
+     "src": "tobd-Horn"
     },
     {
      "h": "Facing east",
-     "t": "The gate faced the sunrise, as did the later temple."
+     "t": "The gate faced the sunrise, as did the later temple.",
+     "src": "tobd-Sun"
     }
    ],
    "customs": [
     {
      "h": "First-pressed oil",
-     "t": "The purest olive oil, crushed by hand, burned clean."
+     "t": "The purest olive oil, crushed by hand, burned clean.",
+     "src": "tobd-Oil"
     },
     {
      "h": "Sanctuary of refuge",
-     "t": "Grasping the altar’s horns was a plea for mercy."
+     "t": "Grasping the altar’s horns was a plea for mercy.",
+     "src": "bsb-exodus-27"
     }
    ],
    "archaeology": [
     {
      "h": "Beersheba altar",
-     "t": "A large horned altar, three cubits high, from the 8th century BC."
+     "t": "A large horned altar, three cubits high, from the 8th century BC.",
+     "src": "tobd-Altar"
     },
     {
      "h": "Arad sanctuary",
-     "t": "A small temple in Judah with an altar in its courtyard."
+     "t": "A small temple in Judah with an altar in its courtyard.",
+     "src": "tobd-AradPlace"
     }
    ],
    "discussion": "The lamps were to burn “from evening until morning” (v.21), tended every day. What daily habits keep the light of my faith from going out?",
@@ -257,6 +263,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PikiWiki_Israel_36695_Tel_Beer_Sheva.JPG",
    "caption": "Tel Be’er Sheva, the mound of biblical Beersheba. A large four-horned altar of cut stones, built in the 8th century BC and later taken apart, was found here; reassembled, it stands three cubits high, the height given for the altar of Exodus 27:1.",
    "credit": "Photo: Moshe David, PikiWiki Israel, CC BY 2.5 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-27",
+   "timelineBible": "bsb-exodus-27",
+   "setting": "tobd-MountSinai",
+   "custom": "bsb-1-kings-1"
   }
  }
 }

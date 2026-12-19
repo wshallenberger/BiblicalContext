@@ -172,7 +172,8 @@
    "history": [
     {
      "h": "A planned revolt",
-     "t": "Edom, Moab, Ammon, Tyre and Sidon sent envoys to Zedekiah."
+     "t": "Edom, Moab, Ammon, Tyre and Sidon sent envoys to Zedekiah.",
+     "src": "bsb-jeremiah-27"
     },
     {
      "h": "Three generations",
@@ -182,21 +183,25 @@
    "customs": [
     {
      "h": "Yokes",
-     "t": "A wooden bar and leather thongs joining two oxen."
+     "t": "A wooden bar and leather thongs joining two oxen.",
+     "src": "bsb-jeremiah-27"
     },
     {
      "h": "Envoys",
-     "t": "Ambassadors carried messages between courts."
+     "t": "Ambassadors carried messages between courts.",
+     "src": "bsb-jeremiah-27"
     },
     {
      "h": "Temple vessels",
-     "t": "Sacred objects taken as trophies by conquerors."
+     "t": "Sacred objects taken as trophies by conquerors.",
+     "src": "bsb-jeremiah-27"
     }
    ],
    "archaeology": [
     {
      "h": "The Babylonian Chronicle",
-     "t": "Mentions a rebellion in Babylon in 595-594 BC, which may have stirred the western states."
+     "t": "Mentions a rebellion in Babylon in 595-594 BC, which may have stirred the western states.",
+     "src": "wiki-Babylonian_Chronicles"
     },
     {
      "h": "Ox yokes",
@@ -297,6 +302,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kefr_et_Tur,_the_village_on_the_summit_of_Olivet,_from_the_so-called_%22Crusaders%27_Field,%22_where_an_ox_and_an_ass_yoked_together_are_dragging_a_primitive_plough_(NYPL_b10607452-80316).jpg",
    "caption": "An ox and a donkey yoked to a plough on the Mount of Olives, from Picturesque Palestine (1881). The wooden bar across their necks is the yoke. “Put your necks under the yoke of the king of Babylon; serve him and his people, and live!” (Jeremiah 27:12).",
    "credit": "Picturesque Palestine (1881), New York Public Library, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-27",
+   "timelineBible": "bsb-jeremiah-27",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-jeremiah-27"
   }
  }
 }

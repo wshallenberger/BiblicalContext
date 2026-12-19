@@ -144,31 +144,37 @@
    "history": [
     {
      "h": "The fourteenth of the first month",
-     "t": "Passover, forty years after the Exodus."
+     "t": "Passover, forty years after the Exodus.",
+     "src": "bsb-joshua-5"
     },
     {
      "h": "The wilderness generation",
-     "t": "The men who came out of Egypt had died."
+     "t": "The men who came out of Egypt had died.",
+     "src": "tobd-WildernessWanderings"
     }
    ],
    "customs": [
     {
      "h": "Flint knives",
-     "t": "Stone blades were kept for the ancient rite."
+     "t": "Stone blades were kept for the ancient rite.",
+     "src": "tobd-Flint"
     },
     {
      "h": "Roasted grain",
-     "t": "Fresh grain was parched over the fire."
+     "t": "Fresh grain was parched over the fire.",
+     "src": "bsb-joshua-5"
     }
    ],
    "archaeology": [
     {
      "h": "Flint blades",
-     "t": "Flint tools are common at Bronze Age sites."
+     "t": "Flint tools are common at Bronze Age sites.",
+     "src": "tobd-Flint"
     },
     {
      "h": "Jericho’s spring",
-     "t": "The spring of Ein es-Sultan watered the palm groves."
+     "t": "The spring of Ein es-Sultan watered the palm groves.",
+     "src": "tobd-Jericho"
     }
    ],
    "discussion": "Joshua asked whose side the commander was on, and the answer was “Neither.” Am I asking God to be on my side, or am I on His?",
@@ -244,6 +250,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Palm_farms_in_Jericho.jpg",
    "caption": "Date palms at Jericho (2021). After Passover at Gilgal Israel ate the produce of the land, and “the day after they had eaten from the produce of the land, the manna ceased” (Joshua 5:12).",
    "credit": "Photo: MohmmadRjab, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JoshuaBookof",
+   "audience": "tobd-JoshuaBookof",
+   "timelineImmediate": "bsb-joshua-5",
+   "timelineBible": "bsb-joshua-5",
+   "setting": "tobd-Gilgal",
+   "custom": "tobd-Circumcision"
   }
  }
 }

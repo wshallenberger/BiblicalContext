@@ -276,31 +276,37 @@
     },
     {
      "h": "Joab made commander",
-     "t": "The first to strike the Jebusites (v.6)."
+     "t": "The first to strike the Jebusites (v.6).",
+     "src": "tobd-Joab"
     }
    ],
    "customs": [
     {
      "h": "A covenant with the king",
-     "t": "The elders and David bound themselves before the LORD."
+     "t": "The elders and David bound themselves before the LORD.",
+     "src": "tobd-Covenant"
     },
     {
      "h": "A drink offering",
-     "t": "Water poured out to God."
+     "t": "Water poured out to God.",
+     "src": "tobd-OfferingsandSacrifices"
     },
     {
      "h": "The Three and the Thirty",
-     "t": "David’s roll of honour."
+     "t": "David’s roll of honour.",
+     "src": "bsb-1-chronicles-11"
     }
    ],
    "archaeology": [
     {
      "h": "The City of David",
-     "t": "The narrow ridge south of the Temple Mount."
+     "t": "The narrow ridge south of the Temple Mount.",
+     "src": "tobd-David"
     },
     {
      "h": "Warren’s Shaft",
-     "t": "Part of the ancient water system by the Gihon."
+     "t": "Part of the ancient water system by the Gihon.",
+     "src": "wiki-Warren's_Shaft"
     }
    ],
    "discussion": "David would not drink what his friends had risked their lives to get. What gifts in my life have cost others dearly, and how should I treat them?",
@@ -418,6 +424,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City_of_David_-_Warren%27s_Shaft_IMG_5868.JPG",
    "caption": "Warren’s Shaft in the City of David, part of the ancient water system near the Gihon spring. “Nevertheless, David captured the fortress of Zion (that is, the City of David)” (1 Chronicles 11:5).",
    "credit": "Photo: Deror_avi, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-chronicles-11",
+   "timelineBible": "bsb-1-chronicles-11",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-1-chronicles-11"
   }
  }
 }

@@ -168,31 +168,37 @@
    "history": [
     {
      "h": "Zechariah",
-     "t": "A young priest-prophet from a family that returned from Babylon."
+     "t": "A young priest-prophet from a family that returned from Babylon.",
+     "src": "tobd-ZechariahPerson"
     },
     {
      "h": "Darius I",
-     "t": "King of Persia, who had just put down revolts across the empire."
+     "t": "King of Persia, who had just put down revolts across the empire.",
+     "src": "tobd-Darius"
     }
    ],
    "customs": [
     {
      "h": "Interpreting angel",
-     "t": "An angel explains each vision."
+     "t": "An angel explains each vision.",
+     "src": "tobd-Angel"
     },
     {
      "h": "Royal messengers",
-     "t": "Persia’s mounted couriers crossed the empire."
+     "t": "Persia’s mounted couriers crossed the empire.",
+     "src": "tobd-Messenger"
     },
     {
      "h": "Horns",
-     "t": "Symbols of power."
+     "t": "Symbols of power.",
+     "src": "tobd-Horn"
     }
    ],
    "archaeology": [
     {
      "h": "Behistun",
-     "t": "Darius’s great inscription describes the revolts he crushed in 522-520 BC."
+     "t": "Darius’s great inscription describes the revolts he crushed in 522-520 BC.",
+     "src": "wiki-Behistun_inscription"
     },
     {
      "h": "Persian roads",
@@ -264,6 +270,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Myrtus_communis_kz01.jpg",
    "caption": "Myrtle in flower (Myrtus communis), an evergreen shrub that grows in the valleys of Israel. Its branches were used at the Feast of Tabernacles (Nehemiah 8:15). “I looked out into the night and saw a man riding on a red horse. He was standing among the myrtle trees in the hollow” (Zechariah 1:8).",
    "credit": "Photo: Krzysztof Ziarnek, Kenraiz, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ZechariahBookof",
+   "audience": "tobd-ZechariahBookof",
+   "timelineImmediate": "bsb-zechariah-1",
+   "timelineBible": "bsb-zechariah-1",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-jeremiah-25"
   }
  }
 }

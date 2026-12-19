@@ -220,25 +220,30 @@
    "history": [
     {
      "h": "A monthly militia",
-     "t": "Twelve divisions of 24,000."
+     "t": "Twelve divisions of 24,000.",
+     "src": "bsb-1-chronicles-27"
     },
     {
      "h": "Ahithophel and Hushai",
-     "t": "The counselors of Absalom’s revolt (2 Samuel 15-17)."
+     "t": "The counselors of Absalom’s revolt (2 Samuel 15-17).",
+     "src": "tobd-Hushai"
     }
    ],
    "customs": [
     {
      "h": "Rotating service",
-     "t": "One month a year."
+     "t": "One month a year.",
+     "src": "bsb-1-chronicles-27"
     },
     {
      "h": "Royal estates",
-     "t": "Vineyards, olives and herds."
+     "t": "Vineyards, olives and herds.",
+     "src": "bsb-1-chronicles-27"
     },
     {
      "h": "The king’s friend",
-     "t": "A court title."
+     "t": "A court title.",
+     "src": "tobd-Zabud"
     }
    ],
    "archaeology": [
@@ -248,7 +253,8 @@
     },
     {
      "h": "The plain of Sharon",
-     "t": "Rich grazing land on the coast (v.29)."
+     "t": "Rich grazing land on the coast (v.29).",
+     "src": "tobd-Sharon"
     }
    ],
    "discussion": "Each division served one month a year. What would faithful service look like if I thought of it as my ‘month on duty’ for God?",
@@ -330,6 +336,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arrowheads._Israel_Museum,_Jerusalem.JPG",
    "caption": "Bronze and iron arrowheads found in Jerusalem (Israel Museum). David’s army served in twelve divisions, “There were 24,000 men in each division” (1 Chronicles 27:1).",
    "credit": "Photo: Chamberi, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-chronicles-27",
+   "timelineBible": "bsb-1-chronicles-27",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-1-chronicles-27"
   }
  }
 }

@@ -200,21 +200,25 @@
    "history": [
     {
      "h": "Cyrus’s rise",
-     "t": "King of Anshan in Persia, he defeated the Medes in 550 BC."
+     "t": "King of Anshan in Persia, he defeated the Medes in 550 BC.",
+     "src": "tobd-CyrustheGreat"
     },
     {
      "h": "Lydia and Babylon",
-     "t": "He took Sardis in 546 BC and Babylon in 539 BC."
+     "t": "He took Sardis in 546 BC and Babylon in 539 BC.",
+     "src": "tobd-LydiaPlace"
     }
    ],
    "customs": [
     {
      "h": "Threshing sledges",
-     "t": "Boards studded with stones beneath, dragged over grain."
+     "t": "Boards studded with stones beneath, dragged over grain.",
+     "src": "bsb-isaiah-41"
     },
     {
      "h": "Kinsman-redeemer",
-     "t": "A close relative who bought back land or freedom."
+     "t": "A close relative who bought back land or freedom.",
+     "src": "tobd-Kinsman"
     }
    ],
    "archaeology": [
@@ -224,7 +228,8 @@
     },
     {
      "h": "Persian reliefs",
-     "t": "Persepolis shows peoples bringing tribute to the king."
+     "t": "Persepolis shows peoples bringing tribute to the king.",
+     "src": "tobd-PersiaPersians"
     }
    ],
    "discussion": "“Do not fear, for I am with you” (v.10). Which of my fears would shrink if I really believed God was with me in it?",
@@ -290,6 +295,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Threshing_sledge.jpg",
    "caption": "A threshing sledge: a heavy wooden board with sharp stones set into its underside, dragged by animals over the harvested grain. “Behold, I will make you into a threshing sledge, new and sharp, with many teeth. You will thresh the mountains and crush them” (Isaiah 41:15).",
    "credit": "Photo: Eitan F, CC BY 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-41",
+   "timelineBible": "bsb-isaiah-41",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "bsb-2-chronicles-20"
   }
  }
 }

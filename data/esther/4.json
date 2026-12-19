@@ -161,25 +161,30 @@
    "history": [
     {
      "h": "Days after the decree",
-     "t": "About the time of Passover."
+     "t": "About the time of Passover.",
+     "src": "bsb-esther-4"
     },
     {
      "h": "Thirty days unsummoned",
-     "t": "Esther’s standing with the king was uncertain."
+     "t": "Esther’s standing with the king was uncertain.",
+     "src": "bsb-esther-4"
     }
    ],
    "customs": [
     {
      "h": "Sackcloth and ashes",
-     "t": "Public mourning, barred from the palace."
+     "t": "Public mourning, barred from the palace.",
+     "src": "tobd-Sackcloth"
     },
     {
      "h": "The gold scepter",
-     "t": "Held out to spare an uninvited visitor."
+     "t": "Held out to spare an uninvited visitor.",
+     "src": "tobd-Scepter"
     },
     {
      "h": "A three-day fast",
-     "t": "No food or drink, night or day."
+     "t": "No food or drink, night or day.",
+     "src": "tobd-FastFasting"
     }
    ],
    "archaeology": [
@@ -279,6 +284,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Book_of_Esther_JHM_Amsterdam_08112012_06.jpg",
    "caption": "An 18th-century parchment scroll of Esther (megillah) made for reading at Purim (Jewish Historical Museum, Amsterdam). Its best-known line: “And who knows if perhaps you have come to the kingdom for such a time as this?” (Esther 4:14).",
    "credit": "Photo: Vassil, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EstherBookof",
+   "audience": "tobd-EstherBookof",
+   "timelineImmediate": "bsb-esther-4",
+   "timelineBible": "bsb-esther-4",
+   "setting": "tobd-EstherBookof",
+   "custom": "bsb-esther-4"
   }
  }
 }

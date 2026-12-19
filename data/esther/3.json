@@ -153,25 +153,30 @@
    "history": [
     {
      "h": "The twelfth year of Xerxes",
-     "t": "Nisan (April) 474 BC."
+     "t": "Nisan (April) 474 BC.",
+     "src": "tobd-Xerxes"
     },
     {
      "h": "Eleven months’ delay",
-     "t": "The lot fell on Adar, almost a year later."
+     "t": "The lot fell on Adar, almost a year later.",
+     "src": "bsb-esther-3"
     }
    ],
    "customs": [
     {
      "h": "Bowing to officials",
-     "t": "Required homage at court."
+     "t": "Required homage at court.",
+     "src": "bsb-esther-3"
     },
     {
      "h": "Casting lots",
-     "t": "To choose a favourable day."
+     "t": "To choose a favourable day.",
+     "src": "tobd-LotsCastingof"
     },
     {
      "h": "The signet ring",
-     "t": "Sealing decrees with the king’s authority."
+     "t": "Sealing decrees with the king’s authority.",
+     "src": "tobd-HaggaiBookof"
     }
    ],
    "archaeology": [
@@ -260,6 +265,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Xerxes_I_at_the_Hadish_Palace_of_Xerxes.jpg",
    "caption": "Xerxes I on a doorway relief at Persepolis (5th century BC), the king of the book of Esther. “So the king removed the signet ring from his finger and gave it to Haman” (Esther 3:10).",
    "credit": "Photo: Nick Taylor, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EstherBookof",
+   "audience": "tobd-EstherBookof",
+   "timelineImmediate": "bsb-esther-3",
+   "timelineBible": "bsb-esther-3",
+   "setting": "tobd-EstherBookof",
+   "custom": "bsb-1-samuel-15"
   }
  }
 }

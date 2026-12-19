@@ -164,7 +164,8 @@
    "history": [
     {
      "h": "Carchemish, 605 BC",
-     "t": "Babylon defeated Egypt."
+     "t": "Babylon defeated Egypt.",
+     "src": "tobd-Carchemish"
     },
     {
      "h": "March 597 BC",
@@ -174,25 +175,30 @@
    "customs": [
     {
      "h": "Taking the skilled",
-     "t": "Leaving only the poor."
+     "t": "Leaving only the poor.",
+     "src": "bsb-2-kings-24"
     },
     {
      "h": "Renaming a king",
-     "t": "Mattaniah became Zedekiah."
+     "t": "Mattaniah became Zedekiah.",
+     "src": "tobd-NebuchadnezzarNebuchadrezzar"
     },
     {
      "h": "Exile",
-     "t": "Removal from the land as covenant curse."
+     "t": "Removal from the land as covenant curse.",
+     "src": "bsb-2-kings-24"
     }
    ],
    "archaeology": [
     {
      "h": "Babylonian Chronicle",
-     "t": "Dates the capture of Jerusalem to 2 Adar 597 BC."
+     "t": "Dates the capture of Jerusalem to 2 Adar 597 BC.",
+     "src": "wiki-Babylonian_Chronicles"
     },
     {
      "h": "Lachish letters",
-     "t": "Ostraca written as Babylon’s army advanced on Judah."
+     "t": "Ostraca written as Babylon’s army advanced on Judah.",
+     "src": "tobd-LachishLetters"
     }
    ],
    "discussion": "Judah lost everything because it would not listen (vv.2-4). Is there an area of my life where I keep ignoring God’s word?",
@@ -292,6 +298,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_cuneiform_inscription_highlights_the_conquest_of_Jerusalem_and_the_surrender_of_Jehoiakim,_king_of_Judah,_in_597_BCE._From_Babylon,_Iraq.jpg",
    "caption": "The Babylonian Chronicle for 605-594 BC (British Museum). It records that in his seventh year Nebuchadnezzar besieged “the city of Judah,” captured it on 2 Adar (March 597 BC) and appointed a king of his own choice, matching 2 Kings 24:10-17.",
    "credit": "Photo: Osama Shukir Muhammed Amin, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-kings-24",
+   "timelineBible": "bsb-2-kings-24",
+   "setting": "tobd-KingsBooksofFirstandSecond",
+   "custom": "bsb-ezekiel-1"
   }
  }
 }

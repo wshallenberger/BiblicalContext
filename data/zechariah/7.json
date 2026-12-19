@@ -140,35 +140,42 @@
    "history": [
     {
      "h": "Four fasts",
-     "t": "Kept during the exile to mourn Jerusalem’s fall."
+     "t": "Kept during the exile to mourn Jerusalem’s fall.",
+     "src": "bsb-zechariah-7"
     },
     {
      "h": "Tisha B’Av",
-     "t": "The fast of the fifth month, still kept today."
+     "t": "The fast of the fifth month, still kept today.",
+     "src": "bsb-zechariah-7"
     }
    ],
    "customs": [
     {
      "h": "Fasting",
-     "t": "Going without food to mourn or seek God."
+     "t": "Going without food to mourn or seek God.",
+     "src": "tobd-FastFasting"
     },
     {
      "h": "Asking the priests",
-     "t": "Priests gave rulings on questions of practice."
+     "t": "Priests gave rulings on questions of practice.",
+     "src": "bsb-zechariah-7"
     },
     {
      "h": "Widows and orphans",
-     "t": "The most vulnerable in society."
+     "t": "The most vulnerable in society.",
+     "src": "tobd-Widow"
     }
    ],
    "archaeology": [
     {
      "h": "Burnt House layers",
-     "t": "Ash layers in Jerusalem mark the destruction remembered by these fasts."
+     "t": "Ash layers in Jerusalem mark the destruction remembered by these fasts.",
+     "src": "wiki-Burnt_House"
     },
     {
      "h": "Bethel",
-     "t": "Bethel was resettled after the exile (Ezra 2:28)."
+     "t": "Bethel was resettled after the exile (Ezra 2:28).",
+     "src": "tobd-BethelPlaceBethelite"
     }
    ],
    "discussion": "God asks, “was it really for Me that you fasted?” (v.5). Which of my religious habits might have become more about me than about God?",
@@ -251,6 +258,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PikiWiki_Israel_44783_Tisha_BAv_at_the_Western_Wall.JPG",
    "caption": "Mourners at the Western Wall in Jerusalem on Tisha B’Av, the fast of the fifth month that remembers the destruction of the temple (2015). “Should I weep and fast in the fifth month, as I have done these many years?” (Zechariah 7:3).",
    "credit": "Photo: Shlomi Kakon, PikiWiki Israel, CC BY 2.5 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ZechariahBookof",
+   "audience": "tobd-ZechariahBookof",
+   "timelineImmediate": "bsb-zechariah-7",
+   "timelineBible": "bsb-zechariah-7",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-kings-25"
   }
  }
 }

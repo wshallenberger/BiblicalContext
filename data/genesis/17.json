@@ -192,21 +192,25 @@
    "history": [
     {
      "h": "Circumcision",
-     "t": "Known in Egypt, but here on the eighth day."
+     "t": "Known in Egypt, but here on the eighth day.",
+     "src": "tobd-Circumcision"
     },
     {
      "h": "New names",
-     "t": "A greater one gives a new identity."
+     "t": "A greater one gives a new identity.",
+     "src": "tobd-NamesSignificanceof"
     }
    ],
    "customs": [
     {
      "h": "The eighth day",
-     "t": "An infant receives the sign."
+     "t": "An infant receives the sign.",
+     "src": "tobd-DayoftheLord"
     },
     {
      "h": "Household",
-     "t": "Servants are included in the covenant."
+     "t": "Servants are included in the covenant.",
+     "src": "tobd-Household"
     }
    ],
    "archaeology": [
@@ -279,6 +283,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oak_of_Mamre_1.jpg",
    "caption": "The traditional site of Mamre near Hebron (Ramat el-Khalil). Abraham lived near the Oaks of Mamre for many years (13:18; 18:1); it is the likely setting of God’s covenant with him in chapters 15 and 17.",
    "credit": "Photo: Copper Kettle, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-17",
+   "timelineBible": "bsb-genesis-17",
+   "setting": "tobd-GenesisBookof",
+   "custom": "tobd-Circumcision"
   }
  }
 }

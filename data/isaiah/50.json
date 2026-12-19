@@ -128,31 +128,37 @@
    "history": [
     {
      "h": "Debt slavery",
-     "t": "Children could be sold to pay a debt (2 Kings 4:1)."
+     "t": "Children could be sold to pay a debt (2 Kings 4:1).",
+     "src": "tobd-Debt"
     },
     {
      "h": "Prophets mistreated",
-     "t": "Jeremiah was beaten and put in stocks (Jeremiah 20:2)."
+     "t": "Jeremiah was beaten and put in stocks (Jeremiah 20:2).",
+     "src": "bsb-jeremiah-20"
     }
    ],
    "customs": [
     {
      "h": "Divorce certificates",
-     "t": "A written document freed a wife to remarry."
+     "t": "A written document freed a wife to remarry.",
+     "src": "tobd-Divorce"
     },
     {
      "h": "Pulling the beard",
-     "t": "A grave insult to a man’s honor."
+     "t": "A grave insult to a man’s honor.",
+     "src": "tobd-Beard"
     }
    ],
    "archaeology": [
     {
      "h": "Flint tools",
-     "t": "Sickles and knives of flint were used for thousands of years."
+     "t": "Sickles and knives of flint were used for thousands of years.",
+     "src": "tobd-Flint"
     },
     {
      "h": "Marriage contracts",
-     "t": "Aramaic marriage and divorce documents from Elephantine."
+     "t": "Aramaic marriage and divorce documents from Elephantine.",
+     "src": "tobd-MarriageMarriageCustoms"
     }
    ],
    "discussion": "“He awakens Me morning by morning; He awakens My ear to listen” (v.4). What would it take for me to listen to God first thing each morning?",
@@ -215,6 +221,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flint_nodule_with_cortex_from_the_flint_mine_of_Rijckholt-Sint_Geertruid,_Netherlands,_4500-3000_BC-DSC05179.jpg",
    "caption": "A nodule of flint, one of the hardest stones known in the ancient world and used for knives and tools. “Because the Lord GOD helps Me, I have not been disgraced; therefore I have set My face like flint” (Isaiah 50:7).",
    "credit": "Photo: Arjuno3, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-50",
+   "timelineBible": "bsb-isaiah-50",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-deuteronomy-24"
   }
  }
 }

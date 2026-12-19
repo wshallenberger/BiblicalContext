@@ -220,35 +220,42 @@
    "history": [
     {
      "h": "Omri",
-     "t": "Reigned about 885-874 BC; known to Assyria and Moab."
+     "t": "Reigned about 885-874 BC; known to Assyria and Moab.",
+     "src": "tobd-Omri"
     },
     {
      "h": "Ahab",
-     "t": "Began to reign about 874 BC."
+     "t": "Began to reign about 874 BC.",
+     "src": "tobd-Ahab"
     }
    ],
    "customs": [
     {
      "h": "Army coups",
-     "t": "Israel’s throne changed hands by force."
+     "t": "Israel’s throne changed hands by force.",
+     "src": "bsb-1-kings-16"
     },
     {
      "h": "A royal marriage",
-     "t": "Jezebel sealed an alliance with Sidon."
+     "t": "Jezebel sealed an alliance with Sidon.",
+     "src": "tobd-MarriageMarriageCustoms"
     },
     {
      "h": "Baal",
-     "t": "The storm god of rain and harvest."
+     "t": "The storm god of rain and harvest.",
+     "src": "tobd-BaalZephon"
     }
    ],
    "archaeology": [
     {
      "h": "Samaria",
-     "t": "Omri’s and Ahab’s palace and fine masonry excavated."
+     "t": "Omri’s and Ahab’s palace and fine masonry excavated.",
+     "src": "tobd-Samaria"
     },
     {
      "h": "Mesha Stele",
-     "t": "Names ‘Omri king of Israel’ as Moab’s oppressor."
+     "t": "Names ‘Omri king of Israel’ as Moab’s oppressor.",
+     "src": "tobd-MeshaPerson"
     }
    ],
    "discussion": "Ahab acted “as if it were not enough for him to walk in the sins of Jeroboam” (v.31). Where am I tempted to think that one more compromise does not matter?",
@@ -370,6 +377,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drone_Aerial_View_of_the_Acropolis_and_Palace_Site_of_King_Omri_in_Samaria_Sebastia.jpg",
    "caption": "The acropolis of Samaria (Sebastia) from the air, the site of the palace of Omri and Ahab. Omri bought the hill “for two talents of silver” and named the city Samaria (1 Kings 16:24).",
    "credit": "Photo: Yong Woo Park, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-kings-16",
+   "timelineBible": "bsb-1-kings-16",
+   "setting": "tobd-Samaria",
+   "custom": "bsb-1-kings-16"
   }
  }
 }

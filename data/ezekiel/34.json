@@ -208,31 +208,37 @@
    "history": [
     {
      "h": "Failed kings",
-     "t": "Judah’s last kings led the people into ruin."
+     "t": "Judah’s last kings led the people into ruin.",
+     "src": "tobd-KingsBooksofFirstandSecond"
     },
     {
      "h": "David’s line",
-     "t": "Jehoiachin, still alive in Babylon, was the heir of David."
+     "t": "Jehoiachin, still alive in Babylon, was the heir of David.",
+     "src": "tobd-David"
     }
    ],
    "customs": [
     {
      "h": "Kings as shepherds",
-     "t": "A common royal title in the Near East."
+     "t": "A common royal title in the Near East.",
+     "src": "tobd-Shepherd"
     },
     {
      "h": "Searching for strays",
-     "t": "Shepherds counted and sought lost sheep."
+     "t": "Shepherds counted and sought lost sheep.",
+     "src": "bsb-ezekiel-34"
     },
     {
      "h": "Rams and goats",
-     "t": "Strong animals pushing the weak away from water."
+     "t": "Strong animals pushing the weak away from water.",
+     "src": "tobd-RamsesPerson"
     }
    ],
    "archaeology": [
     {
      "h": "Hammurabi’s law code",
-     "t": "The prologue to Hammurabi’s laws calls the king ‘the shepherd’ chosen by the gods."
+     "t": "The prologue to Hammurabi’s laws calls the king ‘the shepherd’ chosen by the gods.",
+     "src": "tobd-HammurabiLawCodeof"
     },
     {
      "h": "Sheepfolds",
@@ -311,6 +317,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shepherds%27_Fields_east_of_Bethlehem._LOC_matpc.05405.jpg",
    "caption": "The Shepherds’ Fields east of Bethlehem, in the early 20th century (Matson Collection). “As a shepherd looks for his scattered sheep when he is among the flock, so I will look for My flock” (Ezekiel 34:12).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-34",
+   "timelineBible": "bsb-ezekiel-34",
+   "setting": "tobd-EzekielBookof",
+   "custom": "bsb-ezekiel-34"
   }
  }
 }

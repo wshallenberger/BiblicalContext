@@ -144,31 +144,37 @@
     },
     {
      "h": "Silence",
-     "t": "Within 40 years the northern kingdom had fallen and its prophets were gone."
+     "t": "Within 40 years the northern kingdom had fallen and its prophets were gone.",
+     "src": "bsb-amos-8"
     }
    ],
    "customs": [
     {
      "h": "New Moon",
-     "t": "A holy day when trade stopped."
+     "t": "A holy day when trade stopped.",
+     "src": "tobd-Moon"
     },
     {
      "h": "Ephah and shekel",
-     "t": "Measures of grain and weights of silver."
+     "t": "Measures of grain and weights of silver.",
+     "src": "tobd-EphahPerson"
     },
     {
      "h": "Mourning an only son",
-     "t": "The deepest grief."
+     "t": "The deepest grief.",
+     "src": "tobd-Mourning"
     }
    ],
    "archaeology": [
     {
      "h": "Weights",
-     "t": "Stone weights from Judah and Israel often differ from their marked values."
+     "t": "Stone weights from Judah and Israel often differ from their marked values.",
+     "src": "tobd-WeightsandMeasures"
     },
     {
      "h": "Eponym list",
-     "t": "The Assyrian eponym list records the eclipse in the year of Bur-Sagale."
+     "t": "The Assyrian eponym list records the eclipse in the year of Bur-Sagale.",
+     "src": "wiki-Eponym_dating_system"
     }
    ],
    "discussion": "Amos warns of “a famine of hearing the words of the LORD” (v.11). How hungry am I for God’s word while it is freely available?",
@@ -260,6 +266,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Basket_of_Figs_Fresco.jpg",
    "caption": "A basket of ripe figs, painted on a wall of the Villa Poppaea at Oplontis near Pompeii (1st century AD). Summer fruit was the last crop of the year. “This is what the Lord GOD showed me: I saw a basket of summer fruit” (Amos 8:1).",
    "credit": "Roman painter (1st century AD), public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-AmosBookof",
+   "audience": "tobd-AmosBookof",
+   "timelineImmediate": "bsb-amos-8",
+   "timelineBible": "bsb-amos-8",
+   "setting": "tobd-Samaria",
+   "custom": "bsb-amos-8"
   }
  }
 }

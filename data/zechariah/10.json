@@ -136,27 +136,32 @@
     },
     {
      "h": "Diaspora",
-     "t": "By Jesus’ day Jews lived throughout the Roman and Persian worlds."
+     "t": "By Jesus’ day Jews lived throughout the Roman and Persian worlds.",
+     "src": "tobd-DiasporaoftheJews"
     }
    ],
    "customs": [
     {
      "h": "Spring rains",
-     "t": "Rain needed before the harvest."
+     "t": "Rain needed before the harvest.",
+     "src": "tobd-LatterRain"
     },
     {
      "h": "Shepherd’s call",
-     "t": "Sheep know their shepherd’s voice."
+     "t": "Sheep know their shepherd’s voice.",
+     "src": "tobd-Shepherd"
     },
     {
      "h": "Tent pegs",
-     "t": "Pegs that hold a tent firm."
+     "t": "Pegs that hold a tent firm.",
+     "src": "bsb-zechariah-10"
     }
    ],
    "archaeology": [
     {
      "h": "Teraphim",
-     "t": "Household idols were consulted for guidance (v.2)."
+     "t": "Household idols were consulted for guidance (v.2).",
+     "src": "tobd-Teraphim"
     },
     {
      "h": "Sheepfolds",
@@ -254,6 +259,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Travel_2_Palestine,_Shepherd_at_Tel_Rumeida,_Hebron.jpg",
    "caption": "A shepherd and his flock on Tel Rumeida, the hill of ancient Hebron (2013). “Therefore the people wander like sheep, oppressed for lack of a shepherd” (Zechariah 10:2).",
    "credit": "Photo: Travel 2 Palestine, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ZechariahBookof",
+   "audience": "tobd-ZechariahBookof",
+   "timelineImmediate": "bsb-zechariah-10",
+   "timelineBible": "bsb-zechariah-10",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-zechariah-10"
   }
  }
 }

@@ -204,27 +204,32 @@
    "history": [
     {
      "h": "Gibeah",
-     "t": "A town of Benjamin north of Jerusalem."
+     "t": "A town of Benjamin north of Jerusalem.",
+     "src": "tobd-Gibeah"
     },
     {
      "h": "Jebus",
-     "t": "Jerusalem, still a Jebusite city."
+     "t": "Jerusalem, still a Jebusite city.",
+     "src": "tobd-JebusJebusite"
     }
    ],
    "customs": [
     {
      "h": "Hospitality",
-     "t": "A host protected his guests."
+     "t": "A host protected his guests.",
+     "src": "tobd-Hospitality"
     },
     {
      "h": "A summons by pieces",
-     "t": "A call for the tribes to act."
+     "t": "A call for the tribes to act.",
+     "src": "bsb-judges-19"
     }
    ],
    "archaeology": [
     {
      "h": "Tell el-Ful",
-     "t": "Usually identified as Gibeah."
+     "t": "Usually identified as Gibeah.",
+     "src": "tobd-Tell"
     },
     {
      "h": "City squares",
@@ -330,6 +335,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Air_views_of_Palestine._Various_points_of_interest_around_Jerusalem._Tell_el-Ful._Indentified_(i.e.,_identified)_as_Gibeah_of_Saul._I_Sam._10-_26_LOC_matpc.22167.jpg",
    "caption": "Tell el-Ful north of Jerusalem from the air (1931), identified with Gibeah of Benjamin. The Levite and his concubine stopped there for the night (Judges 19:14-15).",
    "credit": "Matson Collection (1931), Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JudgesBookof",
+   "audience": "tobd-JudgesBookof",
+   "timelineImmediate": "bsb-judges-19",
+   "timelineBible": "bsb-judges-19",
+   "setting": "tobd-JudgesBookof",
+   "custom": "bsb-genesis-19"
   }
  }
 }

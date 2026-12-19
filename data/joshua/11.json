@@ -176,31 +176,37 @@
    "history": [
     {
      "h": "Jabin",
-     "t": "Perhaps a royal name of Hazor’s kings."
+     "t": "Perhaps a royal name of Hazor’s kings.",
+     "src": "tobd-Jabin"
     },
     {
      "h": "A long war",
-     "t": "The conquest took years."
+     "t": "The conquest took years.",
+     "src": "bsb-joshua-11"
     }
    ],
    "customs": [
     {
      "h": "Chariots",
-     "t": "The tanks of the Bronze Age."
+     "t": "The tanks of the Bronze Age.",
+     "src": "tobd-Chariot"
     },
     {
      "h": "Cities on mounds",
-     "t": "Tells built up from layers of earlier towns."
+     "t": "Tells built up from layers of earlier towns.",
+     "src": "tobd-LeviticalCities"
     }
    ],
    "archaeology": [
     {
      "h": "Tel Hazor",
-     "t": "A huge site with a burned 13th-century BC destruction layer."
+     "t": "A huge site with a burned 13th-century BC destruction layer.",
+     "src": "wiki-Tel_Hazor"
     },
     {
      "h": "Mari letters",
-     "t": "Mention Hazor and its king Ibni-Addu."
+     "t": "Mention Hazor and its king Ibni-Addu.",
+     "src": "wiki-Mari_texts"
     }
    ],
    "discussion": "God told Israel to burn the chariots they could have kept. What strength might God be asking me not to rely on?",
@@ -304,6 +310,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tel-Hazor-1905.jpg",
    "caption": "The excavated upper city of Tel Hazor (2022). “Hazor was formerly the head of all these kingdoms” (Joshua 11:10), and a burned destruction layer of the 13th century BC has been found there.",
    "credit": "Photo: Bukvoed, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JoshuaBookof",
+   "audience": "tobd-JoshuaBookof",
+   "timelineImmediate": "bsb-joshua-11",
+   "timelineBible": "bsb-joshua-11",
+   "setting": "tobd-Hazor",
+   "custom": "bsb-judges-4"
   }
  }
 }

@@ -117,7 +117,8 @@
    "history": [
     {
      "h": "Penitential psalms",
-     "t": "Prayed in Lent."
+     "t": "Prayed in Lent.",
+     "src": "tobd-PsalmsBookof"
     },
     {
      "h": "Luther’s hymn",
@@ -127,21 +128,25 @@
    "customs": [
     {
      "h": "Night watchmen",
-     "t": "Waiting for morning."
+     "t": "Waiting for morning.",
+     "src": "tobd-Night"
     },
     {
      "h": "Deep waters",
-     "t": "A picture of distress."
+     "t": "A picture of distress.",
+     "src": "tobd-ChaosWatersof"
     }
    ],
    "archaeology": [
     {
      "h": "Watchtowers",
-     "t": "Towers on the walls of Iron Age cities, such as at Tel en-Nasbeh."
+     "t": "Towers on the walls of Iron Age cities, such as at Tel en-Nasbeh.",
+     "src": "tobd-Watchtower"
     },
     {
      "h": "Lachish ostraca",
-     "t": "A soldier’s letters watching for the signal fires of Lachish."
+     "t": "A soldier’s letters watching for the signal fires of Lachish.",
+     "src": "tobd-LachishLetters"
     }
    ],
    "discussion": "“with You there is forgiveness, so that You may be feared” (v.4). How does being forgiven make me take God more seriously, not less?",
@@ -202,12 +207,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalms_Scroll.jpg",
    "caption": "Part of the Great Psalms Scroll (11Q5) from Qumran Cave 11, copied in the first half of the first century AD. More copies of the Psalms were found among the Dead Sea Scrolls than of any other book.",
-   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hezekiah%27s_Tunnel_enlightened.jpg",
    "caption": "The dark rock passage of Hezekiah’s Tunnel under the City of David. “Out of the depths I cry to You, O LORD!” (Psalm 130:1).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Davidbena, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-130",
+   "timelineBible": "bsb-psalms-130",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-psalms-69"
   }
  }
 }

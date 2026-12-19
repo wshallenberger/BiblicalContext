@@ -216,31 +216,37 @@
    "history": [
     {
      "h": "Horeb",
-     "t": "Deuteronomy’s usual name for Sinai."
+     "t": "Deuteronomy’s usual name for Sinai.",
+     "src": "tobd-HorebMount"
     },
     {
      "h": "A new generation",
-     "t": "Most who stood at Horeb had died."
+     "t": "Most who stood at Horeb had died.",
+     "src": "bsb-deuteronomy-5"
     }
    ],
    "customs": [
     {
      "h": "Rest for slaves",
-     "t": "The Sabbath freed servants and animals."
+     "t": "The Sabbath freed servants and animals.",
+     "src": "tobd-Rest"
     },
     {
      "h": "Treaty terms",
-     "t": "Covenants set out what each side owed."
+     "t": "Covenants set out what each side owed.",
+     "src": "bsb-deuteronomy-5"
     }
    ],
    "archaeology": [
     {
      "h": "Nash Papyrus",
-     "t": "An ancient copy pairs the commandments with the Shema."
+     "t": "An ancient copy pairs the commandments with the Shema.",
+     "src": "wiki-Nash_Papyrus"
     },
     {
      "h": "Stone tablets",
-     "t": "Treaties were often written on stone or clay."
+     "t": "Treaties were often written on stone or clay.",
+     "src": "tobd-AmarnaTablets"
     }
    ],
    "discussion": "Moses said the covenant was “with all of us who are alive here today.” How is God’s word addressed to me personally?",
@@ -320,6 +326,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2nd_century_Hebrew_decalogue.jpg",
    "caption": "The Nash Papyrus from Egypt (about 150-100 BC, Cambridge University Library). It holds the Ten Commandments followed by the Shema, “Hear, O Israel: The LORD our God, the LORD is One” (Deuteronomy 6:4), probably for teaching or prayer.",
    "credit": "Public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-5",
+   "timelineBible": "bsb-deuteronomy-5",
+   "setting": "tobd-DeuteronomyBookof",
+   "custom": "tobd-CommandmentstheTen"
   }
  }
 }

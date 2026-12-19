@@ -164,35 +164,42 @@
    "history": [
     {
      "h": "Aramean fears",
-     "t": "Hittite and Egyptian chariots were still feared (v.6)."
+     "t": "Hittite and Egyptian chariots were still feared (v.6).",
+     "src": "bsb-2-kings-7"
     },
     {
      "h": "The siege lifted",
-     "t": "Joram’s reign, about 850 BC."
+     "t": "Joram’s reign, about 850 BC.",
+     "src": "tobd-Warfare"
     }
    ],
    "customs": [
     {
      "h": "Lepers outside the gate",
-     "t": "Excluded from the city."
+     "t": "Excluded from the city.",
+     "src": "tobd-LeperLeprosy"
     },
     {
      "h": "The gate market",
-     "t": "Trade and court at the gate."
+     "t": "Trade and court at the gate.",
+     "src": "tobd-FishGate"
     },
     {
      "h": "Seah and shekel",
-     "t": "Measures of grain and silver."
+     "t": "Measures of grain and silver.",
+     "src": "tobd-HalfShekelTax"
     }
    ],
    "archaeology": [
     {
      "h": "Samaria’s gate",
-     "t": "The city walls and gate area have been excavated."
+     "t": "The city walls and gate area have been excavated.",
+     "src": "tobd-OldGate"
     },
     {
      "h": "Neo-Hittite kingdoms",
-     "t": "Hittite city-states still existed in northern Syria."
+     "t": "Hittite city-states still existed in northern Syria.",
+     "src": "wiki-Neo-Hittite_states"
     }
    ],
    "discussion": "The lepers said, “Today is a day of good news. If we are silent … our sin will overtake us” (v.9). Who do I know that needs to hear the good news I have received?",
@@ -271,6 +278,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drone_Aerial_View_of_the_Acropolis_and_Palace_Site_of_King_Omri_in_Samaria_Sebastia.jpg",
    "caption": "The hill of Samaria (Sebastia) from the air. The Aramean army besieging the city fled in the night, and the four lepers found the camp empty (2 Kings 7:5-8).",
    "credit": "Photo: Yong Woo Park, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-kings-7",
+   "timelineBible": "bsb-2-kings-7",
+   "setting": "tobd-Samaria",
+   "custom": "bsb-leviticus-13"
   }
  }
 }

@@ -176,31 +176,37 @@
    "history": [
     {
      "h": "A mixed family",
-     "t": "Many non-Israelites left Egypt with Israel (Exodus 12:38)."
+     "t": "Many non-Israelites left Egypt with Israel (Exodus 12:38).",
+     "src": "bsb-exodus-12"
     },
     {
      "h": "Waiting on God",
-     "t": "Moses waited for God’s answer, as in Numbers 15:34."
+     "t": "Moses waited for God’s answer, as in Numbers 15:34.",
+     "src": "bsb-numbers-15"
     }
    ],
    "customs": [
     {
      "h": "Olive oil lamps",
-     "t": "Clay lamps burned olive oil with a wick."
+     "t": "Clay lamps burned olive oil with a wick.",
+     "src": "tobd-LampLampstand"
     },
     {
      "h": "Laying on hands",
-     "t": "Witnesses laid hands on the guilty man’s head."
+     "t": "Witnesses laid hands on the guilty man’s head.",
+     "src": "tobd-Hand"
     }
    ],
    "archaeology": [
     {
      "h": "The Arch of Titus",
-     "t": "Shows the temple lampstand and table carried to Rome."
+     "t": "Shows the temple lampstand and table carried to Rome.",
+     "src": "wiki-Arch_of_Titus"
     },
     {
      "h": "Oil presses",
-     "t": "Beam presses for olive oil are found across Israel."
+     "t": "Beam presses for olive oil are found across Israel.",
+     "src": "tobd-Oil"
     }
    ],
    "discussion": "God’s lamps burned all night and the bread was always before Him. What helps me keep my faith burning steadily, not just at special times?",
@@ -275,6 +281,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carrying_off_the_Menorah_from_the_Temple_in_Jerusalem_depicted_on_a_frieze_on_the_Arch_of_Titus_in_the_Forum_Romanum.JPG",
    "caption": "Roman soldiers carry the lampstand of the Jerusalem temple, a relief on the Arch of Titus in Rome (about AD 81). Leviticus 24 opens with its lamps, “to keep the lamps burning continually” (Leviticus 24:2).",
    "credit": "Public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-LeviticusBookof",
+   "audience": "tobd-LeviticusBookof",
+   "timelineImmediate": "bsb-leviticus-24",
+   "timelineBible": "bsb-leviticus-24",
+   "setting": "tobd-LeviticusBookof",
+   "custom": "bsb-1-samuel-21"
   }
  }
 }

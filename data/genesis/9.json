@@ -200,31 +200,37 @@
    "history": [
     {
      "h": "The bow",
-     "t": "A warrior’s weapon, hung in the clouds."
+     "t": "A warrior’s weapon, hung in the clouds.",
+     "src": "bsb-genesis-9"
     },
     {
      "h": "Canaan",
-     "t": "Ham’s son, ancestor of the peoples of the land."
+     "t": "Ham’s son, ancestor of the peoples of the land.",
+     "src": "tobd-CanaanCanaanite"
     }
    ],
    "customs": [
     {
      "h": "No blood",
-     "t": "Blood is life, poured out, not eaten."
+     "t": "Blood is life, poured out, not eaten.",
+     "src": "tobd-Blood"
     },
     {
      "h": "Honor",
-     "t": "Covering a father’s shame showed respect."
+     "t": "Covering a father’s shame showed respect.",
+     "src": "tobd-Honor"
     }
    ],
    "archaeology": [
     {
      "h": "Early wine",
-     "t": "Wine jars with residue from about 6000 BC have been found in Georgia, in the Caucasus."
+     "t": "Wine jars with residue from about 6000 BC have been found in Georgia, in the Caucasus.",
+     "src": "tobd-Wine"
     },
     {
      "h": "Divine archers",
-     "t": "Assyrian reliefs show the god Ashur with a bow inside a winged disk."
+     "t": "Assyrian reliefs show the god Ashur with a bow inside a winged disk.",
+     "src": "tobd-ArcherArchery"
     }
    ],
    "discussion": "God sets His bow in the clouds and says, “I will remember My covenant” (v.15). When I see a rainbow, what promise of God do I want to remember?",
@@ -287,6 +293,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Anton_Koch_%26_Gottlieb_Schick_-_Landschaft_mit_dem_Dankopfer_Noahs_(1803).jpg",
    "caption": "Landscape with Noah’s Thank Offering, by Joseph Anton Koch with figures by Gottlieb Schick (1803, Städel Museum, Frankfurt). A rainbow arches over the altar: “I have set My rainbow in the clouds, and it will be a sign of the covenant between Me and the earth” (Genesis 9:13).",
    "credit": "Joseph Anton Koch and Gottlieb Schick (1803), public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-9",
+   "timelineBible": "bsb-genesis-9",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-leviticus-17"
   }
  }
 }

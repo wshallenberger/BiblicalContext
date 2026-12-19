@@ -136,31 +136,37 @@
    "history": [
     {
      "h": "Exile and return",
-     "t": "Israel and Judah were scattered to Assyria and Egypt."
+     "t": "Israel and Judah were scattered to Assyria and Egypt.",
+     "src": "tobd-EzekielBookof"
     },
     {
      "h": "Lotan at Ugarit",
-     "t": "The same serpent appears in Canaanite myth."
+     "t": "The same serpent appears in Canaanite myth.",
+     "src": "tobd-Lotan"
     }
    ],
    "customs": [
     {
      "h": "The ram’s horn",
-     "t": "Blown to gather people and to begin holy days."
+     "t": "Blown to gather people and to begin holy days.",
+     "src": "tobd-Horn"
     },
     {
      "h": "Threshing",
-     "t": "Beating out grain one stalk at a time."
+     "t": "Beating out grain one stalk at a time.",
+     "src": "bsb-isaiah-27"
     }
    ],
    "archaeology": [
     {
      "h": "Ugaritic tablets",
-     "t": "Found at Ras Shamra in Syria from 1928, with the myth of Baal and Lotan."
+     "t": "Found at Ras Shamra in Syria from 1928, with the myth of Baal and Lotan.",
+     "src": "wiki-Ugaritic_texts"
     },
     {
      "h": "The Wadi of Egypt",
-     "t": "The traditional southern border, Wadi el-Arish in Sinai."
+     "t": "The traditional southern border, Wadi el-Arish in Sinai.",
+     "src": "tobd-BrookofEgypt"
     }
    ],
    "discussion": "God says, “let them make peace with Me” (v.5) even to His enemies. Is there any way I am still resisting God that He is inviting me to lay down?",
@@ -244,6 +250,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mizpah._(Threshing_floor_in_foreground)_LOC_matpc.12895.jpg",
    "caption": "A threshing floor at Mizpah, north of Jerusalem, in the 1940s (Matson Collection). Grain was beaten out on hard open ground and winnowed in the wind: “the LORD will thresh from the flowing Euphrates to the Wadi of Egypt” (Isaiah 27:12).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-27",
+   "timelineBible": "bsb-isaiah-27",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-psalms-74"
   }
  }
 }

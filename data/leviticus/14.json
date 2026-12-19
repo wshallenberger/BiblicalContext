@@ -312,31 +312,37 @@
    "history": [
     {
      "h": "Looking ahead",
-     "t": "Israel still lived in tents; the house laws are for Canaan."
+     "t": "Israel still lived in tents; the house laws are for Canaan.",
+     "src": "bsb-leviticus-14"
     },
     {
      "h": "Eight days",
-     "t": "The healed person returns on the eighth day, like the priests."
+     "t": "The healed person returns on the eighth day, like the priests.",
+     "src": "tobd-LastDays"
     }
    ],
    "customs": [
     {
      "h": "The released bird",
-     "t": "One bird died; the other flew free."
+     "t": "One bird died; the other flew free.",
+     "src": "bsb-leviticus-14"
     },
     {
      "h": "Plastered houses",
-     "t": "Stone houses were plastered with lime and mud."
+     "t": "Stone houses were plastered with lime and mud.",
+     "src": "tobd-HomesandDwellings"
     }
    ],
    "archaeology": [
     {
      "h": "Four-room houses",
-     "t": "Israelite houses of stone and plaster fill Iron Age villages."
+     "t": "Israelite houses of stone and plaster fill Iron Age villages.",
+     "src": "wiki-Four-room_house"
     },
     {
      "h": "Ritual baths",
-     "t": "Stepped baths for cleansing appear in later Jewish towns."
+     "t": "Stepped baths for cleansing appear in later Jewish towns.",
+     "src": "tobd-BatheBathing"
     }
    ],
    "discussion": "The priest went outside the camp to meet the healed man and bring him back in. Who has done that for me, and who could I welcome back?",
@@ -411,6 +417,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Model_of_a_Porch_and_Garden_MET_DP350592.jpg",
    "caption": "A model of a house porch and garden from the tomb of Meketre (about 1981-1975 BC, Metropolitan Museum of Art). Leviticus 14 looks ahead to houses in Canaan, where mildew in the walls had to be shown to the priest (Leviticus 14:34-35).",
    "credit": "Metropolitan Museum of Art, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-LeviticusBookof",
+   "audience": "tobd-LeviticusBookof",
+   "timelineImmediate": "bsb-leviticus-14",
+   "timelineBible": "bsb-leviticus-14",
+   "setting": "tobd-LeviticusBookof",
+   "custom": "bsb-leviticus-14"
   }
  }
 }

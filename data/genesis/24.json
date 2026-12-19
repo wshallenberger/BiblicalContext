@@ -352,21 +352,25 @@
    "history": [
     {
      "h": "Aram-naharaim",
-     "t": "Aram of the two rivers, around Haran."
+     "t": "Aram of the two rivers, around Haran.",
+     "src": "tobd-AramNaharaim"
     },
     {
      "h": "Camels",
-     "t": "Rare and costly: a sign of Abraham’s wealth."
+     "t": "Rare and costly: a sign of Abraham’s wealth.",
+     "src": "tobd-CamelsThorn"
     }
    ],
    "customs": [
     {
      "h": "Under the thigh",
-     "t": "An oath bound to the family line."
+     "t": "An oath bound to the family line.",
+     "src": "bsb-genesis-24"
     },
     {
      "h": "Arranged marriage",
-     "t": "Families agreed; Rebekah consents."
+     "t": "Families agreed; Rebekah consents.",
+     "src": "tobd-MarriageMarriageCustoms"
     }
    ],
    "archaeology": [
@@ -459,6 +463,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Harran_Beehive_houses_195.jpg",
    "caption": "Beehive houses of mud brick at Harran in southeast Turkey (photographed 1997). Abram’s family settled in Haran on the way from Ur (Genesis 11:31), and his servant went back to this region, Aram-naharaim, to find a wife for Isaac (24:10).",
    "credit": "Photo: Dosseman, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-24",
+   "timelineBible": "bsb-genesis-24",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-genesis-24"
   }
  }
 }

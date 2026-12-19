@@ -220,21 +220,25 @@
    "history": [
     {
      "h": "Two collections",
-     "t": "The words of the wise, then more sayings."
+     "t": "The words of the wise, then more sayings.",
+     "src": "tobd-ProverbsBookof"
     },
     {
      "h": "Justice",
-     "t": "Judges were not to show favor."
+     "t": "Judges were not to show favor.",
+     "src": "tobd-CivilLawandJustice"
     }
    ],
    "customs": [
     {
      "h": "Vineyard walls",
-     "t": "Stone walls kept out animals."
+     "t": "Stone walls kept out animals.",
+     "src": "tobd-VinesVineyard"
     },
     {
      "h": "Gates and courts",
-     "t": "Judgment was given at the gate."
+     "t": "Judgment was given at the gate.",
+     "src": "tobd-CourtsandTrials"
     }
    ],
    "archaeology": [
@@ -244,7 +248,8 @@
     },
     {
      "h": "Watchtowers",
-     "t": "Round stone field towers guarded vineyards at harvest."
+     "t": "Round stone field towers guarded vineyards at harvest.",
+     "src": "tobd-Watchtower"
     }
    ],
    "discussion": "“Though a righteous man may fall seven times, he still gets up” (v.16). What helps me get back up when I fall?",
@@ -311,6 +316,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/One_of_the_oldest_olive_trees_in_the_Garden_of_Gethsemane..jpg",
    "caption": "An ancient olive tree on the Mount of Olives, Jerusalem. Fields and vineyards in the hills of Judah needed constant care; the slacker’s field soon filled with thorns (Proverbs 24:30-31).",
    "credit": "Photo: Bogdan Kosar, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ProverbsBookof",
+   "audience": "tobd-ProverbsBookof",
+   "timelineImmediate": "bsb-proverbs-24",
+   "timelineBible": "bsb-proverbs-24",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-romans-13"
   }
  }
 }

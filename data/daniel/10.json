@@ -168,31 +168,37 @@
    "history": [
     {
      "h": "The third year of Cyrus",
-     "t": "About 536 BC, two years after the first exiles returned to Jerusalem (Ezra 1-3)."
+     "t": "About 536 BC, two years after the first exiles returned to Jerusalem (Ezra 1-3).",
+     "src": "tobd-CyrusCylinder"
     },
     {
      "h": "Opposition in Judah",
-     "t": "The rebuilding of the temple was soon stopped by local opponents (Ezra 4:4-5)."
+     "t": "The rebuilding of the temple was soon stopped by local opponents (Ezra 4:4-5).",
+     "src": "bsb-ezra-4"
     }
    ],
    "customs": [
     {
      "h": "Mourning fast",
-     "t": "No rich food, meat, wine or anointing oil."
+     "t": "No rich food, meat, wine or anointing oil.",
+     "src": "tobd-Mourning"
     },
     {
      "h": "Angelic princes",
-     "t": "Spiritual powers linked with nations."
+     "t": "Spiritual powers linked with nations.",
+     "src": "bsb-daniel-10"
     },
     {
      "h": "Gold from Uphaz",
-     "t": "Fine gold from an unknown place."
+     "t": "Fine gold from an unknown place.",
+     "src": "tobd-Uphaz"
     }
    ],
    "archaeology": [
     {
      "h": "The Tigris",
-     "t": "The Tigris flows past Nineveh and Baghdad; Daniel calls it the great river, Hiddekel."
+     "t": "The Tigris flows past Nineveh and Baghdad; Daniel calls it the great river, Hiddekel.",
+     "src": "tobd-TigrisRiver"
     },
     {
      "h": "Bamberg Daniel commentary",
@@ -269,6 +275,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Boat_crossing_Tigris_river.jpg",
    "caption": "Crossing the Tigris in Baghdad (2019). Daniel’s last vision came by this river. “as I was standing on the bank of the great river, the Tigris” (Daniel 10:4).",
    "credit": "Photo: Samir Al-Ibrahem, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DanielBookof",
+   "audience": "tobd-DanielBookof",
+   "timelineImmediate": "bsb-daniel-10",
+   "timelineBible": "bsb-daniel-10",
+   "setting": "tobd-DanielBookof",
+   "custom": "bsb-deuteronomy-32"
   }
  }
 }

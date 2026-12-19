@@ -172,31 +172,37 @@
    "history": [
     {
      "h": "The patriarchal age",
-     "t": "Wealth in flocks; the father offers sacrifice."
+     "t": "Wealth in flocks; the father offers sacrifice.",
+     "src": "bsb-job-1"
     },
     {
      "h": "Raiders",
-     "t": "Sabeans and Chaldeans strike from the desert."
+     "t": "Sabeans and Chaldeans strike from the desert.",
+     "src": "bsb-job-1"
     }
    ],
    "customs": [
     {
      "h": "Burnt offerings",
-     "t": "A father prayed and sacrificed for his household."
+     "t": "A father prayed and sacrificed for his household.",
+     "src": "tobd-OfferingsandSacrifices"
     },
     {
      "h": "Mourning",
-     "t": "Torn robe, shaved head, falling to the ground."
+     "t": "Torn robe, shaved head, falling to the ground.",
+     "src": "tobd-Mourning"
     }
    ],
    "archaeology": [
     {
      "h": "Job in the Leningrad Codex",
-     "t": "The oldest complete Hebrew Bible (about 1008-1010) begins Job on folio 397."
+     "t": "The oldest complete Hebrew Bible (about 1008-1010) begins Job on folio 397.",
+     "src": "wiki-Leningrad_Codex"
     },
     {
      "h": "Edom and Uz",
-     "t": "Lamentations 4:21 links the land of Uz with Edom."
+     "t": "Lamentations 4:21 links the land of Uz with Edom.",
+     "src": "tobd-EdomEdomites"
     }
    ],
    "discussion": "Satan asks, “Does Job fear God for nothing?” (v.9). If everything I have were taken away, what would be left of my faith?",
@@ -281,12 +287,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Blake_-_Book_of_Job,_Plate_2,_Satan_before_the_Throne_of_God_-_B1978.43.1504_-_Yale_Center_for_British_Art.jpg",
    "caption": "Satan before the Throne of God, by William Blake (1825, Plate 2). Above, the sons of God stand before the LORD and the accuser comes among them; below, Job’s household reads the Scriptures (Job 1:6-12).",
-   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 2, Yale Center for British Art, public domain / Wikimedia Commons"
+   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 2, Yale Center for British Art, CC0 / Wikimedia Commons"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi_rum_desert.jpg",
    "caption": "The desert of Wadi Rum in southern Jordan, on the edge of ancient Edom. Job’s land of Uz is often placed in Edom or northern Arabia, “the East” (Job 1:3).",
    "credit": "Photo: Peter Chisholm, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-1",
+   "timelineBible": "bsb-job-1",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-job-1"
   }
  }
 }

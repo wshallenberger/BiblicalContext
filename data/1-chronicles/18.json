@@ -152,35 +152,42 @@
    "history": [
     {
      "h": "Israel at its widest",
-     "t": "David’s control reached toward the Euphrates (v.3)."
+     "t": "David’s control reached toward the Euphrates (v.3).",
+     "src": "bsb-1-chronicles-18"
     },
     {
      "h": "Bronze for the temple",
-     "t": "Taken from Tibhath and Cun (v.8)."
+     "t": "Taken from Tibhath and Cun (v.8).",
+     "src": "tobd-BronzeSea"
     }
    ],
    "customs": [
     {
      "h": "Hamstringing horses",
-     "t": "Disabling chariot horses."
+     "t": "Disabling chariot horses.",
+     "src": "bsb-1-chronicles-18"
     },
     {
      "h": "Dedicated plunder",
-     "t": "Given to the LORD."
+     "t": "Given to the LORD.",
+     "src": "bsb-1-chronicles-18"
     },
     {
      "h": "Royal officials",
-     "t": "Recorder, scribe and bodyguard."
+     "t": "Recorder, scribe and bodyguard.",
+     "src": "bsb-1-chronicles-18"
     }
    ],
    "archaeology": [
     {
      "h": "Aramean kingdoms",
-     "t": "Zobah and Damascus were Aramean states in Syria."
+     "t": "Zobah and Damascus were Aramean states in Syria.",
+     "src": "wiki-Aramean_states"
     },
     {
      "h": "The Valley of Salt",
-     "t": "Probably south of the Dead Sea."
+     "t": "Probably south of the Dead Sea.",
+     "src": "tobd-SaltValleyof"
     }
    ],
    "discussion": "David gave the spoils of his wins to God’s house. What has God given me success in, and how could the fruit of it serve His work?",
@@ -301,6 +308,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mesha_stele_(Louvre,_AO_5066).jpg",
    "caption": "The Mesha Stele (about 840 BC, Louvre), the inscription of a later king of Moab. In David’s day Moab paid tribute to Israel (1 Chronicles 18:2).",
    "credit": "Photo: Tangopaso, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-chronicles-18",
+   "timelineBible": "bsb-1-chronicles-18",
+   "setting": "tobd-Damascus",
+   "custom": "bsb-deuteronomy-17"
   }
  }
 }

@@ -208,27 +208,32 @@
    "history": [
     {
      "h": "The tribes",
-     "t": "Six tribes answered; others stayed home."
+     "t": "Six tribes answered; others stayed home.",
+     "src": "bsb-judges-5"
     },
     {
      "h": "Meroz",
-     "t": "A town cursed for not helping."
+     "t": "A town cursed for not helping.",
+     "src": "tobd-Meroz"
     }
    ],
    "customs": [
     {
      "h": "Victory songs",
-     "t": "Women sang after battles."
+     "t": "Women sang after battles.",
+     "src": "tobd-DeborahSongof"
     },
     {
      "h": "A mother at the window",
-     "t": "A common picture in ancient art."
+     "t": "A common picture in ancient art.",
+     "src": "bsb-judges-5"
     }
    ],
    "archaeology": [
     {
      "h": "The Kishon",
-     "t": "A stream that floods in winter rains."
+     "t": "A stream that floods in winter rains.",
+     "src": "tobd-Kishon"
     },
     {
      "h": "Woman at the window",
@@ -320,6 +325,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/150557_kishon_river_PikiWiki_Israel.jpg",
    "caption": "The Kishon stream (2018). “The River Kishon swept them away, the ancient river, the River Kishon” (Judges 5:21).",
    "credit": "Photo: Vered Farhi, PikiWiki Israel, CC BY 2.5 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JudgesBookof",
+   "audience": "tobd-JudgesBookof",
+   "timelineImmediate": "bsb-judges-5",
+   "timelineBible": "bsb-judges-5",
+   "setting": "tobd-JudgesBookof",
+   "custom": "bsb-exodus-15"
   }
  }
 }

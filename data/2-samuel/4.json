@@ -132,31 +132,37 @@
    "history": [
     {
      "h": "Beeroth",
-     "t": "A Gibeonite town in Benjamin."
+     "t": "A Gibeonite town in Benjamin.",
+     "src": "tobd-Beeroth"
     },
     {
      "h": "The end of Saul’s line as kings",
-     "t": "Only lame Mephibosheth is left."
+     "t": "Only lame Mephibosheth is left.",
+     "src": "tobd-KingsBooksofFirstandSecond"
     }
    ],
    "customs": [
     {
      "h": "The midday rest",
-     "t": "Houses were quiet in the afternoon heat."
+     "t": "Houses were quiet in the afternoon heat.",
+     "src": "bsb-2-samuel-4"
     },
     {
      "h": "A head as proof",
-     "t": "Brought to the victor to claim a reward."
+     "t": "Brought to the victor to claim a reward.",
+     "src": "bsb-2-samuel-4"
     },
     {
      "h": "Public punishment",
-     "t": "Bodies hung to warn others."
+     "t": "Bodies hung to warn others.",
+     "src": "tobd-Punishment"
     }
    ],
    "archaeology": [
     {
      "h": "Pools at Hebron",
-     "t": "Water pools were essential to hill-country cities."
+     "t": "Water pools were essential to hill-country cities.",
+     "src": "tobd-SiloamPoolof"
     },
     {
      "h": "Iron Age houses",
@@ -240,6 +246,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Rich,_Olive_Trees_on_Tel_Rumeida,_Hebron_(102).jpg",
    "caption": "Old olive trees on Tel Rumeida, the site of Bronze and Iron Age Hebron (2014). David’s capital was here until he took Jerusalem; he had the murderers of Ish-bosheth hanged “by the pool in Hebron” (2 Samuel 4:12).",
    "credit": "Photo: Paul Rich, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-samuel-4",
+   "timelineBible": "bsb-2-samuel-4",
+   "setting": "tobd-SamuelBooksofFirstandSecond",
+   "custom": "bsb-joshua-9"
   }
  }
 }

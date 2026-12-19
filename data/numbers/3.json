@@ -288,31 +288,37 @@
    "history": [
     {
      "h": "The Passover night",
-     "t": "Israel’s firstborn were spared in Egypt (Exodus 12:13)."
+     "t": "Israel’s firstborn were spared in Egypt (Exodus 12:13).",
+     "src": "bsb-exodus-12"
     },
     {
      "h": "Levi chosen",
-     "t": "The Levites rallied to Moses after the golden calf."
+     "t": "The Levites rallied to Moses after the golden calf.",
+     "src": "tobd-LeviPerson"
     }
    ],
    "customs": [
     {
      "h": "The firstborn",
-     "t": "He led the family after his father."
+     "t": "He led the family after his father.",
+     "src": "tobd-Firstborn"
     },
     {
      "h": "Redemption price",
-     "t": "Five shekels freed a firstborn son."
+     "t": "Five shekels freed a firstborn son.",
+     "src": "tobd-RedeemerRedemption"
     }
    ],
    "archaeology": [
     {
      "h": "Shekel weights",
-     "t": "Stone weights marked with a shekel sign have been found in Judah."
+     "t": "Stone weights marked with a shekel sign have been found in Judah.",
+     "src": "tobd-WeightsandMeasures"
     },
     {
      "h": "Pidyon HaBen",
-     "t": "Jewish families still redeem a firstborn son."
+     "t": "Jewish families still redeem a firstborn son.",
+     "src": "wiki-Pidyon_haben"
     }
    ],
    "discussion": "The Levites belonged to God because Israel’s firstborn had been saved. How does knowing I have been redeemed shape what I do with my life?",
@@ -379,6 +385,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sinai._Wady_Feiran,_Bedouin_tents_LOC_matpc.23014.jpg",
    "caption": "Bedouin tents under the trees in Wadi Feiran, Sinai (Matson Collection). The Levite clans pitched their tents on each side of the tabernacle, with Moses and Aaron on the east (Numbers 3:38).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-3",
+   "timelineBible": "bsb-numbers-3",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-exodus-13"
   }
  }
 }

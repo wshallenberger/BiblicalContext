@@ -284,31 +284,37 @@
     },
     {
      "h": "Judah’s alliances",
-     "t": "Ahaz turned to Assyria (2 Kings 16:7-8); Hezekiah received Babylonian envoys (2 Kings 20:12-15); Zedekiah turned to Egypt."
+     "t": "Ahaz turned to Assyria (2 Kings 16:7-8); Hezekiah received Babylonian envoys (2 Kings 20:12-15); Zedekiah turned to Egypt.",
+     "src": "bsb-2-kings-16"
     }
    ],
    "customs": [
     {
      "h": "Painted walls",
-     "t": "Babylonian palaces showed soldiers in red and blue."
+     "t": "Babylonian palaces showed soldiers in red and blue.",
+     "src": "bsb-ezekiel-23"
     },
     {
      "h": "Vassal tribute",
-     "t": "Weaker kingdoms paid tribute and honoured the great king’s gods."
+     "t": "Weaker kingdoms paid tribute and honoured the great king’s gods.",
+     "src": "bsb-ezekiel-23"
     },
     {
      "h": "Cutting off nose and ears",
-     "t": "A brutal Mesopotamian punishment."
+     "t": "A brutal Mesopotamian punishment.",
+     "src": "bsb-ezekiel-23"
     }
    ],
    "archaeology": [
     {
      "h": "The Black Obelisk",
-     "t": "An Assyrian monument shows Jehu of Israel bowing before Shalmaneser III."
+     "t": "An Assyrian monument shows Jehu of Israel bowing before Shalmaneser III.",
+     "src": "tobd-BlackObelisk"
     },
     {
      "h": "Assyrian cavalry",
-     "t": "Palace reliefs from Nimrud show Assyrian horsemen in fine dress, as in verse 6."
+     "t": "Palace reliefs from Nimrud show Assyrian horsemen in fine dress, as in verse 6.",
+     "src": "wiki-Military_history_of_the_Neo-Assyrian_Empire"
     }
    ],
    "discussion": "The root of the sisters’ sin was that they had “forgotten Me and have cast Me behind your back” (v.35). What crowds God out of my mind and pushes Him behind me?",
@@ -416,6 +422,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drone_Aerial_View_of_the_Acropolis_and_Palace_Site_of_King_Omri_in_Samaria_Sebastia.jpg",
    "caption": "The hill of Samaria (Sebastia) from the air, capital of the northern kingdom that Assyria carried away in 722 BC. Ezekiel calls the two capitals sisters: “Oholah is Samaria, and Oholibah is Jerusalem” (Ezekiel 23:4).",
    "credit": "Photo: Yong Woo Park, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-23",
+   "timelineBible": "bsb-ezekiel-23",
+   "setting": "tobd-Samaria",
+   "custom": "tobd-OholahandOholibah"
   }
  }
 }

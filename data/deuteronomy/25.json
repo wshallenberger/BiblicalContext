@@ -160,27 +160,32 @@
    "history": [
     {
      "h": "Amalek",
-     "t": "Attacked Israel’s stragglers (Exodus 17)."
+     "t": "Attacked Israel’s stragglers (Exodus 17).",
+     "src": "tobd-AmalekAmalekites"
     },
     {
      "h": "Forty lashes",
-     "t": "Later Jews gave thirty-nine to be safe."
+     "t": "Later Jews gave thirty-nine to be safe.",
+     "src": "bsb-deuteronomy-25"
     }
    ],
    "customs": [
     {
      "h": "Threshing",
-     "t": "Oxen trod or dragged sledges over grain."
+     "t": "Oxen trod or dragged sledges over grain.",
+     "src": "bsb-deuteronomy-25"
     },
     {
      "h": "Levirate marriage",
-     "t": "Keeping a dead brother’s name alive."
+     "t": "Keeping a dead brother’s name alive.",
+     "src": "tobd-MarriageMarriageCustoms"
     }
    ],
    "archaeology": [
     {
      "h": "Shekel weights",
-     "t": "Inscribed stone weights from Judah vary slightly."
+     "t": "Inscribed stone weights from Judah vary slightly.",
+     "src": "tobd-WeightsandMeasures"
     },
     {
      "h": "Threshing floors",
@@ -260,6 +265,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Norek,_a_machine_used_by_the_modern_Egyptians_for_threshing_corn._(1847)_-_TIMEA.jpg",
    "caption": "Oxen pulling a threshing sledge in Egypt, from an illustration of 1847. “Do not muzzle an ox while it is treading out the grain” (Deuteronomy 25:4).",
    "credit": "Illustration of 1847, CC BY-SA 2.5 / Wikimedia Commons (TIMEA)"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-25",
+   "timelineBible": "bsb-deuteronomy-25",
+   "setting": "tobd-DeuteronomyBookof",
+   "custom": "bsb-ruth-4"
   }
  }
 }

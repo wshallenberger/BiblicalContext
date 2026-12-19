@@ -172,31 +172,37 @@
    "history": [
     {
      "h": "Two tribes for Joseph",
-     "t": "Ephraim and Manasseh become tribes of Israel."
+     "t": "Ephraim and Manasseh become tribes of Israel.",
+     "src": "tobd-Joseph"
     },
     {
      "h": "Ephraim",
-     "t": "Later the leading tribe of the northern kingdom."
+     "t": "Later the leading tribe of the northern kingdom.",
+     "src": "tobd-EphraimPerson"
     }
    ],
    "customs": [
     {
      "h": "Adoption",
-     "t": "Grandsons counted as sons gave Joseph a double share."
+     "t": "Grandsons counted as sons gave Joseph a double share.",
+     "src": "tobd-Adoption"
     },
     {
      "h": "The right hand",
-     "t": "The hand of the greater blessing."
+     "t": "The hand of the greater blessing.",
+     "src": "tobd-RightHand"
     }
    ],
    "archaeology": [
     {
      "h": "Nuzi adoption tablets",
-     "t": "Show adoption used to pass on inheritance."
+     "t": "Show adoption used to pass on inheritance.",
+     "src": "tobd-NuziNuziTablets"
     },
     {
      "h": "Shechem",
-     "t": "The ridge of land given to Joseph, where his bones were buried."
+     "t": "The ridge of land given to Joseph, where his bones were buried.",
+     "src": "tobd-ShechemPlace"
     }
    ],
    "discussion": "Jacob, who had schemed for blessing all his life, now gives it freely and calls God the shepherd “all my life to this day” (v.15). Looking back, where can I see that God was shepherding me?",
@@ -288,6 +294,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shechem_and_Mount_Gerizim_(4879170359).jpg",
    "caption": "Shechem (Nablus) in the pass below Mount Gerizim, in a lantern slide from about 1915. Abram’s first stop in Canaan was “the site of the Oak of Moreh at Shechem,” where he built his first altar (Genesis 12:6-7).",
    "credit": "Oregon State University Special Collections, no known copyright restrictions / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-48",
+   "timelineBible": "bsb-genesis-48",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-1-chronicles-5"
   }
  }
 }

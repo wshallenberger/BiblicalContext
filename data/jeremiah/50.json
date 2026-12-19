@@ -268,35 +268,42 @@
    "history": [
     {
      "h": "Nebuchadnezzar’s Babylon",
-     "t": "He rebuilt the city on a vast scale, 605-562 BC."
+     "t": "He rebuilt the city on a vast scale, 605-562 BC.",
+     "src": "tobd-BabylonBabylonia"
     },
     {
      "h": "Cyrus",
-     "t": "King of Persia, who took Babylon in 539 BC."
+     "t": "King of Persia, who took Babylon in 539 BC.",
+     "src": "tobd-CyrusCylinder"
     }
    ],
    "customs": [
     {
      "h": "Bel and Marduk",
-     "t": "Marduk’s statue was carried in procession each New Year."
+     "t": "Marduk’s statue was carried in procession each New Year.",
+     "src": "tobd-Marduk"
     },
     {
      "h": "Kinsman-redeemer",
-     "t": "The relative who rescued family members from debt or slavery."
+     "t": "The relative who rescued family members from debt or slavery.",
+     "src": "tobd-Kinsman"
     },
     {
      "h": "Pasture",
-     "t": "Carmel, Bashan, Ephraim and Gilead were Israel’s best grazing."
+     "t": "Carmel, Bashan, Ephraim and Gilead were Israel’s best grazing.",
+     "src": "bsb-jeremiah-50"
     }
    ],
    "archaeology": [
     {
      "h": "The ruins of Babylon",
-     "t": "Excavated by Robert Koldewey from 1899; its walls, gate and temple platform match ancient descriptions."
+     "t": "Excavated by Robert Koldewey from 1899; its walls, gate and temple platform match ancient descriptions.",
+     "src": "wiki-Babylon"
     },
     {
      "h": "The Cyrus Cylinder",
-     "t": "Cyrus’s own account of entering Babylon in 539 BC and sending captive peoples home."
+     "t": "Cyrus’s own account of entering Babylon in 539 BC and sending captive peoples home.",
+     "src": "tobd-CyrusCylinder"
     }
    ],
    "discussion": "God used Babylon and then judged it. How does that shape the way I think about powerful nations and people today?",
@@ -370,6 +377,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruins_of_Babylon,_Mesopotamia,_Iraq.jpg",
    "caption": "Rebuilt walls among the ruins of Babylon on the Euphrates, south of Baghdad. Of the greatest city of his day Jeremiah said, “For a nation from the north will come against her; it will make her land a desolation” (Jeremiah 50:3).",
    "credit": "Photo: Osama Shukir Muhammed Amin, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-50",
+   "timelineBible": "bsb-jeremiah-50",
+   "setting": "tobd-JeremiahBookof",
+   "custom": "bsb-jeremiah-50"
   }
  }
 }

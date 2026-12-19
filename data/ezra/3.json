@@ -136,7 +136,8 @@
    "history": [
     {
      "h": "The altar rebuilt",
-     "t": "In the seventh month of the first year back."
+     "t": "In the seventh month of the first year back.",
+     "src": "bsb-ezra-3"
     },
     {
      "h": "The foundation laid",
@@ -146,25 +147,30 @@
    "customs": [
     {
      "h": "The Feast of Tabernacles",
-     "t": "The autumn harvest feast, kept in booths."
+     "t": "The autumn harvest feast, kept in booths.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     },
     {
      "h": "Morning and evening offerings",
-     "t": "The daily sacrifices of the law."
+     "t": "The daily sacrifices of the law.",
+     "src": "tobd-OfferingsandSacrifices"
     },
     {
      "h": "Trumpets and cymbals",
-     "t": "Priests and Levites praising as David prescribed."
+     "t": "Priests and Levites praising as David prescribed.",
+     "src": "tobd-Cymbal"
     }
    ],
    "archaeology": [
     {
      "h": "The second temple",
-     "t": "Later rebuilt on a grand scale by Herod; little of Zerubbabel’s building can be identified."
+     "t": "Later rebuilt on a grand scale by Herod; little of Zerubbabel’s building can be identified.",
+     "src": "tobd-Temple"
     },
     {
      "h": "Joppa",
-     "t": "Tel Yafo, the port where the cedar was landed."
+     "t": "Tel Yafo, the port where the cedar was landed.",
+     "src": "tobd-Joppa"
     }
    ],
    "discussion": "Some shouted and some wept at the same moment (vv.12-13). Can I make room for both joy and grief when God begins something new?",
@@ -261,6 +267,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cedars_of_God_(Lebanon_cedar_forest),_Lebanon.jpg",
    "caption": "The Cedars of God in the Kadisha valley of Lebanon (2008). As for the first temple, the builders paid “the people of Sidon and Tyre to bring cedar logs from Lebanon to Joppa by sea” (Ezra 3:7).",
    "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzraBookof",
+   "audience": "tobd-EzraBookof",
+   "timelineImmediate": "bsb-ezra-3",
+   "timelineBible": "bsb-ezra-3",
+   "setting": "tobd-EzraBookof",
+   "custom": "tobd-FeastsandFestivalsofIsrael"
   }
  }
 }

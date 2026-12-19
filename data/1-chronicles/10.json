@@ -140,35 +140,42 @@
    "history": [
     {
      "h": "About 1010 BC",
-     "t": "The end of Saul’s reign."
+     "t": "The end of Saul’s reign.",
+     "src": "tobd-David"
     },
     {
      "h": "Philistine power",
-     "t": "They occupied the towns of the valley (v.7)."
+     "t": "They occupied the towns of the valley (v.7).",
+     "src": "bsb-1-chronicles-10"
     }
    ],
    "customs": [
     {
      "h": "Trophies in a temple",
-     "t": "The head and armor of a defeated king."
+     "t": "The head and armor of a defeated king.",
+     "src": "bsb-1-chronicles-10"
     },
     {
      "h": "Seven days of fasting",
-     "t": "Deep mourning."
+     "t": "Deep mourning.",
+     "src": "tobd-FastFasting"
     },
     {
      "h": "Inquiring of the LORD",
-     "t": "Seeking God’s word before acting."
+     "t": "Seeking God’s word before acting.",
+     "src": "tobd-RamothGilead"
     }
    ],
    "archaeology": [
     {
      "h": "Mount Gilboa",
-     "t": "A ridge on the south-east edge of the Jezreel valley."
+     "t": "A ridge on the south-east edge of the Jezreel valley.",
+     "src": "tobd-GilboaMount"
     },
     {
      "h": "Beth-shean",
-     "t": "Where 1 Samuel says the bodies were hung."
+     "t": "Where 1 Samuel says the bodies were hung.",
+     "src": "tobd-BethShanBethShean"
     }
    ],
    "discussion": "Saul consulted a medium but “failed to inquire of the LORD” (v.14). Where do I look for guidance before I go to God?",
@@ -248,6 +255,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Gilboa_(441170410).jpg",
    "caption": "Mount Gilboa above the Jezreel valley. “Now the Philistines fought against Israel, and the men of Israel fled before them, and many fell slain on Mount Gilboa” (1 Chronicles 10:1).",
    "credit": "Photo: Amir Yalon, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-chronicles-10",
+   "timelineBible": "bsb-1-chronicles-10",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "bsb-1-samuel-31"
   }
  }
 }

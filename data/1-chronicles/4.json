@@ -256,35 +256,42 @@
    "history": [
     {
      "h": "Simeon absorbed",
-     "t": "Its towns were Judah’s “until the reign of David” (v.31)."
+     "t": "Its towns were Judah’s “until the reign of David” (v.31).",
+     "src": "tobd-SimeonTribeof"
     },
     {
      "h": "In Hezekiah’s days",
-     "t": "About 715-686 BC, the Simeonites moved to new pasture."
+     "t": "About 715-686 BC, the Simeonites moved to new pasture.",
+     "src": "tobd-Hezekiah"
     }
    ],
    "customs": [
     {
      "h": "A name and a prayer",
-     "t": "Jabez sounds like “pain.”"
+     "t": "Jabez sounds like “pain.”",
+     "src": "tobd-Prayer"
     },
     {
      "h": "Clans by trade",
-     "t": "Linen workers and royal potters."
+     "t": "Linen workers and royal potters.",
+     "src": "bsb-1-chronicles-4"
     },
     {
      "h": "Pasture for flocks",
-     "t": "Herding families moved to find grazing."
+     "t": "Herding families moved to find grazing.",
+     "src": "bsb-1-chronicles-4"
     }
    ],
    "archaeology": [
     {
      "h": "‘Belonging to the king’ jars",
-     "t": "Royal stamped jar handles found across Judah."
+     "t": "Royal stamped jar handles found across Judah.",
+     "src": "wiki-LMLK_seal"
     },
     {
      "h": "Tel Beersheba",
-     "t": "A walled town of the kings’ period in the Negev."
+     "t": "A walled town of the kings’ period in the Negev.",
+     "src": "tobd-Beersheba"
     }
    ],
    "discussion": "Jabez asked God plainly for blessing and protection, and God answered. What would I ask God for if I prayed as simply as he did?",
@@ -362,6 +369,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Negev_Desert_landscape.jpg",
    "caption": "The Negev desert in southern Israel. The tribe of Simeon lived in the south around Beersheba, and its families went out “in search of pasture for their flocks” (1 Chronicles 4:39).",
    "credit": "Photo: Rosewoman, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-chronicles-4",
+   "timelineBible": "bsb-1-chronicles-4",
+   "setting": "tobd-Beersheba",
+   "custom": "bsb-genesis-49"
   }
  }
 }

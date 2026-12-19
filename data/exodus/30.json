@@ -236,31 +236,37 @@
    "history": [
     {
      "h": "The temple tax",
-     "t": "Jews everywhere paid a half shekel a year to the temple in Jesus’ day."
+     "t": "Jews everywhere paid a half shekel a year to the temple in Jesus’ day.",
+     "src": "tobd-TaxTaxation"
     },
     {
      "h": "The incense trade",
-     "t": "Frankincense came by camel caravan from southern Arabia."
+     "t": "Frankincense came by camel caravan from southern Arabia.",
+     "src": "tobd-Incense"
     }
    ],
    "customs": [
     {
      "h": "Washing",
-     "t": "Priests washed hands and feet before every service."
+     "t": "Priests washed hands and feet before every service.",
+     "src": "tobd-Laver"
     },
     {
      "h": "Holy formulas",
-     "t": "The oil and incense could not be made for private use."
+     "t": "The oil and incense could not be made for private use.",
+     "src": "bsb-exodus-30"
     }
    ],
    "archaeology": [
     {
      "h": "Horned incense altars",
-     "t": "Small stone altars with four horns found at Megiddo and other sites."
+     "t": "Small stone altars with four horns found at Megiddo and other sites.",
+     "src": "tobd-Incense"
     },
     {
      "h": "Beka weights",
-     "t": "Stone weights inscribed beka, half a shekel, found in Jerusalem."
+     "t": "Stone weights inscribed beka, half a shekel, found in Jerusalem.",
+     "src": "tobd-WeightsandMeasures"
     }
    ],
    "discussion": "Rich and poor paid the same half shekel (v.15). What does it mean for me that every life, mine included, is worth the same before God?",
@@ -325,6 +331,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PikiWiki_Israel_36695_Tel_Beer_Sheva.JPG",
    "caption": "Tel Be’er Sheva, the mound of biblical Beersheba, where a large horned altar was found. Israel’s altars had horns at their corners; the incense altar too was made so that “Its horns must be of one piece” (Exodus 30:2).",
    "credit": "Photo: Moshe David, PikiWiki Israel, CC BY 2.5 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-30",
+   "timelineBible": "bsb-exodus-30",
+   "setting": "tobd-MountSinai",
+   "custom": "bsb-exodus-30"
   }
  }
 }

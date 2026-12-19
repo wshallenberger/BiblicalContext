@@ -200,31 +200,37 @@
    "history": [
     {
      "h": "The exile explained",
-     "t": "The nations thought Israel’s God had been defeated; Ezekiel says He hid His face because of their sin."
+     "t": "The nations thought Israel’s God had been defeated; Ezekiel says He hid His face because of their sin.",
+     "src": "bsb-ezekiel-39"
     },
     {
      "h": "Pentecost",
-     "t": "The Spirit was poured out in Jerusalem about AD 30 (Acts 2)."
+     "t": "The Spirit was poured out in Jerusalem about AD 30 (Acts 2).",
+     "src": "tobd-Pentecost"
     }
    ],
    "customs": [
     {
      "h": "Burying the dead",
-     "t": "Unburied bodies defiled the land."
+     "t": "Unburied bodies defiled the land.",
+     "src": "bsb-ezekiel-39"
     },
     {
      "h": "Burning weapons",
-     "t": "Wooden shields, bows and spears used as fuel."
+     "t": "Wooden shields, bows and spears used as fuel.",
+     "src": "tobd-ArmorandWeapons"
     },
     {
      "h": "Grave markers",
-     "t": "Signs set up to mark a bone."
+     "t": "Signs set up to mark a bone.",
+     "src": "bsb-ezekiel-39"
     }
    ],
    "archaeology": [
     {
      "h": "Iron Age weapons",
-     "t": "Bronze and iron arrowheads and spear points are common in destruction layers of the period."
+     "t": "Bronze and iron arrowheads and spear points are common in destruction layers of the period.",
+     "src": "tobd-ArmorandWeapons"
     },
     {
      "h": "Griffon vultures",
@@ -312,6 +318,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flock_of_hovering_Eurasian_griffon_vulture_(Gyps_fulvus),_Idanha-a-Nova,_Portugal_julesvernex2.jpg",
    "caption": "Griffon vultures circling. The Hebrew nesher can mean eagle or vulture, and both gather where there is carrion. “Call out to every kind of bird and to every beast of the field” (Ezekiel 39:17).",
    "credit": "Photo: Jules Verne Times Two, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-39",
+   "timelineBible": "bsb-ezekiel-39",
+   "setting": "tobd-EzekielBookof",
+   "custom": "bsb-numbers-19"
   }
  }
 }

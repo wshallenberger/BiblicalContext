@@ -208,31 +208,37 @@
    "history": [
     {
      "h": "Four kings",
-     "t": "Uzziah, Jotham, Ahaz and Hezekiah reigned from about 790 to 686 BC."
+     "t": "Uzziah, Jotham, Ahaz and Hezekiah reigned from about 790 to 686 BC.",
+     "src": "tobd-KingsBooksofFirstandSecond"
     },
     {
      "h": "Assyria",
-     "t": "The empire that would sweep through the land in Isaiah’s lifetime."
+     "t": "The empire that would sweep through the land in Isaiah’s lifetime.",
+     "src": "tobd-AssyriaAssyrians"
     }
    ],
    "customs": [
     {
      "h": "Scarlet dye",
-     "t": "A deep red from insects that would not wash out."
+     "t": "A deep red from insects that would not wash out.",
+     "src": "tobd-DyeDyeingDyer"
     },
     {
      "h": "A shelter in a vineyard",
-     "t": "A flimsy hut where a watchman sat during harvest."
+     "t": "A flimsy hut where a watchman sat during harvest.",
+     "src": "tobd-VinesVineyard"
     }
    ],
    "archaeology": [
     {
      "h": "The Great Isaiah Scroll",
-     "t": "A complete copy of Isaiah from Qumran, about 125 BC."
+     "t": "A complete copy of Isaiah from Qumran, about 125 BC.",
+     "src": "tobd-DeadSeaScrolls"
     },
     {
      "h": "Seals of Hezekiah",
-     "t": "Clay seal impressions of King Hezekiah found in Jerusalem."
+     "t": "Clay seal impressions of King Hezekiah found in Jerusalem.",
+     "src": "tobd-CylinderSeals"
     }
    ],
    "discussion": "God would rather have justice for the widow than a crowd at the temple (vv.11-17). Where might my worship be out of step with how I treat others?",
@@ -309,6 +315,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Great_Isaiah_Scroll_MS_A_(1QIsa)_-_Google_Art_Project.jpg",
    "caption": "The Great Isaiah Scroll from Qumran (1QIsaᵃ, about 125 BC, Israel Museum, Jerusalem), the only complete book of the Hebrew Bible among the Dead Sea Scrolls. All 66 chapters are on 17 sheets of leather sewn together, about 7.3 m long, and it is about a thousand years older than the next oldest copies.",
    "credit": "Israel Museum, public domain / Google Art Project / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-1",
+   "timelineBible": "bsb-isaiah-1",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-deuteronomy-30"
   }
  }
 }

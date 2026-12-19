@@ -124,21 +124,25 @@
    "history": [
     {
      "h": "Heir to a god",
-     "t": "Pharaoh’s firstborn was the next king, honored as divine."
+     "t": "Pharaoh’s firstborn was the next king, honored as divine.",
+     "src": "tobd-Heir"
     },
     {
      "h": "Spoils of Egypt",
-     "t": "The gold and silver will later be given for the tabernacle (35:22)."
+     "t": "The gold and silver will later be given for the tabernacle (35:22).",
+     "src": "tobd-EgyptEgyptian"
     }
    ],
    "customs": [
     {
      "h": "Hand mills",
-     "t": "Grinding grain on a stone was the lowest household task."
+     "t": "Grinding grain on a stone was the lowest household task.",
+     "src": "tobd-Mill"
     },
     {
      "h": "Firstborn",
-     "t": "The eldest son led the family and inherited a double share."
+     "t": "The eldest son led the family and inherited a double share.",
+     "src": "tobd-Firstborn"
     }
    ],
    "archaeology": [
@@ -148,7 +152,8 @@
     },
     {
      "h": "Lahun treasure",
-     "t": "A princess’s jewelry of gold, silver and gems, from the Middle Kingdom."
+     "t": "A princess’s jewelry of gold, silver and gems, from the Middle Kingdom.",
+     "src": "wiki-Treasure_of_El_Lahun"
     }
    ],
    "discussion": "Moses left “hot with anger” (v.8). Is there a right kind of anger at hard-hearted injustice, and how do I keep it from becoming the wrong kind?",
@@ -223,6 +228,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jewelry_chest_of_Sithathoryunet_MET_DP311768.jpg",
    "caption": "The jewelry chest of Princess Sithathoryunet, from Lahun (about 1887-1813 BC, Metropolitan Museum of Art), made of ebony with gold, silver and faience. Before leaving, Israel was to “ask their neighbors for articles of silver and gold” (Exodus 11:2).",
    "credit": "Metropolitan Museum of Art, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-11",
+   "timelineBible": "bsb-exodus-11",
+   "setting": "tobd-ExodusBookof",
+   "custom": "bsb-exodus-11"
   }
  }
 }

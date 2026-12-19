@@ -204,27 +204,32 @@
    "history": [
     {
      "h": "Aurochs",
-     "t": "The wild ox, extinct since 1627, was hunted by kings."
+     "t": "The wild ox, extinct since 1627, was hunted by kings.",
+     "src": "bsb-job-39"
     },
     {
      "h": "War horses",
-     "t": "Chariot horses were the tanks of the ancient world."
+     "t": "Chariot horses were the tanks of the ancient world.",
+     "src": "bsb-job-39"
     }
    ],
    "customs": [
     {
      "h": "Taming animals",
-     "t": "Donkeys and oxen were yoked; their wild cousins could not be."
+     "t": "Donkeys and oxen were yoked; their wild cousins could not be.",
+     "src": "tobd-Animals"
     },
     {
      "h": "The ram’s horn",
-     "t": "The shofar sounded the charge."
+     "t": "The shofar sounded the charge.",
+     "src": "tobd-Horn"
     }
    ],
    "archaeology": [
     {
      "h": "Assyrian lion and aurochs hunts",
-     "t": "Reliefs from Nineveh show kings hunting wild oxen."
+     "t": "Reliefs from Nineveh show kings hunting wild oxen.",
+     "src": "tobd-Hunting"
     },
     {
      "h": "Ostrich eggs",
@@ -289,12 +294,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Blake_-_Book_of_Job,_Plate_13,_The_Lord_Answering_Job_out_of_the_Whirlwind_-_B1978.43.1515_-_Yale_Center_for_British_Art.jpg",
    "caption": "The LORD Answering Job out of the Whirlwind, by William Blake (1825, Plate 13). “Then the LORD answered Job out of the whirlwind” (Job 38:1).",
-   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 13, Yale Center for British Art, public domain / Wikimedia Commons"
+   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 13, Yale Center for British Art, CC0 / Wikimedia Commons"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nubian_Ibex_(Capra_nubiana)_in_the_Ein_Gedi_Nature_Reserve,_Judean_Desert.jpg",
    "caption": "A Nubian ibex at Ein Gedi. “Do you know when mountain goats give birth?” (Job 39:1).",
    "credit": "Photo: Noemi Alzayadi, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-39",
+   "timelineBible": "bsb-job-39",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-job-39"
   }
  }
 }

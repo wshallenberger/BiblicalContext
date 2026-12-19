@@ -144,35 +144,42 @@
    "history": [
     {
      "h": "538 BC",
-     "t": "Cyrus allowed the exiles to return and rebuild."
+     "t": "Cyrus allowed the exiles to return and rebuild.",
+     "src": "tobd-PersiaPersians"
     },
     {
      "h": "Darius I",
-     "t": "King of Persia (522-486 BC), who later confirmed Cyrus’s decree (Ezra 6)."
+     "t": "King of Persia (522-486 BC), who later confirmed Cyrus’s decree (Ezra 6).",
+     "src": "tobd-Darius"
     }
    ],
    "customs": [
     {
      "h": "Dated oracles",
-     "t": "Haggai gives the exact day of each message."
+     "t": "Haggai gives the exact day of each message.",
+     "src": "bsb-haggai-1"
     },
     {
      "h": "Paneled houses",
-     "t": "Wood-lined homes, a luxury."
+     "t": "Wood-lined homes, a luxury.",
+     "src": "bsb-haggai-1"
     },
     {
      "h": "Purses",
-     "t": "Silver kept in bags that could wear holes."
+     "t": "Silver kept in bags that could wear holes.",
+     "src": "bsb-haggai-1"
     }
    ],
    "archaeology": [
     {
      "h": "Cyrus Cylinder",
-     "t": "Cyrus’s clay cylinder records his policy of returning peoples and restoring temples."
+     "t": "Cyrus’s clay cylinder records his policy of returning peoples and restoring temples.",
+     "src": "tobd-CyrusCylinder"
     },
     {
      "h": "Yehud coins and seals",
-     "t": "Seal impressions name the Persian province of Yehud (Judah)."
+     "t": "Seal impressions name the Persian province of Yehud (Judah).",
+     "src": "wiki-Yehud_coinage"
     }
    ],
    "discussion": "God says, “Consider carefully your ways” (v.5). What have I been too busy with to give God first place?",
@@ -262,6 +269,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Darius_(Behistun_relief).jpg",
    "caption": "King Darius I of Persia, from his great rock relief at Behistun in western Iran (about 520 BC), carved in the very years Haggai preached. “In the second year of the reign of Darius, on the first day of the sixth month, the word of the LORD came through Haggai the prophet” (Haggai 1:1).",
    "credit": "Photo: Leen van Dorp, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-HaggaiBookof",
+   "audience": "tobd-HaggaiBookof",
+   "timelineImmediate": "bsb-haggai-1",
+   "timelineBible": "bsb-haggai-1",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-ezra-1"
   }
  }
 }

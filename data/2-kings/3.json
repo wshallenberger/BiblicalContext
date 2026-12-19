@@ -192,7 +192,8 @@
    "history": [
     {
      "h": "Mesha of Moab",
-     "t": "His stele (about 840 BC) tells of throwing off Israel’s rule."
+     "t": "His stele (about 840 BC) tells of throwing off Israel’s rule.",
+     "src": "tobd-MeshaPerson"
     },
     {
      "h": "Joram of Israel",
@@ -202,25 +203,30 @@
    "customs": [
     {
      "h": "Tribute in sheep",
-     "t": "Moab was famed for flocks."
+     "t": "Moab was famed for flocks.",
+     "src": "tobd-SheepGate"
     },
     {
      "h": "Music and prophecy",
-     "t": "A harp to prepare the prophet."
+     "t": "A harp to prepare the prophet.",
+     "src": "tobd-Music"
     },
     {
      "h": "Child sacrifice",
-     "t": "A desperate act in war."
+     "t": "A desperate act in war.",
+     "src": "bsb-2-kings-3"
     }
    ],
    "archaeology": [
     {
      "h": "Mesha Stele",
-     "t": "Found at Dhiban in 1868; now in the Louvre."
+     "t": "Found at Dhiban in 1868; now in the Louvre.",
+     "src": "wiki-Mesha_Stele"
     },
     {
      "h": "Kir-hareseth",
-     "t": "Modern Kerak, a hill fortress in Moab."
+     "t": "Modern Kerak, a hill fortress in Moab.",
+     "src": "tobd-Kir"
     }
    ],
    "discussion": "The kings only asked for God’s word when they ran out of water (vv.9-11). Do I seek God only when I am desperate?",
@@ -323,6 +329,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mesha_stele_(Louvre,_AO_5066).jpg",
    "caption": "The Mesha Stele (about 840 BC, Louvre), in which Mesha king of Moab boasts that Omri’s house had oppressed Moab and that he threw it off. 2 Kings tells the same revolt from Israel’s side: Mesha “rebelled against the king of Israel” (2 Kings 3:5).",
    "credit": "Photo: Tangopaso, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-kings-3",
+   "timelineBible": "bsb-2-kings-3",
+   "setting": "tobd-KingsBooksofFirstandSecond",
+   "custom": "bsb-1-samuel-10"
   }
  }
 }

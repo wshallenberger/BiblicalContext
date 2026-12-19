@@ -136,31 +136,37 @@
    "history": [
     {
      "h": "Back to chapter 27",
-     "t": "The same five sisters."
+     "t": "The same five sisters.",
+     "src": "bsb-numbers-36"
     },
     {
      "h": "The end of Numbers",
-     "t": "The laws close on the plains of Moab."
+     "t": "The laws close on the plains of Moab.",
+     "src": "tobd-NumbersBookof"
     }
    ],
    "customs": [
     {
      "h": "Marrying cousins",
-     "t": "Common to keep land in the family."
+     "t": "Common to keep land in the family.",
+     "src": "bsb-numbers-36"
     },
     {
      "h": "The Jubilee",
-     "t": "Land returned to its family every fifty years."
+     "t": "Land returned to its family every fifty years.",
+     "src": "tobd-JubileeYear"
     }
    ],
    "archaeology": [
     {
      "h": "Samaria ostraca",
-     "t": "Clan names from Manasseh appear on 8th-century BC receipts."
+     "t": "Clan names from Manasseh appear on 8th-century BC receipts.",
+     "src": "wiki-Samaria_Ostraca"
     },
     {
      "h": "Boundary stones",
-     "t": "Moving a neighbor’s marker was forbidden (Deuteronomy 19:14)."
+     "t": "Moving a neighbor’s marker was forbidden (Deuteronomy 19:14).",
+     "src": "wiki-Boundary_Stones"
     }
    ],
    "discussion": "The sisters gladly kept faith with their tribe and their inheritance. What has God entrusted to me that I need to guard for those who come after?",
@@ -241,6 +247,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shechem_and_Mount_Gerizim_(4879170359).jpg",
    "caption": "Shechem in the pass below Mount Gerizim, about 1915. The land of Manasseh, where Zelophehad’s family settled, lay in these hills (Joshua 17:1-6).",
    "credit": "Oregon State University Special Collections, no known copyright restrictions / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-36",
+   "timelineBible": "bsb-numbers-36",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-leviticus-25"
   }
  }
 }

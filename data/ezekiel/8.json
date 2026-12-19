@@ -156,25 +156,30 @@
    "history": [
     {
      "h": "Manasseh’s legacy",
-     "t": "Manasseh (about 697-642 BC) filled the temple with idols; Josiah removed them, but they returned."
+     "t": "Manasseh (about 697-642 BC) filled the temple with idols; Josiah removed them, but they returned.",
+     "src": "tobd-ManassehPerson"
     },
     {
      "h": "The family of Shaphan",
-     "t": "Shaphan was Josiah’s secretary; most of his sons supported Jeremiah."
+     "t": "Shaphan was Josiah’s secretary; most of his sons supported Jeremiah.",
+     "src": "tobd-Shaphan"
     }
    ],
    "customs": [
     {
      "h": "Mourning for Tammuz",
-     "t": "Women wept for the dying god in midsummer."
+     "t": "Women wept for the dying god in midsummer.",
+     "src": "tobd-Tammuz"
     },
     {
      "h": "Sun worship",
-     "t": "Bowing to the rising sun in the east."
+     "t": "Bowing to the rising sun in the east.",
+     "src": "tobd-Sun"
     },
     {
      "h": "Incense",
-     "t": "Censers of burning incense in worship."
+     "t": "Censers of burning incense in worship.",
+     "src": "tobd-Incense"
     }
    ],
    "archaeology": [
@@ -184,7 +189,8 @@
     },
     {
      "h": "Tammuz texts",
-     "t": "Sumerian and Babylonian laments for Dumuzi have been found in many copies."
+     "t": "Sumerian and Babylonian laments for Dumuzi have been found in many copies.",
+     "src": "tobd-Tammuz"
     }
    ],
    "discussion": "The elders worshipped in secret because they said “The LORD does not see us” (v.12). What would change if I remembered that God sees what I do in private?",
@@ -272,6 +278,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leningrad_Codex_Folio_279b.jpg",
    "caption": "A page of the Leningrad Codex (AD 1008-10), the oldest complete Hebrew Bible, with Ezekiel 7:20 to 8:16 in three columns. Here is the vision of the temple: “I saw women sitting there, weeping for Tammuz” (Ezekiel 8:14).",
    "credit": "Leningrad Codex (AD 1008-10), public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-8",
+   "timelineBible": "bsb-ezekiel-8",
+   "setting": "tobd-EzekielBookof",
+   "custom": "bsb-2-kings-21"
   }
  }
 }

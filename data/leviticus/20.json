@@ -192,21 +192,25 @@
    "history": [
     {
      "h": "Mediums",
-     "t": "Consulting the dead was common in Canaan and Mesopotamia."
+     "t": "Consulting the dead was common in Canaan and Mesopotamia.",
+     "src": "bsb-leviticus-20"
     },
     {
      "h": "Courts",
-     "t": "Elders at the town gate judged cases."
+     "t": "Elders at the town gate judged cases.",
+     "src": "tobd-CourtsandTrials"
     }
    ],
    "customs": [
     {
      "h": "Stoning",
-     "t": "The whole community carried out the sentence."
+     "t": "The whole community carried out the sentence.",
+     "src": "tobd-StonesPrecious"
     },
     {
      "h": "Set apart",
-     "t": "Holiness meant belonging to God, not just avoiding sin."
+     "t": "Holiness meant belonging to God, not just avoiding sin.",
+     "src": "bsb-leviticus-20"
     }
    ],
    "archaeology": [
@@ -216,7 +220,8 @@
     },
     {
      "h": "Gate courts",
-     "t": "Benches at city gates, as at Dan, served elders and judges."
+     "t": "Benches at city gates, as at Dan, served elders and judges.",
+     "src": "tobd-BenjaminGateof"
     }
    ],
    "discussion": "God says, “I have set you apart from the nations to be My own” (v.26). How does knowing I belong to God change the way I see holiness?",
@@ -291,6 +296,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2nd_century_Hebrew_decalogue.jpg",
    "caption": "The Nash Papyrus (2nd-1st century BC, Cambridge University Library), with the Ten Commandments and the Shema. Leviticus 20 assigns penalties for breaking commandments like these.",
    "credit": "Public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-LeviticusBookof",
+   "audience": "tobd-LeviticusBookof",
+   "timelineImmediate": "bsb-leviticus-20",
+   "timelineBible": "bsb-leviticus-20",
+   "setting": "tobd-LeviticusBookof",
+   "custom": "bsb-deuteronomy-17"
   }
  }
 }

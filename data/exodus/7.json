@@ -184,31 +184,37 @@
    "history": [
     {
      "h": "Hapi",
-     "t": "Egyptians honored the yearly Nile flood as a god."
+     "t": "Egyptians honored the yearly Nile flood as a god.",
+     "src": "bsb-exodus-7"
     },
     {
      "h": "Court magicians",
-     "t": "Priestly scribes kept books of spells and rituals."
+     "t": "Priestly scribes kept books of spells and rituals.",
+     "src": "bsb-exodus-7"
     }
    ],
    "customs": [
     {
      "h": "The river",
-     "t": "Drinking water, fishing and farming all came from the Nile."
+     "t": "Drinking water, fishing and farming all came from the Nile.",
+     "src": "tobd-NileRiver"
     },
     {
      "h": "Digging wells",
-     "t": "Water filtered through sand beside the river."
+     "t": "Water filtered through sand beside the river.",
+     "src": "tobd-Well"
     }
    ],
    "archaeology": [
     {
      "h": "Westcar Papyrus",
-     "t": "Egyptian tales of magicians who brought wax animals to life."
+     "t": "Egyptian tales of magicians who brought wax animals to life.",
+     "src": "wiki-Westcar_Papyrus"
     },
     {
      "h": "Admonitions of Ipuwer",
-     "t": "An Egyptian lament says the river is blood, though it describes Egypt in chaos, not the exodus."
+     "t": "An Egyptian lament says the river is blood, though it describes Egypt in chaos, not the exodus.",
+     "src": "wiki-Ipuwer_Papyrus"
     }
    ],
    "discussion": "Pharaoh “did not take any of this to heart” (v.23). What has God been showing me that I have chosen not to take to heart?",
@@ -283,6 +289,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/On_the_Nile_River_near_Luxor_Egypt_-_panoramio.jpg",
    "caption": "The Nile near Luxor. Egypt lived on its river: its water, fish and yearly flood. The first sign strikes there: “all the water was turned to blood” (Exodus 7:20).",
    "credit": "Photo: The Erica Chang, CC BY 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-7",
+   "timelineBible": "bsb-exodus-7",
+   "setting": "tobd-ExodusBookof",
+   "custom": "bsb-exodus-7"
   }
  }
 }

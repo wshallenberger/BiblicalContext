@@ -216,31 +216,37 @@
    "history": [
     {
      "h": "The farming year",
-     "t": "Barley in spring, wheat in early summer, grapes and olives in autumn."
+     "t": "Barley in spring, wheat in early summer, grapes and olives in autumn.",
+     "src": "bsb-exodus-23"
     },
     {
      "h": "Pilgrim feasts",
-     "t": "Later kept at the temple in Jerusalem."
+     "t": "Later kept at the temple in Jerusalem.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     }
    ],
    "customs": [
     {
      "h": "Courts at the gate",
-     "t": "Elders heard cases at the city gate."
+     "t": "Elders heard cases at the city gate.",
+     "src": "tobd-CourtsandTrials"
     },
     {
      "h": "Meat and milk",
-     "t": "Jewish dietary law grew from verse 19."
+     "t": "Jewish dietary law grew from verse 19.",
+     "src": "bsb-exodus-23"
     }
    ],
    "archaeology": [
     {
      "h": "Gezer Calendar",
-     "t": "A 10th-century BC tablet listing the months of the farming year."
+     "t": "A 10th-century BC tablet listing the months of the farming year.",
+     "src": "tobd-Gezer"
     },
     {
      "h": "Hornets",
-     "t": "Large hornets are common in the land; the hornet of verse 28 may also be a picture of terror."
+     "t": "Large hornets are common in the land; the hornet of verse 28 may also be a picture of terror.",
+     "src": "tobd-Hornet"
     }
    ],
    "discussion": "God commands help even for the donkey of “one who hates you” (v.5). Who is the hardest person for me to help, and what would a small act of help look like this week?",
@@ -322,7 +328,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gezer_calendar_close_up.jpg",
    "caption": "The Gezer Calendar (about the 10th century BC, Istanbul Archaeology Museums), a small limestone tablet listing the months of the farming year: planting, the barley harvest, the harvest and measuring, the vintage, the summer fruit. Israel’s three feasts followed the same year (Exodus 23:14-16).",
-   "credit": "Photo: Oncenawhile, CC BY-SA / Wikimedia Commons"
+   "credit": "Photo: Oncenawhile, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-23",
+   "timelineBible": "bsb-exodus-23",
+   "setting": "tobd-MountSinai",
+   "custom": "bsb-exodus-23"
   }
  }
 }

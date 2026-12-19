@@ -196,21 +196,25 @@
    "history": [
     {
      "h": "Cyrus named",
-     "t": "About 150 years after Isaiah of Jerusalem."
+     "t": "About 150 years after Isaiah of Jerusalem.",
+     "src": "tobd-CyrustheGreat"
     },
     {
      "h": "Cyrus’s decree",
-     "t": "Let the Jews return and rebuild the temple in 538 BC (Ezra 1)."
+     "t": "Let the Jews return and rebuild the temple in 538 BC (Ezra 1).",
+     "src": "tobd-CyrusCylinder"
     }
    ],
    "customs": [
     {
      "h": "Making a god",
-     "t": "Carved, gilded and set up in a temple shrine."
+     "t": "Carved, gilded and set up in a temple shrine.",
+     "src": "bsb-isaiah-44"
     },
     {
      "h": "Marks of ownership",
-     "t": "Written or branded on hands, slaves and jars."
+     "t": "Written or branded on hands, slaves and jars.",
+     "src": "bsb-isaiah-44"
     }
    ],
    "archaeology": [
@@ -220,7 +224,8 @@
     },
     {
      "h": "Cedar of Lebanon",
-     "t": "Prized wood for temples and statues."
+     "t": "Prized wood for temples and statues.",
+     "src": "tobd-Lebanon"
     }
    ],
    "discussion": "“Shall I bow down to a block of wood?” (v.19). What ordinary thing in my life have I started trusting as if it could save me?",
@@ -295,6 +300,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cedars_of_God_(Lebanon_cedar_forest),_Lebanon.jpg",
    "caption": "The Cedars of God in the Kadisha Valley of Lebanon, a grove of ancient cedars. Isaiah’s idol maker “cuts down cedars or retrieves a cypress or oak” and burns half for bread before carving a god from the rest (Isaiah 44:14).",
    "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-44",
+   "timelineBible": "bsb-isaiah-44",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "bsb-deuteronomy-32"
   }
  }
 }

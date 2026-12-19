@@ -132,25 +132,30 @@
    "history": [
     {
      "h": "Out of Egypt",
-     "t": "The Exodus, when God called His ‘firstborn son’ out of slavery (Exodus 4:22)."
+     "t": "The Exodus, when God called His ‘firstborn son’ out of slavery (Exodus 4:22).",
+     "src": "tobd-EgyptEgyptian"
     },
     {
      "h": "Exile and return",
-     "t": "Israelites scattered to Assyria and Egypt; many later lived in Galilee and Samaria again."
+     "t": "Israelites scattered to Assyria and Egypt; many later lived in Galilee and Samaria again.",
+     "src": "bsb-hosea-11"
     }
    ],
    "customs": [
     {
      "h": "Leading-strings",
-     "t": "Reins used to help small children walk."
+     "t": "Reins used to help small children walk.",
+     "src": "bsb-hosea-11"
     },
     {
      "h": "Easing a yoke",
-     "t": "Lifting the yoke so an ox can eat."
+     "t": "Lifting the yoke so an ox can eat.",
+     "src": "tobd-Yoke"
     },
     {
      "h": "Admah and Zeboiim",
-     "t": "Cities destroyed with Sodom."
+     "t": "Cities destroyed with Sodom.",
+     "src": "tobd-Admah"
     }
    ],
    "archaeology": [
@@ -160,7 +165,8 @@
     },
     {
      "h": "The Exodus memory",
-     "t": "Egyptian texts record Semitic workers and slaves in Egypt in the 2nd millennium BC."
+     "t": "Egyptian texts record Semitic workers and slaves in Egypt in the 2nd millennium BC.",
+     "src": "wiki-The_Exodus"
     }
    ],
    "discussion": "God says, “How could I give you up, O Ephraim?” (v.8). How does God’s refusal to give up on His people change the way I see my own failures?",
@@ -237,6 +243,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wooden_ox_yoke_at_St_Kew_church.jpg",
    "caption": "A wooden ox yoke kept in St Kew church, Cornwall. God speaks of easing Israel’s yoke as a farmer eases his ox: “I lifted the yoke from their necks and bent down to feed them” (Hosea 11:4).",
    "credit": "Photo: BabelStone, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-HoseaBookof",
+   "audience": "tobd-HoseaBookof",
+   "timelineImmediate": "bsb-hosea-11",
+   "timelineBible": "bsb-hosea-11",
+   "setting": "tobd-HoseaBookof",
+   "custom": "bsb-deuteronomy-29"
   }
  }
 }

@@ -164,21 +164,25 @@
    "history": [
     {
      "h": "Child kings",
-     "t": "Young kings were ruled by others."
+     "t": "Young kings were ruled by others.",
+     "src": "tobd-KingsBooksofFirstandSecond"
     },
     {
      "h": "Upside-down courts",
-     "t": "Slaves rode while princes walked."
+     "t": "Slaves rode while princes walked.",
+     "src": "bsb-ecclesiastes-10"
     }
    ],
    "customs": [
     {
      "h": "Perfumers",
-     "t": "Spices mixed into oil."
+     "t": "Spices mixed into oil.",
+     "src": "tobd-Perfumer"
     },
     {
      "h": "Earthen roofs",
-     "t": "Rolled and patched after rain."
+     "t": "Rolled and patched after rain.",
+     "src": "bsb-ecclesiastes-10"
     }
    ],
    "archaeology": [
@@ -259,6 +263,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/One_of_the_oldest_olive_trees_in_the_Garden_of_Gethsemane..jpg",
    "caption": "An ancient olive tree in the Garden of Gethsemane, at the foot of the Mount of Olives in Jerusalem. Farming pictures of trees, fields, vineyards and harvests run all through Proverbs.",
    "credit": "Photo: Bogdan Kosar, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EcclesiastesBookof",
+   "audience": "tobd-EcclesiastesBookof",
+   "timelineImmediate": "bsb-ecclesiastes-10",
+   "timelineBible": "bsb-ecclesiastes-10",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-ecclesiastes-10"
   }
  }
 }

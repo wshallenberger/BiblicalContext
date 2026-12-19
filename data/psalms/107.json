@@ -256,31 +256,37 @@
    "history": [
     {
      "h": "Return from exile",
-     "t": "Gathered from the lands."
+     "t": "Gathered from the lands.",
+     "src": "tobd-Righteousness"
     },
     {
      "h": "Book Five",
-     "t": "Opens the last book of the Psalms."
+     "t": "Opens the last book of the Psalms.",
+     "src": "tobd-PsalmsBookof"
     }
    ],
    "customs": [
     {
      "h": "Seafaring",
-     "t": "Trade ships from Phoenician ports."
+     "t": "Trade ships from Phoenician ports.",
+     "src": "bsb-psalms-107"
     },
     {
      "h": "Prisoners",
-     "t": "Kept in chains and dark cells."
+     "t": "Kept in chains and dark cells.",
+     "src": "bsb-psalms-107"
     }
    ],
    "archaeology": [
     {
      "h": "Phoenician shipwrecks",
-     "t": "Two 8th-century BC Phoenician wrecks found off Ashkelon carried wine jars."
+     "t": "Two 8th-century BC Phoenician wrecks found off Ashkelon carried wine jars.",
+     "src": "wiki-Phoenician_shipwrecks_of_Mazarrón"
     },
     {
      "h": "Bronze gates",
-     "t": "The bronze bands of the gates of Balawat show Assyrian city gates (v.16)."
+     "t": "The bronze bands of the gates of Balawat show Assyrian city gates (v.16).",
+     "src": "wiki-Balawat_Gates"
     }
    ],
    "discussion": "Each group “cried out to the LORD in their trouble” (vv.6, 13, 19, 28). Which of the four pictures fits my own story best?",
@@ -343,6 +349,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Judea_1_by_David_Shankbone.jpg",
    "caption": "The trackless Judean desert. “Some wandered in desert wastelands, finding no path to a city in which to dwell” (Psalm 107:4).",
    "credit": "David Shankbone, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-107",
+   "timelineBible": "bsb-psalms-107",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-jeremiah-38"
   }
  }
 }

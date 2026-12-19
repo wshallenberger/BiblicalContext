@@ -180,31 +180,37 @@
    "history": [
     {
      "h": "Eastern kings",
-     "t": "Elam and Mesopotamia raided west for tribute."
+     "t": "Elam and Mesopotamia raided west for tribute.",
+     "src": "tobd-KingsBooksofFirstandSecond"
     },
     {
      "h": "The King’s Highway",
-     "t": "The great road east of the Jordan."
+     "t": "The great road east of the Jordan.",
+     "src": "tobd-KingsHighway"
     }
    ],
    "customs": [
     {
      "h": "Bread and wine",
-     "t": "A king’s welcome for a returning warrior."
+     "t": "A king’s welcome for a returning warrior.",
+     "src": "bsb-genesis-14"
     },
     {
      "h": "The tithe",
-     "t": "A tenth given to a priest-king."
+     "t": "A tenth given to a priest-king.",
+     "src": "tobd-TitheTithing"
     }
    ],
    "archaeology": [
     {
      "h": "Dead Sea asphalt",
-     "t": "Lumps of bitumen still rise from the bed of the Dead Sea."
+     "t": "Lumps of bitumen still rise from the bed of the Dead Sea.",
+     "src": "tobd-DeadSea"
     },
     {
      "h": "Tel Dan gate",
-     "t": "A mud-brick gate with an arch from about 1750 BC stands at Dan."
+     "t": "A mud-brick gate with an arch from about 1750 BC stands at Dan.",
+     "src": "wiki-Dan_(ancient_city)"
     }
    ],
    "discussion": "Abram refused even a sandal strap from the king of Sodom so no one could say, “I have made Abram rich” (v.23). Whose gifts would compromise what I want to say about God?",
@@ -297,6 +303,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Overhead_view_from_Mount_Nebo_of_the_Dead_Sea_and_Jordan_Valley_area.jpg",
    "caption": "The Jordan valley and the north end of the Dead Sea, seen from Mount Nebo. The battle of the kings was fought in “the Valley of Siddim (that is, the Salt Sea)” (Genesis 14:3), and the valley’s tar pits trapped the fleeing kings (14:10).",
    "credit": "Photo: Mohammad hajeer, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-14",
+   "timelineBible": "bsb-genesis-14",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-genesis-14"
   }
  }
 }

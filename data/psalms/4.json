@@ -117,27 +117,32 @@
    "history": [
     {
      "h": "Temple music",
-     "t": "Lyres and harps in worship."
+     "t": "Lyres and harps in worship.",
+     "src": "tobd-Music"
     },
     {
      "h": "Harvest joy",
-     "t": "Grain and new wine."
+     "t": "Grain and new wine.",
+     "src": "tobd-Banquet"
     }
    ],
    "customs": [
     {
      "h": "Stringed instruments",
-     "t": "Neginot in the title."
+     "t": "Neginot in the title.",
+     "src": "tobd-MusicalInstruments"
     },
     {
      "h": "Night prayer",
-     "t": "Reflection before sleep."
+     "t": "Reflection before sleep.",
+     "src": "bsb-psalms-4"
     }
    ],
    "archaeology": [
     {
      "h": "Ketef Hinnom amulets",
-     "t": "Silver scrolls from about 600 BC carry the priestly blessing of Numbers 6."
+     "t": "Silver scrolls from about 600 BC carry the priestly blessing of Numbers 6.",
+     "src": "wiki-Ketef_Hinnom_scrolls"
     },
     {
      "h": "Ancient lyres",
@@ -204,6 +209,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_10th_century_Stepped_Stone_Structure-ViewC_(3782447127).jpg",
    "caption": "The Stepped Stone Structure on the City of David, the hill David captured and made his capital (2 Samuel 5:6-9). Many archaeologists date it to the 10th or 9th century BC; the dating is debated.",
    "credit": "Photo: Wikimedia Commons, CC BY-SA 2.0"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-4",
+   "timelineBible": "bsb-psalms-4",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-psalms-63"
   }
  }
 }

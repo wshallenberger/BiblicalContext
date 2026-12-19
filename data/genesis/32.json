@@ -212,31 +212,37 @@
    "history": [
     {
      "h": "Four hundred men",
-     "t": "Esau comes with a small army."
+     "t": "Esau comes with a small army.",
+     "src": "tobd-HundredTowerofthe"
     },
     {
      "h": "The Jabbok",
-     "t": "A river later forming a border of Ammon and Gilead."
+     "t": "A river later forming a border of Ammon and Gilead.",
+     "src": "tobd-Jabbok"
     }
    ],
    "customs": [
     {
      "h": "Names",
-     "t": "A new name marked a new identity and calling."
+     "t": "A new name marked a new identity and calling.",
+     "src": "tobd-NamesSignificanceof"
     },
     {
      "h": "The hip tendon",
-     "t": "Israel’s custom of not eating it is explained by this night (v.32)."
+     "t": "Israel’s custom of not eating it is explained by this night (v.32).",
+     "src": "bsb-genesis-32"
     }
    ],
    "archaeology": [
     {
      "h": "Tulul adh-Dhahab",
-     "t": "Twin mounds by the Jabbok are often proposed for Penuel and Mahanaim."
+     "t": "Twin mounds by the Jabbok are often proposed for Penuel and Mahanaim.",
+     "src": "wiki-Tulul_adh-Dhahab"
     },
     {
      "h": "The Zarqa",
-     "t": "The modern Jabbok still cuts a deep valley through Gilead."
+     "t": "The modern Jabbok still cuts a deep valley through Gilead.",
+     "src": "wiki-Zarqa"
     }
    ],
    "discussion": "Jacob refused to let go until he was blessed, and walked away limping (vv.26, 31). What would it look like for me to hold on to God in my struggle rather than run?",
@@ -312,6 +318,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Trans_Jordan._River_Jabbok_near_Zerka._Gen_32-22_LOC_matpc.22908.jpg",
    "caption": "The Jabbok (Zarqa) River near Zarqa in Jordan, in a Matson Collection slide labelled for Genesis 32:22. Jacob sent his family across “the ford of the Jabbok” and stayed behind alone, and there he wrestled until daybreak.",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-32",
+   "timelineBible": "bsb-genesis-32",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-hosea-12"
   }
  }
 }

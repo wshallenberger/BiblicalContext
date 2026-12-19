@@ -296,31 +296,37 @@
    "history": [
     {
      "h": "David’s old age",
-     "t": "David reigned about forty years, to about 970 BC."
+     "t": "David reigned about forty years, to about 970 BC.",
+     "src": "tobd-Age"
     },
     {
      "h": "Rival parties",
-     "t": "Joab and Abiathar backed Adonijah; Zadok, Nathan and Benaiah backed Solomon."
+     "t": "Joab and Abiathar backed Adonijah; Zadok, Nathan and Benaiah backed Solomon.",
+     "src": "bsb-1-kings-1"
     }
    ],
    "customs": [
     {
      "h": "Abishag",
-     "t": "A young nurse for the old king, not a wife (v.4)."
+     "t": "A young nurse for the old king, not a wife (v.4).",
+     "src": "tobd-Abishag"
     },
     {
      "h": "The king’s mule",
-     "t": "Riding it showed the king’s choice."
+     "t": "Riding it showed the king’s choice.",
+     "src": "bsb-1-kings-1"
     },
     {
      "h": "Anointing and the shout",
-     "t": "“Long live King Solomon!”"
+     "t": "“Long live King Solomon!”",
+     "src": "tobd-SolomonPerson"
     }
    ],
    "archaeology": [
     {
      "h": "The Gihon spring",
-     "t": "Its waters still flow below the City of David."
+     "t": "Its waters still flow below the City of David.",
+     "src": "tobd-GihonSpringof"
     },
     {
      "h": "Royal mules",
@@ -421,6 +427,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gihon_Spring_IMG_5895.JPG",
    "caption": "The Gihon spring below the City of David, Jerusalem’s only true spring. David ordered, “Set my son Solomon on my own mule and take him down to Gihon” (1 Kings 1:33).",
    "credit": "Photo: Deror_avi, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-kings-1",
+   "timelineBible": "bsb-1-kings-1",
+   "setting": "tobd-KingsBooksofFirstandSecond",
+   "custom": "bsb-exodus-21"
   }
  }
 }

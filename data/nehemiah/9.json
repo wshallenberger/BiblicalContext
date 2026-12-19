@@ -245,31 +245,37 @@
    "history": [
     {
      "h": "Two days after Tabernacles",
-     "t": "Joy followed by fasting."
+     "t": "Joy followed by fasting.",
+     "src": "tobd-TabernaclesFeastof"
     },
     {
      "h": "Slaves in the land",
-     "t": "Judah’s harvest taxed by Persia."
+     "t": "Judah’s harvest taxed by Persia.",
+     "src": "bsb-nehemiah-9"
     }
    ],
    "customs": [
     {
      "h": "Sackcloth and dust",
-     "t": "Signs of repentance."
+     "t": "Signs of repentance.",
+     "src": "tobd-Sackcloth"
     },
     {
      "h": "A quarter of the day",
-     "t": "About three hours of reading, three of confession."
+     "t": "About three hours of reading, three of confession.",
+     "src": "tobd-Day"
     },
     {
      "h": "History as prayer",
-     "t": "Retelling God’s deeds before Him."
+     "t": "Retelling God’s deeds before Him.",
+     "src": "bsb-nehemiah-9"
     }
    ],
    "archaeology": [
     {
      "h": "Persian taxation",
-     "t": "Tribute lists from Persepolis show the provinces’ payments."
+     "t": "Tribute lists from Persepolis show the provinces’ payments.",
+     "src": "tobd-TaxTaxation"
     },
     {
      "h": "The raised platform",
@@ -350,7 +356,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Moses.jpg",
    "caption": "The mountains of Sinai. “For forty years You sustained them in the wilderness, so that they lacked nothing” (Nehemiah 9:21).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Mohammed Moussa, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NehemiahBookof",
+   "audience": "tobd-NehemiahBookof",
+   "timelineImmediate": "bsb-nehemiah-9",
+   "timelineBible": "bsb-nehemiah-9",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-exodus-34"
   }
  }
 }

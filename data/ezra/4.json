@@ -180,35 +180,42 @@
    "history": [
     {
      "h": "The work stopped",
-     "t": "From about 530 to 520 BC."
+     "t": "From about 530 to 520 BC.",
+     "src": "tobd-Darius"
     },
     {
      "h": "Kings named",
-     "t": "Cyrus, Darius I, Xerxes and Artaxerxes I."
+     "t": "Cyrus, Darius I, Xerxes and Artaxerxes I.",
+     "src": "tobd-KingsBooksofFirstandSecond"
     }
    ],
    "customs": [
     {
      "h": "Hired counselors",
-     "t": "Officials paid to lobby against Judah."
+     "t": "Officials paid to lobby against Judah.",
+     "src": "tobd-CounselCounselor"
     },
     {
      "h": "Aramaic letters",
-     "t": "The official language of the empire."
+     "t": "The official language of the empire.",
+     "src": "tobd-PeterFirstLetterof"
     },
     {
      "h": "Eating the palace’s salt",
-     "t": "A phrase for loyalty to the king (v.14)."
+     "t": "A phrase for loyalty to the king (v.14).",
+     "src": "tobd-CovenantofSalt"
     }
    ],
    "archaeology": [
     {
      "h": "Aramaic papyri",
-     "t": "Letters in the same official style survive from Elephantine in Egypt."
+     "t": "Letters in the same official style survive from Elephantine in Egypt.",
+     "src": "tobd-ElephantinePapyri"
     },
     {
      "h": "Samaria",
-     "t": "Seat of the neighbouring province."
+     "t": "Seat of the neighbouring province.",
+     "src": "wiki-Samaria"
     }
    ],
    "discussion": "The people of the land tried to “make them afraid to build” (v.4). What discourages me from the work God has given, and who strengthens my hands?",
@@ -299,6 +306,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drone_Aerial_View_of_the_Acropolis_and_Palace_Site_of_King_Omri_in_Samaria_Sebastia.jpg",
    "caption": "The hill of Samaria (Sebastia) from the air. The men who wrote against Jerusalem were peoples whom the Assyrians had “settled in the cities of Samaria and elsewhere west of the Euphrates” (Ezra 4:10).",
    "credit": "Photo: Yong Woo Park, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzraBookof",
+   "audience": "tobd-EzraBookof",
+   "timelineImmediate": "bsb-ezra-4",
+   "timelineBible": "bsb-ezra-4",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-kings-17"
   }
  }
 }

@@ -172,35 +172,42 @@
    "history": [
     {
      "h": "En-gedi",
-     "t": "An oasis of springs on the Dead Sea shore."
+     "t": "An oasis of springs on the Dead Sea shore.",
+     "src": "tobd-EnGedi"
     },
     {
      "h": "Psalms 57 and 142",
-     "t": "Titled for the cave."
+     "t": "Titled for the cave.",
+     "src": "tobd-PsalmsBookof"
     }
    ],
    "customs": [
     {
      "h": "Caves as sheepfolds",
-     "t": "Walled at the mouth."
+     "t": "Walled at the mouth.",
+     "src": "bsb-1-samuel-24"
     },
     {
      "h": "The corner of the robe",
-     "t": "A sign of a person’s authority."
+     "t": "A sign of a person’s authority.",
+     "src": "tobd-CornerGate"
     },
     {
      "h": "A dead dog, a flea",
-     "t": "Words of self-abasement."
+     "t": "Words of self-abasement.",
+     "src": "bsb-1-samuel-24"
     }
    ],
    "archaeology": [
     {
      "h": "Ein Gedi",
-     "t": "An Iron Age settlement at Tel Goren by the springs."
+     "t": "An Iron Age settlement at Tel Goren by the springs.",
+     "src": "wiki-Ein_Gedi"
     },
     {
      "h": "Nubian ibex",
-     "t": "The “wild goats” still live on the cliffs."
+     "t": "The “wild goats” still live on the cliffs.",
+     "src": "tobd-Ibex"
     }
    ],
    "discussion": "“May I never lift my hand against him” (v.6). David had the chance to take what God had promised by force and refused. Where am I tempted to make God’s promises happen in my own way?",
@@ -265,6 +272,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David_river_waterfall_-_Ein_Gedi_National_Park_(1).jpg",
    "caption": "The waterfall of Nahal David at En-gedi above the Dead Sea, an oasis among cliffs full of caves. Saul hunted David here, “in the region of the Rocks of the Wild Goats” (1 Samuel 24:2).",
    "credit": "Photo: Radosław Botev, CC BY 3.0 PL / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-samuel-24",
+   "timelineBible": "bsb-1-samuel-24",
+   "setting": "tobd-SamuelBooksofFirstandSecond",
+   "custom": "bsb-psalms-57"
   }
  }
 }

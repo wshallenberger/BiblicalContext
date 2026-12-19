@@ -280,31 +280,37 @@
    "history": [
     {
      "h": "Israel in Egypt",
-     "t": "Joshua later told Israel to put away the gods their fathers served in Egypt (Joshua 24:14)."
+     "t": "Joshua later told Israel to put away the gods their fathers served in Egypt (Joshua 24:14).",
+     "src": "bsb-joshua-24"
     },
     {
      "h": "The wilderness generation",
-     "t": "Those who rebelled at Kadesh died in the wilderness (Numbers 14:28-35)."
+     "t": "Those who rebelled at Kadesh died in the wilderness (Numbers 14:28-35).",
+     "src": "bsb-numbers-14"
     }
    ],
    "customs": [
     {
      "h": "Passing under the rod",
-     "t": "Counting sheep one by one."
+     "t": "Counting sheep one by one.",
+     "src": "tobd-AaronsRod"
     },
     {
      "h": "Uplifted hand",
-     "t": "Raising the hand to swear an oath."
+     "t": "Raising the hand to swear an oath.",
+     "src": "bsb-ezekiel-20"
     },
     {
      "h": "Firstborn offerings",
-     "t": "The firstborn belonged to God and were to be redeemed, not burned."
+     "t": "The firstborn belonged to God and were to be redeemed, not burned.",
+     "src": "tobd-Firstborn"
     }
    ],
    "archaeology": [
     {
      "h": "Mount Sinai traditions",
-     "t": "Jebel Musa in southern Sinai has been revered as the mountain of the law since at least the 4th century AD."
+     "t": "Jebel Musa in southern Sinai has been revered as the mountain of the law since at least the 4th century AD.",
+     "src": "tobd-SinaSinai"
     },
     {
      "h": "Shrines on hills",
@@ -403,6 +409,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Har_Moshe_or_Jebel_musa_(Mount_of_Moses)._-_panoramio.jpg",
    "caption": "Jebel Musa in southern Sinai, revered since at least the 4th century AD as the mountain where God gave the law. Chapter 20 retells the journey: “So I brought them out of the land of Egypt and led them into the wilderness” (Ezekiel 20:10).",
    "credit": "Photo: Pastor Sam, CC BY 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-20",
+   "timelineBible": "bsb-ezekiel-20",
+   "setting": "tobd-MountSinai",
+   "custom": "bsb-leviticus-27"
   }
  }
 }

@@ -364,31 +364,37 @@
    "history": [
     {
      "h": "The first return",
-     "t": "About 538-537 BC."
+     "t": "About 538-537 BC.",
+     "src": "tobd-ZechariahBookof"
     },
     {
      "h": "A small province",
-     "t": "Judah, called Yehud, within the Persian satrapy west of the Euphrates."
+     "t": "Judah, called Yehud, within the Persian satrapy west of the Euphrates.",
+     "src": "bsb-ezra-2"
     }
    ],
    "customs": [
     {
      "h": "Genealogies",
-     "t": "Proof of belonging and of priesthood."
+     "t": "Proof of belonging and of priesthood.",
+     "src": "bsb-ezra-2"
     },
     {
      "h": "Temple servants",
-     "t": "The Nethinim, given to serve the Levites."
+     "t": "The Nethinim, given to serve the Levites.",
+     "src": "tobd-Temple"
     },
     {
      "h": "Darics and minas",
-     "t": "Gold coins and weights of silver."
+     "t": "Gold coins and weights of silver.",
+     "src": "bsb-ezra-2"
     }
    ],
    "archaeology": [
     {
      "h": "Yehud coins and seals",
-     "t": "Small silver coins and jar stamps reading ‘Yehud’ come from Persian-period Judah."
+     "t": "Small silver coins and jar stamps reading ‘Yehud’ come from Persian-period Judah.",
+     "src": "wiki-Yehud_coinage"
     },
     {
      "h": "Babylonian records",
@@ -489,6 +495,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ishtar_Gate_at_Berlin_Museum.jpg",
    "caption": "The Ishtar Gate of Babylon, reconstructed in the Pergamon Museum, Berlin. The families of chapter 2 had been “carried away to Babylon by Nebuchadnezzar its king. They returned to Jerusalem and Judah, each to his own town” (Ezra 2:1).",
    "credit": "Rictor Norton, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzraBookof",
+   "audience": "tobd-EzraBookof",
+   "timelineImmediate": "bsb-ezra-2",
+   "timelineBible": "bsb-ezra-2",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-exodus-28"
   }
  }
 }

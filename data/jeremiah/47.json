@@ -112,35 +112,42 @@
    "history": [
     {
      "h": "Ashkelon destroyed",
-     "t": "Nebuchadnezzar sacked the city in December 604 BC."
+     "t": "Nebuchadnezzar sacked the city in December 604 BC.",
+     "src": "tobd-Ashkelon"
     },
     {
      "h": "Pharaoh and Gaza",
-     "t": "Egypt attacked Gaza about 609 or 601 BC."
+     "t": "Egypt attacked Gaza about 609 or 601 BC.",
+     "src": "tobd-Gaza"
     }
    ],
    "customs": [
     {
      "h": "Mourning",
-     "t": "Shaved heads and cut skin."
+     "t": "Shaved heads and cut skin.",
+     "src": "tobd-Mourning"
     },
     {
      "h": "Chariots",
-     "t": "The shock force of ancient armies."
+     "t": "The shock force of ancient armies.",
+     "src": "tobd-Chariot"
     },
     {
      "h": "Coastal trade",
-     "t": "The Philistine ports were allied with Tyre and Sidon."
+     "t": "The Philistine ports were allied with Tyre and Sidon.",
+     "src": "bsb-jeremiah-47"
     }
    ],
    "archaeology": [
     {
      "h": "Ekron",
-     "t": "Tel Miqne, a great olive-oil centre, was burned by the Babylonians about 604 BC and never recovered."
+     "t": "Tel Miqne, a great olive-oil centre, was burned by the Babylonians about 604 BC and never recovered.",
+     "src": "tobd-EkronEkronites"
     },
     {
      "h": "Ashkelon",
-     "t": "Excavators found the city’s market street buried under the collapse of 604 BC."
+     "t": "Excavators found the city’s market street buried under the collapse of 604 BC.",
+     "src": "tobd-Ashkelon"
     }
    ],
    "discussion": "“How long until you rest?” (v.6). How do I pray when I long for violence to end and it does not?",
@@ -234,6 +241,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ekron001.jpg",
    "caption": "Tel Miqne, the mound of ancient Ekron in the Philistine plain. The city was burned by the Babylonians about 604 BC and never rebuilt, as Jeremiah had said: “For the day has come to destroy all the Philistines” (Jeremiah 47:4).",
    "credit": "Photo: Ori~, attribution / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-47",
+   "timelineBible": "bsb-jeremiah-47",
+   "setting": "tobd-Ashkelon",
+   "custom": "bsb-amos-9"
   }
  }
 }

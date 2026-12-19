@@ -145,31 +145,37 @@
    "history": [
     {
      "h": "Temple Sabbath worship",
-     "t": "Levites sang a psalm for each day."
+     "t": "Levites sang a psalm for each day.",
+     "src": "tobd-Sabbath"
     },
     {
      "h": "The Sabbath",
-     "t": "Given at creation and at Sinai."
+     "t": "Given at creation and at Sinai.",
+     "src": "tobd-Sabbath"
     }
    ],
    "customs": [
     {
      "h": "Daily psalms",
-     "t": "A psalm sung for each day of the week."
+     "t": "A psalm sung for each day of the week.",
+     "src": "tobd-PsalmsBookof"
     },
     {
      "h": "Palm and cedar",
-     "t": "Pictures of long, fruitful life."
+     "t": "Pictures of long, fruitful life.",
+     "src": "tobd-DateDatePalm"
     }
    ],
    "archaeology": [
     {
      "h": "Many-stringed instruments",
-     "t": "Harps and lyres with many strings appear on Assyrian and Egyptian reliefs."
+     "t": "Harps and lyres with many strings appear on Assyrian and Egyptian reliefs.",
+     "src": "tobd-MusicalInstruments"
     },
     {
      "h": "The Masada palm",
-     "t": "A 2,000-year-old date seed from Masada was grown into a living palm."
+     "t": "A 2,000-year-old date seed from Masada was grown into a living palm.",
+     "src": "tobd-Masada"
     }
    ],
    "discussion": "The righteous “still bear fruit” in old age (v.14). What fruit do I hope my life will still bear at the end?",
@@ -231,7 +237,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cedars01(js).jpg",
    "caption": "Ancient cedars at Bsharri in the mountains of Lebanon. “The righteous will flourish like a palm tree, and grow like a cedar in Lebanon” (Psalm 92:12).",
-   "credit": "Jerzy Strzelecki / Wikimedia Commons"
+   "credit": "Jerzy Strzelecki, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-92",
+   "timelineBible": "bsb-psalms-92",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-psalms-52"
   }
  }
 }

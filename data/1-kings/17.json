@@ -180,7 +180,8 @@
    "history": [
     {
      "h": "The drought",
-     "t": "About three and a half years (Luke 4:25; James 5:17)."
+     "t": "About three and a half years (Luke 4:25; James 5:17).",
+     "src": "bsb-luke-4"
     },
     {
      "h": "Phoenician droughts",
@@ -190,25 +191,30 @@
    "customs": [
     {
      "h": "Baal and the rain",
-     "t": "Drought was a challenge to Baal."
+     "t": "Drought was a challenge to Baal.",
+     "src": "tobd-Rain"
     },
     {
      "h": "The plight of widows",
-     "t": "No income, no protector."
+     "t": "No income, no protector.",
+     "src": "tobd-Widow"
     },
     {
      "h": "An upper room",
-     "t": "A small roof chamber for guests."
+     "t": "A small roof chamber for guests.",
+     "src": "tobd-UpperRoom"
     }
    ],
    "archaeology": [
     {
      "h": "Zarephath (Sarafand)",
-     "t": "Excavated, with Phoenician pottery and a shrine."
+     "t": "Excavated, with Phoenician pottery and a shrine.",
+     "src": "wiki-Zarephath"
     },
     {
      "h": "Ugaritic texts",
-     "t": "Poems from Ugarit tell how Baal’s death brought drought."
+     "t": "Poems from Ugarit tell how Baal’s death brought drought.",
+     "src": "wiki-Ugaritic_texts"
     }
    ],
    "discussion": "The widow gave her last meal first, trusting God’s word (vv.13-15). What would trusting God with my ‘last handful’ look like right now?",
@@ -297,6 +303,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi_Qelt_IMG_1734.jpg",
    "caption": "Wadi Qelt in the Judean desert (2020). The brook Kerith “east of the Jordan,” where the ravens fed Elijah, has never been identified for certain; dry gorges like this one fill with water only in the rainy season (1 Kings 17:3-7).",
    "credit": "Photo: بدارين, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-kings-17",
+   "timelineBible": "bsb-1-kings-17",
+   "setting": "tobd-KingsBooksofFirstandSecond",
+   "custom": "bsb-leviticus-11"
   }
  }
 }

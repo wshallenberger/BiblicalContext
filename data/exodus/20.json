@@ -188,31 +188,37 @@
    "history": [
     {
      "h": "Hammurabi",
-     "t": "A Babylonian king whose law code is carved on a great stone stele."
+     "t": "A Babylonian king whose law code is carved on a great stone stele.",
+     "src": "tobd-HammurabiLawCodeof"
     },
     {
      "h": "Two tablets",
-     "t": "The words were later written on two stone tablets (31:18)."
+     "t": "The words were later written on two stone tablets (31:18).",
+     "src": "tobd-AmarnaTablets"
     }
    ],
    "customs": [
     {
      "h": "Sabbath rest",
-     "t": "The seventh day was rest for family, servants, foreigners and animals."
+     "t": "The seventh day was rest for family, servants, foreigners and animals.",
+     "src": "tobd-Sabbath"
     },
     {
      "h": "Altars",
-     "t": "Earth or uncut stone, with no steps."
+     "t": "Earth or uncut stone, with no steps.",
+     "src": "tobd-Altar"
     }
    ],
    "archaeology": [
     {
      "h": "Nash Papyrus",
-     "t": "A sheet with the Ten Commandments and the Shema from the 2nd-1st century BC."
+     "t": "A sheet with the Ten Commandments and the Shema from the 2nd-1st century BC.",
+     "src": "wiki-Nash_Papyrus"
     },
     {
      "h": "Code of Hammurabi",
-     "t": "The great law stele of Babylon, now in the Louvre."
+     "t": "The great law stele of Babylon, now in the Louvre.",
+     "src": "tobd-HammurabiLawCodeof"
     }
    ],
    "discussion": "The commandments begin with what God has done: “I am the LORD your God, who brought you out” (v.2). Do I obey to earn God’s love, or because I have already been rescued?",
@@ -278,6 +284,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2nd_century_Hebrew_decalogue.jpg",
    "caption": "The Nash Papyrus (2nd-1st century BC, Cambridge University Library), a single sheet with the Ten Commandments and the Shema. Until the Dead Sea Scrolls were found it was the oldest known Hebrew Bible text.",
    "credit": "Public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-20",
+   "timelineBible": "bsb-exodus-20",
+   "setting": "tobd-MountSinai",
+   "custom": "bsb-exodus-34"
   }
  }
 }

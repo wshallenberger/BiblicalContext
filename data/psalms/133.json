@@ -97,21 +97,25 @@
    "history": [
     {
      "h": "Aaron’s anointing",
-     "t": "The first high priest."
+     "t": "The first high priest.",
+     "src": "tobd-Anoint"
     },
     {
      "h": "Pilgrim feasts",
-     "t": "The tribes gathered."
+     "t": "The tribes gathered.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     }
    ],
    "customs": [
     {
      "h": "Anointing with oil",
-     "t": "Poured generously on the head."
+     "t": "Poured generously on the head.",
+     "src": "tobd-Anoint"
     },
     {
      "h": "Mountain dew",
-     "t": "Water for the summer months."
+     "t": "Water for the summer months.",
+     "src": "tobd-Dew"
     }
    ],
    "archaeology": [
@@ -121,7 +125,8 @@
     },
     {
      "h": "Mount Hermon shrines",
-     "t": "Ancient temples on Hermon’s slopes, such as at Banias."
+     "t": "Ancient temples on Hermon’s slopes, such as at Banias.",
+     "src": "wiki-Temples_of_Mount_Hermon"
     }
    ],
    "discussion": "Unity is a gift that flows down from above (vv.2-3). Where is God calling me to keep or restore harmony with a brother or sister?",
@@ -194,7 +199,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermonsnow.jpg",
    "caption": "Snow-capped Mount Hermon. “It is like the dew of Hermon falling on the mountains of Zion” (Psalm 133:3).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Almog, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-133",
+   "timelineBible": "bsb-psalms-133",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-exodus-29"
   }
  }
 }

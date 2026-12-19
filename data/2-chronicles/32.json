@@ -216,35 +216,42 @@
    "history": [
     {
      "h": "Sennacherib’s campaign",
-     "t": "701 BC."
+     "t": "701 BC.",
+     "src": "tobd-Sennacherib"
     },
     {
      "h": "Sennacherib’s death",
-     "t": "Killed by his sons in 681 BC (v.21)."
+     "t": "Killed by his sons in 681 BC (v.21).",
+     "src": "tobd-Sennacherib"
     }
    ],
    "customs": [
     {
      "h": "Stopping springs",
-     "t": "Denying water to a besieging army."
+     "t": "Denying water to a besieging army.",
+     "src": "tobd-GihonSpringof"
     },
     {
      "h": "Propaganda in Hebrew",
-     "t": "Shouted at the defenders on the wall (v.18)."
+     "t": "Shouted at the defenders on the wall (v.18).",
+     "src": "bsb-2-chronicles-32"
     },
     {
      "h": "Envoys from Babylon",
-     "t": "Seeking allies against Assyria."
+     "t": "Seeking allies against Assyria.",
+     "src": "tobd-BabylonBabylonia"
     }
    ],
    "archaeology": [
     {
      "h": "Hezekiah’s Tunnel and the Siloam Inscription",
-     "t": "The water channel of v.30."
+     "t": "The water channel of v.30.",
+     "src": "tobd-Hezekiah"
     },
     {
      "h": "The Lachish reliefs and Taylor Prism",
-     "t": "Sennacherib’s own account."
+     "t": "Sennacherib’s own account.",
+     "src": "wiki-Sennacherib's_Annals"
     }
    ],
    "discussion": "“With him is only the arm of flesh, but with us is the LORD our God” (v.8). What “arm of flesh” am I facing right now?",
@@ -341,7 +348,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hezekiah%27s_Tunnel_enlightened.jpg",
    "caption": "Water from the Gihon spring running through Hezekiah’s Tunnel. “It was Hezekiah who blocked the upper outlet of the Spring of Gihon and channeled it down to the west side of the City of David” (2 Chronicles 32:30).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Davidbena, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-32",
+   "timelineBible": "bsb-2-chronicles-32",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-chronicles-32"
   }
  }
 }

@@ -208,35 +208,42 @@
    "history": [
     {
      "h": "Shishak’s invasion",
-     "t": "About 925 BC; Pharaoh Sheshonq I."
+     "t": "About 925 BC; Pharaoh Sheshonq I.",
+     "src": "tobd-Shishak"
     },
     {
      "h": "Rehoboam",
-     "t": "Reigned seventeen years in Jerusalem (v.21)."
+     "t": "Reigned seventeen years in Jerusalem (v.21).",
+     "src": "tobd-Rehoboam"
     }
    ],
    "customs": [
     {
      "h": "A gift for the prophet",
-     "t": "Bread, cakes and a jar of honey."
+     "t": "Bread, cakes and a jar of honey.",
+     "src": "bsb-1-kings-14"
     },
     {
      "h": "Asherah poles",
-     "t": "Wooden symbols of a Canaanite goddess."
+     "t": "Wooden symbols of a Canaanite goddess.",
+     "src": "tobd-CanaaniteDeitiesandReligion"
     },
     {
      "h": "Royal records",
-     "t": "The acts of the kings were written down."
+     "t": "The acts of the kings were written down.",
+     "src": "bsb-1-kings-14"
     }
    ],
    "archaeology": [
     {
      "h": "Karnak relief",
-     "t": "Sheshonq I’s list of conquered towns in the land of Israel."
+     "t": "Sheshonq I’s list of conquered towns in the land of Israel.",
+     "src": "wiki-Karnak"
     },
     {
      "h": "Megiddo fragment",
-     "t": "Part of a Sheshonq victory stele was found at Megiddo."
+     "t": "Part of a Sheshonq victory stele was found at Megiddo.",
+     "src": "wiki-Tel_Megiddo"
     }
    ],
    "discussion": "God found ‘any good’ in one child of a wicked house (v.13). Does it encourage or challenge me that God notices faithfulness in unlikely places?",
@@ -338,6 +345,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tel_Shiloh_(biblical_site)_2017.jpg",
    "caption": "Tel Shiloh, the old sanctuary town north of Bethel (2017). Ahijah the prophet lived here, blind with age, when Jeroboam’s wife came in disguise (1 Kings 14:4).",
    "credit": "Photo: Deg777, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-kings-14",
+   "timelineBible": "bsb-1-kings-14",
+   "setting": "tobd-Shiloh",
+   "custom": "bsb-1-kings-14"
   }
  }
 }

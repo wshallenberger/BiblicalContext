@@ -196,21 +196,25 @@
     },
     {
      "h": "The Tenth of Tevet",
-     "t": "Jews still fast on this day to remember the start of the siege."
+     "t": "Jews still fast on this day to remember the start of the siege.",
+     "src": "bsb-ezekiel-24"
     }
    ],
    "customs": [
     {
      "h": "Mourning",
-     "t": "Removing turban and sandals, covering the face, eating the bread of mourners."
+     "t": "Removing turban and sandals, covering the face, eating the bread of mourners.",
+     "src": "tobd-Mourning"
     },
     {
      "h": "Cooking pots",
-     "t": "Bronze or clay pots for meat at feasts."
+     "t": "Bronze or clay pots for meat at feasts.",
+     "src": "bsb-ezekiel-24"
     },
     {
      "h": "Uncovered blood",
-     "t": "Blood left on rock was a cry for justice."
+     "t": "Blood left on rock was a cry for justice.",
+     "src": "tobd-AvengerofBlood"
     }
    ],
    "archaeology": [
@@ -220,7 +224,8 @@
     },
     {
      "h": "Destruction layer",
-     "t": "Burned houses in the City of David with arrowheads show the end of the siege in 586 BC."
+     "t": "Burned houses in the City of David with arrowheads show the end of the siege in 586 BC.",
+     "src": "wiki-Destruction_layer"
     }
    ],
    "discussion": "Ezekiel lost “the desire of your eyes” (v.16) and still obeyed. How do I keep trusting God when obedience costs me something precious?",
@@ -302,6 +307,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Clay_cokking_pot_Iron_age_03.jpg",
    "caption": "An Iron Age clay cooking pot from Tel Amal (Hecht Museum, Haifa). Ezekiel’s parable begins in the kitchen: “Put the pot on the fire; put it on and pour in the water” (Ezekiel 24:3).",
    "credit": "Photo: Hanay, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-24",
+   "timelineBible": "bsb-ezekiel-24",
+   "setting": "tobd-EzekielBookof",
+   "custom": "bsb-genesis-4"
   }
  }
 }

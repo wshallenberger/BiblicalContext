@@ -145,35 +145,42 @@
    "history": [
     {
      "h": "The end of Saul’s house",
-     "t": "Three sons killed with him."
+     "t": "Three sons killed with him.",
+     "src": "tobd-Saul"
     },
     {
      "h": "Beth-shan",
-     "t": "An old Egyptian garrison town."
+     "t": "An old Egyptian garrison town.",
+     "src": "tobd-BethShanBethShean"
     }
    ],
    "customs": [
     {
      "h": "Mocking a fallen king",
-     "t": "Head and armor sent around the temples."
+     "t": "Head and armor sent around the temples.",
+     "src": "bsb-1-samuel-31"
     },
     {
      "h": "Fasting seven days",
-     "t": "Deep mourning."
+     "t": "Deep mourning.",
+     "src": "tobd-FastFasting"
     },
     {
      "h": "Burial under a tree",
-     "t": "The tamarisk at Jabesh."
+     "t": "The tamarisk at Jabesh.",
+     "src": "tobd-BurialBurialCustoms"
     }
    ],
    "archaeology": [
     {
      "h": "Tel Beth-shean",
-     "t": "Temples, Egyptian monuments and clay coffins."
+     "t": "Temples, Egyptian monuments and clay coffins.",
+     "src": "tobd-BethShanBethShean"
     },
     {
      "h": "Mount Gilboa",
-     "t": "The ridge above the Jezreel valley."
+     "t": "The ridge above the Jezreel valley.",
+     "src": "tobd-GilboaMount"
     }
    ],
    "discussion": "Saul began with great gifts and ended in disaster, while the men of Jabesh repaid his early kindness with loyalty. What do I want to be remembered for at the end?",
@@ -264,6 +271,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Gilboa_(441170410).jpg",
    "caption": "Mount Gilboa above the Jezreel valley. “The men of Israel fled before them, and many fell slain on Mount Gilboa” (1 Samuel 31:1).",
    "credit": "Photo: Amir Yalon, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-samuel-31",
+   "timelineBible": "bsb-1-samuel-31",
+   "setting": "tobd-SamuelBooksofFirstandSecond",
+   "custom": "tobd-GilboaMount"
   }
  }
 }

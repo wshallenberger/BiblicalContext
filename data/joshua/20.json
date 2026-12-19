@@ -120,27 +120,32 @@
    "history": [
     {
      "h": "Kedesh, Shechem and Hebron",
-     "t": "Refuge cities north, center and south."
+     "t": "Refuge cities north, center and south.",
+     "src": "tobd-ShechemPlace"
     },
     {
      "h": "Bezer, Ramoth and Golan",
-     "t": "Refuge cities east of the Jordan."
+     "t": "Refuge cities east of the Jordan.",
+     "src": "tobd-BezerPlace"
     }
    ],
    "customs": [
     {
      "h": "The avenger of blood",
-     "t": "The nearest kinsman avenged a death."
+     "t": "The nearest kinsman avenged a death.",
+     "src": "tobd-AvengerofBlood"
     },
     {
      "h": "The city gate",
-     "t": "Where elders heard cases."
+     "t": "Where elders heard cases.",
+     "src": "tobd-DungGate"
     }
    ],
    "archaeology": [
     {
      "h": "Tel Kedesh",
-     "t": "A large site in Upper Galilee with later Persian and Roman buildings."
+     "t": "A large site in Upper Galilee with later Persian and Roman buildings.",
+     "src": "wiki-Kedesh"
     },
     {
      "h": "City gates",
@@ -236,6 +241,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/109597_the_roman_temple_of_kadesh_naphtali_in_the_east_of_PikiWiki_Israel.jpg",
    "caption": "The Roman temple at Tel Kedesh in Upper Galilee (2017). Kedesh in Galilee was the northernmost city of refuge west of the Jordan (Joshua 20:7).",
    "credit": "Photo: Shlomo Roded, CC BY 2.5 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JoshuaBookof",
+   "audience": "tobd-JoshuaBookof",
+   "timelineImmediate": "bsb-joshua-20",
+   "timelineBible": "bsb-joshua-20",
+   "setting": "tobd-JoshuaBookof",
+   "custom": "bsb-joshua-20"
   }
  }
 }

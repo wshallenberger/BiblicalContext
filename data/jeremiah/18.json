@@ -176,25 +176,30 @@
    "history": [
     {
      "h": "Judah’s last chance",
-     "t": "Under Jehoiakim the nation could still have turned."
+     "t": "Under Jehoiakim the nation could still have turned.",
+     "src": "bsb-jeremiah-18"
     },
     {
      "h": "Opposition grows",
-     "t": "Priests, sages and prophets united against Jeremiah."
+     "t": "Priests, sages and prophets united against Jeremiah.",
+     "src": "bsb-jeremiah-18"
     }
    ],
    "customs": [
     {
      "h": "The potter’s wheel",
-     "t": "Two stones on an axle, turned by foot."
+     "t": "Two stones on an axle, turned by foot.",
+     "src": "tobd-Wheel"
     },
     {
      "h": "Reworking clay",
-     "t": "A flawed pot was collapsed and thrown again."
+     "t": "A flawed pot was collapsed and thrown again.",
+     "src": "bsb-jeremiah-18"
     },
     {
      "h": "Sources of guidance",
-     "t": "Law from the priest, counsel from the wise, a word from the prophet."
+     "t": "Law from the priest, counsel from the wise, a word from the prophet.",
+     "src": "bsb-jeremiah-18"
     }
    ],
    "archaeology": [
@@ -282,6 +287,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Galilee_trip._Nazareth._A_potter_at_work,_showing_table_%26_wheel_LOC_matpc.20729.jpg",
    "caption": "A potter at his wheel in Nazareth, about 1940 (Matson Collection). “So I went down to the potter’s house and saw him working at the wheel. But the vessel that he was shaping from the clay became flawed in his hand; so he formed it into another vessel” (Jeremiah 18:3-4).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-18",
+   "timelineBible": "bsb-jeremiah-18",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-jeremiah-18"
   }
  }
 }

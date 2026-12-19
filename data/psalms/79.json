@@ -137,27 +137,32 @@
    "history": [
     {
      "h": "586 BC",
-     "t": "Babylon destroys Jerusalem."
+     "t": "Babylon destroys Jerusalem.",
+     "src": "tobd-MerodachBaladan"
     },
     {
      "h": "Edom’s gloating",
-     "t": "Neighbors joined the plunder."
+     "t": "Neighbors joined the plunder.",
+     "src": "tobd-EdomEdomites"
     }
    ],
    "customs": [
     {
      "h": "Unburied dead",
-     "t": "The deepest disgrace."
+     "t": "The deepest disgrace.",
+     "src": "tobd-DeadSea"
     },
     {
      "h": "Sevenfold",
-     "t": "Full measure."
+     "t": "Full measure.",
+     "src": "bsb-psalms-79"
     }
    ],
    "archaeology": [
     {
      "h": "Destruction layers",
-     "t": "Burned rooms, arrowheads and collapsed houses from 586 BC in the City of David."
+     "t": "Burned rooms, arrowheads and collapsed houses from 586 BC in the City of David.",
+     "src": "wiki-Destruction_layer"
     },
     {
      "h": "Bullae",
@@ -224,6 +229,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_10th_century_Stepped_Stone_Structure-ViewC_(3782447127).jpg",
    "caption": "The Stepped Stone Structure on the City of David, the hill David captured and made his capital (2 Samuel 5:6-9). Many archaeologists date it to the 10th or 9th century BC; the dating is debated.",
    "credit": "Photo: Wikimedia Commons, CC BY-SA 2.0"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-79",
+   "timelineBible": "bsb-psalms-79",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-jeremiah-7"
   }
  }
 }

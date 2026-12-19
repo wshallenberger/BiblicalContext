@@ -217,25 +217,30 @@
    "history": [
     {
      "h": "The thirty-second year of Artaxerxes",
-     "t": "433 BC, when Nehemiah went back to the king."
+     "t": "433 BC, when Nehemiah went back to the king.",
+     "src": "tobd-Artaxerxes"
     },
     {
      "h": "A second term",
-     "t": "Before 424 BC."
+     "t": "Before 424 BC.",
+     "src": "tobd-DeaththeSecond"
     }
    ],
    "customs": [
     {
      "h": "Temple storerooms",
-     "t": "For grain, incense and tithes."
+     "t": "For grain, incense and tithes.",
+     "src": "tobd-Temple"
     },
     {
      "h": "Sabbath from sunset",
-     "t": "Gates shut as evening fell."
+     "t": "Gates shut as evening fell.",
+     "src": "tobd-Sabbath"
     },
     {
      "h": "The language of Judah",
-     "t": "Hebrew, being lost in mixed homes."
+     "t": "Hebrew, being lost in mixed homes.",
+     "src": "tobd-HebrewLanguage"
     }
    ],
    "archaeology": [
@@ -245,7 +250,8 @@
     },
     {
      "h": "Wadi Daliyeh papyri",
-     "t": "Documents of Samaria’s ruling family, including a later Sanballat."
+     "t": "Documents of Samaria’s ruling family, including a later Sanballat.",
+     "src": "wiki-Hebrew_and_Aramaic_papyri"
     }
    ],
    "discussion": "Every promise of chapter 10 was broken by chapter 13. Where do I need more than a promise, a changed heart?",
@@ -366,6 +372,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem_from_Mount_Of_Olives_at_night.jpg",
    "caption": "Jerusalem at night from the Mount of Olives. “When the evening shadows began to fall on the gates of Jerusalem, just before the Sabbath, I ordered that the gates be shut” (Nehemiah 13:19).",
    "credit": "Photo: EvgeniT, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NehemiahBookof",
+   "audience": "tobd-NehemiahBookof",
+   "timelineImmediate": "bsb-nehemiah-13",
+   "timelineBible": "bsb-nehemiah-13",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-nehemiah-13"
   }
  }
 }

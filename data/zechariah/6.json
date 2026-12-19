@@ -144,25 +144,30 @@
    "history": [
     {
      "h": "Exiles arriving",
-     "t": "Groups kept coming from Babylon with gifts for the temple."
+     "t": "Groups kept coming from Babylon with gifts for the temple.",
+     "src": "bsb-zechariah-6"
     },
     {
      "h": "Separate offices",
-     "t": "Kings and priests were kept apart in Israel’s law."
+     "t": "Kings and priests were kept apart in Israel’s law.",
+     "src": "bsb-zechariah-6"
     }
    ],
    "customs": [
     {
      "h": "Crowns",
-     "t": "Made of gold and silver for kings."
+     "t": "Made of gold and silver for kings.",
+     "src": "tobd-Crown"
     },
     {
      "h": "Memorials",
-     "t": "Objects kept in the temple as reminders."
+     "t": "Objects kept in the temple as reminders.",
+     "src": "tobd-Memorial"
     },
     {
      "h": "Chariot horses",
-     "t": "Colours often had meaning in visions."
+     "t": "Colours often had meaning in visions.",
+     "src": "tobd-Chariot"
     }
    ],
    "archaeology": [
@@ -263,6 +268,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Assyrian_war_chariot_dating_back_to_the_reign_of_Ashurnasirpal_II,_865-860_BCE._Detail_of_a_gypsum_wall_relief_from_Nimrud,_Iraq,_currently_housed_in_the_British_Museum.jpg",
    "caption": "An Assyrian war chariot with its horses, from a palace relief of Ashurnasirpal II at Nimrud (865-860 BC, British Museum). “The first chariot had red horses, the second black horses” (Zechariah 6:2).",
    "credit": "Photo: Osama Shukir Muhammed Amin, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ZechariahBookof",
+   "audience": "tobd-ZechariahBookof",
+   "timelineImmediate": "bsb-zechariah-6",
+   "timelineBible": "bsb-zechariah-6",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-chronicles-26"
   }
  }
 }

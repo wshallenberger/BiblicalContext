@@ -176,31 +176,37 @@
    "history": [
     {
      "h": "David’s mighty men",
-     "t": "Formed from this band (2 Samuel 23)."
+     "t": "Formed from this band (2 Samuel 23).",
+     "src": "bsb-2-samuel-23"
     },
     {
      "h": "Abiathar",
-     "t": "The last of Eli’s line in office."
+     "t": "The last of Eli’s line in office.",
+     "src": "tobd-Abiathar"
     }
    ],
    "customs": [
     {
      "h": "Debt and slavery",
-     "t": "Debtors could be sold."
+     "t": "Debtors could be sold.",
+     "src": "tobd-SlaveSlavery"
     },
     {
      "h": "Court under a tree",
-     "t": "Saul’s tamarisk at Gibeah."
+     "t": "Saul’s tamarisk at Gibeah.",
+     "src": "tobd-HolmTree"
     }
    ],
    "archaeology": [
     {
      "h": "Caves of the Shephelah",
-     "t": "Soft limestone hills full of caves."
+     "t": "Soft limestone hills full of caves.",
+     "src": "wiki-Shephelah"
     },
     {
      "h": "Tel Adullam",
-     "t": "A tell above the valley near Khirbet esh-Sheikh Madkur."
+     "t": "A tell above the valley near Khirbet esh-Sheikh Madkur.",
+     "src": "tobd-AdullamAdullamite"
     }
    ],
    "discussion": "David became the leader of the distressed and the indebted (v.2). Who are the people on the margins God might be calling me to welcome and lead?",
@@ -306,6 +312,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cave_near_Adullam.jpg",
    "caption": "A cave in the hills near Adullam in the Judean lowlands. The soft limestone is full of caves, and “David left Gath and took refuge in the cave of Adullam” (1 Samuel 22:1).",
    "credit": "Photo: Davidbena, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-samuel-22",
+   "timelineBible": "bsb-1-samuel-22",
+   "setting": "tobd-SamuelBooksofFirstandSecond",
+   "custom": "bsb-genesis-38"
   }
  }
 }

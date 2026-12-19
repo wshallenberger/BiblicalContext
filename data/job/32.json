@@ -172,31 +172,37 @@
    "history": [
     {
      "h": "Buz",
-     "t": "A brother tribe of Uz, from Nahor’s family."
+     "t": "A brother tribe of Uz, from Nahor’s family.",
+     "src": "tobd-BuzPerson"
     },
     {
      "h": "Age and wisdom",
-     "t": "Elders were expected to speak first."
+     "t": "Elders were expected to speak first.",
+     "src": "tobd-Age"
     }
    ],
    "customs": [
     {
      "h": "Wineskins",
-     "t": "Goatskins that stretched as wine fermented."
+     "t": "Goatskins that stretched as wine fermented.",
+     "src": "tobd-Wineskins"
     },
     {
      "h": "Respect for elders",
-     "t": "The young waited to speak."
+     "t": "The young waited to speak.",
+     "src": "tobd-Elder"
     }
    ],
    "archaeology": [
     {
      "h": "Wine presses and skins",
-     "t": "Wine was stored in skins and jars."
+     "t": "Wine was stored in skins and jars.",
+     "src": "tobd-Wine"
     },
     {
      "h": "Arabian tribes",
-     "t": "Assyrian records name a land Bazu in north Arabia, perhaps Buz."
+     "t": "Assyrian records name a land Bazu in north Arabia, perhaps Buz.",
+     "src": "wiki-Tribes_of_Arabia"
     }
    ],
    "discussion": "Elihu waited, listened, and then spoke (vv.11-12). What would change in my conversations if I listened as long as Elihu before I spoke?",
@@ -262,12 +268,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Blake_-_Book_of_Job,_Plate_12,_The_Wrath_of_Elihu_-_B1978.43.1514_-_Yale_Center_for_British_Art.jpg",
    "caption": "The Wrath of Elihu, by William Blake (1825, Plate 12). The young Elihu speaks under the night sky: “I am young in years, while you are old” (Job 32:6).",
-   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 12, Yale Center for British Art, public domain / Wikimedia Commons"
+   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 12, Yale Center for British Art, CC0 / Wikimedia Commons"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bedouin_life_in_Trans-Jordan._Guests_in_the_sheik%27s_tent_LOC_matpc.15659.jpg",
    "caption": "Guests in a sheikh’s tent in Transjordan, about 1920 (Matson Photograph Collection). Job was a great man of the East whose tent was open to strangers (Job 31:32).",
    "credit": "Matson Photograph Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-32",
+   "timelineBible": "bsb-job-32",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-genesis-22"
   }
  }
 }

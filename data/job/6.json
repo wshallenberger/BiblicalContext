@@ -204,31 +204,37 @@
    "history": [
     {
      "h": "Tema and Sheba",
-     "t": "Oasis and trading kingdom on the incense road."
+     "t": "Oasis and trading kingdom on the incense road.",
+     "src": "tobd-TemaPlace"
     },
     {
      "h": "Caravans",
-     "t": "Desert trade lived or died by water."
+     "t": "Desert trade lived or died by water.",
+     "src": "tobd-Caravan"
     }
    ],
    "customs": [
     {
      "h": "Wadis",
-     "t": "Streams that flood in winter and vanish in summer."
+     "t": "Streams that flood in winter and vanish in summer.",
+     "src": "tobd-Wadi"
     },
     {
      "h": "Chesed",
-     "t": "The loyal kindness friends owe each other."
+     "t": "The loyal kindness friends owe each other.",
+     "src": "bsb-job-6"
     }
    ],
    "archaeology": [
     {
      "h": "Tayma",
-     "t": "Ancient Tema, an oasis with walls and inscriptions from the 8th-6th centuries BC."
+     "t": "Ancient Tema, an oasis with walls and inscriptions from the 8th-6th centuries BC.",
+     "src": "wiki-Tayma_stones"
     },
     {
      "h": "Incense route",
-     "t": "Trade from Sheba in south Arabia ran north past Tema."
+     "t": "Trade from Sheba in south Arabia ran north past Tema.",
+     "src": "wiki-Incense_trade_route"
     }
    ],
    "discussion": "Job says a despairing man should have the kindness of his friend (v.14). Who in my life needs loyal kindness more than advice right now?",
@@ -303,12 +309,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Blake_-_Book_of_Job,_Plate_7,_Job%27s_Comforters_-_B1978.43.1509_-_Yale_Center_for_British_Art.jpg",
    "caption": "Job’s Comforters, by William Blake (1825, Plate 7). The three friends arrive and raise their hands in grief: “no one spoke a word to him because they saw how intense his suffering was” (Job 2:13).",
-   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 7, Yale Center for British Art, public domain / Wikimedia Commons"
+   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 7, Yale Center for British Art, CC0 / Wikimedia Commons"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi_rum_desert.jpg",
    "caption": "The desert of Wadi Rum in southern Jordan, on the edge of ancient Edom. Job’s land of Uz is often placed in Edom or northern Arabia, “the East” (Job 1:3).",
    "credit": "Photo: Peter Chisholm, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-6",
+   "timelineBible": "bsb-job-6",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-job-6"
   }
  }
 }

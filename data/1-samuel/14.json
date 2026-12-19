@@ -292,25 +292,30 @@
    "history": [
     {
      "h": "1918",
-     "t": "A British force took Michmash by the same path."
+     "t": "A British force took Michmash by the same path.",
+     "src": "bsb-1-samuel-14"
     },
     {
      "h": "Saul’s wars",
-     "t": "Against Moab, Ammon, Edom, Zobah and the Philistines (v.47)."
+     "t": "Against Moab, Ammon, Edom, Zobah and the Philistines (v.47).",
+     "src": "tobd-Saul"
     }
    ],
    "customs": [
     {
      "h": "The armor-bearer",
-     "t": "Shield-carrier and companion."
+     "t": "Shield-carrier and companion.",
+     "src": "tobd-ArmorandWeapons"
     },
     {
      "h": "Rash oaths",
-     "t": "Binding, even when foolish."
+     "t": "Binding, even when foolish.",
+     "src": "tobd-Oath"
     },
     {
      "h": "Draining the blood",
-     "t": "Slaughter on a stone."
+     "t": "Slaughter on a stone.",
+     "src": "tobd-OfferingsandSacrifices"
     }
    ],
    "archaeology": [
@@ -413,6 +418,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Area_near_Jerusalem._Michmash_Gorge._I_Sam_14-4,_5_LOC_matpc.22846.jpg",
    "caption": "The gorge of Wadi Suweinit between Michmash and Geba (Matson Collection), with steep crags on either side. “there were cliffs on both sides of the pass” (1 Samuel 14:4).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-samuel-14",
+   "timelineBible": "bsb-1-samuel-14",
+   "setting": "tobd-Michmash",
+   "custom": "bsb-judges-11"
   }
  }
 }

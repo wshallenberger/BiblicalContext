@@ -220,31 +220,37 @@
    "history": [
     {
      "h": "Assyrian conquests",
-     "t": "Arpad, Damascus, Samaria, Hamath and Carchemish fell between 740 and 717 BC."
+     "t": "Arpad, Damascus, Samaria, Hamath and Carchemish fell between 740 and 717 BC.",
+     "src": "tobd-AssyriaAssyrians"
     },
     {
      "h": "Sennacherib",
-     "t": "His army besieged Jerusalem in 701 BC and withdrew."
+     "t": "His army besieged Jerusalem in 701 BC and withdrew.",
+     "src": "tobd-Sennacherib"
     }
    ],
    "customs": [
     {
      "h": "Royal boasting",
-     "t": "Assyrian annals list conquered cities and credit the king’s might."
+     "t": "Assyrian annals list conquered cities and credit the king’s might.",
+     "src": "tobd-Boast"
     },
     {
      "h": "An axe and a saw",
-     "t": "Tools have no power apart from the one who uses them."
+     "t": "Tools have no power apart from the one who uses them.",
+     "src": "bsb-isaiah-10"
     }
    ],
    "archaeology": [
     {
      "h": "Sennacherib’s prism",
-     "t": "Says he shut Hezekiah up in Jerusalem like a bird in a cage."
+     "t": "Says he shut Hezekiah up in Jerusalem like a bird in a cage.",
+     "src": "wiki-Sennacherib's_Annals"
     },
     {
      "h": "Nimrud reliefs",
-     "t": "Show Assyrian troops storming walled towns with ladders and rams."
+     "t": "Show Assyrian troops storming walled towns with ladders and rams.",
+     "src": "wiki-Nimrud"
     }
    ],
    "discussion": "Assyria said, “By the strength of my hand I have done this” (v.13). Where do I take credit for what God has done through me?",
@@ -374,6 +380,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Assyrian_relief_of_attack_on_an_enemy_town_during_the_reign_of_Tiglath-Pileser_III_720-738_BCE_from_his_palace_at_Kalhu_(Nimrud).jpg",
    "caption": "Assyrian soldiers storm a town with siege ladders, a relief from the palace of Tiglath-pileser III at Nimrud (about 730 BC). God calls Assyria “the rod of My anger” (Isaiah 10:5).",
    "credit": "Photo: Mary Harrsch, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-10",
+   "timelineBible": "bsb-isaiah-10",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "bsb-habakkuk-1"
   }
  }
 }

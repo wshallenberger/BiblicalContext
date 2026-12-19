@@ -256,31 +256,37 @@
    "history": [
     {
      "h": "Eleven sons",
-     "t": "The fathers of the tribes of Israel are born in Haran."
+     "t": "The fathers of the tribes of Israel are born in Haran.",
+     "src": "bsb-genesis-30"
     },
     {
      "h": "Herding",
-     "t": "Large flocks moved between pasture and water on a seasonal round."
+     "t": "Large flocks moved between pasture and water on a seasonal round.",
+     "src": "bsb-genesis-30"
     }
    ],
    "customs": [
     {
      "h": "Surrogate wives",
-     "t": "A maidservant’s child could be counted as her mistress’s."
+     "t": "A maidservant’s child could be counted as her mistress’s.",
+     "src": "bsb-genesis-30"
     },
     {
      "h": "Mandrakes",
-     "t": "A plant believed to help love and childbirth."
+     "t": "A plant believed to help love and childbirth.",
+     "src": "bsb-genesis-30"
     }
    ],
    "archaeology": [
     {
      "h": "Nuzi contracts",
-     "t": "Some require a wife who has no children to give her husband a servant."
+     "t": "Some require a wife who has no children to give her husband a servant.",
+     "src": "tobd-NuziNuziTablets"
     },
     {
      "h": "Hammurabi’s laws",
-     "t": "Laws 144-146 deal with a wife who gives her husband a slave woman."
+     "t": "Laws 144-146 deal with a wife who gives her husband a slave woman.",
+     "src": "tobd-HammurabiLawCodeof"
     }
    ],
    "discussion": "Rachel said, “Give me children, or I will die!” (v.1), and Jacob reminded her that only God gives life (v.2). What am I demanding from people that only God can give?",
@@ -345,6 +351,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Harran_Beehive_houses_195.jpg",
    "caption": "Beehive houses of mud brick at Harran in southeast Turkey (photographed 1997). Abram’s family settled in Haran on the way from Ur (Genesis 11:31), and his servant went back to this region, Aram-naharaim, to find a wife for Isaac (24:10).",
    "credit": "Photo: Dosseman, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-30",
+   "timelineBible": "bsb-genesis-30",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-genesis-30"
   }
  }
 }

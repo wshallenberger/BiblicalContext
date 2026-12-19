@@ -233,25 +233,30 @@
    "history": [
     {
      "h": "Amalek",
-     "t": "Desert raiders who attacked Israel in the wilderness."
+     "t": "Desert raiders who attacked Israel in the wilderness.",
+     "src": "tobd-AmalekAmalekites"
     },
     {
      "h": "Agag",
-     "t": "King of Amalek; Haman is called an Agagite (Esther 3:1)."
+     "t": "King of Amalek; Haman is called an Agagite (Esther 3:1).",
+     "src": "tobd-Agag"
     }
    ],
    "customs": [
     {
      "h": "Devoted to destruction",
-     "t": "Everything given to God, nothing kept."
+     "t": "Everything given to God, nothing kept.",
+     "src": "bsb-1-samuel-15"
     },
     {
      "h": "A monument",
-     "t": "Saul’s stele for himself at Carmel."
+     "t": "Saul’s stele for himself at Carmel.",
+     "src": "bsb-1-samuel-15"
     },
     {
      "h": "Grasping a robe",
-     "t": "A plea; the tear a sign."
+     "t": "A plea; the tear a sign.",
+     "src": "bsb-1-samuel-15"
     }
    ],
    "archaeology": [
@@ -378,6 +383,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Negev_Desert_landscape.jpg",
    "caption": "The Negev desert in southern Israel. The Amalekites were desert raiders of the south, and Saul struck them “all the way from Havilah to Shur, which is east of Egypt” (1 Samuel 15:7).",
    "credit": "Photo: Rosewoman, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-samuel-15",
+   "timelineBible": "bsb-1-samuel-15",
+   "setting": "tobd-SamuelBooksofFirstandSecond",
+   "custom": "bsb-genesis-36"
   }
  }
 }

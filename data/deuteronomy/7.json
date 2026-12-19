@@ -188,31 +188,37 @@
    "history": [
     {
      "h": "Seven nations",
-     "t": "Hittites, Girgashites, Amorites, Canaanites, Perizzites, Hivites, Jebusites."
+     "t": "Hittites, Girgashites, Amorites, Canaanites, Perizzites, Hivites, Jebusites.",
+     "src": "bsb-deuteronomy-7"
     },
     {
      "h": "Little by little",
-     "t": "The conquest would be gradual."
+     "t": "The conquest would be gradual.",
+     "src": "bsb-deuteronomy-7"
     }
    ],
    "customs": [
     {
      "h": "Standing stones",
-     "t": "Upright stones marked holy places."
+     "t": "Upright stones marked holy places.",
+     "src": "tobd-StonesPrecious"
     },
     {
      "h": "Asherah poles",
-     "t": "Wooden symbols of a Canaanite goddess."
+     "t": "Wooden symbols of a Canaanite goddess.",
+     "src": "tobd-CanaaniteDeitiesandReligion"
     }
    ],
    "archaeology": [
     {
      "h": "Gezer stones",
-     "t": "A row of tall standing stones from the Middle Bronze Age."
+     "t": "A row of tall standing stones from the Middle Bronze Age.",
+     "src": "wiki-Gezer"
     },
     {
      "h": "Kuntillet Ajrud",
-     "t": "An inscription mentions ‘the LORD and his Asherah.’"
+     "t": "An inscription mentions ‘the LORD and his Asherah.’",
+     "src": "wiki-Kuntillet_Ajrud_inscriptions"
     }
    ],
    "discussion": "God loved Israel not because they were great but because He chose to. How does it change me to know God’s love does not depend on my size or success?",
@@ -288,6 +294,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Standing_Stones_at_Gezer_(5758789507).jpg",
    "caption": "The standing stones at Gezer, set up in the Middle Bronze Age (2011). Moses told Israel to “smash their sacred pillars” (Deuteronomy 7:5) when they entered the land; what these stones were for is debated.",
    "credit": "Photo: Ian Scott, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-7",
+   "timelineBible": "bsb-deuteronomy-7",
+   "setting": "tobd-DeuteronomyBookof",
+   "custom": "bsb-deuteronomy-7"
   }
  }
 }

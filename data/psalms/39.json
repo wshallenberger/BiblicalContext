@@ -137,21 +137,25 @@
    "history": [
     {
      "h": "Jeduthun",
-     "t": "One of David’s three chief musicians."
+     "t": "One of David’s three chief musicians.",
+     "src": "tobd-ObedEdom"
     },
     {
      "h": "Hevel",
-     "t": "The word Ecclesiastes uses 38 times."
+     "t": "The word Ecclesiastes uses 38 times.",
+     "src": "bsb-psalms-39"
     }
    ],
    "customs": [
     {
      "h": "Handbreadth",
-     "t": "The smallest measure."
+     "t": "The smallest measure.",
+     "src": "tobd-Handbreadth"
     },
     {
      "h": "Sojourners",
-     "t": "Guests without land of their own."
+     "t": "Guests without land of their own.",
+     "src": "bsb-psalms-39"
     }
    ],
    "archaeology": [
@@ -218,12 +222,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalms_Scroll.jpg",
    "caption": "Part of the Great Psalms Scroll (11Q5) from Qumran Cave 11, copied in the first half of the first century AD. More copies of the Psalms were found among the Dead Sea Scrolls than of any other book.",
-   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Judea_1_by_David_Shankbone.jpg",
    "caption": "Hills of the Judean desert, where life is fragile and rain is brief. “Truly each man at his best exists as but a breath” (Psalm 39:5).",
    "credit": "David Shankbone, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-39",
+   "timelineBible": "bsb-psalms-39",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-genesis-23"
   }
  }
 }

@@ -144,35 +144,42 @@
    "history": [
     {
      "h": "Edom and Babylon",
-     "t": "Edom sided with Babylon when Jerusalem fell, but was itself conquered by Nabonidus about 552 BC."
+     "t": "Edom sided with Babylon when Jerusalem fell, but was itself conquered by Nabonidus about 552 BC.",
+     "src": "tobd-EdomEdomites"
     },
     {
      "h": "The Nabataeans",
-     "t": "Arab Nabataeans later took Edom’s mountains and carved Petra."
+     "t": "Arab Nabataeans later took Edom’s mountains and carved Petra.",
+     "src": "tobd-NabataeansNabateans"
     }
    ],
    "customs": [
     {
      "h": "Blood feud",
-     "t": "Hatred handed down from one generation to the next."
+     "t": "Hatred handed down from one generation to the next.",
+     "src": "tobd-AvengerofBlood"
     },
     {
      "h": "Claiming land",
-     "t": "Seizing the fields of exiles."
+     "t": "Seizing the fields of exiles.",
+     "src": "bsb-ezekiel-35"
     },
     {
      "h": "Boasting",
-     "t": "Words of contempt spoken against God’s people."
+     "t": "Words of contempt spoken against God’s people.",
+     "src": "tobd-Boast"
     }
    ],
    "archaeology": [
     {
      "h": "Bozrah",
-     "t": "Excavations at Buseirah, Edom’s capital, found a palace and temple of the 7th-6th centuries BC."
+     "t": "Excavations at Buseirah, Edom’s capital, found a palace and temple of the 7th-6th centuries BC.",
+     "src": "tobd-Bozrah"
     },
     {
      "h": "Petra",
-     "t": "Petra’s famous rock-cut tombs are Nabataean, from long after Edom’s fall."
+     "t": "Petra’s famous rock-cut tombs are Nabataean, from long after Edom’s fall.",
+     "src": "tobd-Petra"
     }
    ],
    "discussion": "God says, “I heard it Myself!” (v.13). How does knowing that God hears every word change the way I speak about others?",
@@ -244,6 +251,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/EdomMountains-ymm-IL.jpg",
    "caption": "The mountains of Edom, seen from the Arabah in Israel. “You will become a desolation, O Mount Seir, and so will all of Edom” (Ezekiel 35:15).",
    "credit": "Photo: Ymm, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-35",
+   "timelineBible": "bsb-ezekiel-35",
+   "setting": "tobd-EzekielBookof",
+   "custom": "tobd-EdomEdomites"
   }
  }
 }

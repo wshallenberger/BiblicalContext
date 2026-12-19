@@ -172,31 +172,37 @@
    "history": [
     {
      "h": "Shuah",
-     "t": "A son of Abraham and Keturah; his people lived to the east."
+     "t": "A son of Abraham and Keturah; his people lived to the east.",
+     "src": "tobd-Shuah"
     },
     {
      "h": "Tradition",
-     "t": "Wisdom passed down from the fathers."
+     "t": "Wisdom passed down from the fathers.",
+     "src": "tobd-TraditionOral"
     }
    ],
    "customs": [
     {
      "h": "Papyrus",
-     "t": "Marsh reed that withers without water."
+     "t": "Marsh reed that withers without water.",
+     "src": "bsb-job-8"
     },
     {
      "h": "The spider’s web",
-     "t": "A picture of false security."
+     "t": "A picture of false security.",
+     "src": "bsb-job-8"
     }
    ],
    "archaeology": [
     {
      "h": "The Hula marshes",
-     "t": "Papyrus still grows in the Hula valley of northern Israel."
+     "t": "Papyrus still grows in the Hula valley of northern Israel.",
+     "src": "wiki-Hula_Valley"
     },
     {
      "h": "Wisdom literature",
-     "t": "Egypt’s Instructions passed sayings from father to son."
+     "t": "Egypt’s Instructions passed sayings from father to son.",
+     "src": "tobd-WisdomLiterature"
     }
    ],
    "discussion": "Bildad says Job’s children died for their sins (v.4). Why do people still reach for that kind of explanation, and how does Jesus answer it in John 9:3?",
@@ -268,6 +274,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hula_Papyrus.JPG",
    "caption": "Papyrus in the Hula Valley. “Does papyrus grow where there is no marsh?… they dry up quicker than grass” (Job 8:11-12).",
    "credit": "Photo: Amnon_s, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-8",
+   "timelineBible": "bsb-job-8",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-genesis-25"
   }
  }
 }

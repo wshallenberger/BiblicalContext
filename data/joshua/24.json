@@ -216,31 +216,37 @@
    "history": [
     {
      "h": "Shechem",
-     "t": "Where Abraham first built an altar."
+     "t": "Where Abraham first built an altar.",
+     "src": "tobd-ShechemPlace"
     },
     {
      "h": "Joshua’s death",
-     "t": "At 110, like Joseph."
+     "t": "At 110, like Joseph.",
+     "src": "tobd-JoshuaBookof"
     }
    ],
    "customs": [
     {
      "h": "Covenant renewal",
-     "t": "A new generation pledged itself."
+     "t": "A new generation pledged itself.",
+     "src": "tobd-Covenant"
     },
     {
      "h": "A standing stone",
-     "t": "A witness to the covenant."
+     "t": "A witness to the covenant.",
+     "src": "bsb-joshua-24"
     }
    ],
    "archaeology": [
     {
      "h": "Tell Balata",
-     "t": "Ancient Shechem, with a large temple-fortress."
+     "t": "Ancient Shechem, with a large temple-fortress.",
+     "src": "wiki-Tell_Balata"
     },
     {
      "h": "Joseph’s Tomb",
-     "t": "A traditional tomb at Nablus."
+     "t": "A traditional tomb at Nablus.",
+     "src": "tobd-Joseph"
     }
    ],
    "discussion": "Joshua said, “As for me and my house, we will serve the LORD!” What would that choice look like in my home this week?",
@@ -329,6 +335,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tel_Balata_in_2022.jpg",
    "caption": "Tell Balata, ancient Shechem, in Nablus (2022). “Joshua assembled all the tribes of Israel at Shechem” (Joshua 24:1) to renew the covenant.",
    "credit": "Photo: NaturalSoundsYEAH!, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JoshuaBookof",
+   "audience": "tobd-JoshuaBookof",
+   "timelineImmediate": "bsb-joshua-24",
+   "timelineBible": "bsb-joshua-24",
+   "setting": "tobd-JoshuaBookof",
+   "custom": "tobd-ShechemPlace"
   }
  }
 }

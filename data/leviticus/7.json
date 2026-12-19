@@ -236,31 +236,37 @@
    "history": [
     {
      "h": "Priests without land",
-     "t": "Levites lived from the offerings, not from farms."
+     "t": "Levites lived from the offerings, not from farms.",
+     "src": "tobd-PriestsandLevites"
     },
     {
      "h": "The end of a section",
-     "t": "Verses 37-38 close the first part of the book."
+     "t": "Verses 37-38 close the first part of the book.",
+     "src": "bsb-leviticus-7"
     }
    ],
    "customs": [
     {
      "h": "Thank offerings",
-     "t": "A meal of thanks after rescue or healing."
+     "t": "A meal of thanks after rescue or healing.",
+     "src": "tobd-OfferingsandSacrifices"
     },
     {
      "h": "Waving the breast",
-     "t": "Lifting it before God marked it as His."
+     "t": "Lifting it before God marked it as His.",
+     "src": "bsb-leviticus-7"
     }
    ],
    "archaeology": [
     {
      "h": "Priestly portions",
-     "t": "Right-side bones dominate at some Israelite cult sites."
+     "t": "Right-side bones dominate at some Israelite cult sites.",
+     "src": "tobd-PriestsandLevites"
     },
     {
      "h": "Ostraca",
-     "t": "Arad ostraca mention supplies sent to the shrine there."
+     "t": "Arad ostraca mention supplies sent to the shrine there.",
+     "src": "wiki-Ostracon"
     }
    ],
    "discussion": "The thanksgiving offering was a feast to share. How can I turn my thanks to God into something others can enjoy too?",
@@ -325,6 +331,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Samaritan_Passover_on_Mt._Gerizim._Samaritan_family_eating_the_sacrifice._LOC_matpc.01862.jpg",
    "caption": "A Samaritan family eating the Passover lamb on Mount Gerizim, about 1900 (Matson Collection). Sacrificial meat was eaten quickly: the thanksgiving offering “must be eaten on the day he offers it” (Leviticus 7:15).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-LeviticusBookof",
+   "audience": "tobd-LeviticusBookof",
+   "timelineImmediate": "bsb-leviticus-7",
+   "timelineBible": "bsb-leviticus-7",
+   "setting": "tobd-LeviticusBookof",
+   "custom": "bsb-leviticus-7"
   }
  }
 }

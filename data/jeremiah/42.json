@@ -172,35 +172,42 @@
    "history": [
     {
      "h": "Fear of reprisal",
-     "t": "The murder of Babylon’s governor put every survivor at risk."
+     "t": "The murder of Babylon’s governor put every survivor at risk.",
+     "src": "bsb-jeremiah-42"
     },
     {
      "h": "Jews in Egypt",
-     "t": "Communities already existed in the Delta and up the Nile."
+     "t": "Communities already existed in the Delta and up the Nile.",
+     "src": "tobd-PlaguesuponEgypt"
     }
    ],
    "customs": [
     {
      "h": "Seeking an oracle",
-     "t": "Leaders asked a prophet before a journey."
+     "t": "Leaders asked a prophet before a journey.",
+     "src": "tobd-Oracle"
     },
     {
      "h": "Oaths",
-     "t": "They called God as witness against themselves."
+     "t": "They called God as witness against themselves.",
+     "src": "tobd-Oath"
     },
     {
      "h": "Waiting",
-     "t": "A true prophet spoke only when God had spoken."
+     "t": "A true prophet spoke only when God had spoken.",
+     "src": "bsb-jeremiah-42"
     }
    ],
    "archaeology": [
     {
      "h": "The road to Egypt",
-     "t": "The main route ran through Bethlehem and Hebron to the coast road across Sinai."
+     "t": "The main route ran through Bethlehem and Hebron to the coast road across Sinai.",
+     "src": "tobd-EgyptEgyptian"
     },
     {
      "h": "Babylonian campaigns",
-     "t": "A further deportation from Judah in 582 BC is recorded in 52:30."
+     "t": "A further deportation from Judah in 582 BC is recorded in 52:30.",
+     "src": "wiki-Judah's_revolts_against_Babylon"
     }
    ],
    "discussion": "They promised to obey “whether it is pleasant or unpleasant” (v.6) and then refused. Am I asking God for direction, or for approval of what I have already decided?",
@@ -279,6 +286,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bethlehem_and_surroundings._General_view_of_Bethlehem._LOC_matpc.00971.jpg",
    "caption": "Bethlehem about 1900 (Matson Collection). The refugees were camped at “Geruth Chimham, near Bethlehem, in order to proceed into Egypt” (Jeremiah 41:17) when they asked Jeremiah to seek God’s will, and were told, “Do not go to Egypt” (Jeremiah 42:19).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-42",
+   "timelineBible": "bsb-jeremiah-42",
+   "setting": "tobd-Bethlehem",
+   "custom": "bsb-jeremiah-42"
   }
  }
 }

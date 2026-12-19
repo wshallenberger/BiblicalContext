@@ -188,31 +188,37 @@
     },
     {
      "h": "Josiah’s reform",
-     "t": "From 628 and especially 622 BC he removed the shrines, even in the old northern territory (2 Kings 23:15-20)."
+     "t": "From 628 and especially 622 BC he removed the shrines, even in the old northern territory (2 Kings 23:15-20).",
+     "src": "tobd-Josiah"
     }
    ],
    "customs": [
     {
      "h": "Certificates of divorce",
-     "t": "A written document freed the wife to remarry."
+     "t": "A written document freed the wife to remarry.",
+     "src": "tobd-Divorce"
     },
     {
      "h": "High places",
-     "t": "Shrines on hills and under trees."
+     "t": "Shrines on hills and under trees.",
+     "src": "tobd-HighPlace"
     },
     {
      "h": "The ark",
-     "t": "The gold-covered chest in the Most Holy Place."
+     "t": "The gold-covered chest in the Most Holy Place.",
+     "src": "tobd-ArkoftheCovenant"
     }
    ],
    "archaeology": [
     {
      "h": "Samaria",
-     "t": "Excavations show the Israelite capital taken and resettled by Assyria."
+     "t": "Excavations show the Israelite capital taken and resettled by Assyria.",
+     "src": "tobd-Samaria"
     },
     {
      "h": "Assyrian records",
-     "t": "Sargon II claims to have deported 27,290 people from Samaria."
+     "t": "Sargon II claims to have deported 27,290 people from Samaria.",
+     "src": "tobd-AssyriaAssyrians"
     }
    ],
    "discussion": "God asks only, “acknowledge your guilt” (v.13). Why is honest confession so hard, and what makes it possible?",
@@ -291,6 +297,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drone_Aerial_View_of_the_Acropolis_and_Palace_Site_of_King_Omri_in_Samaria_Sebastia.jpg",
    "caption": "The hill of Samaria (Sebastia) from the air, capital of the northern kingdom that Assyria carried away in 722 BC. A century later God still called to it: “Return, O faithless Israel” (Jeremiah 3:12).",
    "credit": "Photo: Yong Woo Park, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-3",
+   "timelineBible": "bsb-jeremiah-3",
+   "setting": "tobd-Samaria",
+   "custom": "bsb-deuteronomy-24"
   }
  }
 }

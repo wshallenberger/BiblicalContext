@@ -212,31 +212,37 @@
    "history": [
     {
      "h": "Sumerian King List",
-     "t": "Kings before the flood with enormous reigns."
+     "t": "Kings before the flood with enormous reigns.",
+     "src": "bsb-genesis-5"
     },
     {
      "h": "Ten generations",
-     "t": "A common way of shaping a family line."
+     "t": "A common way of shaping a family line.",
+     "src": "tobd-CommandmentstheTen"
     }
    ],
    "customs": [
     {
      "h": "Genealogies",
-     "t": "Families kept their lines to claim land and name."
+     "t": "Families kept their lines to claim land and name.",
+     "src": "bsb-genesis-5"
     },
     {
      "h": "Naming a son",
-     "t": "A name could carry a hope or a prayer."
+     "t": "A name could carry a hope or a prayer.",
+     "src": "tobd-GodNamesof"
     }
    ],
    "archaeology": [
     {
      "h": "The Weld-Blundell Prism",
-     "t": "A clay prism of the Sumerian King List (about 1800 BC) in the Ashmolean Museum, Oxford."
+     "t": "A clay prism of the Sumerian King List (about 1800 BC) in the Ashmolean Museum, Oxford.",
+     "src": "wiki-Weld-Blundell_Prism"
     },
     {
      "h": "Qumran Enoch scrolls",
-     "t": "Aramaic copies of the Book of Enoch were found among the Dead Sea Scrolls."
+     "t": "Aramaic copies of the Book of Enoch were found among the Dead Sea Scrolls.",
+     "src": "tobd-DeadSeaScrolls"
     }
    ],
    "discussion": "In a list where everyone dies, one line stands out: “Enoch walked with God” (v.24). What would it look like for my ordinary days to be described that way?",
@@ -298,7 +304,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chora_Anastasis1.jpg",
    "caption": "The Anastasis fresco in the Chora Church, Istanbul (about 1320). Christ pulls Adam and Eve out of their tombs. Genesis 5 repeats “and then he died”; the New Testament answers, “For as in Adam all die, so in Christ all will be made alive” (1 Corinthians 15:22).",
-   "credit": "Unknown artist (about 1320), Chora Church, Istanbul / Wikimedia Commons"
+   "credit": "Unknown artist (about 1320), Chora Church, Istanbul, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-5",
+   "timelineBible": "bsb-genesis-5",
+   "setting": "tobd-GardenofEden",
+   "custom": "bsb-genesis-5"
   }
  }
 }

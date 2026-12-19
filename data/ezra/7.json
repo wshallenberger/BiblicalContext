@@ -196,35 +196,42 @@
    "history": [
     {
      "h": "The seventh year of Artaxerxes",
-     "t": "458 BC."
+     "t": "458 BC.",
+     "src": "tobd-Artaxerxes"
     },
     {
      "h": "A four-month journey",
-     "t": "About 1,400 km by the Euphrates route."
+     "t": "About 1,400 km by the Euphrates route.",
+     "src": "bsb-ezra-7"
     }
    ],
    "customs": [
     {
      "h": "The scribe",
-     "t": "A scholar of the Law of Moses."
+     "t": "A scholar of the Law of Moses.",
+     "src": "tobd-Scribe"
     },
     {
      "h": "Royal letters of authority",
-     "t": "Carried to the treasurers and governors."
+     "t": "Carried to the treasurers and governors.",
+     "src": "tobd-CorinthiansSecondLettertothe"
     },
     {
      "h": "Tax exemption",
-     "t": "For priests and temple servants."
+     "t": "For priests and temple servants.",
+     "src": "tobd-TaxTaxation"
     }
    ],
    "archaeology": [
     {
      "h": "The tomb of Artaxerxes I",
-     "t": "At Naqsh-e Rustam near Persepolis."
+     "t": "At Naqsh-e Rustam near Persepolis.",
+     "src": "wiki-Tomb_of_Artaxerxes_I_of_Persia"
     },
     {
      "h": "Udjahorresnet’s statue",
-     "t": "An Egyptian official’s inscription describing a similar royal commission."
+     "t": "An Egyptian official’s inscription describing a similar royal commission.",
+     "src": "wiki-Udjahorresnet"
     }
    ],
    "discussion": "Ezra set his heart to study, do and teach (v.10). Which of the three most needs my attention now?",
@@ -315,6 +322,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tomb_of_Artaxerxes_I,_Naqsh-e_Rustam.jpg",
    "caption": "The rock-cut tomb of Artaxerxes I at Naqsh-e Rustam near Persepolis, Iran. His letter began, “Artaxerxes, king of kings. To Ezra the priest, the scribe of the Law of the God of heaven: Greetings” (Ezra 7:12).",
    "credit": "Photo: Bernard Gagnon, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzraBookof",
+   "audience": "tobd-EzraBookof",
+   "timelineImmediate": "bsb-ezra-7",
+   "timelineBible": "bsb-ezra-7",
+   "setting": "tobd-EzraBookof",
+   "custom": "bsb-ezra-7"
   }
  }
 }

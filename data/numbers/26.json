@@ -344,27 +344,32 @@
    "history": [
     {
      "h": "Forty years on",
-     "t": "A whole generation had died."
+     "t": "A whole generation had died.",
+     "src": "bsb-numbers-26"
     },
     {
      "h": "Korah’s sons",
-     "t": "Spared, and later temple singers."
+     "t": "Spared, and later temple singers.",
+     "src": "tobd-Korah"
     }
    ],
    "customs": [
     {
      "h": "Casting lots",
-     "t": "God chose each tribe’s place."
+     "t": "God chose each tribe’s place.",
+     "src": "tobd-LotsCastingof"
     },
     {
      "h": "Land by size",
-     "t": "Large tribes got more land."
+     "t": "Large tribes got more land.",
+     "src": "tobd-AllotmentoftheLand"
     }
    ],
    "archaeology": [
     {
      "h": "Samaria ostraca",
-     "t": "Name clans of Manasseh such as Shemida and Hoglah."
+     "t": "Name clans of Manasseh such as Shemida and Hoglah.",
+     "src": "wiki-Samaria_Ostraca"
     },
     {
      "h": "Boundary lists",
@@ -448,6 +453,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%EC%97%AC%EB%A6%AC%EA%B3%A0_%EB%A7%9E%EC%9D%80%ED%8E%B8_%EB%AA%A8%EC%95%95_%ED%8F%89%EC%A7%80_%EC%95%9E_%EC%9A%94%EB%8B%A8_%EA%B0%95.jpg",
    "caption": "The Jordan River at the plains of Moab, across from Jericho (2007). Moses and Eleazar counted the people “on the plains of Moab by the Jordan across from Jericho” (Numbers 26:3).",
    "credit": "Photo: Yong Woo Park, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-26",
+   "timelineBible": "bsb-numbers-26",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-joshua-18"
   }
  }
 }

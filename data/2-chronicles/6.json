@@ -252,25 +252,30 @@
    "history": [
     {
      "h": "The bronze platform",
-     "t": "Only Chronicles mentions it (v.13)."
+     "t": "Only Chronicles mentions it (v.13).",
+     "src": "tobd-Bronze"
     },
     {
      "h": "A prayer for exiles",
-     "t": "Fulfilled when Judah went to Babylon."
+     "t": "Fulfilled when Judah went to Babylon.",
+     "src": "tobd-PrayerofManasseh"
     }
    ],
    "customs": [
     {
      "h": "Hands spread out",
-     "t": "A posture of prayer."
+     "t": "A posture of prayer.",
+     "src": "tobd-Hand"
     },
     {
      "h": "Praying toward the temple",
-     "t": "Practised even in exile."
+     "t": "Practised even in exile.",
+     "src": "tobd-Temple"
     },
     {
      "h": "Oaths at the altar",
-     "t": "Taken before God (v.22)."
+     "t": "Taken before God (v.22).",
+     "src": "tobd-Oath"
     }
    ],
    "archaeology": [
@@ -280,7 +285,8 @@
     },
     {
      "h": "The Temple Mount",
-     "t": "Still a place of prayer for many."
+     "t": "Still a place of prayer for many.",
+     "src": "tobd-OlivesMountof"
     }
    ],
    "discussion": "Solomon asked God to “hear and forgive” (v.21). What do I need to bring to God, trusting Him to hear and forgive?",
@@ -359,6 +365,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_steps_that_led_to_the_Second_Temple,_and_now_to_The_Dome_of_the_Rock_(10805218213).jpg",
    "caption": "Steps on the Temple Mount in Jerusalem. Solomon prayed that God would hear “the prayer that Your servant prays toward this place” (2 Chronicles 6:20).",
    "credit": "Photo: Jorge Láscar, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-6",
+   "timelineBible": "bsb-2-chronicles-6",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "bsb-daniel-6"
   }
  }
 }

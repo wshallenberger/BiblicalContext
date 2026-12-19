@@ -140,25 +140,30 @@
    "history": [
     {
      "h": "The third day",
-     "t": "The end of the three-day fast."
+     "t": "The end of the three-day fast.",
+     "src": "tobd-AtonementDayof"
     },
     {
      "h": "Two banquets",
-     "t": "On two successive days."
+     "t": "On two successive days.",
+     "src": "tobd-Banquet"
     }
    ],
    "customs": [
     {
      "h": "Royal attire",
-     "t": "Dressing as queen to enter the court."
+     "t": "Dressing as queen to enter the court.",
+     "src": "bsb-esther-5"
     },
     {
      "h": "“Half the kingdom”",
-     "t": "A formula of royal generosity."
+     "t": "A formula of royal generosity.",
+     "src": "bsb-esther-5"
     },
     {
      "h": "Public hanging",
-     "t": "Bodies displayed on a tall stake."
+     "t": "Bodies displayed on a tall stake.",
+     "src": "bsb-esther-5"
     }
    ],
    "archaeology": [
@@ -168,7 +173,8 @@
     },
     {
      "h": "Persian impalement",
-     "t": "Attested in the Behistun inscription of Darius."
+     "t": "Attested in the Behistun inscription of Darius.",
+     "src": "tobd-PersiaPersians"
     }
    ],
    "discussion": "Haman had wealth, family and honour, and said none of it satisfied him (v.13). What ‘one thing’ am I letting spoil everything else?",
@@ -251,6 +257,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Persepolis_-_Royal_audience_low-relief.jpg",
    "caption": "A royal audience on a relief from Persepolis (about 500 BC): the king sits enthroned holding his long scepter. “The king extended the gold scepter in his hand toward Esther, and she approached and touched the tip of the scepter” (Esther 5:2).",
    "credit": "Photo: Philippe Chavin, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EstherBookof",
+   "audience": "tobd-EstherBookof",
+   "timelineImmediate": "bsb-esther-5",
+   "timelineBible": "bsb-esther-5",
+   "setting": "tobd-EstherBookof",
+   "custom": "bsb-mark-6"
   }
  }
 }

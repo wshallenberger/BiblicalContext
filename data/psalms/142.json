@@ -113,31 +113,37 @@
    "history": [
     {
      "h": "David in the cave",
-     "t": "Hiding from Saul."
+     "t": "Hiding from Saul.",
+     "src": "tobd-David"
     },
     {
      "h": "His band at Adullam",
-     "t": "The distressed gathered to him."
+     "t": "The distressed gathered to him.",
+     "src": "tobd-AdullamAdullamite"
     }
    ],
    "customs": [
     {
      "h": "The right hand",
-     "t": "Where an advocate stood."
+     "t": "Where an advocate stood.",
+     "src": "tobd-Hand"
     },
     {
      "h": "Caves as refuge",
-     "t": "Common hiding places in the Judean hills."
+     "t": "Common hiding places in the Judean hills.",
+     "src": "tobd-BarKochbaBarKokba"
     }
    ],
    "archaeology": [
     {
      "h": "Caves of the Shephelah",
-     "t": "Limestone caves around Adullam used as shelters and hideouts for millennia."
+     "t": "Limestone caves around Adullam used as shelters and hideouts for millennia.",
+     "src": "wiki-Shephelah"
     },
     {
      "h": "En Gedi caves",
-     "t": "Caves above the oasis, used in many periods."
+     "t": "Caves above the oasis, used in many periods.",
+     "src": "tobd-EnGedi"
     }
    ],
    "discussion": "“no one cares for my soul” (v.4). When I feel alone, what does it mean to call God my portion?",
@@ -206,7 +212,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PikiWiki_Israel_4281_Waterfall_in_Ein_Gedi.jpg",
    "caption": "The waterfall at En Gedi, among the caves where David hid. “I cry aloud to the LORD; I lift my voice to the LORD for mercy” (Psalm 142:1).",
-   "credit": "PikiWiki Israel / Wikimedia Commons"
+   "credit": "PikiWiki Israel, CC BY 2.5 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-142",
+   "timelineBible": "bsb-psalms-142",
+   "setting": "tobd-PsalmsBookof",
+   "custom": "bsb-psalms-16"
   }
  }
 }

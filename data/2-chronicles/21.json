@@ -164,35 +164,42 @@
    "history": [
     {
      "h": "Jehoram’s eight years",
-     "t": "About 848-841 BC."
+     "t": "About 848-841 BC.",
+     "src": "tobd-Jehoram"
     },
     {
      "h": "Edom’s revolt",
-     "t": "Edom gained its own king (v.8)."
+     "t": "Edom gained its own king (v.8).",
+     "src": "tobd-EdomEdomites"
     }
    ],
    "customs": [
     {
      "h": "Killing rival heirs",
-     "t": "A brutal custom of new kings."
+     "t": "A brutal custom of new kings.",
+     "src": "tobd-Heir"
     },
     {
      "h": "A lamp for David",
-     "t": "A living heir on the throne."
+     "t": "A living heir on the throne.",
+     "src": "tobd-LampLampstand"
     },
     {
      "h": "Burial in the royal tombs",
-     "t": "An honour denied to Jehoram."
+     "t": "An honour denied to Jehoram.",
+     "src": "tobd-BurialBurialCustoms"
     }
    ],
    "archaeology": [
     {
      "h": "Edom",
-     "t": "Highlands south-east of the Dead Sea; Bozrah was its capital."
+     "t": "Highlands south-east of the Dead Sea; Bozrah was its capital.",
+     "src": "tobd-EdomEdomites"
     },
     {
      "h": "Libnah",
-     "t": "A Shephelah town, perhaps Tel Burna."
+     "t": "A Shephelah town, perhaps Tel Burna.",
+     "src": "tobd-Libnah"
     }
    ],
    "discussion": "God kept David’s lamp burning through a wicked king (v.7). Where have I seen God keep His promises when people failed?",
@@ -281,6 +288,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Petra_Jordan_BW_0.jpg",
    "caption": "Petra in the mountains of Edom. “In the days of Jehoram, Edom rebelled against the hand of Judah and appointed their own king” (2 Chronicles 21:8).",
    "credit": "Photo: Berthold Werner, CC BY 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-21",
+   "timelineBible": "bsb-2-chronicles-21",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-chronicles-21"
   }
  }
 }

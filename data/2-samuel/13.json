@@ -240,31 +240,37 @@
    "history": [
     {
      "h": "David’s heir",
-     "t": "Amnon, the firstborn, son of Ahinoam."
+     "t": "Amnon, the firstborn, son of Ahinoam.",
+     "src": "tobd-Heir"
     },
     {
      "h": "Talmai of Geshur",
-     "t": "Absalom’s grandfather, an Aramean king."
+     "t": "Absalom’s grandfather, an Aramean king.",
+     "src": "tobd-GeshurGeshurites"
     }
    ],
    "customs": [
     {
      "h": "The princess’s robe",
-     "t": "Worn by the king’s unmarried daughters."
+     "t": "Worn by the king’s unmarried daughters.",
+     "src": "bsb-2-samuel-13"
     },
     {
      "h": "Ashes and torn clothes",
-     "t": "Public mourning."
+     "t": "Public mourning.",
+     "src": "tobd-Ashes"
     },
     {
      "h": "Sheep-shearing",
-     "t": "A season of feasting."
+     "t": "A season of feasting.",
+     "src": "tobd-ShearingHouse"
     }
    ],
    "archaeology": [
     {
      "h": "Geshur",
-     "t": "Its capital is probably et-Tell (Bethsaida) on the Sea of Galilee."
+     "t": "Its capital is probably et-Tell (Bethsaida) on the Sea of Galilee.",
+     "src": "tobd-GeshurGeshurites"
     },
     {
      "h": "Royal houses",
@@ -361,6 +367,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shepherd_with_flock_near_Bethlehem._LOC_matpc.14106.jpg",
    "caption": "A shepherd with his flock in the Judean hills. Sheep-shearing was a time of feasting, and Absalom invited all the king’s sons to his shearers at Baal-hazor (2 Samuel 13:23).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-samuel-13",
+   "timelineBible": "bsb-2-samuel-13",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-leviticus-18"
   }
  }
 }

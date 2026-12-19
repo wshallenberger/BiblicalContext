@@ -132,35 +132,42 @@
    "history": [
     {
      "h": "Jehu’s revolt",
-     "t": "841 BC."
+     "t": "841 BC.",
+     "src": "tobd-Jehu"
     },
     {
      "h": "Athaliah’s six years",
-     "t": "About 841-835 BC, the only queen to rule Judah."
+     "t": "About 841-835 BC, the only queen to rule Judah.",
+     "src": "tobd-Athaliah"
     }
    ],
    "customs": [
     {
      "h": "The queen mother",
-     "t": "Powerful at court."
+     "t": "Powerful at court.",
+     "src": "tobd-Queen"
     },
     {
      "h": "Hiding in the temple",
-     "t": "Rooms only priests entered."
+     "t": "Rooms only priests entered.",
+     "src": "tobd-Temple"
     },
     {
      "h": "A royal nurse",
-     "t": "Hid with the baby."
+     "t": "Hid with the baby.",
+     "src": "tobd-Nurse"
     }
    ],
    "archaeology": [
     {
      "h": "The Black Obelisk",
-     "t": "Shows Jehu bowing before Shalmaneser III."
+     "t": "Shows Jehu bowing before Shalmaneser III.",
+     "src": "tobd-BlackObelisk"
     },
     {
      "h": "Jezreel",
-     "t": "Royal enclosure excavated at Tel Jezreel."
+     "t": "Royal enclosure excavated at Tel Jezreel.",
+     "src": "tobd-JezreelPlace"
     }
    ],
    "discussion": "One woman’s courage kept God’s promise line alive (v.11). When might quiet courage matter more than I think?",
@@ -264,6 +271,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jezreel_Valley_0674_(520285868).jpg",
    "caption": "The Jezreel valley seen from the hills (2007). Ahaziah “went down to Jezreel to visit Joram son of Ahab, because Joram had been wounded” (2 Chronicles 22:6).",
    "credit": "Photo: James Emery, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-22",
+   "timelineBible": "bsb-2-chronicles-22",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "bsb-2-chronicles-22"
   }
  }
 }

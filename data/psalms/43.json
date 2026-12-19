@@ -104,27 +104,32 @@
    "history": [
     {
      "h": "Psalms 42-43",
-     "t": "One poem, three refrains."
+     "t": "One poem, three refrains.",
+     "src": "tobd-Psalm151"
     },
     {
      "h": "Exile",
-     "t": "The singer cannot reach the Temple."
+     "t": "The singer cannot reach the Temple.",
+     "src": "bsb-psalms-43"
     }
    ],
    "customs": [
     {
      "h": "Guides",
-     "t": "Light and truth lead the way home."
+     "t": "Light and truth lead the way home.",
+     "src": "bsb-psalms-43"
     },
     {
      "h": "Harp at the altar",
-     "t": "Music with sacrifice."
+     "t": "Music with sacrifice.",
+     "src": "tobd-Altar"
     }
    ],
    "archaeology": [
     {
      "h": "Temple Mount",
-     "t": "The holy mountain the singer longs for."
+     "t": "The holy mountain the singer longs for.",
+     "src": "tobd-OlivesMountof"
     },
     {
      "h": "Lyres",
@@ -191,6 +196,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_Mount_(Aerial_view,_2007)_01.jpg",
    "caption": "The Temple Mount in Jerusalem from the air, Mount Zion of the Psalms: “I have installed My King on Zion, upon My holy mountain” (Psalm 2:6).",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-43",
+   "timelineBible": "bsb-psalms-43",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-exodus-13"
   }
  }
 }

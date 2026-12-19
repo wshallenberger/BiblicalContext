@@ -152,25 +152,30 @@
    "history": [
     {
      "h": "Amaziah",
-     "t": "Chief priest of the royal sanctuary at Bethel."
+     "t": "Chief priest of the royal sanctuary at Bethel.",
+     "src": "tobd-Amaziah"
     },
     {
      "h": "Jeroboam’s house",
-     "t": "His son Zechariah was murdered in 752 BC."
+     "t": "His son Zechariah was murdered in 752 BC.",
+     "src": "tobd-Jeroboam"
     }
    ],
    "customs": [
     {
      "h": "Plumb line",
-     "t": "A weighted cord for checking walls."
+     "t": "A weighted cord for checking walls.",
+     "src": "tobd-PlumbLinePlummet"
     },
     {
      "h": "King’s harvest",
-     "t": "The first mowing taken for the king."
+     "t": "The first mowing taken for the king.",
+     "src": "tobd-Harvest"
     },
     {
      "h": "Sycamore figs",
-     "t": "Cheap fruit, nicked to ripen."
+     "t": "Cheap fruit, nicked to ripen.",
+     "src": "bsb-amos-7"
     }
    ],
    "archaeology": [
@@ -264,6 +269,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plumb_bob.jpg",
    "caption": "A plumb bob hanging on its string. Builders used a weight like this to check that a wall stood straight. “Behold, the Lord was standing by a wall true to plumb, with a plumb line in His hand” (Amos 7:7).",
    "credit": "Photo: Jim Thomas, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-AmosBookof",
+   "audience": "tobd-AmosBookof",
+   "timelineImmediate": "bsb-amos-7",
+   "timelineBible": "bsb-amos-7",
+   "setting": "tobd-AmosBookof",
+   "custom": "tobd-PlumbLinePlummet"
   }
  }
 }

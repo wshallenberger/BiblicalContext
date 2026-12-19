@@ -125,21 +125,25 @@
    "history": [
     {
      "h": "The ark to Zion",
-     "t": "David brought it up with dancing."
+     "t": "David brought it up with dancing.",
+     "src": "tobd-Zion"
     },
     {
      "h": "Temple Sunday psalm",
-     "t": "Sung by the Levites on the first day."
+     "t": "Sung by the Levites on the first day.",
+     "src": "tobd-Sunday"
     }
    ],
    "customs": [
     {
      "h": "Processions",
-     "t": "Music, shouting and the ark."
+     "t": "Music, shouting and the ark.",
+     "src": "bsb-psalms-24"
     },
     {
      "h": "Antiphonal singing",
-     "t": "Call and answer between choirs."
+     "t": "Call and answer between choirs.",
+     "src": "tobd-Music"
     }
    ],
    "archaeology": [
@@ -149,7 +153,8 @@
     },
     {
      "h": "Kiryat Yearim",
-     "t": "Where the ark rested before David brought it up; excavated since 2017."
+     "t": "Where the ark rested before David brought it up; excavated since 2017.",
+     "src": "wiki-Kiryat_Ye'arim"
     }
    ],
    "discussion": "“Who is this King of Glory?” (v.8). How would I answer that question, and what gates in my life need to open to Him?",
@@ -212,6 +217,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_Mount_(Aerial_view,_2007)_01.jpg",
    "caption": "The Temple Mount in Jerusalem from the air, Mount Zion of the Psalms: “I have installed My King on Zion, upon My holy mountain” (Psalm 2:6).",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-24",
+   "timelineBible": "bsb-psalms-24",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-samuel-6"
   }
  }
 }

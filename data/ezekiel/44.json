@@ -208,35 +208,42 @@
    "history": [
     {
      "h": "Zadok",
-     "t": "High priest under David and Solomon, anointed when Solomon became king (1 Kings 1:39)."
+     "t": "High priest under David and Solomon, anointed when Solomon became king (1 Kings 1:39).",
+     "src": "tobd-Zadok"
     },
     {
      "h": "Levites at the high places",
-     "t": "Josiah brought priests of the high places to Jerusalem but did not let them serve at the altar (2 Kings 23:8-9)."
+     "t": "Josiah brought priests of the high places to Jerusalem but did not let them serve at the altar (2 Kings 23:8-9).",
+     "src": "tobd-PriestsandLevites"
     }
    ],
    "customs": [
     {
      "h": "Linen garments",
-     "t": "Worn by priests in the sanctuary."
+     "t": "Worn by priests in the sanctuary.",
+     "src": "tobd-EphodGarment"
     },
     {
      "h": "Priestly marriage",
-     "t": "Priests married Israelite virgins or priests’ widows."
+     "t": "Priests married Israelite virgins or priests’ widows.",
+     "src": "tobd-MarriageMarriageCustoms"
     },
     {
      "h": "Gatekeepers",
-     "t": "Levites who guarded the temple gates."
+     "t": "Levites who guarded the temple gates.",
+     "src": "tobd-Gatekeepers"
     }
    ],
    "archaeology": [
     {
      "h": "The Golden Gate",
-     "t": "The present gate in the east wall dates from the 6th-7th centuries AD and has been walled up since the 16th century."
+     "t": "The present gate in the east wall dates from the 6th-7th centuries AD and has been walled up since the 16th century.",
+     "src": "tobd-BenjaminGateof"
     },
     {
      "h": "Priestly seals",
-     "t": "Seals and inscriptions name priests of the late monarchy, such as a seal of ‘Hanan son of Hilkiah the priest.’"
+     "t": "Seals and inscriptions name priests of the late monarchy, such as a seal of ‘Hanan son of Hilkiah the priest.’",
+     "src": "tobd-CylinderSeals"
     }
    ],
    "discussion": "God says of the priests, “I am their inheritance” (v.28). What would it look like for God Himself to be my greatest possession?",
@@ -306,6 +313,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Golden_Gate_Jerusalem_2009.JPG",
    "caption": "The Golden Gate in the east wall of Jerusalem’s Old City, walled up since Ottoman times and often linked with Ezekiel 44. “The man then brought me back to the outer gate of the sanctuary that faced east, but it was shut” (Ezekiel 44:1).",
    "credit": "Wilson44691 (2009), public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-44",
+   "timelineBible": "bsb-ezekiel-44",
+   "setting": "tobd-EzekielBookof",
+   "custom": "bsb-numbers-18"
   }
  }
 }

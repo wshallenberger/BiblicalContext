@@ -224,31 +224,37 @@
    "history": [
     {
      "h": "Ancient law courts",
-     "t": "Cases were argued at the city gate before elders."
+     "t": "Cases were argued at the city gate before elders.",
+     "src": "tobd-CourtsandTrials"
     },
     {
      "h": "Star lore",
-     "t": "Ancient peoples named the Bear, Orion and the Pleiades."
+     "t": "Ancient peoples named the Bear, Orion and the Pleiades.",
+     "src": "bsb-job-9"
     }
    ],
    "customs": [
     {
      "h": "An arbiter",
-     "t": "A third person who laid hands on both parties."
+     "t": "A third person who laid hands on both parties.",
+     "src": "bsb-job-9"
     },
     {
      "h": "Lye",
-     "t": "Soap made from plant ashes."
+     "t": "Soap made from plant ashes.",
+     "src": "tobd-Lye"
     }
    ],
    "archaeology": [
     {
      "h": "Papyrus boats",
-     "t": "Egyptian reliefs show light reed boats on the Nile."
+     "t": "Egyptian reliefs show light reed boats on the Nile.",
+     "src": "wiki-Papyrus"
     },
     {
      "h": "Rahab",
-     "t": "A name for the chaos monster, like Leviathan."
+     "t": "A name for the chaos monster, like Leviathan.",
+     "src": "tobd-RahabMonster"
     }
    ],
    "discussion": "Job longs for a mediator to lay his hand upon them both (v.33). How does knowing Jesus as that mediator change the way I come to God in suffering?",
@@ -305,12 +311,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Blake_-_Book_of_Job,_Plate_10,_Job_Rebuked_by_His_Friends_-_B1978.43.1512_-_Yale_Center_for_British_Art.jpg",
    "caption": "Job Rebuked by His Friends, by William Blake (1825, Plate 10). The three friends point at Job: “The just upright man is laughed to scorn” (Job 12:4, KJV, written in the border).",
-   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 10, Yale Center for British Art, public domain / Wikimedia Commons"
+   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 10, Yale Center for British Art, CC0 / Wikimedia Commons"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Orion_Head_to_Toe.jpg",
    "caption": "The constellation Orion. God “is the Maker of the Bear and Orion, of the Pleiades and the constellations of the south” (Job 9:9).",
    "credit": "Photo: Rogelio Bernal Andreo, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-9",
+   "timelineBible": "bsb-job-9",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-job-9"
   }
  }
 }

@@ -156,31 +156,37 @@
    "history": [
     {
      "h": "Sieges",
-     "t": "Ramps were built against city walls."
+     "t": "Ramps were built against city walls.",
+     "src": "bsb-ecclesiastes-9"
     },
     {
      "h": "Sheol",
-     "t": "The grave, where all go."
+     "t": "The grave, where all go.",
+     "src": "tobd-Sheol"
     }
    ],
    "customs": [
     {
      "h": "White clothes and oil",
-     "t": "Signs of festival joy."
+     "t": "Signs of festival joy.",
+     "src": "tobd-Oil"
     },
     {
      "h": "Dogs and lions",
-     "t": "The lowest and the noblest animals."
+     "t": "The lowest and the noblest animals.",
+     "src": "tobd-LionoftheTribeofJudah"
     }
    ],
    "archaeology": [
     {
      "h": "Lachish siege ramp",
-     "t": "The Assyrian siege ramp of 701 BC still stands against the mound of Lachish."
+     "t": "The Assyrian siege ramp of 701 BC still stands against the mound of Lachish.",
+     "src": "tobd-LachishLetters"
     },
     {
      "h": "Wine and oil presses",
-     "t": "Presses in every village made the wine and oil of joy."
+     "t": "Presses in every village made the wine and oil of joy.",
+     "src": "tobd-Oil"
     }
    ],
    "discussion": "“Whatever you find to do with your hands, do it with all your might” (v.10). What is in my hands today that deserves my full strength?",
@@ -251,6 +257,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_10th_century_Stepped_Stone_Structure-ViewC_(3782447127).jpg",
    "caption": "The Stepped Stone Structure on the east slope of the City of David, the oldest part of Jerusalem. Many archaeologists date it to the 10th or 9th century BC, the age of David and Solomon, though the dating is debated.",
    "credit": "Photo: Wikimedia Commons, CC BY-SA 2.0"
+  },
+  "src": {
+   "author": "tobd-EcclesiastesBookof",
+   "audience": "tobd-EcclesiastesBookof",
+   "timelineImmediate": "bsb-ecclesiastes-9",
+   "timelineBible": "bsb-ecclesiastes-9",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-psalms-104"
   }
  }
 }

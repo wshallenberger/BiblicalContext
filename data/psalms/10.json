@@ -156,21 +156,25 @@
    "history": [
     {
      "h": "Land grabbing",
-     "t": "The powerful seized the fields of the poor."
+     "t": "The powerful seized the fields of the poor.",
+     "src": "bsb-psalms-10"
     },
     {
      "h": "Psalms 9-10",
-     "t": "One poem in two parts."
+     "t": "One poem in two parts.",
+     "src": "tobd-Psalm151"
     }
    ],
    "customs": [
     {
      "h": "Unwalled villages",
-     "t": "Open to raiders."
+     "t": "Open to raiders.",
+     "src": "bsb-psalms-10"
     },
     {
      "h": "Orphans and widows",
-     "t": "The most vulnerable."
+     "t": "The most vulnerable.",
+     "src": "tobd-Widow"
     }
    ],
    "archaeology": [
@@ -243,6 +247,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/One_of_the_oldest_olive_trees_in_the_Garden_of_Gethsemane..jpg",
    "caption": "An ancient olive tree in the Garden of Gethsemane, at the foot of the Mount of Olives in Jerusalem. Farming pictures of trees, fields, vineyards and harvests run all through Proverbs.",
    "credit": "Photo: Bogdan Kosar, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-10",
+   "timelineBible": "bsb-psalms-10",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-micah-2"
   }
  }
 }

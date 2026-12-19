@@ -168,35 +168,42 @@
    "history": [
     {
      "h": "Solomon’s succession",
-     "t": "Announced before all Israel’s leaders."
+     "t": "Announced before all Israel’s leaders.",
+     "src": "bsb-1-chronicles-28"
     },
     {
      "h": "A plan in writing",
-     "t": "Given by God’s hand (v.19)."
+     "t": "Given by God’s hand (v.19).",
+     "src": "tobd-LawBiblicalConceptof"
     }
    ],
    "customs": [
     {
      "h": "Footstool and throne",
-     "t": "The ark as the place of God’s feet."
+     "t": "The ark as the place of God’s feet.",
+     "src": "tobd-Footstool"
     },
     {
      "h": "A public charge",
-     "t": "The king’s heir named before the assembly."
+     "t": "The king’s heir named before the assembly.",
+     "src": "bsb-1-chronicles-28"
     },
     {
      "h": "Weights of gold and silver",
-     "t": "Every vessel planned in detail."
+     "t": "Every vessel planned in detail.",
+     "src": "tobd-WeightsandMeasures"
     }
    ],
    "archaeology": [
     {
      "h": "Cherubim",
-     "t": "Winged guardian figures are common in the art of the ancient Near East."
+     "t": "Winged guardian figures are common in the art of the ancient Near East.",
+     "src": "tobd-CherubCherubim"
     },
     {
      "h": "Temple plans",
-     "t": "Temples like ‘Ain Dara in Syria show a similar three-room design."
+     "t": "Temples like ‘Ain Dara in Syria show a similar three-room design.",
+     "src": "tobd-Temple"
     }
    ],
    "discussion": "David told Solomon to serve God “wholeheartedly and with a willing mind” (v.9). Which part of my heart is still divided?",
@@ -265,6 +272,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem_panorama_early_twentieth_century.jpg",
    "caption": "Jerusalem in the early twentieth century, looking toward the Temple Mount. David told the leaders of Israel that Solomon had been chosen to build “a house for the sanctuary” (1 Chronicles 28:10).",
    "credit": "American Colony Photo Dept., public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-chronicles-28",
+   "timelineBible": "bsb-1-chronicles-28",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-exodus-25"
   }
  }
 }

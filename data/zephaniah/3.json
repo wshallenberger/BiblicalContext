@@ -164,7 +164,8 @@
    "history": [
     {
      "h": "586 BC",
-     "t": "Babylon destroyed Jerusalem a generation later."
+     "t": "Babylon destroyed Jerusalem a generation later.",
+     "src": "tobd-MeneMeneTekelParsin"
     },
     {
      "h": "Return",
@@ -174,25 +175,30 @@
    "customs": [
     {
      "h": "Evening wolves",
-     "t": "Predators that hunt at dusk."
+     "t": "Predators that hunt at dusk.",
+     "src": "bsb-zephaniah-3"
     },
     {
      "h": "Bridal joy",
-     "t": "Singing and dancing at weddings."
+     "t": "Singing and dancing at weddings.",
+     "src": "tobd-Joy"
     },
     {
      "h": "Restoring fortunes",
-     "t": "Bringing exiles home and rebuilding."
+     "t": "Bringing exiles home and rebuilding.",
+     "src": "bsb-zephaniah-3"
     }
    ],
    "archaeology": [
     {
      "h": "Destruction of 586 BC",
-     "t": "Burnt houses and arrowheads in the City of David show Babylon’s attack."
+     "t": "Burnt houses and arrowheads in the City of David show Babylon’s attack.",
+     "src": "wiki-Siege_of_Jerusalem_(587_BC)"
     },
     {
      "h": "Ketef Hinnom amulets",
-     "t": "Silver scrolls of the 7th-6th century BC bear the priestly blessing."
+     "t": "Silver scrolls of the 7th-6th century BC bear the priestly blessing.",
+     "src": "wiki-Ketef_Hinnom_scrolls"
     }
    ],
    "discussion": "“He will rejoice over you with singing” (v.17). How does it change my view of God to picture Him singing over His people?",
@@ -268,6 +274,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/View_of_Jerusalem_from_the_Mount_of_Olives_LOC_matpc.15013.jpg",
    "caption": "Jerusalem seen from the Mount of Olives (1925, Matson Collection). “The LORD your God is among you; He is mighty to save. He will rejoice over you with gladness” (Zephaniah 3:17).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ZephaniahBookof",
+   "audience": "tobd-ZephaniahBookof",
+   "timelineImmediate": "bsb-zephaniah-3",
+   "timelineBible": "bsb-zephaniah-3",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-genesis-11"
   }
  }
 }

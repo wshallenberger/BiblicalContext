@@ -128,35 +128,42 @@
    "history": [
     {
      "h": "The fall of Babylon",
-     "t": "Cyrus took the city in 539 BC."
+     "t": "Cyrus took the city in 539 BC.",
+     "src": "tobd-BabylonBabylonia"
     },
     {
      "h": "The first year of Cyrus",
-     "t": "538 BC, counted from his rule over Babylon."
+     "t": "538 BC, counted from his rule over Babylon.",
+     "src": "tobd-CyrusCylinder"
     }
    ],
    "customs": [
     {
      "h": "Royal proclamations",
-     "t": "Announced by heralds and put in writing."
+     "t": "Announced by heralds and put in writing.",
+     "src": "bsb-ezra-1"
     },
     {
      "h": "Returning sacred objects",
-     "t": "A Persian policy toward subject peoples."
+     "t": "A Persian policy toward subject peoples.",
+     "src": "bsb-ezra-1"
     },
     {
      "h": "Freewill offerings",
-     "t": "Gifts for the house of God."
+     "t": "Gifts for the house of God.",
+     "src": "tobd-OfferingsandSacrifices"
     }
    ],
    "archaeology": [
     {
      "h": "The Cyrus Cylinder",
-     "t": "Cyrus’s own account of restoring peoples and sanctuaries."
+     "t": "Cyrus’s own account of restoring peoples and sanctuaries.",
+     "src": "tobd-CyrusCylinder"
     },
     {
      "h": "The tomb of Cyrus",
-     "t": "Still standing at Pasargadae in Iran."
+     "t": "Still standing at Pasargadae in Iran.",
+     "src": "tobd-CyrustheGreat"
     }
    ],
    "discussion": "God stirred a king and stirred His people (vv.1, 5). Where might God be stirring me to get up and go?",
@@ -245,6 +252,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cyrus_Cylinder_-_British_Museum_-_Joy_of_Museums.jpg",
    "caption": "The Cyrus Cylinder (about 539 BC, British Museum), a clay foundation text in which Cyrus says he returned gods and peoples to their homes. Ezra records his decree for Judah: “may he go to Jerusalem in Judah and build the house of the LORD” (Ezra 1:3).",
    "credit": "Photo: Joyofmuseums, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzraBookof",
+   "audience": "tobd-EzraBookof",
+   "timelineImmediate": "bsb-ezra-1",
+   "timelineBible": "bsb-ezra-1",
+   "setting": "tobd-EzraBookof",
+   "custom": "tobd-BabylonBabylonia"
   }
  }
 }

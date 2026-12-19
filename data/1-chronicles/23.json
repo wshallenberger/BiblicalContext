@@ -212,25 +212,30 @@
    "history": [
     {
      "h": "Solomon made king",
-     "t": "Before David’s death (compare 1 Kings 1)."
+     "t": "Before David’s death (compare 1 Kings 1).",
+     "src": "tobd-King"
     },
     {
      "h": "38,000 Levites",
-     "t": "Counted from thirty years old (v.3)."
+     "t": "Counted from thirty years old (v.3).",
+     "src": "tobd-PriestsandLevites"
     }
    ],
    "customs": [
     {
      "h": "New duties for Levites",
-     "t": "No more carrying the tabernacle."
+     "t": "No more carrying the tabernacle.",
+     "src": "tobd-PriestsandLevites"
     },
     {
      "h": "Age of service",
-     "t": "Lowered to twenty."
+     "t": "Lowered to twenty.",
+     "src": "bsb-1-chronicles-23"
     },
     {
      "h": "Morning and evening",
-     "t": "Daily rhythm of praise."
+     "t": "Daily rhythm of praise.",
+     "src": "bsb-1-chronicles-23"
     }
    ],
    "archaeology": [
@@ -240,7 +245,8 @@
     },
     {
      "h": "Showbread",
-     "t": "Twelve loaves set out each Sabbath."
+     "t": "Twelve loaves set out each Sabbath.",
+     "src": "wiki-Showbread"
     }
    ],
    "discussion": "Some Levites baked bread and some sang praise, and all of it was service to God. What ordinary work of mine could I offer to God as service?",
@@ -313,6 +319,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
    "caption": "The Temple Mount from the south (2013), where Solomon’s temple would stand. The Levites were to serve there “every morning to give thanks and praise to the LORD, and likewise in the evening” (1 Chronicles 23:30).",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-chronicles-23",
+   "timelineBible": "bsb-1-chronicles-23",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "bsb-numbers-4"
   }
  }
 }

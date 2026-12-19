@@ -284,27 +284,32 @@
     },
     {
      "h": "The second temple",
-     "t": "The returned exiles rebuilt a simpler temple, finished in 516 BC (Ezra 6:15)."
+     "t": "The returned exiles rebuilt a simpler temple, finished in 516 BC (Ezra 6:15).",
+     "src": "tobd-Temple"
     }
    ],
    "customs": [
     {
      "h": "Six-chambered gates",
-     "t": "City gates with three guardrooms on each side."
+     "t": "City gates with three guardrooms on each side.",
+     "src": "bsb-ezekiel-40"
     },
     {
      "h": "The long cubit",
-     "t": "A royal cubit of about 52 cm."
+     "t": "A royal cubit of about 52 cm.",
+     "src": "bsb-ezekiel-40"
     },
     {
      "h": "Zadokite priests",
-     "t": "Descendants of Zadok, Solomon’s high priest."
+     "t": "Descendants of Zadok, Solomon’s high priest.",
+     "src": "tobd-PriestsandLevites"
     }
    ],
    "archaeology": [
     {
      "h": "Gates at Megiddo, Hazor and Gezer",
-     "t": "Excavated city gates from the 10th-9th centuries BC have the same plan of six chambers as Ezekiel’s gates."
+     "t": "Excavated city gates from the 10th-9th centuries BC have the same plan of six chambers as Ezekiel’s gates.",
+     "src": "tobd-Gezer"
     },
     {
      "h": "Cubit rods",
@@ -375,6 +380,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Folding_cubit_rod,_wood_-_Museo_Egizio_(Turin)_S_8391_p01.jpg",
    "caption": "A folding wooden cubit rod from ancient Egypt (Egyptian Museum, Turin), marked in palms and fingers. Ezekiel’s guide measured with a rod of six cubits: “the length of the measuring rod in the man’s hand was six long cubits” (Ezekiel 40:5).",
    "credit": "Photo: Museo Egizio, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-40",
+   "timelineBible": "bsb-ezekiel-40",
+   "setting": "tobd-EzekielBookof",
+   "custom": "bsb-ezekiel-40"
   }
  }
 }

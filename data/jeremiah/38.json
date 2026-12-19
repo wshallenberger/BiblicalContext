@@ -196,35 +196,42 @@
    "history": [
     {
      "h": "Famine",
-     "t": "By now there was almost no bread in the city (v.9)."
+     "t": "By now there was almost no bread in the city (v.9).",
+     "src": "tobd-Famine"
     },
     {
      "h": "A weak king",
-     "t": "Zedekiah could not control his own officials."
+     "t": "Zedekiah could not control his own officials.",
+     "src": "bsb-jeremiah-38"
     }
    ],
    "customs": [
     {
      "h": "Cisterns as prisons",
-     "t": "An empty cistern made an escape-proof cell."
+     "t": "An empty cistern made an escape-proof cell.",
+     "src": "tobd-Cistern"
     },
     {
      "h": "Court officials",
-     "t": "Foreigners often served in royal households."
+     "t": "Foreigners often served in royal households.",
+     "src": "tobd-CourtsandTrials"
     },
     {
      "h": "The king at the gate",
-     "t": "Where anyone could bring a complaint."
+     "t": "Where anyone could bring a complaint.",
+     "src": "tobd-ValleyGate"
     }
    ],
    "archaeology": [
     {
      "h": "Two sealings",
-     "t": "Clay bullae reading ‘Yehukal son of Shelemyahu’ and ‘Gedalyahu son of Pashhur,’ two of the officials in verse 1, were found in the City of David in 2005 and 2008."
+     "t": "Clay bullae reading ‘Yehukal son of Shelemyahu’ and ‘Gedalyahu son of Pashhur,’ two of the officials in verse 1, were found in the City of David in 2005 and 2008.",
+     "src": "tobd-CylinderSeals"
     },
     {
      "h": "Jerusalem’s cisterns",
-     "t": "Rock-cut cisterns of this period are common in the City of David."
+     "t": "Rock-cut cisterns of this period are common in the City of David.",
+     "src": "tobd-Jerusalem"
     }
    ],
    "discussion": "Ebed-melech had the least standing and took the greatest risk. Who needs me to speak up for them, whatever it costs?",
@@ -298,6 +305,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JRSLM_210416_City_of_David_Area_G_01.jpg",
    "caption": "Area G and the Stepped Stone Structure in the City of David, Jerusalem (2017). Clay sealings of two of Jeremiah’s accusers, ‘Yehukal son of Shelemyahu’ and ‘Gedalyahu son of Pashhur,’ were found in excavations beside this slope in 2005 and 2008. They told the king, “This man ought to die” (Jeremiah 38:4).",
    "credit": "Photo: Oren Rozen, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-38",
+   "timelineBible": "bsb-jeremiah-38",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-jeremiah-38"
   }
  }
 }

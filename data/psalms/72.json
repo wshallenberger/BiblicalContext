@@ -165,31 +165,37 @@
    "history": [
     {
      "h": "Solomon’s reign",
-     "t": "Wealth, wisdom and tribute."
+     "t": "Wealth, wisdom and tribute.",
+     "src": "tobd-SolomonPerson"
     },
     {
      "h": "End of Book Two",
-     "t": "The prayers of David concluded."
+     "t": "The prayers of David concluded.",
+     "src": "tobd-JoshuaBookof"
     }
    ],
    "customs": [
     {
      "h": "Royal justice",
-     "t": "Kings claimed to protect the weak."
+     "t": "Kings claimed to protect the weak.",
+     "src": "tobd-CivilLawandJustice"
     },
     {
      "h": "Tribute",
-     "t": "Gifts from distant kings."
+     "t": "Gifts from distant kings.",
+     "src": "bsb-psalms-72"
     }
    ],
    "archaeology": [
     {
      "h": "Hammurabi’s code",
-     "t": "Its prologue says the king made justice prevail so the strong would not oppress the weak."
+     "t": "Its prologue says the king made justice prevail so the strong would not oppress the weak.",
+     "src": "tobd-HammurabiLawCodeof"
     },
     {
      "h": "South Arabian inscriptions",
-     "t": "Record the kingdom of Saba (Sheba) and its incense trade."
+     "t": "Record the kingdom of Saba (Sheba) and its incense trade.",
+     "src": "wiki-Pre-Islamic_Arabian_inscriptions"
     }
    ],
    "discussion": "The king is great because “their blood is precious in his sight” (v.14). How does that picture of greatness compare with how I measure success?",
@@ -256,6 +262,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_10th_century_Stepped_Stone_Structure-ViewC_(3782447127).jpg",
    "caption": "The Stepped Stone Structure on the City of David, the hill David captured and made his capital (2 Samuel 5:6-9). Many archaeologists date it to the 10th or 9th century BC; the dating is debated.",
    "credit": "Photo: Wikimedia Commons, CC BY-SA 2.0"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-72",
+   "timelineBible": "bsb-psalms-72",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-1-kings-4"
   }
  }
 }

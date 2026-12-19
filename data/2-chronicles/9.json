@@ -208,35 +208,42 @@
    "history": [
     {
      "h": "Forty years",
-     "t": "Solomon reigned about 970-930 BC."
+     "t": "Solomon reigned about 970-930 BC.",
+     "src": "tobd-NumbersandNumerology"
     },
     {
      "h": "Records of the prophets",
-     "t": "Nathan, Ahijah and Iddo (v.29)."
+     "t": "Nathan, Ahijah and Iddo (v.29).",
+     "src": "tobd-ProphetProphetess"
     }
    ],
    "customs": [
     {
      "h": "Incense caravans",
-     "t": "Spices from south Arabia."
+     "t": "Spices from south Arabia.",
+     "src": "tobd-Caravan"
     },
     {
      "h": "Hard questions",
-     "t": "A court test of wisdom."
+     "t": "A court test of wisdom.",
+     "src": "bsb-2-chronicles-9"
     },
     {
      "h": "An ivory throne",
-     "t": "With lions on the steps."
+     "t": "With lions on the steps.",
+     "src": "tobd-Throne"
     }
    ],
    "archaeology": [
     {
      "h": "The Marib region",
-     "t": "Ancient Saba in Yemen, with temples and a great dam."
+     "t": "Ancient Saba in Yemen, with temples and a great dam.",
+     "src": "wiki-Marib"
     },
     {
      "h": "Ivory",
-     "t": "Carved ivories are known from Samaria and Nimrud."
+     "t": "Carved ivories are known from Samaria and Nimrud.",
+     "src": "tobd-Ivory"
     }
    ],
    "discussion": "The queen said, “not half of the greatness of your wisdom was told to me” (v.6). Where has God proved better than I had heard?",
@@ -324,6 +331,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Port,_Tyre,_Lebanon.jpg",
    "caption": "The harbour of Tyre in Lebanon. Solomon’s ships sailed “with Hiram’s servants, and once every three years the ships of Tarshish would arrive bearing gold, silver, ivory, apes, and peacocks” (2 Chronicles 9:21).",
    "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-9",
+   "timelineBible": "bsb-2-chronicles-9",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-1-kings-11"
   }
  }
 }

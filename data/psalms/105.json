@@ -264,21 +264,25 @@
    "history": [
     {
      "h": "Joseph in Egypt",
-     "t": "From prisoner to ruler."
+     "t": "From prisoner to ruler.",
+     "src": "tobd-Joseph"
     },
     {
      "h": "The exodus",
-     "t": "Plagues, cloud and manna."
+     "t": "Plagues, cloud and manna.",
+     "src": "tobd-ExodusBookof"
     }
    ],
    "customs": [
     {
      "h": "Shackles and irons",
-     "t": "Prisoners in Egypt were fettered."
+     "t": "Prisoners in Egypt were fettered.",
+     "src": "bsb-psalms-105"
     },
     {
      "h": "Silver and gold",
-     "t": "Israel left with Egypt’s riches (Exodus 12:35-36)."
+     "t": "Israel left with Egypt’s riches (Exodus 12:35-36).",
+     "src": "bsb-exodus-12"
     }
    ],
    "archaeology": [
@@ -288,7 +292,8 @@
     },
     {
      "h": "Beni Hasan tomb painting",
-     "t": "Shows a group of Asiatic traders entering Egypt around 1890 BC."
+     "t": "Shows a group of Asiatic traders entering Egypt around 1890 BC.",
+     "src": "wiki-Beni_Hasan"
     }
    ],
    "discussion": "God “sent a man before them” long before they needed him (v.17). Where can I look back and see God preparing the way before I knew it?",
@@ -378,7 +383,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Moses.jpg",
    "caption": "The mountains of southern Sinai. “He opened a rock, and water gushed out; it flowed like a river in the desert” (Psalm 105:41).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Mohammed Moussa, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-105",
+   "timelineBible": "bsb-psalms-105",
+   "setting": "tobd-PsalmsBookof",
+   "custom": "tobd-Anoint"
   }
  }
 }

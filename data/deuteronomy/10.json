@@ -172,21 +172,25 @@
    "history": [
     {
      "h": "The ark",
-     "t": "The tablets stayed in it “to this day.”"
+     "t": "The tablets stayed in it “to this day.”",
+     "src": "tobd-ArkoftheCovenant"
     },
     {
      "h": "Aaron’s death",
-     "t": "Noted in verse 6, at Moserah."
+     "t": "Noted in verse 6, at Moserah.",
+     "src": "tobd-Aaron"
     }
    ],
    "customs": [
     {
      "h": "Circumcision",
-     "t": "The sign of the covenant with Abraham."
+     "t": "The sign of the covenant with Abraham.",
+     "src": "tobd-Circumcision"
     },
     {
      "h": "Protecting the weak",
-     "t": "Widows, orphans and foreigners had no defender."
+     "t": "Widows, orphans and foreigners had no defender.",
+     "src": "bsb-deuteronomy-10"
     }
    ],
    "archaeology": [
@@ -196,7 +200,8 @@
     },
     {
      "h": "Ark-like chests",
-     "t": "Gilded chests on poles come from Tutankhamun’s tomb."
+     "t": "Gilded chests on poles come from Tutankhamun’s tomb.",
+     "src": "tobd-ArkoftheCovenant"
     }
    ],
    "discussion": "God loves the foreigner and tells His people to do the same. Who is the foreigner near me, and how can I show God’s love to them?",
@@ -271,7 +276,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MakhteshGadolAcacia.jpg",
    "caption": "An acacia tree in the Makhtesh Gadol in the Negev. Moses made “an ark of acacia wood” (Deuteronomy 10:3) to hold the new tablets.",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Wilson44691 at English Wikipedia, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-10",
+   "timelineBible": "bsb-deuteronomy-10",
+   "setting": "tobd-DeuteronomyBookof",
+   "custom": "bsb-genesis-17"
   }
  }
 }

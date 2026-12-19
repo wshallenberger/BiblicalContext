@@ -180,25 +180,30 @@
    "history": [
     {
      "h": "The daily offering",
-     "t": "The tamid continued in the second temple until AD 70."
+     "t": "The tamid continued in the second temple until AD 70.",
+     "src": "tobd-OfferingsandSacrifices"
     },
     {
      "h": "Festival crowds",
-     "t": "Josephus describes huge crowds of pilgrims at Passover in the first century."
+     "t": "Josephus describes huge crowds of pilgrims at Passover in the first century.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     }
    ],
    "customs": [
     {
      "h": "Sabbath and New Moon",
-     "t": "Weekly and monthly days of worship."
+     "t": "Weekly and monthly days of worship.",
+     "src": "tobd-Moon"
     },
     {
      "h": "Sacrificial meals",
-     "t": "Offerings cooked and eaten in the temple."
+     "t": "Offerings cooked and eaten in the temple.",
+     "src": "tobd-MealsSignificanceof"
     },
     {
      "h": "The Jubilee",
-     "t": "Land returned to its family."
+     "t": "Land returned to its family.",
+     "src": "tobd-JubileeYear"
     }
    ],
    "archaeology": [
@@ -208,7 +213,8 @@
     },
     {
      "h": "The Mount of Olives view",
-     "t": "From the Mount of Olives the eastern side of the temple platform faces the visitor."
+     "t": "From the Mount of Olives the eastern side of the temple platform faces the visitor.",
+     "src": "tobd-OlivesMountof"
     }
    ],
    "discussion": "Worshippers left by the gate opposite the one they entered (v.9). What might it mean to leave worship facing a different direction from when I came in?",
@@ -279,6 +285,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Views_from_the_Mount_of_Olives_20180704.jpg",
    "caption": "Jerusalem seen from the Mount of Olives (2018), looking across to the eastern side of the temple area. “On the Sabbaths and New Moons the people of the land are also to bow in worship before the LORD at the entrance to that gateway” (Ezekiel 46:3).",
    "credit": "Photo: Suicasmo, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-46",
+   "timelineBible": "bsb-ezekiel-46",
+   "setting": "tobd-EzekielBookof",
+   "custom": "bsb-leviticus-25"
   }
  }
 }

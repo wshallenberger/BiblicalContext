@@ -172,21 +172,25 @@
    "history": [
     {
      "h": "Amaziah",
-     "t": "Spared his father’s killers’ children (2 Kings 14:6)."
+     "t": "Spared his father’s killers’ children (2 Kings 14:6).",
+     "src": "tobd-Amaziah"
     },
     {
      "h": "Ruth",
-     "t": "Gleaned under this law."
+     "t": "Gleaned under this law.",
+     "src": "tobd-RuthPerson"
     }
    ],
    "customs": [
     {
      "h": "Hand mills",
-     "t": "Grain was ground at home every day."
+     "t": "Grain was ground at home every day.",
+     "src": "tobd-Mill"
     },
     {
      "h": "Gleaning",
-     "t": "The poor gathered what reapers left."
+     "t": "The poor gathered what reapers left.",
+     "src": "tobd-GleanGleaning"
     }
    ],
    "archaeology": [
@@ -196,7 +200,8 @@
     },
     {
      "h": "Yavneh-Yam letter",
-     "t": "A 7th-century BC worker pleads for his seized cloak."
+     "t": "A 7th-century BC worker pleads for his seized cloak.",
+     "src": "wiki-Yavne-Yam_ostracon"
     }
    ],
    "discussion": "God noticed the poor man’s cloak, the worker’s wages and the forgotten sheaf. What small kindness in my daily work could make a difference to someone poor?",
@@ -273,6 +278,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Olive_harvest_in_Israel.JPG",
    "caption": "Olives at harvest time in Israel (2013). “When you beat the olives from your trees, you must not go over the branches again. What remains will be for the foreigner, the fatherless, and the widow” (Deuteronomy 24:20).",
    "credit": "Photo: אליעד מלין, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-24",
+   "timelineBible": "bsb-deuteronomy-24",
+   "setting": "tobd-DeuteronomyBookof",
+   "custom": "bsb-2-kings-14"
   }
  }
 }

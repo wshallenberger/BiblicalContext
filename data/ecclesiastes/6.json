@@ -132,31 +132,37 @@
    "history": [
     {
      "h": "Long life and children",
-     "t": "The great blessings of the ancient world."
+     "t": "The great blessings of the ancient world.",
+     "src": "tobd-Life"
     },
     {
      "h": "Burial",
-     "t": "Being buried with one’s fathers was an honor."
+     "t": "Being buried with one’s fathers was an honor.",
+     "src": "tobd-BurialBurialCustoms"
     }
    ],
    "customs": [
     {
      "h": "Family tombs",
-     "t": "Bones were gathered to the fathers."
+     "t": "Bones were gathered to the fathers.",
+     "src": "tobd-RachelsTomb"
     },
     {
      "h": "Names",
-     "t": "A name kept a person’s memory alive."
+     "t": "A name kept a person’s memory alive.",
+     "src": "tobd-NamesSignificanceof"
     }
    ],
    "archaeology": [
     {
      "h": "Bench tombs",
-     "t": "Iron Age family tombs around Jerusalem had benches and bone repositories."
+     "t": "Iron Age family tombs around Jerusalem had benches and bone repositories.",
+     "src": "wiki-Rock-cut_tombs_in_ancient_Israel"
     },
     {
      "h": "Ketef Hinnom",
-     "t": "Tombs in Jerusalem held two tiny silver scrolls with the priestly blessing (Numbers 6:24-26), about 600 BC."
+     "t": "Tombs in Jerusalem held two tiny silver scrolls with the priestly blessing (Numbers 6:24-26), about 600 BC.",
+     "src": "wiki-Ketef_Hinnom"
     }
    ],
    "discussion": "“Better what the eye can see than the wandering of desire” (v.9). What does contentment with what I have look like this week?",
@@ -218,7 +224,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hezir_tomb.JPG",
    "caption": "The rock-cut tomb of the priestly family of Hezir in the Kidron Valley, Jerusalem (2nd century BC). “Man goes to his eternal home and mourners walk the streets” (Ecclesiastes 12:5).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Wikimedia Commons contributor, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EcclesiastesBookof",
+   "audience": "tobd-EcclesiastesBookof",
+   "timelineImmediate": "bsb-ecclesiastes-6",
+   "timelineBible": "bsb-ecclesiastes-6",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-psalms-127"
   }
  }
 }

@@ -132,27 +132,32 @@
    "history": [
     {
      "h": "The god Mot",
-     "t": "Death as a devouring god in Canaanite texts from Ugarit."
+     "t": "Death as a devouring god in Canaanite texts from Ugarit.",
+     "src": "bsb-isaiah-25"
     },
     {
      "h": "Royal banquets",
-     "t": "Assyrian kings recorded feasts for tens of thousands."
+     "t": "Assyrian kings recorded feasts for tens of thousands.",
+     "src": "tobd-Banquet"
     }
    ],
    "customs": [
     {
      "h": "Aged wine",
-     "t": "Wine left on its lees grew rich and strong."
+     "t": "Wine left on its lees grew rich and strong.",
+     "src": "tobd-Wine"
     },
     {
      "h": "A veil of mourning",
-     "t": "Mourners covered their heads."
+     "t": "Mourners covered their heads.",
+     "src": "tobd-Mourning"
     }
    ],
    "archaeology": [
     {
      "h": "The Baal cycle",
-     "t": "Ugaritic tablets where Mot swallows Baal."
+     "t": "Ugaritic tablets where Mot swallows Baal.",
+     "src": "tobd-BaalIdol"
     },
     {
      "h": "Ashurnasirpal’s banquet stele",
@@ -232,6 +237,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem_panorama_early_twentieth_century2.jpg",
    "caption": "Jerusalem from the southeast in the early 20th century (American Colony Photo Department). “On this mountain He will swallow up the shroud that enfolds all peoples” (Isaiah 25:7).",
    "credit": "American Colony Photo Dept., public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-25",
+   "timelineBible": "bsb-isaiah-25",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "bsb-isaiah-25"
   }
  }
 }

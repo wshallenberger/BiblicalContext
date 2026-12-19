@@ -296,35 +296,42 @@
    "history": [
     {
      "h": "Ahab’s death",
-     "t": "About 853 BC, soon after the battle of Qarqar."
+     "t": "About 853 BC, soon after the battle of Qarqar.",
+     "src": "tobd-Ahab"
     },
     {
      "h": "Jehoshaphat",
-     "t": "Reigned in Judah about 873-848 BC, allied to Ahab by marriage."
+     "t": "Reigned in Judah about 873-848 BC, allied to Ahab by marriage.",
+     "src": "tobd-JehoshaphatPerson"
     }
    ],
    "customs": [
     {
      "h": "Court prophets",
-     "t": "Paid by the king."
+     "t": "Paid by the king.",
+     "src": "tobd-CourtsandTrials"
     },
     {
      "h": "Disguise in battle",
-     "t": "To avoid being targeted."
+     "t": "To avoid being targeted.",
+     "src": "bsb-1-kings-22"
     },
     {
      "h": "Scale armor",
-     "t": "Gaps between the plates."
+     "t": "Gaps between the plates.",
+     "src": "tobd-ArmorandWeapons"
     }
    ],
    "archaeology": [
     {
      "h": "Samaria ivories",
-     "t": "Furniture inlays from the palace area match “the ivory palace” (v.39)."
+     "t": "Furniture inlays from the palace area match “the ivory palace” (v.39).",
+     "src": "wiki-Samaria_(ancient_city)"
     },
     {
      "h": "Bronze scale armor",
-     "t": "Armor scales of this period are found in excavations."
+     "t": "Armor scales of this period are found in excavations.",
+     "src": "tobd-ArmorandWeapons"
     }
    ],
    "discussion": "Ahab hated Micaiah because he told the truth (v.8). Do I welcome people who tell me hard truths, or only those who say what I want to hear?",
@@ -426,6 +433,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Samaria_ivories_-_woman_at_the_window_-_%D7%A9%D7%A0%D7%94%D7%91%D7%99_%D7%A9%D7%95%D7%9E%D7%A8%D7%95%D7%9F_-_%D7%90%D7%99%D7%A9%D7%94_%D7%91%D7%97%D7%9C%D7%95%D7%9F.jpg",
    "caption": "An ivory furniture inlay from Samaria showing a woman at a window (9th-8th century BC, Israel Museum). Hundreds of such ivories were found in the palace area of Samaria, the city of “the ivory palace” Ahab built (1 Kings 22:39).",
    "credit": "Photo: פעמי-עליון, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-kings-22",
+   "timelineBible": "bsb-1-kings-22",
+   "setting": "tobd-KingsBooksofFirstandSecond",
+   "custom": "bsb-jeremiah-23"
   }
  }
 }

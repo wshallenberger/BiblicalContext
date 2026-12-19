@@ -260,31 +260,37 @@
    "history": [
     {
      "h": "Famine",
-     "t": "A time of famine in the land (v.38)."
+     "t": "A time of famine in the land (v.38).",
+     "src": "tobd-ChronologyoftheBibleNewTestament"
     },
     {
      "h": "Prophetic communities",
-     "t": "Elisha led the sons of the prophets."
+     "t": "Elisha led the sons of the prophets.",
+     "src": "bsb-2-kings-4"
     }
    ],
    "customs": [
     {
      "h": "Debt slavery",
-     "t": "Children taken for debts."
+     "t": "Children taken for debts.",
+     "src": "tobd-Debt"
     },
     {
      "h": "A prophet’s room",
-     "t": "Bed, table, chair and lamp."
+     "t": "Bed, table, chair and lamp.",
+     "src": "tobd-UpperRoom"
     },
     {
      "h": "Firstfruits",
-     "t": "The first loaves of the harvest."
+     "t": "The first loaves of the harvest.",
+     "src": "tobd-Firstfruits"
     }
    ],
    "archaeology": [
     {
      "h": "Shunem (Sulam)",
-     "t": "A village at the foot of the Hill of Moreh."
+     "t": "A village at the foot of the Hill of Moreh.",
+     "src": "tobd-Shunem"
     },
     {
      "h": "Oil jars",
@@ -380,6 +386,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Northward_from_Jerusalem._Shunem_village._II_Kings_4-8_LOC_matpc.22940.jpg",
    "caption": "The village of Shunem (Sulam) at the foot of the Hill of Moreh, photographed by the American Colony in the mid-20th century. “One day Elisha went to Shunem, and a prominent woman who lived there persuaded him to have a meal” (2 Kings 4:8).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-kings-4",
+   "timelineBible": "bsb-2-kings-4",
+   "setting": "tobd-Shunem",
+   "custom": "bsb-leviticus-25"
   }
  }
 }

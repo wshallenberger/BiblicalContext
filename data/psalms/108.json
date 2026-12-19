@@ -137,31 +137,37 @@
    "history": [
     {
      "h": "Wars with Edom",
-     "t": "David’s victory in the Valley of Salt."
+     "t": "David’s victory in the Valley of Salt.",
+     "src": "tobd-EdomEdomites"
     },
     {
      "h": "Reused psalms",
-     "t": "Psalms 57 and 60 joined."
+     "t": "Psalms 57 and 60 joined.",
+     "src": "bsb-psalms-57"
     }
    ],
    "customs": [
     {
      "h": "Waking the dawn",
-     "t": "Singing before sunrise."
+     "t": "Singing before sunrise.",
+     "src": "bsb-psalms-108"
     },
     {
      "h": "Tossing a sandal",
-     "t": "Claiming land."
+     "t": "Claiming land.",
+     "src": "bsb-psalms-108"
     }
    ],
    "archaeology": [
     {
      "h": "Tell Balata",
-     "t": "The remains of Shechem with its great Middle Bronze Age temple and gate."
+     "t": "The remains of Shechem with its great Middle Bronze Age temple and gate.",
+     "src": "wiki-Tell_Balata"
     },
     {
      "h": "Tell Deir Alla",
-     "t": "Probably Succoth, in the Jordan Valley, where the Balaam inscription was found."
+     "t": "Probably Succoth, in the Jordan Valley, where the Balaam inscription was found.",
+     "src": "wiki-Deir_Alla"
     }
    ],
    "discussion": "The psalm reuses older prayers for a new moment. Is there a psalm I have prayed before that God is giving me again for something new?",
@@ -253,7 +259,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Roman_siege_ramp_seen_from_the_hilltop,_Masada_(15444361849).jpg",
    "caption": "The view down from Masada above the Dead Sea, in the desert on the way toward Edom. “Who will bring me to the fortified city? Who will lead me to Edom?” (Psalm 108:10).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Carole Raddato, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-108",
+   "timelineBible": "bsb-psalms-108",
+   "setting": "tobd-PsalmsBookof",
+   "custom": "bsb-psalms-70"
   }
  }
 }

@@ -376,7 +376,8 @@
    "history": [
     {
      "h": "An empty city",
-     "t": "Walled but thinly settled."
+     "t": "Walled but thinly settled.",
+     "src": "bsb-nehemiah-7"
     },
     {
      "h": "The old register",
@@ -386,21 +387,25 @@
    "customs": [
     {
      "h": "Gates shut till the sun is hot",
-     "t": "A guard against surprise."
+     "t": "A guard against surprise.",
+     "src": "bsb-nehemiah-7"
     },
     {
      "h": "Household watch",
-     "t": "Each family guarding near its own home."
+     "t": "Each family guarding near its own home.",
+     "src": "tobd-CaesarsHousehold"
     },
     {
      "h": "Genealogical registers",
-     "t": "The record of who belonged."
+     "t": "The record of who belonged.",
+     "src": "bsb-nehemiah-7"
     }
    ],
    "archaeology": [
     {
      "h": "Persian-period Jerusalem",
-     "t": "A small city, mostly on the eastern ridge, with perhaps a few thousand people."
+     "t": "A small city, mostly on the eastern ridge, with perhaps a few thousand people.",
+     "src": "tobd-PostexilicPeriod"
     },
     {
      "h": "The fortress",
@@ -493,6 +498,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_10th_century_Stepped_Stone_Structure-ViewC_(3782447127).jpg",
    "caption": "The Stepped Stone Structure on the City of David, the oldest part of Jerusalem, where remains of a Persian-period wall have been found. “Now the city was large and spacious, but there were few people in it, and the houses had not yet been rebuilt” (Nehemiah 7:4).",
    "credit": "Photo: Wikimedia Commons, CC BY-SA 2.0"
+  },
+  "src": {
+   "author": "tobd-NehemiahBookof",
+   "audience": "tobd-NehemiahBookof",
+   "timelineImmediate": "bsb-nehemiah-7",
+   "timelineBible": "bsb-nehemiah-7",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-ezra-2"
   }
  }
 }

@@ -181,25 +181,30 @@
    "history": [
     {
      "h": "Judah after the fall",
-     "t": "Gedaliah governed the poor of the land from Mizpah until he was murdered (Jeremiah 40-41)."
+     "t": "Gedaliah governed the poor of the land from Mizpah until he was murdered (Jeremiah 40-41).",
+     "src": "tobd-JudahTribeof"
     },
     {
      "h": "The return",
-     "t": "In 538 BC Cyrus of Persia let the exiles go home and rebuild the temple (Ezra 1:1-4)."
+     "t": "In 538 BC Cyrus of Persia let the exiles go home and rebuild the temple (Ezra 1:1-4).",
+     "src": "bsb-ezra-1"
     }
    ],
    "customs": [
     {
      "h": "Hand mills",
-     "t": "Grain was ground daily on a stone mill, usually by women or slaves."
+     "t": "Grain was ground daily on a stone mill, usually by women or slaves.",
+     "src": "tobd-Mill"
     },
     {
      "h": "The city gate",
-     "t": "Where elders sat to judge and talk (v.14)."
+     "t": "Where elders sat to judge and talk (v.14).",
+     "src": "tobd-WaterGate"
     },
     {
      "h": "Tisha B’Av",
-     "t": "The fast of the ninth of Av, when Lamentations is read."
+     "t": "The fast of the ninth of Av, when Lamentations is read.",
+     "src": "bsb-lamentations-5"
     }
    ],
    "archaeology": [
@@ -209,7 +214,8 @@
     },
     {
      "h": "Babylonian ration tablets",
-     "t": "Tablets from Babylon list oil given to King Jehoiachin of Judah and his sons in exile."
+     "t": "Tablets from Babylon list oil given to King Jehoiachin of Judah and his sons in exile.",
+     "src": "wiki-Jehoiachin's_Rations_Tablets"
     }
    ],
    "discussion": "The book ends with a prayer and an open question (vv.21-22). How can I keep praying honestly when I do not yet see an answer?",
@@ -306,6 +312,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Golden_Jackal_portrait_in_Israel_by_Nir_Zohar.jpg",
    "caption": "A golden jackal in Israel (2026). The Hebrew word shu‘al can mean a fox or a jackal; both still roam the edges of towns. The book ends with the temple hill empty: “because of Mount Zion, which lies desolate, patrolled by foxes” (Lamentations 5:18).",
    "credit": "Photo: Nir Zohar, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-LamentationsBookof",
+   "audience": "tobd-LamentationsBookof",
+   "timelineImmediate": "bsb-lamentations-5",
+   "timelineBible": "bsb-lamentations-5",
+   "setting": "tobd-LamentationsBookof",
+   "custom": "bsb-psalms-44"
   }
  }
 }

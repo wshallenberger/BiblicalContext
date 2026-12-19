@@ -788,31 +788,37 @@
    "history": [
     {
      "h": "After the exile",
-     "t": "Many date it to the time of Ezra, when the law was read and studied."
+     "t": "Many date it to the time of Ezra, when the law was read and studied.",
+     "src": "bsb-psalms-119"
     },
     {
      "h": "Monastic prayer",
-     "t": "Seven times a day (v.164)."
+     "t": "Seven times a day (v.164).",
+     "src": "tobd-Prayer"
     }
    ],
    "customs": [
     {
      "h": "Oil lamps",
-     "t": "Light for the next step."
+     "t": "Light for the next step.",
+     "src": "tobd-Oil"
     },
     {
      "h": "Memorizing Scripture",
-     "t": "Alphabet poems made it easier."
+     "t": "Alphabet poems made it easier.",
+     "src": "bsb-psalms-119"
     }
    ],
    "archaeology": [
     {
      "h": "Iron Age oil lamps",
-     "t": "Pinched clay saucer lamps found in every house in Judah."
+     "t": "Pinched clay saucer lamps found in every house in Judah.",
+     "src": "tobd-LampLampstand"
     },
     {
      "h": "Psalm 119 at Qumran",
-     "t": "The Great Psalms Scroll from Cave 11 preserves large parts of this psalm."
+     "t": "The Great Psalms Scroll from Cave 11 preserves large parts of this psalm.",
+     "src": "tobd-Psalm151"
     }
    ],
    "discussion": "“Your word is a lamp to my feet” (v.105): a lamp shows the next step, not the whole road. What next step is God’s word lighting for me today?",
@@ -945,12 +951,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalms_Scroll.jpg",
    "caption": "Part of the Great Psalms Scroll (11Q5) from Qumran Cave 11, copied in the first century AD. It preserves large parts of Psalm 119.",
-   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Qumran_Caves.jpg",
    "caption": "The caves at Qumran above the Dead Sea, where copies of the Psalms were found among the Dead Sea Scrolls. “The unfolding of Your words gives light; it informs the simple” (Psalm 119:130).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Grauesel, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-119",
+   "timelineBible": "bsb-psalms-119",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-psalms-119"
   }
  }
 }

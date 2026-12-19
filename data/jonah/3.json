@@ -124,35 +124,42 @@
    "history": [
     {
      "h": "Nineveh",
-     "t": "One of Assyria’s great cities, later its capital under Sennacherib."
+     "t": "One of Assyria’s great cities, later its capital under Sennacherib.",
+     "src": "tobd-NinevehNinevite"
     },
     {
      "h": "Fall",
-     "t": "Babylonians and Medes destroyed Nineveh in 612 BC."
+     "t": "Babylonians and Medes destroyed Nineveh in 612 BC.",
+     "src": "tobd-Josiah"
     }
    ],
    "customs": [
     {
      "h": "Sackcloth and ashes",
-     "t": "Signs of grief and repentance."
+     "t": "Signs of grief and repentance.",
+     "src": "tobd-Ashes"
     },
     {
      "h": "Royal decree",
-     "t": "Proclaimed by the king and his nobles."
+     "t": "Proclaimed by the king and his nobles.",
+     "src": "bsb-jonah-3"
     },
     {
      "h": "Fasting animals",
-     "t": "Even livestock joined in mourning."
+     "t": "Even livestock joined in mourning.",
+     "src": "tobd-Animals"
     }
    ],
    "archaeology": [
     {
      "h": "Nineveh’s walls",
-     "t": "The city walls of Nineveh, about 12 km long, can still be traced at Mosul."
+     "t": "The city walls of Nineveh, about 12 km long, can still be traced at Mosul.",
+     "src": "tobd-NinevehNinevite"
     },
     {
      "h": "Nebi Yunus",
-     "t": "A mound of Nineveh bears the traditional tomb of Jonah; its mosque was destroyed in 2014."
+     "t": "A mound of Nineveh bears the traditional tomb of Jonah; its mosque was destroyed in 2014.",
+     "src": "wiki-Al-Nabi_Yunus_Mosque"
     }
    ],
    "discussion": "The king said, “Who knows? God may turn and relent” (v.9). How does God’s response to Nineveh shape how I think about people I consider beyond hope?",
@@ -221,6 +228,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nineveh_-_Mashki_Gate.jpg",
    "caption": "The Mashki Gate of Nineveh, a rebuilt gate in the city wall at Mosul, Iraq (2014). It was demolished in 2016 and is being restored. “Now Nineveh was an exceedingly great city, requiring a three-day journey” (Jonah 3:3).",
    "credit": "Photo: Omar Siddeeq Yousif, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JonahBookof",
+   "audience": "tobd-JonahBookof",
+   "timelineImmediate": "bsb-jonah-3",
+   "timelineBible": "bsb-jonah-3",
+   "setting": "tobd-JonahBookof",
+   "custom": "bsb-jonah-3"
   }
  }
 }

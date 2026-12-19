@@ -160,35 +160,42 @@
    "history": [
     {
      "h": "Temple music",
-     "t": "Levitical choirs sang psalms with stringed instruments."
+     "t": "Levitical choirs sang psalms with stringed instruments.",
+     "src": "tobd-Music"
     },
     {
      "h": "Exodus memories",
-     "t": "Sinai, the plagues and the Red Sea crossing shape the poem."
+     "t": "Sinai, the plagues and the Red Sea crossing shape the poem.",
+     "src": "tobd-Exodusthe"
     }
    ],
    "customs": [
     {
      "h": "Selah",
-     "t": "A musical or liturgical pause."
+     "t": "A musical or liturgical pause.",
+     "src": "tobd-Music"
     },
     {
      "h": "Stringed instruments",
-     "t": "Lyres and harps used in worship."
+     "t": "Lyres and harps used in worship.",
+     "src": "tobd-MusicalInstruments"
     },
     {
      "h": "Fig, vine and olive",
-     "t": "The basic crops of the land."
+     "t": "The basic crops of the land.",
+     "src": "bsb-habakkuk-3"
     }
    ],
    "archaeology": [
     {
      "h": "Kuntillet Ajrud",
-     "t": "Inscriptions from the Sinai desert (about 800 BC) mention ‘YHWH of Teman.’"
+     "t": "Inscriptions from the Sinai desert (about 800 BC) mention ‘YHWH of Teman.’",
+     "src": "wiki-Kuntillet_Ajrud_inscriptions"
     },
     {
      "h": "Musical instruments",
-     "t": "Lyres and harps from the period appear on seals and reliefs."
+     "t": "Lyres and harps from the period appear on seals and reliefs.",
+     "src": "tobd-MusicalInstruments"
     }
    ],
    "discussion": "Habakkuk says, “Though the fig tree does not bud … yet I will exult in the LORD” (v.17-18). What would my ‘though’ list be, and can I still say ‘yet’?",
@@ -280,6 +287,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Two_Nubian_Ibexes,_Ein_Gedi_nature_reserve,_The_Judean_desert,_Israel.jpg",
    "caption": "Nubian ibexes on the cliffs of Ein Gedi in the Judean desert (2011), sure-footed on the steepest rocks. “GOD the Lord is my strength; He makes my feet like those of a deer; He makes me walk upon the heights!” (Habakkuk 3:19).",
    "credit": "Photo: Yuvalr, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-HabakkukBookof",
+   "audience": "tobd-HabakkukBookof",
+   "timelineImmediate": "bsb-habakkuk-3",
+   "timelineBible": "bsb-habakkuk-3",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-habakkuk-3"
   }
  }
 }

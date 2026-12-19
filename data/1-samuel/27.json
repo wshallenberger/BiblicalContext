@@ -132,27 +132,32 @@
    "history": [
     {
      "h": "Ziklag",
-     "t": "Held by the kings of Judah ever after."
+     "t": "Held by the kings of Judah ever after.",
+     "src": "tobd-Ziklag"
     },
     {
      "h": "A year and four months",
-     "t": "David among the Philistines."
+     "t": "David among the Philistines.",
+     "src": "bsb-1-samuel-27"
     }
    ],
    "customs": [
     {
      "h": "Foreign soldiers",
-     "t": "Hired by Philistine kings."
+     "t": "Hired by Philistine kings.",
+     "src": "tobd-Kerethites"
     },
     {
      "h": "Vassal towns",
-     "t": "Given in return for service."
+     "t": "Given in return for service.",
+     "src": "bsb-1-samuel-27"
     }
    ],
    "archaeology": [
     {
      "h": "The Ekron inscription",
-     "t": "Names a later Achish, king of Ekron."
+     "t": "Names a later Achish, king of Ekron.",
+     "src": "tobd-EkronEkronites"
     },
     {
      "h": "Tel Sera’",
@@ -235,6 +240,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ekron_inscription.jpg",
    "caption": "The royal inscription of Ekron (7th century BC, Israel Museum), which names Achish (Ikausu) king of Ekron, a later Philistine king with the same name as David’s lord at Gath. “So David set out with his six hundred men and went to Achish son of Maoch, the king of Gath” (1 Samuel 27:2).",
    "credit": "Photo: אור פ, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-samuel-27",
+   "timelineBible": "bsb-1-samuel-27",
+   "setting": "tobd-Ziklag",
+   "custom": "bsb-1-samuel-27"
   }
  }
 }

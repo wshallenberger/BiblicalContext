@@ -176,7 +176,8 @@
    "history": [
     {
      "h": "The seventh year of Xerxes",
-     "t": "Tebeth, about January 478 BC."
+     "t": "Tebeth, about January 478 BC.",
+     "src": "tobd-Xerxes"
     },
     {
      "h": "Exiles from 597 BC",
@@ -186,15 +187,18 @@
    "customs": [
     {
      "h": "The royal harem",
-     "t": "Under the charge of eunuchs."
+     "t": "Under the charge of eunuchs.",
+     "src": "tobd-Rabsaris"
     },
     {
      "h": "Twelve months of treatments",
-     "t": "Oil of myrrh, perfumes and cosmetics."
+     "t": "Oil of myrrh, perfumes and cosmetics.",
+     "src": "bsb-esther-2"
     },
     {
      "h": "The king’s gate",
-     "t": "Where officials sat and business was done."
+     "t": "Where officials sat and business was done.",
+     "src": "tobd-ValleyGate"
     }
    ],
    "archaeology": [
@@ -204,7 +208,8 @@
     },
     {
      "h": "The gate of Susa",
-     "t": "A monumental gatehouse east of the palace has been excavated."
+     "t": "A monumental gatehouse east of the palace has been excavated.",
+     "src": "tobd-Susa"
     }
    ],
    "discussion": "Esther’s place and Mordecai’s good deed were set long before they were needed. What in my past might God have been preparing for a purpose I could not see?",
@@ -303,6 +308,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frieze_of_archers_from_the_palace_of_Darius_in_Susa_(Louvre).jpg",
    "caption": "The frieze of archers from the palace at Susa (about 510 BC, Louvre), glazed brick from the walls of the palace where Esther lived. “Esther was also taken to the palace and placed under the care of Hegai” (Esther 2:8).",
    "credit": "Photo: Vania Teofilo, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EstherBookof",
+   "audience": "tobd-EstherBookof",
+   "timelineImmediate": "bsb-esther-2",
+   "timelineBible": "bsb-esther-2",
+   "setting": "tobd-EstherBookof",
+   "custom": "bsb-esther-2"
   }
  }
 }

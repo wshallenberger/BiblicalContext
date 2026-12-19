@@ -172,31 +172,37 @@
    "history": [
     {
      "h": "The incense road",
-     "t": "Camel caravans carried frankincense from southern Arabia."
+     "t": "Camel caravans carried frankincense from southern Arabia.",
+     "src": "tobd-Incense"
     },
     {
      "h": "The rebuilt temple",
-     "t": "Small and plain compared with Solomon’s (Haggai 2:3)."
+     "t": "Small and plain compared with Solomon’s (Haggai 2:3).",
+     "src": "tobd-Temple"
     }
    ],
    "customs": [
     {
      "h": "Gold and frankincense",
-     "t": "Royal gifts and temple incense."
+     "t": "Royal gifts and temple incense.",
+     "src": "tobd-Frankincense"
     },
     {
      "h": "Open gates",
-     "t": "City gates were shut at night for safety."
+     "t": "City gates were shut at night for safety.",
+     "src": "bsb-isaiah-60"
     }
    ],
    "archaeology": [
     {
      "h": "Frankincense trees",
-     "t": "Still grow in Dhofar (Oman) and Yemen."
+     "t": "Still grow in Dhofar (Oman) and Yemen.",
+     "src": "tobd-Frankincense"
     },
     {
      "h": "Sheba",
-     "t": "The kingdom of Saba with its capital at Marib in Yemen."
+     "t": "The kingdom of Saba with its capital at Marib in Yemen.",
+     "src": "tobd-ShebaPlace"
     }
    ],
    "discussion": "“Arise, shine, for your light has come” (v.1). Where in my life is God asking me to get up and reflect His light instead of staying in the dark?",
@@ -288,6 +294,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frankincense.JPG",
    "caption": "Frankincense, the dried resin of Boswellia trees from the Dhofar region of Oman. It was carried north by camel caravans and burned in temples across the ancient world. “Caravans of camels will cover your land…bearing gold and frankincense” (Isaiah 60:6).",
    "credit": "Photo: Gaius Cornelius, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-60",
+   "timelineBible": "bsb-isaiah-60",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "bsb-isaiah-60"
   }
  }
 }

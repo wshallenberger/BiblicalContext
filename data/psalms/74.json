@@ -177,31 +177,37 @@
    "history": [
     {
      "h": "586 BC",
-     "t": "Babylon burns Solomon’s Temple."
+     "t": "Babylon burns Solomon’s Temple.",
+     "src": "tobd-Architecture"
     },
     {
      "h": "No prophet",
-     "t": "A time of silence."
+     "t": "A time of silence.",
+     "src": "tobd-SonsoftheProphets"
     }
    ],
    "customs": [
     {
      "h": "Carved woodwork",
-     "t": "The Temple’s cedar panels."
+     "t": "The Temple’s cedar panels.",
+     "src": "bsb-psalms-74"
     },
     {
      "h": "Banners",
-     "t": "Raised by conquerors."
+     "t": "Raised by conquerors.",
+     "src": "tobd-GodNamesof"
     }
    ],
    "archaeology": [
     {
      "h": "City of David destruction",
-     "t": "Burned houses such as the House of Ahiel, with ash and arrowheads from the Babylonian attack."
+     "t": "Burned houses such as the House of Ahiel, with ash and arrowheads from the Babylonian attack.",
+     "src": "wiki-City_of_David_(archaeological_site)"
     },
     {
      "h": "Babylonian Chronicle",
-     "t": "Records Nebuchadnezzar’s capture of Jerusalem in 597 BC."
+     "t": "Records Nebuchadnezzar’s capture of Jerusalem in 597 BC.",
+     "src": "wiki-Babylonian_Chronicles"
     }
    ],
    "discussion": "“None of us knows how long this will last” (v.9). How do I pray when I cannot see an end to trouble?",
@@ -264,6 +270,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_Mount_(Aerial_view,_2007)_01.jpg",
    "caption": "The Temple Mount in Jerusalem from the air, Mount Zion of the Psalms: “I have installed My King on Zion, upon My holy mountain” (Psalm 2:6).",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-74",
+   "timelineBible": "bsb-psalms-74",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-1-kings-6"
   }
  }
 }

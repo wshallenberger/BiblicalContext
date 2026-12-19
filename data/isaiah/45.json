@@ -184,31 +184,37 @@
    "history": [
     {
      "h": "The fall of Babylon",
-     "t": "Taken by Cyrus in October 539 BC."
+     "t": "Taken by Cyrus in October 539 BC.",
+     "src": "tobd-BabylonBabylonia"
     },
     {
      "h": "The Cyrus Cylinder",
-     "t": "His own account of the conquest and his policy of return."
+     "t": "His own account of the conquest and his policy of return.",
+     "src": "tobd-CyrusCylinder"
     }
    ],
    "customs": [
     {
      "h": "Anointing",
-     "t": "Oil poured on kings and priests to set them apart."
+     "t": "Oil poured on kings and priests to set them apart.",
+     "src": "tobd-Anoint"
     },
     {
      "h": "Bronze gates",
-     "t": "Babylon’s gates were plated with bronze."
+     "t": "Babylon’s gates were plated with bronze.",
+     "src": "tobd-Architecture"
     }
    ],
    "archaeology": [
     {
      "h": "The Cyrus Cylinder",
-     "t": "Clay cylinder in the British Museum, found at Babylon in 1879."
+     "t": "Clay cylinder in the British Museum, found at Babylon in 1879.",
+     "src": "tobd-CyrusCylinder"
     },
     {
      "h": "The Nabonidus Chronicle",
-     "t": "Records that Babylon fell to Cyrus without a battle."
+     "t": "Records that Babylon fell to Cyrus without a battle.",
+     "src": "wiki-Nabonidus_Chronicle"
     }
    ],
    "discussion": "“Turn to Me and be saved, all the ends of the earth” (v.22). Is there an area of my life where I have been looking everywhere except to God?",
@@ -292,6 +298,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cyrus_Cylinder_2.jpg",
    "caption": "The Cyrus Cylinder (539-538 BC, British Museum), found in Babylon in 1879. In Babylonian cuneiform Cyrus says he took Babylon without a battle and sent captive peoples back to their lands with their gods. Isaiah: “He will rebuild My city and set My exiles free” (Isaiah 45:13).",
    "credit": "Photo: Mike Peel, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-45",
+   "timelineBible": "bsb-isaiah-45",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "bsb-ezra-1"
   }
  }
 }

@@ -176,35 +176,42 @@
    "history": [
     {
      "h": "Baal worship in Israel",
-     "t": "Ahab and Jezebel promoted Baal; Jehu destroyed his temple, but Baal worship returned (2 Kings 10:28; 17:16)."
+     "t": "Ahab and Jezebel promoted Baal; Jehu destroyed his temple, but Baal worship returned (2 Kings 10:28; 17:16).",
+     "src": "tobd-IsraelHistoryof"
     },
     {
      "h": "Harvest festivals",
-     "t": "Israel mixed the LORD’s feasts with fertility rites."
+     "t": "Israel mixed the LORD’s feasts with fertility rites.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     }
    ],
    "customs": [
     {
      "h": "Bride-price",
-     "t": "A payment by the groom at betrothal."
+     "t": "A payment by the groom at betrothal.",
+     "src": "tobd-BrideofChrist"
     },
     {
      "h": "The baal title",
-     "t": "Husband or master; God wants to be called ‘my husband.’"
+     "t": "Husband or master; God wants to be called ‘my husband.’",
+     "src": "tobd-BaalHermon"
     },
     {
      "h": "Grain, wine and oil",
-     "t": "The three great harvests of the land."
+     "t": "The three great harvests of the land.",
+     "src": "tobd-Oil"
     }
    ],
    "archaeology": [
     {
      "h": "Baal figurines",
-     "t": "Bronze statuettes of Baal with raised arm have been found at Ugarit and across the Levant."
+     "t": "Bronze statuettes of Baal with raised arm have been found at Ugarit and across the Levant.",
+     "src": "wiki-Baal"
     },
     {
      "h": "Ugaritic myths",
-     "t": "Tablets from Ugarit tell of Baal bringing rain after defeating death."
+     "t": "Tablets from Ugarit tell of Baal bringing rain after defeating death.",
+     "src": "wiki-Ugaritic"
     }
    ],
    "discussion": "God says, “I will allure her and lead her to the wilderness, and speak to her tenderly” (v.14). Have I ever found a ‘wilderness’ season to be where God spoke most tenderly?",
@@ -287,6 +294,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Baal_Ugarit_Louvre_AO17329.jpg",
    "caption": "A bronze figurine of Baal with raised arm, from Ugarit in Syria (14th-12th century BC, Louvre). Israel credited such gods with the harvest: “For she does not acknowledge that it was I who gave her grain, new wine, and oil” (Hosea 2:8).",
    "credit": "Photo: Jastrow, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-HoseaBookof",
+   "audience": "tobd-HoseaBookof",
+   "timelineImmediate": "bsb-hosea-2",
+   "timelineBible": "bsb-hosea-2",
+   "setting": "tobd-HoseaBookof",
+   "custom": "bsb-joshua-7"
   }
  }
 }

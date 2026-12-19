@@ -181,25 +181,30 @@
    "history": [
     {
      "h": "From Perez to David",
-     "t": "Ten generations (vv.18-22; 1 Chronicles 2:5-15)."
+     "t": "Ten generations (vv.18-22; 1 Chronicles 2:5-15).",
+     "src": "tobd-PerezPerezite"
     },
     {
      "h": "David and Moab",
-     "t": "David later trusted his parents to the king of Moab (1 Samuel 22:3-4)."
+     "t": "David later trusted his parents to the king of Moab (1 Samuel 22:3-4).",
+     "src": "tobd-David"
     }
    ],
    "customs": [
     {
      "h": "The town gate",
-     "t": "Where elders judged and witnessed business."
+     "t": "Where elders judged and witnessed business.",
+     "src": "tobd-HorseGate"
     },
     {
      "h": "The sandal",
-     "t": "Handed over to confirm a transfer."
+     "t": "Handed over to confirm a transfer.",
+     "src": "bsb-ruth-4"
     },
     {
      "h": "Levirate marriage",
-     "t": "Raising up a son in the dead man’s name."
+     "t": "Raising up a son in the dead man’s name.",
+     "src": "tobd-MarriageMarriageCustoms"
     }
    ],
    "archaeology": [
@@ -209,7 +214,8 @@
     },
     {
      "h": "The Tel Dan stele",
-     "t": "An inscription naming the ‘House of David’, 9th century BC."
+     "t": "An inscription naming the ‘House of David’, 9th century BC.",
+     "src": "wiki-Tel_Dan_stele"
     }
    ],
    "discussion": "“Blessed be the LORD, who has not left you this day without a kinsman-redeemer” (v.14). Naomi, who called herself empty, ends with a grandson on her lap. Where have I seen God bring fullness out of loss?",
@@ -296,6 +302,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tel_Dan_-_Israelite_Gate.jpg",
    "caption": "The Israelite city gate at Tel Dan in northern Israel (9th century BC), with its paved approach and stone walls. The gate was a town’s court and meeting place, where legal business was done before witnesses: “Boaz went to the gate and sat down there” (Ruth 4:1).",
    "credit": "Photo: Adrianlw, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-RuthBookof",
+   "audience": "tobd-RuthBookof",
+   "timelineImmediate": "bsb-ruth-4",
+   "timelineBible": "bsb-ruth-4",
+   "setting": "tobd-RuthBookof",
+   "custom": "bsb-leviticus-25"
   }
  }
 }

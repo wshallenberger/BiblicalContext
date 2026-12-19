@@ -148,27 +148,32 @@
    "history": [
     {
      "h": "Night",
-     "t": "A time of danger behind barred doors."
+     "t": "A time of danger behind barred doors.",
+     "src": "tobd-Night"
     },
     {
      "h": "Oppression",
-     "t": "The cry of the weak under the mighty."
+     "t": "The cry of the weak under the mighty.",
+     "src": "bsb-job-35"
     }
    ],
    "customs": [
     {
      "h": "Night songs",
-     "t": "Praise sung in the dark watches."
+     "t": "Praise sung in the dark watches.",
+     "src": "tobd-SongofSolomon"
     },
     {
      "h": "Looking up",
-     "t": "The heavens as a picture of God’s greatness."
+     "t": "The heavens as a picture of God’s greatness.",
+     "src": "bsb-job-35"
     }
    ],
    "archaeology": [
     {
      "h": "Lamps and night watches",
-     "t": "Nights were divided into watches kept by guards."
+     "t": "Nights were divided into watches kept by guards.",
+     "src": "tobd-Night"
     },
     {
      "h": "Hymns",
@@ -229,12 +234,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Blake_-_Book_of_Job,_Plate_12,_The_Wrath_of_Elihu_-_B1978.43.1514_-_Yale_Center_for_British_Art.jpg",
    "caption": "The Wrath of Elihu, by William Blake (1825, Plate 12). The young Elihu speaks under the night sky: “I am young in years, while you are old” (Job 32:6).",
-   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 12, Yale Center for British Art, public domain / Wikimedia Commons"
+   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 12, Yale Center for British Art, CC0 / Wikimedia Commons"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Pleiades_-_Messier_45_-_Seven_Sisters.jpg",
    "caption": "The Pleiades star cluster. “Can you bind the chains of the Pleiades or loosen the belt of Orion?” (Job 38:31).",
    "credit": "Photo: Thedarksideobservatory, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-35",
+   "timelineBible": "bsb-job-35",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-psalms-42"
   }
  }
 }

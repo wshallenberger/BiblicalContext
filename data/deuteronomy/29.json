@@ -200,31 +200,37 @@
    "history": [
     {
      "h": "Horeb and Moab",
-     "t": "Two covenant ceremonies, forty years apart."
+     "t": "Two covenant ceremonies, forty years apart.",
+     "src": "tobd-MountHoreb"
     },
     {
      "h": "Sodom",
-     "t": "Its ruin was a byword."
+     "t": "Its ruin was a byword.",
+     "src": "tobd-VineofSodom"
     }
    ],
    "customs": [
     {
      "h": "Covenant renewal",
-     "t": "Renewed when a leader passed on."
+     "t": "Renewed when a leader passed on.",
+     "src": "tobd-Covenant"
     },
     {
      "h": "Woodcutters and water carriers",
-     "t": "The lowest workers, included too."
+     "t": "The lowest workers, included too.",
+     "src": "bsb-deuteronomy-29"
     }
    ],
    "archaeology": [
     {
      "h": "Dead Sea shore",
-     "t": "Salt flats and sulfur deposits lie around it."
+     "t": "Salt flats and sulfur deposits lie around it.",
+     "src": "wiki-Dead_Sea"
     },
     {
      "h": "Bab edh-Dhra",
-     "t": "An Early Bronze city near the Dead Sea destroyed by fire."
+     "t": "An Early Bronze city near the Dead Sea destroyed by fire.",
+     "src": "wiki-Bab_edh-Dhra"
     }
    ],
    "discussion": "Moses said the revealed things belong to us and our children. What has God made clear to me that I need to act on, rather than worrying about what is hidden?",
@@ -303,6 +309,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Salt_crust_on_the_Dead_Sea_shore,_Jordan,_2023.jpg",
    "caption": "Salt crust on the shore of the Dead Sea in Jordan (2023). Moses warns that a land under the curse would be “a burning waste of sulfur and salt” like Sodom and Gomorrah (Deuteronomy 29:23).",
    "credit": "Photo: MENA Water Review, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-29",
+   "timelineBible": "bsb-deuteronomy-29",
+   "setting": "tobd-DeuteronomyBookof",
+   "custom": "bsb-deuteronomy-29"
   }
  }
 }

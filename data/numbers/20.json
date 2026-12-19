@@ -200,31 +200,37 @@
    "history": [
     {
      "h": "The fortieth year",
-     "t": "Aaron died in the fortieth year (33:38)."
+     "t": "Aaron died in the fortieth year (33:38).",
+     "src": "bsb-numbers-20"
     },
     {
      "h": "Two deaths",
-     "t": "Miriam and Aaron die within months."
+     "t": "Miriam and Aaron die within months.",
+     "src": "tobd-Death"
     }
    ],
    "customs": [
     {
      "h": "Thirty days’ mourning",
-     "t": "Israel mourned Aaron as they would Moses."
+     "t": "Israel mourned Aaron as they would Moses.",
+     "src": "bsb-numbers-20"
     },
     {
      "h": "The King’s Highway",
-     "t": "The main trade road east of the Jordan."
+     "t": "The main trade road east of the Jordan.",
+     "src": "tobd-KingsHighway"
     }
    ],
    "archaeology": [
     {
      "h": "Jabal Harun",
-     "t": "A shrine marks Aaron’s traditional tomb above Petra."
+     "t": "A shrine marks Aaron’s traditional tomb above Petra.",
+     "src": "wiki-Mount_Hor"
     },
     {
      "h": "Edom",
-     "t": "Edomite towns grew strong in the Iron Age."
+     "t": "Edomite towns grew strong in the Iron Age.",
+     "src": "tobd-EdomEdomites"
     }
    ],
    "discussion": "Moses obeyed for forty years, then lost his temper at the end. How do I guard against frustration making me take God’s place before others?",
@@ -328,6 +334,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jabal_H%C4%81r%C5%ABn.jpg",
    "caption": "Jabal Harun, ‘Mount Aaron,’ above Petra in Jordan, with a small shrine on its summit (2018). Tradition places Mount Hor here, where “Aaron died there on top of the mountain” (Numbers 20:28); others place it nearer Kadesh.",
    "credit": "Photo: Bashar Tabbah, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-20",
+   "timelineBible": "bsb-numbers-20",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-exodus-17"
   }
  }
 }

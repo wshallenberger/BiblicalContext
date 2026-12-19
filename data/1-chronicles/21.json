@@ -204,31 +204,37 @@
    "history": [
     {
      "h": "The census",
-     "t": "Joab took almost ten months (2 Samuel 24:8)."
+     "t": "Joab took almost ten months (2 Samuel 24:8).",
+     "src": "tobd-Census"
     },
     {
      "h": "The temple site",
-     "t": "Chosen here, by God’s mercy."
+     "t": "Chosen here, by God’s mercy.",
+     "src": "tobd-Temple"
     }
    ],
    "customs": [
     {
      "h": "A census",
-     "t": "For war and taxes, and a test of trust."
+     "t": "For war and taxes, and a test of trust.",
+     "src": "tobd-Census"
     },
     {
      "h": "Threshing floors",
-     "t": "Open hilltops where grain was threshed."
+     "t": "Open hilltops where grain was threshed.",
+     "src": "bsb-1-chronicles-21"
     },
     {
      "h": "Fire from heaven",
-     "t": "God’s sign of acceptance."
+     "t": "God’s sign of acceptance.",
+     "src": "tobd-Heaven"
     }
    ],
    "archaeology": [
     {
      "h": "Mount Moriah",
-     "t": "The Temple Mount stands on the hill above the City of David."
+     "t": "The Temple Mount stands on the hill above the City of David.",
+     "src": "tobd-Moriah"
     },
     {
      "h": "Six hundred shekels",
@@ -340,6 +346,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/601.Mount_Moriah.El-Aqsa_Mosque%26Dome_of_the_Rock.Jerusalem.jpg",
    "caption": "The Temple Mount in Jerusalem with the Dome of the Rock. David bought Ornan’s threshing floor here, and “there he built an altar to the LORD” (1 Chronicles 21:26).",
    "credit": "Photo: Oleg Moro, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-chronicles-21",
+   "timelineBible": "bsb-1-chronicles-21",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "bsb-leviticus-9"
   }
  }
 }

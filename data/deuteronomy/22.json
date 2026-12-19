@@ -204,27 +204,32 @@
    "history": [
     {
      "h": "Neighbors",
-     "t": "Care for a brother’s property."
+     "t": "Care for a brother’s property.",
+     "src": "tobd-Neighbor"
     },
     {
      "h": "Marriage laws",
-     "t": "Protection for a slandered wife."
+     "t": "Protection for a slandered wife.",
+     "src": "tobd-MarriageMarriageCustoms"
     }
    ],
    "customs": [
     {
      "h": "Flat roofs",
-     "t": "Used for work, sleep and prayer."
+     "t": "Used for work, sleep and prayer.",
+     "src": "bsb-deuteronomy-22"
     },
     {
      "h": "Yoking animals",
-     "t": "Oxen were yoked in matched pairs."
+     "t": "Oxen were yoked in matched pairs.",
+     "src": "tobd-Animals"
     }
    ],
    "archaeology": [
     {
      "h": "Four-room houses",
-     "t": "Typical Israelite houses had flat roofs reached by stairs."
+     "t": "Typical Israelite houses had flat roofs reached by stairs.",
+     "src": "wiki-Four-room_house"
     },
     {
      "h": "Textiles",
@@ -298,6 +303,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Talith_with_tassels_(tzitzit),_Rambam%27s_method.jpg",
    "caption": "A prayer shawl with tassels (tzitzit) on its corners. “Make tassels on the four corners of the cloak you wear” (Deuteronomy 22:12).",
    "credit": "Photo: Davidbena, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-22",
+   "timelineBible": "bsb-deuteronomy-22",
+   "setting": "tobd-DeuteronomyBookof",
+   "custom": "bsb-deuteronomy-22"
   }
  }
 }

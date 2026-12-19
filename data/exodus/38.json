@@ -208,31 +208,37 @@
    "history": [
     {
      "h": "The census",
-     "t": "The total of 603,550 matches Numbers 1:46."
+     "t": "The total of 603,550 matches Numbers 1:46.",
+     "src": "tobd-Census"
     },
     {
      "h": "Ithamar",
-     "t": "Aaron’s youngest son oversees the record."
+     "t": "Aaron’s youngest son oversees the record.",
+     "src": "tobd-Ithamar"
     }
    ],
    "customs": [
     {
      "h": "Bronze mirrors",
-     "t": "Polished metal disks, treasured possessions of women."
+     "t": "Polished metal disks, treasured possessions of women.",
+     "src": "tobd-Mirror"
     },
     {
      "h": "Silver by weight",
-     "t": "Before coins, silver was weighed on scales."
+     "t": "Before coins, silver was weighed on scales.",
+     "src": "tobd-WeightsandMeasures"
     }
    ],
    "archaeology": [
     {
      "h": "Beka weights",
-     "t": "Stone weights marked beqa have been found in Jerusalem and Judah."
+     "t": "Stone weights marked beqa have been found in Jerusalem and Judah.",
+     "src": "tobd-WeightsandMeasures"
     },
     {
      "h": "Egyptian mirrors",
-     "t": "Many bronze mirrors survive from New Kingdom tombs."
+     "t": "Many bronze mirrors survive from New Kingdom tombs.",
+     "src": "tobd-Mirror"
     }
    ],
    "discussion": "The women gave their mirrors to make a basin for washing (v.8). What do I hold on to for my own image that I could give for God’s service?",
@@ -297,6 +303,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mirror_with_a_Handle_in_the_Shape_of_a_Young_Woman_MET_66.99.25_03.jpg",
    "caption": "A bronze mirror with a handle in the shape of a young woman, from Egypt (about 1550-1391 BC, Metropolitan Museum of Art). Mirrors were polished bronze. The basin of the tabernacle was made “from the mirrors of the women who served at the entrance to the Tent of Meeting” (Exodus 38:8).",
    "credit": "Metropolitan Museum of Art, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-38",
+   "timelineBible": "bsb-exodus-38",
+   "setting": "tobd-MountSinai",
+   "custom": "bsb-1-samuel-2"
   }
  }
 }

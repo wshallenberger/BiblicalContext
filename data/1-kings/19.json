@@ -168,31 +168,37 @@
    "history": [
     {
      "h": "Jezebel’s power",
-     "t": "The queen, not Ahab, drives the persecution."
+     "t": "The queen, not Ahab, drives the persecution.",
+     "src": "tobd-Jezebel"
     },
     {
      "h": "Hazael and Jehu",
-     "t": "Anointed later by Elisha’s ministry (2 Kings 8-9)."
+     "t": "Anointed later by Elisha’s ministry (2 Kings 8-9).",
+     "src": "tobd-Hazael"
     }
    ],
    "customs": [
     {
      "h": "The broom tree",
-     "t": "Thin desert shade."
+     "t": "Thin desert shade.",
+     "src": "tobd-ShittahTree"
     },
     {
      "h": "Horeb",
-     "t": "Another name for Sinai."
+     "t": "Another name for Sinai.",
+     "src": "tobd-HorebMount"
     },
     {
      "h": "The prophet’s cloak",
-     "t": "A sign of calling and succession."
+     "t": "A sign of calling and succession.",
+     "src": "tobd-ProphetProphetess"
     }
    ],
    "archaeology": [
     {
      "h": "Jebel Musa",
-     "t": "The traditional Mount Sinai in southern Sinai."
+     "t": "The traditional Mount Sinai in southern Sinai.",
+     "src": "wiki-Mount_Sinai"
     },
     {
      "h": "Desert routes",
@@ -301,6 +307,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vue_depuis_le_sommet_du_Mont_Sina%C3%AF_Egypte_-_View_from_top_of_Mount_Sinai_Egypt_-_Photo_image_picture_(12859648143).jpg",
    "caption": "The granite peaks seen from the top of Jebel Musa, the traditional Mount Sinai (2012). Strengthened by the angel’s food, Elijah “walked forty days and forty nights until he reached Horeb, the mountain of God” (1 Kings 19:8).",
    "credit": "Photo: Grand Parc, Bordeaux, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-kings-19",
+   "timelineBible": "bsb-1-kings-19",
+   "setting": "tobd-KingsBooksofFirstandSecond",
+   "custom": "bsb-exodus-34"
   }
  }
 }

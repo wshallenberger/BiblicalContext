@@ -152,35 +152,42 @@
    "history": [
     {
      "h": "Raiding neighbours",
-     "t": "Arameans, Moabites and Ammonites attacked Judah under Jehoiakim (2 Kings 24:2)."
+     "t": "Arameans, Moabites and Ammonites attacked Judah under Jehoiakim (2 Kings 24:2).",
+     "src": "bsb-2-kings-24"
     },
     {
      "h": "Family betrayal",
-     "t": "Jeremiah’s own household joined those against him."
+     "t": "Jeremiah’s own household joined those against him.",
+     "src": "tobd-FamilyLifeandRelations"
     }
    ],
    "customs": [
     {
      "h": "Lawsuits",
-     "t": "Complaints were argued before a judge at the gate."
+     "t": "Complaints were argued before a judge at the gate.",
+     "src": "bsb-jeremiah-12"
     },
     {
      "h": "The Jordan jungle",
-     "t": "A belt of thick growth along the river."
+     "t": "A belt of thick growth along the river.",
+     "src": "tobd-JordanRiver"
     },
     {
      "h": "Inheritance",
-     "t": "The land as God’s gift to His people."
+     "t": "The land as God’s gift to His people.",
+     "src": "tobd-Inheritance"
     }
    ],
    "archaeology": [
     {
      "h": "The Jordan valley",
-     "t": "The river’s flood plain, the Zor, was thick with vegetation until modern times."
+     "t": "The river’s flood plain, the Zor, was thick with vegetation until modern times.",
+     "src": "tobd-JordanRiver"
     },
     {
      "h": "Arad letters",
-     "t": "Notes on potsherds from a Judean fort speak of threats from Edom in these years."
+     "t": "Notes on potsherds from a Judean fort speak of threats from Edom in these years.",
+     "src": "tobd-LetterWritingAncient"
     }
    ],
    "discussion": "God answered Jeremiah’s ‘why’ with a call to endure (v.5). How do I handle prayers that are answered that way?",
@@ -258,6 +265,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Jordan_River_near_Jericho_(27306337895).jpg",
    "caption": "The Jordan River near Jericho (2016). Its banks were once thick jungle. “If you stumble in a peaceful land, how will you do in the thickets of the Jordan?” (Jeremiah 12:5).",
    "credit": "Photo: Ian Scott, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-12",
+   "timelineBible": "bsb-jeremiah-12",
+   "setting": "tobd-JeremiahBookof",
+   "custom": "bsb-2-kings-24"
   }
  }
 }

@@ -3918,7 +3918,7 @@ function siteCardHTML(x, modal) {
     <div class="lib-tags"><span class="lib-type">${escHtml(x.t)}</span><span class="lib-cf cf-${escHtml(x.cf)}" title="${escHtml(CF_HELP[x.cf] || '')}">${escHtml(CF_LABEL[x.cf] || x.cf)}</span></div>
     <h3 class="lib-title">${escHtml(x.n)}</h3>
     <p class="lib-meta">${escHtml(x.pl)} \u00b7 ${escHtml(x.per)}</p>
-    <p class="lib-lbl">WHAT WAS FOUND</p><p class="lib-p">${escHtml(x.w)}</p>
+    <p class="lib-lbl">WHAT WAS FOUND</p><p class="lib-p">${escHtml(x.w)}</p>${srcL(x.src)}
     ${detToggle(modal)}<div class="lib-det"${modal ? '' : ' hidden'}>
     <p class="lib-lbl">WHY IT MATTERS HERE</p><p class="lib-p">${escHtml(x.m)}</p>
     ${x.c ? `<p class="lib-caution"><b>Keep in mind:</b> ${escHtml(x.c)}</p>` : ''}
@@ -3943,7 +3943,7 @@ function entCardHTML(e, modal) {
   return `<article class="lib-card ent-card ent-${escHtml(e.k)}">
     ${e.k === 'place' ? libPhoto(e.im ? [e.im] : []) : ''}
     <div class="ent-head">${e.k !== 'place' ? `<span class="ent-mono">${escHtml(entInitials(e.n))}</span>` : ''}<div class="ent-ttl"><h3 class="lib-title">${escHtml(e.n)}</h3><p class="lib-meta">${escHtml(e.sub || kind)}</p></div></div>
-    <p class="lib-p">${escHtml(e.bio)}</p>
+    <p class="lib-p">${escHtml(e.bio)}</p>${srcL(e.src)}
     ${detToggle(modal).replace('Why it matters &amp; details', 'Connections &amp; more')}<div class="lib-det"${modal ? '' : ' hidden'}>
     ${e.rel ? `<p class="lib-p lib-relp"><b>Connections:</b> ${escHtml(e.rel)}</p>` : ''}
     ${e.c ? `<p class="lib-caution"><b>Keep in mind:</b> ${escHtml(e.c)}</p>` : ''}
@@ -4012,7 +4012,7 @@ function libModalEl() {
   return m;
 }
 function closeLibModal() { const m = document.getElementById('libModal'); if (m) m.hidden = true; }
-function openLibModal(html) { const m = libModalEl(); m.querySelector('.lib-body').innerHTML = html; m.hidden = false; m.querySelector('.lib-sheet').scrollTop = 0; }
+function openLibModal(html) { const m = libModalEl(); m.querySelector('.lib-body').innerHTML = html; m.hidden = false; m.querySelector('.lib-sheet').scrollTop = 0; try { Src.fill(m); } catch (e) { /* optional */ } }
 async function openChapterTab(b, c, tab) {
   closeLibModal();
   try { closeSheet(); } catch (e) {}
@@ -4348,7 +4348,7 @@ function fillTemplateTabs(ctx) {
   const arch = document.querySelector('[data-panel="archaeology"]');
   if (arch) { arch.innerHTML = renderArchTab(ov); try { Src.fill(arch); } catch (e) { /* optional */ } }
   const ppl = document.querySelector('[data-panel="people"]');
-  if (ppl) { ppl.innerHTML = '<p class="panel-eyebrow">GLOSSARY</p><p class="lib-intro">Opening the glossary…</p>'; try { Gl.fillTab(ppl).catch(() => { ppl.innerHTML = renderPeopleTab(ov); }); } catch (e) { ppl.innerHTML = renderPeopleTab(ov); } }
+  if (ppl) { ppl.innerHTML = '<p class="panel-eyebrow">GLOSSARY</p><p class="lib-intro">Opening the glossary…</p>'; try { Gl.fillTab(ppl).catch(() => { ppl.innerHTML = renderPeopleTab(ov); try { Src.fill(ppl); } catch (e2) { /* optional */ } }); } catch (e) { ppl.innerHTML = renderPeopleTab(ov); try { Src.fill(ppl); } catch (e2) { /* optional */ } } }
   renderNotesTab();
   renderBookTab();
   const dis = document.querySelector('[data-panel="discussion"]');

@@ -148,21 +148,25 @@
    "history": [
     {
      "h": "Guarantors",
-     "t": "Striking hands pledged to cover another’s debt."
+     "t": "Striking hands pledged to cover another’s debt.",
+     "src": "bsb-job-17"
     },
     {
      "h": "Public shame",
-     "t": "Spitting in the face was the worst insult."
+     "t": "Spitting in the face was the worst insult.",
+     "src": "bsb-job-17"
     }
    ],
    "customs": [
     {
      "h": "Striking hands",
-     "t": "A gesture that sealed a pledge."
+     "t": "A gesture that sealed a pledge.",
+     "src": "tobd-Hand"
     },
     {
      "h": "The grave as family",
-     "t": "Job calls the worm his mother."
+     "t": "Job calls the worm his mother.",
+     "src": "bsb-job-17"
     }
    ],
    "archaeology": [
@@ -235,6 +239,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dead_Sea_shore.jpg",
    "caption": "The Dead Sea shore between Ein Bokek and Neve Zohar. “I have become like dust and ashes” (Job 30:19).",
    "credit": "Photo: Tiia Monto, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-17",
+   "timelineBible": "bsb-job-17",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-proverbs-6"
   }
  }
 }

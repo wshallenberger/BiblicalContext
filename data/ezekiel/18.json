@@ -212,25 +212,30 @@
    "history": [
     {
      "h": "Generations of kings",
-     "t": "Righteous Hezekiah had wicked Manasseh as son, and righteous Josiah as great-grandson."
+     "t": "Righteous Hezekiah had wicked Manasseh as son, and righteous Josiah as great-grandson.",
+     "src": "tobd-KingsBooksofFirstandSecond"
     },
     {
      "h": "The exiles’ despair",
-     "t": "Many believed the guilt of Manasseh’s generation doomed them (2 Kings 24:3-4)."
+     "t": "Many believed the guilt of Manasseh’s generation doomed them (2 Kings 24:3-4).",
+     "src": "bsb-2-kings-24"
     }
    ],
    "customs": [
     {
      "h": "Pledges",
-     "t": "A poor man’s cloak taken as security had to be returned before night."
+     "t": "A poor man’s cloak taken as security had to be returned before night.",
+     "src": "bsb-ezekiel-18"
     },
     {
      "h": "Interest",
-     "t": "Lending at interest to a fellow Israelite was forbidden."
+     "t": "Lending at interest to a fellow Israelite was forbidden.",
+     "src": "bsb-ezekiel-18"
     },
     {
      "h": "Proverbs",
-     "t": "Short sayings that captured popular thinking."
+     "t": "Short sayings that captured popular thinking.",
+     "src": "tobd-ProverbsBookof"
     }
    ],
    "archaeology": [
@@ -324,6 +329,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leaves_and_grapes_in_Chateaux_Luna_vineyard_3.jpg",
    "caption": "Grapes ripening on the vine. The exiles blamed their parents with a proverb about unripe grapes: “The fathers have eaten sour grapes, and the teeth of the children are set on edge” (Ezekiel 18:2).",
    "credit": "Photo: W.carter, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-18",
+   "timelineBible": "bsb-ezekiel-18",
+   "setting": "tobd-EzekielBookof",
+   "custom": "bsb-exodus-22"
   }
  }
 }

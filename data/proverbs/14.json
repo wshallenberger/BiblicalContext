@@ -224,31 +224,37 @@
    "history": [
     {
      "h": "Kings and people",
-     "t": "A king’s strength was in his population."
+     "t": "A king’s strength was in his population.",
+     "src": "tobd-KingsBooksofFirstandSecond"
     },
     {
      "h": "The poor",
-     "t": "The law protected the poor and the stranger."
+     "t": "The law protected the poor and the stranger.",
+     "src": "tobd-Poorthe"
     }
    ],
    "customs": [
     {
      "h": "The ox",
-     "t": "The farmer’s plow and wealth."
+     "t": "The farmer’s plow and wealth.",
+     "src": "bsb-proverbs-14"
     },
     {
      "h": "Gleaning",
-     "t": "Leftovers in the field were for the poor."
+     "t": "Leftovers in the field were for the poor.",
+     "src": "tobd-GleanGleaning"
     }
    ],
    "archaeology": [
     {
      "h": "Four-room houses",
-     "t": "Typical Israelite homes had rooms around a central courtyard."
+     "t": "Typical Israelite homes had rooms around a central courtyard.",
+     "src": "wiki-Four-room_house"
     },
     {
      "h": "Plowshares",
-     "t": "Iron plow points from the 10th century BC show the spread of iron tools."
+     "t": "Iron plow points from the 10th century BC show the spread of iron tools.",
+     "src": "wiki-Plowshare"
     }
    ],
    "discussion": "“There is a way that seems right to a man, but its end is the way of death” (v.12). How can I tell the difference between what seems right and what is right?",
@@ -315,6 +321,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/One_of_the_oldest_olive_trees_in_the_Garden_of_Gethsemane..jpg",
    "caption": "An ancient olive tree in the Garden of Gethsemane, at the foot of the Mount of Olives in Jerusalem. Farming pictures of trees, fields, vineyards and harvests run all through Proverbs.",
    "credit": "Photo: Bogdan Kosar, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ProverbsBookof",
+   "audience": "tobd-ProverbsBookof",
+   "timelineImmediate": "bsb-proverbs-14",
+   "timelineBible": "bsb-proverbs-14",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-leviticus-19"
   }
  }
 }

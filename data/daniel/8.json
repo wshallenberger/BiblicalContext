@@ -192,35 +192,42 @@
    "history": [
     {
      "h": "Alexander the Great",
-     "t": "Alexander defeated Darius III and conquered the Persian empire in 334-331 BC."
+     "t": "Alexander defeated Darius III and conquered the Persian empire in 334-331 BC.",
+     "src": "tobd-Alexander"
     },
     {
      "h": "Antiochus IV",
-     "t": "In December 167 BC he set up an altar to Zeus on the temple altar; the temple was cleansed in December 164 BC."
+     "t": "In December 167 BC he set up an altar to Zeus on the temple altar; the temple was cleansed in December 164 BC.",
+     "src": "tobd-AntiochusIv"
     }
    ],
    "customs": [
     {
      "h": "Horns for kings",
-     "t": "The longer horn was Persia, rising after Media."
+     "t": "The longer horn was Persia, rising after Media.",
+     "src": "tobd-Horn"
     },
     {
      "h": "Daily sacrifice",
-     "t": "The morning and evening offerings in the temple."
+     "t": "The morning and evening offerings in the temple.",
+     "src": "bsb-daniel-8"
     },
     {
      "h": "Hanukkah",
-     "t": "The festival of the temple’s rededication."
+     "t": "The festival of the temple’s rededication.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     }
    ],
    "archaeology": [
     {
      "h": "Susa",
-     "t": "The palace mound at Susa in south-west Iran has been excavated since the 1850s."
+     "t": "The palace mound at Susa in south-west Iran has been excavated since the 1850s.",
+     "src": "tobd-Susa"
     },
     {
      "h": "Coins of Antiochus IV",
-     "t": "His coins call him Theos Epiphanes, ‘God manifest.’"
+     "t": "His coins call him Theos Epiphanes, ‘God manifest.’",
+     "src": "tobd-AntiochusIv"
     }
    ],
    "discussion": "The vision says the proud king “will be broken off, but not by human hands” (v.25). What does it mean for me that evil has a limit God has set?",
@@ -299,6 +306,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shush_Castle_and_the_ruins_of_the_ancient_city_of_Susa_03.jpg",
    "caption": "The mound of ancient Susa in south-west Iran, with the castle built by French archaeologists in the 1890s. “And in the vision I saw myself in the citadel of Susa, in the province of Elam” (Daniel 8:2).",
    "credit": "Photo: Ninaras, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DanielBookof",
+   "audience": "tobd-DanielBookof",
+   "timelineImmediate": "bsb-daniel-8",
+   "timelineBible": "bsb-daniel-8",
+   "setting": "tobd-Susa",
+   "custom": "bsb-daniel-8"
   }
  }
 }

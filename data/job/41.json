@@ -220,31 +220,37 @@
    "history": [
     {
      "h": "Crocodiles",
-     "t": "Nile crocodiles lived in Egypt and once in the coastal rivers of Israel."
+     "t": "Nile crocodiles lived in Egypt and once in the coastal rivers of Israel.",
+     "src": "bsb-job-41"
     },
     {
      "h": "Lotan",
-     "t": "The sea serpent of Ugaritic myth."
+     "t": "The sea serpent of Ugaritic myth.",
+     "src": "tobd-Lotan"
     }
    ],
    "customs": [
     {
      "h": "Fishing hooks and harpoons",
-     "t": "Useless against Leviathan."
+     "t": "Useless against Leviathan.",
+     "src": "bsb-job-41"
     },
     {
      "h": "Threshing sledges",
-     "t": "Boards studded with sharp stones."
+     "t": "Boards studded with sharp stones.",
+     "src": "bsb-job-41"
     }
    ],
    "archaeology": [
     {
      "h": "Crocodile River",
-     "t": "The Nahal Taninim (‘Crocodile Stream’) in Israel had crocodiles until about 1900."
+     "t": "The Nahal Taninim (‘Crocodile Stream’) in Israel had crocodiles until about 1900.",
+     "src": "tobd-NileRiver"
     },
     {
      "h": "Ugarit tablets",
-     "t": "Name Lotan, the twisting serpent with seven heads."
+     "t": "Name Lotan, the twisting serpent with seven heads.",
+     "src": "wiki-Ugaritic_texts"
     }
    ],
    "discussion": "God says, “Everything under heaven is Mine” (v.11). What fears in my life seem like Leviathan, and what does it mean that even they belong to God?",
@@ -307,6 +313,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nile_crocodile_head.jpg",
    "caption": "A Nile crocodile. Leviathan’s rows of scales and terrible teeth (Job 41:14-15) have reminded many readers of the crocodile, though the poem also gives it the fire of a dragon.",
    "credit": "Photo: Leigh Bedford, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-41",
+   "timelineBible": "bsb-job-41",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-job-41"
   }
  }
 }

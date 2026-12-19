@@ -148,21 +148,25 @@
    "history": [
     {
      "h": "A long time after",
-     "t": "Perhaps many years after the division."
+     "t": "Perhaps many years after the division.",
+     "src": "bsb-joshua-23"
     },
     {
      "h": "Elders, judges and officers",
-     "t": "Israel’s leaders after Joshua."
+     "t": "Israel’s leaders after Joshua.",
+     "src": "tobd-Elder"
     }
    ],
    "customs": [
     {
      "h": "Farewell speeches",
-     "t": "Great leaders spoke before death."
+     "t": "Great leaders spoke before death.",
+     "src": "bsb-joshua-23"
     },
     {
      "h": "Swearing by gods",
-     "t": "Oaths named a people’s gods."
+     "t": "Oaths named a people’s gods.",
+     "src": "tobd-Oath"
     }
    ],
    "archaeology": [
@@ -172,7 +176,8 @@
     },
     {
      "h": "Canaanite cities",
-     "t": "Many Canaanite cities in the valleys lasted into the Iron Age."
+     "t": "Many Canaanite cities in the valleys lasted into the Iron Age.",
+     "src": "tobd-CanaanCanaanite"
     }
    ],
    "discussion": "Joshua said, “watch yourselves carefully, that you love the LORD your God.” What helps me guard my love for God?",
@@ -246,6 +251,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kh._Tibneh_(Thamnachar).jpg",
    "caption": "Khirbet Tibneh in the hills of Ephraim, often identified with Timnath-serah, Joshua’s town (1998). “They buried him in the land of his inheritance, at Timnath-serah” (Joshua 24:30).",
    "credit": "Photo: Scholasate, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JoshuaBookof",
+   "audience": "tobd-JoshuaBookof",
+   "timelineImmediate": "bsb-joshua-23",
+   "timelineBible": "bsb-joshua-23",
+   "setting": "tobd-Shiloh",
+   "custom": "bsb-genesis-49"
   }
  }
 }

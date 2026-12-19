@@ -140,21 +140,25 @@
    "history": [
     {
      "h": "Creation",
-     "t": "Genesis 1."
+     "t": "Genesis 1.",
+     "src": "tobd-Creation"
     },
     {
      "h": "The Benedicite",
-     "t": "An ancient canticle of all creation."
+     "t": "An ancient canticle of all creation.",
+     "src": "bsb-psalms-148"
     }
    ],
    "customs": [
     {
      "h": "Sea monsters",
-     "t": "Feared creatures of the deep."
+     "t": "Feared creatures of the deep.",
+     "src": "tobd-RahabMonster"
     },
     {
      "h": "Old and young",
-     "t": "Every generation praises."
+     "t": "Every generation praises.",
+     "src": "bsb-psalms-148"
     }
    ],
    "archaeology": [
@@ -164,7 +168,8 @@
     },
     {
      "h": "Ugaritic myths",
-     "t": "Tell of the god Baal battling sea monsters."
+     "t": "Tell of the god Baal battling sea monsters.",
+     "src": "wiki-Ugaritic"
     }
    ],
    "discussion": "Even hail and sea monsters praise God by being what He made them (vv.7-8). How can my ordinary work today be praise?",
@@ -226,7 +231,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cedars01(js).jpg",
    "caption": "Ancient cedars of Lebanon. “mountains and all hills, fruit trees and all cedars” (Psalm 148:9).",
-   "credit": "Jerzy Strzelecki / Wikimedia Commons"
+   "credit": "Jerzy Strzelecki, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-148",
+   "timelineBible": "bsb-psalms-148",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-genesis-1"
   }
  }
 }

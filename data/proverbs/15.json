@@ -216,27 +216,32 @@
    "history": [
     {
      "h": "Temple worship",
-     "t": "Sacrifice without a true heart was rejected."
+     "t": "Sacrifice without a true heart was rejected.",
+     "src": "tobd-Worship"
     },
     {
      "h": "Royal advisers",
-     "t": "Kings ruled with a council."
+     "t": "Kings ruled with a council.",
+     "src": "bsb-proverbs-15"
     }
    ],
    "customs": [
     {
      "h": "Meat and vegetables",
-     "t": "Meat was for feasts; greens for every day."
+     "t": "Meat was for feasts; greens for every day.",
+     "src": "bsb-proverbs-15"
     },
     {
      "h": "Counsel",
-     "t": "Big decisions were talked over."
+     "t": "Big decisions were talked over.",
+     "src": "tobd-CounselCounselor"
     }
    ],
    "archaeology": [
     {
      "h": "Altars",
-     "t": "A horned altar from Beersheba shows how sacrifices were offered."
+     "t": "A horned altar from Beersheba shows how sacrifices were offered.",
+     "src": "tobd-Altar"
     },
     {
      "h": "Cooking pots",
@@ -307,6 +312,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_Mount_(Aerial_view,_2007)_01.jpg",
    "caption": "The Temple Mount in Jerusalem from the air. Solomon built the first Temple on this hill (1 Kings 6), in the city where his proverbs were first collected.",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ProverbsBookof",
+   "audience": "tobd-ProverbsBookof",
+   "timelineImmediate": "bsb-proverbs-15",
+   "timelineBible": "bsb-proverbs-15",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-proverbs-15"
   }
  }
 }

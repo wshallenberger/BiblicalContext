@@ -133,27 +133,32 @@
    "history": [
     {
      "h": "Daily sacrifices",
-     "t": "Offered every morning and evening."
+     "t": "Offered every morning and evening.",
+     "src": "tobd-OfferingsandSacrifices"
     },
     {
      "h": "Prayer toward the Temple",
-     "t": "Worshipers faced Jerusalem."
+     "t": "Worshipers faced Jerusalem.",
+     "src": "tobd-Temple"
     }
    ],
    "customs": [
     {
      "h": "Flutes",
-     "t": "The title names wind instruments."
+     "t": "The title names wind instruments.",
+     "src": "bsb-psalms-5"
     },
     {
      "h": "Bowing",
-     "t": "Bowing toward the holy place."
+     "t": "Bowing toward the holy place.",
+     "src": "bsb-psalms-5"
     }
    ],
    "archaeology": [
     {
      "h": "Arad sanctuary",
-     "t": "A small Judean temple at Arad, about 800 BC, had an altar and a holy room."
+     "t": "A small Judean temple at Arad, about 800 BC, had an altar and a holy room.",
+     "src": "tobd-AradPlace"
     },
     {
      "h": "Shields",
@@ -214,12 +219,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalm_118_11Q5.jpg",
    "caption": "Psalm 118 in the Great Psalms Scroll (11Q5) from Qumran Cave 11. The scroll writes the divine name YHWH in old Paleo-Hebrew letters, set apart from the square script around it.",
-   "credit": "Israel Antiquities Authority, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_Mount_(Aerial_view,_2007)_01.jpg",
    "caption": "The Temple Mount in Jerusalem from the air, Mount Zion of the Psalms: “I have installed My King on Zion, upon My holy mountain” (Psalm 2:6).",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-5",
+   "timelineBible": "bsb-psalms-5",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-exodus-29"
   }
  }
 }

@@ -200,35 +200,42 @@
    "history": [
     {
      "h": "Shobi son of Nahash",
-     "t": "An Ammonite prince loyal to David."
+     "t": "An Ammonite prince loyal to David.",
+     "src": "tobd-Shobi"
     },
     {
      "h": "Barzillai the Gileadite",
-     "t": "A wealthy old supporter."
+     "t": "A wealthy old supporter.",
+     "src": "tobd-Barzillai"
     }
    ],
    "customs": [
     {
      "h": "Spies and signals",
-     "t": "Messages carried by a servant girl."
+     "t": "Messages carried by a servant girl.",
+     "src": "bsb-2-samuel-17"
     },
     {
      "h": "Hiding in a well",
-     "t": "Dry cisterns hid fugitives."
+     "t": "Dry cisterns hid fugitives.",
+     "src": "tobd-Well"
     },
     {
      "h": "Hospitality to the weary",
-     "t": "Beds, bowls and food for the king’s people."
+     "t": "Beds, bowls and food for the king’s people.",
+     "src": "tobd-Hospitality"
     }
    ],
    "archaeology": [
     {
      "h": "En-rogel",
-     "t": "The spring in the Kidron valley south of the city."
+     "t": "The spring in the Kidron valley south of the city.",
+     "src": "tobd-EnRogel"
     },
     {
      "h": "Mahanaim",
-     "t": "Probably Tell edh-Dhahab el-Gharbi on the Jabbok."
+     "t": "Probably Tell edh-Dhahab el-Gharbi on the Jabbok.",
+     "src": "tobd-Mahanaim"
     }
    ],
    "discussion": "God answered David’s short prayer (15:31) through the advice of a friend. How have I seen God work through ordinary people to answer my prayers?",
@@ -358,6 +365,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Jordan_River_near_Jericho_(27306337895).jpg",
    "caption": "The Jordan River near Jericho (2016). Warned by Hushai, David and his people crossed in the night, “By daybreak, there was no one left who had not crossed the Jordan” (2 Samuel 17:22).",
    "credit": "Photo: Ian Scott, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-samuel-17",
+   "timelineBible": "bsb-2-samuel-17",
+   "setting": "tobd-Mahanaim",
+   "custom": "bsb-2-samuel-17"
   }
  }
 }

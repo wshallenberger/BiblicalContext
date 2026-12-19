@@ -200,21 +200,25 @@
    "history": [
     {
      "h": "Ra",
-     "t": "The sun god, the greatest of Egypt’s gods; Pharaoh was called son of Ra."
+     "t": "The sun god, the greatest of Egypt’s gods; Pharaoh was called son of Ra.",
+     "src": "bsb-exodus-10"
     },
     {
      "h": "Locust plagues",
-     "t": "Swarms have struck Egypt in many centuries, as recently as 2004."
+     "t": "Swarms have struck Egypt in many centuries, as recently as 2004.",
+     "src": "tobd-PlaguesuponEgypt"
     }
    ],
    "customs": [
     {
      "h": "Telling the children",
-     "t": "Israel’s faith was handed on by retelling what God did."
+     "t": "Israel’s faith was handed on by retelling what God did.",
+     "src": "bsb-exodus-10"
     },
     {
      "h": "Bargaining",
-     "t": "Pharaoh tries to keep hostages: the children, then the herds."
+     "t": "Pharaoh tries to keep hostages: the children, then the herds.",
+     "src": "bsb-exodus-10"
     }
    ],
    "archaeology": [
@@ -308,6 +312,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Schistocerca_gregaria_swarm.jpg",
    "caption": "Desert locusts (Schistocerca gregaria) settled on a bush near the Red Sea coast of Sudan (2007). A swarm can strip every green thing from the fields; in the eighth plague “Nothing green was left” (Exodus 10:15).",
    "credit": "Photo: ChriKo, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-10",
+   "timelineBible": "bsb-exodus-10",
+   "setting": "tobd-ExodusBookof",
+   "custom": "bsb-exodus-10"
   }
  }
 }

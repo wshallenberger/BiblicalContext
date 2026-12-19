@@ -184,7 +184,8 @@
    "history": [
     {
      "h": "Treaties",
-     "t": "Ancient kings made covenants with subject peoples in a fixed pattern."
+     "t": "Ancient kings made covenants with subject peoples in a fixed pattern.",
+     "src": "bsb-exodus-19"
     },
     {
      "h": "Third month",
@@ -194,21 +195,25 @@
    "customs": [
     {
      "h": "Washing clothes",
-     "t": "Getting ready to come near a holy place."
+     "t": "Getting ready to come near a holy place.",
+     "src": "tobd-Clothing"
     },
     {
      "h": "The shofar",
-     "t": "A ram’s horn blown to gather people and announce God’s presence."
+     "t": "A ram’s horn blown to gather people and announce God’s presence.",
+     "src": "bsb-exodus-19"
     }
    ],
    "archaeology": [
     {
      "h": "Hittite treaties",
-     "t": "Treaties of about 1400-1200 BC open with what the great king has done."
+     "t": "Treaties of about 1400-1200 BC open with what the great king has done.",
+     "src": "wiki-Egyptian–Hittite_peace_treaty"
     },
     {
      "h": "Jebel Musa",
-     "t": "A granite peak in southern Sinai with a plain at its foot."
+     "t": "A granite peak in southern Sinai with a plain at its foot.",
+     "src": "wiki-Mount_Sinai"
     }
    ],
    "discussion": "God carried Israel “on eagles’ wings” before He gave them any commands (v.4). How does remembering what God has done for me change the way I hear what He asks of me?",
@@ -285,6 +290,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Sinai_morning_01.jpg",
    "caption": "Morning on Jebel Musa, the traditional Mount Sinai (2008). Pilgrims climb in the dark to watch the sun rise over the granite peaks where, by tradition, “the LORD descended to the top of Mount Sinai” (Exodus 19:20).",
    "credit": "Photo: Abraham, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-19",
+   "timelineBible": "bsb-exodus-19",
+   "setting": "tobd-MountSinai",
+   "custom": "bsb-exodus-19"
   }
  }
 }

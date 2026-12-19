@@ -157,31 +157,37 @@
    "history": [
     {
      "h": "Heman",
-     "t": "A musician of David’s court."
+     "t": "A musician of David’s court.",
+     "src": "tobd-Heman"
     },
     {
      "h": "Long illness",
-     "t": "Afflicted from youth."
+     "t": "Afflicted from youth.",
+     "src": "bsb-psalms-88"
     }
    ],
    "customs": [
     {
      "h": "Isolation of the sick",
-     "t": "Unclean sufferers lived apart."
+     "t": "Unclean sufferers lived apart.",
+     "src": "bsb-psalms-88"
     },
     {
      "h": "Morning prayer",
-     "t": "Prayer at dawn."
+     "t": "Prayer at dawn.",
+     "src": "tobd-MorningStar"
     }
    ],
    "archaeology": [
     {
      "h": "Cistern prisons",
-     "t": "Bell-shaped cisterns like the one Jeremiah was lowered into (Jeremiah 38:6)."
+     "t": "Bell-shaped cisterns like the one Jeremiah was lowered into (Jeremiah 38:6).",
+     "src": "tobd-Cistern"
     },
     {
      "h": "Bench tombs",
-     "t": "Rock-cut family tombs around Jerusalem from the late Iron Age."
+     "t": "Rock-cut family tombs around Jerusalem from the late Iron Age.",
+     "src": "wiki-Rock-cut_tombs_in_ancient_Israel"
     }
    ],
    "discussion": "This psalm ends in darkness, yet it begins “O LORD, the God of my salvation” (v.1). What does it mean to keep praying when God seems silent?",
@@ -238,12 +244,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalms_Scroll.jpg",
    "caption": "Part of the Great Psalms Scroll (11Q5) from Qumran Cave 11, copied in the first half of the first century AD. More copies of the Psalms were found among the Dead Sea Scrolls than of any other book.",
-   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hezekiah%27s_Tunnel_enlightened.jpg",
    "caption": "The dark rock passage of Hezekiah’s Tunnel under the City of David. “You have laid me in the lowest Pit, in the darkest of the depths” (Psalm 88:6).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Davidbena, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-88",
+   "timelineBible": "bsb-psalms-88",
+   "setting": "tobd-Jerusalem",
+   "custom": "tobd-Abaddon"
   }
  }
 }

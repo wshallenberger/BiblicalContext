@@ -172,31 +172,37 @@
     },
     {
      "h": "Daniel’s long life",
-     "t": "He served from Nebuchadnezzar to Cyrus, about 605-536 BC."
+     "t": "He served from Nebuchadnezzar to Cyrus, about 605-536 BC.",
+     "src": "tobd-DanielBookof"
     }
    ],
    "customs": [
     {
      "h": "Royal training",
-     "t": "Captive nobles were educated at court."
+     "t": "Captive nobles were educated at court.",
+     "src": "bsb-daniel-1"
     },
     {
      "h": "New names",
-     "t": "Babylonian names honouring Babylonian gods."
+     "t": "Babylonian names honouring Babylonian gods.",
+     "src": "tobd-NamesSignificanceof"
     },
     {
      "h": "The king’s table",
-     "t": "Royal rations of food and wine."
+     "t": "Royal rations of food and wine.",
+     "src": "bsb-daniel-1"
     }
    ],
    "archaeology": [
     {
      "h": "The Ishtar Gate",
-     "t": "The great glazed-brick gate of Babylon, built by Nebuchadnezzar, now stands rebuilt in Berlin."
+     "t": "The great glazed-brick gate of Babylon, built by Nebuchadnezzar, now stands rebuilt in Berlin.",
+     "src": "wiki-Ishtar_Gate"
     },
     {
      "h": "Babylonian school texts",
-     "t": "Tablets show scribes copying sign lists, omens and literature in long training."
+     "t": "Tablets show scribes copying sign lists, omens and literature in long training.",
+     "src": "tobd-BibleManuscriptsandTextoftheNewTestament"
     }
    ],
    "discussion": "Daniel “made up his mind that he would not defile himself” (v.8), yet he asked politely and offered a test. How can I hold firm convictions and still be gracious?",
@@ -275,6 +281,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ishtar_Gate_at_Berlin_Museum.jpg",
    "caption": "The Ishtar Gate of Babylon, rebuilt in the Pergamon Museum, Berlin. Nebuchadnezzar built it about 575 BC; through such gates the exiles from Judah entered the city. He carried the temple vessels “to the land of Shinar, to the house of his god” (Daniel 1:2).",
    "credit": "Rictor Norton, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DanielBookof",
+   "audience": "tobd-DanielBookof",
+   "timelineImmediate": "bsb-daniel-1",
+   "timelineBible": "bsb-daniel-1",
+   "setting": "tobd-DanielBookof",
+   "custom": "bsb-genesis-11"
   }
  }
 }

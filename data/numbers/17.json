@@ -136,21 +136,25 @@
    "history": [
     {
      "h": "After Korah",
-     "t": "The sign answered the rebellion of chapter 16."
+     "t": "The sign answered the rebellion of chapter 16.",
+     "src": "tobd-Korah"
     },
     {
      "h": "Kept in the ark",
-     "t": "With the manna and the tablets."
+     "t": "With the manna and the tablets.",
+     "src": "tobd-ArkoftheCovenant"
     }
    ],
    "customs": [
     {
      "h": "A man’s staff",
-     "t": "His badge and his identity."
+     "t": "His badge and his identity.",
+     "src": "bsb-numbers-17"
     },
     {
      "h": "Almond blossom",
-     "t": "The first sign of spring."
+     "t": "The first sign of spring.",
+     "src": "tobd-AaronsRod"
     }
    ],
    "archaeology": [
@@ -160,7 +164,8 @@
     },
     {
      "h": "Staffs and scepters",
-     "t": "Egyptian officials were shown with tall staffs."
+     "t": "Egyptian officials were shown with tall staffs.",
+     "src": "tobd-Scepter"
     }
    ],
    "discussion": "A dead stick came to life overnight to show whom God had chosen. Where have I seen God bring life where there was none?",
@@ -223,6 +228,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Almond_tree_in_blossom_(Israel).jpg",
    "caption": "An almond tree in blossom in the Elah Valley (2020). Almonds are the first trees to flower in Israel, in late winter. Aaron’s staff overnight “had sprouted, put forth buds, blossomed, and produced almonds” (Numbers 17:8).",
    "credit": "Photo: Davidbena, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-17",
+   "timelineBible": "bsb-numbers-17",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-genesis-38"
   }
  }
 }

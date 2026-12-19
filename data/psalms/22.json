@@ -218,31 +218,37 @@
    "history": [
     {
      "h": "Crucifixion",
-     "t": "Roman execution of the worst criminals."
+     "t": "Roman execution of the worst criminals.",
+     "src": "tobd-Crucifixion"
     },
     {
      "h": "The Greek Old Testament",
-     "t": "Read ‘they pierced’ in v.16."
+     "t": "Read ‘they pierced’ in v.16.",
+     "src": "tobd-BibleManuscriptsandTextoftheOldTestament"
     }
    ],
    "customs": [
     {
      "h": "Casting lots",
-     "t": "Dividing the condemned man’s clothes."
+     "t": "Dividing the condemned man’s clothes.",
+     "src": "tobd-LotsCastingof"
     },
     {
      "h": "Bulls of Bashan",
-     "t": "Strong cattle of the north."
+     "t": "Strong cattle of the north.",
+     "src": "tobd-BullBullock"
     }
    ],
    "archaeology": [
     {
      "h": "Nahal Hever scroll",
-     "t": "A Psalms fragment from the Judean desert (5/6Hev Ps) reads a verb in v.16."
+     "t": "A Psalms fragment from the Judean desert (5/6Hev Ps) reads a verb in v.16.",
+     "src": "wiki-Greek_Minor_Prophets_Scroll_from_Nahal_Hever"
     },
     {
      "h": "Crucified heel bone",
-     "t": "The heel of a crucified man, Jehohanan, pierced by a nail, was found in Jerusalem in 1968."
+     "t": "The heel of a crucified man, Jehohanan, pierced by a nail, was found in Jerusalem in 1968.",
+     "src": "tobd-Bone"
     }
    ],
    "discussion": "The psalm moves from “Why have You forsaken me?” to praise among the nations (vv.1, 27). What does it mean that Jesus prayed this psalm when He suffered?",
@@ -312,6 +318,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_Mount_(Aerial_view,_2007)_01.jpg",
    "caption": "The Temple Mount in Jerusalem from the air, Mount Zion of the Psalms: “I have installed My King on Zion, upon My holy mountain” (Psalm 2:6).",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-22",
+   "timelineBible": "bsb-psalms-22",
+   "setting": "tobd-Golgotha",
+   "custom": "bsb-john-19"
   }
  }
 }

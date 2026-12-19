@@ -160,35 +160,42 @@
    "history": [
     {
      "h": "Nahash",
-     "t": "The Ammonite king Saul fought at Jabesh (1 Samuel 11)."
+     "t": "The Ammonite king Saul fought at Jabesh (1 Samuel 11).",
+     "src": "tobd-Nahash"
     },
     {
      "h": "Aram drawn in",
-     "t": "The war widened to Hadadezer’s allies."
+     "t": "The war widened to Hadadezer’s allies.",
+     "src": "bsb-1-chronicles-19"
     }
    ],
    "customs": [
     {
      "h": "Shaving the beard",
-     "t": "A deep insult."
+     "t": "A deep insult.",
+     "src": "tobd-HairstylesandBeards"
     },
     {
      "h": "Envoys",
-     "t": "What was done to them was done to the king."
+     "t": "What was done to them was done to the king.",
+     "src": "tobd-MerodachBaladan"
     },
     {
      "h": "Hired chariots",
-     "t": "Bought for a thousand talents."
+     "t": "Bought for a thousand talents.",
+     "src": "tobd-Chariot"
     }
    ],
    "archaeology": [
     {
      "h": "Medeba",
-     "t": "Madaba in Jordan, on the plateau east of the Dead Sea."
+     "t": "Madaba in Jordan, on the plateau east of the Dead Sea.",
+     "src": "tobd-Medeba"
     },
     {
      "h": "Ammonite statues",
-     "t": "Stone figures of Ammonite kings from around Amman."
+     "t": "Stone figures of Ammonite kings from around Amman.",
+     "src": "wiki-Ammon"
     }
    ],
    "discussion": "Joab said, “May the LORD do what is good in His sight” (v.13), and then fought hard. How do I hold together real effort and real trust?",
@@ -279,6 +286,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue_of_an_Ammonite_deified_King_on_display_at_the_Jordan_Museum.jpg",
    "caption": "Statue of an Ammonite king on display at the Jordan Museum, Amman (8th century BC). The Ammonites hired chariots “from Aram-naharaim, Aram-maacah, and Zobah” (1 Chronicles 19:6).",
    "credit": "Photo: Makeandtoss, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-chronicles-19",
+   "timelineBible": "bsb-1-chronicles-19",
+   "setting": "tobd-Medeba",
+   "custom": "bsb-1-chronicles-19"
   }
  }
 }

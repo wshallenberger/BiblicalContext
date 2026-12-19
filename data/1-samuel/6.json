@@ -168,35 +168,42 @@
    "history": [
     {
      "h": "Seven months",
-     "t": "The ark among the Philistines."
+     "t": "The ark among the Philistines.",
+     "src": "tobd-PhilistiaPhilistines"
     },
     {
      "h": "Kiriath-jearim",
-     "t": "The ark’s home for twenty years."
+     "t": "The ark’s home for twenty years.",
+     "src": "tobd-KiriathJearim"
     }
    ],
    "customs": [
     {
      "h": "Gold models",
-     "t": "Offerings shaped like the plague."
+     "t": "Offerings shaped like the plague.",
+     "src": "bsb-1-samuel-6"
     },
     {
      "h": "Milk cows",
-     "t": "Who would never leave their calves."
+     "t": "Who would never leave their calves.",
+     "src": "bsb-1-samuel-6"
     },
     {
      "h": "Burnt offering",
-     "t": "The cart wood and the cows given to God."
+     "t": "The cart wood and the cows given to God.",
+     "src": "tobd-OfferingsandSacrifices"
     }
    ],
    "archaeology": [
     {
      "h": "Tel Beth-shemesh",
-     "t": "An Israelite town on the Philistine border."
+     "t": "An Israelite town on the Philistine border.",
+     "src": "tobd-BethShemesh"
     },
     {
      "h": "Kiriath-jearim",
-     "t": "Excavations on the hill have found a large raised platform."
+     "t": "Excavations on the hill have found a large raised platform.",
+     "src": "tobd-KiriathJearim"
     }
    ],
    "discussion": "“Who can stand in the presence of the LORD, this holy God?” (v.20). How do I hold together God’s nearness and His holiness?",
@@ -281,6 +288,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tel-Beit-Shemesh-V3-161.jpg",
    "caption": "Excavated walls at Tel Beth-shemesh in the Sorek Valley, the border town between Judah and the Philistines. Its people were “harvesting wheat in the valley” when the ark came home (1 Samuel 6:13).",
    "credit": "Photo: Bukvoed, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-samuel-6",
+   "timelineBible": "bsb-1-samuel-6",
+   "setting": "tobd-SamuelBooksofFirstandSecond",
+   "custom": "bsb-numbers-4"
   }
  }
 }

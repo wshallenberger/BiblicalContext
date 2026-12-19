@@ -208,31 +208,37 @@
    "history": [
     {
      "h": "Leaders of the last days",
-     "t": "Jeremiah also condemned kings, priests and prophets of these years (Jeremiah 23:9-15)."
+     "t": "Jeremiah also condemned kings, priests and prophets of these years (Jeremiah 23:9-15).",
+     "src": "tobd-LastDays"
     },
     {
      "h": "Few righteous",
-     "t": "Jeremiah was told to search Jerusalem for one person who acted justly (Jeremiah 5:1)."
+     "t": "Jeremiah was told to search Jerusalem for one person who acted justly (Jeremiah 5:1).",
+     "src": "bsb-jeremiah-5"
     }
    ],
    "customs": [
     {
      "h": "Refining silver",
-     "t": "Ore melted with lead to remove dross."
+     "t": "Ore melted with lead to remove dross.",
+     "src": "bsb-ezekiel-22"
     },
     {
      "h": "Breaches in walls",
-     "t": "Defenders stood in the gap under attack."
+     "t": "Defenders stood in the gap under attack.",
+     "src": "bsb-ezekiel-22"
     },
     {
      "h": "Bribes",
-     "t": "Payments to judges to buy a verdict."
+     "t": "Payments to judges to buy a verdict.",
+     "src": "bsb-ezekiel-22"
     }
    ],
    "archaeology": [
     {
      "h": "Copper smelting at Timna",
-     "t": "Furnaces and heaps of slag in the Arabah show large-scale metalworking from the 10th century BC."
+     "t": "Furnaces and heaps of slag in the Arabah show large-scale metalworking from the 10th century BC.",
+     "src": "wiki-Timna_Valley"
     },
     {
      "h": "Silver hoards",
@@ -310,6 +316,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PikiWiki_Israel_35746_Mushroom_and_Smelting_camp_in_Timna_Park.JPG",
    "caption": "An ancient copper-smelting camp in the Timna valley in the Arabah, where slag heaps still cover the ground. “Just as one gathers silver, copper, iron, lead, and tin into the furnace to melt with a fiery blast, so I will gather you in My anger and wrath” (Ezekiel 22:20).",
    "credit": "Photo: Avishai Teicher, PikiWiki Israel, CC BY 2.5 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-22",
+   "timelineBible": "bsb-ezekiel-22",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-leviticus-18"
   }
  }
 }

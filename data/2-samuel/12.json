@@ -208,29 +208,35 @@
    "history": [
     {
      "h": "Nathan the prophet",
-     "t": "Who confronted the king."
+     "t": "Who confronted the king.",
+     "src": "tobd-Nathan"
     },
     {
      "h": "Solomon (Jedidiah)",
-     "t": "Born to David and Bathsheba."
+     "t": "Born to David and Bathsheba.",
+     "src": "tobd-Jedidiah"
     },
     {
      "h": "The fall of Rabbah",
-     "t": "The end of the Ammonite war."
+     "t": "The end of the Ammonite war.",
+     "src": "tobd-RabbahoftheAmmonites"
     }
    ],
    "customs": [
     {
      "h": "The king as judge",
-     "t": "Cases were brought to the king."
+     "t": "Cases were brought to the king.",
+     "src": "tobd-Judge"
     },
     {
      "h": "Fourfold repayment",
-     "t": "The penalty for stealing a sheep."
+     "t": "The penalty for stealing a sheep.",
+     "src": "bsb-2-samuel-12"
     },
     {
      "h": "Fasting on the ground",
-     "t": "Grief and urgent prayer."
+     "t": "Grief and urgent prayer.",
+     "src": "tobd-FastFasting"
     }
    ],
    "archaeology": [
@@ -240,7 +246,8 @@
     },
     {
      "h": "The Amman Citadel",
-     "t": "The royal city of Rabbah."
+     "t": "The royal city of Rabbah.",
+     "src": "wiki-Amman_Citadel_Inscription"
     }
    ],
    "discussion": "“You are that man!” (v.7). David saw another man’s sin before his own. Where am I quick to judge something in someone else that is also in me?",
@@ -325,6 +332,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/View_of_the_Amman_Citadel,_Jordan4.jpg",
    "caption": "The Amman Citadel on Jabal al-Qal’a, the acropolis of Rabbah. Joab “captured the royal fortress” (2 Samuel 12:26) and called David to finish the siege.",
    "credit": "Photo: Diego Delso, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-samuel-12",
+   "timelineBible": "bsb-2-samuel-12",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-exodus-22"
   }
  }
 }

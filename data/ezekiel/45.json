@@ -184,25 +184,30 @@
    "history": [
     {
      "h": "Royal land grabs",
-     "t": "Samuel had warned that kings would take the people’s fields (1 Samuel 8:14)."
+     "t": "Samuel had warned that kings would take the people’s fields (1 Samuel 8:14).",
+     "src": "bsb-1-samuel-8"
     },
     {
      "h": "Weights in Judah",
-     "t": "Inscribed limestone shekel weights were standard in Judah in the 8th-7th centuries BC."
+     "t": "Inscribed limestone shekel weights were standard in Judah in the 8th-7th centuries BC.",
+     "src": "tobd-WeightsandMeasures"
     }
    ],
    "customs": [
     {
      "h": "Ephah and bath",
-     "t": "Standard dry and liquid measures."
+     "t": "Standard dry and liquid measures.",
+     "src": "tobd-WeightsandMeasures"
     },
     {
      "h": "Shekel weights",
-     "t": "Stone weights carried by merchants."
+     "t": "Stone weights carried by merchants.",
+     "src": "tobd-WeightsandMeasures"
     },
     {
      "h": "Feasts and New Moons",
-     "t": "The calendar of worship."
+     "t": "The calendar of worship.",
+     "src": "tobd-Moon"
     }
    ],
    "archaeology": [
@@ -283,6 +288,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Judaean_weights._Israel_Museum,_Jerusalem.JPG",
    "caption": "Stone weights from the kingdom of Judah (Israel Museum, Jerusalem), marked for the shekel and its parts. “You must use honest scales, a just ephah, and a just bath” (Ezekiel 45:10).",
    "credit": "Photo: Chamberi, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-45",
+   "timelineBible": "bsb-ezekiel-45",
+   "setting": "tobd-EzekielBookof",
+   "custom": "bsb-deuteronomy-25"
   }
  }
 }

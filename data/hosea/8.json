@@ -140,35 +140,42 @@
    "history": [
     {
      "h": "Kings without God",
-     "t": "Israel’s last kings came to power by murder, not by God’s choice."
+     "t": "Israel’s last kings came to power by murder, not by God’s choice.",
+     "src": "tobd-KingsBooksofFirstandSecond"
     },
     {
      "h": "The calf carried away",
-     "t": "Hosea says the calf of Beth-aven will be carried to Assyria as tribute (10:5-6)."
+     "t": "Hosea says the calf of Beth-aven will be carried to Assyria as tribute (10:5-6).",
+     "src": "tobd-CalfGolden"
     }
    ],
    "customs": [
     {
      "h": "The ram’s horn",
-     "t": "The shofar sounded the alarm of war."
+     "t": "The shofar sounded the alarm of war.",
+     "src": "tobd-Horn"
     },
     {
      "h": "Bull images",
-     "t": "Symbols of strength and fertility gods."
+     "t": "Symbols of strength and fertility gods.",
+     "src": "tobd-BullBullock"
     },
     {
      "h": "Hired allies",
-     "t": "Tribute paid to foreign kings for protection."
+     "t": "Tribute paid to foreign kings for protection.",
+     "src": "bsb-hosea-8"
     }
    ],
    "archaeology": [
     {
      "h": "Samaria ivories",
-     "t": "Hundreds of carved ivory inlays from Samaria’s palaces show the wealth Amos and Hosea condemned."
+     "t": "Hundreds of carved ivory inlays from Samaria’s palaces show the wealth Amos and Hosea condemned.",
+     "src": "wiki-Samaria_(ancient_city)"
     },
     {
      "h": "The ‘Bull Site’",
-     "t": "A bronze bull figurine from a 12th-century BC hilltop shrine in Samaria shows how old bull imagery was in the land."
+     "t": "A bronze bull figurine from a 12th-century BC hilltop shrine in Samaria shows how old bull imagery was in the land.",
+     "src": "wiki-Bull_Site"
     }
    ],
    "discussion": "“For they sow the wind, and they shall reap the whirlwind” (v.7). What am I sowing now that I will one day reap?",
@@ -243,6 +250,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Furniture_Inlays,_Samaria,_9th-8th_Century_BC_(43218962441).jpg",
    "caption": "Carved ivory furniture inlays from the palaces of Samaria (9th-8th century BC, Israel Museum). “Israel has forgotten his Maker and built palaces” (Hosea 8:14).",
    "credit": "Photo: Gary Todd, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-HoseaBookof",
+   "audience": "tobd-HoseaBookof",
+   "timelineImmediate": "bsb-hosea-8",
+   "timelineBible": "bsb-hosea-8",
+   "setting": "tobd-Samaria",
+   "custom": "bsb-amos-6"
   }
  }
 }

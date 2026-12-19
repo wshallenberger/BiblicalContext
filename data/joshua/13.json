@@ -216,27 +216,32 @@
    "history": [
     {
      "h": "The five Philistine cities",
-     "t": "Gaza, Ashdod, Ashkelon, Gath and Ekron."
+     "t": "Gaza, Ashdod, Ashkelon, Gath and Ekron.",
+     "src": "tobd-PhilistiaPhilistines"
     },
     {
      "h": "Geshur and Maacah",
-     "t": "Small kingdoms that stayed."
+     "t": "Small kingdoms that stayed.",
+     "src": "tobd-MaacahMaachahPlace"
     }
    ],
    "customs": [
     {
      "h": "Dividing by lot",
-     "t": "God, not the leaders, decided the shares."
+     "t": "God, not the leaders, decided the shares.",
+     "src": "tobd-Lot"
     },
     {
      "h": "Levi’s portion",
-     "t": "The offerings were their living."
+     "t": "The offerings were their living.",
+     "src": "tobd-LeviTribeof"
     }
    ],
    "archaeology": [
     {
      "h": "Philistine pottery",
-     "t": "Distinctive painted ware marks Philistine sites."
+     "t": "Distinctive painted ware marks Philistine sites.",
+     "src": "wiki-Philistines"
     },
     {
      "h": "Byblos",
@@ -331,6 +336,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mediterranean_coast_of_the_Western_Galilee_from_Rosh_Hanikra_(21420789138).jpg",
    "caption": "The coast of western Galilee from Rosh Hanikra (2015). Joshua 13 lists land still to be taken, including the Philistine coast and the Sidonians in the north (Joshua 13:2-6).",
    "credit": "Photo: Takuya Asada, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JoshuaBookof",
+   "audience": "tobd-JoshuaBookof",
+   "timelineImmediate": "bsb-joshua-13",
+   "timelineBible": "bsb-joshua-13",
+   "setting": "tobd-JoshuaBookof",
+   "custom": "bsb-2-samuel-3"
   }
  }
 }

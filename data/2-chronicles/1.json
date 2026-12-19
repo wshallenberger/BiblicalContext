@@ -152,35 +152,42 @@
    "history": [
     {
      "h": "The start of Solomon’s reign",
-     "t": "About 970 BC."
+     "t": "About 970 BC.",
+     "src": "tobd-SolomonPerson"
     },
     {
      "h": "Trade in horses",
-     "t": "From Kue (Cilicia) and Egypt to the Hittite and Aramean kings."
+     "t": "From Kue (Cilicia) and Egypt to the Hittite and Aramean kings.",
+     "src": "bsb-2-chronicles-1"
     }
    ],
    "customs": [
     {
      "h": "The tabernacle at Gibeon",
-     "t": "Still the lawful place of sacrifice."
+     "t": "Still the lawful place of sacrifice.",
+     "src": "tobd-GibeonGibeonites"
     },
     {
      "h": "A thousand offerings",
-     "t": "A royal-scale sacrifice."
+     "t": "A royal-scale sacrifice.",
+     "src": "tobd-OfferingsandSacrifices"
     },
     {
      "h": "Chariot cities",
-     "t": "Where horses and chariots were stationed."
+     "t": "Where horses and chariots were stationed.",
+     "src": "tobd-Chariot"
     }
    ],
    "archaeology": [
     {
      "h": "The pool of Gibeon",
-     "t": "A great rock-cut pool and stairway at el-Jib."
+     "t": "A great rock-cut pool and stairway at el-Jib.",
+     "src": "tobd-GibeonGibeonites"
     },
     {
      "h": "Kue",
-     "t": "Cilicia, in today’s south-east Turkey, famous for horses."
+     "t": "Cilicia, in today’s south-east Turkey, famous for horses.",
+     "src": "tobd-Kue"
     }
    ],
    "discussion": "Solomon asked for wisdom to serve others, not for himself. What would I ask God for if I were thinking first of the people I serve?",
@@ -267,6 +274,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Pool_of_Gibeon.png",
    "caption": "The great rock-cut pool at Gibeon (el-Jib). Solomon went there “because it was the location of God’s Tent of Meeting, which Moses the servant of the LORD had made in the wilderness” (2 Chronicles 1:3).",
    "credit": "Photo: Natritmeyer, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-1",
+   "timelineBible": "bsb-2-chronicles-1",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "bsb-deuteronomy-17"
   }
  }
 }

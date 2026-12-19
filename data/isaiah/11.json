@@ -148,31 +148,37 @@
    "history": [
     {
      "h": "The end of the kings",
-     "t": "Babylon ended the line of David’s kings in 586 BC."
+     "t": "Babylon ended the line of David’s kings in 586 BC.",
+     "src": "tobd-KingsBooksofFirstandSecond"
     },
     {
      "h": "Exiles of Israel",
-     "t": "Assyria deported the northern tribes after 732 and 722 BC."
+     "t": "Assyria deported the northern tribes after 732 and 722 BC.",
+     "src": "tobd-Judaism"
     }
    ],
    "customs": [
     {
      "h": "Banners",
-     "t": "Signal poles on hilltops called troops or travelers together."
+     "t": "Signal poles on hilltops called troops or travelers together.",
+     "src": "bsb-isaiah-11"
     },
     {
      "h": "A cleared highway",
-     "t": "Roads were prepared for a king’s procession."
+     "t": "Roads were prepared for a king’s procession.",
+     "src": "tobd-KingsHighway"
     }
    ],
    "archaeology": [
     {
      "h": "The Tel Dan stele",
-     "t": "An Aramaic inscription of the 9th century BC naming the “House of David.”"
+     "t": "An Aramaic inscription of the 9th century BC naming the “House of David.”",
+     "src": "wiki-Tel_Dan_stele"
     },
     {
      "h": "Jesse Tree windows",
-     "t": "The oldest, at Chartres, dates from about 1145."
+     "t": "The oldest, at Chartres, dates from about 1145.",
+     "src": "tobd-JesseRootof"
     }
    ],
    "discussion": "The peace of verses 6-9 grows from “the knowledge of the LORD” (v.9). Where do I see hostility in my world that only God can heal?",
@@ -283,6 +289,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/France_Chartres_JesseTree_c1145_a.JPG",
    "caption": "The Jesse Tree window of Chartres Cathedral (about 1145), the oldest known. Kings of David’s line sit one above another on the branches growing from Jesse, with Mary and Christ at the top: “Then a shoot will spring up from the stump of Jesse” (Isaiah 11:1).",
    "credit": "Photo: TTaylor, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-11",
+   "timelineBible": "bsb-isaiah-11",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "tobd-JesseRootof"
   }
  }
 }

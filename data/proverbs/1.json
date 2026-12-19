@@ -216,31 +216,37 @@
    "history": [
     {
      "h": "Solomon’s court",
-     "t": "About 970-930 BC, a time of peace and trade."
+     "t": "About 970-930 BC, a time of peace and trade.",
+     "src": "tobd-SolomonPerson"
     },
     {
      "h": "Royal schools",
-     "t": "Courts in Egypt and Israel trained young scribes."
+     "t": "Courts in Egypt and Israel trained young scribes.",
+     "src": "bsb-proverbs-1"
     }
    ],
    "customs": [
     {
      "h": "The city gate",
-     "t": "Elders judged and traded at the gate."
+     "t": "Elders judged and traded at the gate.",
+     "src": "tobd-WaterGate"
     },
     {
      "h": "Garland and pendant",
-     "t": "Signs of honor worn on head and neck."
+     "t": "Signs of honor worn on head and neck.",
+     "src": "bsb-proverbs-1"
     }
    ],
    "archaeology": [
     {
      "h": "The City of David",
-     "t": "The ridge south of the Temple Mount was Solomon’s Jerusalem."
+     "t": "The ridge south of the Temple Mount was Solomon’s Jerusalem.",
+     "src": "tobd-DavidCityof"
     },
     {
      "h": "Egyptian instructions",
-     "t": "Egypt’s scribes also wrote a father’s teaching to his son, centuries before Solomon."
+     "t": "Egypt’s scribes also wrote a father’s teaching to his son, centuries before Solomon.",
+     "src": "tobd-EgyptEgyptian"
     }
    ],
    "discussion": "Wisdom calls out in the busiest places, and the danger is not that she is hard to find but that people will not listen. Where am I hearing wisdom right now that I would rather not hear?",
@@ -307,6 +313,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_10th_century_Stepped_Stone_Structure-ViewC_(3782447127).jpg",
    "caption": "The Stepped Stone Structure on the east slope of the City of David, the oldest part of Jerusalem. Many archaeologists date it to the 10th or 9th century BC, the age of David and Solomon, though the dating is debated.",
    "credit": "Photo: Wikimedia Commons, CC BY-SA 2.0"
+  },
+  "src": {
+   "author": "tobd-ProverbsBookof",
+   "audience": "tobd-ProverbsBookof",
+   "timelineImmediate": "bsb-proverbs-1",
+   "timelineBible": "bsb-proverbs-1",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-deuteronomy-6"
   }
  }
 }

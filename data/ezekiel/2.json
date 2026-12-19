@@ -124,31 +124,37 @@
    "history": [
     {
      "h": "A divided people",
-     "t": "Some exiles expected a quick return home, encouraged by false prophets (Jeremiah 29:8-9)."
+     "t": "Some exiles expected a quick return home, encouraged by false prophets (Jeremiah 29:8-9).",
+     "src": "bsb-jeremiah-29"
     },
     {
      "h": "Letters from Jerusalem",
-     "t": "Jeremiah wrote to the exiles to settle in Babylon for seventy years (Jeremiah 29:4-10)."
+     "t": "Jeremiah wrote to the exiles to settle in Babylon for seventy years (Jeremiah 29:4-10).",
+     "src": "tobd-HebrewsLettertothe"
     }
    ],
    "customs": [
     {
      "h": "Scrolls",
-     "t": "Rolled sheets of leather or papyrus, usually written on one side."
+     "t": "Rolled sheets of leather or papyrus, usually written on one side.",
+     "src": "tobd-Writing"
     },
     {
      "h": "A prophet’s call",
-     "t": "Prophets told the story of their call to show they were sent."
+     "t": "Prophets told the story of their call to show they were sent.",
+     "src": "tobd-ProphetProphetess"
     },
     {
      "h": "Standing to receive",
-     "t": "A servant stood to hear his master’s command."
+     "t": "A servant stood to hear his master’s command.",
+     "src": "bsb-ezekiel-2"
     }
    ],
    "archaeology": [
     {
      "h": "Judeans in Babylonia",
-     "t": "Cuneiform tablets from ‘Al-Yahudu’ (‘Judah-town’) record Judean exiles farming and trading in Babylonia in the 6th-5th centuries BC."
+     "t": "Cuneiform tablets from ‘Al-Yahudu’ (‘Judah-town’) record Judean exiles farming and trading in Babylonia in the 6th-5th centuries BC.",
+     "src": "wiki-Babylonian_captivity"
     },
     {
      "h": "Ancient scrolls",
@@ -217,6 +223,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Yahudu_Tablets2.jpg",
    "caption": "Clay tablets from Al-Yahudu, ‘the town of Judah’ in Babylonia (Bible Lands Museum, Jerusalem). They record the rents, loans and sales of Judean exiles and their children from 572 BC on, many with names ending in -yahu. God sent Ezekiel to these people: “I am sending you to the Israelites, to a rebellious nation” (Ezekiel 2:3).",
    "credit": "Photo: עמית אבידן, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-2",
+   "timelineBible": "bsb-ezekiel-2",
+   "setting": "tobd-EzekielBookof",
+   "custom": "bsb-ezekiel-2"
   }
  }
 }

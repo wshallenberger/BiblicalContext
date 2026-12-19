@@ -156,21 +156,25 @@
    "history": [
     {
      "h": "Exile",
-     "t": "The taunt “Where is their God?”"
+     "t": "The taunt “Where is their God?”",
+     "src": "bsb-psalms-115"
     },
     {
      "h": "Passover Hallel",
-     "t": "Sung after the meal."
+     "t": "Sung after the meal.",
+     "src": "tobd-Hallel"
     }
    ],
    "customs": [
     {
      "h": "Making idols",
-     "t": "Wood overlaid with metal."
+     "t": "Wood overlaid with metal.",
+     "src": "tobd-IdolsIdolatry"
     },
     {
      "h": "Call and response",
-     "t": "Leader and choir."
+     "t": "Leader and choir.",
+     "src": "bsb-psalms-115"
     }
    ],
    "archaeology": [
@@ -180,7 +184,8 @@
     },
     {
      "h": "The “mouth opening” ritual",
-     "t": "Mesopotamian texts describe a rite to bring a new statue to life by washing and opening its mouth."
+     "t": "Mesopotamian texts describe a rite to bring a new statue to life by washing and opening its mouth.",
+     "src": "wiki-Opening_of_the_mouth_ceremony"
     }
    ],
    "discussion": "“Those who make them become like them” (v.8). What do I give my attention and trust to, and how is it shaping me?",
@@ -243,6 +248,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_10th_century_Stepped_Stone_Structure-ViewC_(3782447127).jpg",
    "caption": "The Stepped Stone Structure on the City of David, the hill David captured and made his capital (2 Samuel 5:6-9). Many archaeologists date it to the 10th or 9th century BC; the dating is debated.",
    "credit": "Photo: Wikimedia Commons, CC BY-SA 2.0"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-115",
+   "timelineBible": "bsb-psalms-115",
+   "setting": "tobd-Jerusalem",
+   "custom": "tobd-IdolsIdolatry"
   }
  }
 }

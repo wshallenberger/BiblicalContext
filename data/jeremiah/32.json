@@ -260,25 +260,30 @@
    "history": [
     {
      "h": "The tenth year of Zedekiah",
-     "t": "The second year of the siege."
+     "t": "The second year of the siege.",
+     "src": "tobd-Zedekiah"
     },
     {
      "h": "Anathoth occupied",
-     "t": "The town lay in the Babylonian-held countryside."
+     "t": "The town lay in the Babylonian-held countryside.",
+     "src": "tobd-AnathothPerson"
     }
    ],
    "customs": [
     {
      "h": "Kinsman-redeemer",
-     "t": "The nearest relative bought land to keep it in the clan."
+     "t": "The nearest relative bought land to keep it in the clan.",
+     "src": "tobd-Kinsman"
     },
     {
      "h": "Double deeds",
-     "t": "A sealed copy and an open copy."
+     "t": "A sealed copy and an open copy.",
+     "src": "bsb-jeremiah-32"
     },
     {
      "h": "Weighing silver",
-     "t": "Payment by weight before coinage."
+     "t": "Payment by weight before coinage.",
+     "src": "tobd-MoneyChanger"
     }
    ],
    "archaeology": [
@@ -288,7 +293,8 @@
     },
     {
      "h": "Scrolls in jars",
-     "t": "The Dead Sea Scrolls were stored in clay jars."
+     "t": "The Dead Sea Scrolls were stored in clay jars.",
+     "src": "tobd-DeadSeaScrolls"
     }
    ],
    "discussion": "Jeremiah spent real silver on a promise he would not live to see kept. What would it look like for me to act on God’s promise when the facts look bad?",
@@ -375,6 +381,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Environs_of_Jerusalem._Anathoth,_home_of_Jeremiah_LOC_matpc.12314.jpg",
    "caption": "Anathoth (Anata), Jeremiah’s home village, in the early 20th century (Matson Collection). “So I bought the field in Anathoth from my cousin Hanamel, and I weighed out seventeen shekels of silver” (Jeremiah 32:9).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-32",
+   "timelineBible": "bsb-jeremiah-32",
+   "setting": "tobd-JeremiahBookof",
+   "custom": "bsb-leviticus-25"
   }
  }
 }

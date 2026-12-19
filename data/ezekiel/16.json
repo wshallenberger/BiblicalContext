@@ -336,31 +336,37 @@
    "history": [
     {
      "h": "The Jebusite city",
-     "t": "David captured Jerusalem from the Jebusites about 1000 BC (2 Samuel 5:6-9)."
+     "t": "David captured Jerusalem from the Jebusites about 1000 BC (2 Samuel 5:6-9).",
+     "src": "tobd-JebusJebusite"
     },
     {
      "h": "Foreign alliances",
-     "t": "Judah’s kings sought help from Assyria (Ahaz), Babylon (Hezekiah’s envoys) and Egypt (Zedekiah)."
+     "t": "Judah’s kings sought help from Assyria (Ahaz), Babylon (Hezekiah’s envoys) and Egypt (Zedekiah).",
+     "src": "bsb-ezekiel-16"
     }
    ],
    "customs": [
     {
      "h": "Care of a newborn",
-     "t": "Cutting the cord, washing, salting and swaddling."
+     "t": "Cutting the cord, washing, salting and swaddling.",
+     "src": "bsb-ezekiel-16"
     },
     {
      "h": "Spreading the cloak",
-     "t": "A sign of marriage."
+     "t": "A sign of marriage.",
+     "src": "bsb-ezekiel-16"
     },
     {
      "h": "Bridal jewellery",
-     "t": "Bracelets, necklaces, nose rings and a crown."
+     "t": "Bracelets, necklaces, nose rings and a crown.",
+     "src": "bsb-ezekiel-16"
     }
    ],
    "archaeology": [
     {
      "h": "Ketef Hinnom amulets",
-     "t": "Two tiny silver scrolls from about 600 BC, found in tombs above the Hinnom Valley, carry the priestly blessing of Numbers 6:24-26."
+     "t": "Two tiny silver scrolls from about 600 BC, found in tombs above the Hinnom Valley, carry the priestly blessing of Numbers 6:24-26.",
+     "src": "wiki-Ketef_Hinnom_scrolls"
     },
     {
      "h": "Jewellery of Judah",
@@ -471,6 +477,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gihon_Spring_IMG_5895.JPG",
    "caption": "The Gihon spring below the City of David, Jerusalem’s one source of running water, where Solomon was anointed king. God tells Jerusalem how He cared for her as a bride: “Then I bathed you with water, rinsed off your blood, and anointed you with oil” (Ezekiel 16:9).",
    "credit": "Photo: Deror_avi, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-16",
+   "timelineBible": "bsb-ezekiel-16",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-ruth-3"
   }
  }
 }

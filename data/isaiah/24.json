@@ -176,21 +176,25 @@
    "history": [
     {
      "h": "The Isaiah Apocalypse",
-     "t": "Chapters 24-27, about the end of all things."
+     "t": "Chapters 24-27, about the end of all things.",
+     "src": "tobd-IsaiahBookof"
     },
     {
      "h": "Its date",
-     "t": "Debated, from Isaiah’s day to after the exile."
+     "t": "Debated, from Isaiah’s day to after the exile.",
+     "src": "tobd-DateDatePalm"
     }
    ],
    "customs": [
     {
      "h": "Gleaning",
-     "t": "The few olives left on a beaten tree."
+     "t": "The few olives left on a beaten tree.",
+     "src": "tobd-GleanGleaning"
     },
     {
      "h": "The elders",
-     "t": "Leaders who sat with the king."
+     "t": "Leaders who sat with the king.",
+     "src": "tobd-Elder"
     }
    ],
    "archaeology": [
@@ -265,6 +269,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Harvesting_olives_LOC_matpc.18895.jpg",
    "caption": "Harvesting olives in the land of Israel, 1938 (Matson Collection). The trees were beaten with poles and the few olives left were gleaned by the poor: “like a harvested olive tree, like a gleaning after a grape harvest” (Isaiah 24:13).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-24",
+   "timelineBible": "bsb-isaiah-24",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "bsb-genesis-9"
   }
  }
 }

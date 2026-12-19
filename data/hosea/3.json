@@ -108,21 +108,25 @@
     },
     {
      "h": "The divided kingdom",
-     "t": "The northern tribes rejected David’s line at Shechem about 930 BC (1 Kings 12:16)."
+     "t": "The northern tribes rejected David’s line at Shechem about 930 BC (1 Kings 12:16).",
+     "src": "tobd-KingdomofGodKingdomofHeaven"
     }
    ],
    "customs": [
     {
      "h": "Price of a slave",
-     "t": "About thirty shekels of silver."
+     "t": "About thirty shekels of silver.",
+     "src": "tobd-SlaveSlavery"
     },
     {
      "h": "Raisin cakes",
-     "t": "Offered in fertility worship."
+     "t": "Offered in fertility worship.",
+     "src": "tobd-RaisinCake"
     },
     {
      "h": "Pillars and ephods",
-     "t": "Objects used in worship and divination."
+     "t": "Objects used in worship and divination.",
+     "src": "tobd-EphodGarment"
     }
    ],
    "archaeology": [
@@ -193,6 +197,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barley_(Hordeum).jpg",
    "caption": "Wild barley growing beside a vineyard in Israel (2022). Hosea paid part of Gomer’s price in barley: “So I bought her for fifteen shekels of silver and a homer and a lethech of barley” (Hosea 3:2).",
    "credit": "Photo: Davidbena, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-HoseaBookof",
+   "audience": "tobd-HoseaBookof",
+   "timelineImmediate": "bsb-hosea-3",
+   "timelineBible": "bsb-hosea-3",
+   "setting": "tobd-Samaria",
+   "custom": "bsb-exodus-21"
   }
  }
 }

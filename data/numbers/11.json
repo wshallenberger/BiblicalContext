@@ -224,21 +224,25 @@
    "history": [
     {
      "h": "Three days out",
-     "t": "The complaints began almost at once."
+     "t": "The complaints began almost at once.",
+     "src": "bsb-numbers-11"
     },
     {
      "h": "The mixed multitude",
-     "t": "Many non-Israelites left Egypt with Israel."
+     "t": "Many non-Israelites left Egypt with Israel.",
+     "src": "tobd-MixedMarriage"
     }
    ],
    "customs": [
     {
      "h": "Egypt’s food",
-     "t": "Fish, onions, leeks and garlic were common fare."
+     "t": "Fish, onions, leeks and garlic were common fare.",
+     "src": "tobd-EgyptEgyptian"
     },
     {
      "h": "Catching quail",
-     "t": "Egyptians netted migrating quail on the coast."
+     "t": "Egyptians netted migrating quail on the coast.",
+     "src": "bsb-numbers-11"
     }
    ],
    "archaeology": [
@@ -248,7 +252,8 @@
     },
     {
      "h": "Graves of Craving",
-     "t": "Its location is unknown, a few days from Sinai."
+     "t": "Its location is unknown, a few days from Sinai.",
+     "src": "wiki-Kibroth_Hattaavah"
     }
    ],
    "discussion": "The people forgot slavery and remembered only the food. What do I romanticize about the life God brought me out of?",
@@ -338,6 +343,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Coturnix_coturnix,_Fraunberg,_Bayern,_Deutschland_2,_Ausschnitt.jpg",
    "caption": "A common quail (Coturnix coturnix). Quail migrate across Sinai each spring and autumn, flying low and landing exhausted. God sent a wind that “drove in quail from the sea” (Numbers 11:31).",
    "credit": "Photo: christoph_moning (iNaturalist), CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-11",
+   "timelineBible": "bsb-numbers-11",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-exodus-12"
   }
  }
 }

@@ -192,35 +192,42 @@
    "history": [
     {
      "h": "The Davidic covenant",
-     "t": "The promise behind the hope of a Messiah."
+     "t": "The promise behind the hope of a Messiah.",
+     "src": "tobd-Covenant"
     },
     {
      "h": "Nathan the prophet",
-     "t": "First appears here."
+     "t": "First appears here.",
+     "src": "tobd-Nathan"
     }
    ],
    "customs": [
     {
      "h": "“House” three ways",
-     "t": "Building, household and dynasty."
+     "t": "Building, household and dynasty.",
+     "src": "tobd-HouseoftheArchives"
     },
     {
      "h": "Father and son",
-     "t": "Covenant language for God and the king."
+     "t": "Covenant language for God and the king.",
+     "src": "tobd-SonofGod"
     },
     {
      "h": "Sitting before the LORD",
-     "t": "David sits to pray (v.16)."
+     "t": "David sits to pray (v.16).",
+     "src": "tobd-LordsPrayerthe"
     }
    ],
    "archaeology": [
     {
      "h": "The Tel Dan Stele",
-     "t": "An Aramean inscription naming the ‘house of David.’"
+     "t": "An Aramean inscription naming the ‘house of David.’",
+     "src": "wiki-Tel_Dan_stele"
     },
     {
      "h": "The Mesha Stele",
-     "t": "May also refer to the house of David."
+     "t": "May also refer to the house of David.",
+     "src": "wiki-Mesha_Stele"
     }
    ],
    "discussion": "David asked, “Who am I... that You have brought me this far?” (v.16). Looking back, where has God brought me further than I could have gone myself?",
@@ -289,6 +296,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JRSLM_300116_Tel_Dan_Stele_01.jpg",
    "caption": "The Tel Dan Stele (9th century BC, Israel Museum), an Aramean inscription that mentions the ‘house of David.’ God promised, “the LORD will build a house for you” (1 Chronicles 17:10).",
    "credit": "Photo: Oren Rozen, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-chronicles-17",
+   "timelineBible": "bsb-1-chronicles-17",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-samuel-7"
   }
  }
 }

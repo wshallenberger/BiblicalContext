@@ -180,27 +180,32 @@
    "history": [
     {
      "h": "Priestly families",
-     "t": "Priests married within Israel and kept their lines."
+     "t": "Priests married within Israel and kept their lines.",
+     "src": "tobd-PriestsandLevites"
     },
     {
      "h": "Ezekiel’s temple",
-     "t": "Ezekiel 44 repeats many of these rules."
+     "t": "Ezekiel 44 repeats many of these rules.",
+     "src": "tobd-Temple"
     }
    ],
    "customs": [
     {
      "h": "Mourning signs",
-     "t": "Shaving and cutting the skin were common in grief."
+     "t": "Shaving and cutting the skin were common in grief.",
+     "src": "tobd-Mourning"
     },
     {
      "h": "Graves and impurity",
-     "t": "Touching a corpse made a person unclean for seven days."
+     "t": "Touching a corpse made a person unclean for seven days.",
+     "src": "bsb-leviticus-21"
     }
    ],
    "archaeology": [
     {
      "h": "Priestly tombs",
-     "t": "The Caiaphas family tomb in Jerusalem dates to the 1st century."
+     "t": "The Caiaphas family tomb in Jerusalem dates to the 1st century.",
+     "src": "tobd-RachelsTomb"
     },
     {
      "h": "Ossuaries",
@@ -269,6 +274,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hebron_Cave_of_the_Patriarchs.jpg",
    "caption": "The Cave of the Patriarchs in Hebron, where Abraham buried his dead. Ordinary priests could mourn close family, but the high priest “must not go near any dead body” (Leviticus 21:11).",
    "credit": "Photo: Djampa, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-LeviticusBookof",
+   "audience": "tobd-LeviticusBookof",
+   "timelineImmediate": "bsb-leviticus-21",
+   "timelineBible": "bsb-leviticus-21",
+   "setting": "tobd-LeviticusBookof",
+   "custom": "bsb-leviticus-21"
   }
  }
 }

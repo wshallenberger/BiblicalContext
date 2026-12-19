@@ -152,27 +152,32 @@
     },
     {
      "h": "701 BC",
-     "t": "Sennacherib took Lachish and many towns of Judah."
+     "t": "Sennacherib took Lachish and many towns of Judah.",
+     "src": "tobd-Sennacherib"
     }
    ],
    "customs": [
     {
      "h": "Wordplay",
-     "t": "Town names turned into warnings."
+     "t": "Town names turned into warnings.",
+     "src": "bsb-micah-1"
     },
     {
      "h": "Barefoot and naked",
-     "t": "The look of a captive or a mourner."
+     "t": "The look of a captive or a mourner.",
+     "src": "bsb-micah-1"
     },
     {
      "h": "Shaved heads",
-     "t": "A sign of grief."
+     "t": "A sign of grief.",
+     "src": "tobd-CoveringoftheHead"
     }
    ],
    "archaeology": [
     {
      "h": "Lachish reliefs",
-     "t": "Sennacherib’s palace reliefs show the siege and capture of Lachish."
+     "t": "Sennacherib’s palace reliefs show the siege and capture of Lachish.",
+     "src": "wiki-Lachish_reliefs"
     },
     {
      "h": "Siege ramp",
@@ -301,6 +306,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lachish_Relief,_British_Museum.jpg",
    "caption": "Families of Lachish leave their town with their belongings after the Assyrian siege of 701 BC: part of the Lachish reliefs from Sennacherib’s palace at Nineveh (British Museum). Micah’s home lay close by. “Harness your chariot horses, O dweller of Lachish” (Micah 1:13).",
    "credit": "Photo: Mike Peel, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-MicahBookof",
+   "audience": "tobd-MicahBookof",
+   "timelineImmediate": "bsb-micah-1",
+   "timelineBible": "bsb-micah-1",
+   "setting": "tobd-MicahBookof",
+   "custom": "bsb-2-samuel-1"
   }
  }
 }

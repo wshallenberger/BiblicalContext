@@ -208,21 +208,25 @@
    "history": [
     {
      "h": "Outcasts",
-     "t": "The very poor lived in caves and ate desert plants."
+     "t": "The very poor lived in caves and ate desert plants.",
+     "src": "tobd-Outcast"
     },
     {
      "h": "Sheep dogs",
-     "t": "Working animals, ranked low."
+     "t": "Working animals, ranked low.",
+     "src": "bsb-job-30"
     }
    ],
    "customs": [
     {
      "h": "Mocking songs",
-     "t": "Taunt-songs about a fallen man."
+     "t": "Taunt-songs about a fallen man.",
+     "src": "tobd-SongofSolomon"
     },
     {
      "h": "Jackals and ostriches",
-     "t": "Pictures of lament."
+     "t": "Pictures of lament.",
+     "src": "tobd-JackalsWell"
     }
    ],
    "archaeology": [
@@ -295,6 +299,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Struthio_camelus_portrait_Whipsnade_Zoo.jpg",
    "caption": "An ostrich. The ostrich of Job 39:13-18 leaves her eggs in the sand, yet “laughs at the horse and its rider.” The Arabian ostrich lived in these deserts until the 20th century.",
    "credit": "Photo: William Warby, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-30",
+   "timelineBible": "bsb-job-30",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-micah-1"
   }
  }
 }

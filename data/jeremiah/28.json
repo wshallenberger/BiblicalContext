@@ -152,31 +152,37 @@
    "history": [
     {
      "h": "Hopes of a short exile",
-     "t": "Many expected Jehoiachin and the vessels back soon."
+     "t": "Many expected Jehoiachin and the vessels back soon.",
+     "src": "bsb-jeremiah-28"
     },
     {
      "h": "Two months",
-     "t": "From the fifth month to the seventh, Hananiah’s word was tested."
+     "t": "From the fifth month to the seventh, Hananiah’s word was tested.",
+     "src": "bsb-jeremiah-28"
     }
    ],
    "customs": [
     {
      "h": "The messenger formula",
-     "t": "‘This is what the LORD says’ opened a prophet’s speech."
+     "t": "‘This is what the LORD says’ opened a prophet’s speech.",
+     "src": "tobd-Messenger"
     },
     {
      "h": "Public debate",
-     "t": "Prophets faced each other before the crowd."
+     "t": "Prophets faced each other before the crowd.",
+     "src": "bsb-jeremiah-28"
     },
     {
      "h": "Amen",
-     "t": "Jeremiah’s wish that the good news were true."
+     "t": "Jeremiah’s wish that the good news were true.",
+     "src": "tobd-Amen"
     }
    ],
    "archaeology": [
     {
      "h": "Gibeon",
-     "t": "Excavations at el-Jib found a great pool and jar handles stamped with the town’s name."
+     "t": "Excavations at el-Jib found a great pool and jar handles stamped with the town’s name.",
+     "src": "tobd-GibeonGibeonites"
     },
     {
      "h": "The ration tablets",
@@ -269,6 +275,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_steps_that_led_to_the_Second_Temple,_and_now_to_The_Dome_of_the_Rock_(10805218213).jpg",
    "caption": "Steps on the Temple Mount in Jerusalem. The two prophets faced each other in the temple: Hananiah spoke “in the house of the LORD in the presence of the priests and all the people” (Jeremiah 28:1).",
    "credit": "Photo: Jorge Láscar, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-28",
+   "timelineBible": "bsb-jeremiah-28",
+   "setting": "tobd-JeremiahBookof",
+   "custom": "bsb-deuteronomy-18"
   }
  }
 }

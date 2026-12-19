@@ -200,25 +200,30 @@
    "history": [
     {
      "h": "The incense road",
-     "t": "Camel caravans from Arabia to the Mediterranean."
+     "t": "Camel caravans from Arabia to the Mediterranean.",
+     "src": "tobd-Incense"
     },
     {
      "h": "Kue and Egypt",
-     "t": "Kue was Cilicia in south-east Turkey, a source of horses."
+     "t": "Kue was Cilicia in south-east Turkey, a source of horses.",
+     "src": "tobd-Kue"
     }
    ],
    "customs": [
     {
      "h": "Royal riddles",
-     "t": "A way to test a ruler’s wisdom."
+     "t": "A way to test a ruler’s wisdom.",
+     "src": "bsb-1-kings-10"
     },
     {
      "h": "Gifts between rulers",
-     "t": "Gold and spices sealed agreements."
+     "t": "Gold and spices sealed agreements.",
+     "src": "bsb-1-kings-10"
     },
     {
      "h": "Lion thrones",
-     "t": "The lion as a royal symbol."
+     "t": "The lion as a royal symbol.",
+     "src": "tobd-LionoftheTribeofJudah"
     }
    ],
    "archaeology": [
@@ -228,7 +233,8 @@
     },
     {
      "h": "Ivory furniture",
-     "t": "Ivory inlays like those at Samaria decorated royal furniture."
+     "t": "Ivory inlays like those at Samaria decorated royal furniture.",
+     "src": "tobd-Furniture"
     }
    ],
    "discussion": "The queen came a long way to hear wisdom (v.1); Jesus says someone greater is here. How much effort do I give to listening to Him?",
@@ -317,6 +323,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gulf_of_Aqaba_1.JPG",
    "caption": "The Gulf of Aqaba at the head of the Red Sea (2007), near Ezion-geber where Solomon’s fleet was based. The ships of Tarshish came home “bearing gold, silver, ivory, apes, and peacocks” (1 Kings 10:22).",
    "credit": "Photo: Little Savage, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-kings-10",
+   "timelineBible": "bsb-1-kings-10",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-genesis-49"
   }
  }
 }

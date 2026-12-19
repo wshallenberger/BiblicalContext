@@ -136,35 +136,42 @@
    "history": [
     {
      "h": "The flight to Egypt",
-     "t": "The last organised group left Judah."
+     "t": "The last organised group left Judah.",
+     "src": "tobd-EgyptEgyptian"
     },
     {
      "h": "Nebuchadnezzar in Egypt",
-     "t": "A fragmentary Babylonian text records a campaign against Egypt in his thirty-seventh year, 568-567 BC."
+     "t": "A fragmentary Babylonian text records a campaign against Egypt in his thirty-seventh year, 568-567 BC.",
+     "src": "tobd-NebuchadnezzarNebuchadrezzar"
     }
    ],
    "customs": [
     {
      "h": "Brick pavements",
-     "t": "Platforms of mud brick stood before public buildings."
+     "t": "Platforms of mud brick stood before public buildings.",
+     "src": "tobd-BrickBrickKiln"
     },
     {
      "h": "Royal pavilions",
-     "t": "A conqueror set up his throne and canopy at the gate."
+     "t": "A conqueror set up his throne and canopy at the gate.",
+     "src": "tobd-Pavilion"
     },
     {
      "h": "Obelisks",
-     "t": "Tall stone pillars sacred to the sun god."
+     "t": "Tall stone pillars sacred to the sun god.",
+     "src": "tobd-BlackObelisk"
     }
    ],
    "archaeology": [
     {
      "h": "Tell Defenneh",
-     "t": "Flinders Petrie excavated the fort in 1886 and found a large brick platform before it, in a building local people called ‘the palace of the Jew’s daughter.’"
+     "t": "Flinders Petrie excavated the fort in 1886 and found a large brick platform before it, in a building local people called ‘the palace of the Jew’s daughter.’",
+     "src": "wiki-Tahpanhes"
     },
     {
      "h": "Heliopolis",
-     "t": "One obelisk of Senusret I, already 1,300 years old in Jeremiah’s day, still stands there."
+     "t": "One obelisk of Senusret I, already 1,300 years old in Jeremiah’s day, still stands there.",
+     "src": "tobd-Heliopolis"
     }
    ],
    "discussion": "When Jeremiah’s message was unwelcome they questioned his motives (vv.2-3). How do I react to people who tell me what I do not want to hear?",
@@ -254,6 +261,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Obelisk_at_Heliopolis.jpg",
    "caption": "The obelisk of Senusret I at Heliopolis, near Cairo, in a photograph of about 1899. It stood before the temple of the sun god and was already ancient in Jeremiah’s day. “He will demolish the sacred pillars of the temple of the sun in the land of Egypt” (Jeremiah 43:13).",
    "credit": "British Library, from F. C. Penfield, Present-Day Egypt (1899), public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-43",
+   "timelineBible": "bsb-jeremiah-43",
+   "setting": "tobd-Tahpanhes",
+   "custom": "bsb-jeremiah-43"
   }
  }
 }

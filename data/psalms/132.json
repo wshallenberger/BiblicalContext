@@ -157,27 +157,32 @@
    "history": [
     {
      "h": "The ark at Kiriath-jearim",
-     "t": "Twenty years."
+     "t": "Twenty years.",
+     "src": "tobd-ArkoftheCovenant"
     },
     {
      "h": "David brings it up",
-     "t": "With dancing (2 Samuel 6)."
+     "t": "With dancing (2 Samuel 6).",
+     "src": "tobd-David"
     }
    ],
    "customs": [
     {
      "h": "The ark as footstool",
-     "t": "God’s throne on earth."
+     "t": "God’s throne on earth.",
+     "src": "tobd-Footstool"
     },
     {
      "h": "A lamp for the king",
-     "t": "A dynasty that endures."
+     "t": "A dynasty that endures.",
+     "src": "tobd-LampLampstand"
     }
    ],
    "archaeology": [
     {
      "h": "Kiriath-jearim excavations",
-     "t": "Recent digs at Tel Qiryat Yearim found a large raised platform from the 8th century BC."
+     "t": "Recent digs at Tel Qiryat Yearim found a large raised platform from the 8th century BC.",
+     "src": "tobd-KiriathJearim"
     },
     {
      "h": "Processional psalms",
@@ -269,6 +274,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_Mount_(Aerial_view,_2007)_01.jpg",
    "caption": "The Temple Mount in Jerusalem. “This is My resting place forever and ever; here I will dwell, for I have desired this home” (Psalm 132:14).",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-132",
+   "timelineBible": "bsb-psalms-132",
+   "setting": "tobd-PsalmsBookof",
+   "custom": "bsb-1-samuel-7"
   }
  }
 }

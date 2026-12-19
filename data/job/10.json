@@ -172,21 +172,25 @@
    "history": [
     {
      "h": "Potters",
-     "t": "Every town had potters shaping clay on wheels."
+     "t": "Every town had potters shaping clay on wheels.",
+     "src": "tobd-Pottery"
     },
     {
      "h": "Ideas of birth",
-     "t": "Milk and cheese described a child forming."
+     "t": "Milk and cheese described a child forming.",
+     "src": "tobd-VirginBirthofJesus"
     }
    ],
    "customs": [
     {
      "h": "Cheese making",
-     "t": "Milk curdled in skins was a staple of herders."
+     "t": "Milk curdled in skins was a staple of herders.",
+     "src": "tobd-Cheese"
     },
     {
      "h": "Sheol",
-     "t": "The land of darkness below."
+     "t": "The land of darkness below.",
+     "src": "tobd-Sheol"
     }
    ],
    "archaeology": [
@@ -255,6 +259,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dead_Sea_shore.jpg",
    "caption": "The Dead Sea shore between Ein Bokek and Neve Zohar. “I have become like dust and ashes” (Job 30:19).",
    "credit": "Photo: Tiia Monto, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-10",
+   "timelineBible": "bsb-job-10",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-genesis-2"
   }
  }
 }

@@ -193,35 +193,42 @@
    "history": [
     {
      "h": "Gad the prophet",
-     "t": "David’s seer since his outlaw years."
+     "t": "David’s seer since his outlaw years.",
+     "src": "tobd-GadPerson"
     },
     {
      "h": "Araunah the Jebusite",
-     "t": "Owner of the threshing floor."
+     "t": "Owner of the threshing floor.",
+     "src": "tobd-Araunah"
     },
     {
      "h": "The temple site",
-     "t": "Later Mount Moriah, the temple mount."
+     "t": "Later Mount Moriah, the temple mount.",
+     "src": "tobd-Temple"
     }
    ],
    "customs": [
     {
      "h": "The census",
-     "t": "Counting men for war and taxes."
+     "t": "Counting men for war and taxes.",
+     "src": "tobd-Census"
     },
     {
      "h": "The threshing floor",
-     "t": "High, windy ground for winnowing."
+     "t": "High, windy ground for winnowing.",
+     "src": "bsb-2-samuel-24"
     },
     {
      "h": "Buying a holy place",
-     "t": "David paid the full price."
+     "t": "David paid the full price.",
+     "src": "bsb-2-samuel-24"
     }
    ],
    "archaeology": [
     {
      "h": "The Temple Mount",
-     "t": "The platform above the City of David."
+     "t": "The platform above the City of David.",
+     "src": "tobd-Temple"
     },
     {
      "h": "Threshing floors",
@@ -331,6 +338,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
    "caption": "The Temple Mount from the south (2013), the hill above the City of David. Here, by tradition, was the threshing floor of Araunah, which David bought; Solomon later built the temple on “Mount Moriah…on the threshing floor of Ornan the Jebusite” (2 Chronicles 3:1).",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-samuel-24",
+   "timelineBible": "bsb-2-samuel-24",
+   "setting": "tobd-SamuelBooksofFirstandSecond",
+   "custom": "bsb-exodus-30"
   }
  }
 }

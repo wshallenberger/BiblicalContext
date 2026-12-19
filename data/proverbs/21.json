@@ -208,31 +208,37 @@
    "history": [
     {
      "h": "Irrigation",
-     "t": "Water was led to fields in channels."
+     "t": "Water was led to fields in channels.",
+     "src": "bsb-proverbs-21"
     },
     {
      "h": "Chariot armies",
-     "t": "Solomon kept 1,400 chariots."
+     "t": "Solomon kept 1,400 chariots.",
+     "src": "tobd-Chariot"
     }
    ],
    "customs": [
     {
      "h": "Flat roofs",
-     "t": "Used for sleeping, storage and prayer."
+     "t": "Used for sleeping, storage and prayer.",
+     "src": "bsb-proverbs-21"
     },
     {
      "h": "Sacrifice",
-     "t": "Worthless without justice."
+     "t": "Worthless without justice.",
+     "src": "bsb-proverbs-21"
     }
    ],
    "archaeology": [
     {
      "h": "Stables at Megiddo",
-     "t": "Pillared buildings at Megiddo were long thought to be Solomon’s stables; their purpose is debated."
+     "t": "Pillared buildings at Megiddo were long thought to be Solomon’s stables; their purpose is debated.",
+     "src": "wiki-Tel_Megiddo"
     },
     {
      "h": "Royal inscriptions",
-     "t": "Assyrian kings boasted of their chariots and horses."
+     "t": "Assyrian kings boasted of their chariots and horses.",
+     "src": "tobd-Inscriptions"
     }
    ],
    "discussion": "“Victory is of the LORD” (v.31), yet the horse is still prepared for battle. How do I prepare well without trusting in my preparations?",
@@ -299,6 +305,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AERIAL_VIEW_OF_TEL_MEGIDDO_(7723470910).jpg",
    "caption": "The mound of Megiddo above the Jezreel Valley. Solomon fortified Megiddo, Hazor and Gezer (1 Kings 9:15), and his officers ran the kingdom from towns like these.",
    "credit": "Photo: Israel Tourism, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ProverbsBookof",
+   "audience": "tobd-ProverbsBookof",
+   "timelineImmediate": "bsb-proverbs-21",
+   "timelineBible": "bsb-proverbs-21",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-1-kings-10"
   }
  }
 }

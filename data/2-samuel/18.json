@@ -216,25 +216,30 @@
    "history": [
     {
      "h": "The forest of Ephraim",
-     "t": "Wooded hill country east of the Jordan."
+     "t": "Wooded hill country east of the Jordan.",
+     "src": "tobd-EphraimForestof"
     },
     {
      "h": "Absalom’s pillar",
-     "t": "In the King’s Valley near Jerusalem."
+     "t": "In the King’s Valley near Jerusalem.",
+     "src": "tobd-Absalom"
     }
    ],
    "customs": [
     {
      "h": "The royal mule",
-     "t": "Ridden by princes and kings."
+     "t": "Ridden by princes and kings.",
+     "src": "bsb-2-samuel-18"
     },
     {
      "h": "A heap of stones",
-     "t": "The burial of an enemy or criminal."
+     "t": "The burial of an enemy or criminal.",
+     "src": "bsb-2-samuel-18"
     },
     {
      "h": "Runners",
-     "t": "Messengers carried news from the battle."
+     "t": "Messengers carried news from the battle.",
+     "src": "bsb-2-samuel-18"
     }
    ],
    "archaeology": [
@@ -326,6 +331,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ajloun_forests_JO_2.jpg",
    "caption": "Oak and pine woodland in the Ajloun hills of Gilead, east of the Jordan (2013). The battle was fought in “the forest of Ephraim” there, “that day the forest devoured more people than the sword” (2 Samuel 18:8).",
    "credit": "Photo: Freedom’s Falcon, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-samuel-18",
+   "timelineBible": "bsb-2-samuel-18",
+   "setting": "tobd-SamuelBooksofFirstandSecond",
+   "custom": "bsb-1-kings-1"
   }
  }
 }

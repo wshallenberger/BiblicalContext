@@ -156,31 +156,37 @@
    "history": [
     {
      "h": "Joshua son of Nun",
-     "t": "An Ephraimite, Moses’ assistant for forty years."
+     "t": "An Ephraimite, Moses’ assistant for forty years.",
+     "src": "tobd-JoshuaPerson"
     },
     {
      "h": "The eastern tribes",
-     "t": "Reuben, Gad and half of Manasseh had land east of the Jordan."
+     "t": "Reuben, Gad and half of Manasseh had land east of the Jordan.",
+     "src": "tobd-Palestine"
     }
    ],
    "customs": [
     {
      "h": "Three days",
-     "t": "A set time to prepare before a great act."
+     "t": "A set time to prepare before a great act.",
+     "src": "bsb-joshua-1"
     },
     {
      "h": "Meditating aloud",
-     "t": "Reading was usually done aloud, even alone."
+     "t": "Reading was usually done aloud, even alone.",
+     "src": "bsb-joshua-1"
     }
    ],
    "archaeology": [
     {
      "h": "Late Bronze Canaan",
-     "t": "Canaan was a land of small city-states under Egyptian influence."
+     "t": "Canaan was a land of small city-states under Egyptian influence.",
+     "src": "tobd-CanaanCanaanite"
     },
     {
      "h": "The Amarna letters",
-     "t": "Letters from Canaanite kings to Egypt describe the land in the 14th century BC."
+     "t": "Letters from Canaanite kings to Egypt describe the land in the 14th century BC.",
+     "src": "tobd-AmarnaTablets"
     }
    ],
    "discussion": "God’s courage came with His word: “meditate on it day and night.” What is one way I could keep God’s word in my mouth this week?",
@@ -265,6 +271,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cedars_of_God_(Lebanon_cedar_forest),_Lebanon.jpg",
    "caption": "The Cedars of God in the mountains of Lebanon (2008). God promised Joshua land “from the wilderness and Lebanon to the great River Euphrates” (Joshua 1:4).",
    "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JoshuaBookof",
+   "audience": "tobd-JoshuaBookof",
+   "timelineImmediate": "bsb-joshua-1",
+   "timelineBible": "bsb-joshua-1",
+   "setting": "tobd-JoshuaBookof",
+   "custom": "bsb-exodus-17"
   }
  }
 }

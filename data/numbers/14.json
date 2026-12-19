@@ -264,31 +264,37 @@
    "history": [
     {
      "h": "Ten times",
-     "t": "God says they tested Him ten times (v.22)."
+     "t": "God says they tested Him ten times (v.22).",
+     "src": "bsb-numbers-14"
     },
     {
      "h": "Hormah",
-     "t": "Where the presumptuous attack was routed."
+     "t": "Where the presumptuous attack was routed.",
+     "src": "tobd-Hormah"
     }
    ],
    "customs": [
     {
      "h": "Tearing clothes",
-     "t": "A sign of grief and horror."
+     "t": "A sign of grief and horror.",
+     "src": "bsb-numbers-14"
     },
     {
      "h": "A generation",
-     "t": "Forty years, until a new one grew up."
+     "t": "Forty years, until a new one grew up.",
+     "src": "bsb-numbers-14"
     }
    ],
    "archaeology": [
     {
      "h": "Ein el-Qudeirat",
-     "t": "The best water source in northern Sinai, usually identified with Kadesh."
+     "t": "The best water source in northern Sinai, usually identified with Kadesh.",
+     "src": "wiki-Tell_el-Qudeirat"
     },
     {
      "h": "Kadesh fort",
-     "t": "A later Judean fortress stands there."
+     "t": "A later Judean fortress stands there.",
+     "src": "wiki-Kadesh_(biblical)"
     }
    ],
    "discussion": "God forgave, yet the consequences stood. How do I hold together the truth that God pardons sin and that choices still shape my life?",
@@ -375,7 +381,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Israel-2013-Ein_Avdat_02.jpg",
    "caption": "The canyon of Ein Avdat in the Negev. The next day the people tried to go up into the hill country against God’s word, and were beaten back (Numbers 14:40-45).",
-   "credit": "Godot13 / Wikimedia Commons"
+   "credit": "Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-14",
+   "timelineBible": "bsb-numbers-14",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-numbers-14"
   }
  }
 }

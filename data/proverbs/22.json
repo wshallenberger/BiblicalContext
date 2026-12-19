@@ -200,21 +200,25 @@
    "history": [
     {
      "h": "Amenemope",
-     "t": "An Egyptian instruction in thirty chapters."
+     "t": "An Egyptian instruction in thirty chapters.",
+     "src": "bsb-proverbs-22"
     },
     {
      "h": "Court scribes",
-     "t": "Trained to stand before kings."
+     "t": "Trained to stand before kings.",
+     "src": "tobd-CourtsandTrials"
     }
    ],
    "customs": [
     {
      "h": "Boundary stones",
-     "t": "Marked a family’s fields."
+     "t": "Marked a family’s fields.",
+     "src": "tobd-StonesPrecious"
     },
     {
      "h": "Pledges",
-     "t": "Even a bed could be taken."
+     "t": "Even a bed could be taken.",
+     "src": "bsb-proverbs-22"
     }
    ],
    "archaeology": [
@@ -224,7 +228,8 @@
     },
     {
      "h": "Boundary stones",
-     "t": "Inscribed boundary stones from Babylon call down curses on anyone who moves them."
+     "t": "Inscribed boundary stones from Babylon call down curses on anyone who moves them.",
+     "src": "wiki-Boundary_Stones"
     }
    ],
    "discussion": "“Train up a child in the way he should go” (v.6) is a proverb, a general truth, not a promise that never fails. What does it ask of parents, and what does it not promise?",
@@ -290,7 +295,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
    "caption": "The Temple Mount and the ridge of the City of David running south from it, seen from the air. Solomon’s palace and the Temple stood on this ridge.",
-   "credit": "Photo: Godot13 / Wikimedia Commons"
+   "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ProverbsBookof",
+   "audience": "tobd-ProverbsBookof",
+   "timelineImmediate": "bsb-proverbs-22",
+   "timelineBible": "bsb-proverbs-22",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-deuteronomy-19"
   }
  }
 }

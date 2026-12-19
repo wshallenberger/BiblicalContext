@@ -168,25 +168,30 @@
    "history": [
     {
      "h": "586 BC",
-     "t": "Babylon destroyed Jerusalem, and Edom took advantage (Psalm 137:7)."
+     "t": "Babylon destroyed Jerusalem, and Edom took advantage (Psalm 137:7).",
+     "src": "bsb-psalms-137"
     },
     {
      "h": "Edom’s fall",
-     "t": "By the 5th century BC Arab tribes had driven the Edomites from their land."
+     "t": "By the 5th century BC Arab tribes had driven the Edomites from their land.",
+     "src": "tobd-EdomEdomites"
     }
    ],
    "customs": [
     {
      "h": "Mountain strongholds",
-     "t": "Edom’s cities stood on cliffs and ridges."
+     "t": "Edom’s cities stood on cliffs and ridges.",
+     "src": "bsb-obadiah-1"
     },
     {
      "h": "Gleanings",
-     "t": "Even thieves and harvesters left something behind."
+     "t": "Even thieves and harvesters left something behind.",
+     "src": "tobd-GleanGleaning"
     },
     {
      "h": "Casting lots",
-     "t": "Conquerors divided a city’s spoil by lot."
+     "t": "Conquerors divided a city’s spoil by lot.",
+     "src": "tobd-LotsCastingof"
     }
    ],
    "archaeology": [
@@ -196,7 +201,8 @@
     },
     {
      "h": "Arad ostraca",
-     "t": "Letters from Arad around 597 BC warn of danger from Edom."
+     "t": "Letters from Arad around 597 BC warn of danger from Edom.",
+     "src": "tobd-AradPlace"
     }
    ],
    "discussion": "Edom’s sin was to stand aloof, gloat and profit when a brother suffered (v.11-14). When someone I have a quarrel with falls, how do I react?",
@@ -332,6 +338,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Petra_(Wadi_Musa)._El-Khazneh._Seen_from_cliffs_across_the_lower_Siq_LOC_matpc.03076.jpg",
    "caption": "The Khazneh at Petra, carved into the cliffs at the end of the narrow Siq, photographed from the rocks above (1920, Matson Collection). The cliffs of Edom seemed out of reach of any army. “The pride of your heart has deceived you, O dwellers in the clefts of the rocks whose habitation is the heights” (Obadiah 1:3).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ObadiahBookof",
+   "audience": "tobd-ObadiahBookof",
+   "timelineImmediate": "bsb-obadiah-1",
+   "timelineBible": "bsb-obadiah-1",
+   "setting": "tobd-ObadiahBookof",
+   "custom": "bsb-job-2"
   }
  }
 }

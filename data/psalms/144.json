@@ -145,27 +145,32 @@
    "history": [
     {
      "h": "David’s wars",
-     "t": "Victories over the Philistines and others."
+     "t": "Victories over the Philistines and others.",
+     "src": "tobd-WarsoftheLordBookofthe"
     },
     {
      "h": "A blessed land",
-     "t": "Peace and plenty."
+     "t": "Peace and plenty.",
+     "src": "bsb-psalms-144"
     }
    ],
    "customs": [
     {
      "h": "Royal training",
-     "t": "Kings trained for war."
+     "t": "Kings trained for war.",
+     "src": "bsb-psalms-144"
     },
     {
      "h": "Carved pillars",
-     "t": "Palace decoration."
+     "t": "Palace decoration.",
+     "src": "tobd-PillarofFireandCloud"
     }
    ],
    "archaeology": [
     {
      "h": "Proto-Aeolic capitals",
-     "t": "Carved stone capitals from royal buildings at Samaria, Megiddo and Ramat Rachel."
+     "t": "Carved stone capitals from royal buildings at Samaria, Megiddo and Ramat Rachel.",
+     "src": "wiki-Aeolic_order"
     },
     {
      "h": "Storehouses",
@@ -231,7 +236,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Roman_siege_ramp_seen_from_the_hilltop,_Masada_(15444361849).jpg",
    "caption": "The view down from the fortress of Masada above the Dead Sea. “He is my steadfast love and my fortress, my stronghold and my deliverer” (Psalm 144:2).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Carole Raddato, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-144",
+   "timelineBible": "bsb-psalms-144",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-samuel-22"
   }
  }
 }

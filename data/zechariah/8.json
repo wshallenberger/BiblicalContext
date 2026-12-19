@@ -176,35 +176,42 @@
    "history": [
     {
      "h": "Small Jerusalem",
-     "t": "The city had few inhabitants; Nehemiah later moved people in (Nehemiah 11:1-2)."
+     "t": "The city had few inhabitants; Nehemiah later moved people in (Nehemiah 11:1-2).",
+     "src": "tobd-Jerusalem"
     },
     {
      "h": "Diaspora",
-     "t": "Jews lived east in Babylonia and west in Egypt."
+     "t": "Jews lived east in Babylonia and west in Egypt.",
+     "src": "tobd-DiasporaoftheJews"
     }
    ],
    "customs": [
     {
      "h": "Tassels",
-     "t": "Fringes on garment corners to remember God’s commands."
+     "t": "Fringes on garment corners to remember God’s commands.",
+     "src": "bsb-zechariah-8"
     },
     {
      "h": "Elders at the gate",
-     "t": "Old men sat in public places."
+     "t": "Old men sat in public places.",
+     "src": "tobd-Elder"
     },
     {
      "h": "Feasts",
-     "t": "Times of joy with food and worship."
+     "t": "Times of joy with food and worship.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     }
    ],
    "archaeology": [
     {
      "h": "Elephantine",
-     "t": "Papyri from a Jewish colony in Egypt (5th century BC) show Jews living far to the west."
+     "t": "Papyri from a Jewish colony in Egypt (5th century BC) show Jews living far to the west.",
+     "src": "tobd-ElephantinePapyri"
     },
     {
      "h": "Jerusalem in Persian times",
-     "t": "Remains show a modest town on the City of David ridge."
+     "t": "Remains show a modest town on the City of David ridge.",
+     "src": "tobd-PersiaPersians"
     }
    ],
    "discussion": "God asks, “should it also be impossible in My eyes?” (v.6). What seems impossible to me that I need to bring to God?",
@@ -273,6 +280,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arched_street_scene_in_old_city,_Jerusalem_LOC_matpc.11797.jpg",
    "caption": "An arched street in the Old City of Jerusalem (between 1898 and 1919, Matson Collection). “And the streets of the city will be filled with boys and girls playing there” (Zechariah 8:5).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ZechariahBookof",
+   "audience": "tobd-ZechariahBookof",
+   "timelineImmediate": "bsb-zechariah-8",
+   "timelineBible": "bsb-zechariah-8",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-numbers-15"
   }
  }
 }

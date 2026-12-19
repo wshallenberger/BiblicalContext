@@ -136,35 +136,42 @@
    "history": [
     {
      "h": "Exiles in Babylon",
-     "t": "Many Jews stayed in Babylon, where a large community remained for centuries."
+     "t": "Many Jews stayed in Babylon, where a large community remained for centuries.",
+     "src": "tobd-BabylonBabylonia"
     },
     {
      "h": "Nehemiah",
-     "t": "Rebuilt the walls 75 years later."
+     "t": "Rebuilt the walls 75 years later.",
+     "src": "tobd-NehemiahBookof"
     }
    ],
    "customs": [
     {
      "h": "City walls",
-     "t": "The main defence of ancient towns."
+     "t": "The main defence of ancient towns.",
+     "src": "bsb-zechariah-2"
     },
     {
      "h": "Measuring line",
-     "t": "A cord used to mark out building plans."
+     "t": "A cord used to mark out building plans.",
+     "src": "tobd-PlumbLinePlummet"
     },
     {
      "h": "Daughter of Zion",
-     "t": "A poetic name for Jerusalem and its people."
+     "t": "A poetic name for Jerusalem and its people.",
+     "src": "tobd-ZionDaughterof"
     }
    ],
    "archaeology": [
     {
      "h": "Persian-period Jerusalem",
-     "t": "Excavations show Jerusalem was small in the 5th century BC, mainly on the City of David ridge."
+     "t": "Excavations show Jerusalem was small in the 5th century BC, mainly on the City of David ridge.",
+     "src": "tobd-PostexilicPeriod"
     },
     {
      "h": "Murashu archive",
-     "t": "Tablets from Nippur (5th century BC) name many Jews living in Babylonia."
+     "t": "Tablets from Nippur (5th century BC) name many Jews living in Babylonia.",
+     "src": "wiki-Murashu_family"
     }
    ],
    "discussion": "God says His people are “the apple of His eye” (v.8). How does it change my view of myself and others to know God guards His people so closely?",
@@ -241,6 +248,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem_panorama_early_twentieth_century2.jpg",
    "caption": "Jerusalem from the south-east in the early 20th century, with its walls, the Dome of the Rock and al-Aqsa (American Colony Photo Department). “Jerusalem will be a city without walls because of the multitude of men and livestock within it” (Zechariah 2:4).",
    "credit": "American Colony Photo Department, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ZechariahBookof",
+   "audience": "tobd-ZechariahBookof",
+   "timelineImmediate": "bsb-zechariah-2",
+   "timelineBible": "bsb-zechariah-2",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-zechariah-2"
   }
  }
 }

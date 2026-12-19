@@ -184,27 +184,32 @@
    "history": [
     {
      "h": "Land theft",
-     "t": "Moving boundary markers stole fields."
+     "t": "Moving boundary markers stole fields.",
+     "src": "bsb-job-24"
     },
     {
      "h": "Debt slavery",
-     "t": "Children could be taken for a family’s debts."
+     "t": "Children could be taken for a family’s debts.",
+     "src": "tobd-Debt"
     }
    ],
    "customs": [
     {
      "h": "Gleaning",
-     "t": "The poor gathered what was left in fields."
+     "t": "The poor gathered what was left in fields.",
+     "src": "tobd-GleanGleaning"
     },
     {
      "h": "Mud-brick walls",
-     "t": "Thieves dug through them at night."
+     "t": "Thieves dug through them at night.",
+     "src": "tobd-BrickBrickKiln"
     }
    ],
    "archaeology": [
     {
      "h": "Boundary stones",
-     "t": "Babylonian kudurru stones marked land grants and cursed anyone who moved them."
+     "t": "Babylonian kudurru stones marked land grants and cursed anyone who moved them.",
+     "src": "wiki-Boundary_Stones"
     },
     {
      "h": "Winepresses",
@@ -271,6 +276,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Onagers_Negev_Mountains_1.jpg",
    "caption": "Onagers, wild donkeys, in the Negev mountains. “Who set the wild donkey free?… He scorns the tumult of the city” (Job 39:5-7).",
    "credit": "Photo: Gideon Pisanty, CC BY 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-24",
+   "timelineBible": "bsb-job-24",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-deuteronomy-27"
   }
  }
 }

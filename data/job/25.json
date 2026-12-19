@@ -108,27 +108,32 @@
    "history": [
     {
      "h": "Astral worship",
-     "t": "Neighbors worshiped the moon and stars."
+     "t": "Neighbors worshiped the moon and stars.",
+     "src": "bsb-job-25"
     },
     {
      "h": "The end of the debate",
-     "t": "Zophar does not speak a third time."
+     "t": "Zophar does not speak a third time.",
+     "src": "bsb-job-25"
     }
    ],
    "customs": [
     {
      "h": "Hosts of heaven",
-     "t": "Stars pictured as God’s armies."
+     "t": "Stars pictured as God’s armies.",
+     "src": "tobd-HostHostofHeaven"
     },
     {
      "h": "Worms",
-     "t": "A picture of decay and the grave."
+     "t": "A picture of decay and the grave.",
+     "src": "bsb-job-25"
     }
    ],
    "archaeology": [
     {
      "h": "Moon god Sin",
-     "t": "The moon god was worshiped at Ur and Harran."
+     "t": "The moon god was worshiped at Ur and Harran.",
+     "src": "tobd-Moon"
     },
     {
      "h": "Crimson worm",
@@ -200,6 +205,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Orion_Head_to_Toe.jpg",
    "caption": "The constellation Orion. God “is the Maker of the Bear and Orion, of the Pleiades and the constellations of the south” (Job 9:9).",
    "credit": "Photo: Rogelio Bernal Andreo, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-25",
+   "timelineBible": "bsb-job-25",
+   "setting": "tobd-JobBookof",
+   "custom": "tobd-CalendarsAncientandModern"
   }
  }
 }

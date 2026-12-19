@@ -224,27 +224,32 @@
    "history": [
     {
      "h": "Zebah and Zalmunna",
-     "t": "The kings of Midian."
+     "t": "The kings of Midian.",
+     "src": "tobd-ZebahandZalmunna"
     },
     {
      "h": "Succoth and Penuel",
-     "t": "Towns near the Jabbok."
+     "t": "Towns near the Jabbok.",
+     "src": "tobd-Succoth"
     }
    ],
    "customs": [
     {
      "h": "Gold earrings",
-     "t": "Nomads wore gold as portable wealth."
+     "t": "Nomads wore gold as portable wealth.",
+     "src": "bsb-judges-8"
     },
     {
      "h": "An ephod",
-     "t": "A sacred object for seeking God’s will."
+     "t": "A sacred object for seeking God’s will.",
+     "src": "tobd-EphodGarment"
     }
    ],
    "archaeology": [
     {
      "h": "Tell Deir Alla",
-     "t": "A site in the Jordan valley often identified with Succoth."
+     "t": "A site in the Jordan valley often identified with Succoth.",
+     "src": "wiki-Deir_Alla"
     },
     {
      "h": "Crescent ornaments",
@@ -357,6 +362,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tell_Deir_Alla_Archaeological_Site.jpg",
    "caption": "Tell Deir Alla in the Jordan valley (2026), identified by many with Succoth. The men of Succoth refused Gideon bread (Judges 8:5-6).",
    "credit": "Photo: Mohammad hajeer, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JudgesBookof",
+   "audience": "tobd-JudgesBookof",
+   "timelineImmediate": "bsb-judges-8",
+   "timelineBible": "bsb-judges-8",
+   "setting": "tobd-Succoth",
+   "custom": "tobd-Succoth"
   }
  }
 }

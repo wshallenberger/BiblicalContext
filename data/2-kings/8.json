@@ -200,35 +200,42 @@
    "history": [
     {
      "h": "Hazael",
-     "t": "King of Damascus about 842-800 BC; named in Assyrian records."
+     "t": "King of Damascus about 842-800 BC; named in Assyrian records.",
+     "src": "tobd-Hazael"
     },
     {
      "h": "Jehoram of Judah",
-     "t": "Reigned about 848-841 BC."
+     "t": "Reigned about 848-841 BC.",
+     "src": "tobd-Jehoram"
     }
    ],
    "customs": [
     {
      "h": "Leaving in famine",
-     "t": "Families moved to better land."
+     "t": "Families moved to better land.",
+     "src": "tobd-Famine"
     },
     {
      "h": "Royal gifts",
-     "t": "Forty camel-loads for a prophet."
+     "t": "Forty camel-loads for a prophet.",
+     "src": "bsb-2-kings-8"
     },
     {
      "h": "A usurper",
-     "t": "Assyria called Hazael ‘son of nobody.’"
+     "t": "Assyria called Hazael ‘son of nobody.’",
+     "src": "bsb-2-kings-8"
     }
    ],
    "archaeology": [
     {
      "h": "Shalmaneser III",
-     "t": "His inscriptions say ‘Hazael, son of nobody, seized the throne.’"
+     "t": "His inscriptions say ‘Hazael, son of nobody, seized the throne.’",
+     "src": "tobd-Shalmaneser"
     },
     {
      "h": "Hazael ivories",
-     "t": "An ivory inscribed ‘our lord Hazael’ was found at Arslan Tash."
+     "t": "An ivory inscribed ‘our lord Hazael’ was found at Arslan Tash.",
+     "src": "tobd-Hazael"
     }
    ],
    "discussion": "Elisha wept for what was coming to his people (v.11). Do I feel grief for people heading toward harm, or only judgment?",
@@ -352,6 +359,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JRSLM_300116_Tel_Dan_Stele_01.jpg",
    "caption": "The Tel Dan Stele (9th century BC, Israel Museum), an Aramaic victory inscription most scholars credit to Hazael. It claims the killing of a king of Israel and a king of the “House of David,” the same pair Jehu killed in 2 Kings 9.",
    "credit": "Photo: Oren Rozen, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-kings-8",
+   "timelineBible": "bsb-2-kings-8",
+   "setting": "tobd-Damascus",
+   "custom": "bsb-2-kings-8"
   }
  }
 }

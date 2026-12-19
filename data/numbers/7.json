@@ -440,21 +440,25 @@
    "history": [
     {
      "h": "The tabernacle set up",
-     "t": "On the first day of the first month (Exodus 40:17)."
+     "t": "On the first day of the first month (Exodus 40:17).",
+     "src": "tobd-Tabernacle"
     },
     {
      "h": "Nahshon of Judah",
-     "t": "An ancestor of David and of Jesus (Matthew 1:4)."
+     "t": "An ancestor of David and of Jesus (Matthew 1:4).",
+     "src": "tobd-Nahshon"
     }
    ],
    "customs": [
     {
      "h": "Gifts by weight",
-     "t": "Silver and gold were weighed in shekels."
+     "t": "Silver and gold were weighed in shekels.",
+     "src": "tobd-WeightsandMeasures"
     },
     {
      "h": "Equal honor",
-     "t": "Every tribe gave the same and is named."
+     "t": "Every tribe gave the same and is named.",
+     "src": "bsb-numbers-7"
     }
    ],
    "archaeology": [
@@ -529,6 +533,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/General_Wendjebauendjed%27s_cups_from_Tanis_by_John_Campana.jpg",
    "caption": "Gold and silver vessels from Tanis (about 1000 BC, Egyptian Museum, Cairo). Each tribal leader gave “one silver platter” and “one silver bowl” filled with flour and oil (Numbers 7:13).",
    "credit": "Photo: John Campana, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-7",
+   "timelineBible": "bsb-numbers-7",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-numbers-7"
   }
  }
 }

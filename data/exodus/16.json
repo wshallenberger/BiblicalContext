@@ -228,27 +228,32 @@
    "history": [
     {
      "h": "The first Sabbath law",
-     "t": "Israel keeps the seventh day before reaching Sinai."
+     "t": "Israel keeps the seventh day before reaching Sinai.",
+     "src": "tobd-Sabbath"
     },
     {
      "h": "A jar of manna",
-     "t": "Kept later in the ark of the covenant (Hebrews 9:4)."
+     "t": "Kept later in the ark of the covenant (Hebrews 9:4).",
+     "src": "bsb-hebrews-9"
     }
    ],
    "customs": [
     {
      "h": "Quail",
-     "t": "Migrating flocks land worn out on the Sinai coast."
+     "t": "Migrating flocks land worn out on the Sinai coast.",
+     "src": "bsb-exodus-16"
     },
     {
      "h": "Omer",
-     "t": "A daily measure of grain, about two liters."
+     "t": "A daily measure of grain, about two liters.",
+     "src": "bsb-exodus-16"
     }
    ],
    "archaeology": [
     {
      "h": "Tamarisk manna",
-     "t": "Sweet droplets on tamarisk trees are still gathered by Bedouin in Sinai."
+     "t": "Sweet droplets on tamarisk trees are still gathered by Bedouin in Sinai.",
+     "src": "tobd-Manna"
     },
     {
      "h": "Quail nets",
@@ -326,6 +331,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sinai._Wilderness_of_Sin._Exodus_16-1_LOC_matpc.23009.jpg",
    "caption": "A caravan crossing the plain the Matson photographers labelled the Wilderness of Sin, in western Sinai. Here “there in the desert they all grumbled against Moses and Aaron” (Exodus 16:2).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-16",
+   "timelineBible": "bsb-exodus-16",
+   "setting": "tobd-ExodusBookof",
+   "custom": "bsb-exodus-16"
   }
  }
 }

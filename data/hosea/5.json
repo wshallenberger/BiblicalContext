@@ -144,35 +144,42 @@
    "history": [
     {
      "h": "Tiglath-pileser III",
-     "t": "The Assyrian king (745-727 BC) who began conquering the Levant; he calls Menahem of Samaria a tribute-payer."
+     "t": "The Assyrian king (745-727 BC) who began conquering the Levant; he calls Menahem of Samaria a tribute-payer.",
+     "src": "tobd-TiglathPileser"
     },
     {
      "h": "The Syro-Ephraimite war",
-     "t": "Israel and Aram attacked Judah about 734 BC (Isaiah 7)."
+     "t": "Israel and Aram attacked Judah about 734 BC (Isaiah 7).",
+     "src": "bsb-isaiah-7"
     }
    ],
    "customs": [
     {
      "h": "Boundary stones",
-     "t": "Moving them stole a neighbour’s land."
+     "t": "Moving them stole a neighbour’s land.",
+     "src": "bsb-hosea-5"
     },
     {
      "h": "Seeking God with flocks",
-     "t": "Bringing many sacrifices."
+     "t": "Bringing many sacrifices.",
+     "src": "bsb-hosea-5"
     },
     {
      "h": "Alarm signals",
-     "t": "Trumpets blown from hill towns."
+     "t": "Trumpets blown from hill towns.",
+     "src": "bsb-hosea-5"
     }
    ],
    "archaeology": [
     {
      "h": "Tiglath-pileser’s annals",
-     "t": "Assyrian annals list Menahem of Samaria paying tribute about 738 BC."
+     "t": "Assyrian annals list Menahem of Samaria paying tribute about 738 BC.",
+     "src": "tobd-TiglathPileser"
     },
     {
      "h": "The Black Obelisk",
-     "t": "An earlier Assyrian monument shows Jehu of Israel bowing to Shalmaneser III."
+     "t": "An earlier Assyrian monument shows Jehu of Israel bowing to Shalmaneser III.",
+     "src": "tobd-BlackObelisk"
     }
    ],
    "discussion": "God waits “until they admit their guilt and seek My face” (v.15). What do I turn to for healing before I turn to God?",
@@ -273,6 +280,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Black_Obelisk,_Jehu_and_Sua_prostrate_before_Shalmaneser_III,_9th_century_BC,_from_Nimrud,_Iraq,_now_in_the_British_Museum.jpg",
    "caption": "The Black Obelisk of Shalmaneser III (about 827 BC, British Museum), showing Jehu of Israel bowing before the Assyrian king. A century later Israel again ran to Assyria: “Ephraim turned to Assyria and sent to the great king. But he cannot cure you” (Hosea 5:13).",
    "credit": "Photo: Osama Shukir Muhammed Amin, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-HoseaBookof",
+   "audience": "tobd-HoseaBookof",
+   "timelineImmediate": "bsb-hosea-5",
+   "timelineBible": "bsb-hosea-5",
+   "setting": "tobd-Gibeah",
+   "custom": "bsb-deuteronomy-27"
   }
  }
 }

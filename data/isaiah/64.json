@@ -132,21 +132,25 @@
    "history": [
     {
      "h": "The temple burned",
-     "t": "By Nebuchadnezzar’s army in 586 BC (2 Kings 25:9)."
+     "t": "By Nebuchadnezzar’s army in 586 BC (2 Kings 25:9).",
+     "src": "tobd-Temple"
     },
     {
      "h": "The lament",
-     "t": "Prayed while the temple lay in ruins."
+     "t": "Prayed while the temple lay in ruins.",
+     "src": "bsb-isaiah-64"
     }
    ],
    "customs": [
     {
      "h": "Potters’ wheels",
-     "t": "Turned by foot; clay reshaped while soft."
+     "t": "Turned by foot; clay reshaped while soft.",
+     "src": "tobd-Wheel"
     },
     {
      "h": "Purity laws",
-     "t": "Defined what made a person unclean (Leviticus 15)."
+     "t": "Defined what made a person unclean (Leviticus 15).",
+     "src": "tobd-DietaryLaws"
     }
    ],
    "archaeology": [
@@ -230,6 +234,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Types_and_character,_etc._The_potter_and_the_potter%27s_wheel_LOC_matpc.23095.jpg",
    "caption": "A potter at his wheel in the Holy Land (Matson Collection, mid-20th century), shaping a jar from soft clay. “But now, O LORD, You are our Father; we are the clay, and You are the potter; we are all the work of Your hand” (Isaiah 64:8).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-64",
+   "timelineBible": "bsb-isaiah-64",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-exodus-19"
   }
  }
 }

@@ -160,35 +160,42 @@
    "history": [
     {
      "h": "Hanun son of Nahash",
-     "t": "The new king of Ammon."
+     "t": "The new king of Ammon.",
+     "src": "tobd-Hanun"
     },
     {
      "h": "Aramean allies",
-     "t": "Beth-rehob, Zobah, Maacah and Tob."
+     "t": "Beth-rehob, Zobah, Maacah and Tob.",
+     "src": "bsb-2-samuel-10"
     }
    ],
    "customs": [
     {
      "h": "The beard",
-     "t": "A man’s honor; to shave it was disgrace."
+     "t": "A man’s honor; to shave it was disgrace.",
+     "src": "tobd-HairstylesandBeards"
     },
     {
      "h": "Consolation envoys",
-     "t": "Sent when a king died."
+     "t": "Sent when a king died.",
+     "src": "bsb-2-samuel-10"
     },
     {
      "h": "Hired armies",
-     "t": "Small kingdoms rented their troops."
+     "t": "Small kingdoms rented their troops.",
+     "src": "bsb-2-samuel-10"
     }
    ],
    "archaeology": [
     {
      "h": "Ammonite statues",
-     "t": "Stone figures of kings from Amman."
+     "t": "Stone figures of kings from Amman.",
+     "src": "wiki-Ammon"
     },
     {
      "h": "The Amman Citadel",
-     "t": "The acropolis of ancient Rabbah."
+     "t": "The acropolis of ancient Rabbah.",
+     "src": "wiki-Amman_Citadel_Inscription"
     }
    ],
    "discussion": "Hanun assumed the worst about David’s kindness (v.3). Do I treat other people’s good intentions with suspicion, and what does that cost?",
@@ -279,6 +286,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue_of_an_Ammonite_deified_King_on_display_at_the_Jordan_Museum.jpg",
    "caption": "Statue of an Ammonite king from Amman (8th-7th century BC, Jordan Museum). The new Ammonite king Hanun insulted David’s envoys, “shaved off half of each man’s beard, cut off their garments at the hips, and sent them away” (2 Samuel 10:4).",
    "credit": "Photo: Makeandtoss, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-samuel-10",
+   "timelineBible": "bsb-2-samuel-10",
+   "setting": "tobd-RabbahoftheAmmonites",
+   "custom": "bsb-1-samuel-11"
   }
  }
 }

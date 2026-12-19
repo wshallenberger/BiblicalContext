@@ -188,7 +188,8 @@
    "history": [
     {
      "h": "The Hagrite war",
-     "t": "Fought in the days of Saul (v.10)."
+     "t": "Fought in the days of Saul (v.10).",
+     "src": "tobd-Hagrite"
     },
     {
      "h": "Exile about 733 BC",
@@ -198,25 +199,30 @@
    "customs": [
     {
      "h": "The birthright",
-     "t": "A double share for the firstborn."
+     "t": "A double share for the firstborn.",
+     "src": "tobd-Birthright"
     },
     {
      "h": "Herding country",
-     "t": "Gilead and Bashan were famous for cattle."
+     "t": "Gilead and Bashan were famous for cattle.",
+     "src": "bsb-1-chronicles-5"
     },
     {
      "h": "Deportation",
-     "t": "Assyria moved whole peoples to distant lands."
+     "t": "Assyria moved whole peoples to distant lands.",
+     "src": "bsb-1-chronicles-5"
     }
    ],
    "archaeology": [
     {
      "h": "Tiglath-pileser’s annals",
-     "t": "His inscriptions record campaigns against Israel and Damascus."
+     "t": "His inscriptions record campaigns against Israel and Damascus.",
+     "src": "tobd-TiglathPileser"
     },
     {
      "h": "Gilead",
-     "t": "The wooded hills east of the Jordan, in today’s Jordan."
+     "t": "The wooded hills east of the Jordan, in today’s Jordan.",
+     "src": "tobd-GileadPlace"
     }
    ],
    "discussion": "The same tribes that trusted God in battle later turned from Him. What helps me keep the trust I once had?",
@@ -305,6 +311,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ajloun_forests_JO_2.jpg",
    "caption": "The wooded hills of Ajloun in Jordan, in the old land of Gilead. Reuben, Gad and half of Manasseh settled east of the Jordan, “because their livestock had increased in the land of Gilead” (1 Chronicles 5:9).",
    "credit": "Photo: Freedom’s Falcon, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-chronicles-5",
+   "timelineBible": "bsb-1-chronicles-5",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "bsb-genesis-35"
   }
  }
 }

@@ -212,7 +212,8 @@
    "history": [
     {
      "h": "The death of Ahaz",
-     "t": "About 715 BC, when Hezekiah became king."
+     "t": "About 715 BC, when Hezekiah became king.",
+     "src": "tobd-Ahaz"
     },
     {
      "h": "Assyria broken",
@@ -222,17 +223,20 @@
    "customs": [
     {
      "h": "Royal tombs",
-     "t": "Kings were buried with honor; to lie unburied was the worst shame."
+     "t": "Kings were buried with honor; to lie unburied was the worst shame.",
+     "src": "bsb-isaiah-14"
     },
     {
      "h": "The morning star",
-     "t": "Venus, brightest before dawn, then lost in the sun."
+     "t": "Venus, brightest before dawn, then lost in the sun.",
+     "src": "tobd-DayspringDayStar"
     }
    ],
    "archaeology": [
     {
      "h": "Ugaritic myths",
-     "t": "Texts from Ugarit tell of gods on Mount Zaphon, the mountain of the north."
+     "t": "Texts from Ugarit tell of gods on Mount Zaphon, the mountain of the north.",
+     "src": "wiki-Ugaritic"
     },
     {
      "h": "Cedar logging",
@@ -338,6 +342,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruins_of_Babylon,_Mesopotamia,_Iraq.jpg",
    "caption": "The ruins of Babylon in Iraq. Isaiah taunts its fallen king: “How you have fallen from heaven, O day star, son of the dawn!” (Isaiah 14:12).",
    "credit": "Photo: Osama Shukir Muhammed Amin, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-14",
+   "timelineBible": "bsb-isaiah-14",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "bsb-isaiah-14"
   }
  }
 }

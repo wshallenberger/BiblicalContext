@@ -152,35 +152,42 @@
    "history": [
     {
      "h": "Tyre and Israel",
-     "t": "Friendship that lasted into Solomon’s reign."
+     "t": "Friendship that lasted into Solomon’s reign.",
+     "src": "tobd-Tyre"
     },
     {
      "h": "The Philistine threat broken",
-     "t": "From Gibeon to Gezer (v.16)."
+     "t": "From Gibeon to Gezer (v.16).",
+     "src": "bsb-1-chronicles-14"
     }
    ],
    "customs": [
     {
      "h": "Gifts of cedar",
-     "t": "A royal compliment from Tyre."
+     "t": "A royal compliment from Tyre.",
+     "src": "bsb-1-chronicles-14"
     },
     {
      "h": "Gods carried to war",
-     "t": "And left behind in defeat."
+     "t": "And left behind in defeat.",
+     "src": "bsb-1-chronicles-14"
     },
     {
      "h": "Burning idols",
-     "t": "As the law commanded."
+     "t": "As the law commanded.",
+     "src": "tobd-IdolsIdolatry"
     }
    ],
    "archaeology": [
     {
      "h": "Valley of Rephaim",
-     "t": "South-west of Jerusalem, now built over."
+     "t": "South-west of Jerusalem, now built over.",
+     "src": "tobd-RephaimValleyof"
     },
     {
      "h": "Gezer",
-     "t": "A city on the edge of the coastal plain."
+     "t": "A city on the edge of the coastal plain.",
+     "src": "tobd-Gezer"
     }
    ],
    "discussion": "David asked God before the second battle too, even after winning the first (v.14). Where am I tempted to rely on last time’s success instead of asking again?",
@@ -276,6 +283,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cedars_of_God_(Lebanon_cedar_forest),_Lebanon.jpg",
    "caption": "The Cedars of God in the Kadisha valley of Lebanon (2008). “Now Hiram king of Tyre sent envoys to David, along with cedar logs, stonemasons, and carpenters, to build a palace for him” (1 Chronicles 14:1).",
    "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-chronicles-14",
+   "timelineBible": "bsb-1-chronicles-14",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "bsb-deuteronomy-7"
   }
  }
 }

@@ -208,31 +208,37 @@
    "history": [
     {
      "h": "The northern road",
-     "t": "Armies from Mesopotamia entered the land by way of Dan and Ephraim."
+     "t": "Armies from Mesopotamia entered the land by way of Dan and Ephraim.",
+     "src": "bsb-jeremiah-4"
     },
     {
      "h": "The rise of Babylon",
-     "t": "Nabopolassar took Babylon’s throne in 626 BC, a year after Jeremiah’s call."
+     "t": "Nabopolassar took Babylon’s throne in 626 BC, a year after Jeremiah’s call.",
+     "src": "tobd-BabylonBabylonia"
     }
    ],
    "customs": [
     {
      "h": "Fallow ground",
-     "t": "Unworked land had to be ploughed before sowing."
+     "t": "Unworked land had to be ploughed before sowing.",
+     "src": "tobd-FallowDeer"
     },
     {
      "h": "The shofar",
-     "t": "A ram’s horn blown for alarm."
+     "t": "A ram’s horn blown for alarm.",
+     "src": "bsb-jeremiah-4"
     },
     {
      "h": "Fortified cities",
-     "t": "Villagers fled to walled towns in wartime."
+     "t": "Villagers fled to walled towns in wartime.",
+     "src": "bsb-jeremiah-4"
     }
    ],
    "archaeology": [
     {
      "h": "Destruction layers",
-     "t": "Burned levels of the early 6th century BC are found at Lachish, Jerusalem and other towns of Judah."
+     "t": "Burned levels of the early 6th century BC are found at Lachish, Jerusalem and other towns of Judah.",
+     "src": "wiki-Destruction_layer"
     },
     {
      "h": "Signal fires",
@@ -310,7 +316,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shofar-16-Zachi-Evenor.jpg",
    "caption": "A shofar, the ram’s horn blown for alarm and for worship. “Blow the ram’s horn throughout the land. Cry aloud and say, ‘Assemble yourselves and let us flee to the fortified cities’” (Jeremiah 4:5).",
-   "credit": "Zachi Evenor, CC BY / Wikimedia Commons"
+   "credit": "Zachi Evenor, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-4",
+   "timelineBible": "bsb-jeremiah-4",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-deuteronomy-10"
   }
  }
 }

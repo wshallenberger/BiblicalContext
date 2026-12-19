@@ -232,35 +232,42 @@
    "history": [
     {
      "h": "Hezekiah",
-     "t": "King of Judah about 715-686 BC."
+     "t": "King of Judah about 715-686 BC.",
+     "src": "tobd-Hezekiah"
     },
     {
      "h": "Sennacherib’s campaign",
-     "t": "701 BC, against Judah and its allies."
+     "t": "701 BC, against Judah and its allies.",
+     "src": "tobd-Sennacherib"
     }
    ],
    "customs": [
     {
      "h": "Nehushtan",
-     "t": "A bronze relic turned idol."
+     "t": "A bronze relic turned idol.",
+     "src": "bsb-2-kings-18"
     },
     {
      "h": "Aramaic and Hebrew",
-     "t": "Diplomats’ language versus the people’s."
+     "t": "Diplomats’ language versus the people’s.",
+     "src": "tobd-Aramaic"
     },
     {
      "h": "Captured gods",
-     "t": "Assyria carried off idols."
+     "t": "Assyria carried off idols.",
+     "src": "tobd-GodsandGoddesses"
     }
    ],
    "archaeology": [
     {
      "h": "Lachish reliefs",
-     "t": "Sennacherib’s siege of Lachish carved on his palace walls."
+     "t": "Sennacherib’s siege of Lachish carved on his palace walls.",
+     "src": "tobd-LachishLetters"
     },
     {
      "h": "Lachish siege ramp",
-     "t": "The Assyrian ramp and the city’s counter-ramp survive."
+     "t": "The Assyrian ramp and the city’s counter-ramp survive.",
+     "src": "wiki-Siege_of_Lachish"
     }
    ],
    "discussion": "The Rabshakeh asked, “In whom are you now trusting?” (v.20). If I answered honestly, what would I say?",
@@ -366,6 +373,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Six-chambered_gate_at_Lachish_2_(19039477584).jpg",
    "caption": "The gate complex at Lachish (2011). Sennacherib “attacked and captured all the fortified cities of Judah” (2 Kings 18:13), and Lachish was the greatest of them; the burnt layer of his siege has been excavated here.",
    "credit": "Photo: Ian Scott, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-kings-18",
+   "timelineBible": "bsb-2-kings-18",
+   "setting": "tobd-Lachish",
+   "custom": "bsb-2-kings-18"
   }
  }
 }

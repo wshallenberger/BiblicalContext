@@ -177,35 +177,42 @@
    "history": [
     {
      "h": "A rare word",
-     "t": "Few prophets in the days of the judges."
+     "t": "Few prophets in the days of the judges.",
+     "src": "bsb-1-samuel-3"
     },
     {
      "h": "Samuel the prophet",
-     "t": "Known from Dan to Beersheba."
+     "t": "Known from Dan to Beersheba.",
+     "src": "tobd-ProphetProphetess"
     }
    ],
    "customs": [
     {
      "h": "The lamp of God",
-     "t": "Kept burning through the night."
+     "t": "Kept burning through the night.",
+     "src": "tobd-LampLampstand"
     },
     {
      "h": "Sleeping in the sanctuary",
-     "t": "Attendants guarded the holy place."
+     "t": "Attendants guarded the holy place.",
+     "src": "tobd-Sleep"
     },
     {
      "h": "A name called twice",
-     "t": "God’s call at turning points."
+     "t": "God’s call at turning points.",
+     "src": "tobd-GenealogyofJesusChrist"
     }
    ],
    "archaeology": [
     {
      "h": "Oil lamps",
-     "t": "Clay saucer lamps with a pinched spout for the wick."
+     "t": "Clay saucer lamps with a pinched spout for the wick.",
+     "src": "tobd-LampLampstand"
     },
     {
      "h": "Shiloh’s buildings",
-     "t": "Pillared buildings found on the tel."
+     "t": "Pillared buildings found on the tel.",
+     "src": "tobd-TaanathShiloh"
     }
    ],
    "discussion": "“Speak, for Your servant is listening” (v.10). What would it look like for me to begin each day ready to hear God and do what He says, even when it is hard?",
@@ -270,6 +277,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tel_Shiloh.JPG",
    "caption": "The excavated slopes of Tel Shiloh. The town was a sanctuary for Israel through the time of the judges; the lamp of God burned in the temple there at night (1 Samuel 3:3).",
    "credit": "Photo: בית השלום, Hebrew Wikipedia (attribution) / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-samuel-3",
+   "timelineBible": "bsb-1-samuel-3",
+   "setting": "tobd-Shiloh",
+   "custom": "bsb-exodus-27"
   }
  }
 }

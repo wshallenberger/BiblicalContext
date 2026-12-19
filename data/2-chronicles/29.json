@@ -238,15 +238,18 @@
    "customs": [
     {
      "h": "Laying on of hands",
-     "t": "On the sin offering goats."
+     "t": "On the sin offering goats.",
+     "src": "tobd-Hand"
     },
     {
      "h": "Seven of each animal",
-     "t": "A complete offering."
+     "t": "A complete offering.",
+     "src": "tobd-Animals"
     },
     {
      "h": "Levites helping priests",
-     "t": "Skinning the burnt offerings."
+     "t": "Skinning the burnt offerings.",
+     "src": "tobd-PriestsandLevites"
     }
    ],
    "archaeology": [
@@ -256,7 +259,8 @@
     },
     {
      "h": "The Kidron Valley",
-     "t": "Where the uncleanness was dumped (v.16)."
+     "t": "Where the uncleanness was dumped (v.16).",
+     "src": "tobd-Kidron"
     }
    ],
    "discussion": "Hezekiah started by opening the doors (v.3). What door to God do I need to reopen?",
@@ -331,6 +335,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shofar-16-Zachi-Evenor.jpg",
    "caption": "A ram’s-horn trumpet (shofar). At the rededication “the singers were singing, and the trumpeters were playing” (2 Chronicles 29:28).",
    "credit": "Photo: Zachi Evenor, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-29",
+   "timelineBible": "bsb-2-chronicles-29",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "bsb-2-chronicles-29"
   }
  }
 }

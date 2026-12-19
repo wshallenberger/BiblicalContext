@@ -121,31 +121,37 @@
    "history": [
     {
      "h": "Doeg the Edomite",
-     "t": "Saul’s herdsman and informer."
+     "t": "Saul’s herdsman and informer.",
+     "src": "tobd-Doeg"
     },
     {
      "h": "Nob",
-     "t": "A town of priests near Jerusalem."
+     "t": "A town of priests near Jerusalem.",
+     "src": "tobd-Nob"
     }
    ],
    "customs": [
     {
      "h": "Olive trees",
-     "t": "Green for centuries."
+     "t": "Green for centuries.",
+     "src": "tobd-Color"
     },
     {
      "h": "Informers",
-     "t": "Feared at royal courts."
+     "t": "Feared at royal courts.",
+     "src": "bsb-psalms-52"
     }
    ],
    "archaeology": [
     {
      "h": "Ancient olive trees",
-     "t": "Some olive trees in Israel are over a thousand years old."
+     "t": "Some olive trees in Israel are over a thousand years old.",
+     "src": "wiki-Olive"
     },
     {
      "h": "Nob",
-     "t": "Its site is uncertain; Isaiah 10:32 places it within sight of Jerusalem."
+     "t": "Its site is uncertain; Isaiah 10:32 places it within sight of Jerusalem.",
+     "src": "tobd-Nob"
     }
    ],
    "discussion": "Doeg “did not make God his refuge, but trusted in the abundance of his wealth” (v.7). What do I make my refuge?",
@@ -215,6 +221,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/One_of_the_oldest_olive_trees_in_the_Garden_of_Gethsemane..jpg",
    "caption": "An ancient olive tree in the Garden of Gethsemane, at the foot of the Mount of Olives in Jerusalem. Farming pictures of trees, fields, vineyards and harvests run all through Proverbs.",
    "credit": "Photo: Bogdan Kosar, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-52",
+   "timelineBible": "bsb-psalms-52",
+   "setting": "tobd-Nob",
+   "custom": "bsb-jeremiah-11"
   }
  }
 }

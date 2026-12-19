@@ -288,31 +288,37 @@
    "history": [
     {
      "h": "Solomon’s buildings",
-     "t": "Temple, palace, halls and the wall of Jerusalem."
+     "t": "Temple, palace, halls and the wall of Jerusalem.",
+     "src": "tobd-SolomonPerson"
     },
     {
      "h": "Phoenician craftsmen",
-     "t": "Tyre was famous for metalwork and luxury goods."
+     "t": "Tyre was famous for metalwork and luxury goods.",
+     "src": "tobd-PhoeniciaPhoenicians"
     }
    ],
    "customs": [
     {
      "h": "Hall of judgment",
-     "t": "The king judged from his throne."
+     "t": "The king judged from his throne.",
+     "src": "tobd-JudgmentHallof"
     },
     {
      "h": "Free-standing pillars",
-     "t": "Known at Phoenician temples."
+     "t": "Known at Phoenician temples.",
+     "src": "bsb-1-kings-7"
     },
     {
      "h": "Washing before worship",
-     "t": "The Sea supplied water for the priests."
+     "t": "The Sea supplied water for the priests.",
+     "src": "tobd-Worship"
     }
    ],
    "archaeology": [
     {
      "h": "Copper mines of the Arabah",
-     "t": "Large-scale copper working at Timna and Faynan dates to this era."
+     "t": "Large-scale copper working at Timna and Faynan dates to this era.",
+     "src": "wiki-Arabah"
     },
     {
      "h": "Wheeled stands",
@@ -400,6 +406,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Port,_Tyre,_Lebanon.jpg",
    "caption": "The harbour of Tyre on the coast of Lebanon. Hiram king of Tyre supplied cedar and cypress, and sent a master craftsman for the bronze work: “Huram had great skill, understanding, and knowledge” (1 Kings 7:14).",
    "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-kings-7",
+   "timelineBible": "bsb-1-kings-7",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-chronicles-4"
   }
  }
 }

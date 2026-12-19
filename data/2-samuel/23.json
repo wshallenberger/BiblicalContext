@@ -240,35 +240,42 @@
    "history": [
     {
      "h": "The Three and the Thirty",
-     "t": "David’s elite warriors."
+     "t": "David’s elite warriors.",
+     "src": "tobd-Benaiah"
     },
     {
      "h": "Benaiah son of Jehoiada",
-     "t": "Later Solomon’s commander."
+     "t": "Later Solomon’s commander.",
+     "src": "tobd-Benaiah"
     }
    ],
    "customs": [
     {
      "h": "The oracle",
-     "t": "A prophet’s solemn word."
+     "t": "A prophet’s solemn word.",
+     "src": "tobd-Oracle"
     },
     {
      "h": "A drink offering",
-     "t": "Poured out to the LORD."
+     "t": "Poured out to the LORD.",
+     "src": "tobd-OfferingsandSacrifices"
     },
     {
      "h": "Lifeblood",
-     "t": "Blood belonged to God alone."
+     "t": "Blood belonged to God alone.",
+     "src": "bsb-2-samuel-23"
     }
    ],
    "archaeology": [
     {
      "h": "Bethlehem’s cisterns",
-     "t": "Rock-cut cisterns stored water through the summer."
+     "t": "Rock-cut cisterns stored water through the summer.",
+     "src": "tobd-Bethlehem"
     },
     {
      "h": "Adullam",
-     "t": "A hill full of caves in the Shephelah."
+     "t": "A hill full of caves in the Shephelah.",
+     "src": "tobd-AdullamAdullamite"
     }
    ],
    "discussion": "David would not drink water bought with his men’s lives (v.17). What sacrifices have others made for me that I need to honor before God?",
@@ -362,6 +369,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bethlehem_and_surroundings._General_view_of_Bethlehem._LOC_matpc.00970.jpg",
    "caption": "Bethlehem, David’s hometown, in an early 20th-century photograph. When a Philistine garrison held it, David longed for “a drink of water from the well near the gate of Bethlehem” (2 Samuel 23:15).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-samuel-23",
+   "timelineBible": "bsb-2-samuel-23",
+   "setting": "tobd-Bethlehem",
+   "custom": "bsb-leviticus-17"
   }
  }
 }

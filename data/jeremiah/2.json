@@ -232,35 +232,42 @@
    "history": [
     {
      "h": "Between two powers",
-     "t": "Judah’s kings sought help from Egypt and from Assyria in turn."
+     "t": "Judah’s kings sought help from Egypt and from Assyria in turn.",
+     "src": "tobd-Power"
     },
     {
      "h": "Manasseh’s legacy",
-     "t": "Fifty-five years of idol worship (2 Kings 21) had shaped the nation Josiah inherited."
+     "t": "Fifty-five years of idol worship (2 Kings 21) had shaped the nation Josiah inherited.",
+     "src": "bsb-2-kings-21"
     }
    ],
    "customs": [
     {
      "h": "Cisterns",
-     "t": "Rock-cut tanks for winter rain, used through the dry summer."
+     "t": "Rock-cut tanks for winter rain, used through the dry summer.",
+     "src": "tobd-Cistern"
     },
     {
      "h": "Covenant lawsuit",
-     "t": "Prophets framed God’s charge as a court case."
+     "t": "Prophets framed God’s charge as a court case.",
+     "src": "bsb-jeremiah-2"
     },
     {
      "h": "High places",
-     "t": "Hilltop shrines with altars, poles and stones."
+     "t": "Hilltop shrines with altars, poles and stones.",
+     "src": "tobd-HighPlace"
     }
    ],
    "archaeology": [
     {
      "h": "Plastered cisterns",
-     "t": "Hundreds are found in the hill country of Judah, many with cracked lining."
+     "t": "Hundreds are found in the hill country of Judah, many with cracked lining.",
+     "src": "tobd-Cistern"
     },
     {
      "h": "Pillar figurines",
-     "t": "Small clay female figures are common in Judean houses of this period."
+     "t": "Small clay female figures are common in Judean houses of this period.",
+     "src": "wiki-Judean_pillar_figure"
     }
    ],
    "discussion": "What ‘cisterns’ do people dig today in place of the living God, and which of them have I tried?",
@@ -343,6 +350,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gihon_Spring_IMG_5895.JPG",
    "caption": "The Gihon spring below the City of David, Jerusalem’s one source of fresh running water. God calls Himself “the fountain of living water” and the idols “broken cisterns that cannot hold water” (Jeremiah 2:13).",
    "credit": "Photo: Deror_avi, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-2",
+   "timelineBible": "bsb-jeremiah-2",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-jeremiah-2"
   }
  }
 }

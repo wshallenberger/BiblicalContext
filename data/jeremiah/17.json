@@ -192,31 +192,37 @@
    "history": [
     {
      "h": "Trusting in alliances",
-     "t": "Judah’s kings relied on Egypt against Babylon."
+     "t": "Judah’s kings relied on Egypt against Babylon.",
+     "src": "bsb-jeremiah-17"
     },
     {
      "h": "Market days",
-     "t": "Jerusalem was a trading city, and the gates were its markets."
+     "t": "Jerusalem was a trading city, and the gates were its markets.",
+     "src": "tobd-MarketMarketplace"
     }
    ],
    "customs": [
     {
      "h": "Engraving",
-     "t": "Iron tools with hard points cut inscriptions in stone."
+     "t": "Iron tools with hard points cut inscriptions in stone.",
+     "src": "bsb-jeremiah-17"
     },
     {
      "h": "Altar horns",
-     "t": "The four corners of an altar."
+     "t": "The four corners of an altar.",
+     "src": "tobd-Horn"
     },
     {
      "h": "Sabbath",
-     "t": "A day with no work or trade."
+     "t": "A day with no work or trade.",
+     "src": "tobd-SabbathDaysJourney"
     }
    ],
    "archaeology": [
     {
      "h": "Horned altars",
-     "t": "Stone altars with four horns have been found at Beersheba, Megiddo and elsewhere."
+     "t": "Stone altars with four horns have been found at Beersheba, Megiddo and elsewhere.",
+     "src": "tobd-Horn"
     },
     {
      "h": "City gates",
@@ -295,6 +301,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_City_Walls_and_Tower_of_David_in_Jerusalem_(2019)_03.jpg",
    "caption": "The walls of Jerusalem’s Old City near the Tower of David (2019). Today’s walls and gates are Ottoman, but the city’s gates have always been its meeting places. “Go and stand at the gate of the people, through which the kings of Judah go in and out” (Jeremiah 17:19).",
    "credit": "Photo: Pudelek, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-17",
+   "timelineBible": "bsb-jeremiah-17",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-leviticus-4"
   }
  }
 }

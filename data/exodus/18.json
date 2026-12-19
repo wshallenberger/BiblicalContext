@@ -192,31 +192,37 @@
    "history": [
     {
      "h": "Midianite priest",
-     "t": "Jethro serves God and worships with Israel’s elders."
+     "t": "Jethro serves God and worships with Israel’s elders.",
+     "src": "tobd-MidianMidianite"
     },
     {
      "h": "Tens and thousands",
-     "t": "Armies and clans were organized in units of ten."
+     "t": "Armies and clans were organized in units of ten.",
+     "src": "bsb-exodus-18"
     }
    ],
    "customs": [
     {
      "h": "Greeting an elder",
-     "t": "A bow and a kiss showed respect to a father-in-law."
+     "t": "A bow and a kiss showed respect to a father-in-law.",
+     "src": "tobd-Elder"
     },
     {
      "h": "A shared sacrifice",
-     "t": "Eating together before God sealed friendship."
+     "t": "Eating together before God sealed friendship.",
+     "src": "bsb-exodus-18"
     }
    ],
    "archaeology": [
     {
      "h": "Qurayyah",
-     "t": "A Late Bronze Age town in northwest Arabia, often linked with Midian."
+     "t": "A Late Bronze Age town in northwest Arabia, often linked with Midian.",
+     "src": "wiki-Qurayyah"
     },
     {
      "h": "Timna shrine",
-     "t": "A Midianite tent shrine with a copper serpent was found at the Timna mines."
+     "t": "A Midianite tent shrine with a copper serpent was found at the Timna mines.",
+     "src": "wiki-Timna_Valley"
     }
    ],
    "discussion": "Jethro told Moses, “You cannot handle it alone” (v.18). Where am I trying to carry alone what God means me to share?",
@@ -291,6 +297,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sinai._Wady_Feiran,_Bedouin_tents_LOC_matpc.23014.jpg",
    "caption": "Bedouin tents under the trees in Wadi Feiran (Matson Collection). Jethro, a shepherd priest of Midian, came to such a camp, and he and Moses “went into the tent” (Exodus 18:7) to talk of all God had done.",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-18",
+   "timelineBible": "bsb-exodus-18",
+   "setting": "tobd-ExodusBookof",
+   "custom": "bsb-exodus-18"
   }
  }
 }

@@ -152,35 +152,42 @@
    "history": [
     {
      "h": "Ammon and Gedaliah",
-     "t": "The king of Ammon sent Ishmael to murder Gedaliah, Babylon’s governor of Judah (Jeremiah 40:14)."
+     "t": "The king of Ammon sent Ishmael to murder Gedaliah, Babylon’s governor of Judah (Jeremiah 40:14).",
+     "src": "tobd-AmmonAmmonites"
     },
     {
      "h": "Edom moves west",
-     "t": "After 586 BC Edomites moved into the south of Judah, later called Idumea."
+     "t": "After 586 BC Edomites moved into the south of Judah, later called Idumea.",
+     "src": "tobd-EdomEdomites"
     }
    ],
    "customs": [
     {
      "h": "Clapping and stamping",
-     "t": "Gestures of scorn and glee."
+     "t": "Gestures of scorn and glee.",
+     "src": "bsb-ezekiel-25"
     },
     {
      "h": "Pasture for camels",
-     "t": "Cities turned into grazing land."
+     "t": "Cities turned into grazing land.",
+     "src": "tobd-CamelsThorn"
     },
     {
      "h": "Blood feud",
-     "t": "Old hatreds between neighbours handed down for generations."
+     "t": "Old hatreds between neighbours handed down for generations.",
+     "src": "tobd-AvengerofBlood"
     }
    ],
    "archaeology": [
     {
      "h": "The Amman citadel",
-     "t": "The citadel hill of Amman (ancient Rabbah) has remains from the Bronze Age to the Umayyads."
+     "t": "The citadel hill of Amman (ancient Rabbah) has remains from the Bronze Age to the Umayyads.",
+     "src": "wiki-Amman_Citadel_Inscription"
     },
     {
      "h": "Edomite pottery in Judah",
-     "t": "Edomite pottery and a shrine at Horvat Qitmit in the Negev show Edom’s presence in Judah’s south in the 7th-6th centuries BC."
+     "t": "Edomite pottery and a shrine at Horvat Qitmit in the Negev show Edom’s presence in Judah’s south in the 7th-6th centuries BC.",
+     "src": "wiki-Edomite_pottery"
     }
    ],
    "discussion": "Ammon “rejoiced over the land of Israel with a heart full of contempt” (v.6). How do I react when someone I dislike falls?",
@@ -286,6 +293,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amman_Citadel.jpg",
    "caption": "The citadel hill of Amman, ancient Rabbah of the Ammonites, with the Roman temple of Hercules. “I will make Rabbah a pasture for camels, and Ammon a resting place for sheep” (Ezekiel 25:5).",
    "credit": "Photo: David Bjorgen, CC BY 2.5 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-25",
+   "timelineBible": "bsb-ezekiel-25",
+   "setting": "tobd-RabbahoftheAmmonites",
+   "custom": "tobd-AmmonAmmonites"
   }
  }
 }

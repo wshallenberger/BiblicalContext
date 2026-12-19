@@ -200,31 +200,37 @@
    "history": [
     {
      "h": "The fall of Samaria",
-     "t": "722 BC, after a three-year siege."
+     "t": "722 BC, after a three-year siege.",
+     "src": "tobd-Samaria"
     },
     {
      "h": "Judah and Egypt",
-     "t": "Hezekiah’s court sought Egypt’s help against Assyria."
+     "t": "Hezekiah’s court sought Egypt’s help against Assyria.",
+     "src": "tobd-EgyptEgyptian"
     }
    ],
    "customs": [
     {
      "h": "Garlands at feasts",
-     "t": "Revelers wore crowns of flowers that soon faded."
+     "t": "Revelers wore crowns of flowers that soon faded.",
+     "src": "bsb-isaiah-28"
     },
     {
      "h": "Threshing",
-     "t": "Different tools for different crops: sticks for cumin, sledges for grain."
+     "t": "Different tools for different crops: sticks for cumin, sledges for grain.",
+     "src": "bsb-isaiah-28"
     }
    ],
    "archaeology": [
     {
      "h": "Samaria ivories",
-     "t": "Carved ivory furniture inlays from the palace of Samaria."
+     "t": "Carved ivory furniture inlays from the palace of Samaria.",
+     "src": "wiki-Samaria_(ancient_city)"
     },
     {
      "h": "Samaria’s fall",
-     "t": "Sargon II claims in his annals to have captured Samaria."
+     "t": "Sargon II claims in his annals to have captured Samaria.",
+     "src": "tobd-Samaria"
     }
    ],
    "discussion": "God lays a stone in Zion, and “the one who believes will never be shaken” (v.16). What am I building my life on, and would it hold?",
@@ -308,6 +314,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drone_Aerial_View_of_the_Acropolis_and_Palace_Site_of_King_Omri_in_Samaria_Sebastia.jpg",
    "caption": "The summit of Samaria from the air, where King Omri built his palace in the 9th century BC and the Romans later built a forum and basilica. Isaiah 28 opens against “the majestic crown of Ephraim’s drunkards” (Isaiah 28:1); Samaria fell to Assyria in 722 BC.",
    "credit": "Photo: Yong Woo Park, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-28",
+   "timelineBible": "bsb-isaiah-28",
+   "setting": "tobd-Samaria",
+   "custom": "bsb-2-samuel-5"
   }
  }
 }

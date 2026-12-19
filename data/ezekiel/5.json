@@ -152,7 +152,8 @@
    "history": [
     {
      "h": "Defiling the temple",
-     "t": "Manasseh and later kings had put idols in the temple (2 Kings 21:4-7)."
+     "t": "Manasseh and later kings had put idols in the temple (2 Kings 21:4-7).",
+     "src": "tobd-Temple"
     },
     {
      "h": "Scattered survivors",
@@ -162,25 +163,30 @@
    "customs": [
     {
      "h": "Shaving in mourning",
-     "t": "Done for the dead or in disgrace (Isaiah 15:2)."
+     "t": "Done for the dead or in disgrace (Isaiah 15:2).",
+     "src": "tobd-Mourning"
     },
     {
      "h": "Scales",
-     "t": "Balances with weights for trade."
+     "t": "Balances with weights for trade.",
+     "src": "tobd-WeightsandMeasures"
     },
     {
      "h": "A world centre",
-     "t": "Ancient peoples thought of their holy city as the centre of the earth."
+     "t": "Ancient peoples thought of their holy city as the centre of the earth.",
+     "src": "bsb-ezekiel-5"
     }
    ],
    "archaeology": [
     {
      "h": "Babylonian world map",
-     "t": "A clay tablet of about the 6th century BC shows Babylon near the centre of a round world surrounded by sea."
+     "t": "A clay tablet of about the 6th century BC shows Babylon near the centre of a round world surrounded by sea.",
+     "src": "wiki-Babylonian_Map_of_the_World"
     },
     {
      "h": "Burned houses",
-     "t": "Excavations in the City of David found houses destroyed by fire in 586 BC."
+     "t": "Excavations in the City of David found houses destroyed by fire in 586 BC.",
+     "src": "tobd-BurningBush"
     }
    ],
    "discussion": "Jerusalem was placed “in the center of the nations” (v.5). Where has God placed me so that others can see His ways in me?",
@@ -246,6 +252,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_City_Walls_and_Tower_of_David_in_Jerusalem_(2019)_03.jpg",
    "caption": "The walls of Jerusalem’s Old City near the Tower of David (2019). Today’s walls are Ottoman, but they stand on the line of far older ones. “This is Jerusalem, which I have set in the center of the nations” (Ezekiel 5:5).",
    "credit": "Photo: Pudelek, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-5",
+   "timelineBible": "bsb-ezekiel-5",
+   "setting": "tobd-Jerusalem",
+   "custom": "tobd-HairstylesandBeards"
   }
  }
 }

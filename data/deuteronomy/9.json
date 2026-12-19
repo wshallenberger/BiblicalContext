@@ -200,21 +200,25 @@
    "history": [
     {
      "h": "The golden calf",
-     "t": "Made while Moses was on the mountain."
+     "t": "Made while Moses was on the mountain.",
+     "src": "tobd-CalfGolden"
     },
     {
      "h": "Forty days",
-     "t": "Moses fasted and prayed for the people."
+     "t": "Moses fasted and prayed for the people.",
+     "src": "bsb-deuteronomy-9"
     }
    ],
    "customs": [
     {
      "h": "Victory as favor",
-     "t": "Nations credited wins to their gods."
+     "t": "Nations credited wins to their gods.",
+     "src": "bsb-deuteronomy-9"
     },
     {
      "h": "A stiff neck",
-     "t": "An ox that will not take the yoke."
+     "t": "An ox that will not take the yoke.",
+     "src": "bsb-deuteronomy-9"
     }
    ],
    "archaeology": [
@@ -224,7 +228,8 @@
     },
     {
      "h": "Bull Site",
-     "t": "A bronze bull was found at an early Israelite shrine in Samaria’s hills."
+     "t": "A bronze bull was found at an early Israelite shrine in Samaria’s hills.",
+     "src": "wiki-Bull_Site"
     }
    ],
    "discussion": "Moses tells Israel they did not earn God’s gift. Where am I tempted to think I deserve what God has given me?",
@@ -308,6 +313,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tissot_Moses_Destroys_the_Tables_of_the_Ten_Commandments.jpg",
    "caption": "Moses Destroys the Tables of the Ten Commandments, by James Tissot (about 1896-1902, Jewish Museum, New York). “So I took the two tablets and threw them out of my hands, shattering them before your eyes” (Deuteronomy 9:17).",
    "credit": "James Tissot (about 1896-1902), public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-9",
+   "timelineBible": "bsb-deuteronomy-9",
+   "setting": "tobd-DeuteronomyBookof",
+   "custom": "bsb-genesis-15"
   }
  }
 }

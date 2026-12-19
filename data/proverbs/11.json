@@ -208,31 +208,37 @@
    "history": [
     {
      "h": "Weighed silver",
-     "t": "Before coins, silver was weighed out."
+     "t": "Before coins, silver was weighed out.",
+     "src": "tobd-Money"
     },
     {
      "h": "Grain hoarding",
-     "t": "Sellers held back grain in a famine."
+     "t": "Sellers held back grain in a famine.",
+     "src": "bsb-proverbs-11"
     }
    ],
    "customs": [
     {
      "h": "Balance scales",
-     "t": "Goods weighed against stones."
+     "t": "Goods weighed against stones.",
+     "src": "tobd-BalanceBalances"
     },
     {
      "h": "Nose rings",
-     "t": "Jewelry of gold worn in the nose."
+     "t": "Jewelry of gold worn in the nose.",
+     "src": "tobd-JewelryJewels"
     }
    ],
    "archaeology": [
     {
      "h": "Shekel weights",
-     "t": "Dome-shaped stone weights marked with a sign and a number are common finds in Judah."
+     "t": "Dome-shaped stone weights marked with a sign and a number are common finds in Judah.",
+     "src": "tobd-WeightsandMeasures"
     },
     {
      "h": "Market gates",
-     "t": "Trade happened in the open spaces by the city gates."
+     "t": "Trade happened in the open spaces by the city gates.",
+     "src": "tobd-MarketMarketplace"
     }
    ],
    "discussion": "“One gives freely, yet gains even more” (v.24). Where have I seen generosity make someone richer in ways that matter?",
@@ -298,7 +304,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
    "caption": "The Temple Mount and the ridge of the City of David running south from it, seen from the air. Solomon’s palace and the Temple stood on this ridge.",
-   "credit": "Photo: Godot13 / Wikimedia Commons"
+   "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ProverbsBookof",
+   "audience": "tobd-ProverbsBookof",
+   "timelineImmediate": "bsb-proverbs-11",
+   "timelineBible": "bsb-proverbs-11",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-deuteronomy-25"
   }
  }
 }

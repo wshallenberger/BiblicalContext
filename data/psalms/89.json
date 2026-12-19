@@ -293,31 +293,37 @@
    "history": [
     {
      "h": "God’s covenant with David",
-     "t": "Spoken through Nathan (2 Samuel 7)."
+     "t": "Spoken through Nathan (2 Samuel 7).",
+     "src": "tobd-Covenant"
     },
     {
      "h": "A king defeated",
-     "t": "Perhaps Jehoiachin taken to Babylon."
+     "t": "Perhaps Jehoiachin taken to Babylon.",
+     "src": "bsb-psalms-89"
     }
    ],
    "customs": [
     {
      "h": "Royal grants",
-     "t": "Kings gave land and dynasties by oath."
+     "t": "Kings gave land and dynasties by oath.",
+     "src": "bsb-psalms-89"
     },
     {
      "h": "Anointing with oil",
-     "t": "The sign of God’s chosen king."
+     "t": "The sign of God’s chosen king.",
+     "src": "tobd-Anoint"
     }
    ],
    "archaeology": [
     {
      "h": "The Tel Dan Stele",
-     "t": "An Aramean inscription of the 9th century BC that names the ‘House of David.’"
+     "t": "An Aramean inscription of the 9th century BC that names the ‘House of David.’",
+     "src": "wiki-Tel_Dan_stele"
     },
     {
      "h": "Jehoiachin’s ration tablets",
-     "t": "Babylonian tablets list oil rations for Jehoiachin, king of Judah, in exile."
+     "t": "Babylonian tablets list oil rations for Jehoiachin, king of Judah, in exile.",
+     "src": "tobd-Jehoiachin"
     }
    ],
    "discussion": "Ethan holds God’s promise and his painful experience side by side without letting go of either. How do I pray when what I see seems to contradict what God has said?",
@@ -406,6 +412,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_tabor_from_mount_carmel_1912.jpg",
    "caption": "Mount Tabor rising from the plain of Jezreel, photographed by Dwight Elmendorf (1912). “Tabor and Hermon shout for joy at Your name” (Psalm 89:12).",
    "credit": "Dwight L. Elmendorf (1912), public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-89",
+   "timelineBible": "bsb-psalms-89",
+   "setting": "tobd-TaborMount",
+   "custom": "bsb-2-samuel-7"
   }
  }
 }

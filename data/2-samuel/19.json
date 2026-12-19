@@ -256,35 +256,42 @@
    "history": [
     {
      "h": "Amasa",
-     "t": "Absalom’s commander, now David’s."
+     "t": "Absalom’s commander, now David’s.",
+     "src": "tobd-Amasa"
     },
     {
      "h": "Barzillai the Gileadite",
-     "t": "Eighty years old, a loyal supporter."
+     "t": "Eighty years old, a loyal supporter.",
+     "src": "tobd-Barzillai"
     }
    ],
    "customs": [
     {
      "h": "The king in the gate",
-     "t": "A sign he was again ruling."
+     "t": "A sign he was again ruling.",
+     "src": "tobd-ValleyGate"
     },
     {
      "h": "Signs of mourning",
-     "t": "Unwashed feet, untrimmed beard."
+     "t": "Unwashed feet, untrimmed beard.",
+     "src": "tobd-Mourning"
     },
     {
      "h": "Escorting the king over the Jordan",
-     "t": "A formal return to the land."
+     "t": "A formal return to the land.",
+     "src": "tobd-JordanRiver"
     }
    ],
    "archaeology": [
     {
      "h": "The Jordan fords",
-     "t": "Shallow crossings near Jericho and Gilgal."
+     "t": "Shallow crossings near Jericho and Gilgal.",
+     "src": "tobd-FordsoftheJordan"
     },
     {
      "h": "Gilgal",
-     "t": "A camp and gathering place since Joshua."
+     "t": "A camp and gathering place since Joshua.",
+     "src": "tobd-Gilgal"
     }
    ],
    "discussion": "Mephibosheth said, “let Ziba take it all!” (v.30). Do I love the King more than the gifts He gives?",
@@ -393,6 +400,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/River_Jordan,_near_Jericho,_1891.jpg",
    "caption": "The River Jordan near Jericho, in a photograph of 1891. the men of Judah came to Gilgal “to meet him and escort him across the Jordan” (2 Samuel 19:15).",
    "credit": "Photograph (1891), uploaded by Kimberlyblaker, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-samuel-19",
+   "timelineBible": "bsb-2-samuel-19",
+   "setting": "tobd-SamuelBooksofFirstandSecond",
+   "custom": "bsb-jeremiah-41"
   }
  }
 }

@@ -184,31 +184,37 @@
    "history": [
     {
      "h": "Three blessings",
-     "t": "Each one stronger than the last."
+     "t": "Each one stronger than the last.",
+     "src": "tobd-BlessBlessing"
     },
     {
      "h": "Bar Kokhba",
-     "t": "A rebel leader of AD 132 took the title Son of the Star."
+     "t": "A rebel leader of AD 132 took the title Son of the Star.",
+     "src": "tobd-BarKochbaBarKokba"
     }
    ],
    "customs": [
     {
      "h": "Clapping hands",
-     "t": "A gesture of anger or scorn."
+     "t": "A gesture of anger or scorn.",
+     "src": "bsb-numbers-24"
     },
     {
      "h": "Kings as stars",
-     "t": "Rulers were often pictured as stars."
+     "t": "Rulers were often pictured as stars.",
+     "src": "tobd-StarintheEast"
     }
    ],
    "archaeology": [
     {
      "h": "Tell Deir Alla",
-     "t": "The Balaam text was found here, in the Jordan valley."
+     "t": "The Balaam text was found here, in the Jordan valley.",
+     "src": "wiki-Deir_Alla"
     },
     {
      "h": "Mesha Stele",
-     "t": "Moab’s king Mesha wrote of Moab and Israel about 840 BC."
+     "t": "Moab’s king Mesha wrote of Moab and Israel about 840 BC.",
+     "src": "tobd-MeshaPerson"
     }
    ],
    "discussion": "Balaam saw the star, but not near. How does waiting for what God has promised but not yet given shape my hope?",
@@ -287,6 +293,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tell_Deir_Alla_Archaeological_Site.jpg",
    "caption": "Tell Deir Alla in the Jordan valley. In 1967 excavators found plaster texts here from about 800 BC that tell of a vision of ‘Balaam son of Beor, a seer of the gods,’ the same name as in Numbers 22-24.",
    "credit": "Photo: Mohammad hajeer, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-24",
+   "timelineBible": "bsb-numbers-24",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-genesis-49"
   }
  }
 }

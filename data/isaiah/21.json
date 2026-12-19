@@ -152,31 +152,37 @@
    "history": [
     {
      "h": "Babylon’s falls",
-     "t": "Taken by Sennacherib in 689 BC and by Cyrus in 539 BC."
+     "t": "Taken by Sennacherib in 689 BC and by Cyrus in 539 BC.",
+     "src": "tobd-BabylonBabylonia"
     },
     {
      "h": "The Arab caravans",
-     "t": "Dedan, Tema and Kedar carried incense across the desert."
+     "t": "Dedan, Tema and Kedar carried incense across the desert.",
+     "src": "tobd-ArabiaArabs"
     }
    ],
    "customs": [
     {
      "h": "Watchtowers",
-     "t": "Lookouts stood on towers and walls night and day."
+     "t": "Lookouts stood on towers and walls night and day.",
+     "src": "tobd-Watchtower"
     },
     {
      "h": "Desert hospitality",
-     "t": "Water and bread for travelers in need."
+     "t": "Water and bread for travelers in need.",
+     "src": "tobd-Hospitality"
     }
    ],
    "archaeology": [
     {
      "h": "Tayma inscriptions",
-     "t": "Tema was a royal residence of Nabonidus, last king of Babylon."
+     "t": "Tema was a royal residence of Nabonidus, last king of Babylon.",
+     "src": "wiki-Tayma_stones"
     },
     {
      "h": "Dumat al-Jandal",
-     "t": "An ancient oasis town in northern Saudi Arabia."
+     "t": "An ancient oasis town in northern Saudi Arabia.",
+     "src": "wiki-Dumat_al-Jandal"
     }
    ],
    "discussion": "“Watchman, what is left of the night?” (v.11). What long night am I waiting through, and how do I keep watching for morning?",
@@ -278,6 +284,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Street_in_Babylon.jpg",
    "caption": "A rebuilt street in the ruins of Babylon, Iraq. The city’s fall, foreseen in Isaiah 21:9, came in 539 BC when Cyrus of Persia, with the Medes, took it.",
    "credit": "Photo: Osama Sarm, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-21",
+   "timelineBible": "bsb-isaiah-21",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "bsb-isaiah-21"
   }
  }
 }

@@ -152,35 +152,42 @@
    "history": [
     {
      "h": "The farming year",
-     "t": "Rain from about October to April, then a dry summer."
+     "t": "Rain from about October to April, then a dry summer.",
+     "src": "bsb-song-of-solomon-2"
     },
     {
      "h": "Solomon’s Israel",
-     "t": "A settled land of vineyards, orchards and flocks."
+     "t": "A settled land of vineyards, orchards and flocks.",
+     "src": "tobd-SolomonPoolsof"
     }
    ],
    "customs": [
     {
      "h": "Courtship",
-     "t": "Marriages were arranged between families, but the Song shows the couple’s own desire."
+     "t": "Marriages were arranged between families, but the Song shows the couple’s own desire.",
+     "src": "bsb-song-of-solomon-2"
     },
     {
      "h": "Lattice windows",
-     "t": "Openings screened with wooden lattice instead of glass."
+     "t": "Openings screened with wooden lattice instead of glass.",
+     "src": "bsb-song-of-solomon-2"
     },
     {
      "h": "Vineyard walls",
-     "t": "Stone walls and watchtowers kept out animals."
+     "t": "Stone walls and watchtowers kept out animals.",
+     "src": "tobd-VinesVineyard"
     }
    ],
    "archaeology": [
     {
      "h": "The Gezer Calendar",
-     "t": "A small limestone tablet of the 10th century BC lists the farming seasons of the year, including vine pruning and summer fruit."
+     "t": "A small limestone tablet of the 10th century BC lists the farming seasons of the year, including vine pruning and summer fruit.",
+     "src": "tobd-CalendarsAncientandModern"
     },
     {
      "h": "Lily capitals",
-     "t": "Lily or lotus designs decorated the temple pillars (1 Kings 7:19) and appear on Israelite carvings."
+     "t": "Lily or lotus designs decorated the temple pillars (1 Kings 7:19) and appear on Israelite carvings.",
+     "src": "tobd-LilyWork"
     }
    ],
    "discussion": "“Do not arouse or awaken love until the time is right” (v.7). What does it look like to wait for the right time in love?",
@@ -258,6 +265,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/G._g._gazella.jpg",
    "caption": "A mountain gazelle in the Lachish region of Israel (2016). “My beloved is like a gazelle or a young stag. Look, he stands behind our wall, gazing through the windows, peering through the lattice” (Song of Solomon 2:9).",
    "credit": "Photo: MinoZig, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SongofSolomon",
+   "audience": "tobd-SongofSolomon",
+   "timelineImmediate": "bsb-song-of-solomon-2",
+   "timelineBible": "bsb-song-of-solomon-2",
+   "setting": "tobd-SongofSolomon",
+   "custom": "bsb-song-of-solomon-2"
   }
  }
 }

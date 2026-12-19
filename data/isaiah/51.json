@@ -176,21 +176,25 @@
    "history": [
     {
      "h": "Abraham and Sarah",
-     "t": "From Ur and Haran to Canaan."
+     "t": "From Ur and Haran to Canaan.",
+     "src": "tobd-Sarah"
     },
     {
      "h": "The sea crossing",
-     "t": "The great rescue Israel looked back to."
+     "t": "The great rescue Israel looked back to.",
+     "src": "tobd-RedSea"
     }
    ],
    "customs": [
     {
      "h": "Quarries",
-     "t": "Limestone was cut from the hills to build Jerusalem."
+     "t": "Limestone was cut from the hills to build Jerusalem.",
+     "src": "bsb-isaiah-51"
     },
     {
      "h": "Cups of wine",
-     "t": "Shared cups at feasts; a cup of wrath meant judgment."
+     "t": "Shared cups at feasts; a cup of wrath meant judgment.",
+     "src": "tobd-Wine"
     }
    ],
    "archaeology": [
@@ -276,6 +280,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/127995_jerusalem-zedekiah_cave_PikiWiki_Israel.jpg",
    "caption": "Zedekiah’s Cave under the Old City of Jerusalem, a vast ancient quarry cut into the limestone for building stone. “Look to the rock from which you were cut, and to the quarry from which you were hewn” (Isaiah 51:1).",
    "credit": "PikiWiki Israel, CC BY 2.5 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-51",
+   "timelineBible": "bsb-isaiah-51",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "bsb-genesis-12"
   }
  }
 }

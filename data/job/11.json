@@ -164,21 +164,25 @@
    "history": [
     {
      "h": "Naamah",
-     "t": "Zophar’s home; its location is unknown."
+     "t": "Zophar’s home; its location is unknown.",
+     "src": "tobd-NaamahPerson"
     },
     {
      "h": "Tent dwellers",
-     "t": "Chiefs of the East lived in large tent camps."
+     "t": "Chiefs of the East lived in large tent camps.",
+     "src": "bsb-job-11"
     }
    ],
    "customs": [
     {
      "h": "Lifted hands",
-     "t": "The posture of prayer."
+     "t": "The posture of prayer.",
+     "src": "tobd-Hand"
     },
     {
      "h": "Heaven, Sheol, earth, sea",
-     "t": "A way of saying “everything.”"
+     "t": "A way of saying “everything.”",
+     "src": "tobd-Sea"
     }
    ],
    "archaeology": [
@@ -260,6 +264,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bedouin_life_in_Trans-Jordan._Guests_in_the_sheik%27s_tent_LOC_matpc.15659.jpg",
    "caption": "Guests in a sheikh’s tent in Transjordan, about 1920 (Matson Photograph Collection). Job was a great man of the East whose tent was open to strangers (Job 31:32).",
    "credit": "Matson Photograph Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-11",
+   "timelineBible": "bsb-job-11",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-job-11"
   }
  }
 }

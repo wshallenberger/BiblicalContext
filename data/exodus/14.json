@@ -208,27 +208,32 @@
    "history": [
     {
      "h": "Sea of Reeds",
-     "t": "Yam suf may mean the lakes along the Suez isthmus or the gulfs beyond."
+     "t": "Yam suf may mean the lakes along the Suez isthmus or the gulfs beyond.",
+     "src": "tobd-RedSea"
     },
     {
      "h": "Egypt’s chariots",
-     "t": "Two-man chariots were the striking arm of the army."
+     "t": "Two-man chariots were the striking arm of the army.",
+     "src": "bsb-exodus-14"
     }
    ],
    "customs": [
     {
      "h": "Morning watch",
-     "t": "The last watch of the night, before dawn."
+     "t": "The last watch of the night, before dawn.",
+     "src": "tobd-Watch"
     },
     {
      "h": "Spoils on the shore",
-     "t": "Armor and weapons were gathered from a defeated army."
+     "t": "Armor and weapons were gathered from a defeated army.",
+     "src": "bsb-exodus-14"
     }
    ],
    "archaeology": [
     {
      "h": "Lake Timsah and the Bitter Lakes",
-     "t": "Shallow lakes on the line of the Suez Canal, often proposed for the crossing."
+     "t": "Shallow lakes on the line of the Suez Canal, often proposed for the crossing.",
+     "src": "wiki-Lake_Timsah"
     },
     {
      "h": "Tutankhamun’s chariots",
@@ -306,6 +311,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chariot_of_Tutankhamun.jpg",
    "caption": "One of the chariots from the tomb of Tutankhamun (about 1325 BC, Egyptian Museum, Cairo). Light, fast and built for war, chariots were the strike force of Egypt’s army; Pharaoh “took 600 of the best chariots” after Israel (Exodus 14:7).",
    "credit": "Photo: Heidi Kontkanen, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-14",
+   "timelineBible": "bsb-exodus-14",
+   "setting": "tobd-ExodusBookof",
+   "custom": "bsb-1-kings-9"
   }
  }
 }

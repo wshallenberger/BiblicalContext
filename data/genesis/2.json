@@ -184,27 +184,32 @@
    "history": [
     {
      "h": "Four rivers",
-     "t": "The Tigris and Euphrates place Eden in the world of Mesopotamia."
+     "t": "The Tigris and Euphrates place Eden in the world of Mesopotamia.",
+     "src": "tobd-TigrisRiver"
     },
     {
      "h": "The LORD God",
-     "t": "The personal name YHWH appears here for the first time."
+     "t": "The personal name YHWH appears here for the first time.",
+     "src": "tobd-Lord"
     }
    ],
    "customs": [
     {
      "h": "Royal gardens",
-     "t": "Kings planted parks to show their wealth and blessing."
+     "t": "Kings planted parks to show their wealth and blessing.",
+     "src": "tobd-KingsGarden"
     },
     {
      "h": "Naming",
-     "t": "To name something was to show authority over it."
+     "t": "To name something was to show authority over it.",
+     "src": "tobd-NamesSignificanceof"
     }
    ],
    "archaeology": [
     {
      "h": "Mesopotamian rivers",
-     "t": "The Tigris and Euphrates meet near Basra; the Pishon and Gihon are not known with certainty."
+     "t": "The Tigris and Euphrates meet near Basra; the Pishon and Gihon are not known with certainty.",
+     "src": "tobd-TigrisRiver"
     },
     {
      "h": "Garden reliefs",
@@ -275,6 +280,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Euphrates_River_by_Dura-Europus,_Syria._(V)_(5532991132).jpg",
    "caption": "The Euphrates River below Dura-Europos in Syria. Genesis names the Tigris and the Euphrates among the four rivers that flowed out of Eden (2:14), placing the garden somewhere in the world of Mesopotamia.",
    "credit": "Photo: Erik Hermans / ISAW, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-2",
+   "timelineBible": "bsb-genesis-2",
+   "setting": "tobd-GardenofEden",
+   "custom": "bsb-numbers-3"
   }
  }
 }

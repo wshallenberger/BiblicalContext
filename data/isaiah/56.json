@@ -132,31 +132,37 @@
    "history": [
     {
      "h": "The second temple",
-     "t": "Finished in 516 BC (Ezra 6:15)."
+     "t": "Finished in 516 BC (Ezra 6:15).",
+     "src": "tobd-Temple"
     },
     {
      "h": "Returned exiles",
-     "t": "A small, struggling community in Judah."
+     "t": "A small, struggling community in Judah.",
+     "src": "tobd-MalachiBookof"
     }
    ],
    "customs": [
     {
      "h": "Eunuchs at court",
-     "t": "Served kings as trusted officials."
+     "t": "Served kings as trusted officials.",
+     "src": "tobd-Eunuch"
     },
     {
      "h": "The Sabbath",
-     "t": "A sign of the covenant (Exodus 31:13)."
+     "t": "A sign of the covenant (Exodus 31:13).",
+     "src": "tobd-Sabbath"
     }
    ],
    "archaeology": [
     {
      "h": "Temple warning inscription",
-     "t": "From Herod’s temple, barred foreigners from the inner courts."
+     "t": "From Herod’s temple, barred foreigners from the inner courts.",
+     "src": "tobd-Temple"
     },
     {
      "h": "Persian Yehud coins",
-     "t": "Small silver coins of the province of Judah."
+     "t": "Small silver coins of the province of Judah.",
+     "src": "tobd-Coins"
     }
    ],
    "discussion": "God welcomes those who feel like “a dry tree” (v.3). Who feels left out of God’s people around me, and how could I welcome them?",
@@ -221,6 +227,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Model_of_Jerusalem_in_the_Late_Second_Temple_Period_09.jpg",
    "caption": "The temple in the model of Jerusalem in the late Second Temple period (Israel Museum). Herod’s temple of Jesus’ day stood on the site of the temple rebuilt after the exile, with a great outer court open to Gentiles. “I will bring them to My holy mountain and make them joyful in My house of prayer” (Isaiah 56:7).",
    "credit": "Photo: Daniel Ventura, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-56",
+   "timelineBible": "bsb-isaiah-56",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "bsb-deuteronomy-23"
   }
  }
 }

@@ -117,15 +117,18 @@
    "customs": [
     {
      "h": "Pruning vines",
-     "t": "Cut branches were burned as fuel."
+     "t": "Cut branches were burned as fuel.",
+     "src": "tobd-VinesVineyard"
     },
     {
      "h": "Pegs",
-     "t": "Wooden pegs in walls to hang pots and tools."
+     "t": "Wooden pegs in walls to hang pots and tools.",
+     "src": "bsb-ezekiel-15"
     },
     {
      "h": "Vine as emblem",
-     "t": "Israel pictured as God’s vine."
+     "t": "Israel pictured as God’s vine.",
+     "src": "tobd-WildVine"
     }
    ],
    "archaeology": [
@@ -188,6 +191,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grapevine_0668.jpg",
    "caption": "An old grapevine (2010). Vine wood is twisted and soft, good for nothing but fruit or fuel. “Son of man, how does the wood of the vine surpass any other branch among the trees in the forest?” (Ezekiel 15:2).",
    "credit": "Photo: Chris Light, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-15",
+   "timelineBible": "bsb-ezekiel-15",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-psalms-80"
   }
  }
 }

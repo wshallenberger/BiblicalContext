@@ -208,27 +208,32 @@
    "history": [
     {
      "h": "Eglon of Moab",
-     "t": "Who allied with Ammon and Amalek."
+     "t": "Who allied with Ammon and Amalek.",
+     "src": "tobd-MoabMoabites"
     },
     {
      "h": "The fords of the Jordan",
-     "t": "Where Ehud trapped the Moabites."
+     "t": "Where Ehud trapped the Moabites.",
+     "src": "tobd-FordsoftheJordan"
     }
    ],
    "customs": [
     {
      "h": "Tribute",
-     "t": "Payments sent to an overlord."
+     "t": "Payments sent to an overlord.",
+     "src": "bsb-judges-3"
     },
     {
      "h": "An upper room",
-     "t": "A cool room on the roof."
+     "t": "A cool room on the roof.",
+     "src": "tobd-UpperRoom"
     }
    ],
    "archaeology": [
     {
      "h": "Moab",
-     "t": "The land east of the Dead Sea."
+     "t": "The land east of the Dead Sea.",
+     "src": "tobd-MoabMoabites"
     },
     {
      "h": "Short swords",
@@ -328,6 +333,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Palm_farms_in_Jericho.jpg",
    "caption": "Date palms at Jericho, the City of Palms (2021). Eglon of Moab defeated Israel, “taking possession of the City of Palms” (Judges 3:13).",
    "credit": "Photo: MohmmadRjab, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JudgesBookof",
+   "audience": "tobd-JudgesBookof",
+   "timelineImmediate": "bsb-judges-3",
+   "timelineBible": "bsb-judges-3",
+   "setting": "tobd-Jericho",
+   "custom": "bsb-judges-3"
   }
  }
 }

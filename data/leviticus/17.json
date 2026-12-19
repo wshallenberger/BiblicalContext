@@ -148,21 +148,25 @@
    "history": [
     {
      "h": "The Holiness Code",
-     "t": "Chapters 17-26 share a distinct style."
+     "t": "Chapters 17-26 share a distinct style.",
+     "src": "tobd-HammurabiLawCodeof"
     },
     {
      "h": "Desert spirits",
-     "t": "Goat-like demons appear in texts across the region."
+     "t": "Goat-like demons appear in texts across the region.",
+     "src": "tobd-Desert"
     }
    ],
    "customs": [
     {
      "h": "Draining blood",
-     "t": "Hunters let the blood run out and covered it."
+     "t": "Hunters let the blood run out and covered it.",
+     "src": "tobd-Blood"
     },
     {
      "h": "Kosher slaughter",
-     "t": "Jewish practice still drains the blood."
+     "t": "Jewish practice still drains the blood.",
+     "src": "bsb-leviticus-17"
     }
    ],
    "archaeology": [
@@ -238,6 +242,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sinai._Wilderness_of_Sin._Exodus_16-1_LOC_matpc.23009.jpg",
    "caption": "A caravan crossing the desert plain the Matson photographers labelled the Wilderness of Sin (Exodus 16:1). Leviticus 17 tells Israel to bring every sacrifice to the Tent of Meeting instead of offering in the open fields to “goat demons” (Leviticus 17:7).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-LeviticusBookof",
+   "audience": "tobd-LeviticusBookof",
+   "timelineImmediate": "bsb-leviticus-17",
+   "timelineBible": "bsb-leviticus-17",
+   "setting": "tobd-LeviticusBookof",
+   "custom": "bsb-deuteronomy-12"
   }
  }
 }

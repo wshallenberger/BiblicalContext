@@ -228,35 +228,42 @@
    "history": [
     {
      "h": "Jehu’s tribute",
-     "t": "The Black Obelisk shows Jehu bowing to Shalmaneser III."
+     "t": "The Black Obelisk shows Jehu bowing to Shalmaneser III.",
+     "src": "tobd-Jehu"
     },
     {
      "h": "Hazael’s gains",
-     "t": "Israel lost Gilead and Bashan east of the Jordan (v.33)."
+     "t": "Israel lost Gilead and Bashan east of the Jordan (v.33).",
+     "src": "tobd-Hazael"
     }
    ],
    "customs": [
     {
      "h": "Royal heirs in the capital",
-     "t": "Raised by guardians."
+     "t": "Raised by guardians.",
+     "src": "tobd-Heir"
     },
     {
      "h": "Heaps of heads",
-     "t": "A warning to rebels."
+     "t": "A warning to rebels.",
+     "src": "tobd-Head"
     },
     {
      "h": "The Rechabites",
-     "t": "A strict, wine-free clan."
+     "t": "A strict, wine-free clan.",
+     "src": "bsb-2-kings-10"
     }
    ],
    "archaeology": [
     {
      "h": "Black Obelisk",
-     "t": "Shows ‘Jehu son of Omri’ paying tribute."
+     "t": "Shows ‘Jehu son of Omri’ paying tribute.",
+     "src": "tobd-BlackObelisk"
     },
     {
      "h": "Samaria",
-     "t": "Its temple of Baal has not been identified."
+     "t": "Its temple of Baal has not been identified.",
+     "src": "tobd-Samaria"
     }
    ],
    "discussion": "Jehu destroyed Baal but kept the golden calves (v.29). Is there a half-finished obedience in my life that I need to complete?",
@@ -358,6 +365,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Black_Obelisk,_Jehu_and_Sua_prostrate_before_Shalmaneser_III,_9th_century_BC,_from_Nimrud,_Iraq,_now_in_the_British_Museum.jpg",
    "caption": "The Black Obelisk of Shalmaneser III (about 825 BC, British Museum). The kneeling figure is labelled “Jehu son of Omri,” paying tribute to Assyria, the only known picture of an Israelite king.",
    "credit": "Photo: Osama Shukir Muhammed Amin, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-kings-10",
+   "timelineBible": "bsb-2-kings-10",
+   "setting": "tobd-Samaria",
+   "custom": "bsb-jeremiah-35"
   }
  }
 }

@@ -116,35 +116,42 @@
    "history": [
     {
      "h": "The end of the Ammonite war",
-     "t": "Rabbah fell to Joab."
+     "t": "Rabbah fell to Joab.",
+     "src": "tobd-WaroftheSonsofLightagainsttheSonsofDarkness"
     },
     {
      "h": "The last giants",
-     "t": "Descendants of Rapha in Gath."
+     "t": "Descendants of Rapha in Gath.",
+     "src": "tobd-Giants"
     }
    ],
    "customs": [
     {
      "h": "The season for war",
-     "t": "Spring, after the rains."
+     "t": "Spring, after the rains.",
+     "src": "bsb-1-chronicles-20"
     },
     {
      "h": "A king’s crown",
-     "t": "Worn by the conqueror."
+     "t": "Worn by the conqueror.",
+     "src": "tobd-Crown"
     },
     {
      "h": "Forced labour",
-     "t": "Captives put to work."
+     "t": "Captives put to work.",
+     "src": "bsb-1-chronicles-20"
     }
    ],
    "archaeology": [
     {
      "h": "The Amman Citadel",
-     "t": "The hill of ancient Rabbah."
+     "t": "The hill of ancient Rabbah.",
+     "src": "wiki-Amman_Citadel_Inscription"
     },
     {
      "h": "Gath",
-     "t": "Tell es-Safi, a large Philistine city."
+     "t": "Tell es-Safi, a large Philistine city.",
+     "src": "tobd-MoreshethGath"
     }
    ],
    "discussion": "The giants fell “at the hands of David and his servants” (v.8). What giant in my life might God want to defeat through ordinary people around me?",
@@ -246,6 +253,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amman_Citadel.jpg",
    "caption": "The Citadel hill in Amman, the site of Rabbah of the Ammonites. “He came to Rabbah and besieged it, but David remained in Jerusalem” (1 Chronicles 20:1).",
    "credit": "Photo: David Bjorgen, CC BY 2.5 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-chronicles-20",
+   "timelineBible": "bsb-1-chronicles-20",
+   "setting": "tobd-RabbahoftheAmmonites",
+   "custom": "bsb-1-chronicles-20"
   }
  }
 }

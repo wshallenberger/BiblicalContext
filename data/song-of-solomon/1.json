@@ -152,35 +152,42 @@
    "history": [
     {
      "h": "The reign of Solomon",
-     "t": "About 970-930 BC, a time of peace and wealth in Israel."
+     "t": "About 970-930 BC, a time of peace and wealth in Israel.",
+     "src": "tobd-SolomonPerson"
     },
     {
      "h": "Solomon’s songs",
-     "t": "1 Kings 4:32 says he composed 1,005."
+     "t": "1 Kings 4:32 says he composed 1,005.",
+     "src": "tobd-SongofSolomon"
     }
    ],
    "customs": [
     {
      "h": "Keeping vineyards",
-     "t": "Outdoor family work, here ordered by her brothers."
+     "t": "Outdoor family work, here ordered by her brothers.",
+     "src": "tobd-VinesVineyard"
     },
     {
      "h": "Perfume",
-     "t": "Myrrh, nard and henna were worn in small bags or as oil."
+     "t": "Myrrh, nard and henna were worn in small bags or as oil.",
+     "src": "tobd-Perfume"
     },
     {
      "h": "Shepherds at midday",
-     "t": "Flocks were rested in the shade through the heat."
+     "t": "Flocks were rested in the shade through the heat.",
+     "src": "tobd-Shepherd"
     }
    ],
    "archaeology": [
     {
      "h": "En-gedi",
-     "t": "Excavations at the oasis found a settlement from the 7th century BC with workshops thought to be for perfume."
+     "t": "Excavations at the oasis found a settlement from the 7th century BC with workshops thought to be for perfume.",
+     "src": "tobd-EnGedi"
     },
     {
      "h": "Egyptian chariots",
-     "t": "Tomb paintings and surviving chariots show the horses and their ornaments."
+     "t": "Tomb paintings and surviving chariots show the horses and their ornaments.",
+     "src": "tobd-EgyptEgyptian"
     }
    ],
    "discussion": "She says, “I am dark, yet lovely” (v.5), and he says, “How beautiful you are” (v.15). How does being loved change the way a person sees herself or himself?",
@@ -275,6 +282,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David_river_waterfall_-_Ein_Gedi_National_Park_(1).jpg",
    "caption": "The waterfall of Nahal David at En-gedi, an oasis above the Dead Sea known in ancient times for its palms and perfume plants. “My beloved is to me a cluster of henna blossoms in the vineyards of En-gedi” (Song of Solomon 1:14).",
    "credit": "Photo: Radosław Botev, CC BY 3.0 PL / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SongofSolomon",
+   "audience": "tobd-SongofSolomon",
+   "timelineImmediate": "bsb-song-of-solomon-1",
+   "timelineBible": "bsb-song-of-solomon-1",
+   "setting": "tobd-SongofSolomon",
+   "custom": "bsb-1-kings-10"
   }
  }
 }

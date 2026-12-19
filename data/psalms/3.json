@@ -117,31 +117,37 @@
    "history": [
     {
      "h": "Absalom’s revolt",
-     "t": "David’s son seized the throne."
+     "t": "David’s son seized the throne.",
+     "src": "tobd-Absalom"
     },
     {
      "h": "Mahanaim",
-     "t": "David’s refuge east of the Jordan."
+     "t": "David’s refuge east of the Jordan.",
+     "src": "tobd-Mahanaim"
     }
    ],
    "customs": [
     {
      "h": "Selah",
-     "t": "A musical or reading mark, meaning unknown."
+     "t": "A musical or reading mark, meaning unknown.",
+     "src": "bsb-psalms-3"
     },
     {
      "h": "Lifting the head",
-     "t": "Restoring honor."
+     "t": "Restoring honor.",
+     "src": "tobd-Head"
     }
    ],
    "archaeology": [
     {
      "h": "Mahanaim",
-     "t": "Its site east of the Jordan is uncertain; Tell edh-Dhahab el-Gharbi is often suggested."
+     "t": "Its site east of the Jordan is uncertain; Tell edh-Dhahab el-Gharbi is often suggested.",
+     "src": "tobd-Mahanaim"
     },
     {
      "h": "Mount of Olives",
-     "t": "David went up it weeping (2 Samuel 15:30)."
+     "t": "David went up it weeping (2 Samuel 15:30).",
+     "src": "tobd-OlivesMountof"
     }
    ],
    "discussion": "David slept in the middle of a crisis (v.5). What keeps me awake, and what would it mean to rest in God tonight?",
@@ -210,7 +216,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jordan_River_(5418351509).jpg",
    "caption": "The Jordan River. “He is like a tree planted by streams of water” (Psalm 1:3). David crossed the Jordan when he fled from Absalom (2 Samuel 17:22).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Bill Rice, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-3",
+   "timelineBible": "bsb-psalms-3",
+   "setting": "tobd-Mahanaim",
+   "custom": "bsb-genesis-40"
   }
  }
 }

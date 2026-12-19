@@ -136,31 +136,37 @@
    "history": [
     {
      "h": "Nabonidus",
-     "t": "Last king of Babylon, who brought the gods of other cities into the capital."
+     "t": "Last king of Babylon, who brought the gods of other cities into the capital.",
+     "src": "bsb-isaiah-46"
     },
     {
      "h": "The New Year festival",
-     "t": "Statues of Marduk and Nabu carried in procession."
+     "t": "Statues of Marduk and Nabu carried in procession.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     }
    ],
    "customs": [
     {
      "h": "Processions of gods",
-     "t": "Statues carried on shoulders or carts."
+     "t": "Statues carried on shoulders or carts.",
+     "src": "bsb-isaiah-46"
     },
     {
      "h": "Pack animals",
-     "t": "Donkeys carried baggage on the road."
+     "t": "Donkeys carried baggage on the road.",
+     "src": "tobd-Animals"
     }
    ],
    "archaeology": [
     {
      "h": "Nabu’s temple",
-     "t": "At Borsippa and at Nimrud, with statues of attendant gods."
+     "t": "At Borsippa and at Nimrud, with statues of attendant gods.",
+     "src": "wiki-Temple_of_Nabu"
     },
     {
      "h": "The Esagila",
-     "t": "Marduk’s great temple in Babylon."
+     "t": "Marduk’s great temple in Babylon.",
+     "src": "wiki-Esagila"
     }
    ],
    "discussion": "“I have made you, and I will carry you” (v.4). What am I carrying that God is offering to carry, along with me?",
@@ -226,6 +232,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/God_Nabu%27s_attendant_from_Nimrud,_Iraq._British_Museum.jpg",
    "caption": "An attendant god from the temple of Nabu at Nimrud (about 800 BC, British Museum), standing with hands folded. Nabu, the Nebo of Isaiah, was the god of writing and son of Marduk. Such statues had to be carried and set in place: “there it stands, not budging from that spot” (Isaiah 46:7).",
    "credit": "Photo: Osama Shukir Muhammed Amin, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-46",
+   "timelineBible": "bsb-isaiah-46",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "bsb-isaiah-46"
   }
  }
 }

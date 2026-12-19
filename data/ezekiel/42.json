@@ -155,35 +155,42 @@
    "history": [
     {
      "h": "Priests’ chambers",
-     "t": "Solomon’s temple also had side rooms for priests and stores (1 Chronicles 28:11-12)."
+     "t": "Solomon’s temple also had side rooms for priests and stores (1 Chronicles 28:11-12).",
+     "src": "bsb-1-chronicles-28"
     },
     {
      "h": "Herod’s platform",
-     "t": "The Temple Mount platform Herod built about 20 BC is the largest ancient sacred enclosure in the region."
+     "t": "The Temple Mount platform Herod built about 20 BC is the largest ancient sacred enclosure in the region.",
+     "src": "tobd-HerodHerodianFamily"
     }
    ],
    "customs": [
     {
      "h": "Holy food",
-     "t": "Priests ate their share of offerings in a holy place."
+     "t": "Priests ate their share of offerings in a holy place.",
+     "src": "tobd-FoodandFoodPreparation"
     },
     {
      "h": "Changing garments",
-     "t": "Holy clothes left in the sanctuary."
+     "t": "Holy clothes left in the sanctuary.",
+     "src": "tobd-EphodGarment"
     },
     {
      "h": "Sacred enclosures",
-     "t": "Walls marking holy ground."
+     "t": "Walls marking holy ground.",
+     "src": "bsb-ezekiel-42"
     }
    ],
    "archaeology": [
     {
      "h": "The Temple Mount",
-     "t": "The present platform, rebuilt over the centuries, follows Herod’s enlargement of the temple area."
+     "t": "The present platform, rebuilt over the centuries, follows Herod’s enlargement of the temple area.",
+     "src": "tobd-OlivesMountof"
     },
     {
      "h": "Priestly linen",
-     "t": "Linen fragments survive from Judean desert caves, though priestly garments themselves do not."
+     "t": "Linen fragments survive from Judean desert caves, though priestly garments themselves do not.",
+     "src": "wiki-Priestly_undergarments"
     }
    ],
    "discussion": "The wall was built “to separate the holy from the common” (v.20). What helps me keep something set apart for God in an ordinary week?",
@@ -242,6 +249,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
    "caption": "The Temple Mount from the south (2013), the platform Herod enlarged around the second temple. Ezekiel’s temple area is a square: “With a measuring rod he measured the east side to be five hundred cubits long” (Ezekiel 42:16).",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-42",
+   "timelineBible": "bsb-ezekiel-42",
+   "setting": "tobd-EzekielBookof",
+   "custom": "tobd-OfferingsandSacrifices"
   }
  }
 }

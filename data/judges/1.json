@@ -228,21 +228,25 @@
    "history": [
     {
      "h": "Adoni-bezek",
-     "t": "A Canaanite king defeated at Bezek."
+     "t": "A Canaanite king defeated at Bezek.",
+     "src": "tobd-AdoniBezek"
     },
     {
      "h": "The Kenites",
-     "t": "Moses’ in-laws, who settled with Judah."
+     "t": "Moses’ in-laws, who settled with Judah.",
+     "src": "tobd-Kenites"
     }
    ],
    "customs": [
     {
      "h": "Maiming captives",
-     "t": "Cutting thumbs and toes disabled a warrior."
+     "t": "Cutting thumbs and toes disabled a warrior.",
+     "src": "tobd-MisrephothMaim"
     },
     {
      "h": "Forced labor",
-     "t": "Conquered people were made to work."
+     "t": "Conquered people were made to work.",
+     "src": "tobd-TaxTaxation"
     }
    ],
    "archaeology": [
@@ -252,7 +256,8 @@
     },
     {
      "h": "Canaanite cities",
-     "t": "Cities like Megiddo and Beth-shean stayed Canaanite into the Iron Age."
+     "t": "Cities like Megiddo and Beth-shean stayed Canaanite into the Iron Age.",
+     "src": "tobd-LeviticalCities"
     }
    ],
    "discussion": "Israel did not drive out the Canaanites but used them as laborers. What compromise have I made because it seemed useful?",
@@ -379,6 +384,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bethel_from_the_South_(4879201735).jpg",
    "caption": "Bethel (Beitin) from the south, a lantern slide of about 1915. “The house of Joseph also attacked Bethel, and the LORD was with them” (Judges 1:22).",
    "credit": "Lantern slide (about 1915), OSU Special Collections & Archives, no known copyright restrictions / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JudgesBookof",
+   "audience": "tobd-JudgesBookof",
+   "timelineImmediate": "bsb-judges-1",
+   "timelineBible": "bsb-judges-1",
+   "setting": "tobd-Bezek",
+   "custom": "bsb-2-samuel-5"
   }
  }
 }

@@ -148,31 +148,37 @@
    "history": [
     {
      "h": "Surrogate wives",
-     "t": "Ancient contracts allowed a slave to bear a child for the wife."
+     "t": "Ancient contracts allowed a slave to bear a child for the wife.",
+     "src": "bsb-genesis-16"
     },
     {
      "h": "Shur",
-     "t": "The desert road toward Egypt."
+     "t": "The desert road toward Egypt.",
+     "src": "tobd-Shur"
     }
    ],
    "customs": [
     {
      "h": "A son through a servant",
-     "t": "The child counted as the wife’s."
+     "t": "The child counted as the wife’s.",
+     "src": "tobd-SonofMan"
     },
     {
      "h": "Naming God",
-     "t": "Hagar names the One who saw her."
+     "t": "Hagar names the One who saw her.",
+     "src": "bsb-genesis-16"
     }
    ],
    "archaeology": [
     {
      "h": "Code of Hammurabi",
-     "t": "Laws 144-147 (about 1750 BC) deal with a wife who gives her husband a slave woman."
+     "t": "Laws 144-147 (about 1750 BC) deal with a wife who gives her husband a slave woman.",
+     "src": "tobd-HammurabiLawCodeof"
     },
     {
      "h": "Old Assyrian contracts",
-     "t": "Marriage contracts from Kanesh in Turkey (19th century BC) allow a slave woman to bear children if the wife has none."
+     "t": "Marriage contracts from Kanesh in Turkey (19th century BC) allow a slave woman to bear children if the wife has none.",
+     "src": "wiki-Old_Assyrian_period"
     }
    ],
    "discussion": "Hagar, a runaway slave, said, “You are the God who sees me” (v.13). Who around me feels unseen, and how might I help them be seen?",
@@ -255,7 +261,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Israel-2013-Ein_Avdat_02.jpg",
    "caption": "The canyon of Ein Avdat in the Negev, the dry south country where Abraham’s family moved between wells and springs, and where Hagar met the angel by “the spring along the road to Shur” (Genesis 16:7).",
-   "credit": "Godot13 / Wikimedia Commons"
+   "credit": "Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-16",
+   "timelineBible": "bsb-genesis-16",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-genesis-16"
   }
  }
 }

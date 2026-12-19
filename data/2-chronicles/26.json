@@ -180,27 +180,32 @@
     },
     {
      "h": "An earthquake",
-     "t": "Amos dates his ministry two years before it (Amos 1:1)."
+     "t": "Amos dates his ministry two years before it (Amos 1:1).",
+     "src": "tobd-Earthquake"
     }
    ],
    "customs": [
     {
      "h": "Priest-kings",
-     "t": "Common elsewhere, forbidden in Israel."
+     "t": "Common elsewhere, forbidden in Israel.",
+     "src": "tobd-PriestsandLevites"
     },
     {
      "h": "Desert towers and cisterns",
-     "t": "For flocks in the dry land."
+     "t": "For flocks in the dry land.",
+     "src": "tobd-Cistern"
     },
     {
      "h": "Isolation for leprosy",
-     "t": "Living outside the community."
+     "t": "Living outside the community.",
+     "src": "tobd-LeperLeprosy"
     }
    ],
    "archaeology": [
     {
      "h": "The Uzziah tablet",
-     "t": "A stone plaque from about the first century reading ‘Here were brought the bones of Uzziah king of Judah, do not open.’"
+     "t": "A stone plaque from about the first century reading ‘Here were brought the bones of Uzziah king of Judah, do not open.’",
+     "src": "wiki-Uzziah"
     },
     {
      "h": "Desert forts",
@@ -306,6 +311,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Judea_1_by_David_Shankbone.jpg",
    "caption": "Bare hills of the Judean desert. Uzziah “built towers in the desert and dug many cisterns” (2 Chronicles 26:10).",
    "credit": "David Shankbone, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-26",
+   "timelineBible": "bsb-2-chronicles-26",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-numbers-16"
   }
  }
 }

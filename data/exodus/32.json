@@ -224,31 +224,37 @@
    "history": [
     {
      "h": "Bull cults",
-     "t": "Egypt’s Apis bull and Canaan’s bull imagery for El and Baal."
+     "t": "Egypt’s Apis bull and Canaan’s bull imagery for El and Baal.",
+     "src": "tobd-BullBullock"
     },
     {
      "h": "Jeroboam’s calves",
-     "t": "Set up about 930 BC at Bethel and Dan."
+     "t": "Set up about 930 BC at Bethel and Dan.",
+     "src": "tobd-CalfGolden"
     }
    ],
    "customs": [
     {
      "h": "Gold earrings",
-     "t": "Jewelry was a family’s savings, carried on the body."
+     "t": "Jewelry was a family’s savings, carried on the body.",
+     "src": "bsb-exodus-32"
     },
     {
      "h": "A feast",
-     "t": "Sacrifice, eating, drinking and dancing went together in worship."
+     "t": "Sacrifice, eating, drinking and dancing went together in worship.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     }
    ],
    "archaeology": [
     {
      "h": "The Ashkelon calf",
-     "t": "A small silver-plated bronze calf in a clay shrine, about 1600 BC."
+     "t": "A small silver-plated bronze calf in a clay shrine, about 1600 BC.",
+     "src": "wiki-Ashkelon"
     },
     {
      "h": "Apis bull statues",
-     "t": "Many bronze and stone images of the sacred bull have been found in Egypt."
+     "t": "Many bronze and stone images of the sacred bull have been found in Egypt.",
+     "src": "wiki-Apis_(deity)"
     }
    ],
    "discussion": "Moses was willing to be blotted out for his people (v.32). Who do I pray for with that kind of love, and what would it cost me to stand in the gap for them?",
@@ -315,6 +321,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/GD-EG-Caire-Mus%C3%A9e121.JPG",
    "caption": "A wooden model from the tomb of Meketre (about 1980 BC, Egyptian Museum, Cairo): cattle driven past to be counted. In Egypt cattle were wealth, and the Apis bull was worshiped; Israel, fresh from Egypt, made “a molten calf” (Exodus 32:4).",
    "credit": "Photo: Gérard Ducher, CC BY-SA 2.5 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-32",
+   "timelineBible": "bsb-exodus-32",
+   "setting": "tobd-MountSinai",
+   "custom": "bsb-1-kings-12"
   }
  }
 }

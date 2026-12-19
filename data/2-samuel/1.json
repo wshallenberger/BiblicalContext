@@ -192,25 +192,30 @@
    "history": [
     {
      "h": "The battle of Gilboa",
-     "t": "Saul and his sons fell to the Philistines (1 Samuel 31)."
+     "t": "Saul and his sons fell to the Philistines (1 Samuel 31).",
+     "src": "tobd-GilboaMount"
     },
     {
      "h": "The Book of Jashar",
-     "t": "A lost book of Israel’s early poems."
+     "t": "A lost book of Israel’s early poems.",
+     "src": "tobd-WarsoftheLordBookofthe"
     }
    ],
    "customs": [
     {
      "h": "Torn clothes and dust",
-     "t": "The signs of a messenger of disaster."
+     "t": "The signs of a messenger of disaster.",
+     "src": "bsb-2-samuel-1"
     },
     {
      "h": "The lament",
-     "t": "A funeral song taught to the people."
+     "t": "A funeral song taught to the people.",
+     "src": "bsb-2-samuel-1"
     },
     {
      "h": "Oiled shields",
-     "t": "Leather shields were rubbed with oil."
+     "t": "Leather shields were rubbed with oil.",
+     "src": "tobd-Leather"
     }
    ],
    "archaeology": [
@@ -220,7 +225,8 @@
     },
     {
      "h": "Beth-shan",
-     "t": "The city where Saul’s body hung has been excavated."
+     "t": "The city where Saul’s body hung has been excavated.",
+     "src": "tobd-BethShanBethShean"
     }
    ],
    "discussion": "David wept for a man who had hunted him for years (v.12). Is there someone who has hurt me for whom I need to stop wishing harm and start praying?",
@@ -295,6 +301,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Gilboa_(441170410).jpg",
    "caption": "Mount Gilboa above the Jezreel valley. David’s lament curses the mountain where Saul and Jonathan fell: “O mountains of Gilboa, may you have no dew or rain” (2 Samuel 1:21).",
    "credit": "Photo: Amir Yalon, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-samuel-1",
+   "timelineBible": "bsb-2-samuel-1",
+   "setting": "tobd-Ziklag",
+   "custom": "bsb-1-samuel-31"
   }
  }
 }

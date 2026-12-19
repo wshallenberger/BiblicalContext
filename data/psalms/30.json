@@ -133,27 +133,32 @@
    "history": [
     {
      "h": "The dedication",
-     "t": "Of a palace, a temple site or the Temple."
+     "t": "Of a palace, a temple site or the Temple.",
+     "src": "bsb-psalms-30"
     },
     {
      "h": "Hanukkah",
-     "t": "Jews read this psalm at the feast."
+     "t": "Jews read this psalm at the feast.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     }
    ],
    "customs": [
     {
      "h": "Sackcloth",
-     "t": "Clothing of mourning."
+     "t": "Clothing of mourning.",
+     "src": "tobd-Sackcloth"
     },
     {
      "h": "Dancing",
-     "t": "Joy in worship and victory."
+     "t": "Joy in worship and victory.",
+     "src": "tobd-Music"
     }
    ],
    "archaeology": [
     {
      "h": "David’s palace",
-     "t": "Eilat Mazar proposed the Large Stone Structure in the City of David as his palace; others disagree."
+     "t": "Eilat Mazar proposed the Large Stone Structure in the City of David as his palace; others disagree.",
+     "src": "tobd-DavidCityof"
     },
     {
      "h": "Threshing floors",
@@ -220,6 +225,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_10th_century_Stepped_Stone_Structure-ViewC_(3782447127).jpg",
    "caption": "The Stepped Stone Structure on the City of David, the hill David captured and made his capital (2 Samuel 5:6-9). Many archaeologists date it to the 10th or 9th century BC; the dating is debated.",
    "credit": "Photo: Wikimedia Commons, CC BY-SA 2.0"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-30",
+   "timelineBible": "bsb-psalms-30",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-deuteronomy-20"
   }
  }
 }

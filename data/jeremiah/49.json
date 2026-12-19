@@ -240,25 +240,30 @@
    "history": [
     {
      "h": "Arab tribes raided",
-     "t": "The Babylonian Chronicle records Nebuchadnezzar’s raid on the Arabs in 599-598 BC."
+     "t": "The Babylonian Chronicle records Nebuchadnezzar’s raid on the Arabs in 599-598 BC.",
+     "src": "tobd-ArabiaArabs"
     },
     {
      "h": "Edom’s end",
-     "t": "Edom was pushed out of its land in the following centuries."
+     "t": "Edom was pushed out of its land in the following centuries.",
+     "src": "tobd-EdomEdomites"
     }
    ],
    "customs": [
     {
      "h": "Tent peoples",
-     "t": "Kedar’s wealth was flocks, tents and camels."
+     "t": "Kedar’s wealth was flocks, tents and camels.",
+     "src": "bsb-jeremiah-49"
     },
     {
      "h": "Rock dwellings",
-     "t": "Edom’s strongholds were on cliffs and summits."
+     "t": "Edom’s strongholds were on cliffs and summits.",
+     "src": "bsb-jeremiah-49"
     },
     {
      "h": "Archers",
-     "t": "Elamite bowmen served in several ancient armies."
+     "t": "Elamite bowmen served in several ancient armies.",
+     "src": "tobd-ArcherArchery"
     }
    ],
    "archaeology": [
@@ -268,7 +273,8 @@
     },
     {
      "h": "Amman Citadel",
-     "t": "The hill of ancient Rabbah has remains from the Ammonite kingdom."
+     "t": "The hill of ancient Rabbah has remains from the Ammonite kingdom.",
+     "src": "wiki-Amman_Citadel_Inscription"
     }
    ],
    "discussion": "Edom trusted its high rocks, Ammon its treasures (v.4), Kedar its distance. What makes me feel beyond God’s reach?",
@@ -407,6 +413,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bozrah_(1).jpg",
    "caption": "Buseirah in Jordan, ancient Bozrah, the capital of Edom, on its ridge among deep valleys. “Though you elevate your nest like the eagle, even from there I will bring you down” (Jeremiah 49:16).",
    "credit": "Photo: Bashar Tabbah, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-49",
+   "timelineBible": "bsb-jeremiah-49",
+   "setting": "tobd-JeremiahBookof",
+   "custom": "bsb-obadiah-1"
   }
  }
 }

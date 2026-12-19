@@ -196,31 +196,37 @@
     },
     {
      "h": "Kings’ graves",
-     "t": "Judah’s kings were buried in the City of David, beside the temple hill."
+     "t": "Judah’s kings were buried in the City of David, beside the temple hill.",
+     "src": "bsb-ezekiel-43"
     }
    ],
    "customs": [
     {
      "h": "Stepped altars",
-     "t": "Large altars with ledges and steps."
+     "t": "Large altars with ledges and steps.",
+     "src": "bsb-ezekiel-43"
     },
     {
      "h": "Horns of the altar",
-     "t": "Corner projections touched with blood."
+     "t": "Corner projections touched with blood.",
+     "src": "tobd-Horn"
     },
     {
      "h": "Consecration",
-     "t": "Seven days to set apart a new altar."
+     "t": "Seven days to set apart a new altar.",
+     "src": "tobd-Consecration"
     }
    ],
    "archaeology": [
     {
      "h": "Altars with horns",
-     "t": "Horned altars have been found at Beersheba, Megiddo and Tel Dan."
+     "t": "Horned altars have been found at Beersheba, Megiddo and Tel Dan.",
+     "src": "tobd-Horn"
     },
     {
      "h": "The Beersheba altar",
-     "t": "A large horned altar of dressed stone, taken apart probably in Hezekiah’s reform, was rebuilt from its blocks."
+     "t": "A large horned altar of dressed stone, taken apart probably in Hezekiah’s reform, was rebuilt from its blocks.",
+     "src": "tobd-Altar"
     }
    ],
    "discussion": "God says, “I will dwell among them forever” (v.9). How does knowing that God wants to live with His people shape the way I worship?",
@@ -295,6 +301,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandstone_Sacrificial_Altar,_Tel_Beersheba,_8th_C._BC_(29343946728).jpg",
    "caption": "A horned altar of dressed sandstone from Tel Beersheba (8th century BC, Israel Museum), rebuilt from blocks found reused in a later wall. Ezekiel’s altar was to have four horns: “four horns shall project upward from the hearth” (Ezekiel 43:15).",
    "credit": "Photo: Gary Todd, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-43",
+   "timelineBible": "bsb-ezekiel-43",
+   "setting": "tobd-EzekielBookof",
+   "custom": "bsb-exodus-20"
   }
  }
 }

@@ -180,31 +180,37 @@
    "history": [
     {
      "h": "The first service",
-     "t": "Israel’s regular worship begins here."
+     "t": "Israel’s regular worship begins here.",
+     "src": "bsb-leviticus-9"
     },
     {
      "h": "One year after Egypt",
-     "t": "The tabernacle was set up on the first day of the second year (Exodus 40:17)."
+     "t": "The tabernacle was set up on the first day of the second year (Exodus 40:17).",
+     "src": "tobd-EgyptEgyptian"
     }
    ],
    "customs": [
     {
      "h": "Raised hands",
-     "t": "Lifted hands were the posture of blessing and prayer."
+     "t": "Lifted hands were the posture of blessing and prayer.",
+     "src": "tobd-Hand"
     },
     {
      "h": "Falling facedown",
-     "t": "The response to God’s presence."
+     "t": "The response to God’s presence.",
+     "src": "tobd-FallofMan"
     }
    ],
    "archaeology": [
     {
      "h": "Ketef Hinnom amulets",
-     "t": "Two silver amulets from about 600 BC carry the priestly blessing."
+     "t": "Two silver amulets from about 600 BC carry the priestly blessing.",
+     "src": "wiki-Ketef_Hinnom_scrolls"
     },
     {
      "h": "Arad shrine",
-     "t": "A small temple at Arad had an altar and a holy room."
+     "t": "A small temple at Arad had an altar and a holy room.",
+     "src": "tobd-AradPlace"
     }
    ],
    "discussion": "The people saw God’s glory and “shouted for joy and fell facedown” (v.24). When have I felt both joy and awe at God’s presence?",
@@ -270,6 +276,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_Thomas_Daniell_-_Summit_of_Mount_Sinai_or_Jebel_Musa_-_B1977.14.4637_-_Yale_Center_for_British_Art.jpg",
    "caption": "The Summit of Mount Sinai, or Jebel Musa, a watercolor by Edward Thomas Daniell (1840, Yale Center for British Art). On the eighth day “Fire came out from the presence of the LORD and consumed the burnt offering” (Leviticus 9:24).",
    "credit": "Edward Thomas Daniell (1840), Yale Center for British Art, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-LeviticusBookof",
+   "audience": "tobd-LeviticusBookof",
+   "timelineImmediate": "bsb-leviticus-9",
+   "timelineBible": "bsb-leviticus-9",
+   "setting": "tobd-LeviticusBookof",
+   "custom": "bsb-numbers-6"
   }
  }
 }

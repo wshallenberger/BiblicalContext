@@ -120,31 +120,37 @@
    "history": [
     {
      "h": "Egypt’s army in 701 BC",
-     "t": "Defeated by Sennacherib at Eltekeh, as his annals say."
+     "t": "Defeated by Sennacherib at Eltekeh, as his annals say.",
+     "src": "tobd-EgyptEgyptian"
     },
     {
      "h": "The Kushite pharaohs",
-     "t": "Kings from Cush ruled Egypt as its 25th Dynasty."
+     "t": "Kings from Cush ruled Egypt as its 25th Dynasty.",
+     "src": "tobd-Pharaoh"
     }
    ],
    "customs": [
     {
      "h": "Chariots and cavalry",
-     "t": "The heavy weapons of the age, and very costly."
+     "t": "The heavy weapons of the age, and very costly.",
+     "src": "bsb-isaiah-31"
     },
     {
      "h": "Shepherds and lions",
-     "t": "Shepherds shouted and banged to drive lions off the flock."
+     "t": "Shepherds shouted and banged to drive lions off the flock.",
+     "src": "tobd-Shepherd"
     }
    ],
    "archaeology": [
     {
      "h": "Assyrian lion reliefs",
-     "t": "Kings of Assyria hunted lions as a royal show of power."
+     "t": "Kings of Assyria hunted lions as a royal show of power.",
+     "src": "tobd-AssyriaAssyrians"
     },
     {
      "h": "Egyptian chariots",
-     "t": "Light two-wheeled chariots survive from Tutankhamun’s tomb."
+     "t": "Light two-wheeled chariots survive from Tutankhamun’s tomb.",
+     "src": "tobd-EgyptEgyptian"
     }
    ],
    "discussion": "“The Egyptians are men, not God; their horses are flesh, not spirit” (v.3). Where am I leaning on something strong-looking instead of seeking the LORD?",
@@ -220,6 +226,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ashurbanipal%27s_lion-hunt_scene,_wall_relief,_7th_century_BC,_from_Nineveh,_the_British_Museum.jpg",
    "caption": "A lion on an alabaster relief of King Ashurbanipal’s lion hunt, from the North Palace at Nineveh (7th century BC, British Museum). Assyria’s kings hunted lions to show their power, but Isaiah says the LORD is the lion: “Like a lion roaring or a young lion over its prey…so the LORD of Hosts will come down to do battle on Mount Zion” (Isaiah 31:4).",
    "credit": "Photo: Osama Shukir Muhammed Amin, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-31",
+   "timelineBible": "bsb-isaiah-31",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-1-kings-10"
   }
  }
 }

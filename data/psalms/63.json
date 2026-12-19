@@ -129,31 +129,37 @@
    "history": [
     {
      "h": "David in the wilderness",
-     "t": "Fleeing Saul or Absalom."
+     "t": "Fleeing Saul or Absalom.",
+     "src": "tobd-Wilderness"
     },
     {
      "h": "The morning psalm",
-     "t": "Sung daily by the early church."
+     "t": "Sung daily by the early church.",
+     "src": "tobd-PsalmsBookof"
     }
    ],
    "customs": [
     {
      "h": "Night watches",
-     "t": "Three watches of the night."
+     "t": "Three watches of the night.",
+     "src": "tobd-Watch"
     },
     {
      "h": "Rich food",
-     "t": "The best portions of a feast."
+     "t": "The best portions of a feast.",
+     "src": "tobd-FoodandFoodPreparation"
     }
    ],
    "archaeology": [
     {
      "h": "Judean desert monasteries",
-     "t": "Monks lived in these hills from the 4th century, praying the Psalms."
+     "t": "Monks lived in these hills from the 4th century, praying the Psalms.",
+     "src": "wiki-Judaean_Desert"
     },
     {
      "h": "Cisterns",
-     "t": "The only water in the wilderness was what people stored."
+     "t": "The only water in the wilderness was what people stored.",
+     "src": "tobd-Cistern"
     }
    ],
    "discussion": "“Your loving devotion is better than life” (v.3). What would have to be true for me to say that and mean it?",
@@ -225,6 +231,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Judea_1_by_David_Shankbone.jpg",
    "caption": "The bare hills of the Judean wilderness. “My body yearns for You in a dry and weary land without water” (Psalm 63:1).",
    "credit": "David Shankbone, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-63",
+   "timelineBible": "bsb-psalms-63",
+   "setting": "tobd-PsalmsBookof",
+   "custom": "bsb-judges-7"
   }
  }
 }

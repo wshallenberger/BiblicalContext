@@ -144,31 +144,37 @@
    "history": [
     {
      "h": "Ephraim",
-     "t": "A proud tribe that quarreled with Gideon and Jephthah."
+     "t": "A proud tribe that quarreled with Gideon and Jephthah.",
+     "src": "tobd-EphraimTribeof"
     },
     {
      "h": "Abdon of Pirathon",
-     "t": "Whose sons and grandsons rode seventy donkeys."
+     "t": "Whose sons and grandsons rode seventy donkeys.",
+     "src": "tobd-Pirathon"
     }
    ],
    "customs": [
     {
      "h": "Dialects",
-     "t": "Tribes spoke differently."
+     "t": "Tribes spoke differently.",
+     "src": "bsb-judges-12"
     },
     {
      "h": "Marriage outside the clan",
-     "t": "Ibzan made alliances through his children."
+     "t": "Ibzan made alliances through his children.",
+     "src": "tobd-MarriageMarriageCustoms"
     }
    ],
    "archaeology": [
     {
      "h": "Fords of the Jordan",
-     "t": "A few shallow crossings controlled travel."
+     "t": "A few shallow crossings controlled travel.",
+     "src": "tobd-FordsoftheJordan"
     },
     {
      "h": "Hebrew dialects",
-     "t": "Inscriptions show differences between northern and southern Hebrew."
+     "t": "Inscriptions show differences between northern and southern Hebrew.",
+     "src": "tobd-HebrewLanguage"
     }
    ],
    "discussion": "Gideon answered Ephraim gently; Jephthah answered with war. When I am criticized, which way do I usually respond?",
@@ -254,6 +260,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Jordan_River_near_Jericho_(27306337895).jpg",
    "caption": "The Jordan River (2016). “The Gileadites captured the fords of the Jordan leading to Ephraim” (Judges 12:5) and tested each man with the word ‘Shibboleth.’",
    "credit": "Photo: Ian Scott, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JudgesBookof",
+   "audience": "tobd-JudgesBookof",
+   "timelineImmediate": "bsb-judges-12",
+   "timelineBible": "bsb-judges-12",
+   "setting": "tobd-JudgesBookof",
+   "custom": "bsb-joshua-19"
   }
  }
 }

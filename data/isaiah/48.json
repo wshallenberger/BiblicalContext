@@ -172,21 +172,25 @@
    "history": [
     {
      "h": "The fall of Babylon",
-     "t": "Cyrus, God’s chosen ally, took it in 539 BC."
+     "t": "Cyrus, God’s chosen ally, took it in 539 BC.",
+     "src": "tobd-BabylonBabylonia"
     },
     {
      "h": "The first return",
-     "t": "About 50,000 exiles went home (Ezra 2:64-65)."
+     "t": "About 50,000 exiles went home (Ezra 2:64-65).",
+     "src": "bsb-ezra-2"
     }
    ],
    "customs": [
     {
      "h": "Refining silver",
-     "t": "Melted in crucibles over a very hot fire."
+     "t": "Melted in crucibles over a very hot fire.",
+     "src": "bsb-isaiah-48"
     },
     {
      "h": "Iron necks",
-     "t": "A picture of stubbornness, like an ox that will not bow."
+     "t": "A picture of stubbornness, like an ox that will not bow.",
+     "src": "bsb-isaiah-48"
     }
    ],
    "archaeology": [
@@ -196,7 +200,8 @@
     },
     {
      "h": "Jewish names at Nippur",
-     "t": "Tablets of the Murashu family list Jews in Babylonia after the exile."
+     "t": "Tablets of the Murashu family list Jews in Babylonia after the exile.",
+     "src": "wiki-Nippur"
     }
    ],
    "discussion": "“I have tested you in the furnace of affliction” (v.10). Looking back, what has God refined in me through a hard season?",
@@ -262,6 +267,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jericho_and_Dead_Sea_area_and_River_Jordan._River_Jordan,_the_Allenby_Bridge_LOC_matpc.22904.jpg",
    "caption": "The Jordan River at the Allenby Bridge near Jericho (Matson Collection, mid-20th century), flowing between green banks through the dry valley. “If only you had paid attention to My commandments, your peace would have been like a river” (Isaiah 48:18).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-48",
+   "timelineBible": "bsb-isaiah-48",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "bsb-exodus-17"
   }
  }
 }

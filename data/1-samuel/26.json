@@ -184,25 +184,30 @@
    "history": [
     {
      "h": "Abishai",
-     "t": "Joab’s brother, David’s nephew."
+     "t": "Joab’s brother, David’s nephew.",
+     "src": "tobd-Abishai"
     },
     {
      "h": "Ahimelech the Hittite",
-     "t": "A foreigner in David’s band."
+     "t": "A foreigner in David’s band.",
+     "src": "tobd-Ahimelech"
     }
    ],
    "customs": [
     {
      "h": "The king’s spear",
-     "t": "Stuck in the ground by his head."
+     "t": "Stuck in the ground by his head.",
+     "src": "tobd-ArmorandWeapons"
     },
     {
      "h": "A water jug",
-     "t": "Precious in the desert."
+     "t": "Precious in the desert.",
+     "src": "bsb-1-samuel-26"
     },
     {
      "h": "Hunting partridges",
-     "t": "A picture of a useless chase."
+     "t": "A picture of a useless chase.",
+     "src": "bsb-1-samuel-26"
     }
    ],
    "archaeology": [
@@ -304,6 +309,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Judean_Desert_(997008136908005171).jpg",
    "caption": "The Judean desert, photographed by Benno Rothenberg in 1952. Saul camped “at the hill of Hachilah opposite Jeshimon,” the wasteland (1 Samuel 26:3), and David crept into his camp by night.",
    "credit": "Benno Rothenberg (1952), National Library of Israel, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-samuel-26",
+   "timelineBible": "bsb-1-samuel-26",
+   "setting": "tobd-SamuelBooksofFirstandSecond",
+   "custom": "bsb-1-chronicles-2"
   }
  }
 }

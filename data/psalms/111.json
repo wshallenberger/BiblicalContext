@@ -124,21 +124,25 @@
    "history": [
     {
      "h": "The feasts",
-     "t": "Set up to remember God’s works."
+     "t": "Set up to remember God’s works.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     },
     {
      "h": "Manna",
-     "t": "Food in the wilderness."
+     "t": "Food in the wilderness.",
+     "src": "tobd-Manna"
     }
    ],
    "customs": [
     {
      "h": "Acrostic poems",
-     "t": "Lines in alphabetical order."
+     "t": "Lines in alphabetical order.",
+     "src": "tobd-Acrostic"
     },
     {
      "h": "Remembering",
-     "t": "Retelling God’s works at the feasts."
+     "t": "Retelling God’s works at the feasts.",
+     "src": "bsb-psalms-111"
     }
    ],
    "archaeology": [
@@ -148,7 +152,8 @@
     },
     {
      "h": "Ostraca",
-     "t": "Inscribed potsherds from Arad and Lachish show writing in Judah in the time of the kings."
+     "t": "Inscribed potsherds from Arad and Lachish show writing in Judah in the time of the kings.",
+     "src": "wiki-Ostracon"
     }
    ],
    "discussion": "God’s works “are pondered by all who delight in them” (v.2). When did I last take time to ponder something God has done?",
@@ -205,12 +210,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalms_Scroll.jpg",
    "caption": "Part of the Great Psalms Scroll (11Q5) from Qumran Cave 11, copied in the first half of the first century AD. More copies of the Psalms were found among the Dead Sea Scrolls than of any other book.",
-   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/One_of_the_oldest_olive_trees_in_the_Garden_of_Gethsemane..jpg",
    "caption": "An ancient olive tree on the Mount of Olives. “He provides food for those who fear Him; He remembers His covenant forever” (Psalm 111:5).",
    "credit": "Photo: Bogdan Kosar, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-111",
+   "timelineBible": "bsb-psalms-111",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-exodus-12"
   }
  }
 }

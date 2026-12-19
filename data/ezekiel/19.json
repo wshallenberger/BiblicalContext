@@ -140,31 +140,37 @@
    "history": [
     {
      "h": "Jehoahaz",
-     "t": "Reigned three months in 609 BC before Pharaoh Neco took him to Egypt."
+     "t": "Reigned three months in 609 BC before Pharaoh Neco took him to Egypt.",
+     "src": "tobd-Jehoahaz"
     },
     {
      "h": "Jehoiachin",
-     "t": "Reigned three months in 597 BC before Nebuchadnezzar took him to Babylon."
+     "t": "Reigned three months in 597 BC before Nebuchadnezzar took him to Babylon.",
+     "src": "tobd-Jehoiachin"
     }
    ],
    "customs": [
     {
      "h": "The qinah",
-     "t": "A funeral lament with a 3+2 rhythm."
+     "t": "A funeral lament with a 3+2 rhythm.",
+     "src": "bsb-ezekiel-19"
     },
     {
      "h": "Lion hunting",
-     "t": "Kings hunted lions with pits, nets and cages."
+     "t": "Kings hunted lions with pits, nets and cages.",
+     "src": "tobd-Hunting"
     },
     {
      "h": "Hooks for captives",
-     "t": "Prisoners were sometimes led by hooks."
+     "t": "Prisoners were sometimes led by hooks.",
+     "src": "bsb-ezekiel-19"
     }
    ],
    "archaeology": [
     {
      "h": "Assyrian lion hunts",
-     "t": "Reliefs from Ashurbanipal’s palace at Nineveh show lions released from cages, hunted and killed by the king."
+     "t": "Reliefs from Ashurbanipal’s palace at Nineveh show lions released from cages, hunted and killed by the king.",
+     "src": "tobd-Hunting"
     },
     {
      "h": "Royal seals",
@@ -255,6 +261,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lion_-_Processional_Way_of_Babylon_-_Pergamonmuseum_-_Berlin_-_Germany_2017.jpg",
    "caption": "A lion in glazed brick from the Processional Way of Babylon, built by Nebuchadnezzar II (Pergamon Museum, Berlin). Ezekiel’s lament calls Judah’s royal house a lioness: “What was your mother? A lioness among the lions!” (Ezekiel 19:2).",
    "credit": "Photo: José Luiz, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-19",
+   "timelineBible": "bsb-ezekiel-19",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-kings-23"
   }
  }
 }

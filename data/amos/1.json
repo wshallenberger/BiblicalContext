@@ -144,35 +144,42 @@
    "history": [
     {
      "h": "Jeroboam II",
-     "t": "Israel’s strongest king for a century (about 793-753 BC), who pushed its borders back to Hamath."
+     "t": "Israel’s strongest king for a century (about 793-753 BC), who pushed its borders back to Hamath.",
+     "src": "tobd-Jeroboam"
     },
     {
      "h": "The earthquake",
-     "t": "Signs of a strong earthquake around 760 BC are found at Hazor and other sites."
+     "t": "Signs of a strong earthquake around 760 BC are found at Hazor and other sites.",
+     "src": "tobd-Earthquake"
     }
    ],
    "customs": [
     {
      "h": "Threshing sledge",
-     "t": "A board with sharp stones dragged over grain."
+     "t": "A board with sharp stones dragged over grain.",
+     "src": "bsb-amos-1"
     },
     {
      "h": "Slave trade",
-     "t": "Captives sold on from nation to nation."
+     "t": "Captives sold on from nation to nation.",
+     "src": "tobd-SlaveSlavery"
     },
     {
      "h": "Citadels",
-     "t": "Fortified palaces of the ruling class."
+     "t": "Fortified palaces of the ruling class.",
+     "src": "tobd-Citadel"
     }
    ],
    "archaeology": [
     {
      "h": "Hazor",
-     "t": "Walls and pillars at Hazor collapsed in an 8th-century BC earthquake."
+     "t": "Walls and pillars at Hazor collapsed in an 8th-century BC earthquake.",
+     "src": "tobd-HazorHadattah"
     },
     {
      "h": "Tel Dan stele",
-     "t": "An Aramean inscription of the 9th century BC from the house of Hazael mentions the ‘house of David.’"
+     "t": "An Aramean inscription of the 9th century BC from the house of Hazael mentions the ‘house of David.’",
+     "src": "wiki-Tel_Dan_stele"
     }
    ],
    "discussion": "Each nation is judged for cruelty to others, “because he pursued his brother with the sword and stifled all compassion” (v.11). Where am I tempted to stifle compassion?",
@@ -326,6 +333,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tkoa-25530.jpg",
    "caption": "The road from Tekoa toward Nahal Tekoa, with Herodium on the horizon (2017). Amos came from this rough grazing land on the edge of the Judean wilderness. “These are the words of Amos, who was among the sheepherders of Tekoa” (Amos 1:1).",
    "credit": "Photo: Bukvoed, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-AmosBookof",
+   "audience": "tobd-AmosBookof",
+   "timelineImmediate": "bsb-amos-1",
+   "timelineBible": "bsb-amos-1",
+   "setting": "tobd-AmosBookof",
+   "custom": "bsb-proverbs-30"
   }
  }
 }

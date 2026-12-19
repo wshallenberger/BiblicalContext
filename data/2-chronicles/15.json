@@ -160,31 +160,37 @@
    "history": [
     {
      "h": "A covenant feast",
-     "t": "In the third month, the time of the Feast of Weeks."
+     "t": "In the third month, the time of the Feast of Weeks.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     },
     {
      "h": "Northerners join Judah",
-     "t": "From Ephraim, Manasseh and Simeon (v.9)."
+     "t": "From Ephraim, Manasseh and Simeon (v.9).",
+     "src": "bsb-2-chronicles-15"
     }
    ],
    "customs": [
     {
      "h": "Covenant oaths",
-     "t": "Sworn with shouts and trumpets."
+     "t": "Sworn with shouts and trumpets.",
+     "src": "tobd-CovenanttheNew"
     },
     {
      "h": "The queen mother",
-     "t": "A powerful office at court."
+     "t": "A powerful office at court.",
+     "src": "tobd-Queen"
     },
     {
      "h": "The Kidron Valley",
-     "t": "Where idols were burned."
+     "t": "Where idols were burned.",
+     "src": "tobd-JehoshaphatValleyof"
     }
    ],
    "archaeology": [
     {
      "h": "The Kidron Valley",
-     "t": "East of the City of David."
+     "t": "East of the City of David.",
+     "src": "tobd-JehoshaphatValleyof"
     },
     {
      "h": "Asherah figurines",
@@ -266,6 +272,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kidron_Valley_Jerusalem.jpg",
    "caption": "The Kidron Valley between the City of David and the Mount of Olives. Asa cut down his grandmother’s Asherah pole, “crushed it, and burned it in the Kidron Valley” (2 Chronicles 15:16).",
    "credit": "Photo: Radosław Botev, CC BY 3.0 PL / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-15",
+   "timelineBible": "bsb-2-chronicles-15",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-deuteronomy-13"
   }
  }
 }

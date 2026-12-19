@@ -196,27 +196,32 @@
    "history": [
     {
      "h": "Village farms",
-     "t": "Families lived from their own land."
+     "t": "Families lived from their own land.",
+     "src": "bsb-proverbs-12"
     },
     {
      "h": "Trials at the gate",
-     "t": "Witnesses decided cases."
+     "t": "Witnesses decided cases.",
+     "src": "tobd-CourtsandTrials"
     }
    ],
    "customs": [
     {
      "h": "Animals",
-     "t": "Oxen and donkeys were the family’s wealth."
+     "t": "Oxen and donkeys were the family’s wealth.",
+     "src": "tobd-Animals"
     },
     {
      "h": "Witnesses",
-     "t": "Two or three were needed (Deuteronomy 19:15)."
+     "t": "Two or three were needed (Deuteronomy 19:15).",
+     "src": "bsb-deuteronomy-19"
     }
    ],
    "archaeology": [
     {
      "h": "Animal stalls",
-     "t": "Israelite houses kept animals on the ground floor."
+     "t": "Israelite houses kept animals on the ground floor.",
+     "src": "tobd-Animals"
     },
     {
      "h": "Threshing floors",
@@ -287,6 +292,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/One_of_the_oldest_olive_trees_in_the_Garden_of_Gethsemane..jpg",
    "caption": "An ancient olive tree in the Garden of Gethsemane, at the foot of the Mount of Olives in Jerusalem. Farming pictures of trees, fields, vineyards and harvests run all through Proverbs.",
    "credit": "Photo: Bogdan Kosar, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ProverbsBookof",
+   "audience": "tobd-ProverbsBookof",
+   "timelineImmediate": "bsb-proverbs-12",
+   "timelineBible": "bsb-proverbs-12",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-exodus-23"
   }
  }
 }

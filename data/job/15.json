@@ -224,21 +224,25 @@
    "history": [
     {
      "h": "Elders",
-     "t": "Gray-haired men led the tribes and judged disputes."
+     "t": "Gray-haired men led the tribes and judged disputes.",
+     "src": "tobd-Elder"
     },
     {
      "h": "Ruined cities",
-     "t": "Tells of abandoned towns dotted the land."
+     "t": "Tells of abandoned towns dotted the land.",
+     "src": "tobd-LeviticalCities"
     }
    ],
    "customs": [
     {
      "h": "The east wind",
-     "t": "A scorching desert wind."
+     "t": "A scorching desert wind.",
+     "src": "tobd-EastWind"
     },
     {
      "h": "Studded shields",
-     "t": "Metal bosses strengthened warriors’ shields."
+     "t": "Metal bosses strengthened warriors’ shields.",
+     "src": "bsb-job-15"
     }
    ],
    "archaeology": [
@@ -248,7 +252,8 @@
     },
     {
      "h": "Abandoned tells",
-     "t": "Many cities lay in ruins for centuries before being rebuilt."
+     "t": "Many cities lay in ruins for centuries before being rebuilt.",
+     "src": "tobd-Tell"
     }
    ],
    "discussion": "Eliphaz calls his harsh words “words spoken gently” (v.11). How can I tell whether my comfort actually comforts?",
@@ -316,6 +321,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Petra_in_Transjordan._Mountains_of_Edom_and_the_%27Arabah_Plain_LOC_matpc.01688.jpg",
    "caption": "The mountains of Edom and the Arabah plain from Petra, about 1900 (Matson Photograph Collection, Library of Congress).",
    "credit": "Matson Photograph Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-15",
+   "timelineBible": "bsb-job-15",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-proverbs-16"
   }
  }
 }

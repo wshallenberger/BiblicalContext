@@ -204,27 +204,32 @@
    "history": [
     {
      "h": "Four cups",
-     "t": "The Passover meal drinks four cups for the four promises of verses 6-7."
+     "t": "The Passover meal drinks four cups for the four promises of verses 6-7.",
+     "src": "bsb-exodus-6"
     },
     {
      "h": "The Levites",
-     "t": "Moses’ tribe later served at the tabernacle."
+     "t": "Moses’ tribe later served at the tabernacle.",
+     "src": "tobd-PriestsandLevites"
     }
    ],
    "customs": [
     {
      "h": "Redeemer",
-     "t": "A kinsman bought back land or freed a relative."
+     "t": "A kinsman bought back land or freed a relative.",
+     "src": "tobd-RedeemerRedemption"
     },
     {
      "h": "Marrying an aunt",
-     "t": "Amram married his father’s sister, later forbidden (Leviticus 18:12)."
+     "t": "Amram married his father’s sister, later forbidden (Leviticus 18:12).",
+     "src": "bsb-leviticus-18"
     }
    ],
    "archaeology": [
     {
      "h": "Israel stele",
-     "t": "Pharaoh Merneptah names Israel as a people in Canaan by about 1208 BC."
+     "t": "Pharaoh Merneptah names Israel as a people in Canaan by about 1208 BC.",
+     "src": "wiki-Merneptah_Stele"
     },
     {
      "h": "Family records",
@@ -303,6 +308,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Merenptah_Israel_Stele_Cairo.jpg",
    "caption": "The Merneptah Stele (about 1208 BC, Egyptian Museum, Cairo). Pharaoh Merneptah boasts of his wars in Canaan and says that Israel is laid waste, the oldest mention of Israel outside the Bible. By then Israel was a people living in Canaan.",
    "credit": "Photo: Webscribe, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-6",
+   "timelineBible": "bsb-exodus-6",
+   "setting": "tobd-ExodusBookof",
+   "custom": "bsb-leviticus-25"
   }
  }
 }

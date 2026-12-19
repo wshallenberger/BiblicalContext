@@ -160,31 +160,37 @@
    "history": [
     {
      "h": "Courts and witnesses",
-     "t": "Justice depended on witnesses speaking up."
+     "t": "Justice depended on witnesses speaking up.",
+     "src": "tobd-CourtsandTrials"
     },
     {
      "h": "Silver by weight",
-     "t": "Before coins, silver was weighed in shekels."
+     "t": "Before coins, silver was weighed in shekels.",
+     "src": "tobd-WeightsandMeasures"
     }
    ],
    "customs": [
     {
      "h": "Oaths",
-     "t": "An oath called God as witness; breaking it was serious."
+     "t": "An oath called God as witness; breaking it was serious.",
+     "src": "tobd-Oath"
     },
     {
      "h": "Restitution",
-     "t": "Repayment plus a fifth made the victim more than whole."
+     "t": "Repayment plus a fifth made the victim more than whole.",
+     "src": "bsb-leviticus-5"
     }
    ],
    "archaeology": [
     {
      "h": "Shekel weights",
-     "t": "Inscribed stone weights of the shekel are found across Judah."
+     "t": "Inscribed stone weights of the shekel are found across Judah.",
+     "src": "tobd-WeightsandMeasures"
     },
     {
      "h": "Ephah measures",
-     "t": "Storage jars help estimate ancient dry measures."
+     "t": "Storage jars help estimate ancient dry measures.",
+     "src": "tobd-WeightsandMeasures"
     }
    ],
    "discussion": "God made forgiveness affordable for the poorest person (v.11). Is there anything I need to confess, or anything I need to make right with someone?",
@@ -249,6 +255,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jewelry_chest_of_Sithathoryunet_MET_DP311768.jpg",
    "caption": "The jewelry chest of Princess Sithathoryunet (about 1887-1813 BC, Metropolitan Museum of Art). The guilt offering was for wrongs against property, sacred or a neighbor’s: the thing taken was repaid in full, plus “a fifth of the value” (Leviticus 6:5).",
    "credit": "Metropolitan Museum of Art, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-LeviticusBookof",
+   "audience": "tobd-LeviticusBookof",
+   "timelineImmediate": "bsb-leviticus-5",
+   "timelineBible": "bsb-leviticus-5",
+   "setting": "tobd-LeviticusBookof",
+   "custom": "bsb-leviticus-5"
   }
  }
 }

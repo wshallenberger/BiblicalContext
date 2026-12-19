@@ -224,21 +224,25 @@
    "history": [
     {
      "h": "Debt and pledges",
-     "t": "A guarantor could lose his goods."
+     "t": "A guarantor could lose his goods.",
+     "src": "tobd-Debt"
     },
     {
      "h": "Jealous husbands",
-     "t": "Adultery could bring death under the law."
+     "t": "Adultery could bring death under the law.",
+     "src": "bsb-proverbs-6"
     }
    ],
    "customs": [
     {
      "h": "Striking hands",
-     "t": "A handclasp sealed a deal."
+     "t": "A handclasp sealed a deal.",
+     "src": "tobd-Hand"
     },
     {
      "h": "Harvest work",
-     "t": "Grain was gathered in early summer."
+     "t": "Grain was gathered in early summer.",
+     "src": "tobd-Work"
     }
    ],
    "archaeology": [
@@ -248,7 +252,8 @@
     },
     {
      "h": "Clay seals",
-     "t": "Bullae with names show how contracts and debts were sealed in Judah."
+     "t": "Bullae with names show how contracts and debts were sealed in Judah.",
+     "src": "tobd-Seal"
     }
    ],
    "discussion": "The LORD hates “a heart that devises wicked schemes” and “one who stirs up discord among brothers” (vv.18-19). Which of the seven do I most need to watch in myself?",
@@ -313,12 +318,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ants_CBMen_4.JPG",
    "caption": "Harvester ants (Messor) carrying seeds into their nest. Ants like these gather grain in summer and store it underground, the habit Proverbs points to (6:6-8; 30:25).",
-   "credit": "Wikimedia Commons"
+   "credit": "Donkey shot, CC BY-SA 3.0 / Wikimedia Commons"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AERIAL_VIEW_OF_TEL_MEGIDDO_(7723470910).jpg",
    "caption": "The mound of Megiddo above the Jezreel Valley. Solomon fortified Megiddo, Hazor and Gezer (1 Kings 9:15), and his officers ran the kingdom from towns like these.",
    "credit": "Photo: Israel Tourism, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ProverbsBookof",
+   "audience": "tobd-ProverbsBookof",
+   "timelineImmediate": "bsb-proverbs-6",
+   "timelineBible": "bsb-proverbs-6",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-exodus-22"
   }
  }
 }

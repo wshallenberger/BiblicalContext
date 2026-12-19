@@ -224,31 +224,37 @@
    "history": [
     {
      "h": "Court life",
-     "t": "Young men served at the king’s table."
+     "t": "Young men served at the king’s table.",
+     "src": "tobd-CourtsandTrials"
     },
     {
      "h": "The go’el",
-     "t": "Relatives defended the poor."
+     "t": "Relatives defended the poor.",
+     "src": "bsb-proverbs-23"
     }
    ],
    "customs": [
     {
      "h": "Royal meals",
-     "t": "An honor and a test."
+     "t": "An honor and a test.",
+     "src": "tobd-MealsSignificanceof"
     },
     {
      "h": "Mixed wine",
-     "t": "Wine strengthened with spices."
+     "t": "Wine strengthened with spices.",
+     "src": "tobd-Wine"
     }
    ],
    "archaeology": [
     {
      "h": "Amenemope parallels",
-     "t": "The Egyptian text warns against greed and moving landmarks."
+     "t": "The Egyptian text warns against greed and moving landmarks.",
+     "src": "wiki-Amenemope_(author)"
     },
     {
      "h": "Wine cups",
-     "t": "Painted drinking bowls and jugs from Iron Age Judah."
+     "t": "Painted drinking bowls and jugs from Iron Age Judah.",
+     "src": "tobd-Wine"
     }
    ],
    "discussion": "Wealth “makes wings for itself and flies like an eagle to the sky” (v.5). Where am I wearing myself out for something that will fly away?",
@@ -315,6 +321,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/One_of_the_oldest_olive_trees_in_the_Garden_of_Gethsemane..jpg",
    "caption": "An ancient olive tree in the Garden of Gethsemane, at the foot of the Mount of Olives in Jerusalem. Farming pictures of trees, fields, vineyards and harvests run all through Proverbs.",
    "credit": "Photo: Bogdan Kosar, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ProverbsBookof",
+   "audience": "tobd-ProverbsBookof",
+   "timelineImmediate": "bsb-proverbs-23",
+   "timelineBible": "bsb-proverbs-23",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-leviticus-25"
   }
  }
 }

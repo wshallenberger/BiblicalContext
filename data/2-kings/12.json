@@ -168,35 +168,42 @@
    "history": [
     {
      "h": "Joash of Judah",
-     "t": "Reigned about 835-796 BC."
+     "t": "Reigned about 835-796 BC.",
+     "src": "tobd-Midrash"
     },
     {
      "h": "Hazael’s campaign",
-     "t": "Took Gath and threatened Jerusalem."
+     "t": "Took Gath and threatened Jerusalem.",
+     "src": "tobd-Hazael"
     }
    ],
    "customs": [
     {
      "h": "Temple income",
-     "t": "Census money, vows and gifts."
+     "t": "Census money, vows and gifts.",
+     "src": "bsb-2-kings-12"
     },
     {
      "h": "The collection chest",
-     "t": "Open, honest accounting."
+     "t": "Open, honest accounting.",
+     "src": "bsb-2-kings-12"
     },
     {
      "h": "Buying off invaders",
-     "t": "Treasure paid to save the city."
+     "t": "Treasure paid to save the city.",
+     "src": "bsb-2-kings-12"
     }
    ],
    "archaeology": [
     {
      "h": "Jehoash inscription",
-     "t": "A stone tablet describing temple repairs surfaced in 2003; most experts judge it a forgery."
+     "t": "A stone tablet describing temple repairs surfaced in 2003; most experts judge it a forgery.",
+     "src": "wiki-Jehoash_Inscription"
     },
     {
      "h": "Gath (Tell es-Safi)",
-     "t": "A siege trench and destruction layer from Hazael’s attack have been found."
+     "t": "A siege trench and destruction layer from Hazael’s attack have been found.",
+     "src": "wiki-Tell_es-Safi"
     }
    ],
    "discussion": "Joash did right while Jehoiada guided him (v.2). Is my faith my own, or does it depend on someone else holding me up?",
@@ -283,6 +290,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem_panorama_early_twentieth_century.jpg",
    "caption": "Jerusalem in an early 20th-century panorama. Joash had the money brought to the temple counted and paid “those doing the work—the carpenters, builders” (2 Kings 12:11).",
    "credit": "American Colony Photo Dept., public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-kings-12",
+   "timelineBible": "bsb-2-kings-12",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-chronicles-24"
   }
  }
 }

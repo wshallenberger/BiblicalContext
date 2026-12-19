@@ -220,31 +220,37 @@
    "history": [
     {
      "h": "Seventy",
-     "t": "The whole family of Israel goes down to Egypt."
+     "t": "The whole family of Israel goes down to Egypt.",
+     "src": "bsb-genesis-46"
     },
     {
      "h": "Shepherds in Egypt",
-     "t": "Herders from the east were kept at the edge of Egyptian life."
+     "t": "Herders from the east were kept at the edge of Egyptian life.",
+     "src": "tobd-EgyptEgyptian"
     }
    ],
    "customs": [
     {
      "h": "Sacrifice before a journey",
-     "t": "Jacob worships at Beersheba, where Abraham and Isaac built altars."
+     "t": "Jacob worships at Beersheba, where Abraham and Isaac built altars.",
+     "src": "bsb-genesis-46"
     },
     {
      "h": "Closing the eyes",
-     "t": "A son closed his father’s eyes at death."
+     "t": "A son closed his father’s eyes at death.",
+     "src": "bsb-genesis-46"
     }
    ],
    "archaeology": [
     {
      "h": "Beni Hasan",
-     "t": "A tomb painting shows Asiatic families arriving in Egypt with donkeys."
+     "t": "A tomb painting shows Asiatic families arriving in Egypt with donkeys.",
+     "src": "wiki-Beni_Hasan"
     },
     {
      "h": "Wadi Tumilat",
-     "t": "The natural route from Sinai into the eastern delta."
+     "t": "The natural route from Sinai into the eastern delta.",
+     "src": "wiki-Wadi_Tumilat"
     }
    ],
    "discussion": "God told Jacob, “Do not be afraid to go down to Egypt… I will go down with you” (vv.3-4). What unknown place am I afraid to go, and does God’s promise to go with me change that?",
@@ -320,6 +326,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Syrians_Bringing_an_Ingot_and_a_Chariot,_tomb_of_Rekhmire_MET_DP161255.jpg",
    "caption": "Syrians bringing a chariot to Egypt, a facsimile by Nina de Garis Davies of a painting in the tomb of the vizier Rekhmire at Thebes (about 1450 BC). “Joseph prepared his chariot and went there to meet his father Israel” (Genesis 46:29).",
    "credit": "Nina de Garis Davies, Metropolitan Museum of Art, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-46",
+   "timelineBible": "bsb-genesis-46",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-genesis-10"
   }
  }
 }

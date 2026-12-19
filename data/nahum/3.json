@@ -160,35 +160,42 @@
    "history": [
     {
      "h": "Thebes",
-     "t": "Sacked by Ashurbanipal in 663 BC."
+     "t": "Sacked by Ashurbanipal in 663 BC.",
+     "src": "tobd-Thebes"
     },
     {
      "h": "Assyria’s end",
-     "t": "The last Assyrian king fled to Harran and fell by 609 BC."
+     "t": "The last Assyrian king fled to Harran and fell by 609 BC.",
+     "src": "tobd-AssyriaAssyrians"
     }
    ],
    "customs": [
     {
      "h": "Mud brick",
-     "t": "Walls built and repaired with clay bricks."
+     "t": "Walls built and repaired with clay bricks.",
+     "src": "tobd-BrickBrickKiln"
     },
     {
      "h": "Shaming captives",
-     "t": "Conquered people were stripped and paraded."
+     "t": "Conquered people were stripped and paraded.",
+     "src": "bsb-nahum-3"
     },
     {
      "h": "Clapping hands",
-     "t": "A sign of joy at an enemy’s fall."
+     "t": "A sign of joy at an enemy’s fall.",
+     "src": "bsb-nahum-3"
     }
    ],
    "archaeology": [
     {
      "h": "Thebes temples",
-     "t": "The temples of Karnak and Luxor still stand at ancient Thebes."
+     "t": "The temples of Karnak and Luxor still stand at ancient Thebes.",
+     "src": "tobd-Thebes"
     },
     {
      "h": "Assyrian annals",
-     "t": "Ashurbanipal’s records describe the sack of Thebes and the treasures carried away."
+     "t": "Ashurbanipal’s records describe the sack of Thebes and the treasures carried away.",
+     "src": "tobd-AssyriaAssyrians"
     }
    ],
    "discussion": "The nations ask, “for who has not experienced your constant cruelty?” (v.19). How does God’s judgment of cruelty encourage those who suffer it today?",
@@ -271,6 +278,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Templo_de_Karnak,_Luxor,_Egipto,_2022-04-03,_DD_146.jpg",
    "caption": "The temple of Karnak at Luxor, ancient Thebes in Egypt (2022). Assyria sacked Thebes in 663 BC, and Nahum reminds Nineveh of it. “Are you better than Thebes, stationed by the Nile with water around her” (Nahum 3:8).",
    "credit": "Photo: Diego Delso, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NahumBookof",
+   "audience": "tobd-NahumBookof",
+   "timelineImmediate": "bsb-nahum-3",
+   "timelineBible": "bsb-nahum-3",
+   "setting": "tobd-NahumBookof",
+   "custom": "bsb-nahum-3"
   }
  }
 }

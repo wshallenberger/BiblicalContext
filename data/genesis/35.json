@@ -200,31 +200,37 @@
    "history": [
     {
      "h": "Twelve sons",
-     "t": "The list of the tribes is complete with Benjamin."
+     "t": "The list of the tribes is complete with Benjamin.",
+     "src": "bsb-genesis-35"
     },
     {
      "h": "Isaac’s death",
-     "t": "Esau and Jacob bury their father together, as Isaac and Ishmael buried Abraham."
+     "t": "Esau and Jacob bury their father together, as Isaac and Ishmael buried Abraham.",
+     "src": "tobd-Isaac"
     }
    ],
    "customs": [
     {
      "h": "Earrings",
-     "t": "Worn as charms and given up with the idols."
+     "t": "Worn as charms and given up with the idols.",
+     "src": "bsb-genesis-35"
     },
     {
      "h": "Drink offering",
-     "t": "Wine or oil poured out to God."
+     "t": "Wine or oil poured out to God.",
+     "src": "tobd-OfferingsandSacrifices"
     }
    ],
    "archaeology": [
     {
      "h": "Rachel’s Tomb",
-     "t": "The present building near Bethlehem dates mainly from Ottoman times."
+     "t": "The present building near Bethlehem dates mainly from Ottoman times.",
+     "src": "tobd-Rachel"
     },
     {
      "h": "Bethel",
-     "t": "Beitin has remains from the Middle Bronze Age onward."
+     "t": "Beitin has remains from the Middle Bronze Age onward.",
+     "src": "tobd-BethelPlaceBethelite"
     }
    ],
    "discussion": "Before going back to Bethel, Jacob’s family buried their idols (v.4). What would I need to put away before going back to the place where I first met God?",
@@ -319,6 +325,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Graf_van_Rachel_bij_Bethlehem_Palestine_-_Tombeau_de_Rachel,_pres_de_Bethl%C3%A9hem_(titel_op_object),_RP-F-F01089-AL.jpg",
    "caption": "Rachel’s Tomb near Bethlehem in a 19th-century photograph (Rijksmuseum, Amsterdam). Genesis says Rachel was buried “on the way to Ephrath (that is, Bethlehem)” and Jacob set up a pillar on her grave (35:19-20).",
    "credit": "Rijksmuseum, Amsterdam, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-35",
+   "timelineBible": "bsb-genesis-35",
+   "setting": "tobd-GenesisBookof",
+   "custom": "tobd-Amulet"
   }
  }
 }

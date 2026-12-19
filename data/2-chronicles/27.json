@@ -120,35 +120,42 @@
    "history": [
     {
      "h": "Jotham’s sixteen years",
-     "t": "About 750-735 BC, partly as co-regent."
+     "t": "About 750-735 BC, partly as co-regent.",
+     "src": "tobd-Jotham"
     },
     {
      "h": "Ammonite tribute",
-     "t": "For three years (v.5)."
+     "t": "For three years (v.5).",
+     "src": "tobd-AmmonAmmonites"
     }
    ],
    "customs": [
     {
      "h": "The Ophel wall",
-     "t": "Between the City of David and the temple."
+     "t": "Between the City of David and the temple.",
+     "src": "tobd-Ophel"
     },
     {
      "h": "Tribute in grain",
-     "t": "Wheat and barley by the cor."
+     "t": "Wheat and barley by the cor.",
+     "src": "bsb-2-chronicles-27"
     },
     {
      "h": "Towers in the forests",
-     "t": "Watch-posts in the hills."
+     "t": "Watch-posts in the hills.",
+     "src": "tobd-ShechemTowerof"
     }
    ],
    "archaeology": [
     {
      "h": "The Ophel",
-     "t": "Excavations south of the Temple Mount show Iron Age fortifications."
+     "t": "Excavations south of the Temple Mount show Iron Age fortifications.",
+     "src": "tobd-Ophel"
     },
     {
      "h": "Rabbah of Ammon",
-     "t": "Today’s Amman Citadel."
+     "t": "Today’s Amman Citadel.",
+     "src": "tobd-AmmonAmmonites"
     }
    ],
    "discussion": "Jotham grew strong because he “ordered his ways before the LORD” (v.6). What would it mean to set my days in order before God?",
@@ -223,6 +230,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/View_of_the_Amman_Citadel,_Jordan4.jpg",
    "caption": "The Amman Citadel, the acropolis of Rabbah of the Ammonites. The Ammonites paid Jotham “a hundred talents of silver, ten thousand cors of wheat, and ten thousand cors of barley” (2 Chronicles 27:5).",
    "credit": "Photo: Diego Delso, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-27",
+   "timelineBible": "bsb-2-chronicles-27",
+   "setting": "tobd-RabbahoftheAmmonites",
+   "custom": "bsb-isaiah-1"
   }
  }
 }

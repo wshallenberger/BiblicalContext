@@ -164,31 +164,37 @@
    "history": [
     {
      "h": "Gideon",
-     "t": "Sent home 22,000 fearful men."
+     "t": "Sent home 22,000 fearful men.",
+     "src": "tobd-Gideon"
     },
     {
      "h": "Holy war",
-     "t": "The priest went with the army."
+     "t": "The priest went with the army.",
+     "src": "tobd-WarHoly"
     }
    ],
    "customs": [
     {
      "h": "Siege warfare",
-     "t": "Armies cut down trees for siege works."
+     "t": "Armies cut down trees for siege works.",
+     "src": "tobd-Warfare"
     },
     {
      "h": "New house, new wife",
-     "t": "A man could stay home for a year (24:5)."
+     "t": "A man could stay home for a year (24:5).",
+     "src": "bsb-deuteronomy-20"
     }
    ],
    "archaeology": [
     {
      "h": "Assyrian reliefs",
-     "t": "Show soldiers felling palm trees in a siege."
+     "t": "Show soldiers felling palm trees in a siege.",
+     "src": "tobd-AssyriaAssyrians"
     },
     {
      "h": "Lachish",
-     "t": "A siege ramp from 701 BC still stands."
+     "t": "A siege ramp from 701 BC still stands.",
+     "src": "tobd-LachishLetters"
     }
    ],
    "discussion": "Israel was told not to fear, because God went with them. What battle am I facing where I need to hear “the LORD your God goes with you”?",
@@ -269,6 +275,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chariot_of_Tutankhamun.jpg",
    "caption": "A chariot from the tomb of Tutankhamun (14th century BC, Egyptian Museum, Cairo). Israel was not to fear an enemy’s chariots, “for the LORD your God, who brought you out of the land of Egypt, is with you” (Deuteronomy 20:1).",
    "credit": "Photo: Heidi Kontkanen, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-20",
+   "timelineBible": "bsb-deuteronomy-20",
+   "setting": "tobd-DeuteronomyBookof",
+   "custom": "bsb-judges-7"
   }
  }
 }

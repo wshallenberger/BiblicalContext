@@ -208,31 +208,37 @@
    "history": [
     {
      "h": "The five lords of the Philistines",
-     "t": "Who paid Delilah."
+     "t": "Who paid Delilah.",
+     "src": "tobd-PhilistiaPhilistines"
     },
     {
      "h": "Dagon",
-     "t": "The god of the Philistines."
+     "t": "The god of the Philistines.",
+     "src": "tobd-Dagon"
     }
    ],
    "customs": [
     {
      "h": "Grinding at the mill",
-     "t": "Slaves’ and women’s work."
+     "t": "Slaves’ and women’s work.",
+     "src": "tobd-Mill"
     },
     {
      "h": "City gates",
-     "t": "Heavy doors with posts and a bar."
+     "t": "Heavy doors with posts and a bar.",
+     "src": "bsb-judges-16"
     }
    ],
    "archaeology": [
     {
      "h": "Tell Qasile temple",
-     "t": "A Philistine temple with two central pillars."
+     "t": "A Philistine temple with two central pillars.",
+     "src": "wiki-Tell_Qasile"
     },
     {
      "h": "Gaza",
-     "t": "Its ancient mound lies under the modern city."
+     "t": "Its ancient mound lies under the modern city.",
+     "src": "tobd-Gaza"
     }
    ],
    "discussion": "Samson “did not know that the LORD had departed from him.” What helps me notice when I am drifting from God?",
@@ -329,6 +335,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ValleyOfSorek.jpg",
    "caption": "The Valley of Sorek. “Some time later, Samson fell in love with a woman in the Valley of Sorek, whose name was Delilah” (Judges 16:4).",
    "credit": "Photo: Hadas, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JudgesBookof",
+   "audience": "tobd-JudgesBookof",
+   "timelineImmediate": "bsb-judges-16",
+   "timelineBible": "bsb-judges-16",
+   "setting": "tobd-JudgesBookof",
+   "custom": "bsb-judges-16"
   }
  }
 }

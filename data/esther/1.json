@@ -172,7 +172,8 @@
    "history": [
     {
      "h": "Xerxes I",
-     "t": "King of Persia 486-465 BC."
+     "t": "King of Persia 486-465 BC.",
+     "src": "tobd-Xerxes"
     },
     {
      "h": "The third year",
@@ -182,21 +183,25 @@
    "customs": [
     {
      "h": "Royal banquets",
-     "t": "Displays of wealth and power."
+     "t": "Displays of wealth and power.",
+     "src": "tobd-Banquet"
     },
     {
      "h": "Laws that cannot be repealed",
-     "t": "Persian decrees stood once sealed."
+     "t": "Persian decrees stood once sealed.",
+     "src": "tobd-DietaryLaws"
     },
     {
      "h": "The royal post",
-     "t": "Letters in every script and language."
+     "t": "Letters in every script and language.",
+     "src": "bsb-esther-1"
     }
    ],
    "archaeology": [
     {
      "h": "The palace at Susa",
-     "t": "Excavated, with its great columned hall and glazed bricks."
+     "t": "Excavated, with its great columned hall and glazed bricks.",
+     "src": "tobd-Susa"
     },
     {
      "h": "Herodotus",
@@ -298,6 +303,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shush_Castle_and_the_ruins_of_the_ancient_city_of_Susa_03.jpg",
    "caption": "The mound of ancient Susa in south-west Iran, with the castle built by French archaeologists in the 1890s. “In those days King Xerxes sat on his royal throne in the citadel of Susa” (Esther 1:2).",
    "credit": "Photo: Ninaras, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EstherBookof",
+   "audience": "tobd-EstherBookof",
+   "timelineImmediate": "bsb-esther-1",
+   "timelineBible": "bsb-esther-1",
+   "setting": "tobd-EstherBookof",
+   "custom": "bsb-daniel-6"
   }
  }
 }

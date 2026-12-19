@@ -224,21 +224,25 @@
    "history": [
     {
      "h": "Haran",
-     "t": "A crossroads town of the upper Euphrates, home of Abraham’s relatives."
+     "t": "A crossroads town of the upper Euphrates, home of Abraham’s relatives.",
+     "src": "tobd-HaranPlace"
     },
     {
      "h": "Twelve tribes",
-     "t": "The sons born here become the tribes of Israel."
+     "t": "The sons born here become the tribes of Israel.",
+     "src": "bsb-genesis-29"
     }
    ],
    "customs": [
     {
      "h": "Bride-price",
-     "t": "Jacob pays with fourteen years of work."
+     "t": "Jacob pays with fourteen years of work.",
+     "src": "tobd-BrideofChrist"
     },
     {
      "h": "Veiled bride",
-     "t": "The bride came veiled to the wedding tent."
+     "t": "The bride came veiled to the wedding tent.",
+     "src": "tobd-BrideofChrist"
     }
    ],
    "archaeology": [
@@ -248,7 +252,8 @@
     },
     {
      "h": "Marriage contracts",
-     "t": "Tablets from Nuzi and Mari record dowries and maidservants given with brides."
+     "t": "Tablets from Nuzi and Mari record dowries and maidservants given with brides.",
+     "src": "tobd-MarriageMarriageCustoms"
     }
    ],
    "discussion": "Leah named her sons after her longing to be loved, until with Judah she simply praised God (v.35). Where am I waiting to be loved before I can give thanks?",
@@ -314,6 +319,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacob%27s_well.jpg",
    "caption": "Jacob’s Well in the crypt of the church at Balata, Nablus, near ancient Shechem. Genesis 29 is set at a well near Haran, but John 4:6 places Jesus at Jacob’s well in Samaria, and wells run through the stories of Isaac and Jacob.",
    "credit": "Photo: Granke, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-29",
+   "timelineBible": "bsb-genesis-29",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-judges-14"
   }
  }
 }

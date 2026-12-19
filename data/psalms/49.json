@@ -165,21 +165,25 @@
    "history": [
     {
      "h": "Wisdom psalms",
-     "t": "Teaching in song."
+     "t": "Teaching in song.",
+     "src": "tobd-WisdomLiterature"
     },
     {
      "h": "Ransom law",
-     "t": "A price for a life."
+     "t": "A price for a life.",
+     "src": "tobd-Ransom"
     }
    ],
    "customs": [
     {
      "h": "Estates named for owners",
-     "t": "A bid for lasting fame."
+     "t": "A bid for lasting fame.",
+     "src": "bsb-psalms-49"
     },
     {
      "h": "Riddles",
-     "t": "Wisdom puzzles."
+     "t": "Wisdom puzzles.",
+     "src": "bsb-psalms-49"
     }
    ],
    "archaeology": [
@@ -189,7 +193,8 @@
     },
     {
      "h": "Shebna’s tomb",
-     "t": "An inscription on a tomb for a royal steward, perhaps the Shebna of Isaiah 22:15-16."
+     "t": "An inscription on a tomb for a royal steward, perhaps the Shebna of Isaiah 22:15-16.",
+     "src": "tobd-Shebna"
     }
    ],
    "discussion": "“When he dies, he will carry nothing away” (v.17). What am I counting on that I cannot take with me?",
@@ -246,12 +251,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalms_Scroll.jpg",
    "caption": "Part of the Great Psalms Scroll (11Q5) from Qumran Cave 11, copied in the first half of the first century AD. More copies of the Psalms were found among the Dead Sea Scrolls than of any other book.",
-   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/One_of_the_oldest_olive_trees_in_the_Garden_of_Gethsemane..jpg",
    "caption": "An ancient olive tree in the Garden of Gethsemane, at the foot of the Mount of Olives in Jerusalem. Farming pictures of trees, fields, vineyards and harvests run all through Proverbs.",
    "credit": "Photo: Bogdan Kosar, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-49",
+   "timelineBible": "bsb-psalms-49",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-exodus-21"
   }
  }
 }

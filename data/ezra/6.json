@@ -172,7 +172,8 @@
    "history": [
     {
      "h": "The temple completed",
-     "t": "Adar of Darius’s sixth year, March 515 BC."
+     "t": "Adar of Darius’s sixth year, March 515 BC.",
+     "src": "tobd-Temple"
     },
     {
      "h": "Seventy years",
@@ -182,21 +183,25 @@
    "customs": [
     {
      "h": "Royal grants to temples",
-     "t": "Paid from provincial taxes."
+     "t": "Paid from provincial taxes.",
+     "src": "bsb-ezra-6"
     },
     {
      "h": "Impalement",
-     "t": "The Persian penalty threatened in v.11."
+     "t": "The Persian penalty threatened in v.11.",
+     "src": "tobd-Impalement"
     },
     {
      "h": "Twelve goats",
-     "t": "A sin offering for all Israel."
+     "t": "A sin offering for all Israel.",
+     "src": "bsb-ezra-6"
     }
    ],
    "archaeology": [
     {
      "h": "Ecbatana",
-     "t": "The mound of Hegmataneh in Hamadan, Iran."
+     "t": "The mound of Hegmataneh in Hamadan, Iran.",
+     "src": "tobd-Ecbatana"
     },
     {
      "h": "Persian building decrees",
@@ -289,6 +294,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Iran_-_Hamadan_-_Hegmataneh_-_(Ecbatana)_-_panoramio.jpg",
    "caption": "The mound of Hegmataneh in Hamadan, Iran, the site of ancient Ecbatana, summer capital of the Persian kings. “A scroll was found in the fortress of Ecbatana, in the province of Media” (Ezra 6:2).",
    "credit": "Photo: Alireza Javaheri, CC BY 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzraBookof",
+   "audience": "tobd-EzraBookof",
+   "timelineImmediate": "bsb-ezra-6",
+   "timelineBible": "bsb-ezra-6",
+   "setting": "tobd-EzraBookof",
+   "custom": "tobd-Ecbatana"
   }
  }
 }

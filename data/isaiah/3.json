@@ -188,27 +188,32 @@
    "history": [
     {
      "h": "Ahaz",
-     "t": "Became king at twenty and turned to Assyria and to foreign gods."
+     "t": "Became king at twenty and turned to Assyria and to foreign gods.",
+     "src": "tobd-Ahaz"
     },
     {
      "h": "Wealth in Judah",
-     "t": "The 8th century BC was a time of large houses and growing inequality."
+     "t": "The 8th century BC was a time of large houses and growing inequality.",
+     "src": "tobd-Wealth"
     }
    ],
    "customs": [
     {
      "h": "Anklets",
-     "t": "Women wore metal anklets that chimed as they walked."
+     "t": "Women wore metal anklets that chimed as they walked.",
+     "src": "bsb-isaiah-3"
     },
     {
      "h": "Crescent pendants",
-     "t": "Moon-shaped charms worn for luck."
+     "t": "Moon-shaped charms worn for luck.",
+     "src": "bsb-isaiah-3"
     }
    ],
    "archaeology": [
     {
      "h": "Jewelry from Judah",
-     "t": "Earrings, crescents and beads from 8th-century tombs."
+     "t": "Earrings, crescents and beads from 8th-century tombs.",
+     "src": "tobd-JewelryJewels"
     },
     {
      "h": "Perfume juglets",
@@ -288,6 +293,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jewelry_chest_of_Sithathoryunet_MET_DP311768.jpg",
    "caption": "The jewelry chest of Princess Sithathoryunet from Lahun in Egypt (about 1887-1813 BC, Metropolitan Museum of Art), from a tomb rich in jewelry of gold and gems. Isaiah lists the finery of Jerusalem’s wealthy women: “their signet rings and nose rings…their perfume bottles and charms” (Isaiah 3:20-21).",
    "credit": "Metropolitan Museum of Art, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-3",
+   "timelineBible": "bsb-isaiah-3",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-kings-16"
   }
  }
 }

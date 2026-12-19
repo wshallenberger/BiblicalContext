@@ -168,31 +168,37 @@
    "history": [
     {
      "h": "Wise men of Edom",
-     "t": "Teman was famous for wisdom."
+     "t": "Teman was famous for wisdom.",
+     "src": "bsb-job-4"
     },
     {
      "h": "Night visions",
-     "t": "Ancient sages claimed authority from dreams."
+     "t": "Ancient sages claimed authority from dreams.",
+     "src": "tobd-VisionVisions"
     }
    ],
    "customs": [
     {
      "h": "Sowing and reaping",
-     "t": "A common proverb of cause and result."
+     "t": "A common proverb of cause and result.",
+     "src": "bsb-job-4"
     },
     {
      "h": "Houses of clay",
-     "t": "Mud-brick houses: a picture of fragile human bodies."
+     "t": "Mud-brick houses: a picture of fragile human bodies.",
+     "src": "bsb-job-4"
     }
    ],
    "archaeology": [
     {
      "h": "Mud-brick houses",
-     "t": "Most ancient homes were built of sun-dried clay on stone footings."
+     "t": "Most ancient homes were built of sun-dried clay on stone footings.",
+     "src": "tobd-BrickBrickKiln"
     },
     {
      "h": "Wisdom texts",
-     "t": "Edom and Arabia were known for wise sayings, as was Egypt."
+     "t": "Edom and Arabia were known for wise sayings, as was Egypt.",
+     "src": "tobd-WisdomLiterature"
     }
    ],
    "discussion": "Eliphaz is right that God is just, but wrong that Job’s suffering proves sin (v.7). When have I explained someone’s pain in a way that blamed them?",
@@ -258,12 +264,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Blake_-_Book_of_Job,_Plate_9,_The_Vision_of_Eliphaz_-_B1978.43.1511_-_Yale_Center_for_British_Art.jpg",
    "caption": "The Vision of Eliphaz, by William Blake (1825, Plate 9). Eliphaz describes a spirit gliding past his face in the night (Job 4:12-17).",
-   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 9, Yale Center for British Art, public domain / Wikimedia Commons"
+   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 9, Yale Center for British Art, CC0 / Wikimedia Commons"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bozrah_(1).jpg",
    "caption": "Buseirah in Jordan, ancient Bozrah, the capital of Edom. The region of Teman, home of Eliphaz, lay in Edom (Job 2:11).",
    "credit": "Photo: Bashar Tabbah, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-4",
+   "timelineBible": "bsb-job-4",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-jeremiah-49"
   }
  }
 }

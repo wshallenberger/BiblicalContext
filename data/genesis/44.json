@@ -220,21 +220,25 @@
    "history": [
     {
      "h": "A cup for divination",
-     "t": "Reading signs in a cup of liquid was practiced in the ancient Near East."
+     "t": "Reading signs in a cup of liquid was practiced in the ancient Near East.",
+     "src": "tobd-Cup"
     },
     {
      "h": "Slavery for theft",
-     "t": "Theft from a great man could cost a thief his freedom."
+     "t": "Theft from a great man could cost a thief his freedom.",
+     "src": "tobd-SlaveSlavery"
     }
    ],
    "customs": [
     {
      "h": "Torn clothes",
-     "t": "A sign of grief and dismay."
+     "t": "A sign of grief and dismay.",
+     "src": "bsb-genesis-44"
     },
     {
      "h": "Pleading",
-     "t": "Judah speaks as a servant before a lord, step by step."
+     "t": "Judah speaks as a servant before a lord, step by step.",
+     "src": "bsb-genesis-44"
     }
    ],
    "archaeology": [
@@ -310,6 +314,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/General_Wendjebauendjed%27s_cups_from_Tanis_by_John_Campana.jpg",
    "caption": "Gold and silver cups of the general Wendjebauendjed from Tanis (about 1000 BC, Egyptian Museum, Cairo), much later than Joseph but showing the kind of fine vessel a great official owned. Joseph’s steward hid “my cup, the silver one” in Benjamin’s sack (Genesis 44:2).",
    "credit": "Photo: John Campana, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-44",
+   "timelineBible": "bsb-genesis-44",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-genesis-44"
   }
  }
 }

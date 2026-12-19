@@ -124,35 +124,42 @@
    "history": [
     {
      "h": "Psalm prayers",
-     "t": "Israel’s psalms gave words to pray in any trouble."
+     "t": "Israel’s psalms gave words to pray in any trouble.",
+     "src": "tobd-Prayer"
     },
     {
      "h": "Early Christians",
-     "t": "Jonah was one of the most common images in the Roman catacombs."
+     "t": "Jonah was one of the most common images in the Roman catacombs.",
+     "src": "tobd-Christian"
     }
    ],
    "customs": [
     {
      "h": "Praying toward the temple",
-     "t": "Israelites far away faced Jerusalem."
+     "t": "Israelites far away faced Jerusalem.",
+     "src": "tobd-Temple"
     },
     {
      "h": "Thank offering",
-     "t": "A sacrifice after God’s rescue."
+     "t": "A sacrifice after God’s rescue.",
+     "src": "tobd-OfferingsandSacrifices"
     },
     {
      "h": "Vows",
-     "t": "Promises kept after deliverance."
+     "t": "Promises kept after deliverance.",
+     "src": "tobd-VowVows"
     }
    ],
    "archaeology": [
     {
      "h": "Catacomb paintings",
-     "t": "Jonah thrown out of the sea monster appears again and again in 3rd-century Roman catacombs."
+     "t": "Jonah thrown out of the sea monster appears again and again in 3rd-century Roman catacombs.",
+     "src": "wiki-Catacombs_of_Rome"
     },
     {
      "h": "Jonah sarcophagi",
-     "t": "Carved Christian coffins show the whole story as a hope of resurrection."
+     "t": "Carved Christian coffins show the whole story as a hope of resurrection.",
+     "src": "wiki-Ancient_Roman_sarcophagi"
     }
    ],
    "discussion": "“As my life was fading away, I remembered the LORD” (v.7). What has God used to bring me back to Him when I was far away?",
@@ -224,6 +231,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fronte_del_sarcofago_di_giona,_280-300_dc.,_da_necropoli_vaticana_01.JPG",
    "caption": "The front of a Christian sarcophagus from the Vatican necropolis (about AD 280-300, Museo Pio Cristiano), carved with the story of Jonah: thrown to the sea monster, cast up on land and resting under the vine. Early Christians saw in it a picture of resurrection. “But You raised my life from the pit, O LORD my God!” (Jonah 2:6).",
    "credit": "Photo: Sailko, CC BY 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JonahBookof",
+   "audience": "tobd-JonahBookof",
+   "timelineImmediate": "bsb-jonah-2",
+   "timelineBible": "bsb-jonah-2",
+   "setting": "tobd-JonahBookof",
+   "custom": "bsb-psalms-18"
   }
  }
 }

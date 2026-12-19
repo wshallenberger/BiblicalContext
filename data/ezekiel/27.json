@@ -228,35 +228,42 @@
    "history": [
     {
      "h": "Phoenician trade",
-     "t": "Tyre’s colonies and trading posts reached Cyprus, North Africa, Sicily, Sardinia and Spain."
+     "t": "Tyre’s colonies and trading posts reached Cyprus, North Africa, Sicily, Sardinia and Spain.",
+     "src": "tobd-PhoeniciaPhoenicians"
     },
     {
      "h": "Tarshish",
-     "t": "Probably Tartessos in southern Spain, rich in silver."
+     "t": "Probably Tartessos in southern Spain, rich in silver.",
+     "src": "tobd-TarshishPlace"
     }
    ],
    "customs": [
     {
      "h": "Purple dye",
-     "t": "Made from murex shellfish; worth more than its weight in silver."
+     "t": "Made from murex shellfish; worth more than its weight in silver.",
+     "src": "tobd-DyeDyeingDyer"
     },
     {
      "h": "Barter",
-     "t": "Goods exchanged for goods."
+     "t": "Goods exchanged for goods.",
+     "src": "bsb-ezekiel-27"
     },
     {
      "h": "Mourning sailors",
-     "t": "Dust, ashes, shaved heads and sackcloth."
+     "t": "Dust, ashes, shaved heads and sackcloth.",
+     "src": "tobd-Mourning"
     }
    ],
    "archaeology": [
     {
      "h": "Phoenician shipwrecks",
-     "t": "Two Phoenician ships of about 750 BC found off Ashkelon still held hundreds of wine jars."
+     "t": "Two Phoenician ships of about 750 BC found off Ashkelon still held hundreds of wine jars.",
+     "src": "wiki-Phoenician_shipwrecks_of_Mazarrón"
     },
     {
      "h": "Assyrian reliefs of ships",
-     "t": "Reliefs from Nineveh show Phoenician galleys with rams and two banks of oars."
+     "t": "Reliefs from Nineveh show Phoenician galleys with rams and two banks of oars.",
+     "src": "wiki-Assyrian_Timber_Transportation_relief"
     }
    ],
    "discussion": "Tyre said, “I am perfect in beauty” (v.3), and sank with all its cargo (v.27). What success am I tempted to build my identity on?",
@@ -354,6 +361,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Relief_depicting_thin_gypsum_wall_panel_shows_a_Phoenician_war_galley_sailing_down_the_Euphrates_River.jpg",
    "caption": "A Phoenician war galley with a ram and two banks of oars, on a relief from Sennacherib’s palace at Nineveh (705-681 BC, British Museum). “All the ships of the sea and their sailors came alongside to barter for your merchandise” (Ezekiel 27:9).",
    "credit": "Photo: SpeakingArch, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-27",
+   "timelineBible": "bsb-ezekiel-27",
+   "setting": "tobd-Tyre",
+   "custom": "bsb-ezekiel-27"
   }
  }
 }

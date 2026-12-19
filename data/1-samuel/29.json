@@ -128,27 +128,32 @@
    "history": [
     {
      "h": "The Philistine lords",
-     "t": "Five rulers who decided together."
+     "t": "Five rulers who decided together.",
+     "src": "bsb-1-samuel-29"
     },
     {
      "h": "Aphek again",
-     "t": "Where the Philistines camped in chapter 4."
+     "t": "Where the Philistines camped in chapter 4.",
+     "src": "tobd-Aphek"
     }
    ],
    "customs": [
     {
      "h": "Mercenary loyalty",
-     "t": "Feared in battle."
+     "t": "Feared in battle.",
+     "src": "bsb-1-samuel-29"
     },
     {
      "h": "Victory songs remembered",
-     "t": "Even by the enemy."
+     "t": "Even by the enemy.",
+     "src": "tobd-DeborahSongof"
     }
    ],
    "archaeology": [
     {
      "h": "Tel Aphek",
-     "t": "A large tel at the Yarkon springs."
+     "t": "A large tel at the Yarkon springs.",
+     "src": "tobd-Aphek"
     },
     {
      "h": "Philistine armor",
@@ -227,6 +232,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PikiWiki_Israel_72599_fortress_of_antipatris_tel_afek_israel.jpg",
    "caption": "Tel Aphek at the springs of the Yarkon, with the walls of the later Ottoman fort on top. “Now the Philistines brought all their forces together at Aphek” (1 Samuel 29:1).",
    "credit": "Photo: Shell Furman, CC BY 2.5 / PikiWiki Israel / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-samuel-29",
+   "timelineBible": "bsb-1-samuel-29",
+   "setting": "tobd-Aphek",
+   "custom": "bsb-1-samuel-29"
   }
  }
 }

@@ -192,25 +192,30 @@
    "history": [
     {
      "h": "Kish of Benjamin",
-     "t": "A man of wealth and standing."
+     "t": "A man of wealth and standing.",
+     "src": "tobd-Kish"
     },
     {
      "h": "Seers and prophets",
-     "t": "The older and newer names for the same calling (v.9)."
+     "t": "The older and newer names for the same calling (v.9).",
+     "src": "tobd-ProphetProphetess"
     }
    ],
    "customs": [
     {
      "h": "A gift for the prophet",
-     "t": "A quarter shekel of weighed silver."
+     "t": "A quarter shekel of weighed silver.",
+     "src": "bsb-1-samuel-9"
     },
     {
      "h": "The high place",
-     "t": "An open-air shrine for the town’s sacrifices."
+     "t": "An open-air shrine for the town’s sacrifices.",
+     "src": "tobd-HighPlace"
     },
     {
      "h": "The choice portion",
-     "t": "The thigh, set aside for the guest of honor."
+     "t": "The thigh, set aside for the guest of honor.",
+     "src": "bsb-1-samuel-9"
     }
    ],
    "archaeology": [
@@ -298,6 +303,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Man_with_donkey,_near_Dead_Sea,_American_Colony_Photo_Dept.,_ca._1919.jpg",
    "caption": "A man with his donkey in the hills near the Dead Sea, about 1919 (American Colony Photo Department). Donkeys carried the loads of every farm; Saul’s story begins when “the donkeys of Saul’s father Kish wandered off” (1 Samuel 9:3).",
    "credit": "American Colony, Jerusalem (about 1919), public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-samuel-9",
+   "timelineBible": "bsb-1-samuel-9",
+   "setting": "tobd-SamuelBooksofFirstandSecond",
+   "custom": "bsb-1-kings-14"
   }
  }
 }

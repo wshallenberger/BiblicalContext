@@ -236,31 +236,37 @@
    "history": [
     {
      "h": "Border forts",
-     "t": "Egypt watched its eastern frontier closely."
+     "t": "Egypt watched its eastern frontier closely.",
+     "src": "tobd-FortFortification"
     },
     {
      "h": "Famine",
-     "t": "Drought spread across the whole region."
+     "t": "Drought spread across the whole region.",
+     "src": "tobd-Famine"
     }
    ],
    "customs": [
     {
      "h": "Weighed silver",
-     "t": "Payment was by weight, carried in pouches."
+     "t": "Payment was by weight, carried in pouches.",
+     "src": "bsb-genesis-42"
     },
     {
      "h": "Interpreters",
-     "t": "Officials spoke to foreigners through interpreters."
+     "t": "Officials spoke to foreigners through interpreters.",
+     "src": "tobd-Interpreter"
     }
    ],
    "archaeology": [
     {
      "h": "Papyrus Anastasi VI",
-     "t": "Records Edomite herders allowed into the delta in a hard time."
+     "t": "Records Edomite herders allowed into the delta in a hard time.",
+     "src": "wiki-List_of_inscriptions_in_biblical_archaeology"
     },
     {
      "h": "Tell el-Maskhuta",
-     "t": "A site in the Wadi Tumilat, the eastern route into Egypt."
+     "t": "A site in the Wadi Tumilat, the eastern route into Egypt.",
+     "src": "wiki-Tell_el-Maschuta"
     }
    ],
    "discussion": "After twenty years the brothers’ guilt rose to the surface: “Surely we are being punished because of our brother” (v.21). What old wrong might God be bringing back to my mind so that it can be put right?",
@@ -326,6 +332,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Model_granary_with_workers_and_a_scribe,_wood_-_Museo_Egizio_Turin_S_8651_p01.jpg",
    "caption": "A wooden model of a granary with workers and a scribe, from an Egyptian tomb (Museo Egizio, Turin). Grain was carried in, measured and written down, the work Joseph oversaw when he “stored up grain in such abundance” (Genesis 41:49).",
    "credit": "Museo Egizio, Turin, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-42",
+   "timelineBible": "bsb-genesis-42",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-genesis-42"
   }
  }
 }

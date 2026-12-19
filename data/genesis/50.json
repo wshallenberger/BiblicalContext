@@ -188,21 +188,25 @@
    "history": [
     {
      "h": "Embalming",
-     "t": "Egyptian methods preserved Jacob and Joseph."
+     "t": "Egyptian methods preserved Jacob and Joseph.",
+     "src": "bsb-genesis-50"
     },
     {
      "h": "The bones of Joseph",
-     "t": "Kept in Egypt until the exodus."
+     "t": "Kept in Egypt until the exodus.",
+     "src": "tobd-Joseph"
     }
    ],
    "customs": [
     {
      "h": "Mourning",
-     "t": "Egypt mourns Jacob seventy days; his sons seven more at Atad."
+     "t": "Egypt mourns Jacob seventy days; his sons seven more at Atad.",
+     "src": "tobd-Jacob"
     },
     {
      "h": "110 years",
-     "t": "The ideal length of life in Egyptian texts."
+     "t": "The ideal length of life in Egyptian texts.",
+     "src": "bsb-genesis-50"
     }
    ],
    "archaeology": [
@@ -212,7 +216,8 @@
     },
     {
      "h": "Joseph’s Tomb",
-     "t": "A traditional tomb near Shechem (Nablus) is honored as his."
+     "t": "A traditional tomb near Shechem (Nablus) is honored as his.",
+     "src": "tobd-Joseph"
     }
    ],
    "discussion": "Joseph told the brothers who wronged him, “what you intended against me for evil, God intended for good” (v.20). Is there a wrong done to me that I need to hand over to God in the same way?",
@@ -295,6 +300,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tomb_of_Joseph_at_Shechem_1839,_by_David_Roberts.jpg",
    "caption": "The Tomb of Joseph at Shechem, by David Roberts (1839). Joseph asked to be carried out of Egypt; his bones were later buried “at Shechem, in the plot of land that Jacob had purchased” (Joshua 24:32).",
    "credit": "David Roberts (1839), public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-50",
+   "timelineBible": "bsb-genesis-50",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-genesis-50"
   }
  }
 }

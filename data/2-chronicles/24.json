@@ -192,35 +192,42 @@
    "history": [
     {
      "h": "Joash’s forty years",
-     "t": "About 835-796 BC."
+     "t": "About 835-796 BC.",
+     "src": "tobd-Joash"
     },
     {
      "h": "Hazael’s Arameans",
-     "t": "Raided Judah (2 Kings 12:17-18)."
+     "t": "Raided Judah (2 Kings 12:17-18).",
+     "src": "tobd-Hazael"
     }
    ],
    "customs": [
     {
      "h": "A collection chest",
-     "t": "Placed at the temple gate."
+     "t": "Placed at the temple gate.",
+     "src": "bsb-2-chronicles-24"
     },
     {
      "h": "The tax of Moses",
-     "t": "For the house of God."
+     "t": "For the house of God.",
+     "src": "tobd-Moses"
     },
     {
      "h": "Stoning",
-     "t": "Execution by the crowd."
+     "t": "Execution by the crowd.",
+     "src": "tobd-StonesPrecious"
     }
    ],
    "archaeology": [
     {
      "h": "Temple repairs",
-     "t": "An inscription claiming to record Joash’s repairs is widely judged a forgery."
+     "t": "An inscription claiming to record Joash’s repairs is widely judged a forgery.",
+     "src": "tobd-Temple"
     },
     {
      "h": "The temple court",
-     "t": "Where Zechariah was stoned."
+     "t": "Where Zechariah was stoned.",
+     "src": "tobd-Temple"
     }
    ],
    "discussion": "Joash did right “all the days of Jehoiada” (v.2). Is my faith my own, or does it lean on someone else’s?",
@@ -300,6 +307,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
    "caption": "The Temple Mount from the south (2013). Joash “set his heart on repairing the house of the LORD” (2 Chronicles 24:4).",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-24",
+   "timelineBible": "bsb-2-chronicles-24",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "tobd-TaxTaxation"
   }
  }
 }

@@ -152,35 +152,42 @@
    "history": [
     {
      "h": "Jonah",
-     "t": "Prophet in the time of Jeroboam II (2 Kings 14:25)."
+     "t": "Prophet in the time of Jeroboam II (2 Kings 14:25).",
+     "src": "tobd-JonahBookof"
     },
     {
      "h": "Assyria",
-     "t": "The great power of the 8th century BC, with Nineveh one of its royal cities."
+     "t": "The great power of the 8th century BC, with Nineveh one of its royal cities.",
+     "src": "tobd-AssyriaAssyrians"
     }
    ],
    "customs": [
     {
      "h": "Ships of Tarshish",
-     "t": "Large merchant ships for long voyages."
+     "t": "Large merchant ships for long voyages.",
+     "src": "tobd-TarshishPlace"
     },
     {
      "h": "Casting lots",
-     "t": "Used to find who was guilty."
+     "t": "Used to find who was guilty.",
+     "src": "tobd-LotsCastingof"
     },
     {
      "h": "Vows",
-     "t": "Promises made to a god in danger."
+     "t": "Promises made to a god in danger.",
+     "src": "tobd-VowVows"
     }
    ],
    "archaeology": [
     {
      "h": "Joppa",
-     "t": "Excavations at Jaffa found a city gate and remains from the Late Bronze Age onward."
+     "t": "Excavations at Jaffa found a city gate and remains from the Late Bronze Age onward.",
+     "src": "tobd-Joppa"
     },
     {
      "h": "Phoenician ships",
-     "t": "Assyrian reliefs show Phoenician merchant and war ships of the period."
+     "t": "Assyrian reliefs show Phoenician merchant and war ships of the period.",
+     "src": "tobd-PhoeniciaPhoenicians"
     }
    ],
    "discussion": "Jonah ran from God, yet God pursued him with a storm and a fish. When have I tried to get away from something God asked of me?",
@@ -277,6 +284,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_old_port_of_Jaffa_(4158583802).jpg",
    "caption": "The old port of Jaffa, the biblical Joppa, on the coast of Israel (2009). For centuries it was the harbour for Jerusalem. “He went down to Joppa and found a ship bound for Tarshish” (Jonah 1:3).",
    "credit": "Photo: Alistair from Montreal, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JonahBookof",
+   "audience": "tobd-JonahBookof",
+   "timelineImmediate": "bsb-jonah-1",
+   "timelineBible": "bsb-jonah-1",
+   "setting": "tobd-Joppa",
+   "custom": "tobd-JonahPerson"
   }
  }
 }

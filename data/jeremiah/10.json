@@ -184,35 +184,42 @@
    "history": [
     {
      "h": "Babylonian astrology",
-     "t": "Scholars in Babylon kept detailed records of omens in the sky."
+     "t": "Scholars in Babylon kept detailed records of omens in the sky.",
+     "src": "tobd-Astrology"
     },
     {
      "h": "Aramaic",
-     "t": "The common language of trade and empire from Assyria to Persia."
+     "t": "The common language of trade and empire from Assyria to Persia.",
+     "src": "tobd-Aramaic"
     }
    ],
    "customs": [
     {
      "h": "Making idols",
-     "t": "Wood carved, plated, clothed and fixed in place."
+     "t": "Wood carved, plated, clothed and fixed in place.",
+     "src": "tobd-IdolsIdolatry"
     },
     {
      "h": "Scarecrows",
-     "t": "Posts set up to guard a field of vegetables."
+     "t": "Posts set up to guard a field of vegetables.",
+     "src": "bsb-jeremiah-10"
     },
     {
      "h": "Tents",
-     "t": "The fallen tent of verse 20 pictures a ruined home."
+     "t": "The fallen tent of verse 20 pictures a ruined home.",
+     "src": "bsb-jeremiah-10"
     }
    ],
    "archaeology": [
     {
      "h": "Babylonian idols",
-     "t": "Texts describe the ‘opening of the mouth’ rite by which a statue was said to become a god."
+     "t": "Texts describe the ‘opening of the mouth’ rite by which a statue was said to become a god.",
+     "src": "wiki-Babylonian_religion"
     },
     {
      "h": "Astronomical diaries",
-     "t": "Babylonian tablets record nightly observations of the heavens."
+     "t": "Babylonian tablets record nightly observations of the heavens.",
+     "src": "wiki-Babylonian_astronomical_diaries"
     }
    ],
    "discussion": "“A man’s way is not his own” (v.23). Where do I need to ask God to direct or correct my steps?",
@@ -290,6 +297,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ishtar_Gate_at_Berlin_Museum.jpg",
    "caption": "The Ishtar Gate of Babylon, built by Nebuchadnezzar II about 575 BC and reconstructed in Berlin, with the dragons and bulls of Babylon’s gods. “Do not learn the ways of the nations or be terrified by the signs in the heavens” (Jeremiah 10:2).",
    "credit": "Rictor Norton, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-10",
+   "timelineBible": "bsb-jeremiah-10",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-jeremiah-10"
   }
  }
 }

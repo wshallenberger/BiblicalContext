@@ -124,21 +124,25 @@
    "history": [
     {
      "h": "Sea trade",
-     "t": "Grain was shipped by sea from ports like Joppa."
+     "t": "Grain was shipped by sea from ports like Joppa.",
+     "src": "tobd-DeadSea"
     },
     {
      "h": "Farming year",
-     "t": "Sowing after the early rains."
+     "t": "Sowing after the early rains.",
+     "src": "bsb-ecclesiastes-11"
     }
    ],
    "customs": [
     {
      "h": "Sowing and reaping",
-     "t": "Morning to evening in the fields."
+     "t": "Morning to evening in the fields.",
+     "src": "bsb-ecclesiastes-11"
     },
     {
      "h": "Shared portions",
-     "t": "Spreading goods to guard against disaster."
+     "t": "Spreading goods to guard against disaster.",
+     "src": "bsb-ecclesiastes-11"
     }
    ],
    "archaeology": [
@@ -214,7 +218,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jordan_River_(5418351509).jpg",
    "caption": "The Jordan River today. “Cast your bread upon the waters, for after many days you will find it again” (Ecclesiastes 11:1).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Bill Rice, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EcclesiastesBookof",
+   "audience": "tobd-EcclesiastesBookof",
+   "timelineImmediate": "bsb-ecclesiastes-11",
+   "timelineBible": "bsb-ecclesiastes-11",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-ecclesiastes-11"
   }
  }
 }

@@ -168,35 +168,42 @@
    "history": [
     {
      "h": "Manasseh",
-     "t": "King of Judah about 697-642 BC, Josiah’s grandfather."
+     "t": "King of Judah about 697-642 BC, Josiah’s grandfather.",
+     "src": "tobd-ManassehPerson"
     },
     {
      "h": "A divided people",
-     "t": "Jeremiah’s message set him against court, temple and family."
+     "t": "Jeremiah’s message set him against court, temple and family.",
+     "src": "bsb-jeremiah-15"
     }
    ],
    "customs": [
     {
      "h": "Intercession",
-     "t": "Prophets prayed for the people as well as speaking to them."
+     "t": "Prophets prayed for the people as well as speaking to them.",
+     "src": "tobd-IntercessionofChrist"
     },
     {
      "h": "Lending",
-     "t": "Debts were a common cause of quarrels."
+     "t": "Debts were a common cause of quarrels.",
+     "src": "bsb-jeremiah-15"
     },
     {
      "h": "Winter streams",
-     "t": "Wadis flood with rain and dry up in summer."
+     "t": "Wadis flood with rain and dry up in summer.",
+     "src": "bsb-jeremiah-15"
     }
    ],
    "archaeology": [
     {
      "h": "The Leningrad Codex",
-     "t": "The oldest complete Hebrew Bible (about AD 1008-10) preserves this chapter as it was copied by the Masoretes."
+     "t": "The oldest complete Hebrew Bible (about AD 1008-10) preserves this chapter as it was copied by the Masoretes.",
+     "src": "wiki-Leningrad_Codex"
     },
     {
      "h": "Wadis of Judah",
-     "t": "Dry stream beds cut the desert east of Anathoth."
+     "t": "Dry stream beds cut the desert east of Anathoth.",
+     "src": "tobd-Wadi"
     }
    ],
    "discussion": "Jeremiah told God exactly how he felt (v.18). Am I that honest in prayer, and am I ready to hear God’s reply (v.19)?",
@@ -266,6 +273,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leningrad_Codex_Folio_254a.jpg",
    "caption": "A page of the Leningrad Codex (about AD 1008-10, National Library of Russia, St Petersburg), the oldest complete Hebrew Bible, showing Jeremiah 15:11-16:11. The page includes the words, “Your words were found, and I ate them. Your words became my joy and my heart’s delight” (Jeremiah 15:16).",
    "credit": "Leningrad Codex (about 1008-10), National Library of Russia, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-15",
+   "timelineBible": "bsb-jeremiah-15",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-exodus-32"
   }
  }
 }

@@ -121,27 +121,32 @@
    "history": [
     {
      "h": "Enthronement psalms",
-     "t": "Psalms 47, 93, 95-99."
+     "t": "Psalms 47, 93, 95-99.",
+     "src": "bsb-psalms-47"
     },
     {
      "h": "The ark to Zion",
-     "t": "Brought up with shouting."
+     "t": "Brought up with shouting.",
+     "src": "tobd-Zion"
     }
    ],
    "customs": [
     {
      "h": "Clapping",
-     "t": "Acclaiming a king."
+     "t": "Acclaiming a king.",
+     "src": "bsb-psalms-47"
     },
     {
      "h": "The shofar",
-     "t": "Sounded at coronations."
+     "t": "Sounded at coronations.",
+     "src": "bsb-psalms-47"
     }
    ],
    "archaeology": [
     {
      "h": "Shofar",
-     "t": "Ram’s horns are pictured on later Jewish art; the instrument is still blown."
+     "t": "Ram’s horns are pictured on later Jewish art; the instrument is still blown.",
+     "src": "wiki-Shofar"
     },
     {
      "h": "Throne rooms",
@@ -208,6 +213,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_Mount_(Aerial_view,_2007)_01.jpg",
    "caption": "The Temple Mount in Jerusalem from the air, Mount Zion of the Psalms: “I have installed My King on Zion, upon My holy mountain” (Psalm 2:6).",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-47",
+   "timelineBible": "bsb-psalms-47",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-kings-11"
   }
  }
 }

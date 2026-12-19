@@ -216,31 +216,37 @@
    "history": [
     {
      "h": "Massa",
-     "t": "An Ishmaelite tribe in north Arabia."
+     "t": "An Ishmaelite tribe in north Arabia.",
+     "src": "tobd-Massa"
     },
     {
      "h": "Wise men of the east",
-     "t": "The East was famous for wisdom (1 Kings 4:30)."
+     "t": "The East was famous for wisdom (1 Kings 4:30).",
+     "src": "tobd-StarintheEast"
     }
    ],
    "customs": [
     {
      "h": "Numbered sayings",
-     "t": "Three things, and four: a way to make listeners think."
+     "t": "Three things, and four: a way to make listeners think.",
+     "src": "tobd-NumbersBookof"
     },
     {
      "h": "Leeches",
-     "t": "Bloodsucking worms in pools and streams."
+     "t": "Bloodsucking worms in pools and streams.",
+     "src": "bsb-proverbs-30"
     }
    ],
    "archaeology": [
     {
      "h": "Tayma",
-     "t": "The oasis of Tayma in north Arabia has inscriptions from the age of the kings of Judah."
+     "t": "The oasis of Tayma in north Arabia has inscriptions from the age of the kings of Judah.",
+     "src": "wiki-Tayma_stones"
     },
     {
      "h": "Rock hyrax",
-     "t": "Hyraxes still live in the cliffs of Ein Gedi."
+     "t": "Hyraxes still live in the cliffs of Ein Gedi.",
+     "src": "wiki-Rock_hyrax"
     }
    ],
    "discussion": "Agur prays, “Give me neither poverty nor riches” (v.8). Why might having too much be as dangerous as having too little?",
@@ -310,12 +316,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ants_CBMen_4.JPG",
    "caption": "Harvester ants (Messor) carrying seeds into their nest. Agur names the ant first among four small, wise creatures: “they store up their food in the summer” (Proverbs 30:25).",
-   "credit": "Wikimedia Commons"
+   "credit": "Donkey shot, CC BY-SA 3.0 / Wikimedia Commons"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Storage_jars,_Qumran,_2019_(01).jpg",
    "caption": "Storage jars of the kind that held the Dead Sea Scrolls. Two fragmentary copies of Proverbs (4Q102 and 4Q103) were among the scrolls found near Qumran.",
    "credit": "Photo: Bahnfrend, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ProverbsBookof",
+   "audience": "tobd-ProverbsBookof",
+   "timelineImmediate": "bsb-proverbs-30",
+   "timelineBible": "bsb-proverbs-30",
+   "setting": "tobd-Massa",
+   "custom": "bsb-genesis-25"
   }
  }
 }

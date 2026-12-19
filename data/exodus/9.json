@@ -224,31 +224,37 @@
    "history": [
     {
      "h": "Apis and Hathor",
-     "t": "Egyptians honored the bull and the cow as sacred to their gods."
+     "t": "Egyptians honored the bull and the cow as sacred to their gods.",
+     "src": "tobd-IdolsIdolatry"
     },
     {
      "h": "Crop seasons",
-     "t": "Barley and flax ripen in late winter, wheat a month later."
+     "t": "Barley and flax ripen in late winter, wheat a month later.",
+     "src": "bsb-exodus-9"
     }
    ],
    "customs": [
     {
      "h": "Kilns",
-     "t": "Furnaces fired pottery, lime and bricks."
+     "t": "Furnaces fired pottery, lime and bricks.",
+     "src": "tobd-BrickBrickKiln"
     },
     {
      "h": "Flax",
-     "t": "Grown for linen, Egypt’s great cloth."
+     "t": "Grown for linen, Egypt’s great cloth.",
+     "src": "tobd-ClothandClothManufacturing"
     }
    ],
    "archaeology": [
     {
      "h": "Serapeum",
-     "t": "The great burial galleries of the Apis bulls at Saqqara."
+     "t": "The great burial galleries of the Apis bulls at Saqqara.",
+     "src": "wiki-Serapeum"
     },
     {
      "h": "Linen",
-     "t": "Fine Egyptian linen survives in tombs from every period."
+     "t": "Fine Egyptian linen survives in tombs from every period.",
+     "src": "wiki-Linen"
     }
    ],
    "discussion": "Some of Pharaoh’s officials “feared the word of the LORD” and took shelter (v.20), even in the household that refused God. Am I acting on what God has said, even when those around me ignore it?",
@@ -323,6 +329,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/GD-EG-Caire-Mus%C3%A9e121.JPG",
    "caption": "A wooden model from the tomb of Meketre (about 1980 BC, Egyptian Museum, Cairo): the chancellor watches from a porch as herdsmen drive his cattle past to be counted. Herds like these were Egypt’s wealth, struck in the fifth plague (Exodus 9:3-6).",
    "credit": "Photo: Gérard Ducher, CC BY-SA 2.5 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-9",
+   "timelineBible": "bsb-exodus-9",
+   "setting": "tobd-ExodusBookof",
+   "custom": "bsb-exodus-9"
   }
  }
 }

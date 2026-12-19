@@ -188,21 +188,25 @@
    "history": [
     {
      "h": "Ai",
-     "t": "Its name means ‘the ruin’; its site is debated."
+     "t": "Its name means ‘the ruin’; its site is debated.",
+     "src": "bsb-joshua-7"
     },
     {
      "h": "Achan of Judah",
-     "t": "A descendant of Zerah, son of Judah."
+     "t": "A descendant of Zerah, son of Judah.",
+     "src": "tobd-AchanAchar"
     }
    ],
    "customs": [
     {
      "h": "Tearing clothes",
-     "t": "A sign of grief and alarm."
+     "t": "A sign of grief and alarm.",
+     "src": "bsb-joshua-7"
     },
     {
      "h": "Casting lots",
-     "t": "A way to let God decide."
+     "t": "A way to let God decide.",
+     "src": "tobd-LotsCastingof"
     }
    ],
    "archaeology": [
@@ -298,6 +302,14 @@
    "caption": "Achan questioned by Joshua, after a design by James Tissot (printed 1904). Achan confessed, “I have sinned against the LORD, the God of Israel” (Joshua 7:20).",
    "credit": "After a design by James Tissot, printed by M. de Brunoff (1904), Phillip Medhurst Collection, CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "art"
+  },
+  "src": {
+   "author": "tobd-JoshuaBookof",
+   "audience": "tobd-JoshuaBookof",
+   "timelineImmediate": "bsb-joshua-7",
+   "timelineBible": "bsb-joshua-7",
+   "setting": "tobd-Ai",
+   "custom": "bsb-genesis-11"
   }
  }
 }

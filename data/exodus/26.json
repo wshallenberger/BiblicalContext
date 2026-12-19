@@ -232,27 +232,32 @@
    "history": [
     {
      "h": "A movable sanctuary",
-     "t": "The tabernacle traveled with Israel until Solomon’s temple replaced it."
+     "t": "The tabernacle traveled with Israel until Solomon’s temple replaced it.",
+     "src": "tobd-Sanctuary"
     },
     {
      "h": "Shiloh",
-     "t": "Where the tabernacle stood for much of the time of the judges (Joshua 18:1)."
+     "t": "Where the tabernacle stood for much of the time of the judges (Joshua 18:1).",
+     "src": "tobd-Shiloh"
     }
    ],
    "customs": [
     {
      "h": "Goat hair tents",
-     "t": "Bedouin tents are still woven from black goat hair."
+     "t": "Bedouin tents are still woven from black goat hair.",
+     "src": "bsb-exodus-26"
     },
     {
      "h": "Blue, purple and scarlet",
-     "t": "Costly dyes from shellfish and insects, colors of royalty."
+     "t": "Costly dyes from shellfish and insects, colors of royalty.",
+     "src": "bsb-exodus-26"
     }
    ],
    "archaeology": [
     {
      "h": "Timna replica",
-     "t": "A full-size model of the tabernacle stands at Timna Park in southern Israel."
+     "t": "A full-size model of the tabernacle stands at Timna Park in southern Israel.",
+     "src": "wiki-Timna_Valley"
     },
     {
      "h": "Egyptian tents",
@@ -320,7 +325,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MakhteshGadolAcacia.jpg",
    "caption": "An acacia tree in Makhtesh Gadol in the Negev. Acacias are almost the only trees of the Sinai and Negev deserts; their hard, dense wood was used for the ark, the table, the altars and the upright frames of the tabernacle (Exodus 26:15).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Wilson44691 at English Wikipedia, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-26",
+   "timelineBible": "bsb-exodus-26",
+   "setting": "tobd-MountSinai",
+   "custom": "bsb-genesis-3"
   }
  }
 }

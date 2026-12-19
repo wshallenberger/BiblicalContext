@@ -128,35 +128,42 @@
    "history": [
     {
      "h": "Population",
-     "t": "Nineveh and its district probably held well over 100,000 people."
+     "t": "Nineveh and its district probably held well over 100,000 people.",
+     "src": "bsb-jonah-4"
     },
     {
      "h": "Assyria’s cruelty",
-     "t": "Assyrian kings boasted of terrible treatment of enemies, which explains Jonah’s anger."
+     "t": "Assyrian kings boasted of terrible treatment of enemies, which explains Jonah’s anger.",
+     "src": "tobd-AssyriaAssyrians"
     }
    ],
    "customs": [
     {
      "h": "Booth",
-     "t": "A shelter of branches for shade."
+     "t": "A shelter of branches for shade.",
+     "src": "tobd-Booth"
     },
     {
      "h": "East wind",
-     "t": "Hot, dry desert wind."
+     "t": "Hot, dry desert wind.",
+     "src": "tobd-EastWind"
     },
     {
      "h": "Castor-oil plant",
-     "t": "Grows quickly with broad leaves."
+     "t": "Grows quickly with broad leaves.",
+     "src": "tobd-Plants"
     }
    ],
    "archaeology": [
     {
      "h": "Assyrian annals",
-     "t": "Royal inscriptions describe cruel punishments of rebels and captives."
+     "t": "Royal inscriptions describe cruel punishments of rebels and captives.",
+     "src": "tobd-AssyriaAssyrians"
     },
     {
      "h": "Nineveh gates",
-     "t": "Excavated gates such as the Mashki and Nergal gates show the city’s scale."
+     "t": "Excavated gates such as the Mashki and Nergal gates show the city’s scale.",
+     "src": "tobd-NinevehNinevite"
     }
    ],
    "discussion": "God asks, “So should I not care about the great city of Nineveh?” (v.11). Who are the people I find it hard to want God to bless, and how does God’s question challenge me?",
@@ -231,6 +238,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ricinus_March_2010-1.jpg",
    "caption": "Leaves and flowers of the castor-oil plant (Ricinus communis), a fast-growing shrub with broad leaves, often suggested as Jonah’s plant. “It sprang up in a night and perished in a night” (Jonah 4:10).",
    "credit": "Photo: Alvesgaspar, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JonahBookof",
+   "audience": "tobd-JonahBookof",
+   "timelineImmediate": "bsb-jonah-4",
+   "timelineBible": "bsb-jonah-4",
+   "setting": "tobd-JonahBookof",
+   "custom": "bsb-jonah-4"
   }
  }
 }

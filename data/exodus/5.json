@@ -176,27 +176,32 @@
    "history": [
     {
      "h": "A divine king",
-     "t": "Pharaoh was honored as a god and son of the sun god Ra."
+     "t": "Pharaoh was honored as a god and son of the sun god Ra.",
+     "src": "tobd-King"
     },
     {
      "h": "Brick quotas",
-     "t": "Papyrus Anastasi and a Louvre scroll record daily brick counts for workers."
+     "t": "Papyrus Anastasi and a Louvre scroll record daily brick counts for workers.",
+     "src": "tobd-BrickBrickKiln"
     }
    ],
    "customs": [
     {
      "h": "Mud brick",
-     "t": "Nile mud, straw and water, shaped in molds and dried in the sun."
+     "t": "Nile mud, straw and water, shaped in molds and dried in the sun.",
+     "src": "tobd-BrickBrickKiln"
     },
     {
      "h": "Foremen",
-     "t": "Overseers from the workers themselves answered for each gang."
+     "t": "Overseers from the workers themselves answered for each gang.",
+     "src": "bsb-exodus-5"
     }
    ],
    "archaeology": [
     {
      "h": "Stamped bricks",
-     "t": "Bricks were stamped with the name of the king or official."
+     "t": "Bricks were stamped with the name of the king or official.",
+     "src": "tobd-BrickBrickKiln"
     },
     {
      "h": "Brickmaking scenes",
@@ -272,6 +277,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paser_Brick_Florence.JPG",
    "caption": "A mud brick stamped with the name of Paser, vizier under Seti I and Ramesses II (13th century BC), from his tomb at Thebes (Archaeological Museum, Florence). Bricks like this were made by the million from Nile mud mixed with chopped straw (Exodus 5:7).",
    "credit": "Photo: Khruner, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-5",
+   "timelineBible": "bsb-exodus-5",
+   "setting": "tobd-ExodusBookof",
+   "custom": "tobd-BrickBrickKiln"
   }
  }
 }

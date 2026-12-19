@@ -97,21 +97,25 @@
    "history": [
     {
      "h": "David’s humility",
-     "t": "He waited years for the throne."
+     "t": "He waited years for the throne.",
+     "src": "tobd-Humility"
     },
     {
      "h": "Weaning feasts",
-     "t": "Isaac’s weaning (Genesis 21:8)."
+     "t": "Isaac’s weaning (Genesis 21:8).",
+     "src": "bsb-genesis-21"
     }
    ],
    "customs": [
     {
      "h": "Weaning",
-     "t": "At two or three years."
+     "t": "At two or three years.",
+     "src": "tobd-Hagar"
     },
     {
      "h": "Mothers and children",
-     "t": "Close until weaning."
+     "t": "Close until weaning.",
+     "src": "bsb-psalms-131"
     }
    ],
    "archaeology": [
@@ -184,6 +188,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_Mount_(Aerial_view,_2007)_01.jpg",
    "caption": "The Temple Mount in Jerusalem. “O Israel, put your hope in the LORD, both now and forevermore” (Psalm 131:3).",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-131",
+   "timelineBible": "bsb-psalms-131",
+   "setting": "tobd-Jerusalem",
+   "custom": "tobd-Isaac"
   }
  }
 }

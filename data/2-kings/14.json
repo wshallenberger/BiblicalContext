@@ -200,35 +200,42 @@
    "history": [
     {
      "h": "Amaziah",
-     "t": "King of Judah about 796-767 BC."
+     "t": "King of Judah about 796-767 BC.",
+     "src": "tobd-Amaziah"
     },
     {
      "h": "Jeroboam II",
-     "t": "King of Israel about 793-753 BC, a time of prosperity."
+     "t": "King of Israel about 793-753 BC, a time of prosperity.",
+     "src": "tobd-Jeroboam"
     }
    ],
    "customs": [
     {
      "h": "Mercy to children",
-     "t": "Following Deuteronomy 24:16."
+     "t": "Following Deuteronomy 24:16.",
+     "src": "tobd-Mercy"
     },
     {
      "h": "Royal fables",
-     "t": "Insults wrapped in a story."
+     "t": "Insults wrapped in a story.",
+     "src": "bsb-2-kings-14"
     },
     {
      "h": "Hostages",
-     "t": "Taken to secure good behavior."
+     "t": "Taken to secure good behavior.",
+     "src": "tobd-ShadrachMeshachandAbednego"
     }
    ],
    "archaeology": [
     {
      "h": "Seal of Shema",
-     "t": "A jasper seal from Megiddo reads ‘Shema, servant of Jeroboam.’"
+     "t": "A jasper seal from Megiddo reads ‘Shema, servant of Jeroboam.’",
+     "src": "wiki-Shema_seal"
     },
     {
      "h": "Samaria ostraca",
-     "t": "Tax receipts from this prosperous era."
+     "t": "Tax receipts from this prosperous era.",
+     "src": "wiki-Samaria_Ostraca"
     }
    ],
    "discussion": "Amaziah’s success made his heart proud (v.10). How do I handle success, and does it make me less dependent on God?",
@@ -354,6 +361,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Petra_Jordan_BW_0.jpg",
    "caption": "Petra in the mountains of Edom. Amaziah “took Sela in battle and called it Joktheel” (2 Kings 14:7); Sela means “rock,” and many identify it with the heights at Petra or with es-Sela nearby.",
    "credit": "Photo: Berthold Werner, CC BY 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-kings-14",
+   "timelineBible": "bsb-2-kings-14",
+   "setting": "tobd-KingsBooksofFirstandSecond",
+   "custom": "bsb-deuteronomy-24"
   }
  }
 }

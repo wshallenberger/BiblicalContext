@@ -184,31 +184,37 @@
    "history": [
     {
      "h": "Massah",
-     "t": "Where Israel tested God over water (Exodus 17:7)."
+     "t": "Where Israel tested God over water (Exodus 17:7).",
+     "src": "tobd-MassahandMeribah"
     },
     {
      "h": "Daily prayer",
-     "t": "The Shema is recited morning and evening."
+     "t": "The Shema is recited morning and evening.",
+     "src": "tobd-Prayer"
     }
    ],
    "customs": [
     {
      "h": "Tefillin",
-     "t": "Boxes with Scripture bound on arm and forehead."
+     "t": "Boxes with Scripture bound on arm and forehead.",
+     "src": "bsb-deuteronomy-6"
     },
     {
      "h": "Mezuzah",
-     "t": "Scripture fixed to the doorpost."
+     "t": "Scripture fixed to the doorpost.",
+     "src": "tobd-Mezuzah"
     }
    ],
    "archaeology": [
     {
      "h": "Nash Papyrus",
-     "t": "Pairs the Shema with the commandments, about 150 BC."
+     "t": "Pairs the Shema with the commandments, about 150 BC.",
+     "src": "wiki-Nash_Papyrus"
     },
     {
      "h": "Qumran tefillin",
-     "t": "Tiny tefillin scrolls were found among the Dead Sea Scrolls."
+     "t": "Tiny tefillin scrolls were found among the Dead Sea Scrolls.",
+     "src": "tobd-Qumran"
     }
    ],
    "discussion": "Faith was to be taught sitting at home and walking along the road. Where in my ordinary day do I talk about God with others?",
@@ -292,6 +298,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tefillin_worn_by_a_man_at_the_Western_Wall_in_Jerusalem.jpg",
    "caption": "A man at the Western Wall in Jerusalem wearing tefillin on his arm and forehead (2009). The small boxes hold passages including the Shema, following Deuteronomy 6:8: “Tie them as reminders on your hands and bind them on your foreheads.”",
    "credit": "Photo: David Shankbone, CC BY 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-6",
+   "timelineBible": "bsb-deuteronomy-6",
+   "setting": "tobd-DeuteronomyBookof",
+   "custom": "tobd-Shemathe"
   }
  }
 }

@@ -248,35 +248,42 @@
    "history": [
     {
      "h": "722 BC",
-     "t": "Samaria falls; Shalmaneser V besieged it, Sargon II claims its capture."
+     "t": "Samaria falls; Shalmaneser V besieged it, Sargon II claims its capture.",
+     "src": "tobd-AssyriaAssyrians"
     },
     {
      "h": "The northern kingdom ends",
-     "t": "About two hundred years after the split."
+     "t": "About two hundred years after the split.",
+     "src": "tobd-KingdomofGodKingdomofHeaven"
     }
    ],
    "customs": [
     {
      "h": "Deportation",
-     "t": "Peoples moved across the empire."
+     "t": "Peoples moved across the empire.",
+     "src": "bsb-2-kings-17"
     },
     {
      "h": "Appealing to Egypt",
-     "t": "Rebels hoped for Egyptian help."
+     "t": "Rebels hoped for Egyptian help.",
+     "src": "tobd-EgyptEgyptian"
     },
     {
      "h": "Mixed worship",
-     "t": "The LORD added to other gods."
+     "t": "The LORD added to other gods.",
+     "src": "tobd-MixedMarriage"
     }
    ],
    "archaeology": [
     {
      "h": "Sargon’s annals",
-     "t": "Claim 27,290 people carried away from Samaria."
+     "t": "Claim 27,290 people carried away from Samaria.",
+     "src": "tobd-Sargon"
     },
     {
      "h": "Gozan (Tell Halaf)",
-     "t": "Assyrian documents there list Israelite names."
+     "t": "Assyrian documents there list Israelite names.",
+     "src": "wiki-Tell_Halaf"
     }
    ],
    "discussion": "God warned Israel “through all His prophets and seers” (v.13), but they would not listen. What warning from God am I in danger of ignoring?",
@@ -386,6 +393,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Assyrian_relief_of_attack_on_an_enemy_town_during_the_reign_of_Tiglath-Pileser_III_720-738_BCE_from_his_palace_at_Kalhu_(Nimrud).jpg",
    "caption": "An Assyrian relief of an attack on a town, from Tiglath-pileser III’s palace at Nimrud (8th century BC, British Museum). Samaria held out for three years before it fell in 722 BC (2 Kings 17:5).",
    "credit": "Photo: Mary Harrsch, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-kings-17",
+   "timelineBible": "bsb-2-kings-17",
+   "setting": "tobd-Samaria",
+   "custom": "bsb-2-kings-17"
   }
  }
 }

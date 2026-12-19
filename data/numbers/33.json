@@ -308,31 +308,37 @@
    "history": [
     {
      "h": "Written by Moses",
-     "t": "One of the few places he is said to write (v.2)."
+     "t": "One of the few places he is said to write (v.2).",
+     "src": "tobd-Moses"
     },
     {
      "h": "Aaron’s death",
-     "t": "The only date given in the list."
+     "t": "The only date given in the list.",
+     "src": "tobd-Aaron"
     }
    ],
    "customs": [
     {
      "h": "Itineraries",
-     "t": "Stop-by-stop travel lists were common."
+     "t": "Stop-by-stop travel lists were common.",
+     "src": "bsb-numbers-33"
     },
     {
      "h": "Pulling up stakes",
-     "t": "Each stage began by taking down the tents."
+     "t": "Each stage began by taking down the tents.",
+     "src": "bsb-numbers-33"
     }
    ],
    "archaeology": [
     {
      "h": "Ezion-geber",
-     "t": "Near modern Eilat and Aqaba on the Red Sea."
+     "t": "Near modern Eilat and Aqaba on the Red Sea.",
+     "src": "tobd-EzionGeber"
     },
     {
      "h": "Punon",
-     "t": "Feinan, a copper-mining center in Edom."
+     "t": "Feinan, a copper-mining center in Edom.",
+     "src": "tobd-Punon"
     }
    ],
    "discussion": "Every stop was written down. If I listed the stages of my journey with God, what would I want to remember?",
@@ -439,6 +445,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wadi_Feiran_997009324723105171.jpg",
    "caption": "Wadi Feiran in southern Sinai, photographed by Boris Carmi in 1967 (National Library of Israel). Numbers 33 lists forty-two stopping places from Egypt to the Jordan, many of them unknown today.",
    "credit": "Photo: Boris Carmi, National Library of Israel, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-33",
+   "timelineBible": "bsb-numbers-33",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-numbers-33"
   }
  }
 }

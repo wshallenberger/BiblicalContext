@@ -212,27 +212,32 @@
    "history": [
     {
      "h": "After the panic",
-     "t": "An answer to 17:12-13."
+     "t": "An answer to 17:12-13.",
+     "src": "tobd-SamuelBooksofFirstandSecond"
     },
     {
      "h": "No land",
-     "t": "Levi would live in towns among the tribes."
+     "t": "Levi would live in towns among the tribes.",
+     "src": "tobd-ConquestandAllotmentoftheLand"
     }
    ],
    "customs": [
     {
      "h": "The tithe",
-     "t": "A tenth given to God."
+     "t": "A tenth given to God.",
+     "src": "tobd-TitheTithing"
     },
     {
      "h": "Covenant of salt",
-     "t": "A lasting, preserved agreement."
+     "t": "A lasting, preserved agreement.",
+     "src": "tobd-CovenantofSalt"
     }
    ],
    "archaeology": [
     {
      "h": "Tithe records",
-     "t": "Temple tithe lists survive from Babylon."
+     "t": "Temple tithe lists survive from Babylon.",
+     "src": "tobd-TitheTithing"
     },
     {
      "h": "Storehouses",
@@ -299,6 +304,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pidyon_HaBen_P6020102.JPG",
    "caption": "A Pidyon HaBen, the redemption of a firstborn son, with silver coins beside the baby (2008). The custom follows Numbers 18:16, which sets the price of a firstborn son at “five shekels of silver” (Numbers 18:16).",
    "credit": "Photo: Deror avi, attribution / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-18",
+   "timelineBible": "bsb-numbers-18",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-nehemiah-13"
   }
  }
 }

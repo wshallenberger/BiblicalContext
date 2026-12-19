@@ -188,31 +188,37 @@
    "history": [
     {
      "h": "Levites given",
-     "t": "Set apart as a gift to the priests (v.19)."
+     "t": "Set apart as a gift to the priests (v.19).",
+     "src": "tobd-PriestsandLevites"
     },
     {
      "h": "Working years",
-     "t": "From twenty-five to fifty."
+     "t": "From twenty-five to fifty.",
+     "src": "bsb-numbers-8"
     }
    ],
    "customs": [
     {
      "h": "Shaving",
-     "t": "The Levites shaved their whole bodies."
+     "t": "The Levites shaved their whole bodies.",
+     "src": "bsb-numbers-8"
     },
     {
      "h": "Laying on hands",
-     "t": "The people laid hands on the Levites."
+     "t": "The people laid hands on the Levites.",
+     "src": "tobd-Hand"
     }
    ],
    "archaeology": [
     {
      "h": "The Arch of Titus",
-     "t": "Rome’s arch shows the temple lampstand carried off in AD 70."
+     "t": "Rome’s arch shows the temple lampstand carried off in AD 70.",
+     "src": "tobd-TitusLetterto"
     },
     {
      "h": "Oil lamps",
-     "t": "Clay oil lamps are found at every Israelite site."
+     "t": "Clay oil lamps are found at every Israelite site.",
+     "src": "tobd-LampLampstand"
     }
    ],
    "discussion": "The Levites were offered to God by the whole people. Who has helped present me to God, and how am I serving those around me?",
@@ -275,6 +281,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carrying_off_the_Menorah_from_the_Temple_in_Jerusalem_depicted_on_a_frieze_on_the_Arch_of_Titus_in_the_Forum_Romanum.JPG",
    "caption": "The temple lampstand carried in triumph on the Arch of Titus in Rome (about AD 81). Numbers 8 says the lampstand “was made of hammered gold from its base to its blossoms” (Numbers 8:4).",
    "credit": "Public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-8",
+   "timelineBible": "bsb-numbers-8",
+   "setting": "tobd-NumbersBookof",
+   "custom": "tobd-OfferingsandSacrifices"
   }
  }
 }

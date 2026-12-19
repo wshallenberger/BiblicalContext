@@ -218,21 +218,25 @@
    "customs": [
     {
      "h": "A king’s highway",
-     "t": "Roads were leveled for a royal arrival."
+     "t": "Roads were leveled for a royal arrival.",
+     "src": "tobd-KingsHighway"
     },
     {
      "h": "Shepherds",
-     "t": "Carried weak lambs in the folds of their cloaks."
+     "t": "Carried weak lambs in the folds of their cloaks.",
+     "src": "tobd-Shepherd"
     }
    ],
    "archaeology": [
     {
      "h": "The Processional Way",
-     "t": "Babylon’s sacred road for its gods, lined with glazed lions."
+     "t": "Babylon’s sacred road for its gods, lined with glazed lions.",
+     "src": "wiki-Ishtar_Gate"
     },
     {
      "h": "The Babylonian Chronicle",
-     "t": "Records Nebuchadnezzar’s capture of Jerusalem in 597 BC."
+     "t": "Records Nebuchadnezzar’s capture of Jerusalem in 597 BC.",
+     "src": "wiki-Babylonian_Chronicles"
     }
    ],
    "discussion": "“Those who wait upon the LORD will renew their strength” (v.31). What does waiting on the LORD look like for me this week, rather than just waiting?",
@@ -307,6 +311,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Holy_Land_2016_P0918_Judean_Desert_Wadi_Qelt.jpg",
    "caption": "The Judean Desert at Wadi Qelt, on the old road from Jerusalem down to Jericho. “Make a straight highway for our God in the desert. Every valley shall be lifted up, and every mountain and hill made low” (Isaiah 40:3-4).",
    "credit": "Photo: Fallaner, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-40",
+   "timelineBible": "bsb-isaiah-40",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "bsb-isaiah-40"
   }
  }
 }

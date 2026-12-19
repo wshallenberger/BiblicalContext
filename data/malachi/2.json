@@ -152,35 +152,42 @@
    "history": [
     {
      "h": "Ezra",
-     "t": "Arrived in 458 BC and dealt with mixed marriages."
+     "t": "Arrived in 458 BC and dealt with mixed marriages.",
+     "src": "tobd-PostexilicPeriod"
     },
     {
      "h": "Nehemiah",
-     "t": "Governor from 445 BC, who faced the same problems."
+     "t": "Governor from 445 BC, who faced the same problems.",
+     "src": "tobd-NehemiahPerson"
     }
    ],
    "customs": [
     {
      "h": "Marriage covenant",
-     "t": "Marriage made with promises before God and witnesses."
+     "t": "Marriage made with promises before God and witnesses.",
+     "src": "tobd-Covenant"
     },
     {
      "h": "Certificate of divorce",
-     "t": "Allowed by the Law but grieving to God."
+     "t": "Allowed by the Law but grieving to God.",
+     "src": "tobd-DivorceCertificateof"
     },
     {
      "h": "Priests as teachers",
-     "t": "Responsible for teaching the Law."
+     "t": "Responsible for teaching the Law.",
+     "src": "tobd-TeacherofRighteousness"
     }
    ],
    "archaeology": [
     {
      "h": "Elephantine papyri",
-     "t": "Jewish marriage contracts from Elephantine in Egypt (5th century BC) show how marriages were arranged."
+     "t": "Jewish marriage contracts from Elephantine in Egypt (5th century BC) show how marriages were arranged.",
+     "src": "tobd-ElephantinePapyri"
     },
     {
      "h": "Persian period seals",
-     "t": "Seal impressions name officials of Yehud."
+     "t": "Seal impressions name officials of Yehud.",
+     "src": "tobd-Seal"
     }
    ],
    "discussion": "Malachi asks, “Why then do we break faith with one another” (v.10)? Where do I need to keep faith with the people God has given me?",
@@ -255,6 +262,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/-0535_Ehevertrag_zwischen_%C3%84gyptern_anagoria.JPG",
    "caption": "An Egyptian marriage contract on papyrus from 535 BC, in the Persian period (Egyptian Museum, Berlin). Marriage was a binding covenant before witnesses. “the LORD has been a witness between you and the wife of your youth” (Malachi 2:14).",
    "credit": "Photo: Anagoria, CC BY 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-MalachiBookof",
+   "audience": "tobd-MalachiBookof",
+   "timelineImmediate": "bsb-malachi-2",
+   "timelineBible": "bsb-malachi-2",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-numbers-25"
   }
  }
 }

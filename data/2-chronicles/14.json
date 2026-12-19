@@ -144,35 +144,42 @@
    "history": [
     {
      "h": "Ten years of peace",
-     "t": "At the start of Asa’s reign."
+     "t": "At the start of Asa’s reign.",
+     "src": "tobd-Peace"
     },
     {
      "h": "Zerah the Cushite",
-     "t": "His identity is debated."
+     "t": "His identity is debated.",
+     "src": "tobd-Cushite"
     }
    ],
    "customs": [
     {
      "h": "Asherah poles",
-     "t": "Wooden symbols of a goddess."
+     "t": "Wooden symbols of a goddess.",
+     "src": "tobd-CanaaniteDeitiesandReligion"
     },
     {
      "h": "Sacred pillars",
-     "t": "Standing stones at shrines."
+     "t": "Standing stones at shrines.",
+     "src": "bsb-2-chronicles-14"
     },
     {
      "h": "Large shields and small",
-     "t": "Judah’s spearmen and Benjamin’s archers."
+     "t": "Judah’s spearmen and Benjamin’s archers.",
+     "src": "bsb-2-chronicles-14"
     }
    ],
    "archaeology": [
     {
      "h": "Tel Maresha",
-     "t": "A hill town in the Shephelah."
+     "t": "A hill town in the Shephelah.",
+     "src": "tobd-TelAbib"
     },
     {
      "h": "Gerar",
-     "t": "Probably Tel Haror in the western Negev."
+     "t": "Probably Tel Haror in the western Negev.",
+     "src": "tobd-Gerar"
     }
    ],
    "discussion": "Asa built and sought God while things were calm (v.7). How can I prepare in quiet times for the battles ahead?",
@@ -257,6 +264,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Negev_Desert_landscape.jpg",
    "caption": "The Negev desert in southern Israel. Asa’s army chased the Cushites “as far as Gerar” (2 Chronicles 14:13), in the dry south country.",
    "credit": "Photo: Rosewoman, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-14",
+   "timelineBible": "bsb-2-chronicles-14",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "tobd-CanaaniteDeitiesandReligion"
   }
  }
 }

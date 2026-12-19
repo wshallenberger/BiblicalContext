@@ -152,35 +152,42 @@
    "history": [
     {
      "h": "The fourth year",
-     "t": "Building began about 966 BC (v.2)."
+     "t": "Building began about 966 BC (v.2).",
+     "src": "tobd-Masada"
     },
     {
      "h": "Seven years of work",
-     "t": "Completed about 959 BC (1 Kings 6:38)."
+     "t": "Completed about 959 BC (1 Kings 6:38).",
+     "src": "tobd-SevenLastSayingsofJesus"
     }
    ],
    "customs": [
     {
      "h": "Cubits",
-     "t": "About 45 cm; the temple was about 27 by 9 m."
+     "t": "About 45 cm; the temple was about 27 by 9 m.",
+     "src": "tobd-WeightsandMeasures"
     },
     {
      "h": "Cherubim",
-     "t": "Winged guardians over the ark."
+     "t": "Winged guardians over the ark.",
+     "src": "tobd-CherubCherubim"
     },
     {
      "h": "Named pillars",
-     "t": "Jachin and Boaz."
+     "t": "Jachin and Boaz.",
+     "src": "tobd-Architecture"
     }
    ],
    "archaeology": [
     {
      "h": "‘Ain Dara",
-     "t": "A Syrian temple with the same three-part plan."
+     "t": "A Syrian temple with the same three-part plan.",
+     "src": "tobd-DaraDarda"
     },
     {
      "h": "The Temple Mount",
-     "t": "No remains of Solomon’s temple have been securely identified."
+     "t": "No remains of Solomon’s temple have been securely identified.",
+     "src": "tobd-OlivesMountof"
     }
    ],
    "discussion": "The temple stood where judgment stopped and sacrifice was accepted. Where do I go to meet God’s mercy?",
@@ -254,6 +261,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/601.Mount_Moriah.El-Aqsa_Mosque%26Dome_of_the_Rock.Jerusalem.jpg",
    "caption": "The Temple Mount in Jerusalem with the Dome of the Rock. “Solomon began to build the house of the LORD in Jerusalem on Mount Moriah” (2 Chronicles 3:1).",
    "credit": "Photo: Oleg Moro, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-3",
+   "timelineBible": "bsb-2-chronicles-3",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "bsb-genesis-22"
   }
  }
 }

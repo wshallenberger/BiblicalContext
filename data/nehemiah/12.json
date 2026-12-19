@@ -272,31 +272,37 @@
    "history": [
     {
      "h": "The dedication",
-     "t": "Some time after the wall’s completion."
+     "t": "Some time after the wall’s completion.",
+     "src": "bsb-nehemiah-12"
     },
     {
      "h": "High priests to Jaddua",
-     "t": "The list reaches about 400 BC or later."
+     "t": "The list reaches about 400 BC or later.",
+     "src": "tobd-Jaddua"
     }
    ],
    "customs": [
     {
      "h": "Processions on the wall",
-     "t": "Circling the city with song."
+     "t": "Circling the city with song.",
+     "src": "bsb-nehemiah-12"
     },
     {
      "h": "Purification",
-     "t": "Of priests, people, gates and wall."
+     "t": "Of priests, people, gates and wall.",
+     "src": "tobd-Purification"
     },
     {
      "h": "David’s instruments",
-     "t": "Cymbals, harps, lyres and trumpets."
+     "t": "Cymbals, harps, lyres and trumpets.",
+     "src": "tobd-MusicalInstruments"
     }
    ],
    "archaeology": [
     {
      "h": "The Broad Wall",
-     "t": "Named on the route of the second choir."
+     "t": "Named on the route of the second choir.",
+     "src": "wiki-Broad_Wall_(Jerusalem)"
     },
     {
      "h": "Silver trumpets",
@@ -379,6 +385,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
    "caption": "The Temple Mount from the south (2013). The two choirs met here: “The two thanksgiving choirs then stood in the house of God” (Nehemiah 12:40).",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NehemiahBookof",
+   "audience": "tobd-NehemiahBookof",
+   "timelineImmediate": "bsb-nehemiah-12",
+   "timelineBible": "bsb-nehemiah-12",
+   "setting": "tobd-NehemiahBookof",
+   "custom": "bsb-nehemiah-12"
   }
  }
 }

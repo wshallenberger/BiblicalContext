@@ -140,35 +140,42 @@
    "history": [
     {
      "h": "The seventh month",
-     "t": "The Feast of Tabernacles (v.3)."
+     "t": "The Feast of Tabernacles (v.3).",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     },
     {
      "h": "The tablets of Horeb",
-     "t": "Still in the ark (v.10)."
+     "t": "Still in the ark (v.10).",
+     "src": "tobd-MountHoreb"
     }
    ],
    "customs": [
     {
      "h": "Feast of Tabernacles",
-     "t": "The autumn harvest feast."
+     "t": "The autumn harvest feast.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     },
     {
      "h": "Linen-clad singers",
-     "t": "With cymbals, harps and lyres."
+     "t": "With cymbals, harps and lyres.",
+     "src": "bsb-2-chronicles-5"
     },
     {
      "h": "The cloud",
-     "t": "The sign of God’s presence."
+     "t": "The sign of God’s presence.",
+     "src": "tobd-PillarofFireandCloud"
     }
    ],
    "archaeology": [
     {
      "h": "Ancient trumpets",
-     "t": "Silver and bronze trumpets are known from Egypt."
+     "t": "Silver and bronze trumpets are known from Egypt.",
+     "src": "tobd-Trumpet"
     },
     {
      "h": "The ark",
-     "t": "Its fate after 586 BC is unknown."
+     "t": "Its fate after 586 BC is unknown.",
+     "src": "tobd-ArkNoahs"
     }
    ],
    "discussion": "The glory came when they praised “with one voice” (v.13). What helps a church sing and pray with one voice?",
@@ -247,6 +254,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
    "caption": "The Temple Mount from the south (2013). “The glory of the LORD filled the house of God” (2 Chronicles 5:14).",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-5",
+   "timelineBible": "bsb-2-chronicles-5",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "tobd-FeastsandFestivalsofIsrael"
   }
  }
 }

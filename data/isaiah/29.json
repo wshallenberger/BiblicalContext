@@ -184,23 +184,27 @@
     },
     {
      "h": "Literacy",
-     "t": "Writing was spreading in Judah, but most could not read."
+     "t": "Writing was spreading in Judah, but most could not read.",
+     "src": "bsb-isaiah-29"
     }
    ],
    "customs": [
     {
      "h": "Sealed scrolls",
-     "t": "Tied and sealed with a clay bulla stamped with a name."
+     "t": "Tied and sealed with a clay bulla stamped with a name.",
+     "src": "tobd-Seal"
     },
     {
      "h": "Potters",
-     "t": "Shaped clay on a wheel in every town."
+     "t": "Shaped clay on a wheel in every town.",
+     "src": "tobd-Pottery"
     }
    ],
    "archaeology": [
     {
      "h": "Lachish reliefs",
-     "t": "Show Sennacherib’s siege of Lachish in 701 BC."
+     "t": "Show Sennacherib’s siege of Lachish in 701 BC.",
+     "src": "tobd-Lachish"
     },
     {
      "h": "Clay bullae",
@@ -288,6 +292,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lachish_Relief,_British_Museum.jpg",
    "caption": "The Lachish reliefs from Sennacherib’s palace at Nineveh (about 700 BC, British Museum) show the siege of Judah’s second city in 701 BC, with ramps, battering rams and archers. Isaiah warned Jerusalem, “I will besiege you with towers and set up siege works against you” (Isaiah 29:3).",
    "credit": "Photo: Mike Peel, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-29",
+   "timelineBible": "bsb-isaiah-29",
+   "setting": "tobd-Jerusalem",
+   "custom": "tobd-ArielPlace"
   }
  }
 }

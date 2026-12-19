@@ -181,21 +181,25 @@
    "history": [
     {
      "h": "Flood stories",
-     "t": "Mesopotamia told of a great flood and a man who built a boat."
+     "t": "Mesopotamia told of a great flood and a man who built a boat.",
+     "src": "tobd-Floodthe"
     },
     {
      "h": "The Nephilim",
-     "t": "Giants of old, the men of renown."
+     "t": "Giants of old, the men of renown.",
+     "src": "tobd-Nephilim"
     }
    ],
    "customs": [
     {
      "h": "The cubit",
-     "t": "Elbow to fingertip, about 18 inches."
+     "t": "Elbow to fingertip, about 18 inches.",
+     "src": "tobd-WeightsandMeasures"
     },
     {
      "h": "Pitch",
-     "t": "Bitumen sealed boats and baskets."
+     "t": "Bitumen sealed boats and baskets.",
+     "src": "tobd-Bitumen"
     }
    ],
    "archaeology": [
@@ -205,7 +209,8 @@
     },
     {
      "h": "Bitumen",
-     "t": "Natural tar was used in Mesopotamia to waterproof boats and buildings."
+     "t": "Natural tar was used in Mesopotamia to waterproof boats and buildings.",
+     "src": "tobd-Bitumen"
     }
    ],
    "discussion": "“Noah did everything precisely as God had commanded him” (v.22), long before any rain fell. What has God asked of me that I am waiting to see proved before I obey?",
@@ -268,6 +273,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/British_Museum_Flood_Tablet.jpg",
    "caption": "The ‘Flood Tablet,’ Tablet 11 of the Epic of Gilgamesh, from the library of the Assyrian king Ashurbanipal at Nineveh (7th century BC, British Museum). Its hero Utnapishtim builds a boat, survives a great flood, and sends out birds to find dry land. The story is older than this copy; how it relates to Genesis is debated.",
    "credit": "British Museum; photo public domain (CC0) / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-6",
+   "timelineBible": "bsb-genesis-6",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-exodus-2"
   }
  }
 }

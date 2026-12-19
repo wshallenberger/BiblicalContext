@@ -204,21 +204,25 @@
    "history": [
     {
      "h": "Wine in Israel",
-     "t": "A gift, and a danger."
+     "t": "A gift, and a danger.",
+     "src": "tobd-Wine"
     },
     {
      "h": "Royal justice",
-     "t": "The king sifts out the wicked."
+     "t": "The king sifts out the wicked.",
+     "src": "bsb-proverbs-20"
     }
    ],
    "customs": [
     {
      "h": "Oil lamps",
-     "t": "Small clay lamps lit every home."
+     "t": "Small clay lamps lit every home.",
+     "src": "tobd-LampLampstand"
     },
     {
      "h": "The ephah",
-     "t": "A standard measure for grain."
+     "t": "A standard measure for grain.",
+     "src": "tobd-EphahPerson"
     }
    ],
    "archaeology": [
@@ -228,7 +232,8 @@
     },
     {
      "h": "Oil lamps",
-     "t": "Iron Age clay lamps are among the commonest finds in Israel."
+     "t": "Iron Age clay lamps are among the commonest finds in Israel.",
+     "src": "tobd-LampLampstand"
     }
    ],
    "discussion": "“Do not say, ‘I will avenge this evil!’ Wait on the LORD” (v.22). What wrong am I tempted to repay, and what would waiting on the LORD look like?",
@@ -295,6 +300,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/One_of_the_oldest_olive_trees_in_the_Garden_of_Gethsemane..jpg",
    "caption": "An ancient olive tree in the Garden of Gethsemane, at the foot of the Mount of Olives in Jerusalem. Farming pictures of trees, fields, vineyards and harvests run all through Proverbs.",
    "credit": "Photo: Bogdan Kosar, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ProverbsBookof",
+   "audience": "tobd-ProverbsBookof",
+   "timelineImmediate": "bsb-proverbs-20",
+   "timelineBible": "bsb-proverbs-20",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-genesis-9"
   }
  }
 }

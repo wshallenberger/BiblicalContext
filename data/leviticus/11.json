@@ -272,21 +272,25 @@
    "history": [
     {
      "h": "A mark of identity",
-     "t": "Jews kept these laws through exile and persecution."
+     "t": "Jews kept these laws through exile and persecution.",
+     "src": "tobd-MarkofGodMarkoftheBeast"
     },
     {
      "h": "Pigs in Israel",
-     "t": "Pig bones are rare at Israelite sites but common at Philistine ones."
+     "t": "Pig bones are rare at Israelite sites but common at Philistine ones.",
+     "src": "bsb-leviticus-11"
     }
    ],
    "customs": [
     {
      "h": "Eating locusts",
-     "t": "Locusts are still eaten in parts of the Middle East."
+     "t": "Locusts are still eaten in parts of the Middle East.",
+     "src": "tobd-HoppingLocust"
     },
     {
      "h": "Clay pots",
-     "t": "Porous clay that touched a carcass had to be broken."
+     "t": "Porous clay that touched a carcass had to be broken.",
+     "src": "bsb-leviticus-11"
     }
    ],
    "archaeology": [
@@ -361,6 +365,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Schistocerca_gregaria_swarm.jpg",
    "caption": "Desert locusts (Schistocerca gregaria) on a bush near the Red Sea coast of Sudan (2007). Most insects were unclean, but Israel could eat “any kind of locust, katydid, cricket, or grasshopper” (Leviticus 11:22), as John the Baptist later did.",
    "credit": "Photo: ChriKo, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-LeviticusBookof",
+   "audience": "tobd-LeviticusBookof",
+   "timelineImmediate": "bsb-leviticus-11",
+   "timelineBible": "bsb-leviticus-11",
+   "setting": "tobd-LeviticusBookof",
+   "custom": "bsb-leviticus-11"
   }
  }
 }

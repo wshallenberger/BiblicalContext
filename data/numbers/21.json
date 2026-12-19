@@ -224,31 +224,37 @@
    "history": [
     {
      "h": "Hormah reversed",
-     "t": "Where Israel was beaten in 14:45, now it wins."
+     "t": "Where Israel was beaten in 14:45, now it wins.",
+     "src": "tobd-Hormah"
     },
     {
      "h": "Sihon and Og",
-     "t": "The first kings Israel conquered."
+     "t": "The first kings Israel conquered.",
+     "src": "tobd-Sihon"
     }
    ],
    "customs": [
     {
      "h": "Devoting to destruction",
-     "t": "Cities given wholly to God."
+     "t": "Cities given wholly to God.",
+     "src": "bsb-numbers-21"
     },
     {
      "h": "Well songs",
-     "t": "Workers sang as they dug."
+     "t": "Workers sang as they dug.",
+     "src": "bsb-numbers-21"
     }
    ],
    "archaeology": [
     {
      "h": "Timna snake",
-     "t": "A copper snake was found in the Midianite shrine at Timna."
+     "t": "A copper snake was found in the Midianite shrine at Timna.",
+     "src": "wiki-Timna_Valley"
     },
     {
      "h": "Tell Hesban",
-     "t": "Excavated as biblical Heshbon in Jordan."
+     "t": "Excavated as biblical Heshbon in Jordan.",
+     "src": "wiki-Heshbon"
     }
    ],
    "discussion": "God did not remove the snakes; He gave something to look at and live. What does it mean for me to look to Christ in the middle of what is hurting me?",
@@ -373,6 +379,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Brazen_Serpent_Monument_by_Italian_artist_Gian_Paolo_Fantoni._Mount_Nebo,_Jordan.jpg",
    "caption": "The Brazen Serpent Monument by Gian Paolo Fantoni on Mount Nebo in Jordan (photo 2019). It joins the bronze snake of Numbers 21 with the cross, after Jesus’ words, “Just as Moses lifted up the snake in the wilderness, so the Son of Man must be lifted up” (John 3:14).",
    "credit": "Photo: Osama Shukir Muhammed Amin, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-21",
+   "timelineBible": "bsb-numbers-21",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-isaiah-6"
   }
  }
 }

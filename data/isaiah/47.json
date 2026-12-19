@@ -144,27 +144,32 @@
    "history": [
     {
      "h": "Babylon’s astronomers",
-     "t": "Kept nightly records of the sky for centuries."
+     "t": "Kept nightly records of the sky for centuries.",
+     "src": "bsb-isaiah-47"
     },
     {
      "h": "Babylon’s decline",
-     "t": "Under Persian and Greek rule it slowly emptied."
+     "t": "Under Persian and Greek rule it slowly emptied.",
+     "src": "tobd-BabylonBabylonia"
     }
    ],
    "customs": [
     {
      "h": "Hand mills",
-     "t": "Slave women ground grain at the mill each day."
+     "t": "Slave women ground grain at the mill each day.",
+     "src": "tobd-Mill"
     },
     {
      "h": "Omens",
-     "t": "Signs in the sky were read as messages for the king."
+     "t": "Signs in the sky were read as messages for the king.",
+     "src": "tobd-Omen"
     }
    ],
    "archaeology": [
     {
      "h": "Astronomical diaries",
-     "t": "Clay tablets recording the sky night by night, from about 650 BC."
+     "t": "Clay tablets recording the sky night by night, from about 650 BC.",
+     "src": "wiki-Babylonian_astronomical_diaries"
     },
     {
      "h": "The Venus Tablet",
@@ -234,6 +239,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Venus_Tablet_of_Ammisaduqa.jpg",
    "caption": "The Venus Tablet of Ammisaduqa (British Museum), a 7th-century BC copy from Nineveh of Babylonian omens taken from the risings and settings of the planet Venus. Isaiah mocks Babylon’s “astrologers who observe the stars, who monthly predict your fate” (Isaiah 47:13).",
    "credit": "Photo: Fæ, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-47",
+   "timelineBible": "bsb-isaiah-47",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "bsb-exodus-11"
   }
  }
 }

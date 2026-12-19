@@ -244,27 +244,32 @@
    "history": [
     {
      "h": "The Midianites",
-     "t": "Desert peoples who raided with camels."
+     "t": "Desert peoples who raided with camels.",
+     "src": "bsb-judges-6"
     },
     {
      "h": "Joash the Abiezrite",
-     "t": "Gideon’s father, who kept an altar to Baal."
+     "t": "Gideon’s father, who kept an altar to Baal.",
+     "src": "tobd-Joash"
     }
    ],
    "customs": [
     {
      "h": "Threshing in a winepress",
-     "t": "Hiding the harvest from raiders."
+     "t": "Hiding the harvest from raiders.",
+     "src": "tobd-Winepress"
     },
     {
      "h": "The fleece",
-     "t": "A test of dew on wool."
+     "t": "A test of dew on wool.",
+     "src": "bsb-judges-6"
     }
    ],
    "archaeology": [
     {
      "h": "Camels",
-     "t": "Domesticated camels spread across the region in this period."
+     "t": "Domesticated camels spread across the region in this period.",
+     "src": "tobd-CamelsThorn"
     },
     {
      "h": "Winepresses",
@@ -347,6 +352,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Jezreel_Valley_and_Mount_Tabor_(20532682689).jpg",
    "caption": "The Jezreel Valley with Mount Tabor on the horizon (2011). The Midianites and their allies “crossed over the Jordan, and camped in the Valley of Jezreel” (Judges 6:33).",
    "credit": "Photo: Ian Scott, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JudgesBookof",
+   "audience": "tobd-JudgesBookof",
+   "timelineImmediate": "bsb-judges-6",
+   "timelineBible": "bsb-judges-6",
+   "setting": "tobd-JudgesBookof",
+   "custom": "bsb-judges-6"
   }
  }
 }

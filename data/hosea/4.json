@@ -160,35 +160,42 @@
    "history": [
     {
      "h": "Jeroboam I’s calves",
-     "t": "About 930 BC Jeroboam set up golden calves at Bethel and Dan (1 Kings 12:28-29)."
+     "t": "About 930 BC Jeroboam set up golden calves at Bethel and Dan (1 Kings 12:28-29).",
+     "src": "bsb-1-kings-12"
     },
     {
      "h": "A corrupt priesthood",
-     "t": "Amos also confronted the priest of Bethel, Amaziah (Amos 7:10-13)."
+     "t": "Amos also confronted the priest of Bethel, Amaziah (Amos 7:10-13).",
+     "src": "bsb-amos-7"
     }
    ],
    "customs": [
     {
      "h": "Hilltop shrines",
-     "t": "Sacrifices under shady trees on the hills."
+     "t": "Sacrifices under shady trees on the hills.",
+     "src": "bsb-hosea-4"
     },
     {
      "h": "Divining rods",
-     "t": "Sticks used to seek omens."
+     "t": "Sticks used to seek omens.",
+     "src": "bsb-hosea-4"
     },
     {
      "h": "Bethel nicknamed",
-     "t": "Beth-aven, ‘house of wickedness.’"
+     "t": "Beth-aven, ‘house of wickedness.’",
+     "src": "tobd-BethelPlaceBethelite"
     }
    ],
    "archaeology": [
     {
      "h": "Bethel",
-     "t": "Beitin, north of Jerusalem, is usually identified with ancient Bethel."
+     "t": "Beitin, north of Jerusalem, is usually identified with ancient Bethel.",
+     "src": "tobd-BethelPlaceBethelite"
     },
     {
      "h": "Cult stands",
-     "t": "Clay cult stands and figurines from 8th-century Israel show worship of fertility goddesses alongside the LORD."
+     "t": "Clay cult stands and figurines from 8th-century Israel show worship of fertility goddesses alongside the LORD.",
+     "src": "wiki-Ta'anakh_cult_stand"
     }
    ],
    "discussion": "“My people are destroyed for lack of knowledge” (v.6). What would it mean to know God, not just know about Him?",
@@ -262,6 +269,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bethel_from_the_South_(4879201735).jpg",
    "caption": "Bethel (Beitin), north of Jerusalem, in a 19th-century view. Jeroboam set up a golden calf here, and Hosea mockingly calls it Beth-aven, ‘house of wickedness’: “do not go up to Beth-aven” (Hosea 4:15).",
    "credit": "Oregon State University Special Collections, no known restrictions / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-HoseaBookof",
+   "audience": "tobd-HoseaBookof",
+   "timelineImmediate": "bsb-hosea-4",
+   "timelineBible": "bsb-hosea-4",
+   "setting": "tobd-HoseaBookof",
+   "custom": "tobd-BethAven"
   }
  }
 }

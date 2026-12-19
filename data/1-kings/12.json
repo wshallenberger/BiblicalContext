@@ -220,31 +220,37 @@
     },
     {
      "h": "Two capitals",
-     "t": "Jeroboam ruled from Shechem and then Penuel and Tirzah."
+     "t": "Jeroboam ruled from Shechem and then Penuel and Tirzah.",
+     "src": "tobd-EphraimTribeof"
     }
    ],
    "customs": [
     {
      "h": "Accession promises",
-     "t": "New kings were expected to ease burdens."
+     "t": "New kings were expected to ease burdens.",
+     "src": "bsb-1-kings-12"
     },
     {
      "h": "“To your tents”",
-     "t": "The cry of revolt (compare 2 Samuel 20:1)."
+     "t": "The cry of revolt (compare 2 Samuel 20:1).",
+     "src": "bsb-2-samuel-20"
     },
     {
      "h": "Rival sanctuaries",
-     "t": "Bethel in the south of Israel, Dan in the north."
+     "t": "Bethel in the south of Israel, Dan in the north.",
+     "src": "tobd-KingsBooksofFirstandSecond"
     }
    ],
    "archaeology": [
     {
      "h": "The sanctuary at Dan",
-     "t": "A large platform and horned altar of the Iron Age have been excavated."
+     "t": "A large platform and horned altar of the Iron Age have been excavated.",
+     "src": "tobd-DanPlace"
     },
     {
      "h": "Shechem",
-     "t": "Tell Balata, with temple and gate remains."
+     "t": "Tell Balata, with temple and gate remains.",
+     "src": "tobd-ShechemTowerof"
     }
    ],
    "discussion": "Rehoboam listened to the advice he wanted to hear (vv.8-14). Whose advice do I seek out, and am I willing to hear counsel that asks me to serve?",
@@ -370,6 +376,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tel_Dan_-_Israelite_Gate.jpg",
    "caption": "The Israelite gate at Tel Dan in the far north. Jeroboam set up his two calves at the edges of his kingdom: “One calf he set up in Bethel, and the other in Dan” (1 Kings 12:29).",
    "credit": "Photo: Adrianlw, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-kings-12",
+   "timelineBible": "bsb-1-kings-12",
+   "setting": "tobd-KingsBooksofFirstandSecond",
+   "custom": "bsb-joshua-24"
   }
  }
 }

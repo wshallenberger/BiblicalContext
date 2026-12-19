@@ -220,31 +220,37 @@
    "history": [
     {
      "h": "Vows",
-     "t": "People made vows in danger, sickness or hope."
+     "t": "People made vows in danger, sickness or hope.",
+     "src": "tobd-VowVows"
     },
     {
      "h": "End of the book",
-     "t": "The last verse echoes 7:38, 25:1 and 26:46."
+     "t": "The last verse echoes 7:38, 25:1 and 26:46.",
+     "src": "tobd-ProverbsBookof"
     }
    ],
    "customs": [
     {
      "h": "Counting the flock",
-     "t": "Sheep passed one by one under the shepherd’s rod."
+     "t": "Sheep passed one by one under the shepherd’s rod.",
+     "src": "bsb-leviticus-27"
     },
     {
      "h": "Sanctuary shekel",
-     "t": "Silver weighed by the standard kept at the sanctuary."
+     "t": "Silver weighed by the standard kept at the sanctuary.",
+     "src": "tobd-Sanctuary"
     }
    ],
    "archaeology": [
     {
      "h": "Shekel weights",
-     "t": "Stone weights marked for one, two and four shekels are common."
+     "t": "Stone weights marked for one, two and four shekels are common.",
+     "src": "tobd-WeightsandMeasures"
     },
     {
      "h": "Votive offerings",
-     "t": "Inscribed gifts to God are found at temples."
+     "t": "Inscribed gifts to God are found at temples.",
+     "src": "tobd-OfferingsandSacrifices"
     }
    ],
    "discussion": "Leviticus ends with what we promise and give to God. What have I promised God, and how freely do I give?",
@@ -309,6 +315,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bethel_from_the_South_(4879201735).jpg",
    "caption": "Bethel (Beitin) from the south, in a lantern slide from about 1915. Here Jacob vowed, “of all that You give me I will surely give You a tenth” (Genesis 28:22). Leviticus 27 says every tithe of the land “belongs to the LORD; it is holy to the LORD” (Leviticus 27:30).",
    "credit": "Oregon State University Special Collections, no known copyright restrictions / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-LeviticusBookof",
+   "audience": "tobd-LeviticusBookof",
+   "timelineImmediate": "bsb-leviticus-27",
+   "timelineBible": "bsb-leviticus-27",
+   "setting": "tobd-LeviticusBookof",
+   "custom": "bsb-1-samuel-1"
   }
  }
 }

@@ -236,31 +236,37 @@
     },
     {
      "h": "Two kings in one day",
-     "t": "Joram of Israel and Ahaziah of Judah both killed."
+     "t": "Joram of Israel and Ahaziah of Judah both killed.",
+     "src": "tobd-KingsBooksofFirstandSecond"
     }
    ],
    "customs": [
     {
      "h": "Anointing a rebel",
-     "t": "Done in secret."
+     "t": "Done in secret.",
+     "src": "tobd-Anoint"
     },
     {
      "h": "Cloaks on the steps",
-     "t": "An instant royal welcome."
+     "t": "An instant royal welcome.",
+     "src": "bsb-2-kings-9"
     },
     {
      "h": "Eye paint",
-     "t": "Kohl worn by queens and nobles."
+     "t": "Kohl worn by queens and nobles.",
+     "src": "bsb-2-kings-9"
     }
    ],
    "archaeology": [
     {
      "h": "Tel Dan Stele",
-     "t": "An Aramaic king claims to have killed the kings of Israel and of the House of David."
+     "t": "An Aramaic king claims to have killed the kings of Israel and of the House of David.",
+     "src": "wiki-Tel_Dan_stele"
     },
     {
      "h": "Jezreel enclosure",
-     "t": "A walled royal compound of the 9th century BC."
+     "t": "A walled royal compound of the 9th century BC.",
+     "src": "tobd-JezreelPlace"
     }
    ],
    "discussion": "Joram asked, “Have you come in peace, Jehu?” (v.22) while ignoring the evil around him (v.22). Am I asking God for peace while holding on to what He calls sin?",
@@ -365,6 +371,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jezreel_Valley_0674_(520285868).jpg",
    "caption": "The Jezreel valley seen from the hills (2007). The watchman on the tower of Jezreel saw a chariot coming fast across this plain: “he is driving like a madman!” (2 Kings 9:20).",
    "credit": "Photo: James Emery, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-kings-9",
+   "timelineBible": "bsb-2-kings-9",
+   "setting": "tobd-KingsBooksofFirstandSecond",
+   "custom": "bsb-matthew-21"
   }
  }
 }

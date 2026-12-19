@@ -192,35 +192,42 @@
    "history": [
     {
      "h": "Jehoiachin",
-     "t": "Reigned three months in 597 BC before surrendering to Nebuchadnezzar."
+     "t": "Reigned three months in 597 BC before surrendering to Nebuchadnezzar.",
+     "src": "tobd-Jehoiachin"
     },
     {
      "h": "The queen mother",
-     "t": "She held an official rank at court."
+     "t": "She held an official rank at court.",
+     "src": "tobd-Queen"
     }
    ],
    "customs": [
     {
      "h": "Sign-acts",
-     "t": "Messages performed as well as spoken."
+     "t": "Messages performed as well as spoken.",
+     "src": "tobd-Sign"
     },
     {
      "h": "Linen",
-     "t": "Fine cloth, worn by priests."
+     "t": "Fine cloth, worn by priests.",
+     "src": "tobd-ClothandClothManufacturing"
     },
     {
      "h": "Wine jars",
-     "t": "Large clay storage jars."
+     "t": "Large clay storage jars.",
+     "src": "tobd-Wine"
     }
    ],
    "archaeology": [
     {
      "h": "Ein Fara",
-     "t": "The spring of Parah still flows in a rocky gorge north-east of Anathoth."
+     "t": "The spring of Parah still flows in a rocky gorge north-east of Anathoth.",
+     "src": "wiki-Ein_Farah"
     },
     {
      "h": "The Babylonian Chronicle",
-     "t": "Records the capture of Jerusalem and its king in 597 BC."
+     "t": "Records the capture of Jerusalem and its king in 597 BC.",
+     "src": "wiki-Babylonian_Chronicles"
     }
    ],
    "discussion": "God made His people to “cling to Me” (v.11). What helps me stay close to Him, and what pulls me away?",
@@ -299,6 +306,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Euphrates_River_by_Dura-Europus,_Syria._(V)_(5532991132).jpg",
    "caption": "The Euphrates River in Syria. Perath, where Jeremiah hid the loincloth, is the Hebrew name of the Euphrates, though a spring called Parah near Anathoth may be meant. “So I went and hid it at Perath, as the LORD had commanded me” (Jeremiah 13:5).",
    "credit": "Photo: Erik Hermans / ISAW, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-13",
+   "timelineBible": "bsb-jeremiah-13",
+   "setting": "tobd-JeremiahBookof",
+   "custom": "bsb-joshua-18"
   }
  }
 }

@@ -156,31 +156,37 @@
    "history": [
     {
      "h": "Son of David",
-     "t": "The speaker writes as a king in Jerusalem."
+     "t": "The speaker writes as a king in Jerusalem.",
+     "src": "tobd-David"
     },
     {
      "h": "Date debated",
-     "t": "From Solomon’s day to the Persian era."
+     "t": "From Solomon’s day to the Persian era.",
+     "src": "bsb-ecclesiastes-1"
     }
    ],
    "customs": [
     {
      "h": "Hevel",
-     "t": "A breath: fleeting, not worthless."
+     "t": "A breath: fleeting, not worthless.",
+     "src": "bsb-ecclesiastes-1"
     },
     {
      "h": "Under the sun",
-     "t": "Life seen from this world only."
+     "t": "Life seen from this world only.",
+     "src": "tobd-Sun"
     }
    ],
    "archaeology": [
     {
      "h": "Qumran Cave 4",
-     "t": "Fragments of Ecclesiastes (4Q109) from about 175-150 BC are among the oldest Bible manuscripts."
+     "t": "Fragments of Ecclesiastes (4Q109) from about 175-150 BC are among the oldest Bible manuscripts.",
+     "src": "tobd-Qumran"
     },
     {
      "h": "The City of David",
-     "t": "The ridge where the kings of Jerusalem lived."
+     "t": "The ridge where the kings of Jerusalem lived.",
+     "src": "tobd-David"
     }
    ],
    "discussion": "The Teacher says the eye is never satisfied with seeing nor the ear with hearing (v.8). Where do I keep looking for satisfaction that never quite arrives?",
@@ -242,7 +248,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jordan_River_(5418351509).jpg",
    "caption": "The Jordan River today. It runs into the Dead Sea, which has no outlet, a picture of Ecclesiastes 1:7: “All the rivers flow into the sea, yet the sea is never full.”",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Bill Rice, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EcclesiastesBookof",
+   "audience": "tobd-EcclesiastesBookof",
+   "timelineImmediate": "bsb-ecclesiastes-1",
+   "timelineBible": "bsb-ecclesiastes-1",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-proverbs-25"
   }
  }
 }

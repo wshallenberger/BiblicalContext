@@ -121,31 +121,37 @@
    "history": [
     {
      "h": "Royal psalms",
-     "t": "Prayers for the kings of David’s line."
+     "t": "Prayers for the kings of David’s line.",
+     "src": "tobd-PsalmsBookof"
     },
     {
      "h": "Chariot armies",
-     "t": "Egypt, Aram and Assyria fielded thousands."
+     "t": "Egypt, Aram and Assyria fielded thousands.",
+     "src": "tobd-Chariot"
     }
    ],
    "customs": [
     {
      "h": "Sacrifice before battle",
-     "t": "Seeking God before war."
+     "t": "Seeking God before war.",
+     "src": "bsb-psalms-20"
     },
     {
      "h": "Banners",
-     "t": "Standards raised for each tribe and unit."
+     "t": "Standards raised for each tribe and unit.",
+     "src": "bsb-psalms-20"
     }
    ],
    "archaeology": [
     {
      "h": "Megiddo",
-     "t": "Stables or storehouses from the Israelite period."
+     "t": "Stables or storehouses from the Israelite period.",
+     "src": "tobd-MegiddoWatersof"
     },
     {
      "h": "Kurkh Monolith",
-     "t": "Shalmaneser III says Ahab of Israel brought 2,000 chariots to the battle of Qarqar in 853 BC."
+     "t": "Shalmaneser III says Ahab of Israel brought 2,000 chariots to the battle of Qarqar in 853 BC.",
+     "src": "wiki-Kurkh_Monoliths"
     }
    ],
    "discussion": "“Some trust in chariots and others in horses” (v.7). What are my chariots, the things I lean on instead of God?",
@@ -208,6 +214,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AERIAL_VIEW_OF_TEL_MEGIDDO_(7723470910).jpg",
    "caption": "The mound of Megiddo above the Jezreel Valley. Stables or storehouses found there are linked by many with the chariot forces of Israel’s kings. “Some trust in chariots and others in horses, but we trust in the name of the LORD our God” (Psalm 20:7).",
    "credit": "Photo: Israel Tourism, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-20",
+   "timelineBible": "bsb-psalms-20",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-1-samuel-13"
   }
  }
 }

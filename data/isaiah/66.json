@@ -180,31 +180,37 @@
    "history": [
     {
      "h": "The far nations",
-     "t": "Tarshish, Put, Lud, Tubal and Javan: the ends of the known world."
+     "t": "Tarshish, Put, Lud, Tubal and Javan: the ends of the known world.",
+     "src": "bsb-isaiah-66"
     },
     {
      "h": "Synagogue reading",
-     "t": "Verse 23 is repeated after verse 24 to end on hope."
+     "t": "Verse 23 is repeated after verse 24 to end on hope.",
+     "src": "tobd-RuleroftheSynagogue"
     }
    ],
    "customs": [
     {
      "h": "Nursing and comfort",
-     "t": "Children were nursed and carried on the hip."
+     "t": "Children were nursed and carried on the hip.",
+     "src": "bsb-isaiah-66"
     },
     {
      "h": "Offerings in clean vessels",
-     "t": "Grain offerings brought in pure containers."
+     "t": "Grain offerings brought in pure containers.",
+     "src": "tobd-OfferingsandSacrifices"
     }
    ],
    "archaeology": [
     {
      "h": "The Valley of Hinnom",
-     "t": "South of Jerusalem, later called Gehenna."
+     "t": "South of Jerusalem, later called Gehenna.",
+     "src": "tobd-JehoshaphatValleyof"
     },
     {
      "h": "The Great Isaiah Scroll",
-     "t": "Ends with chapter 66 on its last sheet."
+     "t": "Ends with chapter 66 on its last sheet.",
+     "src": "tobd-IsaiahBookof"
     }
    ],
    "discussion": "God esteems “he who is humble and contrite in spirit, who trembles at My word” (v.2). How do I approach God’s word: casually, or with reverence?",
@@ -308,6 +314,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/From_the_Mount_of_Olives,_general_view,_Jerusalem,_Holy_Land-LCCN2002725017.jpg",
    "caption": "Jerusalem from the Mount of Olives in the 1890s (Library of Congress), with the walls and the Dome of the Rock on the temple mount. “Be glad for Jerusalem and rejoice over her, all who love her” (Isaiah 66:10).",
    "credit": "Detroit Publishing Co. (1890s), Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-66",
+   "timelineBible": "bsb-isaiah-66",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-isaiah-66"
   }
  }
 }

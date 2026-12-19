@@ -176,25 +176,30 @@
    "history": [
     {
      "h": "False prophets in Babylon",
-     "t": "Jeremiah named Ahab son of Kolaiah and Zedekiah son of Maaseiah, false prophets among the exiles (Jeremiah 29:21-23)."
+     "t": "Jeremiah named Ahab son of Kolaiah and Zedekiah son of Maaseiah, false prophets among the exiles (Jeremiah 29:21-23).",
+     "src": "tobd-ProphetsFalse"
     },
     {
      "h": "Babylonian magic",
-     "t": "Babylon was famous for its diviners and enchanters (Isaiah 47:12-13)."
+     "t": "Babylon was famous for its diviners and enchanters (Isaiah 47:12-13).",
+     "src": "bsb-isaiah-47"
     }
    ],
    "customs": [
     {
      "h": "Whitewash",
-     "t": "Lime plaster coating rough walls."
+     "t": "Lime plaster coating rough walls.",
+     "src": "bsb-ezekiel-13"
     },
     {
      "h": "Amulets",
-     "t": "Bands and charms worn for protection or to bind others."
+     "t": "Bands and charms worn for protection or to bind others.",
+     "src": "tobd-Amulet"
     },
     {
      "h": "Payment in food",
-     "t": "Diviners were paid with bread and grain."
+     "t": "Diviners were paid with bread and grain.",
+     "src": "tobd-FoodandFoodPreparation"
     }
    ],
    "archaeology": [
@@ -278,6 +283,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leningrad_Codex_Folio_282a.jpg",
    "caption": "A page of the Leningrad Codex (AD 1008-10) with Ezekiel 13:7 to 14:4, the warning against false prophets. “Woe to the foolish prophets who follow their own spirit, yet have seen nothing” (Ezekiel 13:3).",
    "credit": "Leningrad Codex (AD 1008-10), public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-13",
+   "timelineBible": "bsb-ezekiel-13",
+   "setting": "tobd-EzekielBookof",
+   "custom": "bsb-ezekiel-13"
   }
  }
 }

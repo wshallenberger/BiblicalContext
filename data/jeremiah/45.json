@@ -104,25 +104,30 @@
    "history": [
     {
      "h": "The scroll of 605 BC",
-     "t": "Written by Baruch and burned by the king a year later."
+     "t": "Written by Baruch and burned by the king a year later.",
+     "src": "tobd-Elnathan"
     },
     {
      "h": "Baruch’s family",
-     "t": "His brother Seraiah served Zedekiah as a senior officer."
+     "t": "His brother Seraiah served Zedekiah as a senior officer.",
+     "src": "tobd-Baruch"
     }
    ],
    "customs": [
     {
      "h": "Scribes",
-     "t": "A learned profession leading to high office."
+     "t": "A learned profession leading to high office.",
+     "src": "bsb-jeremiah-45"
     },
     {
      "h": "Laments",
-     "t": "Baruch’s ‘Woe is me’ is the language of the psalms of complaint."
+     "t": "Baruch’s ‘Woe is me’ is the language of the psalms of complaint.",
+     "src": "bsb-jeremiah-45"
     },
     {
      "h": "Spoil of war",
-     "t": "What a survivor carries away."
+     "t": "What a survivor carries away.",
+     "src": "bsb-jeremiah-45"
     }
    ],
    "archaeology": [
@@ -197,6 +202,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BaruchBulla.jpg",
    "caption": "A clay sealing that reads ‘belonging to Berekhyahu son of Neriyahu the scribe,’ with a fingerprint at its edge. It came from the antiquities market in the 1970s, not from an excavation, and many scholars now doubt that it is genuine. The Bible names the man himself: “Baruch son of Neriah” (Jeremiah 45:1).",
    "credit": "Public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-45",
+   "timelineBible": "bsb-jeremiah-45",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-jeremiah-45"
   }
  }
 }

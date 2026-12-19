@@ -140,35 +140,42 @@
    "history": [
     {
      "h": "Persian period",
-     "t": "Judah was a small province of the Persian Empire."
+     "t": "Judah was a small province of the Persian Empire.",
+     "src": "tobd-PostexilicPeriod"
     },
     {
      "h": "Edom",
-     "t": "Driven from its land by Arab tribes by the 5th century BC."
+     "t": "Driven from its land by Arab tribes by the 5th century BC.",
+     "src": "tobd-EdomEdomites"
     }
    ],
    "customs": [
     {
      "h": "Unblemished sacrifices",
-     "t": "Animals offered to God had to be perfect."
+     "t": "Animals offered to God had to be perfect.",
+     "src": "tobd-OfferingsandSacrifices"
     },
     {
      "h": "Gifts to governors",
-     "t": "Officials expected good gifts."
+     "t": "Officials expected good gifts.",
+     "src": "tobd-Governor"
     },
     {
      "h": "Father and master",
-     "t": "Owed honour and respect."
+     "t": "Owed honour and respect.",
+     "src": "tobd-Master"
     }
    ],
    "archaeology": [
     {
      "h": "Yehud seals",
-     "t": "Jar handles stamped ‘Yehud’ show taxes collected in Persian-period Judah."
+     "t": "Jar handles stamped ‘Yehud’ show taxes collected in Persian-period Judah.",
+     "src": "tobd-Seal"
     },
     {
      "h": "Edomite ostraca",
-     "t": "Inscriptions show Edomites settled in southern Judah (Idumea)."
+     "t": "Inscriptions show Edomites settled in southern Judah (Idumea).",
+     "src": "wiki-Edom"
     }
    ],
    "discussion": "God asks, “if I am a father, where is My honor?” (v.6). Am I giving God my best, or what is left over?",
@@ -253,6 +260,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/EdomMountains-ymm-IL.jpg",
    "caption": "The mountains of Edom, seen from the Arabah in Israel. By Malachi’s day the Edomites had been driven from these heights. “I have made his mountains a wasteland and left his inheritance to the desert jackals” (Malachi 1:3).",
    "credit": "Photo: Ymm, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-MalachiBookof",
+   "audience": "tobd-MalachiBookof",
+   "timelineImmediate": "bsb-malachi-1",
+   "timelineBible": "bsb-malachi-1",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-leviticus-22"
   }
  }
 }

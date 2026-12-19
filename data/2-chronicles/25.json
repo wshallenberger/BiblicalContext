@@ -196,35 +196,42 @@
    "history": [
     {
      "h": "Amaziah’s twenty-nine years",
-     "t": "About 796-767 BC."
+     "t": "About 796-767 BC.",
+     "src": "tobd-Amaziah"
     },
     {
      "h": "Jerusalem’s wall broken",
-     "t": "Four hundred cubits torn down (v.23)."
+     "t": "Four hundred cubits torn down (v.23).",
+     "src": "tobd-JerusalemNew"
     }
    ],
    "customs": [
     {
      "h": "Mercenaries",
-     "t": "A hundred talents of silver for 100,000 men."
+     "t": "A hundred talents of silver for 100,000 men.",
+     "src": "bsb-2-chronicles-25"
     },
     {
      "h": "Captured gods",
-     "t": "Taken home as trophies."
+     "t": "Taken home as trophies.",
+     "src": "tobd-GodsandGoddesses"
     },
     {
      "h": "Fables",
-     "t": "Plant stories used as royal insults."
+     "t": "Plant stories used as royal insults.",
+     "src": "bsb-2-chronicles-25"
     }
    ],
    "archaeology": [
     {
      "h": "Beth-shemesh",
-     "t": "Tel Beit Shemesh, on the border with the Philistine plain."
+     "t": "Tel Beit Shemesh, on the border with the Philistine plain.",
+     "src": "tobd-BethShemesh"
     },
     {
      "h": "Sela",
-     "t": "Often linked with as-Sila’ or Petra in Edom."
+     "t": "Often linked with as-Sila’ or Petra in Edom.",
+     "src": "tobd-SelaHammahlekoth"
     }
    ],
    "discussion": "Amaziah did right “but not wholeheartedly” (v.2). Is there an area where I obey God with only part of my heart?",
@@ -322,6 +329,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tel-Beit-Shemesh-V3-161.jpg",
    "caption": "Tel Beth-shemesh above the Sorek valley. Here Jehoash of Israel and Amaziah “faced each other at Beth-shemesh in Judah” (2 Chronicles 25:21).",
    "credit": "Photo: Bukvoed, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-25",
+   "timelineBible": "bsb-2-chronicles-25",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "bsb-deuteronomy-24"
   }
  }
 }

@@ -168,31 +168,37 @@
     },
     {
      "h": "Damascus falls",
-     "t": "732 BC to Tiglath-pileser III."
+     "t": "732 BC to Tiglath-pileser III.",
+     "src": "tobd-Damascus"
     }
    ],
    "customs": [
     {
      "h": "Passing through the fire",
-     "t": "Child sacrifice, forbidden by the law."
+     "t": "Child sacrifice, forbidden by the law.",
+     "src": "bsb-2-kings-16"
     },
     {
      "h": "Vassal language",
-     "t": "“Your servant and your son.”"
+     "t": "“Your servant and your son.”",
+     "src": "tobd-GreekLanguage"
     },
     {
      "h": "An overlord’s altar",
-     "t": "Honoring the great king’s customs."
+     "t": "Honoring the great king’s customs.",
+     "src": "bsb-2-kings-16"
     }
    ],
    "archaeology": [
     {
      "h": "Ahaz’s seal",
-     "t": "A clay seal impression reads ‘Ahaz son of Jotham, king of Judah.’"
+     "t": "A clay seal impression reads ‘Ahaz son of Jotham, king of Judah.’",
+     "src": "tobd-Ahaz"
     },
     {
      "h": "Tiglath-pileser’s list",
-     "t": "Names ‘Jehoahaz of Judah’ (Ahaz) among tribute payers."
+     "t": "Names ‘Jehoahaz of Judah’ (Ahaz) among tribute payers.",
+     "src": "tobd-TiglathPileser"
     }
    ],
    "discussion": "Ahaz trusted Assyria’s king instead of God (v.7). What do I run to for security before I run to God?",
@@ -286,6 +292,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Umayyad_Mosque,_Damascus,_Syria.jpg",
    "caption": "Damascus, the old Aramean capital, where the Umayyad Mosque stands on the site of earlier temples. Ahaz went to meet Tiglath-pileser there, saw an altar, and sent “a model of the altar and complete plans for its construction” to Jerusalem (2 Kings 16:10).",
    "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-kings-16",
+   "timelineBible": "bsb-2-kings-16",
+   "setting": "tobd-Damascus",
+   "custom": "bsb-leviticus-18"
   }
  }
 }

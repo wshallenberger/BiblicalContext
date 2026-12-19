@@ -180,31 +180,37 @@
    "history": [
     {
      "h": "City towers",
-     "t": "People fled to the tower in war."
+     "t": "People fled to the tower in war.",
+     "src": "tobd-ShechemTowerof"
     },
     {
      "h": "Hearing cases",
-     "t": "Elders heard both sides at the gate."
+     "t": "Elders heard both sides at the gate.",
+     "src": "bsb-proverbs-18"
     }
    ],
    "customs": [
     {
      "h": "Gifts",
-     "t": "Gifts opened the way to the great."
+     "t": "Gifts opened the way to the great.",
+     "src": "tobd-SpiritualGifts"
     },
     {
      "h": "Casting lots",
-     "t": "Lots settled disputes."
+     "t": "Lots settled disputes.",
+     "src": "tobd-LotsCastingof"
     }
    ],
    "archaeology": [
     {
      "h": "Gate towers",
-     "t": "The towered gates of Megiddo and Gezer guarded the way in."
+     "t": "The towered gates of Megiddo and Gezer guarded the way in.",
+     "src": "tobd-ValleyGate"
     },
     {
      "h": "Wall of Jerusalem",
-     "t": "Hezekiah’s broad wall in Jerusalem, about 7 meters thick, still survives in the Jewish Quarter."
+     "t": "Hezekiah’s broad wall in Jerusalem, about 7 meters thick, still survives in the Jewish Quarter.",
+     "src": "tobd-JerusalemNew"
     }
    ],
    "discussion": "“He who answers a matter before he hears it— this is folly and disgrace to him” (v.13). When did I last answer before I really heard someone out?",
@@ -271,6 +277,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AERIAL_VIEW_OF_TEL_MEGIDDO_(7723470910).jpg",
    "caption": "The mound of Megiddo above the Jezreel Valley. Towered walls and gates guarded cities like this one; “the name of the LORD is a strong tower; the righteous run to it and are safe” (Proverbs 18:10).",
    "credit": "Photo: Israel Tourism, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ProverbsBookof",
+   "audience": "tobd-ProverbsBookof",
+   "timelineImmediate": "bsb-proverbs-18",
+   "timelineBible": "bsb-proverbs-18",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-judges-9"
   }
  }
 }

@@ -172,35 +172,42 @@
    "history": [
     {
      "h": "Lachish and Azekah",
-     "t": "The last fortresses of Judah outside Jerusalem."
+     "t": "The last fortresses of Judah outside Jerusalem.",
+     "src": "tobd-LachishLetters"
     },
     {
      "h": "The Egyptian advance",
-     "t": "Pharaoh Hophra’s army drew the Babylonians away for a short time."
+     "t": "Pharaoh Hophra’s army drew the Babylonians away for a short time.",
+     "src": "tobd-EgyptEgyptian"
     }
    ],
    "customs": [
     {
      "h": "Debt slavery",
-     "t": "Limited by law to six years."
+     "t": "Limited by law to six years.",
+     "src": "tobd-SlaveSlavery"
     },
     {
      "h": "Cutting a covenant",
-     "t": "Parties walked between the halves of a sacrificed animal."
+     "t": "Parties walked between the halves of a sacrificed animal.",
+     "src": "bsb-jeremiah-34"
     },
     {
      "h": "Royal funerals",
-     "t": "Spices were burned in honour of a dead king."
+     "t": "Spices were burned in honour of a dead king.",
+     "src": "tobd-FuneralCustoms"
     }
    ],
    "archaeology": [
     {
      "h": "The Lachish Letters",
-     "t": "Messages on potsherds from these months; one says the writer is watching for the fire signals of Lachish and cannot see Azekah."
+     "t": "Messages on potsherds from these months; one says the writer is watching for the fire signals of Lachish and cannot see Azekah.",
+     "src": "tobd-LachishLetters"
     },
     {
      "h": "Tel Lachish",
-     "t": "The city gate where the letters were found was burned in the Babylonian attack."
+     "t": "The city gate where the letters were found was burned in the Babylonian attack.",
+     "src": "tobd-LachishLetters"
     }
    ],
    "discussion": "They repented while the army was at the gate and reversed it when the army left. Which of my promises to God were made under pressure, and have I kept them?",
@@ -293,6 +300,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lachish_III_obv.JPG",
    "caption": "A replica of Lachish Letter III, one of the messages written in ink on potsherds by a Judean officer about 588 BC and found in the burned gate of Lachish. At that time the Babylonians were fighting “against Lachish and Azekah. For these were the only fortified cities remaining in Judah” (Jeremiah 34:7).",
    "credit": "Photo: NenyaAleks, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-34",
+   "timelineBible": "bsb-jeremiah-34",
+   "setting": "tobd-Lachish",
+   "custom": "bsb-exodus-21"
   }
  }
 }

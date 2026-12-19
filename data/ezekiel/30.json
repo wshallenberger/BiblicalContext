@@ -188,35 +188,42 @@
    "history": [
     {
      "h": "Hophra’s defeat",
-     "t": "Hophra’s relief army withdrew from Judah in 588 BC, and Babylon resumed the siege (Jeremiah 37:5-11)."
+     "t": "Hophra’s relief army withdrew from Judah in 588 BC, and Babylon resumed the siege (Jeremiah 37:5-11).",
+     "src": "tobd-Hophra"
     },
     {
      "h": "Hophra’s end",
-     "t": "In 570 BC Hophra lost his throne to his general Amasis and was later killed."
+     "t": "In 570 BC Hophra lost his throne to his general Amasis and was later killed.",
+     "src": "tobd-Hophra"
     }
    ],
    "customs": [
     {
      "h": "The smiting pharaoh",
-     "t": "Pharaohs were shown raising a mace to strike foes."
+     "t": "Pharaohs were shown raising a mace to strike foes.",
+     "src": "bsb-ezekiel-30"
     },
     {
      "h": "Splints",
-     "t": "Egyptian doctors bound broken limbs with linen and splints."
+     "t": "Egyptian doctors bound broken limbs with linen and splints.",
+     "src": "bsb-ezekiel-30"
     },
     {
      "h": "City gods",
-     "t": "Each Egyptian city had its own god and temple."
+     "t": "Each Egyptian city had its own god and temple.",
+     "src": "tobd-Moses"
     }
    ],
    "archaeology": [
     {
      "h": "Medinet Habu",
-     "t": "The temple of Rameses III at Thebes shows pharaoh smiting enemies."
+     "t": "The temple of Rameses III at Thebes shows pharaoh smiting enemies.",
+     "src": "wiki-Medinet_Habu"
     },
     {
      "h": "Elephantine",
-     "t": "On the island opposite Syene a Jewish garrison lived in the 5th century BC; its papyri survive."
+     "t": "On the island opposite Syene a Jewish garrison lived in the 5th century BC; its papyri survive.",
+     "src": "tobd-ElephantinePapyri"
     }
    ],
    "discussion": "God says He will “break the arms of Pharaoh” and strengthen another king (v.24). How does knowing that God raises and lowers nations shape how I think about world powers today?",
@@ -320,6 +327,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aswan_Elephantine_Island_R02.jpg",
    "caption": "Elephantine Island in the Nile at Aswan, ancient Syene, Egypt’s southern border. “From Migdol to Syene they will fall by the sword within her” (Ezekiel 30:6).",
    "credit": "Photo: Marc Ryckaert, CC BY 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-30",
+   "timelineBible": "bsb-ezekiel-30",
+   "setting": "tobd-EzekielBookof",
+   "custom": "bsb-jeremiah-43"
   }
  }
 }

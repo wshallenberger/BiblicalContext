@@ -92,31 +92,37 @@
    "history": [
     {
      "h": "God’s promise to Abraham",
-     "t": "Blessing for all nations."
+     "t": "Blessing for all nations.",
+     "src": "tobd-Promise"
     },
     {
      "h": "The gospel to the Gentiles",
-     "t": "Romans 15."
+     "t": "Romans 15.",
+     "src": "tobd-Gospel"
     }
    ],
    "customs": [
     {
      "h": "Hallel",
-     "t": "Sung at the feasts."
+     "t": "Sung at the feasts.",
+     "src": "tobd-Hallel"
     },
     {
      "h": "Love and faithfulness",
-     "t": "A pair of covenant words."
+     "t": "A pair of covenant words.",
+     "src": "tobd-Faithfulness"
     }
    ],
    "archaeology": [
     {
      "h": "The Great Psalms Scroll",
-     "t": "Copies from Qumran show the Hallel psalms were sung and copied together."
+     "t": "Copies from Qumran show the Hallel psalms were sung and copied together.",
+     "src": "tobd-Psalm151"
     },
     {
      "h": "Synagogue inscriptions",
-     "t": "Later synagogue mosaics and inscriptions in Israel quote psalms of praise."
+     "t": "Later synagogue mosaics and inscriptions in Israel quote psalms of praise.",
+     "src": "tobd-Inscriptions"
     }
    ],
    "discussion": "God’s faithfulness to Israel is a reason for all nations to praise (v.2). How does God’s faithfulness to others give me reason to praise Him?",
@@ -169,12 +175,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalms_Scroll.jpg",
    "caption": "Part of the Great Psalms Scroll (11Q5) from Qumran Cave 11, copied in the first half of the first century AD. More copies of the Psalms were found among the Dead Sea Scrolls than of any other book.",
-   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/One_of_the_oldest_olive_trees_in_the_Garden_of_Gethsemane..jpg",
    "caption": "An ancient olive tree on the Mount of Olives. “For great is His loving devotion toward us, and the faithfulness of the LORD endures forever” (Psalm 117:2).",
    "credit": "Photo: Bogdan Kosar, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-117",
+   "timelineBible": "bsb-psalms-117",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-exodus-34"
   }
  }
 }

@@ -136,21 +136,25 @@
    "history": [
     {
      "h": "The ark comes to Jerusalem",
-     "t": "Asaph’s song (1 Chronicles 16)."
+     "t": "Asaph’s song (1 Chronicles 16).",
+     "src": "tobd-ArkoftheCovenant"
     },
     {
      "h": "Idols of the nations",
-     "t": "Gods made by hands."
+     "t": "Gods made by hands.",
+     "src": "tobd-IdolsIdolatry"
     }
    ],
    "customs": [
     {
      "h": "Offerings at the courts",
-     "t": "Bringing gifts to the King."
+     "t": "Bringing gifts to the King.",
+     "src": "tobd-OfferingsandSacrifices"
     },
     {
      "h": "Festal robes",
-     "t": "Dressing for worship."
+     "t": "Dressing for worship.",
+     "src": "bsb-psalms-96"
     }
    ],
    "archaeology": [
@@ -160,7 +164,8 @@
     },
     {
      "h": "Temple courts",
-     "t": "Outer courts where worshipers brought offerings."
+     "t": "Outer courts where worshipers brought offerings.",
+     "src": "tobd-Temple"
     }
    ],
    "discussion": "Even the trees “sing for joy” because God comes to judge (v.12). Why would God’s judgment be good news?",
@@ -223,6 +228,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/One_of_the_oldest_olive_trees_in_the_Garden_of_Gethsemane..jpg",
    "caption": "An ancient olive tree in the Garden of Gethsemane, Jerusalem. “Let the fields exult, and all that is in them. Then all the trees of the forest will sing for joy” (Psalm 96:12).",
    "credit": "Photo: Bogdan Kosar, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-96",
+   "timelineBible": "bsb-psalms-96",
+   "setting": "tobd-Jerusalem",
+   "custom": "tobd-Asaph"
   }
  }
 }

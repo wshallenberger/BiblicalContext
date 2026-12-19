@@ -172,21 +172,25 @@
    "history": [
     {
      "h": "Ziggurats",
-     "t": "Mesopotamian temple towers had stairways up to a shrine."
+     "t": "Mesopotamian temple towers had stairways up to a shrine.",
+     "src": "tobd-Ziggurat"
     },
     {
      "h": "Bethel",
-     "t": "Later a great sanctuary of the northern kingdom."
+     "t": "Later a great sanctuary of the northern kingdom.",
+     "src": "tobd-BethelPlaceBethelite"
     }
    ],
    "customs": [
     {
      "h": "Standing stones",
-     "t": "A pillar marked a holy place or a promise."
+     "t": "A pillar marked a holy place or a promise.",
+     "src": "tobd-StonesPrecious"
     },
     {
      "h": "A tenth",
-     "t": "A tithe was given to a god or a king."
+     "t": "A tithe was given to a god or a king.",
+     "src": "tobd-Worship"
     }
    ],
    "archaeology": [
@@ -280,6 +284,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bethel_from_the_South_(4879201735).jpg",
    "caption": "Bethel (Beitin) from the south, in a lantern slide from about 1915. Jacob named the place where he dreamed “Bethel,” house of God; “previously the city had been named Luz” (Genesis 28:19).",
    "credit": "Oregon State University Special Collections, no known copyright restrictions / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-28",
+   "timelineBible": "bsb-genesis-28",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-1-kings-12"
   }
  }
 }

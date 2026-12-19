@@ -180,21 +180,25 @@
    "history": [
     {
      "h": "Serpents",
-     "t": "Signs of wisdom, life and danger in the ancient world."
+     "t": "Signs of wisdom, life and danger in the ancient world.",
+     "src": "tobd-Serpent"
     },
     {
      "h": "Cherubim",
-     "t": "Winged guardians at thrones and temples."
+     "t": "Winged guardians at thrones and temples.",
+     "src": "tobd-CherubCherubim"
     }
    ],
    "customs": [
     {
      "h": "Fig leaves",
-     "t": "The fig has the largest leaves of the land’s trees."
+     "t": "The fig has the largest leaves of the land’s trees.",
+     "src": "bsb-genesis-3"
     },
     {
      "h": "Garments of skin",
-     "t": "God Himself clothes them."
+     "t": "God Himself clothes them.",
+     "src": "tobd-Color"
     }
    ],
    "archaeology": [
@@ -269,7 +273,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chora_Anastasis1.jpg",
    "caption": "The Anastasis (Resurrection) fresco in the Chora Church, Istanbul (about 1320). Christ, having broken the gates of death, pulls Adam and Eve out of their tombs. Paul: “For as in Adam all die, so in Christ all will be made alive” (1 Corinthians 15:22).",
-   "credit": "Unknown artist (about 1320), Chora Church, Istanbul / Wikimedia Commons"
+   "credit": "Unknown artist (about 1320), Chora Church, Istanbul, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-3",
+   "timelineBible": "bsb-genesis-3",
+   "setting": "tobd-GardenofEden",
+   "custom": "bsb-exodus-25"
   }
  }
 }

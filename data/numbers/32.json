@@ -252,31 +252,37 @@
    "history": [
     {
      "h": "Sihon and Og’s lands",
-     "t": "Conquered in chapter 21."
+     "t": "Conquered in chapter 21.",
+     "src": "tobd-ConquestandAllotmentoftheLand"
     },
     {
      "h": "Half of Manasseh",
-     "t": "The clan of Machir took Gilead."
+     "t": "The clan of Machir took Gilead.",
+     "src": "tobd-ManassehTribeof"
     }
    ],
    "customs": [
     {
      "h": "Sheepfolds",
-     "t": "Stone pens to keep flocks safe at night."
+     "t": "Stone pens to keep flocks safe at night.",
+     "src": "bsb-numbers-32"
     },
     {
      "h": "Sworn agreements",
-     "t": "Made before priest and leader."
+     "t": "Made before priest and leader.",
+     "src": "bsb-numbers-32"
     }
    ],
    "archaeology": [
     {
      "h": "Mesha Stele",
-     "t": "Moab’s king mentions the men of Gad living in Ataroth."
+     "t": "Moab’s king mentions the men of Gad living in Ataroth.",
+     "src": "wiki-Mesha_Stele"
     },
     {
      "h": "Dibon",
-     "t": "Where the Mesha Stele was found in 1868."
+     "t": "Where the Mesha Stele was found in 1868.",
+     "src": "tobd-Dibon"
     }
    ],
    "discussion": "The eastern tribes could have stayed home while others fought. Where is God asking me to stand with others before I settle into my own comfort?",
@@ -360,6 +366,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Trans_Jordan._River_Jabbok_near_Zerka._Gen_32-22_LOC_matpc.22908.jpg",
    "caption": "The Jabbok (Zarqa) River in Jordan (Matson Collection). The land of Gilead east of the Jordan was “suitable for livestock” (Numbers 32:1), and Reuben, Gad and half of Manasseh settled there.",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-32",
+   "timelineBible": "bsb-numbers-32",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-psalms-22"
   }
  }
 }

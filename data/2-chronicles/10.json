@@ -160,31 +160,37 @@
    "history": [
     {
      "h": "The kingdom divided",
-     "t": "About 930 BC."
+     "t": "About 930 BC.",
+     "src": "tobd-KingdomofGodKingdomofHeaven"
     },
     {
      "h": "Jeroboam",
-     "t": "Back from exile in Egypt."
+     "t": "Back from exile in Egypt.",
+     "src": "tobd-Jeroboam"
     }
    ],
    "customs": [
     {
      "h": "A king made at Shechem",
-     "t": "The northern tribes’ consent."
+     "t": "The northern tribes’ consent.",
+     "src": "tobd-ShechemPlace"
     },
     {
      "h": "The yoke",
-     "t": "Forced labour and taxes."
+     "t": "Forced labour and taxes.",
+     "src": "tobd-Yoke"
     },
     {
      "h": "‘To your tents!’",
-     "t": "The cry of rebellion."
+     "t": "The cry of rebellion.",
+     "src": "bsb-2-chronicles-10"
     }
    ],
    "archaeology": [
     {
      "h": "Tell Balata",
-     "t": "Ancient Shechem, with a great temple-fortress."
+     "t": "Ancient Shechem, with a great temple-fortress.",
+     "src": "wiki-Tell_Balata"
     },
     {
      "h": "Forced labour",
@@ -283,6 +289,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shechem_and_Mount_Gerizim_(4879170359).jpg",
    "caption": "Shechem in the valley between Mount Ebal and Mount Gerizim. “Then Rehoboam went to Shechem, for all Israel had gone there to make him king” (2 Chronicles 10:1).",
    "credit": "Oregon State University Special Collections, no known copyright restrictions / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-10",
+   "timelineBible": "bsb-2-chronicles-10",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "bsb-1-kings-11"
   }
  }
 }

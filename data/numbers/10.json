@@ -228,31 +228,37 @@
    "history": [
     {
      "h": "Leaving Sinai",
-     "t": "The 20th day of the 2nd month of the 2nd year."
+     "t": "The 20th day of the 2nd month of the 2nd year.",
+     "src": "bsb-numbers-10"
     },
     {
      "h": "Hobab",
-     "t": "Moses’ Midianite brother-in-law, who knew the desert."
+     "t": "Moses’ Midianite brother-in-law, who knew the desert.",
+     "src": "tobd-Hobab"
     }
    ],
    "customs": [
     {
      "h": "Trumpet signals",
-     "t": "Different blasts meant gather, march or fight."
+     "t": "Different blasts meant gather, march or fight.",
+     "src": "bsb-numbers-10"
     },
     {
      "h": "The ark ahead",
-     "t": "It led the way to each camp."
+     "t": "It led the way to each camp.",
+     "src": "bsb-numbers-10"
     }
    ],
    "archaeology": [
     {
      "h": "Tutankhamun’s trumpets",
-     "t": "Silver and bronze trumpets survive from his tomb."
+     "t": "Silver and bronze trumpets survive from his tomb.",
+     "src": "wiki-Tutankhamun"
     },
     {
      "h": "Arch of Titus",
-     "t": "Two temple trumpets are carved on it."
+     "t": "Two temple trumpets are carved on it.",
+     "src": "tobd-Arch"
     }
    ],
    "discussion": "Moses prayed every time the camp moved and every time it stopped. How might I bring God into my comings and goings each day?",
@@ -327,6 +333,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arch_of_Titus,_Chazozra.jpg",
    "caption": "Roman soldiers carry the temple trumpets on the Arch of Titus in Rome (about AD 81), beside the table of the bread of the Presence. God told Moses, “Make two trumpets of hammered silver” (Numbers 10:2).",
    "credit": "Photo: Dnalor 01, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-10",
+   "timelineBible": "bsb-numbers-10",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-judges-1"
   }
  }
 }

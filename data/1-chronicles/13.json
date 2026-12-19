@@ -140,31 +140,37 @@
    "history": [
     {
      "h": "Twenty years at Kiriath-jearim",
-     "t": "The ark had rested there since Samuel’s day (1 Samuel 7:2)."
+     "t": "The ark had rested there since Samuel’s day (1 Samuel 7:2).",
+     "src": "tobd-KiriathJearim"
     },
     {
      "h": "Before the palace",
-     "t": "Chronicles puts the ark first in David’s reign."
+     "t": "Chronicles puts the ark first in David’s reign.",
+     "src": "tobd-Palace"
     }
    ],
    "customs": [
     {
      "h": "Carried on poles",
-     "t": "By Levites, never touched."
+     "t": "By Levites, never touched.",
+     "src": "bsb-1-chronicles-13"
     },
     {
      "h": "A new cart",
-     "t": "The Philistines’ way, not God’s."
+     "t": "The Philistines’ way, not God’s.",
+     "src": "tobd-Uzzah"
     },
     {
      "h": "Naming a place",
-     "t": "Perez-uzzah, the breaking out on Uzzah."
+     "t": "Perez-uzzah, the breaking out on Uzzah.",
+     "src": "tobd-NamesSignificanceof"
     }
    ],
    "archaeology": [
     {
      "h": "Kiriath-jearim",
-     "t": "Tell Deir el-Azar, west of Jerusalem."
+     "t": "Tell Deir el-Azar, west of Jerusalem.",
+     "src": "tobd-KiriathJearim"
     },
     {
      "h": "Threshing floors",
@@ -256,6 +262,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tel-Beit-Shemesh-V3-161.jpg",
    "caption": "Tel Beth-shemesh in the Sorek Valley. The ark came back from the Philistines this way and rested for years at Kiriath-jearim, a few miles up the hills, until David went “to bring the ark of God from Kiriath-jearim” (1 Chronicles 13:5).",
    "credit": "Photo: Bukvoed, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-chronicles-13",
+   "timelineBible": "bsb-1-chronicles-13",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "bsb-numbers-4"
   }
  }
 }

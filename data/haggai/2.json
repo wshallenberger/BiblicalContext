@@ -176,35 +176,42 @@
    "history": [
     {
      "h": "515 BC",
-     "t": "The second temple was completed and dedicated (Ezra 6:15)."
+     "t": "The second temple was completed and dedicated (Ezra 6:15).",
+     "src": "bsb-ezra-6"
     },
     {
      "h": "Herod’s temple",
-     "t": "Herod later rebuilt it magnificently; Jesus taught there."
+     "t": "Herod later rebuilt it magnificently; Jesus taught there.",
+     "src": "tobd-Temple"
     }
    ],
    "customs": [
     {
      "h": "Feast of Tabernacles",
-     "t": "The harvest festival in the seventh month."
+     "t": "The harvest festival in the seventh month.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     },
     {
      "h": "Ritual purity",
-     "t": "Rules on what makes something holy or unclean."
+     "t": "Rules on what makes something holy or unclean.",
+     "src": "bsb-haggai-2"
     },
     {
      "h": "Signet rings",
-     "t": "Seals of royal authority."
+     "t": "Seals of royal authority.",
+     "src": "bsb-haggai-2"
     }
    ],
    "archaeology": [
     {
      "h": "Temple Mount stones",
-     "t": "Some masonry in Jerusalem may come from the Persian-period temple platform."
+     "t": "Some masonry in Jerusalem may come from the Persian-period temple platform.",
+     "src": "tobd-Temple"
     },
     {
      "h": "Seal of Shelomith",
-     "t": "A seal of Persian-period Judah names a woman official linked with Zerubbabel’s family."
+     "t": "A seal of Persian-period Judah names a woman official linked with Zerubbabel’s family.",
+     "src": "wiki-Shelomit_seal"
     }
    ],
    "discussion": "God says to the discouraged builders, “Work! For I am with you” (v.4). What small work for God have I given up on because it seemed unimpressive?",
@@ -295,6 +302,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Egyptian_-_Signet_Ring_with_Name_of_King_Akhenaten_-_Walters_571471.jpg",
    "caption": "A heavy gold signet ring bearing the name of Pharaoh Akhenaten (about 1340 BC, Walters Art Museum). A signet ring sealed a ruler’s decrees and carried his authority. “and I will make you like My signet ring, for I have chosen you” (Haggai 2:23).",
    "credit": "Egyptian goldsmith (about 1340 BC), Walters Art Museum, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-HaggaiBookof",
+   "audience": "tobd-HaggaiBookof",
+   "timelineImmediate": "bsb-haggai-2",
+   "timelineBible": "bsb-haggai-2",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-leviticus-6"
   }
  }
 }

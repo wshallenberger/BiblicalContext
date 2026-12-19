@@ -136,21 +136,25 @@
    "history": [
     {
      "h": "Micah",
-     "t": "‘Who is like the LORD?’"
+     "t": "‘Who is like the LORD?’",
+     "src": "tobd-MicahBookof"
     },
     {
      "h": "A wandering Levite",
-     "t": "From Bethlehem in Judah."
+     "t": "From Bethlehem in Judah.",
+     "src": "tobd-WildernessWanderings"
     }
    ],
    "customs": [
     {
      "h": "Household gods",
-     "t": "Small images kept in a home."
+     "t": "Small images kept in a home.",
+     "src": "tobd-GodsandGoddesses"
     },
     {
      "h": "A hired priest",
-     "t": "Paid in silver, clothes and food."
+     "t": "Paid in silver, clothes and food.",
+     "src": "tobd-PriestsandLevites"
     }
    ],
    "archaeology": [
@@ -160,7 +164,8 @@
     },
     {
      "h": "House shrines",
-     "t": "Small cult corners have been found in houses."
+     "t": "Small cult corners have been found in houses.",
+     "src": "tobd-HouseofGod"
     }
    ],
    "discussion": "Micah used God’s name while doing what he wanted. Where am I tempted to make God fit my own plans?",
@@ -234,6 +239,14 @@
    "caption": "A gilded bronze figure of a Canaanite god from Megiddo (about 1400-1200 BC, Oriental Institute, Chicago). Micah’s mother had silver made into “a graven image and a molten idol” (Judges 17:3).",
    "credit": "Photo: Mary Harrsch, CC BY-SA 4.0 / Wikimedia Commons",
    "kind": "dig"
+  },
+  "src": {
+   "author": "tobd-JudgesBookof",
+   "audience": "tobd-JudgesBookof",
+   "timelineImmediate": "bsb-judges-17",
+   "timelineBible": "bsb-judges-17",
+   "setting": "tobd-JudgesBookof",
+   "custom": "bsb-exodus-20"
   }
  }
 }

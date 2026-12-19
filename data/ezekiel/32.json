@@ -212,7 +212,8 @@
    "history": [
     {
      "h": "After Jerusalem fell",
-     "t": "These laments date from after the fall of Jerusalem; many Judeans had fled to Egypt (Jeremiah 43)."
+     "t": "These laments date from after the fall of Jerusalem; many Judeans had fled to Egypt (Jeremiah 43).",
+     "src": "bsb-jeremiah-43"
     },
     {
      "h": "Fallen powers",
@@ -222,25 +223,30 @@
    "customs": [
     {
      "h": "Royal burial",
-     "t": "Pharaohs were buried with great honour and treasure."
+     "t": "Pharaohs were buried with great honour and treasure.",
+     "src": "tobd-BurialBurialCustoms"
     },
     {
      "h": "Warriors’ burial",
-     "t": "Weapons laid with honoured dead."
+     "t": "Weapons laid with honoured dead.",
+     "src": "tobd-BurialBurialCustoms"
     },
     {
      "h": "Lament singers",
-     "t": "Women of the nations chanted dirges."
+     "t": "Women of the nations chanted dirges.",
+     "src": "bsb-ezekiel-32"
     }
    ],
    "archaeology": [
     {
      "h": "Saqqara",
-     "t": "The step pyramid of Djoser at Saqqara, near Memphis, is the oldest of Egypt’s great royal tombs (about 2650 BC)."
+     "t": "The step pyramid of Djoser at Saqqara, near Memphis, is the oldest of Egypt’s great royal tombs (about 2650 BC).",
+     "src": "wiki-Saqqara"
     },
     {
      "h": "Warrior burials",
-     "t": "Graves with swords placed by the dead are known across the ancient Near East."
+     "t": "Graves with swords placed by the dead are known across the ancient Near East.",
+     "src": "tobd-BurialBurialCustoms"
     }
    ],
    "discussion": "Every power in the Pit had once “spread terror in the land of the living” (v.23). How does this chapter put earthly power into perspective?",
@@ -321,6 +327,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saqqara,_Pyramid_of_Djoser,_Ancient_Egypt.jpg",
    "caption": "The step pyramid of Djoser at Saqqara, near Memphis, the oldest of Egypt’s great royal tombs. Ezekiel tells of Egypt going down not to glory but to the Pit: “consign her and the daughters of the mighty nations to the depths of the earth” (Ezekiel 32:18).",
    "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-32",
+   "timelineBible": "bsb-ezekiel-32",
+   "setting": "tobd-Memphis",
+   "custom": "bsb-ezekiel-32"
   }
  }
 }

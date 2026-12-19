@@ -153,31 +153,37 @@
    "history": [
     {
      "h": "Royal marriages",
-     "t": "Alliances sealed by weddings."
+     "t": "Alliances sealed by weddings.",
+     "src": "bsb-psalms-45"
     },
     {
      "h": "Tyre",
-     "t": "The rich Phoenician port sends gifts."
+     "t": "The rich Phoenician port sends gifts.",
+     "src": "tobd-Tyre"
     }
    ],
    "customs": [
     {
      "h": "Spices",
-     "t": "Myrrh, aloes and cassia."
+     "t": "Myrrh, aloes and cassia.",
+     "src": "bsb-psalms-45"
     },
     {
      "h": "The bride’s procession",
-     "t": "Led to the king with companions."
+     "t": "Led to the king with companions.",
+     "src": "tobd-BrideofChrist"
     }
    ],
    "archaeology": [
     {
      "h": "Samaria ivories",
-     "t": "Carved ivory inlays from Ahab’s palace at Samaria."
+     "t": "Carved ivory inlays from Ahab’s palace at Samaria.",
+     "src": "wiki-Samaria_(ancient_city)"
     },
     {
      "h": "Tell Qasile ostracon",
-     "t": "A potsherd records ‘gold of Ophir for Beth-horon.’"
+     "t": "A potsherd records ‘gold of Ophir for Beth-horon.’",
+     "src": "wiki-Tel_Qasile_ostraca"
     }
    ],
    "discussion": "The king rides out “on behalf of truth and humility and justice” (v.4). What would it look like for Christ to reign that way in my life?",
@@ -240,6 +246,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_10th_century_Stepped_Stone_Structure-ViewC_(3782447127).jpg",
    "caption": "The Stepped Stone Structure on the City of David, the hill David captured and made his capital (2 Samuel 5:6-9). Many archaeologists date it to the 10th or 9th century BC; the dating is debated.",
    "credit": "Photo: Wikimedia Commons, CC BY-SA 2.0"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-45",
+   "timelineBible": "bsb-psalms-45",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-1-kings-3"
   }
  }
 }

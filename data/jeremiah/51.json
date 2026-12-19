@@ -340,35 +340,42 @@
    "history": [
     {
      "h": "The Medes",
-     "t": "Allies of Cyrus in the conquest of 539 BC."
+     "t": "Allies of Cyrus in the conquest of 539 BC.",
+     "src": "tobd-MedesMediaMedian"
     },
     {
      "h": "Zedekiah’s journey",
-     "t": "A visit to Babylon in his fourth year."
+     "t": "A visit to Babylon in his fourth year.",
+     "src": "tobd-Zedekiah"
     }
    ],
    "customs": [
     {
      "h": "Sign-acts",
-     "t": "Jeremiah’s last, carried out by another on his behalf."
+     "t": "Jeremiah’s last, carried out by another on his behalf.",
+     "src": "tobd-Sign"
     },
     {
      "h": "Royal feasts",
-     "t": "Babylon fell during a festival."
+     "t": "Babylon fell during a festival.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     },
     {
      "h": "Threshing floors",
-     "t": "Babylon will be trodden like a threshing floor at harvest (v.33)."
+     "t": "Babylon will be trodden like a threshing floor at harvest (v.33).",
+     "src": "bsb-jeremiah-51"
     }
    ],
    "archaeology": [
     {
      "h": "The Nabonidus Chronicle",
-     "t": "A Babylonian tablet recording that Cyrus’s army entered Babylon without a battle in October 539 BC."
+     "t": "A Babylonian tablet recording that Cyrus’s army entered Babylon without a battle in October 539 BC.",
+     "src": "wiki-Nabonidus_Chronicle"
     },
     {
      "h": "The Processional Way",
-     "t": "The sacred street of Babylon, uncovered by excavators, with its walls of glazed brick."
+     "t": "The sacred street of Babylon, uncovered by excavators, with its walls of glazed brick.",
+     "src": "wiki-Ishtar_Gate"
     }
    ],
    "discussion": "Jeremiah sent Babylon’s sentence into Babylon while it ruled the world. What gives a person that kind of confidence in God’s word?",
@@ -453,6 +460,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Iraq._Babylon_%27the_great.%27_Various_views_of_the_crumbling_ruins._The_Via_Sacra_LOC_matpc.16076.jpg",
    "caption": "The ruins of Babylon in 1932, with the excavated Processional Way (Matson Collection). Seraiah was to sink Jeremiah’s scroll in the river here and say, “In the same way Babylon will sink and never rise again” (Jeremiah 51:64).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-51",
+   "timelineBible": "bsb-jeremiah-51",
+   "setting": "tobd-JeremiahBookof",
+   "custom": "tobd-Baruch"
   }
  }
 }

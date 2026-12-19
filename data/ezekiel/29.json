@@ -168,25 +168,30 @@
    "history": [
     {
      "h": "Pharaoh Hophra",
-     "t": "Hophra (Apries, 589-570 BC) sent an army that briefly lifted the siege of Jerusalem in 588 BC (Jeremiah 37:5-8)."
+     "t": "Hophra (Apries, 589-570 BC) sent an army that briefly lifted the siege of Jerusalem in 588 BC (Jeremiah 37:5-8).",
+     "src": "tobd-Hophra"
     },
     {
      "h": "Babylon and Egypt",
-     "t": "A Babylonian text records a campaign by Nebuchadnezzar against Egypt in his 37th year (568/567 BC)."
+     "t": "A Babylonian text records a campaign by Nebuchadnezzar against Egypt in his 37th year (568/567 BC).",
+     "src": "tobd-BabylonBabylonia"
     }
    ],
    "customs": [
     {
      "h": "Pharaoh and the Nile",
-     "t": "Pharaohs were praised as lords of the river that gave Egypt life."
+     "t": "Pharaohs were praised as lords of the river that gave Egypt life.",
+     "src": "tobd-NileRiver"
     },
     {
      "h": "Crocodile hunting",
-     "t": "Crocodiles were caught with hooks and dragged ashore."
+     "t": "Crocodiles were caught with hooks and dragged ashore.",
+     "src": "tobd-Hunting"
     },
     {
      "h": "Soldiers’ wages",
-     "t": "Armies were paid with plunder."
+     "t": "Armies were paid with plunder.",
+     "src": "tobd-Wages"
     }
    ],
    "archaeology": [
@@ -290,6 +295,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nile_crocodile_head.jpg",
    "caption": "A Nile crocodile. Ezekiel pictures Pharaoh as a great monster in the river, to be dragged out like a crocodile: “But I will put hooks in your jaws” (Ezekiel 29:4).",
    "credit": "Photo: Leigh Bedford, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-29",
+   "timelineBible": "bsb-ezekiel-29",
+   "setting": "tobd-EzekielBookof",
+   "custom": "bsb-ezekiel-29"
   }
  }
 }

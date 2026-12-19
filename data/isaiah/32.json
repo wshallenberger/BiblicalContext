@@ -164,7 +164,8 @@
    "history": [
     {
      "h": "Hezekiah’s reign",
-     "t": "Isaiah hoped for justice under a king who trusted God."
+     "t": "Isaiah hoped for justice under a king who trusted God.",
+     "src": "tobd-Hezekiah"
     },
     {
      "h": "The invasion of 701 BC",
@@ -174,11 +175,13 @@
    "customs": [
     {
      "h": "Shade in the desert",
-     "t": "A great rock is the only shelter from the sun."
+     "t": "A great rock is the only shelter from the sun.",
+     "src": "tobd-Desert"
     },
     {
      "h": "Sackcloth",
-     "t": "Rough cloth worn around the waist in mourning."
+     "t": "Rough cloth worn around the waist in mourning.",
+     "src": "tobd-Sackcloth"
     }
    ],
    "archaeology": [
@@ -254,6 +257,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Panorama_of_the_Judean_Wilderness.jpg",
    "caption": "The Judean Wilderness east of Jerusalem, bare hills falling toward the Dead Sea. Isaiah’s righteous rulers will be “like streams of water in a dry land, like the shadow of a great rock in an arid land” (Isaiah 32:2).",
    "credit": "Photo: Ian Scott, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-32",
+   "timelineBible": "bsb-isaiah-32",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-isaiah-1"
   }
  }
 }

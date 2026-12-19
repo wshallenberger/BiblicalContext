@@ -168,31 +168,37 @@
     },
     {
      "h": "Locust plagues",
-     "t": "Swarms struck Palestine in many centuries, including a terrible one in 1915."
+     "t": "Swarms struck Palestine in many centuries, including a terrible one in 1915.",
+     "src": "tobd-PlaguesuponEgypt"
     }
    ],
    "customs": [
     {
      "h": "Sackcloth",
-     "t": "Rough goat-hair cloth worn to mourn and repent."
+     "t": "Rough goat-hair cloth worn to mourn and repent.",
+     "src": "tobd-Sackcloth"
     },
     {
      "h": "Solemn assembly",
-     "t": "The whole people gathered at the temple to pray."
+     "t": "The whole people gathered at the temple to pray.",
+     "src": "tobd-MountofAssembly"
     },
     {
      "h": "Daily offerings",
-     "t": "Grain and wine offered morning and evening."
+     "t": "Grain and wine offered morning and evening.",
+     "src": "tobd-OfferingsandSacrifices"
     }
    ],
    "archaeology": [
     {
      "h": "1915 plague",
-     "t": "Photographs from Jerusalem record a swarm that stripped the land as Joel describes."
+     "t": "Photographs from Jerusalem record a swarm that stripped the land as Joel describes.",
+     "src": "tobd-Plague"
     },
     {
      "h": "Gezer Calendar",
-     "t": "A 10th-century BC farming calendar lists the months of grain, vine and summer fruit."
+     "t": "A 10th-century BC farming calendar lists the months of grain, vine and summer fruit.",
+     "src": "tobd-CalendarsAncientandModern"
     }
    ],
    "discussion": "Joel tells the elders, “Tell it to your children; let your children tell it to their children” (v.3). What hard experience has taught me something I should pass on?",
@@ -260,6 +266,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Schistocerca_gregaria_swarm.jpg",
    "caption": "Desert locusts settled on a bush near the Red Sea coast of Sudan (2007). A swarm strips every green thing it lands on. “It has laid waste My grapevine and splintered My fig tree” (Joel 1:7).",
    "credit": "Photo: ChriKo, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JoelBookof",
+   "audience": "tobd-JoelBookof",
+   "timelineImmediate": "bsb-joel-1",
+   "timelineBible": "bsb-joel-1",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-chronicles-20"
   }
  }
 }

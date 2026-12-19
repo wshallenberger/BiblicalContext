@@ -180,31 +180,37 @@
    "history": [
     {
      "h": "Jehoiakim’s accession",
-     "t": "Pharaoh Neco put him on the throne in 609 BC."
+     "t": "Pharaoh Neco put him on the throne in 609 BC.",
+     "src": "tobd-Jehoiakim"
     },
     {
      "h": "Micah",
-     "t": "Prophesied under Hezekiah, about 700 BC."
+     "t": "Prophesied under Hezekiah, about 700 BC.",
+     "src": "tobd-MicahPerson"
     }
    ],
    "customs": [
     {
      "h": "Trials at the gate",
-     "t": "Officials sat as judges with the people looking on."
+     "t": "Officials sat as judges with the people looking on.",
+     "src": "tobd-CourtsandTrials"
     },
     {
      "h": "Precedent",
-     "t": "Elders cited earlier cases."
+     "t": "Elders cited earlier cases.",
+     "src": "bsb-jeremiah-26"
     },
     {
      "h": "Extradition",
-     "t": "Judah, a vassal of Egypt at the time, could ask for a fugitive."
+     "t": "Judah, a vassal of Egypt at the time, could ask for a fugitive.",
+     "src": "bsb-jeremiah-26"
     }
    ],
    "archaeology": [
     {
      "h": "The Shaphan family",
-     "t": "A sealing from the City of David reads ‘Gemaryahu son of Shaphan,’ the name of Ahikam’s brother (36:10)."
+     "t": "A sealing from the City of David reads ‘Gemaryahu son of Shaphan,’ the name of Ahikam’s brother (36:10).",
+     "src": "tobd-Shaphan"
     },
     {
      "h": "A First Temple model",
@@ -301,6 +307,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Model_of_Jerusalem_during_the_First_Temple_period_-_Temple_Mount.jpg",
    "caption": "A model of Jerusalem in the First Temple period, showing the temple and its courts (Bible Lands Museum, Jerusalem). “Stand in the courtyard of the house of the LORD and speak all the words I have commanded you to speak to all the cities of Judah who come to worship there” (Jeremiah 26:2).",
    "credit": "Photo: Tombah, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-26",
+   "timelineBible": "bsb-jeremiah-26",
+   "setting": "tobd-JeremiahBookof",
+   "custom": "bsb-micah-3"
   }
  }
 }

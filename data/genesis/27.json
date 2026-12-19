@@ -268,27 +268,32 @@
    "history": [
     {
      "h": "Deathbed words",
-     "t": "A father’s final blessing passed on the family’s leadership."
+     "t": "A father’s final blessing passed on the family’s leadership.",
+     "src": "bsb-genesis-27"
     },
     {
      "h": "Edom and Israel",
-     "t": "Esau’s blessing looks ahead to Edom under Israel and breaking free."
+     "t": "Esau’s blessing looks ahead to Edom under Israel and breaking free.",
+     "src": "tobd-EdomEdomites"
     }
    ],
    "customs": [
     {
      "h": "Game and a meal",
-     "t": "A shared meal came before a solemn blessing."
+     "t": "A shared meal came before a solemn blessing.",
+     "src": "bsb-genesis-27"
     },
     {
      "h": "Firstborn",
-     "t": "The eldest son normally received the double share and the blessing."
+     "t": "The eldest son normally received the double share and the blessing.",
+     "src": "tobd-Firstborn"
     }
    ],
    "archaeology": [
     {
      "h": "Nuzi tablets",
-     "t": "A court upheld a son’s claim based on his father’s deathbed blessing."
+     "t": "A court upheld a son’s claim based on his father’s deathbed blessing.",
+     "src": "tobd-NuziNuziTablets"
     },
     {
      "h": "Goat hair",
@@ -354,7 +359,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Israel-2013-Ein_Avdat_02.jpg",
    "caption": "The canyon of Ein Avdat in the Negev, the dry south country where Abraham’s family moved between wells and springs, and where Hagar met the angel by “the spring along the road to Shur” (Genesis 16:7).",
-   "credit": "Godot13 / Wikimedia Commons"
+   "credit": "Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-27",
+   "timelineBible": "bsb-genesis-27",
+   "setting": "tobd-Beersheba",
+   "custom": "bsb-genesis-27"
   }
  }
 }

@@ -152,35 +152,42 @@
    "history": [
     {
      "h": "The twenty-third of Sivan",
-     "t": "Two months and ten days after Haman’s decree."
+     "t": "Two months and ten days after Haman’s decree.",
+     "src": "bsb-esther-8"
     },
     {
      "h": "Nearly nine months’ notice",
-     "t": "Before the thirteenth of Adar."
+     "t": "Before the thirteenth of Adar.",
+     "src": "bsb-esther-8"
     }
    ],
    "customs": [
     {
      "h": "Irrevocable law",
-     "t": "A decree could be countered, not cancelled."
+     "t": "A decree could be countered, not cancelled.",
+     "src": "bsb-esther-8"
     },
     {
      "h": "Royal couriers",
-     "t": "On horses from the king’s stud."
+     "t": "On horses from the king’s stud.",
+     "src": "bsb-esther-8"
     },
     {
      "h": "Court colours",
-     "t": "Blue, white and purple."
+     "t": "Blue, white and purple.",
+     "src": "bsb-esther-8"
     }
    ],
    "archaeology": [
     {
      "h": "The Royal Road",
-     "t": "From Susa to Sardis, with relay stations a day apart."
+     "t": "From Susa to Sardis, with relay stations a day apart.",
+     "src": "wiki-Royal_Road"
     },
     {
      "h": "The Apadana reliefs",
-     "t": "Show the many peoples of the empire, from India to Ethiopia."
+     "t": "Show the many peoples of the empire, from India to Ethiopia.",
+     "src": "wiki-Apadana"
     }
    ],
    "discussion": "The good news of the second decree had to be carried quickly to everyone under sentence. Who near me still needs to hear the good news?",
@@ -278,6 +285,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Persepolis_stairs_of_the_Apadana_relief.jpg",
    "caption": "Delegations of the empire’s peoples on the stairs of the Apadana at Persepolis (5th century BC). Mordecai’s letters went “to the satraps, governors, and princes of the 127 provinces from India to Cush” (Esther 8:9).",
    "credit": "Photo: Phillip Maiwald, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EstherBookof",
+   "audience": "tobd-EstherBookof",
+   "timelineImmediate": "bsb-esther-8",
+   "timelineBible": "bsb-esther-8",
+   "setting": "tobd-EstherBookof",
+   "custom": "bsb-esther-8"
   }
  }
 }

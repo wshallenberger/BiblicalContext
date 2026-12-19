@@ -200,21 +200,25 @@
    "history": [
     {
      "h": "Og of Bashan",
-     "t": "The last of the Rephaim."
+     "t": "The last of the Rephaim.",
+     "src": "tobd-Bashan"
     },
     {
      "h": "Sixty cities",
-     "t": "Bashan’s fortified towns were taken."
+     "t": "Bashan’s fortified towns were taken.",
+     "src": "bsb-deuteronomy-3"
     }
    ],
    "customs": [
     {
      "h": "Iron",
-     "t": "Iron was rare and valuable in the Late Bronze Age."
+     "t": "Iron was rare and valuable in the Late Bronze Age.",
+     "src": "tobd-Iron"
     },
     {
      "h": "A cubit",
-     "t": "About 45 cm, the length of a forearm."
+     "t": "About 45 cm, the length of a forearm.",
+     "src": "tobd-WeightsandMeasures"
     }
    ],
    "archaeology": [
@@ -224,7 +228,8 @@
     },
     {
      "h": "Rabbah",
-     "t": "Modern Amman, the capital of Jordan."
+     "t": "Modern Amman, the capital of Jordan.",
+     "src": "tobd-RabbahoftheAmmonites"
     }
    ],
    "discussion": "Moses asked God for something good and was told no. How do I respond when God says no to a prayer?",
@@ -331,6 +336,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gamla_Dolmen.jpg",
    "caption": "A dolmen in the Gamla nature reserve on the Golan Heights (2017). Hundreds of these stone tables from the 4th-3rd millennium BC stand in old Bashan. Some have wondered whether Og’s famous “bed” (Deuteronomy 3:11) was a structure like this.",
    "credit": "Photo: שועל, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-3",
+   "timelineBible": "bsb-deuteronomy-3",
+   "setting": "tobd-DeuteronomyBookof",
+   "custom": "bsb-deuteronomy-3"
   }
  }
 }

@@ -109,27 +109,32 @@
    "history": [
     {
      "h": "Lament psalms",
-     "t": "The most common kind of psalm."
+     "t": "The most common kind of psalm.",
+     "src": "tobd-PsalmsBookof"
     },
     {
      "h": "Enemies",
-     "t": "David’s foes waited for his fall."
+     "t": "David’s foes waited for his fall.",
+     "src": "bsb-psalms-13"
     }
    ],
    "customs": [
     {
      "h": "Lament pattern",
-     "t": "Complaint, request, trust."
+     "t": "Complaint, request, trust.",
+     "src": "bsb-psalms-13"
     },
     {
      "h": "Bright eyes",
-     "t": "A sign of life and strength."
+     "t": "A sign of life and strength.",
+     "src": "bsb-psalms-13"
     }
    ],
    "archaeology": [
     {
      "h": "Tomb inscriptions",
-     "t": "Judean burial caves near Jerusalem carry prayers and blessings scratched on their walls."
+     "t": "Judean burial caves near Jerusalem carry prayers and blessings scratched on their walls.",
+     "src": "tobd-Inscriptions"
     },
     {
      "h": "Lyres",
@@ -196,6 +201,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/One_of_the_oldest_olive_trees_in_the_Garden_of_Gethsemane..jpg",
    "caption": "An ancient olive tree in the Garden of Gethsemane, at the foot of the Mount of Olives in Jerusalem. Farming pictures of trees, fields, vineyards and harvests run all through Proverbs.",
    "credit": "Photo: Bogdan Kosar, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-13",
+   "timelineBible": "bsb-psalms-13",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-1-samuel-14"
   }
  }
 }

@@ -188,25 +188,30 @@
    "history": [
     {
      "h": "Judah’s neighbours",
-     "t": "Egypt, Edom, Ammon and Moab shared the fate of the region under Babylon."
+     "t": "Egypt, Edom, Ammon and Moab shared the fate of the region under Babylon.",
+     "src": "bsb-jeremiah-9"
     },
     {
      "h": "A society of lies",
-     "t": "Jeremiah describes trust broken at every level."
+     "t": "Jeremiah describes trust broken at every level.",
+     "src": "bsb-jeremiah-9"
     }
    ],
    "customs": [
     {
      "h": "Mourning women",
-     "t": "Hired to lead laments."
+     "t": "Hired to lead laments.",
+     "src": "tobd-Mourning"
     },
     {
      "h": "Desert lodges",
-     "t": "Simple shelters for caravans."
+     "t": "Simple shelters for caravans.",
+     "src": "tobd-Desert"
     },
     {
      "h": "Circumcision",
-     "t": "Practised by several peoples of the region."
+     "t": "Practised by several peoples of the region.",
+     "src": "tobd-Circumcision"
     }
    ],
    "archaeology": [
@@ -216,7 +221,8 @@
     },
     {
      "h": "Judean desert",
-     "t": "The wilderness begins within sight of Jerusalem and Anathoth."
+     "t": "The wilderness begins within sight of Jerusalem and Anathoth.",
+     "src": "wiki-Judaean_Desert"
     }
    ],
    "discussion": "Which of the three, wisdom, strength or wealth, am I most tempted to boast in? What would it look like to boast in knowing God?",
@@ -285,6 +291,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Judea_1_by_David_Shankbone.jpg",
    "caption": "Bare hills of the Judean desert, which begins just east of Jerusalem and Anathoth. “If only I had a traveler’s lodge in the wilderness, I would abandon my people and depart from them” (Jeremiah 9:2).",
    "credit": "David Shankbone, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-9",
+   "timelineBible": "bsb-jeremiah-9",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-jeremiah-9"
   }
  }
 }

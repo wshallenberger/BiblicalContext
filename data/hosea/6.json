@@ -128,25 +128,30 @@
    "history": [
     {
      "h": "Pekah’s coup",
-     "t": "Pekah murdered Pekahiah with fifty men of Gilead about 740 BC (2 Kings 15:25)."
+     "t": "Pekah murdered Pekahiah with fifty men of Gilead about 740 BC (2 Kings 15:25).",
+     "src": "tobd-Pekah"
     },
     {
      "h": "Gilead lost",
-     "t": "Tiglath-pileser took Gilead and Galilee in 733 BC (2 Kings 15:29)."
+     "t": "Tiglath-pileser took Gilead and Galilee in 733 BC (2 Kings 15:29).",
+     "src": "bsb-2-kings-15"
     }
    ],
    "customs": [
     {
      "h": "Early and late rains",
-     "t": "The two rainy seasons of Israel."
+     "t": "The two rainy seasons of Israel.",
+     "src": "tobd-LatterRain"
     },
     {
      "h": "Burnt offerings",
-     "t": "Whole animals burned on the altar."
+     "t": "Whole animals burned on the altar.",
+     "src": "tobd-OfferingsandSacrifices"
     },
     {
      "h": "Cities of refuge",
-     "t": "Shechem was a refuge city (Joshua 20:7)."
+     "t": "Shechem was a refuge city (Joshua 20:7).",
+     "src": "tobd-CitiesofRefuge"
     }
    ],
    "archaeology": [
@@ -156,7 +161,8 @@
     },
     {
      "h": "Shechem",
-     "t": "Tell Balata near Nablus preserves the gates and temple of ancient Shechem."
+     "t": "Tell Balata near Nablus preserves the gates and temple of ancient Shechem.",
+     "src": "tobd-ShechemTowerof"
     }
    ],
    "discussion": "God says Israel’s loyalty is “like a morning mist” (v.4). What would make my love for God last beyond the morning?",
@@ -226,6 +232,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dew_drops_on_blade_of_grass_in_the_morning.jpg",
    "caption": "Morning dew on grass. It vanishes as soon as the sun rises. “For your loyalty is like a morning mist, like the early dew that vanishes” (Hosea 6:4).",
    "credit": "Photo: Massimo brizzi, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-HoseaBookof",
+   "audience": "tobd-HoseaBookof",
+   "timelineImmediate": "bsb-hosea-6",
+   "timelineBible": "bsb-hosea-6",
+   "setting": "tobd-Samaria",
+   "custom": "bsb-2-kings-15"
   }
  }
 }

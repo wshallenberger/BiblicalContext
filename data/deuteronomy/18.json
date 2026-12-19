@@ -172,31 +172,37 @@
    "history": [
     {
      "h": "Horeb",
-     "t": "The people asked Moses to hear God for them."
+     "t": "The people asked Moses to hear God for them.",
+     "src": "tobd-MountHoreb"
     },
     {
      "h": "Prophets",
-     "t": "Samuel, Elijah and others spoke for God."
+     "t": "Samuel, Elijah and others spoke for God.",
+     "src": "tobd-ProphetsFalse"
     }
    ],
    "customs": [
     {
      "h": "Reading livers",
-     "t": "Babylonian diviners studied sheep livers."
+     "t": "Babylonian diviners studied sheep livers.",
+     "src": "tobd-Liver"
     },
     {
      "h": "Mediums",
-     "t": "Some claimed to call up the dead."
+     "t": "Some claimed to call up the dead.",
+     "src": "bsb-deuteronomy-18"
     }
    ],
    "archaeology": [
     {
      "h": "Liver models",
-     "t": "Clay liver models for diviners come from Babylon and Hazor."
+     "t": "Clay liver models for diviners come from Babylon and Hazor.",
+     "src": "tobd-Liver"
     },
     {
      "h": "Tophet at Carthage",
-     "t": "Urns there are linked by many to child sacrifice."
+     "t": "Urns there are linked by many to child sacrifice.",
+     "src": "wiki-Carthage_tophet"
     }
    ],
    "discussion": "Israel was to listen to God’s prophet, not seek secret knowledge. Where do I go for guidance when I am anxious about the future?",
@@ -268,6 +274,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rome-Basilique_San_Pietro_in_Vincoli-Moise_MichelAnge.jpg",
    "caption": "Michelangelo’s Moses (1513-15, San Pietro in Vincoli, Rome). Moses promised, “The LORD your God will raise up for you a prophet like me from among your brothers” (Deuteronomy 18:15).",
    "credit": "Photo: Jean-Christophe Benoist, CC BY 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-18",
+   "timelineBible": "bsb-deuteronomy-18",
+   "setting": "tobd-DeuteronomyBookof",
+   "custom": "bsb-1-samuel-28"
   }
  }
 }

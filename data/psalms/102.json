@@ -197,21 +197,25 @@
    "history": [
     {
      "h": "Jerusalem in ruins",
-     "t": "After 586 BC."
+     "t": "After 586 BC.",
+     "src": "tobd-Mizpah"
     },
     {
      "h": "The appointed time",
-     "t": "The return under Cyrus."
+     "t": "The return under Cyrus.",
+     "src": "tobd-Zerubbabel"
     }
    ],
    "customs": [
     {
      "h": "Ashes and fasting",
-     "t": "Signs of mourning."
+     "t": "Signs of mourning.",
+     "src": "tobd-Ashes"
     },
     {
      "h": "Birds of the ruins",
-     "t": "Pictures of desolation."
+     "t": "Pictures of desolation.",
+     "src": "tobd-Birds"
     }
    ],
    "archaeology": [
@@ -221,7 +225,8 @@
     },
     {
      "h": "The Cyrus Cylinder",
-     "t": "Records Cyrus’ policy of letting peoples return home."
+     "t": "Records Cyrus’ policy of letting peoples return home.",
+     "src": "tobd-CyrusCylinder"
     }
    ],
    "discussion": "The psalmist’s days are “like smoke” (v.3), but God’s years “will never end” (v.27). How does God’s unchanging nature help me when my own life feels fragile?",
@@ -284,6 +289,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Judea_1_by_David_Shankbone.jpg",
    "caption": "The bare Judean wilderness. “I am like a desert owl, like an owl among the ruins” (Psalm 102:6).",
    "credit": "David Shankbone, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-102",
+   "timelineBible": "bsb-psalms-102",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-isaiah-34"
   }
  }
 }

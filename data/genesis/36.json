@@ -256,21 +256,25 @@
    "history": [
     {
      "h": "Edom",
-     "t": "A people later ruled from Bozrah, often at war with Israel."
+     "t": "A people later ruled from Bozrah, often at war with Israel.",
+     "src": "tobd-EdomEdomites"
     },
     {
      "h": "Amalek",
-     "t": "A grandson of Esau gives his name to a desert people."
+     "t": "A grandson of Esau gives his name to a desert people.",
+     "src": "tobd-AmalekAmalekites"
     }
    ],
    "customs": [
     {
      "h": "Chiefs and kings",
-     "t": "Clan chiefs first, then kings who did not inherit the throne."
+     "t": "Clan chiefs first, then kings who did not inherit the throne.",
+     "src": "tobd-KingsBooksofFirstandSecond"
     },
     {
      "h": "Toledot",
-     "t": "Each family history begins, “This is the account of…”"
+     "t": "Each family history begins, “This is the account of…”",
+     "src": "bsb-genesis-36"
     }
    ],
    "archaeology": [
@@ -341,12 +345,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hendrick_ter_Brugghen_-_Esau_Selling_His_Birthright_-_WGA22163.jpg",
    "caption": "Esau Selling His Birthright, by Hendrick ter Brugghen (about 1625, Thyssen-Bornemisza Museum, Madrid). “Jacob gave some bread and lentil stew to Esau, who ate and drank and then got up and went away. Thus Esau despised his birthright” (Genesis 25:34).",
-   "credit": "Hendrick ter Brugghen (about 1625) / Wikimedia Commons"
+   "credit": "Hendrick ter Brugghen (about 1625), public domain / Wikimedia Commons"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Petra_in_Transjordan._Mountains_of_Edom_and_the_%27Arabah_Plain_LOC_matpc.01688.jpg",
    "caption": "The mountains of Edom above the Arabah plain near Petra, photographed by the American Colony photographers (Matson Collection, early 20th century). “So Esau (that is, Edom) settled in the area of Mount Seir” (Genesis 36:8).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-36",
+   "timelineBible": "bsb-genesis-36",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-genesis-36"
   }
  }
 }

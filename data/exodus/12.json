@@ -288,27 +288,32 @@
    "history": [
     {
      "h": "A new year",
-     "t": "Israel’s religious calendar begins in the spring month of the exodus."
+     "t": "Israel’s religious calendar begins in the spring month of the exodus.",
+     "src": "bsb-exodus-12"
     },
     {
      "h": "430 years",
-     "t": "The stay in Egypt is counted from Jacob’s arrival."
+     "t": "The stay in Egypt is counted from Jacob’s arrival.",
+     "src": "bsb-exodus-12"
     }
    ],
    "customs": [
     {
      "h": "Hyssop",
-     "t": "A bushy herb used to dab and sprinkle liquids."
+     "t": "A bushy herb used to dab and sprinkle liquids.",
+     "src": "bsb-exodus-12"
     },
     {
      "h": "Leaven",
-     "t": "A lump of old dough raised each new batch."
+     "t": "A lump of old dough raised each new batch.",
+     "src": "tobd-Leaven"
     }
    ],
    "archaeology": [
     {
      "h": "Samaritan Passover",
-     "t": "Samaritans still sacrifice lambs on Mount Gerizim each spring."
+     "t": "Samaritans still sacrifice lambs on Mount Gerizim each spring.",
+     "src": "tobd-Samaritans"
     },
     {
      "h": "Kneading troughs",
@@ -396,6 +401,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Samaritan_Passover_on_Mt._Gerizim._Samaritan_family_eating_the_sacrifice._LOC_matpc.01862.jpg",
    "caption": "A Samaritan family eating the Passover lamb on Mount Gerizim, about 1900 (Matson Collection). The Samaritans still sacrifice and eat the Passover each spring, much as Exodus 12 describes: roasted, with bitter herbs, in haste.",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-12",
+   "timelineBible": "bsb-exodus-12",
+   "setting": "tobd-ExodusBookof",
+   "custom": "bsb-leviticus-14"
   }
  }
 }

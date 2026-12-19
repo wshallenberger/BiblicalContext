@@ -172,35 +172,42 @@
    "history": [
     {
      "h": "The fall of Jerusalem",
-     "t": "After a siege of about eighteen months, the Babylonians broke into the city in 586 BC and burned the temple a month later (2 Kings 25:1-9)."
+     "t": "After a siege of about eighteen months, the Babylonians broke into the city in 586 BC and burned the temple a month later (2 Kings 25:1-9).",
+     "src": "tobd-Jerusalem"
     },
     {
      "h": "Exile",
-     "t": "Many survivors were marched to Babylon; the poorest were left to farm the land (2 Kings 25:11-12)."
+     "t": "Many survivors were marched to Babylon; the poorest were left to farm the land (2 Kings 25:11-12).",
+     "src": "bsb-2-kings-25"
     }
    ],
    "customs": [
     {
      "h": "Funeral songs",
-     "t": "Professional mourners and family sang laments for the dead, often in the limping qinah rhythm."
+     "t": "Professional mourners and family sang laments for the dead, often in the limping qinah rhythm.",
+     "src": "tobd-FuneralCustoms"
     },
     {
      "h": "The city as a daughter",
-     "t": "Prophets called a city or nation ‘the daughter of Zion’ or ‘the daughter of Babylon.’"
+     "t": "Prophets called a city or nation ‘the daughter of Zion’ or ‘the daughter of Babylon.’",
+     "src": "tobd-ZionDaughterof"
     },
     {
      "h": "Appointed feasts",
-     "t": "Pilgrims had come up to Jerusalem three times a year; now the roads are empty."
+     "t": "Pilgrims had come up to Jerusalem three times a year; now the roads are empty.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     }
    ],
    "archaeology": [
     {
      "h": "Alphabetic acrostics",
-     "t": "The Hebrew alphabet was taught in order: abecedaries scratched on pottery from the time of the kings have been found in Israel and Judah."
+     "t": "The Hebrew alphabet was taught in order: abecedaries scratched on pottery from the time of the kings have been found in Israel and Judah.",
+     "src": "wiki-Acrostic"
     },
     {
      "h": "The Babylonian Chronicles",
-     "t": "Clay tablets in the British Museum record Nebuchadnezzar’s campaigns against Judah."
+     "t": "Clay tablets in the British Museum record Nebuchadnezzar’s campaigns against Judah.",
+     "src": "wiki-Babylonian_Chronicles"
     }
    ],
    "discussion": "“Is this nothing to you, all you who pass by?” (v.12). When someone near me is grieving, do I stop, or do I pass by?",
@@ -294,6 +301,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tisha_B%27Av_at_the_Wailing_Wall_(2820000904).jpg",
    "caption": "Crowds at the Western Wall in Jerusalem on the night of Tisha B’Av (2008), when Lamentations is read for the destruction of the temple. “She weeps aloud in the night, with tears upon her cheeks” (Lamentations 1:2).",
    "credit": "Photo: upyernoz, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-LamentationsBookof",
+   "audience": "tobd-LamentationsBookof",
+   "timelineImmediate": "bsb-lamentations-1",
+   "timelineBible": "bsb-lamentations-1",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-lamentations-1"
   }
  }
 }

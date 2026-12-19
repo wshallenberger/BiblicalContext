@@ -196,27 +196,32 @@
    "history": [
     {
      "h": "Goshen",
-     "t": "Grazing land in the eastern delta, on the road from Canaan."
+     "t": "Grazing land in the eastern delta, on the road from Canaan.",
+     "src": "tobd-Goshen"
     },
     {
      "h": "Wagons",
-     "t": "Egyptian carts proved the story to Jacob."
+     "t": "Egyptian carts proved the story to Jacob.",
+     "src": "bsb-genesis-45"
     }
    ],
    "customs": [
     {
      "h": "Weeping",
-     "t": "Joseph weeps openly before his brothers; before, he hid his tears."
+     "t": "Joseph weeps openly before his brothers; before, he hid his tears.",
+     "src": "tobd-OakofWeeping"
     },
     {
      "h": "Gifts of clothing",
-     "t": "Changes of clothes were gifts of honor."
+     "t": "Changes of clothes were gifts of honor.",
+     "src": "tobd-ClothandClothManufacturing"
     }
    ],
    "archaeology": [
     {
      "h": "Eastern delta",
-     "t": "Excavations at Tell el-Dab’a found a large population from Canaan in the Middle Bronze Age."
+     "t": "Excavations at Tell el-Dab’a found a large population from Canaan in the Middle Bronze Age.",
+     "src": "wiki-Nile_Delta"
     },
     {
      "h": "Egyptian carts",
@@ -294,6 +299,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/On_the_Nile_River_near_Luxor_Egypt_-_panoramio.jpg",
    "caption": "The Nile near Luxor. Egypt’s harvests rose and fell with the river’s yearly flood, and Pharaoh dreamed he was “standing on the bank of the Nile” when seven cows came up out of it (Genesis 41:17-18).",
    "credit": "Photo: The Erica Chang, CC BY 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-45",
+   "timelineBible": "bsb-genesis-45",
+   "setting": "tobd-GenesisBookof",
+   "custom": "tobd-Goshen"
   }
  }
 }

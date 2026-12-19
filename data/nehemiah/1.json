@@ -128,35 +128,42 @@
    "history": [
     {
      "h": "The twentieth year of Artaxerxes I",
-     "t": "446-445 BC."
+     "t": "446-445 BC.",
+     "src": "tobd-Artaxerxes"
     },
     {
      "h": "Ninety years after the first return",
-     "t": "Jerusalem still without walls."
+     "t": "Jerusalem still without walls.",
+     "src": "bsb-nehemiah-1"
     }
    ],
    "customs": [
     {
      "h": "The cupbearer",
-     "t": "Trusted with the king’s wine and his life."
+     "t": "Trusted with the king’s wine and his life.",
+     "src": "bsb-nehemiah-1"
     },
     {
      "h": "Fasting and mourning",
-     "t": "Sitting down, weeping, going without food."
+     "t": "Sitting down, weeping, going without food.",
+     "src": "tobd-Mourning"
     },
     {
      "h": "City walls",
-     "t": "A city’s safety and honour."
+     "t": "A city’s safety and honour.",
+     "src": "bsb-nehemiah-1"
     }
    ],
    "archaeology": [
     {
      "h": "Susa",
-     "t": "The palace of Darius, with its glazed brick friezes, has been excavated."
+     "t": "The palace of Darius, with its glazed brick friezes, has been excavated.",
+     "src": "tobd-Susa"
     },
     {
      "h": "Persian court reliefs",
-     "t": "Show attendants with towels and cups behind the king."
+     "t": "Show attendants with towels and cups behind the king.",
+     "src": "wiki-Persian_art"
     }
    ],
    "discussion": "Nehemiah prayed for days before he acted. What burden have I rushed to fix that I first need to pray about?",
@@ -227,6 +234,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shush_Castle_and_the_ruins_of_the_ancient_city_of_Susa_03.jpg",
    "caption": "The mound of ancient Susa in south-west Iran, with the castle built by French archaeologists in the 1890s. Susa was a winter capital of the Persian kings, where Nehemiah “was the cupbearer to the king” (Nehemiah 1:11).",
    "credit": "Photo: Ninaras, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NehemiahBookof",
+   "audience": "tobd-NehemiahBookof",
+   "timelineImmediate": "bsb-nehemiah-1",
+   "timelineBible": "bsb-nehemiah-1",
+   "setting": "tobd-NehemiahBookof",
+   "custom": "bsb-ezra-4"
   }
  }
 }

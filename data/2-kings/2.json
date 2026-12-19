@@ -184,35 +184,42 @@
    "history": [
     {
      "h": "About 852 BC",
-     "t": "Elijah’s ministry ends; Elisha’s begins."
+     "t": "Elijah’s ministry ends; Elisha’s begins.",
+     "src": "tobd-Elijah"
     },
     {
      "h": "Schools of prophets",
-     "t": "Communities at Bethel, Jericho and Gilgal."
+     "t": "Communities at Bethel, Jericho and Gilgal.",
+     "src": "tobd-ProphetProphetess"
     }
    ],
    "customs": [
     {
      "h": "The double portion",
-     "t": "The heir’s share."
+     "t": "The heir’s share.",
+     "src": "bsb-2-kings-2"
     },
     {
      "h": "The mantle",
-     "t": "The prophet’s sign of office."
+     "t": "The prophet’s sign of office.",
+     "src": "bsb-2-kings-2"
     },
     {
      "h": "Salt",
-     "t": "Used to purify and to seal."
+     "t": "Used to purify and to seal.",
+     "src": "tobd-CovenantofSalt"
     }
    ],
    "archaeology": [
     {
      "h": "Elisha’s Spring",
-     "t": "Ein es-Sultan at Tell es-Sultan, ancient Jericho."
+     "t": "Ein es-Sultan at Tell es-Sultan, ancient Jericho.",
+     "src": "tobd-Elisha"
     },
     {
      "h": "Jericho’s oasis",
-     "t": "Watered by the spring since the Stone Age."
+     "t": "Watered by the spring since the Stone Age.",
+     "src": "tobd-Jericho"
     }
    ],
    "discussion": "Elisha would not leave Elijah, and asked for the most a disciple could ask (vv.6, 9). What am I asking God for, and am I willing to stay close to receive it?",
@@ -335,6 +342,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jericho_-_Elisha%27s_Fountain1.jpg",
    "caption": "Elisha’s Spring (Ein es-Sultan) at Jericho (2012). Elisha threw salt into the spring and said, “I have healed this water” (2 Kings 2:21); it still waters the oasis.",
    "credit": "Photo: Tamar Hayardeni, CC BY 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-kings-2",
+   "timelineBible": "bsb-2-kings-2",
+   "setting": "tobd-Jericho",
+   "custom": "bsb-deuteronomy-21"
   }
  }
 }

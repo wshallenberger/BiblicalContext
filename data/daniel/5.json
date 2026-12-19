@@ -208,35 +208,42 @@
    "history": [
     {
      "h": "Nabonidus and Belshazzar",
-     "t": "Nabonidus (556-539 BC) left Belshazzar in charge of Babylon for about ten years."
+     "t": "Nabonidus (556-539 BC) left Belshazzar in charge of Babylon for about ten years.",
+     "src": "tobd-Belshazzar"
     },
     {
      "h": "The fall of Babylon",
-     "t": "The Nabonidus Chronicle says Cyrus’s army entered Babylon without a battle in October 539 BC."
+     "t": "The Nabonidus Chronicle says Cyrus’s army entered Babylon without a battle in October 539 BC.",
+     "src": "tobd-BabylonBabylonia"
     }
    ],
    "customs": [
     {
      "h": "Royal banquets",
-     "t": "Feasts for hundreds or thousands of guests."
+     "t": "Feasts for hundreds or thousands of guests.",
+     "src": "tobd-Banquet"
     },
     {
      "h": "Temple vessels",
-     "t": "Treasures taken as trophies of a god’s defeat."
+     "t": "Treasures taken as trophies of a god’s defeat.",
+     "src": "tobd-Temple"
     },
     {
      "h": "Weights",
-     "t": "Mina, shekel and half-shekel."
+     "t": "Mina, shekel and half-shekel.",
+     "src": "tobd-WeightsandMeasures"
     }
    ],
    "archaeology": [
     {
      "h": "The Nabonidus cylinders",
-     "t": "Cylinders from Ur name ‘Belshazzar, my firstborn son,’ confirming the man once known only from Daniel."
+     "t": "Cylinders from Ur name ‘Belshazzar, my firstborn son,’ confirming the man once known only from Daniel.",
+     "src": "tobd-CyrusCylinder"
     },
     {
      "h": "The Nabonidus Chronicle",
-     "t": "A tablet in the British Museum records that Belshazzar ruled in Babylon while his father was away."
+     "t": "A tablet in the British Museum records that Belshazzar ruled in Babylon while his father was away.",
+     "src": "wiki-Nabonidus_Chronicle"
     }
    ],
    "discussion": "Daniel told Belshazzar, “you have failed to glorify the God who holds in His hand your very breath” (v.23). How would remembering who holds my breath change my day?",
@@ -320,6 +327,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nabonidus%27s_preoccupation_with_the_moon_god_Sin_led_to_building_work_outside_Babylon._This_clay_cylinder_records_the_restoration_of_Sin%27s_ziggurat_at_Ur,_and_also_asks_him_to_protect_Nabonidus_and_his_son,_Belshazzar._From_Ur,_Iraq.jpg",
    "caption": "A clay cylinder of King Nabonidus from Ur (British Museum). It prays for ‘Belshazzar, my firstborn son,’ confirming the ruler once known only from Daniel. “TEKEL means that you have been weighed on the scales and found deficient” (Daniel 5:27).",
    "credit": "Photo: Osama Shukir Muhammed Amin, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DanielBookof",
+   "audience": "tobd-DanielBookof",
+   "timelineImmediate": "bsb-daniel-5",
+   "timelineBible": "bsb-daniel-5",
+   "setting": "tobd-DanielBookof",
+   "custom": "tobd-WeightsandMeasures"
   }
  }
 }

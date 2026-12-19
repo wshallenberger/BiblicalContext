@@ -124,21 +124,25 @@
    "history": [
     {
      "h": "The return from exile",
-     "t": "Many read the chapter as a promise of coming home from Babylon."
+     "t": "Many read the chapter as a promise of coming home from Babylon.",
+     "src": "bsb-isaiah-35"
     },
     {
      "h": "Jesus’ healings",
-     "t": "He pointed to this chapter as His credentials (Matthew 11:5)."
+     "t": "He pointed to this chapter as His credentials (Matthew 11:5).",
+     "src": "tobd-HealHealing"
     }
    ],
    "customs": [
     {
      "h": "Desert flowers",
-     "t": "Winter rain brings a brief blaze of color."
+     "t": "Winter rain brings a brief blaze of color.",
+     "src": "bsb-isaiah-35"
     },
     {
      "h": "Pilgrim roads",
-     "t": "Raised highways kept travelers safe."
+     "t": "Raised highways kept travelers safe.",
+     "src": "bsb-isaiah-35"
     }
    ],
    "archaeology": [
@@ -148,7 +152,8 @@
     },
     {
      "h": "Cisterns",
-     "t": "Plastered pits stored rain for desert travelers."
+     "t": "Plastered pits stored rain for desert travelers.",
+     "src": "tobd-Cistern"
     }
    ],
    "discussion": "“Say to those with anxious hearts: ‘Be strong, do not fear!’” (v.4). Who near me needs those words this week, and how could I say them?",
@@ -240,6 +245,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Red_Anemone_coronaria_at_Nahal_Habsor_Park,_Northwestern_Negev,_Israel.jpg",
    "caption": "Red anemones in flower at Nahal Habsor in the northwestern Negev after the winter rains. “The wilderness and the land will be glad; the desert will rejoice and blossom like a rose” (Isaiah 35:1).",
    "credit": "Photo: Yuvalr, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-35",
+   "timelineBible": "bsb-isaiah-35",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "bsb-isaiah-40"
   }
  }
 }

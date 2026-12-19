@@ -176,35 +176,42 @@
    "history": [
     {
      "h": "En-gedi",
-     "t": "An oasis with springs on the Dead Sea shore, where David hid from Saul (1 Samuel 24:1)."
+     "t": "An oasis with springs on the Dead Sea shore, where David hid from Saul (1 Samuel 24:1).",
+     "src": "tobd-EnGedi"
     },
     {
      "h": "Qumran",
-     "t": "The community of the Dead Sea Scrolls lived by the shore near En-eglaim’s probable site."
+     "t": "The community of the Dead Sea Scrolls lived by the shore near En-eglaim’s probable site.",
+     "src": "tobd-Qumran"
     }
    ],
    "customs": [
     {
      "h": "Measuring water",
-     "t": "Ezekiel wades through rising water."
+     "t": "Ezekiel wades through rising water.",
+     "src": "tobd-WeightsandMeasures"
     },
     {
      "h": "Fishing nets",
-     "t": "Nets spread to dry on the shore."
+     "t": "Nets spread to dry on the shore.",
+     "src": "tobd-EnEglaim"
     },
     {
      "h": "Inheritance for foreigners",
-     "t": "Resident aliens given land like Israelites."
+     "t": "Resident aliens given land like Israelites.",
+     "src": "tobd-Foreigner"
     }
    ],
    "archaeology": [
     {
      "h": "En-gedi",
-     "t": "Excavations at En-gedi found a Chalcolithic temple, a Roman-era synagogue with a mosaic floor, and Iron Age buildings."
+     "t": "Excavations at En-gedi found a Chalcolithic temple, a Roman-era synagogue with a mosaic floor, and Iron Age buildings.",
+     "src": "tobd-EnGedi"
     },
     {
      "h": "Dead Sea salt",
-     "t": "Salt from the Dead Sea was traded across the region in ancient times."
+     "t": "Salt from the Dead Sea was traded across the region in ancient times.",
+     "src": "tobd-DeadSea"
     }
    ],
    "discussion": "“Wherever the river flows, everything will flourish” (v.9). Where do I need the life that flows from God’s presence to reach?",
@@ -298,6 +305,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David_river_waterfall_-_Ein_Gedi_National_Park_(1).jpg",
    "caption": "The waterfall of Nahal David at En-gedi, the oasis on the Dead Sea shore. In Ezekiel’s vision the river from the temple makes even the Dead Sea fresh: “Fishermen will stand by the shore; from En-gedi to En-eglaim they will spread their nets” (Ezekiel 47:10).",
    "credit": "Photo: Radosław Botev, CC BY 3.0 PL / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-47",
+   "timelineBible": "bsb-ezekiel-47",
+   "setting": "tobd-EzekielBookof",
+   "custom": "bsb-ezekiel-47"
   }
  }
 }

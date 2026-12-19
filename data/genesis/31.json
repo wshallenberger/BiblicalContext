@@ -304,31 +304,37 @@
    "history": [
     {
      "h": "Gilead",
-     "t": "The hill country east of the Jordan, later a border between Israel and Aram."
+     "t": "The hill country east of the Jordan, later a border between Israel and Aram.",
+     "src": "tobd-JabeshJabeshGileadPlace"
     },
     {
      "h": "Aram",
-     "t": "Laban is an Aramean; the heap is named in Aramaic and Hebrew."
+     "t": "Laban is an Aramean; the heap is named in Aramaic and Hebrew.",
+     "src": "tobd-AramPerson"
     }
    ],
    "customs": [
     {
      "h": "Household gods",
-     "t": "Small figures kept for protection, perhaps tied to inheritance."
+     "t": "Small figures kept for protection, perhaps tied to inheritance.",
+     "src": "tobd-GodsandGoddesses"
     },
     {
      "h": "Boundary stones",
-     "t": "Heaps and pillars marked treaties and borders."
+     "t": "Heaps and pillars marked treaties and borders.",
+     "src": "bsb-genesis-31"
     }
    ],
    "archaeology": [
     {
      "h": "Teraphim",
-     "t": "Small clay figurines are common finds in houses of the period."
+     "t": "Small clay figurines are common finds in houses of the period.",
+     "src": "tobd-Teraphim"
     },
     {
      "h": "Nuzi tablets",
-     "t": "Some link household gods with the family estate."
+     "t": "Some link household gods with the family estate.",
+     "src": "tobd-NuziNuziTablets"
     }
    ],
    "discussion": "Jacob worked twenty years for a man who kept changing the terms, and said, “God has seen my affliction and the toil of my hands” (v.42). Where do I need to trust that God sees work no one else values?",
@@ -405,6 +411,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Harran_Beehive_houses_195.jpg",
    "caption": "Beehive houses of mud brick at Harran in southeast Turkey (photographed 1997). Abram’s family settled in Haran on the way from Ur (Genesis 11:31), and his servant went back to this region, Aram-naharaim, to find a wife for Isaac (24:10).",
    "credit": "Photo: Dosseman, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-31",
+   "timelineBible": "bsb-genesis-31",
+   "setting": "tobd-GenesisBookof",
+   "custom": "tobd-Teraphim"
   }
  }
 }

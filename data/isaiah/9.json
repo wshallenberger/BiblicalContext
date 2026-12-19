@@ -168,27 +168,32 @@
    "history": [
     {
      "h": "Galilee taken",
-     "t": "Tiglath-pileser III made it an Assyrian province in 732 BC."
+     "t": "Tiglath-pileser III made it an Assyrian province in 732 BC.",
+     "src": "tobd-Galilee"
     },
     {
      "h": "The Way of the Sea",
-     "t": "The coastal and Galilean trade route between Egypt and Damascus."
+     "t": "The coastal and Galilean trade route between Egypt and Damascus.",
+     "src": "tobd-Sea"
     }
    ],
    "customs": [
     {
      "h": "Throne names",
-     "t": "Kings in the region received titles at their crowning."
+     "t": "Kings in the region received titles at their crowning.",
+     "src": "tobd-Throne"
     },
     {
      "h": "Burned boots",
-     "t": "After war, the gear of the defeated army was burned."
+     "t": "After war, the gear of the defeated army was burned.",
+     "src": "bsb-isaiah-9"
     }
    ],
    "archaeology": [
     {
      "h": "Hazor destroyed",
-     "t": "The Galilean city burned by the Assyrians about 732 BC."
+     "t": "The Galilean city burned by the Assyrians about 732 BC.",
+     "src": "tobd-Hazor"
     },
     {
      "h": "Assyrian provinces",
@@ -266,6 +271,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sea_of_Galilee.jpg",
    "caption": "The Sea of Galilee, in the lands of Zebulun and Naphtali. Assyria took Galilee first, in 732 BC, but Isaiah promises that God “will honor the Way of the Sea, beyond the Jordan, Galilee of the nations” (Isaiah 9:1).",
    "credit": "Public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-9",
+   "timelineBible": "bsb-isaiah-9",
+   "setting": "tobd-Galilee",
+   "custom": "tobd-ZebulunPerson"
   }
  }
 }

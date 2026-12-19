@@ -224,6 +224,7 @@
     var body = '<div class="gl-body">';
     (e.t || []).forEach(function (p) { body += '<p class="gl-p">' + esc(p) + '</p>'; });
     if (e.f && e.f.length) body += '<dl class="gl-facts">' + e.f.map(function (x) { return '<div><dt>' + esc(x[0]) + '</dt><dd>' + esc(x[1]) + '</dd></div>'; }).join('') + '</dl>';
+    if (e.src && window.Src) body += Src.line(e.src);
     body += '</div>';
     if (e.s === 'wstudy') body += '<div class="ws" id="wsBox"><p class="gl-sub">Opening the word study…</p></div>';
     else if (e.w && BY['ws-' + e.w]) { var wx = BY['ws-' + e.w]; body += '<button type="button" class="ws-card" data-gl="entry" data-id="' + esc(wx.i) + '"><span class="ws-ck">Word study</span><b>' + esc(wx.n) + '</b><span class="ws-cu">' + esc(wx.u) + '</span><i aria-hidden="true">›</i></button>'; }
@@ -248,6 +249,7 @@
     h += '<div class="gl-foot"><button type="button" class="gl-act alt" data-gl="shelf" data-k="' + e.s + '">More in ' + esc(s.n) + '</button>' +
       (e.g ? '<button type="button" class="gl-act alt" data-gl="shelfgrp" data-k="' + e.s + '" data-g="' + esc(e.g) + '">More: ' + esc(e.g) + '</button>' : '') + '</div></article>';
     $('glMain').innerHTML = h;
+    if (e.src && window.Src) { try { Src.fill($('glMain')); } catch (x) { /* optional */ } }
     if (e.s === 'wstudy') wsFill(e.i.slice(3));
   }
 

@@ -140,35 +140,42 @@
    "history": [
     {
      "h": "Solomon’s estates",
-     "t": "The king held vineyards and lands worked by tenants."
+     "t": "The king held vineyards and lands worked by tenants.",
+     "src": "bsb-song-of-solomon-8"
     },
     {
      "h": "The Song at Passover",
-     "t": "In Jewish tradition the Song is read at Passover as the story of God’s love for Israel."
+     "t": "In Jewish tradition the Song is read at Passover as the story of God’s love for Israel.",
+     "src": "tobd-SongofSolomon"
     }
    ],
    "customs": [
     {
      "h": "Seals",
-     "t": "Worn on a cord or ring and pressed into clay."
+     "t": "Worn on a cord or ring and pressed into clay.",
+     "src": "tobd-Seal"
     },
     {
      "h": "Brothers as guardians",
-     "t": "They shared in arranging a sister’s marriage."
+     "t": "They shared in arranging a sister’s marriage.",
+     "src": "tobd-Brother"
     },
     {
      "h": "Tenant vineyards",
-     "t": "Leased for a share or a fixed payment."
+     "t": "Leased for a share or a fixed payment.",
+     "src": "tobd-VinesVineyard"
     }
    ],
    "archaeology": [
     {
      "h": "Hebrew seals",
-     "t": "Hundreds of name seals and clay sealings of the 8th-6th centuries BC have been found in Israel and Judah."
+     "t": "Hundreds of name seals and clay sealings of the 8th-6th centuries BC have been found in Israel and Judah.",
+     "src": "tobd-HebrewsLettertothe"
     },
     {
      "h": "The Shema seal",
-     "t": "A jasper seal with a roaring lion, found at Megiddo in 1904, reads ‘belonging to Shema, servant of Jeroboam.’"
+     "t": "A jasper seal with a roaring lion, found at Megiddo in 1904, reads ‘belonging to Shema, servant of Jeroboam.’",
+     "src": "wiki-Shema_seal"
     }
    ],
    "discussion": "“Mighty waters cannot quench love” (v.7). Where have I seen love that lasted through hardship, and what kept it alive?",
@@ -245,6 +252,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shema_Seal_(Replica).jpg",
    "caption": "A cast of the seal of ‘Shema, servant of Jeroboam,’ found at Megiddo in 1904 (8th century BC). A seal carried its owner’s name and was worn on a cord or as a ring. “Set me as a seal over your heart, as a seal upon your arm” (Song of Solomon 8:6).",
    "credit": "Photo: Fred Cherrygarden, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SongofSolomon",
+   "audience": "tobd-SongofSolomon",
+   "timelineImmediate": "bsb-song-of-solomon-8",
+   "timelineBible": "bsb-song-of-solomon-8",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-genesis-24"
   }
  }
 }

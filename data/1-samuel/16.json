@@ -185,35 +185,42 @@
    "history": [
     {
      "h": "Jesse of Bethlehem",
-     "t": "Grandson of Ruth and Boaz."
+     "t": "Grandson of Ruth and Boaz.",
+     "src": "tobd-JessePerson"
     },
     {
      "h": "Three anointings",
-     "t": "At Bethlehem, Hebron and for all Israel."
+     "t": "At Bethlehem, Hebron and for all Israel.",
+     "src": "tobd-Anoint"
     }
    ],
    "customs": [
     {
      "h": "The youngest son",
-     "t": "Left with the sheep."
+     "t": "Left with the sheep.",
+     "src": "bsb-1-samuel-16"
     },
     {
      "h": "The kinnor",
-     "t": "A hand-held lyre."
+     "t": "A hand-held lyre.",
+     "src": "bsb-1-samuel-16"
     },
     {
      "h": "The armor-bearer",
-     "t": "A trusted squire of the king."
+     "t": "A trusted squire of the king.",
+     "src": "tobd-ArmorandWeapons"
     }
    ],
    "archaeology": [
     {
      "h": "The Megiddo ivory",
-     "t": "A lyre player before a ruler, about 1200 BC."
+     "t": "A lyre player before a ruler, about 1200 BC.",
+     "src": "tobd-Ivory"
     },
     {
      "h": "The Tel Dan stele",
-     "t": "An inscription naming the ‘House of David’."
+     "t": "An inscription naming the ‘House of David’.",
+     "src": "wiki-Tel_Dan_stele"
     }
    ],
    "discussion": "“Man sees the outward appearance, but the LORD sees the heart” (v.7). How do I size people up, and what would change if I looked at them the way God does?",
@@ -306,6 +313,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bethlehem_and_surroundings._Bethlehem_shepherd._%27Out_of_thee_shall_come_forth_one_that_shall_shepherd_my_people%27_LOC_matpc.15170.jpg",
    "caption": "A shepherd with his flock near Bethlehem, about 1920 (Matson Collection). Jesse’s youngest son was out with the sheep when Samuel came: “There is still the youngest,” Jesse answered, “but he is tending the sheep” (1 Samuel 16:11).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-samuel-16",
+   "timelineBible": "bsb-1-samuel-16",
+   "setting": "tobd-Bethlehem",
+   "custom": "bsb-ruth-4"
   }
  }
 }

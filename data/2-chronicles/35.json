@@ -192,35 +192,42 @@
    "history": [
     {
      "h": "Neco II",
-     "t": "Pharaoh of Egypt, marching to aid Assyria."
+     "t": "Pharaoh of Egypt, marching to aid Assyria.",
+     "src": "tobd-PharaohNechoPharaohNechohPharaohNecoPharaohNecoh"
     },
     {
      "h": "Josiah’s death",
-     "t": "609 BC at Megiddo."
+     "t": "609 BC at Megiddo.",
+     "src": "tobd-Josiah"
     }
    ],
    "customs": [
     {
      "h": "Royal gifts for the feast",
-     "t": "Lambs from the king’s flocks."
+     "t": "Lambs from the king’s flocks.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     },
     {
      "h": "Disguise in battle",
-     "t": "As Ahab had done (18:29)."
+     "t": "As Ahab had done (18:29).",
+     "src": "tobd-Ahab"
     },
     {
      "h": "Laments",
-     "t": "Songs of mourning kept for generations."
+     "t": "Songs of mourning kept for generations.",
+     "src": "bsb-2-chronicles-35"
     }
    ],
    "archaeology": [
     {
      "h": "Megiddo",
-     "t": "The great mound guarding the pass."
+     "t": "The great mound guarding the pass.",
+     "src": "tobd-MegiddoMegiddon"
     },
     {
      "h": "Carchemish",
-     "t": "On the Euphrates, where Babylon defeated Egypt in 605 BC."
+     "t": "On the Euphrates, where Babylon defeated Egypt in 605 BC.",
+     "src": "tobd-Carchemish"
     }
    ],
    "discussion": "Josiah did not listen when God spoke through an unexpected voice (v.22). How open am I to God speaking through unlikely people?",
@@ -308,6 +315,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AERIAL_VIEW_OF_TEL_MEGIDDO_(7723470910).jpg",
    "caption": "The mound of Megiddo above the Jezreel Valley. Josiah “went to fight him on the Plain of Megiddo” (2 Chronicles 35:22).",
    "credit": "Photo: Israel Tourism, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-35",
+   "timelineBible": "bsb-2-chronicles-35",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "bsb-jeremiah-46"
   }
  }
 }

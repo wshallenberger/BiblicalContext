@@ -232,35 +232,42 @@
    "history": [
     {
      "h": "Josiah’s reform",
-     "t": "From 622 BC."
+     "t": "From 622 BC.",
+     "src": "tobd-Josiah"
     },
     {
      "h": "Megiddo, 609 BC",
-     "t": "Josiah killed by Neco of Egypt."
+     "t": "Josiah killed by Neco of Egypt.",
+     "src": "tobd-MegiddoMegiddon"
     }
    ],
    "customs": [
     {
      "h": "Covenant renewal",
-     "t": "King and people pledge themselves."
+     "t": "King and people pledge themselves.",
+     "src": "tobd-Covenant"
     },
     {
      "h": "Burning bones",
-     "t": "Permanently defiling an altar."
+     "t": "Permanently defiling an altar.",
+     "src": "bsb-2-kings-23"
     },
     {
      "h": "A national Passover",
-     "t": "Kept in Jerusalem."
+     "t": "Kept in Jerusalem.",
+     "src": "bsb-2-kings-23"
     }
    ],
    "archaeology": [
     {
      "h": "Arad sanctuary",
-     "t": "Its altar and standing stone were buried, perhaps in this period."
+     "t": "Its altar and standing stone were buried, perhaps in this period.",
+     "src": "tobd-AradPlace"
     },
     {
      "h": "Megiddo",
-     "t": "The pass where armies crossed the Carmel ridge."
+     "t": "The pass where armies crossed the Carmel ridge.",
+     "src": "tobd-MegiddoMegiddon"
     }
    ],
    "discussion": "Josiah’s turning to God involved destroying everything that competed with Him (vv.4-20). What competes with God in my life, and what would removing it look like?",
@@ -385,6 +392,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Holy_of_Holies_in_the_Israelite_Sanctuary_at_Tel_Arad_(19655258782).jpg",
    "caption": "The inner room of the Israelite sanctuary at Arad (2011). Shrines like this outside Jerusalem went out of use; Josiah “desecrated the high places, from Geba to Beersheba” (2 Kings 23:8).",
    "credit": "Photo: Ian Scott, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-kings-23",
+   "timelineBible": "bsb-2-kings-23",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-deuteronomy-16"
   }
  }
 }

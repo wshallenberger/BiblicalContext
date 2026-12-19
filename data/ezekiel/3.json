@@ -192,35 +192,42 @@
    "history": [
     {
      "h": "Exile settlements",
-     "t": "Babylon settled deportees in their own communities to farm crown land."
+     "t": "Babylon settled deportees in their own communities to farm crown land.",
+     "src": "bsb-ezekiel-3"
     },
     {
      "h": "Elders in exile",
-     "t": "The exiles kept their own elders, who came to consult Ezekiel (8:1; 14:1; 20:1)."
+     "t": "The exiles kept their own elders, who came to consult Ezekiel (8:1; 14:1; 20:1).",
+     "src": "tobd-Elder"
     }
    ],
    "customs": [
     {
      "h": "Watchmen",
-     "t": "Lookouts on walls warned the city of danger."
+     "t": "Lookouts on walls warned the city of danger.",
+     "src": "bsb-ezekiel-3"
     },
     {
      "h": "Seven days of silence",
-     "t": "The custom of mourning with the bereaved."
+     "t": "The custom of mourning with the bereaved.",
+     "src": "tobd-SevenLastSayingsofJesus"
     },
     {
      "h": "Flint",
-     "t": "The hardest stone in common use, for blades and tools."
+     "t": "The hardest stone in common use, for blades and tools.",
+     "src": "tobd-Flint"
     }
    ],
    "archaeology": [
     {
      "h": "Nippur",
-     "t": "The great city near the Kebar canal, excavated by the University of Pennsylvania from 1889."
+     "t": "The great city near the Kebar canal, excavated by the University of Pennsylvania from 1889.",
+     "src": "wiki-Nippur"
     },
     {
      "h": "Tel Aviv’s name",
-     "t": "Nahum Sokolow took the name Tel Aviv from Ezekiel 3:15 for his Hebrew translation of Herzl’s novel, and the new city adopted it in 1910."
+     "t": "Nahum Sokolow took the name Tel Aviv from Ezekiel 3:15 for his Hebrew translation of Herzl’s novel, and the new city adopted it in 1910.",
+     "src": "wiki-Tel_Aviv"
     }
    ],
    "discussion": "“For seven days I sat where they sat” (v.15). Before I speak to someone who is suffering, how can I first sit where they sit?",
@@ -299,6 +306,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ziggurat_of_Nippur_from_the_Southwest.jpg",
    "caption": "The ziggurat of Nippur in southern Iraq (2018). Babylonian business records name a ‘Kabar canal’ near Nippur, probably Ezekiel’s River Kebar, where the exiles lived. “I came to the exiles at Tel-abib who dwelt by the River Kebar” (Ezekiel 3:15).",
    "credit": "Photo: Noémi Alzayadi, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-3",
+   "timelineBible": "bsb-ezekiel-3",
+   "setting": "tobd-EzekielBookof",
+   "custom": "bsb-2-samuel-18"
   }
  }
 }

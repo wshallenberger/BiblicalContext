@@ -136,25 +136,30 @@
    "history": [
     {
      "h": "Tirzah",
-     "t": "Capital of the northern kingdom from about 930 to 880 BC, before Samaria."
+     "t": "Capital of the northern kingdom from about 930 to 880 BC, before Samaria.",
+     "src": "tobd-TirzahPlace"
     },
     {
      "h": "Royal households",
-     "t": "Marriages sealed treaties, so kings had many wives."
+     "t": "Marriages sealed treaties, so kings had many wives.",
+     "src": "tobd-Household"
     }
    ],
    "customs": [
     {
      "h": "Banners",
-     "t": "Each division of an army marched under its standard."
+     "t": "Each division of an army marched under its standard.",
+     "src": "bsb-song-of-solomon-6"
     },
     {
      "h": "Dancing",
-     "t": "Women danced in lines or rings at feasts and victories (Exodus 15:20)."
+     "t": "Women danced in lines or rings at feasts and victories (Exodus 15:20).",
+     "src": "bsb-exodus-15"
     },
     {
      "h": "Orchards",
-     "t": "Nut trees, vines and pomegranates were grown in valley gardens."
+     "t": "Nut trees, vines and pomegranates were grown in valley gardens.",
+     "src": "bsb-song-of-solomon-6"
     }
    ],
    "archaeology": [
@@ -164,7 +169,8 @@
     },
     {
      "h": "Shunem",
-     "t": "The village of Sulam in the Jezreel valley keeps the old name."
+     "t": "The village of Sulam in the Jezreel valley keeps the old name.",
+     "src": "tobd-Shunem"
     }
    ],
    "discussion": "After her failure he greets her with praise, not blame (vv.4-9). What would it mean to welcome someone back that way?",
@@ -264,6 +270,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tirzah_(Tell_el-Far%27ah_North)_from_Mount_Kabir.jpg",
    "caption": "Tell el-Far‘ah (North), north-east of Nablus, identified with Tirzah, seen from Mount Kabir (2016). Tirzah was the capital of the northern kingdom before Samaria. “You are as beautiful, my darling, as Tirzah, as lovely as Jerusalem” (Song of Solomon 6:4).",
    "credit": "Photo: עדירל, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SongofSolomon",
+   "audience": "tobd-SongofSolomon",
+   "timelineImmediate": "bsb-song-of-solomon-6",
+   "timelineBible": "bsb-song-of-solomon-6",
+   "setting": "tobd-SongofSolomon",
+   "custom": "bsb-1-kings-14"
   }
  }
 }

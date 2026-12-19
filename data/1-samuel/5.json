@@ -132,31 +132,37 @@
    "history": [
     {
      "h": "Dagon",
-     "t": "An old Syrian and Philistine god of grain."
+     "t": "An old Syrian and Philistine god of grain.",
+     "src": "tobd-BethDagon"
     },
     {
      "h": "Five cities",
-     "t": "Ashdod, Gaza, Ashkelon, Gath and Ekron."
+     "t": "Ashdod, Gaza, Ashkelon, Gath and Ekron.",
+     "src": "tobd-CitiesofthePlain"
     }
    ],
    "customs": [
     {
      "h": "Captured gods",
-     "t": "Displayed as trophies in the victor’s temple."
+     "t": "Displayed as trophies in the victor’s temple.",
+     "src": "bsb-1-samuel-5"
     },
     {
      "h": "The threshold",
-     "t": "A place treated with special respect."
+     "t": "A place treated with special respect.",
+     "src": "bsb-1-samuel-5"
     }
    ],
    "archaeology": [
     {
      "h": "Philistine temples",
-     "t": "Temples with two central pillars were found at Tell Qasile and Ekron."
+     "t": "Temples with two central pillars were found at Tell Qasile and Ekron.",
+     "src": "wiki-Philistines"
     },
     {
      "h": "Tel Ashdod",
-     "t": "A Philistine city with distinctive painted pottery."
+     "t": "A Philistine city with distinctive painted pottery.",
+     "src": "wiki-Ashdod_(ancient_city)"
     }
    ],
    "discussion": "“There was Dagon, fallen on his face before the ark of the LORD” (v.3). What idols in my life need to fall before God, and why do I keep setting them back up?",
@@ -241,6 +247,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tel_Ashdod_087.jpg",
    "caption": "Tel Ashdod on the coastal plain, one of the five Philistine cities. Its excavations found Philistine pottery, figurines and temples from the 12th-11th centuries BC; the ark was carried here first, “into the temple of Dagon” (1 Samuel 5:2).",
    "credit": "Photo: Ori~, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-samuel-5",
+   "timelineBible": "bsb-1-samuel-5",
+   "setting": "tobd-SamuelBooksofFirstandSecond",
+   "custom": "bsb-zephaniah-1"
   }
  }
 }

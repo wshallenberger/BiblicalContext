@@ -240,25 +240,30 @@
    "history": [
     {
      "h": "A written covenant",
-     "t": "Sealed with the leaders’ names."
+     "t": "Sealed with the leaders’ names.",
+     "src": "tobd-CovenanttheNew"
     },
     {
      "h": "Temple funding",
-     "t": "Now carried by the people themselves."
+     "t": "Now carried by the people themselves.",
+     "src": "bsb-nehemiah-10"
     }
    ],
    "customs": [
     {
      "h": "Sealing a document",
-     "t": "Clay stamped with personal seals."
+     "t": "Clay stamped with personal seals.",
+     "src": "tobd-CylinderSeals"
     },
     {
      "h": "The wood offering",
-     "t": "Families supplying the altar by lot."
+     "t": "Families supplying the altar by lot.",
+     "src": "tobd-OfferingsandSacrifices"
     },
     {
      "h": "Tithes and firstfruits",
-     "t": "Support for priests and Levites."
+     "t": "Support for priests and Levites.",
+     "src": "tobd-TitheTithing"
     }
    ],
    "archaeology": [
@@ -268,7 +273,8 @@
     },
     {
      "h": "The temple tax",
-     "t": "Later a half-shekel, paid with Tyrian coins."
+     "t": "Later a half-shekel, paid with Tyrian coins.",
+     "src": "tobd-TaxTaxation"
     }
    ],
    "discussion": "They turned confession into specific promises. What one concrete step would make my repentance real?",
@@ -341,12 +347,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Great_Isaiah_Scroll_MS_A_(1QIsa)_-_Google_Art_Project.jpg",
    "caption": "The Great Isaiah Scroll from Qumran (about 125-100 BC). The people bound themselves in writing “to follow the Law of God given through His servant Moses” (Nehemiah 10:29).",
-   "credit": "Wikimedia Commons"
+   "credit": "Unknown artist, public domain / Wikimedia Commons"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Torah_scroll_reading_in_Western_Wall_plaza_Jerusalem_(1).jpg",
    "caption": "A Torah scroll being read at the Western Wall plaza in Jerusalem (2013). The people pledged to live by what was read: “Thus we will not neglect the house of our God” (Nehemiah 10:39).",
    "credit": "Photo: Radosław Botev, CC BY 3.0 PL / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NehemiahBookof",
+   "audience": "tobd-NehemiahBookof",
+   "timelineImmediate": "bsb-nehemiah-10",
+   "timelineBible": "bsb-nehemiah-10",
+   "setting": "tobd-NehemiahBookof",
+   "custom": "bsb-matthew-17"
   }
  }
 }

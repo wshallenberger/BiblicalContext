@@ -4,16 +4,30 @@
  * The Sources screen in More lists them all, with search, filters and a private "your check" mark kept on this device. */
 (function () {
   'use strict';
-  var REG = null, regP = null;
+  var REG = null, regP = null, PICS = null, picsP = null, BOOK = {}, bookP = {};
   var CHK_KEY = 'db_srccheck_v1';
   var SHORT = { 'Tyndale Open Bible Dictionary': 'Tyndale Bible Dictionary', 'The Bible (Berean Standard Bible)': 'The Bible', 'STEPBible (TBESG lexicon)': 'Abbott-Smith lexicon' };
-  var CATS = ['Archaeology', 'History', 'Customs', 'Background', 'Setting', 'Scripture', 'Words'];
+  var CATS = ['Archaeology', 'History', 'Customs', 'Background', 'Setting', 'Scripture', 'Words', 'Pictures'];
   var state = { q: '', cat: 'All', shown: 40 };
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function load() {
     return regP || (regP = fetch('data/sources.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }).then(function (j) { REG = j && j.s ? j.s : {}; return REG; }));
   }
+  // pictures (data/sources-pictures.json) load only when the Sources screen opens
+  function loadPics() {
+    return picsP || (picsP = fetch('data/sources-pictures.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }).then(function (j) { PICS = j && j.s ? j.s : {}; return PICS; }));
+  }
+  // the sources one book names (data/srcbook/<slug>.json): all a Deep Dive line needs
+  function loadBook(slug) {
+    if (!slug) return Promise.resolve({});
+    return bookP[slug] || (bookP[slug] = fetch('data/srcbook/' + slug + '.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }).then(function (j) { BOOK[slug] = j || {}; return BOOK[slug]; }));
+  }
+  function cur() { try { return currentBook; } catch (e) { return ''; } }
+  function short(id) { if (REG && REG[id]) return REG[id]; for (var b in BOOK) if (BOOK[b][id]) return BOOK[b][id]; return null; }
+  function get(id) { return (REG && REG[id]) || (PICS && PICS[id]) || null; }
+  function allIds() { return Object.keys(REG || {}).concat(Object.keys(PICS || {})); }
+  function ordered(b) { try { return (b || []).slice().sort(function (x, y) { var a = x.split('/'), c = y.split('/'); return (Bk.order(a[0]) - Bk.order(c[0])) || (a[1] - c[1]); }); } catch (e) { return b || []; } }
   function checks() { try { return JSON.parse(localStorage.getItem(CHK_KEY) || '{}') || {}; } catch (e) { return {}; } }
   function setCheck(id, v) { var c = checks(); if (v) c[id] = { v: v, t: Date.now() }; else delete c[id]; try { localStorage.setItem(CHK_KEY, JSON.stringify(c)); } catch (e) { /* storage full or blocked */ } }
   function pub(s) { return SHORT[s.p] || s.p; }
@@ -28,33 +42,34 @@
 
   // ---- the one-line source under a Deep Dive card ----
   function lineInner(id) {
-    var s = REG && REG[id]; if (!s) return '';
+    var s = short(id); if (!s) return '';
     return '<span>Source: <button type="button" class="src-name" data-srcopen="' + esc(id) + '">' + esc(pub(s)) + (s.p === 'The Bible (Berean Standard Bible)' ? ', ' : ' \u00b7 ') + esc(s.t) + '</button></span>' +
       '<button type="button" class="src-all" data-screen="sources">All sources \u203a</button>';
   }
-  function line(id) { return id ? '<p class="src-line" data-srcid="' + esc(id) + '">' + (REG ? lineInner(id) : '') + '</p>' : ''; }
+  function line(id) { return id ? '<p class="src-line" data-srcid="' + esc(id) + '">' + lineInner(id) + '</p>' : ''; }
   function fill(root) {
-    load().then(function () {
+    Promise.all([loadBook(cur()), loadBook('_lib')]).then(function () {
       (root || document).querySelectorAll('.src-line[data-srcid]').forEach(function (el) { if (!el.innerHTML) el.innerHTML = lineInner(el.dataset.srcid); });
     });
   }
 
   // ---- one source, opened ----
   function detailHTML(id) {
-    var s = REG[id]; if (!s) return '';
-    var backs = (s.b || []).slice(0, 40).map(function (k) { var p = k.split('/'); return '<button type="button" class="lib-chip" data-srcgo="1" data-b="' + esc(p[0]) + '" data-c="' + esc(p[1]) + '">' + esc(backLabel(k)) + '</button>'; }).join('');
-    var more = (s.b || []).length > 40 ? '<span class="lib-chiplbl">and ' + ((s.b.length - 40)) + ' more</span>' : '';
+    var s = get(id); if (!s) return '';
+    var bl = ordered(s.b);
+    var backs = bl.slice(0, 40).map(function (k) { var p = k.split('/'); return '<button type="button" class="lib-chip" data-srcgo="1" data-b="' + esc(p[0]) + '" data-c="' + esc(p[1]) + '">' + esc(backLabel(k)) + '</button>'; }).join('');
+    var more = bl.length > 40 ? '<span class="lib-chiplbl">and ' + (bl.length - 40) + ' more</span>' : (bl.length ? '' : '<span class="lib-chiplbl">Used on the Map and Timeline</span>');
     var c = checks()[id] || {};
     return '<div class="src-det"><p class="src-cat">' + esc((s.c || '').toUpperCase()) + ' ' + status(id) + '</p>' +
       '<h3 class="src-title">' + esc(s.t) + '</h3>' +
       '<p class="src-pub">' + esc(s.p) + (s.l ? ' \u00b7 ' + esc(s.l) : '') + '</p>' +
-      '<a class="src-open" href="' + esc(s.u) + '" target="_blank" rel="noopener">Open the source \u2197</a>' +
+      '<a class="src-open" href="' + esc(s.u) + '" target="_blank" rel="noopener">' + (s.c === 'Pictures' ? 'Open on Wikimedia Commons' : 'Open the source') + ' \u2197</a>' +
       '<p class="ctx-subhead lib-sec">WHAT IT BACKS IN THE APP</p><div class="lib-chips">' + backs + more + '</div>' +
       '<div class="src-check"><p><b>Your check</b> (only on this device)</p><p class="src-hint">Open the source, then confirm it says what the cards above say.</p>' +
       '<div class="src-btns"><button type="button" class="src-b ok' + (c.v === 'ok' ? ' on' : '') + '" data-srcchk="ok" data-id="' + esc(id) + '">Checked</button>' +
       '<button type="button" class="src-b fix' + (c.v === 'fix' ? ' on' : '') + '" data-srcchk="fix" data-id="' + esc(id) + '">Needs fix</button></div></div></div>';
   }
-  function openDetail(id) { load().then(function () { if (REG[id] && window.openLibModal) openLibModal(detailHTML(id)); }); }
+  function openDetail(id) { Promise.all([load(), /^pic-/.test(id) ? loadPics() : null]).then(function () { if (get(id) && window.openLibModal) openLibModal(detailHTML(id)); }); }
 
   // ---- the Sources screen ----
   function matches(id, s) {
@@ -64,19 +79,19 @@
     return (s.t + ' ' + s.p).toLowerCase().indexOf(q) >= 0 || (s.b || []).some(function (k) { return backLabel(k).toLowerCase().indexOf(q) === 0; });
   }
   function cardHTML(id, s) {
-    var b = (s.b || []);
+    var b = ordered(s.b);
     return '<button type="button" class="src-card" data-srcopen="' + esc(id) + '"><span class="src-top"><span class="src-cat">' + esc((s.c || '').toUpperCase()) + '</span>' + status(id) + '</span>' +
       '<b class="src-title">' + esc(s.t) + '</b><span class="src-pub">' + esc(s.p) + '</span>' +
-      '<span class="src-backs">Backs: ' + esc(b.slice(0, 3).map(backLabel).join(' \u00b7 ')) + (b.length > 3 ? ' and ' + (b.length - 3) + ' more' : '') + '</span></button>';
+      '<span class="src-backs">' + (b.length ? (s.c === 'Pictures' ? 'Shown in: ' : 'Backs: ') + esc(b.slice(0, 3).map(backLabel).join(' \u00b7 ')) + (b.length > 3 ? ' and ' + (b.length - 3) + ' more' : '') : 'Map and Timeline') + '</span></button>';
   }
   function render() {
     var w = document.getElementById('srcWrap'); if (!w) return;
-    if (!REG) { w.innerHTML = '<button type="button" class="mu-back" data-screen="more">\u2039 More</button><h2 class="st-title">Sources</h2><p class="st-hint">Loading\u2026</p>'; load().then(render); return; }
-    var ids = Object.keys(REG), ch = checks();
+    if (!REG || !PICS) { w.innerHTML = '<button type="button" class="mu-back" data-screen="more">\u2039 More</button><h2 class="st-title">Sources</h2><p class="st-hint">Loading\u2026</p>'; Promise.all([load(), loadPics()]).then(render); return; }
+    var ids = allIds(), ch = checks();
     var nChecked = ids.filter(function (id) { return ch[id] && ch[id].v === 'ok'; }).length;
-    var cats = CATS.filter(function (c) { return ids.some(function (id) { return REG[id].c === c; }); });
+    var cats = CATS.filter(function (c) { return ids.some(function (id) { return get(id).c === c; }); });
     w.innerHTML = '<button type="button" class="mu-back" data-screen="more">\u2039 More</button><h2 class="st-title">Sources</h2>' +
-      '<p class="st-hint mu-intro">Where the facts in Deep Dive come from. Tap a source to see what it backs and open the original.</p>' +
+      '<p class="st-hint mu-intro">Where the facts in Deep Dive, the library cards and the Glossary come from. Tap a source to see what it backs and open the original.</p>' +
       '<input type="search" class="wc-in src-q" id="srcQ" placeholder="Search sources, books or chapters" autocomplete="off" value="' + esc(state.q) + '">' +
       '<div class="lib-chips src-cats">' + ['All'].concat(cats).map(function (c) { return '<button type="button" class="lib-chip' + (c === state.cat ? ' here' : '') + '" data-srccat="' + c + '">' + c + '</button>'; }).join('') + '</div>' +
       '<p class="src-count"><span>' + ids.length.toLocaleString('en-US') + ' sources</span><span>' + nChecked + ' checked by you</span></p><div class="src-bar"><i style="width:' + (ids.length ? Math.max(nChecked ? 1 : 0, Math.round(nChecked / ids.length * 100)) : 0) + '%"></i></div>' +
@@ -87,9 +102,9 @@
   }
   function list() {
     var el = document.getElementById('srcList'); if (!el) return;
-    var ids = Object.keys(REG).filter(function (id) { return matches(id, REG[id]); });
-    ids.sort(function (a, b) { return (REG[b].b || []).length - (REG[a].b || []).length || REG[a].t.localeCompare(REG[b].t); });
-    el.innerHTML = ids.length ? ids.slice(0, state.shown).map(function (id) { return cardHTML(id, REG[id]); }).join('') +
+    var ids = allIds().filter(function (id) { return matches(id, get(id)); });
+    ids.sort(function (a, b) { var A = get(a), B = get(b); return (A.c === 'Pictures') - (B.c === 'Pictures') || (B.b || []).length - (A.b || []).length || A.t.localeCompare(B.t); });
+    el.innerHTML = ids.length ? ids.slice(0, state.shown).map(function (id) { return cardHTML(id, get(id)); }).join('') +
       (ids.length > state.shown ? '<button type="button" class="lib-showmore" data-srcmore>Show ' + Math.min(40, ids.length - state.shown) + ' more of ' + (ids.length - state.shown) + '</button>' : '')
       : '<p class="st-hint">No sources match.</p>';
   }

@@ -180,27 +180,32 @@
    "history": [
     {
      "h": "The tenth of Nisan",
-     "t": "Forty years after the Passover lambs were chosen in Egypt."
+     "t": "Forty years after the Passover lambs were chosen in Egypt.",
+     "src": "bsb-joshua-4"
     },
     {
      "h": "Forty thousand",
-     "t": "The armed men of the eastern tribes."
+     "t": "The armed men of the eastern tribes.",
+     "src": "bsb-joshua-4"
     }
    ],
    "customs": [
     {
      "h": "Standing stones",
-     "t": "Stones marked events and treaties."
+     "t": "Stones marked events and treaties.",
+     "src": "tobd-StonesPrecious"
     },
     {
      "h": "Questions from children",
-     "t": "Passover and the stones invite children to ask."
+     "t": "Passover and the stones invite children to ask.",
+     "src": "bsb-joshua-4"
     }
    ],
    "archaeology": [
     {
      "h": "Gilgal sites",
-     "t": "Several sites east of Jericho have been proposed for Gilgal."
+     "t": "Several sites east of Jericho have been proposed for Gilgal.",
+     "src": "tobd-Gilgal"
     },
     {
      "h": "Foot-shaped enclosures",
@@ -291,6 +296,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Jordan_Valley_or_Plain_of_Jericho.jpg",
    "caption": "The Jordan valley, or plain of Jericho, about 1910. Israel “camped at Gilgal on the eastern border of Jericho” (Joshua 4:19), where Joshua set up the twelve stones.",
    "credit": "Oregon State University Special Collections, no known restrictions / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JoshuaBookof",
+   "audience": "tobd-JoshuaBookof",
+   "timelineImmediate": "bsb-joshua-4",
+   "timelineBible": "bsb-joshua-4",
+   "setting": "tobd-Gilgal",
+   "custom": "bsb-genesis-28"
   }
  }
 }

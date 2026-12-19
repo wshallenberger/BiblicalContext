@@ -196,35 +196,42 @@
    "history": [
     {
      "h": "The first exile",
-     "t": "In 597 BC Nebuchadnezzar took King Jehoiachin and the leaders, soldiers and craftsmen of Judah to Babylon (2 Kings 24:12-16)."
+     "t": "In 597 BC Nebuchadnezzar took King Jehoiachin and the leaders, soldiers and craftsmen of Judah to Babylon (2 Kings 24:12-16).",
+     "src": "bsb-2-kings-24"
     },
     {
      "h": "Zedekiah in Jerusalem",
-     "t": "Jehoiachin’s uncle Zedekiah ruled Judah as Babylon’s vassal from 597 to 586 BC."
+     "t": "Jehoiachin’s uncle Zedekiah ruled Judah as Babylon’s vassal from 597 to 586 BC.",
+     "src": "tobd-Zedekiah"
     }
    ],
    "customs": [
     {
      "h": "Dating by the king’s exile",
-     "t": "The exiles counted years from Jehoiachin’s deportation, not from Zedekiah’s reign."
+     "t": "The exiles counted years from Jehoiachin’s deportation, not from Zedekiah’s reign.",
+     "src": "bsb-ezekiel-1"
     },
     {
      "h": "Priests at thirty",
-     "t": "Levites began full service at thirty (Numbers 4:3)."
+     "t": "Levites began full service at thirty (Numbers 4:3).",
+     "src": "tobd-PriestsandLevites"
     },
     {
      "h": "Guardian figures",
-     "t": "Winged human-headed bulls and lions guarded Assyrian and Babylonian gateways."
+     "t": "Winged human-headed bulls and lions guarded Assyrian and Babylonian gateways.",
+     "src": "bsb-ezekiel-1"
     }
    ],
    "archaeology": [
     {
      "h": "Jehoiachin in Babylon",
-     "t": "Ration tablets from Nebuchadnezzar’s palace list oil for ‘Ya’ukin, king of Judah’ and his five sons."
+     "t": "Ration tablets from Nebuchadnezzar’s palace list oil for ‘Ya’ukin, king of Judah’ and his five sons.",
+     "src": "tobd-Jehoiachin"
     },
     {
      "h": "The Kebar canal",
-     "t": "The Murashu business tablets from Nippur (5th century BC) name the canal nar Kabari."
+     "t": "The Murashu business tablets from Nippur (5th century BC) name the canal nar Kabari.",
+     "src": "tobd-Kebar"
     }
    ],
    "discussion": "Ezekiel saw God’s glory in a foreign land, far from the temple (v.1). Where have I assumed God could not be present?",
@@ -307,6 +314,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jehoiachin_Ration_Tablet.JPG",
    "caption": "A ration tablet from Nebuchadnezzar’s palace in Babylon (about 592 BC), listing oil for ‘Ya’ukin, king of the land of Judah’: King Jehoiachin, who was taken to Babylon with Ezekiel. Ezekiel dates his visions by this king’s exile: “it was the fifth year of the exile of King Jehoiachin” (Ezekiel 1:2).",
    "credit": "Photo: Scallaham, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-1",
+   "timelineBible": "bsb-ezekiel-1",
+   "setting": "tobd-EzekielBookof",
+   "custom": "bsb-2-kings-24"
   }
  }
 }

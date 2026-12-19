@@ -168,35 +168,42 @@
    "history": [
     {
      "h": "Ascension",
-     "t": "Jesus ascended from the Mount of Olives (Acts 1:12)."
+     "t": "Jesus ascended from the Mount of Olives (Acts 1:12).",
+     "src": "tobd-AscensionofChrist"
     },
     {
      "h": "Feast of Tabernacles",
-     "t": "Water was poured out daily at the temple during the feast in Jesus’ day."
+     "t": "Water was poured out daily at the temple during the feast in Jesus’ day.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     }
    ],
    "customs": [
     {
      "h": "Feast of Tabernacles",
-     "t": "A week living in booths at harvest."
+     "t": "A week living in booths at harvest.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     },
     {
      "h": "Horse bells",
-     "t": "Bells on harnesses."
+     "t": "Bells on harnesses.",
+     "src": "tobd-Bell"
     },
     {
      "h": "Holy vessels",
-     "t": "Special pots used only in the temple."
+     "t": "Special pots used only in the temple.",
+     "src": "tobd-ConvocationHoly"
     }
    ],
    "archaeology": [
     {
      "h": "Mount of Olives tombs",
-     "t": "Thousands of Jewish graves face the temple mount awaiting the resurrection."
+     "t": "Thousands of Jewish graves face the temple mount awaiting the resurrection.",
+     "src": "tobd-OlivesMountof"
     },
     {
      "h": "Siloam inscription",
-     "t": "Records the tunnel that brought water into Jerusalem in Hezekiah’s day."
+     "t": "Records the tunnel that brought water into Jerusalem in Hezekiah’s day.",
+     "src": "tobd-SiloamPoolof"
     }
    ],
    "discussion": "“On that day the LORD will become King over all the earth” (v.9). How does knowing how the story ends shape the way I live now?",
@@ -285,6 +292,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_of_Olives_Jewish_Cemetery._View_from_the_City_of_David_(9626453255).jpg",
    "caption": "The Mount of Olives seen from the City of David, with the ancient Jewish cemetery on its slopes (2013). Many are buried here in hope of this verse. “On that day His feet will stand on the Mount of Olives, east of Jerusalem” (Zechariah 14:4).",
    "credit": "Photo: Meg Stewart, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ZechariahBookof",
+   "audience": "tobd-ZechariahBookof",
+   "timelineImmediate": "bsb-zechariah-14",
+   "timelineBible": "bsb-zechariah-14",
+   "setting": "tobd-ZechariahBookof",
+   "custom": "bsb-exodus-28"
   }
  }
 }

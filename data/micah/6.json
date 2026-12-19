@@ -148,25 +148,30 @@
    "history": [
     {
      "h": "Omri and Ahab",
-     "t": "Kings of Israel in the 9th century BC, notorious for Baal worship."
+     "t": "Kings of Israel in the 9th century BC, notorious for Baal worship.",
+     "src": "tobd-Omri"
     },
     {
      "h": "Ahaz",
-     "t": "King of Judah in Micah’s day, who sacrificed his son (2 Kings 16:3)."
+     "t": "King of Judah in Micah’s day, who sacrificed his son (2 Kings 16:3).",
+     "src": "tobd-Ahaz"
     }
    ],
    "customs": [
     {
      "h": "Covenant lawsuit",
-     "t": "God’s case against His people, with witnesses."
+     "t": "God’s case against His people, with witnesses.",
+     "src": "bsb-micah-6"
     },
     {
      "h": "Short ephah",
-     "t": "A small measure to cheat buyers."
+     "t": "A small measure to cheat buyers.",
+     "src": "tobd-EphahPerson"
     },
     {
      "h": "False weights",
-     "t": "Heavy or light stones for scales."
+     "t": "Heavy or light stones for scales.",
+     "src": "tobd-WeightsandMeasures"
     }
    ],
    "archaeology": [
@@ -176,7 +181,8 @@
     },
     {
      "h": "Balaam inscription",
-     "t": "A text found at Deir Alla in Jordan (about 800 BC) names Balaam son of Beor as a seer."
+     "t": "A text found at Deir Alla in Jordan (about 800 BC) names Balaam son of Beor as a seer.",
+     "src": "tobd-Balaam"
     }
    ],
    "discussion": "God asks us “to act justly, to love mercy, and to walk humbly with your God” (v.8). Which of the three is hardest for me right now?",
@@ -281,6 +287,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Judaean_weights._Israel_Museum,_Jerusalem.JPG",
    "caption": "Stone weights from the kingdom of Judah (Israel Museum, Jerusalem), marked for the shekel and its parts. A merchant could cheat with weights that were too heavy or too light. “Can I excuse dishonest scales or bags of false weights?” (Micah 6:11).",
    "credit": "Photo: Chamberi, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-MicahBookof",
+   "audience": "tobd-MicahBookof",
+   "timelineImmediate": "bsb-micah-6",
+   "timelineBible": "bsb-micah-6",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-deuteronomy-32"
   }
  }
 }

@@ -152,7 +152,8 @@
    "history": [
     {
      "h": "Zion in exile",
-     "t": "Pictured as a wife abandoned and childless."
+     "t": "Pictured as a wife abandoned and childless.",
+     "src": "tobd-Zion"
     },
     {
      "h": "The return",
@@ -162,11 +163,13 @@
    "customs": [
     {
      "h": "Goat-hair tents",
-     "t": "Widened by adding new strips of cloth."
+     "t": "Widened by adding new strips of cloth.",
+     "src": "bsb-isaiah-54"
     },
     {
      "h": "Childlessness",
-     "t": "A great sorrow and shame for a woman."
+     "t": "A great sorrow and shame for a woman.",
+     "src": "bsb-isaiah-54"
     }
    ],
    "archaeology": [
@@ -176,7 +179,8 @@
     },
     {
      "h": "Precious stones",
-     "t": "Lapis lazuli (the Bible’s sapphire) came from Afghanistan."
+     "t": "Lapis lazuli (the Bible’s sapphire) came from Afghanistan.",
+     "src": "tobd-StonesPrecious"
     }
    ],
    "discussion": "“My loving devotion will not depart from you” (v.10). What feels shaken in my life right now, and how does God’s unshakable love speak into it?",
@@ -239,6 +243,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A_Bedouin_tent_2.jpg",
    "caption": "A Bedouin tent of black goat-hair cloth, with its long side open and ropes pegged to the ground. Such tents grew as a family grew. “Lengthen your ropes and drive your stakes in deep” (Isaiah 54:2).",
    "credit": "Photo: Tomergavish, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-54",
+   "timelineBible": "bsb-isaiah-54",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "bsb-genesis-9"
   }
  }
 }

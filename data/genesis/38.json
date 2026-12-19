@@ -204,31 +204,37 @@
    "history": [
     {
      "h": "Judah",
-     "t": "The tribe of Judah, of David and of Jesus, begins in a troubled family."
+     "t": "The tribe of Judah, of David and of Jesus, begins in a troubled family.",
+     "src": "tobd-JudahPerson"
     },
     {
      "h": "Perez",
-     "t": "The twin who broke through first, ancestor of David."
+     "t": "The twin who broke through first, ancestor of David.",
+     "src": "tobd-PerezPerezite"
     }
    ],
    "customs": [
     {
      "h": "Levirate marriage",
-     "t": "A brother married his dead brother’s widow to give her a son."
+     "t": "A brother married his dead brother’s widow to give her a son.",
+     "src": "tobd-MarriageMarriageCustoms"
     },
     {
      "h": "Seal and staff",
-     "t": "Marks of a man’s identity and authority."
+     "t": "Marks of a man’s identity and authority.",
+     "src": "tobd-Seal"
     }
    ],
    "archaeology": [
     {
      "h": "Cylinder seals",
-     "t": "Rolled on clay as a signature, often worn on a cord."
+     "t": "Rolled on clay as a signature, often worn on a cord.",
+     "src": "tobd-CylinderSeals"
     },
     {
      "h": "Hittite laws",
-     "t": "Law 193 sets out who marries a dead man’s widow."
+     "t": "Law 193 sets out who marries a dead man’s widow.",
+     "src": "wiki-Hittite_laws"
     }
    ],
    "discussion": "Judah was quick to condemn Tamar until his own seal and staff were put in front of him (vv.24-26). Where am I harsher with others than with myself?",
@@ -295,6 +301,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cylinder_seal_MET_1999,325,012.jpg",
    "caption": "An Old Babylonian cylinder seal (early 2nd millennium BC, Metropolitan Museum of Art). Seals like this were worn on a cord and rolled on clay as a signature. Judah left his “seal and your cord, and the staff in your hand” with Tamar as a pledge (Genesis 38:18).",
    "credit": "Metropolitan Museum of Art, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-38",
+   "timelineBible": "bsb-genesis-38",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-deuteronomy-25"
   }
  }
 }

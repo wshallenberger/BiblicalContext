@@ -200,21 +200,25 @@
    "history": [
     {
      "h": "The ephod",
-     "t": "Abiathar’s means of inquiring of God."
+     "t": "Abiathar’s means of inquiring of God.",
+     "src": "tobd-EphodGarment"
     },
     {
      "h": "Jonathan’s last visit",
-     "t": "You will be king over Israel."
+     "t": "You will be king over Israel.",
+     "src": "bsb-1-samuel-23"
     }
    ],
    "customs": [
     {
      "h": "Threshing floors outside the walls",
-     "t": "Easy targets for raiders."
+     "t": "Easy targets for raiders.",
+     "src": "bsb-1-samuel-23"
     },
     {
      "h": "Walled towns",
-     "t": "Gates and bars that could trap a fugitive."
+     "t": "Gates and bars that could trap a fugitive.",
+     "src": "bsb-1-samuel-23"
     }
    ],
    "archaeology": [
@@ -224,7 +228,8 @@
     },
     {
      "h": "Tel Ziph",
-     "t": "A hill southeast of Hebron."
+     "t": "A hill southeast of Hebron.",
+     "src": "tobd-ZiphPlace"
     }
    ],
    "discussion": "“Jonathan came to David…and strengthened his hand in God” (v.16). Who needs me to come alongside them and point them to God this week?",
@@ -333,6 +338,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Judean_Desert_(997008136906405171).jpg",
    "caption": "The Judean desert, photographed by Benno Rothenberg in 1952. David hid in strongholds in the wilderness of Ziph and Maon, and Saul searched for him “day after day” (1 Samuel 23:14).",
    "credit": "Benno Rothenberg (1952), National Library of Israel, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-samuel-23",
+   "timelineBible": "bsb-1-samuel-23",
+   "setting": "tobd-SamuelBooksofFirstandSecond",
+   "custom": "bsb-psalms-54"
   }
  }
 }

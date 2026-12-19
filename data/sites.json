@@ -31,7 +31,8 @@
     "Capernaum Unearthed: Why will this fishing village be judged harsher than Sodom?",
     ""
    ]
-  ]
+  ],
+  "src": "tobd-Capernaum"
  },
  {
   "i": "capernaum_syn",
@@ -62,7 +63,8 @@
     "Capernaum Unearthed: Why will this fishing village be judged harsher than Sodom?",
     ""
    ]
-  ]
+  ],
+  "src": "tobd-Capernaum"
  },
  {
   "i": "galilee_boat",
@@ -90,7 +92,8 @@
    "mark:6",
    "matthew:14"
   ],
-  "eb": "Galilee boat"
+  "eb": "Galilee boat",
+  "src": "wiki-Sea_of_Galilee_Boat"
  },
  {
   "i": "fishing",
@@ -111,7 +114,8 @@
    "mark:1",
    "matthew:13",
    "matthew:17"
-  ]
+  ],
+  "src": "bsb-john-21"
  },
  {
   "i": "magdala",
@@ -139,7 +143,8 @@
    "matthew:15",
    "matthew:16"
   ],
-  "eb": "Magdala"
+  "eb": "Magdala",
+  "src": "wiki-Magdala"
  },
  {
   "i": "tabgha",
@@ -167,7 +172,8 @@
    "matthew:14",
    "matthew:16"
   ],
-  "eb": "Tabgha"
+  "eb": "Tabgha",
+  "src": "wiki-Tabgha"
  },
  {
   "i": "chorazin",
@@ -189,7 +195,8 @@
    "luke:10",
    "matthew:11"
   ],
-  "eb": "Chorazin"
+  "eb": "Chorazin",
+  "src": "wiki-Chorazin"
  },
  {
   "i": "bethsaida",
@@ -214,7 +221,8 @@
    "mark:8",
    "matthew:11"
   ],
-  "eb": "Bethsaida"
+  "eb": "Bethsaida",
+  "src": "tobd-Bethsaida"
  },
  {
   "i": "banias",
@@ -237,7 +245,8 @@
    "mark:8",
    "matthew:16"
   ],
-  "eb": "Caesarea Philippi"
+  "eb": "Caesarea Philippi",
+  "src": "tobd-CaesareaPhilippi"
  },
  {
   "i": "kursi_gadara",
@@ -263,7 +272,8 @@
    "matthew:4",
    "matthew:8"
   ],
-  "eb": "Kursi"
+  "eb": "Kursi",
+  "src": "bsb-luke-8"
  },
  {
   "i": "antipas_cities",
@@ -287,7 +297,8 @@
    "luke:13",
    "mark:6"
   ],
-  "eb": "Sepphoris"
+  "eb": "Sepphoris",
+  "src": "tobd-Tiberias"
  },
  {
   "i": "nazareth",
@@ -315,7 +326,8 @@
    "matthew:13",
    "matthew:2"
   ],
-  "eb": "Nazareth"
+  "eb": "Nazareth",
+  "src": "tobd-Nazareth"
  },
  {
   "i": "cana",
@@ -339,7 +351,8 @@
    "john:21",
    "john:4"
   ],
-  "eb": "Cana"
+  "eb": "Cana",
+  "src": "tobd-Cana"
  },
  {
   "i": "tabor",
@@ -362,7 +375,8 @@
    "mark:9",
    "matthew:17",
    "2-peter:1"
-  ]
+  ],
+  "src": "tobd-Transfiguration"
  },
  {
   "i": "beatitudes",
@@ -386,7 +400,8 @@
    "matthew:5",
    "matthew:6",
    "matthew:7"
-  ]
+  ],
+  "src": "tobd-Beatitudesthe"
  },
  {
   "i": "synagogues",
@@ -424,7 +439,8 @@
    "2-corinthians:11",
    "james:2"
   ],
-  "eb": "synagogue"
+  "eb": "synagogue",
+  "src": "bsb-john-18"
  },
  {
   "i": "qumran",
@@ -461,7 +477,8 @@
    "revelation:12",
    "revelation:21"
   ],
-  "eb": "Qumran"
+  "eb": "Qumran",
+  "src": "tobd-Qumran"
  },
  {
   "i": "isaiah_scroll",
@@ -495,7 +512,8 @@
    "1-peter:1",
    "1-peter:2"
   ],
-  "eb": "Isaiah scroll"
+  "eb": "Isaiah scroll",
+  "src": "wiki-Isaiah_Scroll"
  },
  {
   "i": "maghtas",
@@ -523,7 +541,8 @@
    "matthew:3",
    "1-john:5"
   ],
-  "eb": "Jordan River baptism"
+  "eb": "Jordan River baptism",
+  "src": "wiki-Al-Maghtas"
  },
  {
   "i": "temptation_mount",
@@ -545,7 +564,8 @@
    "luke:4",
    "mark:1",
    "matthew:4"
-  ]
+  ],
+  "src": "wiki-Mount_of_Temptation"
  },
  {
   "i": "machaerus",
@@ -568,7 +588,8 @@
    "mark:6",
    "matthew:14"
   ],
-  "eb": "Machaerus"
+  "eb": "Machaerus",
+  "src": "tobd-Machaerus"
  },
  {
   "i": "herodium",
@@ -591,7 +612,8 @@
    "luke:1",
    "matthew:2"
   ],
-  "eb": "Herodium"
+  "eb": "Herodium",
+  "src": "wiki-Herodium"
  },
  {
   "i": "jericho",
@@ -622,7 +644,8 @@
    "hebrews:11",
    "james:2"
   ],
-  "eb": "Jericho"
+  "eb": "Jericho",
+  "src": "tobd-Jericho"
  },
  {
   "i": "jericho_road",
@@ -646,7 +669,8 @@
    "luke:19",
    "mark:10",
    "matthew:19"
-  ]
+  ],
+  "src": "wiki-Parable_of_the_Good_Samaritan"
  },
  {
   "i": "nativity_church",
@@ -678,7 +702,8 @@
     "Unearthing the Prophecy of Jesus' Birthplace",
     ""
    ]
-  ]
+  ],
+  "src": "wiki-Church_of_the_Nativity"
  },
  {
   "i": "shepherds",
@@ -705,7 +730,8 @@
    "matthew:25",
    "1-peter:2",
    "1-peter:5"
-  ]
+  ],
+  "src": "wiki-Chapel_of_the_Shepherds'_Field"
  },
  {
   "i": "babylon_egypt",
@@ -726,7 +752,8 @@
   "ch": [
    "matthew:2",
    "1-peter:5"
-  ]
+  ],
+  "src": "wiki-Old_Cairo"
  },
  {
   "i": "ein_karem",
@@ -746,7 +773,8 @@
   ],
   "ch": [
    "luke:1"
-  ]
+  ],
+  "src": "wiki-Ein_Karem"
  },
  {
   "i": "tel_dan",
@@ -767,7 +795,8 @@
    "luke:2",
    "matthew:1"
   ],
-  "eb": "Tel Dan"
+  "eb": "Tel Dan",
+  "src": "wiki-Tel_Dan_stele"
  },
  {
   "i": "temple_mount",
@@ -821,7 +850,8 @@
     "The Temple Mount--Where it IS. Where it ISN'T. What is it FOR?",
     ""
    ]
-  ]
+  ],
+  "src": "wiki-Western_Wall"
  },
  {
   "i": "fallen_stones",
@@ -847,7 +877,8 @@
    "acts:3",
    "1-peter:2"
   ],
-  "eb": "Herod's Temple"
+  "eb": "Herod's Temple",
+  "src": "wiki-Siege_of_Jerusalem_(70_CE)"
  },
  {
   "i": "warning_stone",
@@ -872,7 +903,8 @@
    "romans:3",
    "ephesians:2"
   ],
-  "eb": "Temple warning inscription"
+  "eb": "Temple warning inscription",
+  "src": "wiki-Temple_Warning_inscription"
  },
  {
   "i": "shekel",
@@ -895,7 +927,8 @@
    "matthew:17",
    "matthew:21"
   ],
-  "eb": "Tyrian shekel"
+  "eb": "Tyrian shekel",
+  "src": "wiki-Tyrian_shekel"
  },
  {
   "i": "prutah",
@@ -920,7 +953,8 @@
    "matthew:10",
    "2-corinthians:8"
   ],
-  "eb": "widow's mite"
+  "eb": "widow's mite",
+  "src": "wiki-Lesson_of_the_widow's_mite"
  },
  {
   "i": "denarius",
@@ -948,7 +982,8 @@
    "romans:13",
    "2-corinthians:13"
   ],
-  "eb": "denarius"
+  "eb": "denarius",
+  "src": "wiki-Denarius"
  },
  {
   "i": "pilate_stone",
@@ -977,7 +1012,8 @@
    "matthew:27",
    "1-timothy:6"
   ],
-  "eb": "Pilate"
+  "eb": "Pilate",
+  "src": "wiki-Pontius_Pilate"
  },
  {
   "i": "caiaphas_ossuary",
@@ -1004,7 +1040,8 @@
    "acts:5",
    "hebrews:7"
   ],
-  "eb": "Caiaphas"
+  "eb": "Caiaphas",
+  "src": "wiki-Caiaphas_ossuary"
  },
  {
   "i": "gallicantu",
@@ -1030,7 +1067,8 @@
    "matthew:26",
    "acts:4"
   ],
-  "eb": "Caiaphas house"
+  "eb": "Caiaphas house",
+  "src": "wiki-Church_of_Saint_Peter_in_Gallicantu"
  },
  {
   "i": "upper_city",
@@ -1057,7 +1095,8 @@
    "hebrews:5",
    "hebrews:7"
   ],
-  "eb": "Burnt House"
+  "eb": "Burnt House",
+  "src": "wiki-Burnt_House"
  },
  {
   "i": "siloam",
@@ -1080,7 +1119,8 @@
    "john:9",
    "luke:13"
   ],
-  "eb": "Pool of Siloam"
+  "eb": "Pool of Siloam",
+  "src": "tobd-SiloamPoolof"
  },
  {
   "i": "hezekiah_tunnel",
@@ -1102,7 +1142,8 @@
    "john:7",
    "john:9"
   ],
-  "eb": "Hezekiah's tunnel"
+  "eb": "Hezekiah's tunnel",
+  "src": "tobd-Hezekiah"
  },
  {
   "i": "pilgrim_road",
@@ -1127,7 +1168,8 @@
    "luke:2",
    "mark:11"
   ],
-  "eb": "pilgrim road Jerusalem"
+  "eb": "pilgrim road Jerusalem",
+  "src": "wiki-Stepped_street_(Jerusalem)"
  },
  {
   "i": "bethesda",
@@ -1148,7 +1190,8 @@
   "ch": [
    "john:5"
   ],
-  "eb": "Bethesda"
+  "eb": "Bethesda",
+  "src": "tobd-Bethesda"
  },
  {
   "i": "jerusalem_model",
@@ -1171,7 +1214,8 @@
    "john:19",
    "john:2",
    "matthew:24"
-  ]
+  ],
+  "src": "wiki-Replicas_of_the_Jewish_Temple"
  },
  {
   "i": "lithostrotos",
@@ -1194,7 +1238,8 @@
    "mark:15",
    "matthew:27"
   ],
-  "eb": "Gabbatha"
+  "eb": "Gabbatha",
+  "src": "tobd-Pavement"
  },
  {
   "i": "herod_palace",
@@ -1218,7 +1263,8 @@
    "luke:23",
    "matthew:27"
   ],
-  "eb": "Herod's palace"
+  "eb": "Herod's palace",
+  "src": "wiki-Herod's_Palace_(Jerusalem)"
  },
  {
   "i": "olives",
@@ -1247,7 +1293,8 @@
    "matthew:21",
    "matthew:24",
    "acts:1"
-  ]
+  ],
+  "src": "wiki-Mount_of_Olives"
  },
  {
   "i": "gethsemane",
@@ -1284,7 +1331,8 @@
     "Jesus, the Pressed Olive",
     "^(Mark 14|Matthew 26|Luke 22)"
    ]
-  ]
+  ],
+  "src": "tobd-Gethsemane"
  },
  {
   "i": "cenacle",
@@ -1323,7 +1371,8 @@
     "The Last Supper and Pentecost...HERE!",
     "^(Mark 14|Luke 22)"
    ]
-  ]
+  ],
+  "src": "wiki-Cenacle"
  },
  {
   "i": "kidron_tombs",
@@ -1347,7 +1396,8 @@
    "matthew:23",
    "james:1"
   ],
-  "eb": "Kidron tombs"
+  "eb": "Kidron tombs",
+  "src": "tobd-Kidron"
  },
  {
   "i": "akeldama",
@@ -1374,7 +1424,8 @@
    "matthew:5",
    "acts:1"
   ],
-  "eb": "Akeldama"
+  "eb": "Akeldama",
+  "src": "wiki-Akeldama"
  },
  {
   "i": "holy_sepulchre",
@@ -1415,7 +1466,8 @@
     "Jesus' Tomb Explained--the evidence & the story!",
     "^(John 19:41|Mark 15:46|Luke 23:53|Matthew 28|Mark 16)"
    ]
-  ]
+  ],
+  "src": "wiki-Church_of_the_Holy_Sepulchre"
  },
  {
   "i": "garden_tomb",
@@ -1446,7 +1498,8 @@
     "Jesus' Tomb Explained--the evidence & the story!",
     ""
    ]
-  ]
+  ],
+  "src": "wiki-Garden_Tomb"
  },
  {
   "i": "rolling_stone_tombs",
@@ -1486,7 +1539,8 @@
     "Jesus' Tomb Explained--the evidence & the story!",
     ""
    ]
-  ]
+  ],
+  "src": "wiki-Herod's_family_tomb"
  },
  {
   "i": "ossuaries",
@@ -1514,7 +1568,8 @@
    "acts:6",
    "james:1"
   ],
-  "eb": "ossuary"
+  "eb": "ossuary",
+  "src": "wiki-Ossuary"
  },
  {
   "i": "heel_bone",
@@ -1554,7 +1609,8 @@
     "The Bible Gets It Right: Jesus' Crucifixion Matches History",
     "^(John 20:25|Luke 23:33|Mark 15:24)"
    ]
-  ]
+  ],
+  "src": "wiki-Jehohanan"
  },
  {
   "i": "jacobs_well",
@@ -1583,7 +1639,8 @@
     "Archaeology of Jacob's Well at Shechem",
     ""
    ]
-  ]
+  ],
+  "src": "tobd-JacobsWell"
  },
  {
   "i": "gerizim",
@@ -1607,7 +1664,8 @@
    "luke:9",
    "acts:8"
   ],
-  "eb": "Mount Gerizim"
+  "eb": "Mount Gerizim",
+  "src": "tobd-GerizimMount"
  },
  {
   "i": "sebaste",
@@ -1631,7 +1689,8 @@
    "luke:9",
    "acts:8"
   ],
-  "eb": "Samaria"
+  "eb": "Samaria",
+  "src": "wiki-Sebaste"
  },
  {
   "i": "scythopolis",
@@ -1654,7 +1713,8 @@
    "mark:7",
    "matthew:4"
   ],
-  "eb": "Beth Shean"
+  "eb": "Beth Shean",
+  "src": "tobd-Scythopolis"
  },
  {
   "i": "tyre",
@@ -1682,7 +1742,8 @@
    "acts:12",
    "acts:21"
   ],
-  "eb": "Tyre"
+  "eb": "Tyre",
+  "src": "tobd-Tyre"
  },
  {
   "i": "emmaus",
@@ -1703,7 +1764,8 @@
   "ch": [
    "luke:24"
   ],
-  "eb": "Emmaus"
+  "eb": "Emmaus",
+  "src": "tobd-Emmaus"
  },
  {
   "i": "ketef_hinnom",
@@ -1722,7 +1784,8 @@
   "ch": [
    "luke:1",
    "luke:24"
-  ]
+  ],
+  "src": "wiki-Ketef_Hinnom_scrolls"
  },
  {
   "i": "nineveh",
@@ -1740,7 +1803,8 @@
   "ch": [
    "luke:11",
    "matthew:12"
-  ]
+  ],
+  "src": "tobd-NinevehNinevite"
  },
  {
   "i": "documents",
@@ -1766,7 +1830,8 @@
    "romans:7",
    "1-corinthians:7",
    "colossians:2"
-  ]
+  ],
+  "src": "wiki-List_of_Hebrew_Bible_manuscripts"
  },
  {
   "i": "stone_vessels",
@@ -1787,7 +1852,8 @@
    "mark:7",
    "matthew:15"
   ],
-  "eb": "stone vessels"
+  "eb": "stone vessels",
+  "src": "wiki-Stone_vessels_in_ancient_Judaea"
  },
  {
   "i": "mikveh",
@@ -1814,7 +1880,8 @@
    "acts:2",
    "1-john:3"
   ],
-  "eb": "mikveh"
+  "eb": "mikveh",
+  "src": "wiki-Mikveh"
  },
  {
   "i": "oil_lamps",
@@ -1840,7 +1907,8 @@
    "matthew:25",
    "matthew:5",
    "matthew:6"
-  ]
+  ],
+  "src": "tobd-LampLampstand"
  },
  {
   "i": "winepress",
@@ -1868,7 +1936,8 @@
    "matthew:7",
    "james:3",
    "james:5"
-  ]
+  ],
+  "src": "bsb-john-15"
  },
  {
   "i": "threshing",
@@ -1896,7 +1965,8 @@
    "1-corinthians:9",
    "2-corinthians:9",
    "galatians:6"
-  ]
+  ],
+  "src": "bsb-luke-12"
  },
  {
   "i": "millstones",
@@ -1916,7 +1986,8 @@
    "mark:9",
    "matthew:18",
    "matthew:24"
-  ]
+  ],
+  "src": "wiki-Millstone"
  },
  {
   "i": "houses",
@@ -1942,7 +2013,8 @@
    "matthew:6",
    "matthew:7",
    "1-timothy:3"
-  ]
+  ],
+  "src": "bsb-john-14"
  },
  {
   "i": "roads_tolls",
@@ -1965,7 +2037,8 @@
    "matthew:5",
    "matthew:9",
    "james:4"
-  ]
+  ],
+  "src": "bsb-luke-19"
  },
  {
   "i": "passover_meal",
@@ -1992,7 +2065,8 @@
    "luke:22",
    "mark:14",
    "1-peter:1"
-  ]
+  ],
+  "src": "wiki-Passover_Seder"
  },
  {
   "i": "nicanor",
@@ -2011,7 +2085,8 @@
   "ch": [
    "acts:3"
   ],
-  "eb": "Nicanor"
+  "eb": "Nicanor",
+  "src": "wiki-Cave_of_Nicanor"
  },
  {
   "i": "sanhedrin_place",
@@ -2036,7 +2111,8 @@
    "acts:7",
    "acts:22",
    "acts:23"
-  ]
+  ],
+  "src": "wiki-Sanhedrin"
  },
  {
   "i": "stephen_church",
@@ -2059,7 +2135,8 @@
    "acts:7",
    "acts:8"
   ],
-  "eb": "Stephen"
+  "eb": "Stephen",
+  "src": "tobd-Stephen"
  },
  {
   "i": "zion_church",
@@ -2084,7 +2161,8 @@
    "acts:15",
    "acts:21"
   ],
-  "eb": "Mount Zion"
+  "eb": "Mount Zion",
+  "src": "tobd-Zion"
  },
  {
   "i": "helena_tomb",
@@ -2109,7 +2187,8 @@
    "2-corinthians:8",
    "2-corinthians:9",
    "galatians:2"
-  ]
+  ],
+  "src": "wiki-Tombs_of_the_Kings_(Jerusalem)"
  },
  {
   "i": "agrippa1_coins",
@@ -2129,7 +2208,8 @@
   ],
   "ch": [
    "acts:12"
-  ]
+  ],
+  "src": "tobd-Coins"
  },
  {
   "i": "mark_house",
@@ -2148,7 +2228,8 @@
   "ch": [
    "acts:12",
    "1-peter:5"
-  ]
+  ],
+  "src": "tobd-MarkJohn"
  },
  {
   "i": "antonia",
@@ -2169,7 +2250,8 @@
    "acts:22",
    "acts:23"
   ],
-  "eb": "Antonia Fortress"
+  "eb": "Antonia Fortress",
+  "src": "wiki-Antonia_Fortress"
  },
  {
   "i": "philip_road",
@@ -2187,7 +2269,8 @@
   "im": [],
   "ch": [
    "acts:8"
-  ]
+  ],
+  "src": "tobd-Gaza"
  },
  {
   "i": "meroe",
@@ -2206,7 +2289,8 @@
   "ch": [
    "acts:8"
   ],
-  "eb": "Meroe"
+  "eb": "Meroe",
+  "src": "wiki-Meroë"
  },
  {
   "i": "damascus_street",
@@ -2231,7 +2315,8 @@
    "galatians:1",
    "philippians:3"
   ],
-  "eb": "Damascus Straight Street"
+  "eb": "Damascus Straight Street",
+  "src": "tobd-Damascus"
  },
  {
   "i": "bab_kisan",
@@ -2253,7 +2338,8 @@
    "acts:9",
    "2-corinthians:11"
   ],
-  "eb": "Bab Kisan"
+  "eb": "Bab Kisan",
+  "src": "wiki-Bab_Kisan"
  },
  {
   "i": "aretas_coins",
@@ -2277,7 +2363,8 @@
    "2-corinthians:11",
    "galatians:1"
   ],
-  "eb": "Petra"
+  "eb": "Petra",
+  "src": "tobd-Damascus"
  },
  {
   "i": "joppa",
@@ -2300,7 +2387,8 @@
    "acts:9",
    "acts:10"
   ],
-  "eb": "Joppa Jaffa"
+  "eb": "Joppa Jaffa",
+  "src": "tobd-Joppa"
  },
  {
   "i": "caesarea",
@@ -2331,7 +2419,8 @@
    "acts:26",
    "acts:27"
   ],
-  "eb": "Caesarea Maritima"
+  "eb": "Caesarea Maritima",
+  "src": "tobd-CaesareaPhilippi"
  },
  {
   "i": "caesarea_palace",
@@ -2358,7 +2447,8 @@
    "ephesians:6",
    "philippians:1",
    "philemon:1"
-  ]
+  ],
+  "src": "tobd-HerodHerodianFamily"
  },
  {
   "i": "italian_cohort",
@@ -2376,7 +2466,8 @@
   "im": [],
   "ch": [
    "acts:10"
-  ]
+  ],
+  "src": "tobd-ItalianBandItalianCohortItalianRegiment"
  },
  {
   "i": "antioch_orontes",
@@ -2405,7 +2496,8 @@
    "acts:18",
    "galatians:2"
   ],
-  "eb": "Antioch Syria"
+  "eb": "Antioch Syria",
+  "src": "tobd-AntiochofSyria"
  },
  {
   "i": "tarsus",
@@ -2432,7 +2524,8 @@
    "acts:22",
    "galatians:1"
   ],
-  "eb": "Tarsus"
+  "eb": "Tarsus",
+  "src": "tobd-Tarsus"
  },
  {
   "i": "salamis",
@@ -2457,7 +2550,8 @@
    "acts:13",
    "acts:15",
    "colossians:4"
-  ]
+  ],
+  "src": "tobd-Salamis"
  },
  {
   "i": "paphos",
@@ -2479,7 +2573,8 @@
   "ch": [
    "acts:13"
   ],
-  "eb": "Paphos"
+  "eb": "Paphos",
+  "src": "tobd-Paphos"
  },
  {
   "i": "sergius_paulus",
@@ -2497,7 +2592,8 @@
   "im": [],
   "ch": [
    "acts:13"
-  ]
+  ],
+  "src": "tobd-SergiusPaulus"
  },
  {
   "i": "pisidian_antioch",
@@ -2522,7 +2618,8 @@
    "galatians:4",
    "2-timothy:3"
   ],
-  "eb": "Pisidian Antioch"
+  "eb": "Pisidian Antioch",
+  "src": "wiki-Antioch_of_Pisidia"
  },
  {
   "i": "perga_attalia",
@@ -2544,7 +2641,8 @@
    "acts:13",
    "acts:14"
   ],
-  "eb": "Perga"
+  "eb": "Perga",
+  "src": "tobd-Perga"
  },
  {
   "i": "iconium",
@@ -2567,7 +2665,8 @@
    "acts:14",
    "acts:16",
    "2-timothy:3"
-  ]
+  ],
+  "src": "tobd-Iconium"
  },
  {
   "i": "lystra",
@@ -2597,7 +2696,8 @@
    "2-timothy:1",
    "2-timothy:3"
   ],
-  "eb": "Lystra"
+  "eb": "Lystra",
+  "src": "tobd-Lystra"
  },
  {
   "i": "derbe",
@@ -2619,7 +2719,8 @@
    "acts:14",
    "acts:16",
    "acts:20"
-  ]
+  ],
+  "src": "tobd-Derbe"
  },
  {
   "i": "philippi",
@@ -2650,7 +2751,8 @@
    "philippians:3",
    "philippians:4"
   ],
-  "eb": "Philippi"
+  "eb": "Philippi",
+  "src": "tobd-CaesareaPhilippi"
  },
  {
   "i": "via_egnatia",
@@ -2679,7 +2781,8 @@
    "philippians:4",
    "1-thessalonians:1",
    "1-thessalonians:4"
-  ]
+  ],
+  "src": "wiki-Via_Egnatia"
  },
  {
   "i": "thyatira_dyers",
@@ -2700,7 +2803,8 @@
   "ch": [
    "acts:16",
    "revelation:2"
-  ]
+  ],
+  "src": "tobd-Thyatira"
  },
  {
   "i": "troas",
@@ -2725,7 +2829,8 @@
    "2-corinthians:2",
    "2-timothy:4"
   ],
-  "eb": "Troas"
+  "eb": "Troas",
+  "src": "tobd-Troas"
  },
  {
   "i": "thessalonica_politarchs",
@@ -2754,7 +2859,8 @@
    "1-thessalonians:2",
    "2-thessalonians:1"
   ],
-  "eb": "Thessalonica"
+  "eb": "Thessalonica",
+  "src": "tobd-Thessalonica"
  },
  {
   "i": "berea",
@@ -2775,7 +2881,8 @@
   "ch": [
    "acts:17",
    "acts:20"
-  ]
+  ],
+  "src": "wiki-Berea"
  },
  {
   "i": "areopagus",
@@ -2797,7 +2904,8 @@
    "acts:17",
    "1-thessalonians:3"
   ],
-  "eb": "Areopagus Athens"
+  "eb": "Areopagus Athens",
+  "src": "tobd-Areopagus"
  },
  {
   "i": "athens_agora",
@@ -2819,7 +2927,8 @@
    "acts:17",
    "1-thessalonians:3"
   ],
-  "eb": "Athens Agora"
+  "eb": "Athens Agora",
+  "src": "wiki-Ancient_Agora_of_Athens"
  },
  {
   "i": "corinth",
@@ -2854,7 +2963,8 @@
    "2-thessalonians:3",
    "2-timothy:4"
   ],
-  "eb": "Corinth"
+  "eb": "Corinth",
+  "src": "tobd-Corinth"
  },
  {
   "i": "erastus",
@@ -2877,7 +2987,8 @@
    "acts:19",
    "romans:16",
    "2-timothy:4"
-  ]
+  ],
+  "src": "tobd-Erastus"
  },
  {
   "i": "gallio",
@@ -2900,7 +3011,8 @@
    "1-corinthians:6",
    "1-thessalonians:3"
   ],
-  "eb": "Gallio Inscription"
+  "eb": "Gallio Inscription",
+  "src": "tobd-Inscriptions"
  },
  {
   "i": "cenchreae",
@@ -2921,7 +3033,8 @@
   "ch": [
    "acts:18",
    "romans:16"
-  ]
+  ],
+  "src": "wiki-Kechries"
  },
  {
   "i": "claudius_edict",
@@ -2943,7 +3056,8 @@
    "acts:18",
    "romans:16",
    "hebrews:10"
-  ]
+  ],
+  "src": "wiki-Claudius'_expulsion_of_Jews_from_Rome"
  },
  {
   "i": "ephesus_theater",
@@ -2971,7 +3085,8 @@
    "1-timothy:1",
    "2-timothy:4"
   ],
-  "eb": "Ephesus Theater"
+  "eb": "Ephesus Theater",
+  "src": "tobd-Theater"
  },
  {
   "i": "artemision",
@@ -3000,7 +3115,8 @@
    "1-timothy:3",
    "1-john:5"
   ],
-  "eb": "Temple of Artemis"
+  "eb": "Temple of Artemis",
+  "src": "wiki-Temple_of_Artemis"
  },
  {
   "i": "ephesus_silver",
@@ -3022,7 +3138,8 @@
    "acts:19",
    "1-corinthians:16"
   ],
-  "eb": "Ephesus"
+  "eb": "Ephesus",
+  "src": "tobd-Silversmith"
  },
  {
   "i": "ephesus_magic",
@@ -3047,7 +3164,8 @@
    "ephesians:6",
    "colossians:2"
   ],
-  "eb": "Ephesus magic"
+  "eb": "Ephesus magic",
+  "src": "wiki-Magic_in_the_Greco-Roman_world"
  },
  {
   "i": "miletus",
@@ -3070,7 +3188,8 @@
    "ephesians:4",
    "2-timothy:4"
   ],
-  "eb": "Miletus"
+  "eb": "Miletus",
+  "src": "tobd-MiletumMiletus"
  },
  {
   "i": "godfearers",
@@ -3094,7 +3213,8 @@
    "galatians:2",
    "ephesians:2",
    "1-thessalonians:1"
-  ]
+  ],
+  "src": "tobd-GodFearer"
  },
  {
   "i": "antipatris",
@@ -3115,7 +3235,8 @@
   "ch": [
    "acts:23"
   ],
-  "eb": "Antipatris"
+  "eb": "Antipatris",
+  "src": "tobd-Antipatris"
  },
  {
   "i": "felix_coins",
@@ -3133,7 +3254,8 @@
   "im": [],
   "ch": [
    "acts:24"
-  ]
+  ],
+  "src": "wiki-Procuratorial_coinage_of_Roman_Judaea"
  },
  {
   "i": "festus_coins",
@@ -3151,7 +3273,8 @@
   "im": [],
   "ch": [
    "acts:25"
-  ]
+  ],
+  "src": "bsb-acts-25"
  },
  {
   "i": "agrippa2",
@@ -3171,7 +3294,8 @@
    "acts:25",
    "acts:26"
   ],
-  "eb": "Banias"
+  "eb": "Banias",
+  "src": "tobd-Bernice"
  },
  {
   "i": "myra",
@@ -3192,7 +3316,8 @@
   "ch": [
    "acts:27"
   ],
-  "eb": "Myra"
+  "eb": "Myra",
+  "src": "tobd-Myra"
  },
  {
   "i": "fair_havens",
@@ -3213,7 +3338,8 @@
   "ch": [
    "acts:27",
    "titus:1"
-  ]
+  ],
+  "src": "tobd-FairHavens"
  },
  {
   "i": "grain_ships",
@@ -3236,7 +3362,8 @@
    "acts:28",
    "2-corinthians:11",
    "james:3"
-  ]
+  ],
+  "src": "wiki-Cura_annonae"
  },
  {
   "i": "malta_paul",
@@ -3260,7 +3387,8 @@
    "acts:27",
    "acts:28"
   ],
-  "eb": "Malta St Paul"
+  "eb": "Malta St Paul",
+  "src": "tobd-Malta"
  },
  {
   "i": "puteoli",
@@ -3282,7 +3410,8 @@
   "ch": [
    "acts:28"
   ],
-  "eb": "Pozzuoli"
+  "eb": "Pozzuoli",
+  "src": "tobd-Puteoli"
  },
  {
   "i": "appian_way",
@@ -3303,7 +3432,8 @@
   "ch": [
    "acts:28"
   ],
-  "eb": "Appian Way"
+  "eb": "Appian Way",
+  "src": "tobd-AppianWay"
  },
  {
   "i": "rome_paul",
@@ -3338,7 +3468,8 @@
    "2-timothy:4",
    "philemon:1"
   ],
-  "eb": "Rome Paul"
+  "eb": "Rome Paul",
+  "src": "tobd-ClementofRome"
  },
  {
   "i": "rome_forum",
@@ -3361,7 +3492,8 @@
    "romans:1",
    "romans:13",
    "1-peter:5"
-  ]
+  ],
+  "src": "tobd-Forum"
  },
  {
   "i": "rome_synagogues",
@@ -3385,7 +3517,8 @@
    "romans:9",
    "romans:11",
    "romans:14"
-  ]
+  ],
+  "src": "wiki-History_of_the_Jews_in_Rome"
  },
  {
   "i": "ara_pacis",
@@ -3406,7 +3539,8 @@
   "ch": [
    "romans:5",
    "romans:15"
-  ]
+  ],
+  "src": "wiki-Ara_Pacis"
  },
  {
   "i": "priene_inscription",
@@ -3438,7 +3572,8 @@
    "titus:2",
    "titus:3",
    "revelation:13"
-  ]
+  ],
+  "src": "wiki-Priene_calendar_inscription"
  },
  {
   "i": "slave_collars",
@@ -3477,7 +3612,8 @@
    "titus:2",
    "philemon:1",
    "1-peter:2"
-  ]
+  ],
+  "src": "wiki-Slave_collar"
  },
  {
   "i": "catacombs_rome",
@@ -3500,7 +3636,8 @@
    "romans:6",
    "romans:8",
    "1-thessalonians:4"
-  ]
+  ],
+  "src": "wiki-Catacombs_of_Rome"
  },
  {
   "i": "dura_baptistery",
@@ -3523,7 +3660,8 @@
    "romans:16",
    "titus:3",
    "1-peter:3"
-  ]
+  ],
+  "src": "wiki-Dura-Europos_church"
  },
  {
   "i": "santa_prisca",
@@ -3544,7 +3682,8 @@
   "ch": [
    "romans:16",
    "2-timothy:4"
-  ]
+  ],
+  "src": "wiki-Santa_Prisca,_Rome"
  },
  {
   "i": "romans16_names",
@@ -3565,7 +3704,8 @@
   ],
   "ch": [
    "romans:16"
-  ]
+  ],
+  "src": "tobd-CaesarsHousehold"
  },
  {
   "i": "customs_law_ephesus",
@@ -3585,7 +3725,8 @@
   ],
   "ch": [
    "romans:13"
-  ]
+  ],
+  "src": "wiki-Asia_(Roman_province)"
  },
  {
   "i": "nero_coins",
@@ -3609,7 +3750,8 @@
    "1-timothy:2",
    "2-timothy:4",
    "1-peter:2"
-  ]
+  ],
+  "src": "wiki-Agrippina_the_Younger"
  },
  {
   "i": "olive_grafting",
@@ -3631,7 +3773,8 @@
   "ch": [
    "romans:11",
    "james:3"
-  ]
+  ],
+  "src": "wiki-Grafting"
  },
  {
   "i": "potter_workshops",
@@ -3652,7 +3795,8 @@
   "ch": [
    "romans:9",
    "2-corinthians:4"
-  ]
+  ],
+  "src": "bsb-romans-9"
  },
  {
   "i": "pompeii_macellum",
@@ -3673,7 +3817,8 @@
   ],
   "ch": [
    "romans:14"
-  ]
+  ],
+  "src": "wiki-Pompeii"
  },
  {
   "i": "via_augusta_tarraco",
@@ -3694,7 +3839,8 @@
   ],
   "ch": [
    "romans:15"
-  ]
+  ],
+  "src": "wiki-Tarraco"
  },
  {
   "i": "salona",
@@ -3716,7 +3862,8 @@
    "romans:15",
    "2-timothy:4",
    "titus:3"
-  ]
+  ],
+  "src": "wiki-Salona"
  },
  {
   "i": "mamre",
@@ -3741,7 +3888,8 @@
    "hebrews:11",
    "hebrews:13",
    "james:2"
-  ]
+  ],
+  "src": "tobd-HebronPlace"
  },
  {
   "i": "ur_tell_muqayyar",
@@ -3762,7 +3910,8 @@
   "ch": [
    "romans:4",
    "hebrews:11"
-  ]
+  ],
+  "src": "wiki-Ur_of_the_Chaldees"
  },
  {
   "i": "alexamenos",
@@ -3784,7 +3933,8 @@
    "romans:1",
    "romans:5",
    "1-corinthians:1"
-  ]
+  ],
+  "src": "wiki-Alexamenos_graffito"
  },
  {
   "i": "corinth_temple_apollo",
@@ -3806,7 +3956,8 @@
    "1-corinthians:3",
    "1-corinthians:6",
    "2-corinthians:6"
-  ]
+  ],
+  "src": "tobd-Corinth"
  },
  {
   "i": "corinth_theater",
@@ -3828,7 +3979,8 @@
    "1-corinthians:4",
    "1-corinthians:13",
    "1-corinthians:14"
-  ]
+  ],
+  "src": "wiki-Ancient_Corinth"
  },
  {
   "i": "corinth_bema",
@@ -3849,7 +4001,8 @@
   "ch": [
    "1-corinthians:6",
    "2-corinthians:5"
-  ]
+  ],
+  "src": "tobd-Bema"
  },
  {
   "i": "corinth_aphrodite",
@@ -3869,7 +4022,8 @@
   ],
   "ch": [
    "1-corinthians:6"
-  ]
+  ],
+  "src": "tobd-Acrocorinth"
  },
  {
   "i": "corinth_asklepieion",
@@ -3891,7 +4045,8 @@
    "1-corinthians:8",
    "1-corinthians:10",
    "2-corinthians:12"
-  ]
+  ],
+  "src": "wiki-Asclepieion"
  },
  {
   "i": "corinth_macellum",
@@ -3912,7 +4067,8 @@
   "ch": [
    "1-corinthians:8",
    "1-corinthians:10"
-  ]
+  ],
+  "src": "bsb-1-corinthians-8"
  },
  {
   "i": "corinth_shops",
@@ -3937,7 +4093,8 @@
    "2-corinthians:11",
    "1-thessalonians:2",
    "2-thessalonians:3"
-  ]
+  ],
+  "src": "bsb-1-corinthians-9"
  },
  {
   "i": "corinth_curse_tablets",
@@ -3959,7 +4116,8 @@
    "1-corinthians:5",
    "1-corinthians:10",
    "galatians:5"
-  ]
+  ],
+  "src": "bsb-1-corinthians-5"
  },
  {
   "i": "isthmia",
@@ -3984,7 +4142,8 @@
    "2-timothy:2",
    "2-timothy:4",
    "hebrews:12"
-  ]
+  ],
+  "src": "wiki-Isthmia_(sanctuary)"
  },
  {
   "i": "delphi_apollo",
@@ -4007,7 +4166,8 @@
    "1-corinthians:2",
    "1-corinthians:12",
    "1-corinthians:14"
-  ]
+  ],
+  "src": "wiki-Delphi"
  },
  {
   "i": "delphi_manumission",
@@ -4036,7 +4196,8 @@
    "colossians:4",
    "1-timothy:6",
    "philemon:1"
-  ]
+  ],
+  "src": "wiki-Delphi"
  },
  {
   "i": "papyrus_letters",
@@ -4082,7 +4243,8 @@
    "1-peter:5",
    "2-john:1",
    "3-john:1"
-  ]
+  ],
+  "src": "wiki-Ancient_Egyptian_literature"
  },
  {
   "i": "dura_europos",
@@ -4111,7 +4273,8 @@
    "philemon:1",
    "2-john:1",
    "3-john:1"
-  ]
+  ],
+  "src": "wiki-Dura-Europos_church"
  },
  {
   "i": "veiled_statues",
@@ -4131,7 +4294,8 @@
   ],
   "ch": [
    "1-corinthians:11"
-  ]
+  ],
+  "src": "bsb-1-corinthians-11"
  },
  {
   "i": "votive_body_parts",
@@ -4151,7 +4315,8 @@
   ],
   "ch": [
    "1-corinthians:12"
-  ]
+  ],
+  "src": "wiki-Anatomical_votives_in_ancient_Italy"
  },
  {
   "i": "bronze_mirror",
@@ -4173,7 +4338,8 @@
    "1-corinthians:13",
    "2-corinthians:3",
    "james:1"
-  ]
+  ],
+  "src": "tobd-Mirror"
  },
  {
   "i": "ephesus_gladiators",
@@ -4194,7 +4360,8 @@
   "ch": [
    "1-corinthians:15",
    "hebrews:10"
-  ]
+  ],
+  "src": "wiki-Gladiator"
  },
  {
   "i": "seals_deposits",
@@ -4217,7 +4384,8 @@
    "2-corinthians:5",
    "ephesians:1",
    "ephesians:4"
-  ]
+  ],
+  "src": "bsb-2-corinthians-1"
  },
  {
   "i": "arch_titus",
@@ -4242,7 +4410,8 @@
    "hebrews:10",
    "revelation:11",
    "revelation:17"
-  ]
+  ],
+  "src": "wiki-Arch_of_Titus"
  },
  {
   "i": "res_gestae_ancyra",
@@ -4265,7 +4434,8 @@
    "2-corinthians:5",
    "galatians:1",
    "1-peter:1"
-  ]
+  ],
+  "src": "wiki-Res_Gestae_Divi_Augusti"
  },
  {
   "i": "masada_siege",
@@ -4285,7 +4455,8 @@
   ],
   "ch": [
    "2-corinthians:10"
-  ]
+  ],
+  "src": "wiki-Siege_of_Masada"
  },
  {
   "i": "songs_sabbath",
@@ -4309,7 +4480,8 @@
    "colossians:2",
    "hebrews:8",
    "hebrews:12"
-  ]
+  ],
+  "src": "wiki-Songs_of_the_Sabbath_Sacrifice"
  },
  {
   "i": "galatia_celts",
@@ -4333,7 +4505,8 @@
    "galatians:3",
    "2-timothy:4",
    "1-peter:1"
-  ]
+  ],
+  "src": "tobd-Galatia"
  },
  {
   "i": "jebel_musa",
@@ -4357,7 +4530,8 @@
    "galatians:4",
    "hebrews:12",
    "1-peter:2"
-  ]
+  ],
+  "src": "wiki-Mount_Sinai"
  },
  {
   "i": "pedagogue_school",
@@ -4378,7 +4552,8 @@
   "ch": [
    "galatians:3",
    "galatians:4"
-  ]
+  ],
+  "src": "bsb-galatians-3"
  },
  {
   "i": "via_sebaste",
@@ -4399,7 +4574,8 @@
   "ch": [
    "galatians:1",
    "galatians:4"
-  ]
+  ],
+  "src": "wiki-Via_Sebaste"
  },
  {
   "i": "habakkuk_pesher",
@@ -4419,7 +4595,8 @@
   ],
   "ch": [
    "galatians:3"
-  ]
+  ],
+  "src": "tobd-Qumran"
  },
  {
   "i": "p46_ephesians",
@@ -4443,7 +4620,8 @@
    "colossians:4",
    "hebrews:13",
    "2-peter:3"
-  ]
+  ],
+  "src": "wiki-Papyrus_46"
  },
  {
   "i": "laodicea",
@@ -4469,7 +4647,8 @@
    "colossians:2",
    "colossians:4",
    "revelation:3"
-  ]
+  ],
+  "src": "tobd-LaodiceaLaodiceans"
  },
  {
   "i": "colossae",
@@ -4498,7 +4677,8 @@
    "colossians:2",
    "colossians:4",
    "philemon:1"
-  ]
+  ],
+  "src": "tobd-ColossaeColosse"
  },
  {
   "i": "terrace_houses",
@@ -4525,7 +4705,8 @@
    "1-timothy:6",
    "philemon:1",
    "2-john:1"
-  ]
+  ],
+  "src": "wiki-Ephesus"
  },
  {
   "i": "pompeii_domus",
@@ -4547,7 +4728,8 @@
    "ephesians:5",
    "ephesians:6",
    "colossians:3"
-  ]
+  ],
+  "src": "wiki-House_of_the_Tragic_Poet"
  },
  {
   "i": "laudatio_turiae",
@@ -4565,7 +4747,8 @@
   "im": [],
   "ch": [
    "ephesians:5"
-  ]
+  ],
+  "src": "bsb-ephesians-5"
  },
  {
   "i": "roman_armor",
@@ -4587,7 +4770,8 @@
    "ephesians:6",
    "1-thessalonians:5",
    "2-timothy:2"
-  ]
+  ],
+  "src": "wiki-Centurion"
  },
  {
   "i": "castra_praetoria",
@@ -4613,7 +4797,8 @@
    "philippians:1",
    "philippians:4",
    "2-timothy:1"
-  ]
+  ],
+  "src": "wiki-Castra_Praetoria"
  },
  {
   "i": "philippi_forum",
@@ -4635,7 +4820,8 @@
    "philippians:1",
    "philippians:3",
    "1-thessalonians:2"
-  ]
+  ],
+  "src": "wiki-Philippi"
  },
  {
   "i": "philippi_latin",
@@ -4656,7 +4842,8 @@
   "ch": [
    "philippians:1",
    "philippians:3"
-  ]
+  ],
+  "src": "wiki-Philippi"
  },
  {
   "i": "kyrios_nero",
@@ -4678,7 +4865,8 @@
    "philippians:2",
    "philippians:3",
    "1-peter:2"
-  ]
+  ],
+  "src": "bsb-philippians-2"
  },
  {
   "i": "4qmmt",
@@ -4698,7 +4886,8 @@
   ],
   "ch": [
    "philippians:3"
-  ]
+  ],
+  "src": "wiki-4QMMT"
  },
  {
   "i": "caesars_household",
@@ -4719,7 +4908,8 @@
   "ch": [
    "philippians:1",
    "philippians:4"
-  ]
+  ],
+  "src": "tobd-CaesarsHousehold"
  },
  {
   "i": "hierapolis",
@@ -4743,7 +4933,8 @@
    "colossians:2",
    "colossians:4",
    "revelation:3"
-  ]
+  ],
+  "src": "tobd-Hierapolis"
  },
  {
   "i": "hierapolis_guilds",
@@ -4764,7 +4955,8 @@
   "ch": [
    "colossians:2",
    "colossians:3"
-  ]
+  ],
+  "src": "wiki-Hierapolis"
  },
  {
   "i": "chonai_michael",
@@ -4786,7 +4978,8 @@
    "colossians:2",
    "jude:1",
    "revelation:12"
-  ]
+  ],
+  "src": "wiki-Colossae"
  },
  {
   "i": "ephesus_prison",
@@ -4808,7 +5001,8 @@
    "colossians:1",
    "colossians:4",
    "philemon:1"
-  ]
+  ],
+  "src": "wiki-Ephesus"
  },
  {
   "i": "thessalonica_city",
@@ -4834,7 +5028,8 @@
    "2-thessalonians:1",
    "2-thessalonians:3",
    "2-timothy:4"
-  ]
+  ],
+  "src": "tobd-Thessalonica"
  },
  {
   "i": "thessalonica_cults",
@@ -4853,7 +5048,8 @@
   "ch": [
    "1-thessalonians:1",
    "2-thessalonians:1"
-  ]
+  ],
+  "src": "wiki-Cabeiri"
  },
  {
   "i": "latin_epitaph",
@@ -4871,7 +5067,8 @@
   "im": [],
   "ch": [
    "1-thessalonians:4"
-  ]
+  ],
+  "src": "bsb-1-thessalonians-4"
  },
  {
   "i": "parousia_visit",
@@ -4892,7 +5089,8 @@
    "1-thessalonians:3",
    "1-thessalonians:4",
    "2-thessalonians:2"
-  ]
+  ],
+  "src": "wiki-Adventus_(ceremony)"
  },
  {
   "i": "antiochus_coin",
@@ -4913,7 +5111,8 @@
   "ch": [
    "2-thessalonians:2",
    "titus:2"
-  ]
+  ],
+  "src": "wiki-Antiochus_IV_Epiphanes"
  },
  {
   "i": "ephesus_celsus",
@@ -4940,7 +5139,8 @@
    "1-john:1",
    "1-john:5",
    "revelation:2"
-  ]
+  ],
+  "src": "tobd-Ephesus"
  },
  {
   "i": "women_benefactors",
@@ -4961,7 +5161,8 @@
   "ch": [
    "1-timothy:2",
    "1-timothy:5"
-  ]
+  ],
+  "src": "wiki-Perga"
  },
  {
   "i": "pliny_hymn",
@@ -4986,7 +5187,8 @@
    "1-peter:4",
    "revelation:2",
    "revelation:13"
-  ]
+  ],
+  "src": "tobd-LetterWritingAncient"
  },
  {
   "i": "augustan_laws",
@@ -5006,7 +5208,8 @@
   ],
   "ch": [
    "1-timothy:5"
-  ]
+  ],
+  "src": "wiki-Augustus"
  },
  {
   "i": "emperor_sacrifice",
@@ -5026,7 +5229,8 @@
   ],
   "ch": [
    "1-timothy:2"
-  ]
+  ],
+  "src": "wiki-Second_Temple"
  },
  {
   "i": "jannes_jambres",
@@ -5046,7 +5250,8 @@
   ],
   "ch": [
    "2-timothy:3"
-  ]
+  ],
+  "src": "tobd-JannesandJambres"
  },
  {
   "i": "parchment_codex",
@@ -5068,7 +5273,8 @@
   "ch": [
    "2-timothy:3",
    "2-timothy:4"
-  ]
+  ],
+  "src": "wiki-Parchment"
  },
  {
   "i": "tacitus_nero",
@@ -5097,7 +5303,8 @@
    "revelation:6",
    "revelation:13",
    "revelation:17"
-  ]
+  ],
+  "src": "wiki-Persecution_of_Christians_in_the_Roman_Empire"
  },
  {
   "i": "roman_vessels",
@@ -5118,7 +5325,8 @@
   ],
   "ch": [
    "2-timothy:2"
-  ]
+  ],
+  "src": "wiki-Ancient_Roman_pottery"
  },
  {
   "i": "roman_custody",
@@ -5141,7 +5349,8 @@
    "2-timothy:2",
    "2-timothy:4",
    "philemon:1"
-  ]
+  ],
+  "src": "bsb-2-timothy-1"
  },
  {
   "i": "gortyn",
@@ -5164,7 +5373,8 @@
   ],
   "ch": [
    "titus:1"
-  ]
+  ],
+  "src": "wiki-Gortyn"
  },
  {
   "i": "knossos",
@@ -5184,7 +5394,8 @@
   ],
   "ch": [
    "titus:1"
-  ]
+  ],
+  "src": "wiki-Knossos"
  },
  {
   "i": "epimenides",
@@ -5204,7 +5415,8 @@
   ],
   "ch": [
    "titus:1"
-  ]
+  ],
+  "src": "wiki-Epimenides"
  },
  {
   "i": "saint_titus_tradition",
@@ -5225,7 +5437,8 @@
   ],
   "ch": [
    "titus:1"
-  ]
+  ],
+  "src": "tobd-TitusPerson"
  },
  {
   "i": "nicopolis",
@@ -5249,7 +5462,8 @@
   ],
   "ch": [
    "titus:3"
-  ]
+  ],
+  "src": "tobd-Nicopolis"
  },
  {
   "i": "household_codes",
@@ -5271,7 +5485,8 @@
    "titus:2",
    "1-peter:2",
    "1-peter:3"
-  ]
+  ],
+  "src": "wiki-Slavery_in_ancient_Rome"
  },
  {
   "i": "runaway_slaves",
@@ -5293,7 +5508,8 @@
   ],
   "ch": [
    "philemon:1"
-  ]
+  ],
+  "src": "wiki-Slavery_in_ancient_Rome"
  },
  {
   "i": "pliny_sabinianus",
@@ -5314,7 +5530,8 @@
   ],
   "ch": [
    "philemon:1"
-  ]
+  ],
+  "src": "bsb-philemon-1"
  },
  {
   "i": "onesimus_tradition",
@@ -5335,7 +5552,8 @@
   ],
   "ch": [
    "philemon:1"
-  ]
+  ],
+  "src": "wiki-Onesimus"
  },
  {
   "i": "lycus_earthquake",
@@ -5357,7 +5575,8 @@
   ],
   "ch": [
    "philemon:1"
-  ]
+  ],
+  "src": "wiki-Laodicea_on_the_Lycus"
  },
  {
   "i": "melchizedek_scroll",
@@ -5379,7 +5598,8 @@
   "ch": [
    "hebrews:5",
    "hebrews:7"
-  ]
+  ],
+  "src": "wiki-List_of_the_Dead_Sea_Scrolls"
  },
  {
   "i": "philo_alexandria",
@@ -5401,7 +5621,8 @@
    "hebrews:8",
    "hebrews:9",
    "hebrews:10"
-  ]
+  ],
+  "src": "tobd-HebrewsLettertothe"
  },
  {
   "i": "septuagint_codices",
@@ -5424,7 +5645,8 @@
    "hebrews:1",
    "hebrews:2",
    "hebrews:10"
-  ]
+  ],
+  "src": "tobd-BibleQuotationsoftheOldTestamentintheNewTestament"
  },
  {
   "i": "tabernacle_models",
@@ -5448,7 +5670,8 @@
   "ch": [
    "hebrews:8",
    "hebrews:9"
-  ]
+  ],
+  "src": "tobd-Tabernacle"
  },
  {
   "i": "day_of_atonement",
@@ -5473,7 +5696,8 @@
    "1-john:1",
    "1-john:2",
    "1-john:4"
-  ]
+  ],
+  "src": "tobd-AtonementDayof"
  },
  {
   "i": "temple_veil",
@@ -5495,7 +5719,8 @@
    "hebrews:6",
    "hebrews:9",
    "hebrews:10"
-  ]
+  ],
+  "src": "wiki-Holy_of_Holies"
  },
  {
   "i": "kadesh_barnea",
@@ -5515,7 +5740,8 @@
    "hebrews:3",
    "hebrews:4",
    "jude:1"
-  ]
+  ],
+  "src": "wiki-Tell_el-Qudeirat"
  },
  {
   "i": "maccabean_martyrs",
@@ -5535,7 +5761,8 @@
   ],
   "ch": [
    "hebrews:11"
-  ]
+  ],
+  "src": "wiki-Woman_with_seven_sons"
  },
  {
   "i": "isaiah_sawn",
@@ -5555,7 +5782,8 @@
   ],
   "ch": [
    "hebrews:11"
-  ]
+  ],
+  "src": "wiki-Ascension_of_Isaiah"
  },
  {
   "i": "roman_inns",
@@ -5577,7 +5805,8 @@
    "hebrews:13",
    "1-peter:4",
    "3-john:1"
-  ]
+  ],
+  "src": "wiki-Caravanserai"
  },
  {
   "i": "hebrews_authorship",
@@ -5598,7 +5827,8 @@
   ],
   "ch": [
    "hebrews:13"
-  ]
+  ],
+  "src": "tobd-HebrewsLettertothe"
  },
  {
   "i": "james_ossuary",
@@ -5618,7 +5848,8 @@
   ],
   "ch": [
    "james:1"
-  ]
+  ],
+  "src": "wiki-James_Ossuary"
  },
  {
   "i": "josephus_james",
@@ -5637,7 +5868,8 @@
   "ch": [
    "james:1",
    "jude:1"
-  ]
+  ],
+  "src": "tobd-JamesPerson"
  },
  {
   "i": "papyri_james",
@@ -5664,7 +5896,8 @@
    "james:3",
    "james:4",
    "james:5"
-  ]
+  ],
+  "src": "bsb-james-1"
  },
  {
   "i": "hermas_double",
@@ -5683,7 +5916,8 @@
   "ch": [
    "james:1",
    "james:4"
-  ]
+  ],
+  "src": "wiki-Jewish_Christianity"
  },
  {
   "i": "mesad_hashavyahu",
@@ -5703,7 +5937,8 @@
   ],
   "ch": [
    "james:5"
-  ]
+  ],
+  "src": "bsb-james-5"
  },
  {
   "i": "gezer_calendar",
@@ -5723,7 +5958,8 @@
   ],
   "ch": [
    "james:5"
-  ]
+  ],
+  "src": "tobd-Gezer"
  },
  {
   "i": "philo_embassy",
@@ -5743,7 +5979,8 @@
   ],
   "ch": [
    "james:1"
-  ]
+  ],
+  "src": "wiki-Jewish_diaspora"
  },
  {
   "i": "roman_gold_ring",
@@ -5764,7 +6001,8 @@
   ],
   "ch": [
    "james:2"
-  ]
+  ],
+  "src": "wiki-Equites"
  },
  {
   "i": "sirach_masada",
@@ -5785,7 +6023,8 @@
   "ch": [
    "james:1",
    "james:3"
-  ]
+  ],
+  "src": "tobd-Masada"
  },
  {
   "i": "carmel_muhraqa",
@@ -5806,7 +6045,8 @@
   ],
   "ch": [
    "james:5"
-  ]
+  ],
+  "src": "wiki-Mount_Carmel"
  },
  {
   "i": "st_james_jerusalem",
@@ -5826,7 +6066,8 @@
   ],
   "ch": [
    "james:1"
-  ]
+  ],
+  "src": "wiki-Cathedral_of_Saint_James,_Jerusalem"
  },
  {
   "i": "p72_peter",
@@ -5855,7 +6096,8 @@
    "2-peter:2",
    "2-peter:3",
    "jude:1"
-  ]
+  ],
+  "src": "wiki-Papyrus_72"
  },
  {
   "i": "peter_tomb_vatican",
@@ -5877,7 +6119,8 @@
   "ch": [
    "1-peter:5",
    "2-peter:1"
-  ]
+  ],
+  "src": "wiki-Vatican_Necropolis"
  },
  {
   "i": "peter_rome_witnesses",
@@ -5896,7 +6139,8 @@
   "ch": [
    "1-peter:5",
    "2-peter:1"
-  ]
+  ],
+  "src": "tobd-PeterFirstLetterof"
  },
  {
   "i": "sardis_refinery",
@@ -5915,7 +6159,8 @@
   "ch": [
    "1-peter:1",
    "revelation:3"
-  ]
+  ],
+  "src": "wiki-Gold_parting"
  },
  {
   "i": "enoch_watchers",
@@ -5937,7 +6182,8 @@
    "1-peter:3",
    "2-peter:2",
    "jude:1"
-  ]
+  ],
+  "src": "wiki-Book_of_Enoch"
  },
  {
   "i": "flood_tablets",
@@ -5959,7 +6205,8 @@
    "1-peter:3",
    "2-peter:2",
    "2-peter:3"
-  ]
+  ],
+  "src": "wiki-Gilgamesh_flood_myth"
  },
  {
   "i": "urartu_ararat",
@@ -5980,7 +6227,8 @@
   "ch": [
    "1-peter:3",
    "2-peter:2"
-  ]
+  ],
+  "src": "wiki-Mountains_of_Ararat"
  },
  {
   "i": "roman_hairstyles",
@@ -5998,7 +6246,8 @@
   "im": [],
   "ch": [
    "1-peter:3"
-  ]
+  ],
+  "src": "wiki-Roman_hairstyles"
  },
  {
   "i": "good_shepherd_statue",
@@ -6017,7 +6266,8 @@
   "ch": [
    "1-peter:2",
    "1-peter:5"
-  ]
+  ],
+  "src": "wiki-Statuette_of_the_Good_Shepherd"
  },
  {
   "i": "paroikoi_inscriptions",
@@ -6036,7 +6286,8 @@
   "ch": [
    "1-peter:1",
    "1-peter:2"
-  ]
+  ],
+  "src": "bsb-1-peter-1"
  },
  {
   "i": "deir_alla_balaam",
@@ -6058,7 +6309,8 @@
   "ch": [
    "2-peter:2",
    "jude:1"
-  ]
+  ],
+  "src": "wiki-Deir_Alla_inscription"
  },
  {
   "i": "bab_edh_dhra",
@@ -6081,7 +6333,8 @@
   "ch": [
    "2-peter:2",
    "jude:1"
-  ]
+  ],
+  "src": "wiki-Bab_edh-Dhra"
  },
  {
   "i": "doubts_2peter",
@@ -6104,7 +6357,8 @@
    "2-peter:1",
    "2-peter:3",
    "jude:1"
-  ]
+  ],
+  "src": "tobd-PeterFirstLetterof"
  },
  {
   "i": "p9_1john",
@@ -6124,7 +6378,8 @@
   ],
   "ch": [
    "1-john:4"
-  ]
+  ],
+  "src": "wiki-Papyrus_9"
  },
  {
   "i": "ephesus_john_basilica",
@@ -6150,7 +6405,8 @@
    "2-john:1",
    "3-john:1",
    "revelation:1"
-  ]
+  ],
+  "src": "wiki-Ephesus"
  },
  {
   "i": "muratorian_fragment",
@@ -6174,7 +6430,8 @@
    "3-john:1",
    "jude:1",
    "revelation:1"
-  ]
+  ],
+  "src": "tobd-JohnLettersof"
  },
  {
   "i": "p52_rylands",
@@ -6196,7 +6453,8 @@
   "ch": [
    "1-john:1",
    "1-john:4"
-  ]
+  ],
+  "src": "wiki-Rylands_Library_Papyrus_P52"
  },
  {
   "i": "community_rule",
@@ -6219,7 +6477,8 @@
    "1-john:1",
    "1-john:2",
    "1-john:4"
-  ]
+  ],
+  "src": "wiki-Community_Rule"
  },
  {
   "i": "cerinthus_secession",
@@ -6241,7 +6500,8 @@
    "1-john:2",
    "1-john:4",
    "1-john:5"
-  ]
+  ],
+  "src": "bsb-1-john-2"
  },
  {
   "i": "ephesus_sebastoi",
@@ -6266,7 +6526,8 @@
    "1-john:5",
    "revelation:2",
    "revelation:13"
-  ]
+  ],
+  "src": "wiki-Temple_of_the_Sebastoi"
  },
  {
   "i": "ignatius_polycarp",
@@ -6288,7 +6549,8 @@
    "1-john:2",
    "1-john:4",
    "3-john:1"
-  ]
+  ],
+  "src": "tobd-Polycarp"
  },
  {
   "i": "didache_prophets",
@@ -6310,7 +6572,8 @@
    "1-john:4",
    "2-john:1",
    "3-john:1"
-  ]
+  ],
+  "src": "tobd-DidacheTeaching"
  },
  {
   "i": "comma_johanneum",
@@ -6330,7 +6593,8 @@
   ],
   "ch": [
    "1-john:5"
-  ]
+  ],
+  "src": "bsb-1-john-5"
  },
  {
   "i": "early_charity_texts",
@@ -6351,7 +6615,8 @@
   "ch": [
    "1-john:3",
    "1-john:4"
-  ]
+  ],
+  "src": "bsb-1-john-3"
  },
  {
   "i": "irenaeus_2john",
@@ -6372,7 +6637,8 @@
   "ch": [
    "2-john:1",
    "3-john:1"
-  ]
+  ],
+  "src": "wiki-Irenaeus"
  },
  {
   "i": "eusebius_disputed",
@@ -6395,7 +6661,8 @@
    "2-john:1",
    "3-john:1",
    "jude:1"
-  ]
+  ],
+  "src": "wiki-Development_of_the_New_Testament_canon"
  },
  {
   "i": "papias_john_elder",
@@ -6417,7 +6684,8 @@
    "2-john:1",
    "3-john:1",
    "revelation:20"
-  ]
+  ],
+  "src": "tobd-JohnLettersof"
  },
  {
   "i": "peshitta_canon",
@@ -6439,7 +6707,8 @@
    "2-john:1",
    "3-john:1",
    "jude:1"
-  ]
+  ],
+  "src": "wiki-Early_translations_of_the_New_Testament"
  },
  {
   "i": "apost_const_gaius",
@@ -6460,7 +6729,8 @@
   ],
   "ch": [
    "3-john:1"
-  ]
+  ],
+  "src": "wiki-Apostolic_Constitutions"
  },
  {
   "i": "apion_letter",
@@ -6480,7 +6750,8 @@
   ],
   "ch": [
    "3-john:1"
-  ]
+  ],
+  "src": "bsb-3-john-1"
  },
  {
   "i": "poxy_292",
@@ -6500,7 +6771,8 @@
   ],
   "ch": [
    "3-john:1"
-  ]
+  ],
+  "src": "wiki-Papyrus_Oxyrhynchus_292"
  },
  {
   "i": "bezae_3john",
@@ -6518,7 +6790,8 @@
   "im": [],
   "ch": [
    "3-john:1"
-  ]
+  ],
+  "src": "wiki-Codex_Bezae"
  },
  {
   "i": "kefr_hawar_inscription",
@@ -6538,7 +6811,8 @@
   ],
   "ch": [
    "3-john:1"
-  ]
+  ],
+  "src": "bsb-3-john-1"
  },
  {
   "i": "hegesippus_grandsons",
@@ -6559,7 +6833,8 @@
   ],
   "ch": [
    "jude:1"
-  ]
+  ],
+  "src": "wiki-Jude,_brother_of_Jesus"
  },
  {
   "i": "enoch_book_copies",
@@ -6580,7 +6855,8 @@
   ],
   "ch": [
    "jude:1"
-  ]
+  ],
+  "src": "wiki-Book_of_Enoch"
  },
  {
   "i": "testament_moses",
@@ -6600,7 +6876,8 @@
   ],
   "ch": [
    "jude:1"
-  ]
+  ],
+  "src": "bsb-jude-1"
  },
  {
   "i": "p78_jude",
@@ -6620,7 +6897,8 @@
   ],
   "ch": [
    "jude:1"
-  ]
+  ],
+  "src": "wiki-Papyrus_78"
  },
  {
   "i": "mount_nebo",
@@ -6641,7 +6919,8 @@
   ],
   "ch": [
    "jude:1"
-  ]
+  ],
+  "src": "wiki-Mount_Nebo"
  },
  {
   "i": "love_feast_texts",
@@ -6661,7 +6940,8 @@
   ],
   "ch": [
    "jude:1"
-  ]
+  ],
+  "src": "wiki-Agape_feast"
  },
  {
   "i": "jude_early_witnesses",
@@ -6682,7 +6962,8 @@
   ],
   "ch": [
    "jude:1"
-  ]
+  ],
+  "src": "wiki-Jude,_brother_of_Jesus"
  },
  {
   "i": "patmos_cave",
@@ -6703,7 +6984,8 @@
   ],
   "ch": [
    "revelation:1"
-  ]
+  ],
+  "src": "tobd-Patmos"
  },
  {
   "i": "smyrna_agora",
@@ -6723,7 +7005,8 @@
   ],
   "ch": [
    "revelation:2"
-  ]
+  ],
+  "src": "tobd-Smyrna"
  },
  {
   "i": "pergamum_altar",
@@ -6744,7 +7027,8 @@
   ],
   "ch": [
    "revelation:2"
-  ]
+  ],
+  "src": "tobd-PergamosPergamum"
  },
  {
   "i": "sardis_city",
@@ -6765,7 +7049,8 @@
   ],
   "ch": [
    "revelation:3"
-  ]
+  ],
+  "src": "tobd-Sardis"
  },
  {
   "i": "philadelphia_alasehir",
@@ -6785,7 +7070,8 @@
   ],
   "ch": [
    "revelation:3"
-  ]
+  ],
+  "src": "tobd-Philadelphia"
  },
  {
   "i": "megiddo",
@@ -6805,7 +7091,8 @@
   ],
   "ch": [
    "revelation:16"
-  ]
+  ],
+  "src": "tobd-MegiddoMegiddon"
  },
  {
   "i": "roma_seven_hills_coin",
@@ -6823,7 +7110,8 @@
   "im": [],
   "ch": [
    "revelation:17"
-  ]
+  ],
+  "src": "wiki-Roma_(personification)"
  },
  {
   "i": "p115_616",
@@ -6843,7 +7131,8 @@
   ],
   "ch": [
    "revelation:13"
-  ]
+  ],
+  "src": "wiki-Papyrus_115"
  },
  {
   "i": "rev_papyri",
@@ -6866,7 +7155,8 @@
    "revelation:1",
    "revelation:9",
    "revelation:13"
-  ]
+  ],
+  "src": "bsb-revelation-1"
  },
  {
   "i": "babylon_ruins",
@@ -6889,7 +7179,8 @@
    "revelation:14",
    "revelation:17",
    "revelation:18"
-  ]
+  ],
+  "src": "tobd-BabylonBabylonia"
  },
  {
   "i": "parthian_frontier",
@@ -6910,7 +7201,8 @@
   "ch": [
    "revelation:9",
    "revelation:16"
-  ]
+  ],
+  "src": "wiki-Parthian_Empire"
  },
  {
   "i": "ostia_trade",
@@ -6930,7 +7222,8 @@
   ],
   "ch": [
    "revelation:18"
-  ]
+  ],
+  "src": "wiki-Portus"
  },
  {
   "i": "asia_imperial_cult",
@@ -6954,7 +7247,8 @@
    "revelation:2",
    "revelation:4",
    "revelation:13"
-  ]
+  ],
+  "src": "wiki-Imperial_cult"
  },
  {
   "i": "irenaeus_revelation",
@@ -6974,7 +7268,8 @@
    "revelation:1",
    "revelation:13",
    "revelation:20"
-  ]
+  ],
+  "src": "wiki-Irenaeus"
  },
  {
   "i": "dionysius_revelation",
@@ -6994,7 +7289,8 @@
    "revelation:1",
    "revelation:20",
    "revelation:22"
-  ]
+  ],
+  "src": "bsb-revelation-1"
  },
  {
   "i": "victorinus_commentary",
@@ -7015,6 +7311,7 @@
    "revelation:8",
    "revelation:16",
    "revelation:20"
-  ]
+  ],
+  "src": "wiki-Commentary_on_Revelation"
  }
 ]

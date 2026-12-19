@@ -244,31 +244,37 @@
    "history": [
     {
      "h": "Tishri",
-     "t": "The seventh month, at the end of harvest."
+     "t": "The seventh month, at the end of harvest.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     },
     {
      "h": "Seventy bulls",
-     "t": "Tradition linked them to the seventy nations."
+     "t": "Tradition linked them to the seventy nations.",
+     "src": "tobd-BullBullock"
     }
    ],
    "customs": [
     {
      "h": "Rosh Hashanah",
-     "t": "The first of the month became New Year."
+     "t": "The first of the month became New Year.",
+     "src": "tobd-Moon"
     },
     {
      "h": "Booths",
-     "t": "Families lived outdoors for a week."
+     "t": "Families lived outdoors for a week.",
+     "src": "tobd-Booth"
     }
    ],
    "archaeology": [
     {
      "h": "Gezer Calendar",
-     "t": "A 10th-century BC school text lists the farming months."
+     "t": "A 10th-century BC school text lists the farming months.",
+     "src": "tobd-CalendarsAncientandModern"
     },
     {
      "h": "Shofars",
-     "t": "Ram’s horns are still blown in Tishri."
+     "t": "Ram’s horns are still blown in Tishri.",
+     "src": "wiki-Shofar_blowing"
     }
    ],
    "discussion": "Israel’s year ended with a week of joy and thanks. How do I stop to give thanks for what God has given me over a season?",
@@ -327,6 +333,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Liten_askenasisk_sjofar_5380.jpg",
    "caption": "A small Ashkenazi shofar, a ram’s horn trumpet. Numbers 29 sets the first day of the seventh month as “a day for you to sound the trumpets” (Numbers 29:1), now Rosh Hashanah.",
    "credit": "Photo: CC BY-SA 2.5 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-29",
+   "timelineBible": "bsb-numbers-29",
+   "setting": "tobd-NumbersBookof",
+   "custom": "tobd-CalendarsAncientandModern"
   }
  }
 }

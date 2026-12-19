@@ -140,31 +140,37 @@
    "history": [
     {
      "h": "Fasts after the exile",
-     "t": "Kept in the 4th, 5th, 7th and 10th months (Zechariah 8:19)."
+     "t": "Kept in the 4th, 5th, 7th and 10th months (Zechariah 8:19).",
+     "src": "bsb-zechariah-8"
     },
     {
      "h": "Nehemiah’s walls",
-     "t": "Rebuilt in 52 days in 445 BC (Nehemiah 6:15)."
+     "t": "Rebuilt in 52 days in 445 BC (Nehemiah 6:15).",
+     "src": "tobd-NehemiahBookof"
     }
    ],
    "customs": [
     {
      "h": "Sackcloth and ashes",
-     "t": "Signs of mourning and repentance."
+     "t": "Signs of mourning and repentance.",
+     "src": "tobd-Sackcloth"
     },
     {
      "h": "Day laborers",
-     "t": "Hired and paid each day (Deuteronomy 24:14-15)."
+     "t": "Hired and paid each day (Deuteronomy 24:14-15).",
+     "src": "bsb-deuteronomy-24"
     }
    ],
    "archaeology": [
     {
      "h": "The ram’s horn",
-     "t": "The shofar is still blown in synagogues today."
+     "t": "The shofar is still blown in synagogues today.",
+     "src": "tobd-Horn"
     },
     {
      "h": "Bread ovens",
-     "t": "Clay and stone ovens (tabun) baked flat bread."
+     "t": "Clay and stone ovens (tabun) baked flat bread.",
+     "src": "tobd-Bread"
     }
    ],
    "discussion": "“Isn’t it to share your bread with the hungry?” (v.7). What would my faith look like this week if it were measured by how I treat people in need?",
@@ -227,6 +233,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Taboon_Kufr_Jammal.jpg",
    "caption": "A taboon, a village bread oven of stone and clay, at Kufr Jammal in the West Bank. Flat loaves were baked on hot stones inside. “Isn’t it to share your bread with the hungry?” (Isaiah 58:7).",
    "credit": "Photo: Jak, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-58",
+   "timelineBible": "bsb-isaiah-58",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-zechariah-7"
   }
  }
 }

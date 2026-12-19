@@ -204,31 +204,37 @@
    "history": [
     {
      "h": "Royal marriages",
-     "t": "Egyptian kings sometimes married sisters."
+     "t": "Egyptian kings sometimes married sisters.",
+     "src": "bsb-leviticus-18"
     },
     {
      "h": "Child sacrifice",
-     "t": "Texts and burials suggest it was practiced in Phoenicia and Carthage."
+     "t": "Texts and burials suggest it was practiced in Phoenicia and Carthage.",
+     "src": "bsb-leviticus-18"
     }
    ],
    "customs": [
     {
      "h": "Extended households",
-     "t": "Several generations lived under one roof."
+     "t": "Several generations lived under one roof.",
+     "src": "tobd-Household"
     },
     {
      "h": "I am the LORD",
-     "t": "The phrase ends many laws in these chapters."
+     "t": "The phrase ends many laws in these chapters.",
+     "src": "tobd-LordsPrayerthe"
     }
    ],
    "archaeology": [
     {
      "h": "The Carthage tophet",
-     "t": "A burial ground of infants in urns at Carthage is debated."
+     "t": "A burial ground of infants in urns at Carthage is debated.",
+     "src": "wiki-Carthage_tophet"
     },
     {
      "h": "Hinnom Valley",
-     "t": "Topheth lay in the valley south of Jerusalem."
+     "t": "Topheth lay in the valley south of Jerusalem.",
+     "src": "tobd-JehoshaphatValleyof"
     }
    ],
    "discussion": "God says His ways are ways to “live by” (v.5). Where am I tempted to follow the customs around me instead of God’s ways?",
@@ -303,6 +309,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Overhead_view_from_Mount_Nebo_of_the_Dead_Sea_and_Jordan_Valley_area.jpg",
    "caption": "The Jordan valley and the north end of the Dead Sea, seen from Mount Nebo. Leviticus 18 warns that Canaan’s practices defiled the land, “the land will vomit out its inhabitants” (Leviticus 18:25).",
    "credit": "Photo: Mohammad hajeer, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-LeviticusBookof",
+   "audience": "tobd-LeviticusBookof",
+   "timelineImmediate": "bsb-leviticus-18",
+   "timelineBible": "bsb-leviticus-18",
+   "setting": "tobd-LeviticusBookof",
+   "custom": "bsb-2-kings-16"
   }
  }
 }

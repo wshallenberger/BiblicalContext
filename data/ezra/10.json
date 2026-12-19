@@ -260,35 +260,42 @@
    "history": [
     {
      "h": "The assembly",
-     "t": "The twentieth day of the ninth month, December 458 BC."
+     "t": "The twentieth day of the ninth month, December 458 BC.",
+     "src": "tobd-MountofAssembly"
     },
     {
      "h": "The hearings",
-     "t": "From the tenth month to the first, about three months."
+     "t": "From the tenth month to the first, about three months.",
+     "src": "bsb-ezra-10"
     }
    ],
    "customs": [
     {
      "h": "A covenant oath",
-     "t": "Sworn by priests, Levites and all Israel."
+     "t": "Sworn by priests, Levites and all Israel.",
+     "src": "tobd-CovenanttheNew"
     },
     {
      "h": "Forfeiting property",
-     "t": "The penalty for not attending."
+     "t": "The penalty for not attending.",
+     "src": "bsb-ezra-10"
     },
     {
      "h": "Hearings town by town",
-     "t": "With local elders and judges."
+     "t": "With local elders and judges.",
+     "src": "bsb-ezra-10"
     }
    ],
    "archaeology": [
     {
      "h": "Winter rain in Jerusalem",
-     "t": "Most of the year’s rain falls from December to February."
+     "t": "Most of the year’s rain falls from December to February.",
+     "src": "tobd-Jerusalem"
     },
     {
      "h": "The temple square",
-     "t": "An open place for assemblies."
+     "t": "An open place for assemblies.",
+     "src": "tobd-Temple"
     }
    ],
    "discussion": "“Be strong and take action!” (v.4). What step of repentance have I been putting off?",
@@ -369,6 +376,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem_panorama_early_twentieth_century.jpg",
    "caption": "Jerusalem in an early 20th-century panorama. In the ninth month “all the people sat in the square at the house of God, trembling regarding this matter and because of the heavy rain” (Ezra 10:9).",
    "credit": "American Colony Photo Dept., public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzraBookof",
+   "audience": "tobd-EzraBookof",
+   "timelineImmediate": "bsb-ezra-10",
+   "timelineBible": "bsb-ezra-10",
+   "setting": "tobd-EzraBookof",
+   "custom": "bsb-malachi-2"
   }
  }
 }

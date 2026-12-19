@@ -200,35 +200,42 @@
    "history": [
     {
      "h": "Jezreel",
-     "t": "Ahab’s winter palace, with Samaria the main capital."
+     "t": "Ahab’s winter palace, with Samaria the main capital.",
+     "src": "tobd-JezreelPlace"
     },
     {
      "h": "Royal land-grabs",
-     "t": "Samuel had warned that kings would take fields and vineyards (1 Samuel 8:14)."
+     "t": "Samuel had warned that kings would take fields and vineyards (1 Samuel 8:14).",
+     "src": "bsb-1-samuel-8"
     }
    ],
    "customs": [
     {
      "h": "Family land",
-     "t": "Not to be sold out of the clan."
+     "t": "Not to be sold out of the clan.",
+     "src": "tobd-FamilyLifeandRelations"
     },
     {
      "h": "Two witnesses",
-     "t": "Needed for a death sentence."
+     "t": "Needed for a death sentence.",
+     "src": "bsb-1-kings-21"
     },
     {
      "h": "Fasting and sackcloth",
-     "t": "Signs of humbling before God."
+     "t": "Signs of humbling before God.",
+     "src": "tobd-Sackcloth"
     }
    ],
    "archaeology": [
     {
      "h": "Tel Jezreel",
-     "t": "Excavations found a large royal enclosure of the 9th century BC."
+     "t": "Excavations found a large royal enclosure of the 9th century BC.",
+     "src": "wiki-Tel_Jezreel"
     },
     {
      "h": "Ancient winepresses",
-     "t": "Rock-cut winepresses lie in the Jezreel area."
+     "t": "Rock-cut winepresses lie in the Jezreel area.",
+     "src": "wiki-Winepress"
     }
    ],
    "discussion": "Ahab, who had everything, sulked over one vineyard (v.4). What do I want so badly that I could be tempted to do wrong to get it?",
@@ -312,6 +319,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tel_Kashish_%26_Jezreel_Valley_(2).JPG",
    "caption": "Fields in the Jezreel valley (2012). Ahab’s second palace stood at Jezreel, and next to it was the vineyard of Naboth the Jezreelite (1 Kings 21:1).",
    "credit": "Photo: Hanay, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-kings-21",
+   "timelineBible": "bsb-1-kings-21",
+   "setting": "tobd-KingsBooksofFirstandSecond",
+   "custom": "bsb-leviticus-25"
   }
  }
 }

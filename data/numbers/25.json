@@ -156,31 +156,37 @@
    "history": [
     {
      "h": "Shittim",
-     "t": "Israel’s last camp before the Jordan."
+     "t": "Israel’s last camp before the Jordan.",
+     "src": "tobd-ShittimPlace"
     },
     {
      "h": "Balaam’s advice",
-     "t": "He planned this (31:16)."
+     "t": "He planned this (31:16).",
+     "src": "tobd-Balaam"
     }
    ],
    "customs": [
     {
      "h": "Sacred meals",
-     "t": "Eating the sacrifice joined worshipers to the god."
+     "t": "Eating the sacrifice joined worshipers to the god.",
+     "src": "tobd-MealsSignificanceof"
     },
     {
      "h": "Baal of Peor",
-     "t": "The local Baal of a Moabite high place."
+     "t": "The local Baal of a Moabite high place.",
+     "src": "tobd-BaalPeor"
     }
    ],
    "archaeology": [
     {
      "h": "Tell el-Hammam",
-     "t": "A large site often identified with Abel-shittim."
+     "t": "A large site often identified with Abel-shittim.",
+     "src": "wiki-Tell_el-Hammam"
     },
     {
      "h": "Fertility figurines",
-     "t": "Clay goddess figures are common at Iron Age sites."
+     "t": "Clay goddess figures are common at Iron Age sites.",
+     "src": "wiki-Judean_pillar_figure"
     }
    ],
    "discussion": "Where curses failed, temptation almost succeeded. Where am I most open to being drawn away from God not by force but by invitation?",
@@ -270,6 +276,14 @@
    "caption": "Idolatry with Baal of Peor, an engraving after Kraussen (18th century). At Shittim “the men began to indulge in sexual immorality with the daughters of Moab” (Numbers 25:1) and bowed to their gods.",
    "credit": "Engraving after Kraussen, Phillip Medhurst Collection, photo by Philip De Vere, CC BY-SA 3.0 / Wikimedia Commons",
    "kind": "art"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-25",
+   "timelineBible": "bsb-numbers-25",
+   "setting": "tobd-NumbersBookof",
+   "custom": "tobd-BaalPeor"
   }
  }
 }

@@ -200,21 +200,25 @@
    "history": [
     {
      "h": "The ark in battle",
-     "t": "Carried before Israel until the Philistines captured it (1 Samuel 4)."
+     "t": "Carried before Israel until the Philistines captured it (1 Samuel 4).",
+     "src": "tobd-ArkoftheCovenant"
     },
     {
      "h": "The lampstand in Rome",
-     "t": "The temple’s lampstand was paraded in Rome in AD 71."
+     "t": "The temple’s lampstand was paraded in Rome in AD 71.",
+     "src": "tobd-LampLampstand"
     }
    ],
    "customs": [
     {
      "h": "Hammered gold",
-     "t": "Figures were beaten out of a single piece of metal."
+     "t": "Figures were beaten out of a single piece of metal.",
+     "src": "bsb-exodus-37"
     },
     {
      "h": "Gilded wood",
-     "t": "Wood covered with gold made holy furniture light enough to carry."
+     "t": "Wood covered with gold made holy furniture light enough to carry.",
+     "src": "bsb-exodus-37"
     }
    ],
    "archaeology": [
@@ -289,6 +293,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carrying_off_the_Menorah_from_the_Temple_in_Jerusalem_depicted_on_a_frieze_on_the_Arch_of_Titus_in_the_Forum_Romanum.JPG",
    "caption": "The lampstand of the Jerusalem temple carried by Roman soldiers, a relief on the Arch of Titus in Rome (about AD 81). Bezalel “made the lampstand out of pure hammered gold, all of one piece” (Exodus 37:17).",
    "credit": "Public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-37",
+   "timelineBible": "bsb-exodus-37",
+   "setting": "tobd-MountSinai",
+   "custom": "bsb-exodus-37"
   }
  }
 }

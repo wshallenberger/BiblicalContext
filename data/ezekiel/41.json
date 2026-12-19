@@ -188,35 +188,42 @@
    "history": [
     {
      "h": "Solomon’s temple",
-     "t": "Its inner sanctuary was twenty cubits in length, width and height, overlaid with gold (1 Kings 6:20)."
+     "t": "Its inner sanctuary was twenty cubits in length, width and height, overlaid with gold (1 Kings 6:20).",
+     "src": "tobd-Temple"
     },
     {
      "h": "The missing ark",
-     "t": "The ark of the covenant disappears from history after 586 BC."
+     "t": "The ark of the covenant disappears from history after 586 BC.",
+     "src": "tobd-ArkoftheCovenant"
     }
    ],
    "customs": [
     {
      "h": "Holy of holies",
-     "t": "Entered only by the high priest once a year."
+     "t": "Entered only by the high priest once a year.",
+     "src": "tobd-HebrewsLettertothe"
     },
     {
      "h": "Carved panelling",
-     "t": "Cedar and olive wood carved with palms and cherubim."
+     "t": "Cedar and olive wood carved with palms and cherubim.",
+     "src": "bsb-ezekiel-41"
     },
     {
      "h": "Side chambers",
-     "t": "Storerooms for temple treasures and offerings."
+     "t": "Storerooms for temple treasures and offerings.",
+     "src": "bsb-ezekiel-41"
     }
    ],
    "archaeology": [
     {
      "h": "Ramat Rahel capitals",
-     "t": "Stone capitals with palm-like volutes decorated royal buildings of Judah, as at Ramat Rahel near Jerusalem."
+     "t": "Stone capitals with palm-like volutes decorated royal buildings of Judah, as at Ramat Rahel near Jerusalem.",
+     "src": "wiki-Ramat_Rachel"
     },
     {
      "h": "Temple plans",
-     "t": "Temples with porch, hall and inner shrine have been excavated at Ain Dara in Syria and Arad in Judah."
+     "t": "Temples with porch, hall and inner shrine have been excavated at Ain Dara in Syria and Arad in Judah.",
+     "src": "tobd-Temple"
     }
    ],
    "discussion": "Ezekiel stopped at the door while the guide entered the Most Holy Place (vv.3-4). What does it mean for me that through Christ the way into God’s presence is open?",
@@ -275,6 +282,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Proto-aeolic.JPG",
    "caption": "A carved stone capital with palm-like volutes from the royal building of the kings of Judah at Ramat Rahel, near Jerusalem. Ezekiel’s temple walls were decorated with “alternating carved cherubim and palm trees” (Ezekiel 41:18).",
    "credit": "Photo: Agus Santoso, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-41",
+   "timelineBible": "bsb-ezekiel-41",
+   "setting": "tobd-EzekielBookof",
+   "custom": "bsb-exodus-25"
   }
  }
 }

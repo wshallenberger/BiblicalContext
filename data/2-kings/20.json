@@ -168,7 +168,8 @@
    "history": [
     {
      "h": "Merodach-baladan",
-     "t": "King of Babylon, rebel against Assyria."
+     "t": "King of Babylon, rebel against Assyria.",
+     "src": "tobd-MerodachBaladan"
     },
     {
      "h": "Fifteen more years",
@@ -178,25 +179,30 @@
    "customs": [
     {
      "h": "A fig poultice",
-     "t": "Ancient medicine for boils."
+     "t": "Ancient medicine for boils.",
+     "src": "bsb-2-kings-20"
     },
     {
      "h": "A stairway sundial",
-     "t": "Shadows marking the time."
+     "t": "Shadows marking the time.",
+     "src": "tobd-Sundial"
     },
     {
      "h": "Showing treasure",
-     "t": "Impressing an ally."
+     "t": "Impressing an ally.",
+     "src": "bsb-2-kings-20"
     }
    ],
    "archaeology": [
     {
      "h": "Hezekiah’s Tunnel",
-     "t": "A 533 m tunnel from the Gihon spring to the Siloam pool."
+     "t": "A 533 m tunnel from the Gihon spring to the Siloam pool.",
+     "src": "tobd-Hezekiah"
     },
     {
      "h": "Siloam Inscription",
-     "t": "Records the moment the two digging teams met."
+     "t": "Records the moment the two digging teams met.",
+     "src": "tobd-Inscriptions"
     }
    ],
    "discussion": "Hezekiah was content because disaster would come after his lifetime (v.19). Do I care about the generations who will come after me?",
@@ -284,6 +290,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Siloam_Inscription.jpg",
    "caption": "The Siloam Inscription (about 700 BC, Istanbul Archaeology Museums), carved where the two teams of diggers met in Hezekiah’s tunnel. The tunnel still carries water from the Gihon spring; 2 Kings remembers “how he constructed the pool and the tunnel to bring water into the city” (2 Kings 20:20).",
    "credit": "Public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-kings-20",
+   "timelineBible": "bsb-2-kings-20",
+   "setting": "tobd-KingsBooksofFirstandSecond",
+   "custom": "bsb-2-kings-20"
   }
  }
 }

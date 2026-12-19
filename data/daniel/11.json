@@ -268,27 +268,32 @@
     },
     {
      "h": "The Maccabean revolt",
-     "t": "In 167 BC Mattathias and his sons rose against Antiochus IV."
+     "t": "In 167 BC Mattathias and his sons rose against Antiochus IV.",
+     "src": "tobd-MaccabeanPeriod"
     }
    ],
    "customs": [
     {
      "h": "Royal marriages",
-     "t": "Daughters given to seal treaties."
+     "t": "Daughters given to seal treaties.",
+     "src": "bsb-daniel-11"
     },
     {
      "h": "Tax collectors",
-     "t": "Officials sent to raise royal revenue."
+     "t": "Officials sent to raise royal revenue.",
+     "src": "tobd-TaxTaxation"
     },
     {
      "h": "Martyrdom",
-     "t": "Faithful Jews died rather than abandon the law."
+     "t": "Faithful Jews died rather than abandon the law.",
+     "src": "bsb-daniel-11"
     }
    ],
    "archaeology": [
     {
      "h": "Coins of the Seleucids",
-     "t": "Coins of Antiochus IV show his portrait and the title ‘God manifest.’"
+     "t": "Coins of Antiochus IV show his portrait and the title ‘God manifest.’",
+     "src": "tobd-Coins"
     },
     {
      "h": "The Day of Eleusis",
@@ -386,6 +391,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_Drachma_of_Antiochus_IV_Epiphanes,_Ecbatana,_175_BCE%E2%80%93164_BCE._1944.100.74008_(Obverse).jpg",
    "caption": "A silver drachma of Antiochus IV Epiphanes (175-164 BC, American Numismatic Society), the Seleucid king who desecrated the temple in 167 BC. Many see him in Daniel 11: “In his place a despicable person will arise” (Daniel 11:21).",
    "credit": "American Numismatic Society, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DanielBookof",
+   "audience": "tobd-DanielBookof",
+   "timelineImmediate": "bsb-daniel-11",
+   "timelineBible": "bsb-daniel-11",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-daniel-11"
   }
  }
 }

@@ -180,31 +180,37 @@
    "history": [
     {
      "h": "Sihon and Og",
-     "t": "The kings east of the Jordan."
+     "t": "The kings east of the Jordan.",
+     "src": "tobd-Sihon"
     },
     {
      "h": "City-states",
-     "t": "Each Canaanite town had a king."
+     "t": "Each Canaanite town had a king.",
+     "src": "tobd-ConquestandAllotmentoftheLand"
     }
    ],
    "customs": [
     {
      "h": "Victory lists",
-     "t": "Kings recorded conquered towns."
+     "t": "Kings recorded conquered towns.",
+     "src": "bsb-joshua-12"
     },
     {
      "h": "Counting one by one",
-     "t": "Each victory was remembered."
+     "t": "Each victory was remembered.",
+     "src": "bsb-joshua-12"
     }
    ],
    "archaeology": [
     {
      "h": "Thutmose III’s list",
-     "t": "Carved at Karnak after Megiddo."
+     "t": "Carved at Karnak after Megiddo.",
+     "src": "wiki-Thutmose_III"
     },
     {
      "h": "Tel Megiddo",
-     "t": "A key city on the trade route."
+     "t": "A key city on the trade route.",
+     "src": "tobd-MegiddoMegiddon"
     }
    ],
    "discussion": "Israel listed every victory by name. What victories has God given me that I could write down and remember?",
@@ -332,6 +338,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AERIAL_VIEW_OF_TEL_MEGIDDO_(7723470910).jpg",
    "caption": "Tel Megiddo from the air (2012). “The king of Megiddo” is one of the thirty-one kings in Joshua’s list (Joshua 12:21), though Manasseh could not drive out its people (Joshua 17:11-12).",
    "credit": "Photo: Israel Ministry of Tourism, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JoshuaBookof",
+   "audience": "tobd-JoshuaBookof",
+   "timelineImmediate": "bsb-joshua-12",
+   "timelineBible": "bsb-joshua-12",
+   "setting": "tobd-JoshuaBookof",
+   "custom": "bsb-joshua-12"
   }
  }
 }

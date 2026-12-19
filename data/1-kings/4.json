@@ -220,25 +220,30 @@
    "history": [
     {
      "h": "Royal administration",
-     "t": "Twelve districts each supplied the court for a month."
+     "t": "Twelve districts each supplied the court for a month.",
+     "src": "bsb-1-kings-4"
     },
     {
      "h": "Peace on every side",
-     "t": "No major wars recorded in Solomon’s early reign."
+     "t": "No major wars recorded in Solomon’s early reign.",
+     "src": "tobd-Peace"
     }
    ],
    "customs": [
     {
      "h": "Taxes in kind",
-     "t": "Grain and animals for the royal table."
+     "t": "Grain and animals for the royal table.",
+     "src": "tobd-TaxTaxation"
     },
     {
      "h": "Vine and fig tree",
-     "t": "A picture of peace and security."
+     "t": "A picture of peace and security.",
+     "src": "bsb-1-kings-4"
     },
     {
      "h": "Royal wisdom",
-     "t": "Proverbs, songs and lists of nature."
+     "t": "Proverbs, songs and lists of nature.",
+     "src": "tobd-WisdomLiterature"
     }
    ],
    "archaeology": [
@@ -248,7 +253,8 @@
     },
     {
      "h": "Horses and chariots",
-     "t": "Stabling complexes at Megiddo were once linked to Solomon; most now date them later."
+     "t": "Stabling complexes at Megiddo were once linked to Solomon; most now date them later.",
+     "src": "tobd-Chariot"
     }
    ],
    "discussion": "Solomon’s great wisdom was a gift from God (v.29). How do I treat the gifts God has given me: as my own achievement, or as His to use for others?",
@@ -356,6 +362,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jezreel_Valley_0674_(520285868).jpg",
    "caption": "The Jezreel valley in spring (2007). Baana son of Ahilud governed “Beth-shean, Ibleam, Dor (that is, Naphath), Endor, Taanach, and Megiddo” the cities of this plain, for Solomon’s court (1 Kings 4:12).",
    "credit": "Photo: James Emery, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-kings-4",
+   "timelineBible": "bsb-1-kings-4",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-micah-4"
   }
  }
 }

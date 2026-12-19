@@ -173,31 +173,37 @@
    "history": [
     {
      "h": "Hittites at Hebron",
-     "t": "Called ‘sons of Heth,’ a people of Canaan."
+     "t": "Called ‘sons of Heth,’ a people of Canaan.",
+     "src": "tobd-Hittites"
     },
     {
      "h": "Weighed silver",
-     "t": "Payment before coins."
+     "t": "Payment before coins.",
+     "src": "tobd-Money"
     }
    ],
    "customs": [
     {
      "h": "The city gate",
-     "t": "Public place for contracts."
+     "t": "Public place for contracts.",
+     "src": "tobd-WaterGate"
     },
     {
      "h": "Family tombs",
-     "t": "Generations laid in one cave."
+     "t": "Generations laid in one cave.",
+     "src": "tobd-BurialBurialCustoms"
     }
    ],
    "archaeology": [
     {
      "h": "The Cave of the Patriarchs",
-     "t": "Herod built the great enclosure over the traditional cave at Hebron."
+     "t": "Herod built the great enclosure over the traditional cave at Hebron.",
+     "src": "wiki-Cave_of_the_Patriarchs"
     },
     {
      "h": "Merchants’ weights",
-     "t": "Stone shekel weights from Judah are marked with their value."
+     "t": "Stone shekel weights from Judah are marked with their value.",
+     "src": "tobd-WeightsandMeasures"
     }
    ],
    "discussion": "Abraham called himself “a foreigner and an outsider” (v.4) in the land God had promised him. How does knowing I am a stranger here change how I hold what I have?",
@@ -273,6 +279,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cave_of_the_Patriarchs,_Hebron_2007.jpg",
    "caption": "The building over the Cave of the Patriarchs (Machpelah) in Hebron. Its great stone enclosure was built by Herod the Great in the 1st century BC; tradition holds that Abraham, Sarah, Isaac, Rebekah, Jacob and Leah lie in the cave below (Genesis 49:29-32).",
    "credit": "Photo: eman, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-23",
+   "timelineBible": "bsb-genesis-23",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-jeremiah-32"
   }
  }
 }

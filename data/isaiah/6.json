@@ -136,21 +136,25 @@
    "history": [
     {
      "h": "Uzziah’s death",
-     "t": "About 740 BC, as Assyria began to push west."
+     "t": "About 740 BC, as Assyria began to push west.",
+     "src": "tobd-Uzziah"
     },
     {
      "h": "Uzziah’s leprosy",
-     "t": "He lived his last years in a separate house (2 Kings 15:5)."
+     "t": "He lived his last years in a separate house (2 Kings 15:5).",
+     "src": "tobd-Uzziah"
     }
    ],
    "customs": [
     {
      "h": "Covering the face",
-     "t": "A sign of reverence before a king or God."
+     "t": "A sign of reverence before a king or God.",
+     "src": "tobd-CoveringoftheHead"
     },
     {
      "h": "Coals from the altar",
-     "t": "The altar fire was holy and was never to go out (Leviticus 6:13)."
+     "t": "The altar fire was holy and was never to go out (Leviticus 6:13).",
+     "src": "tobd-Coal"
     }
    ],
    "archaeology": [
@@ -160,7 +164,8 @@
     },
     {
      "h": "Winged serpent seals",
-     "t": "Seals from Judah show winged serpents like the uraeus of Egypt."
+     "t": "Seals from Judah show winged serpents like the uraeus of Egypt.",
+     "src": "wiki-Fiery_flying_serpent"
     }
    ],
    "discussion": "Isaiah said “Here am I. Send me!” only after he had seen God’s holiness and been forgiven (vv.5-8). What would it take for me to say that to God today?",
@@ -225,6 +230,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PikiWiki_Israel_36695_Tel_Beer_Sheva.JPG",
    "caption": "Tel Be’er Sheva, the mound of biblical Beersheba, where a large horned altar of the 8th century BC was found. The seraph took “a glowing coal…with tongs from the altar” and touched Isaiah’s lips (Isaiah 6:6).",
    "credit": "Photo: Moshe David, PikiWiki Israel, CC BY 2.5 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-6",
+   "timelineBible": "bsb-isaiah-6",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-chronicles-26"
   }
  }
 }

@@ -156,35 +156,42 @@
    "history": [
     {
      "h": "Twenty years",
-     "t": "Of building temple and palace."
+     "t": "Of building temple and palace.",
+     "src": "bsb-2-chronicles-8"
     },
     {
      "h": "Ships to Ophir",
-     "t": "With Phoenician sailors."
+     "t": "With Phoenician sailors.",
+     "src": "tobd-OphirPlace"
     }
    ],
    "customs": [
     {
      "h": "Store and chariot cities",
-     "t": "Supplies and horses for the kingdom."
+     "t": "Supplies and horses for the kingdom.",
+     "src": "tobd-Chariot"
     },
     {
      "h": "The three feasts",
-     "t": "Unleavened Bread, Weeks and Tabernacles."
+     "t": "Unleavened Bread, Weeks and Tabernacles.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     },
     {
      "h": "Forced labour",
-     "t": "Laid on the Canaanite remnant."
+     "t": "Laid on the Canaanite remnant.",
+     "src": "bsb-2-chronicles-8"
     }
    ],
    "archaeology": [
     {
      "h": "Gates of Gezer, Hazor and Megiddo",
-     "t": "Six-chambered gates often linked with Solomon."
+     "t": "Six-chambered gates often linked with Solomon.",
+     "src": "tobd-Gezer"
     },
     {
      "h": "Palmyra",
-     "t": "The later Tadmor, an oasis city in Syria."
+     "t": "The later Tadmor, an oasis city in Syria.",
+     "src": "wiki-Palmyra"
     }
    ],
    "discussion": "Solomon did not count the temple finished until its daily worship was in order (v.16). What would a ‘finished’ spiritual life look like day to day?",
@@ -286,6 +293,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gulf_of_Aqaba_1.JPG",
    "caption": "The Gulf of Aqaba on the Red Sea. “Then Solomon went to Ezion-geber and to Eloth on the coast of Edom” (2 Chronicles 8:17).",
    "credit": "Photo: Little Savage, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-8",
+   "timelineBible": "bsb-2-chronicles-8",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "bsb-2-chronicles-8"
   }
  }
 }

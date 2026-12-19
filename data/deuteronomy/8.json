@@ -164,27 +164,32 @@
    "history": [
     {
      "h": "Forty years",
-     "t": "Clothes did not wear out and feet did not swell."
+     "t": "Clothes did not wear out and feet did not swell.",
+     "src": "bsb-deuteronomy-8"
     },
     {
      "h": "Iron and copper",
-     "t": "Mined in the Arabah and Gilead."
+     "t": "Mined in the Arabah and Gilead.",
+     "src": "tobd-Copper"
     }
    ],
    "customs": [
     {
      "h": "Seven species",
-     "t": "Wheat, barley, grapes, figs, pomegranates, olives, dates."
+     "t": "Wheat, barley, grapes, figs, pomegranates, olives, dates.",
+     "src": "bsb-deuteronomy-8"
     },
     {
      "h": "Grace after meals",
-     "t": "Jews bless God after eating, from verse 10."
+     "t": "Jews bless God after eating, from verse 10.",
+     "src": "tobd-MealsSignificanceof"
     }
    ],
    "archaeology": [
     {
      "h": "Timna and Feinan",
-     "t": "Ancient copper mines in the Arabah."
+     "t": "Ancient copper mines in the Arabah.",
+     "src": "wiki-Khirbat_Faynan"
     },
     {
      "h": "Iron Age farms",
@@ -267,6 +272,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PikiWiki_Israel_7818_Fields_of_Bethlehem_of_Galilee.JPG",
    "caption": "Wheat fields near Bethlehem of Galilee in early spring (2010). The good land was “a land of wheat, barley, vines, fig trees, and pomegranates” (Deuteronomy 8:8).",
    "credit": "Photo: Yehudit Garinkol, CC BY 2.5 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-8",
+   "timelineBible": "bsb-deuteronomy-8",
+   "setting": "tobd-DeuteronomyBookof",
+   "custom": "bsb-deuteronomy-8"
   }
  }
 }

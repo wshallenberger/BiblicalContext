@@ -268,35 +268,42 @@
    "history": [
     {
      "h": "David’s forty years",
-     "t": "Seven in Hebron and thirty-three in Jerusalem (v.11)."
+     "t": "Seven in Hebron and thirty-three in Jerusalem (v.11).",
+     "src": "tobd-David"
     },
     {
      "h": "The end of Eli’s line",
-     "t": "Zadok’s family held the high priesthood from now on."
+     "t": "Zadok’s family held the high priesthood from now on.",
+     "src": "tobd-Eli"
     }
    ],
    "customs": [
     {
      "h": "A new king’s rivals",
-     "t": "Claims to the harem were claims to the throne."
+     "t": "Claims to the harem were claims to the throne.",
+     "src": "tobd-KingsHighway"
     },
     {
      "h": "The altar as refuge",
-     "t": "Not for a deliberate killer (Exodus 21:14)."
+     "t": "Not for a deliberate killer (Exodus 21:14).",
+     "src": "bsb-exodus-21"
     },
     {
      "h": "A city as prison",
-     "t": "Shimei was free only inside Jerusalem."
+     "t": "Shimei was free only inside Jerusalem.",
+     "src": "tobd-SpiritsinPrison"
     }
    ],
    "archaeology": [
     {
      "h": "The City of David",
-     "t": "David’s tomb was “in the City of David” (v.10); its site is unknown."
+     "t": "David’s tomb was “in the City of David” (v.10); its site is unknown.",
+     "src": "tobd-DavidCityof"
     },
     {
      "h": "Anathoth",
-     "t": "Abiathar’s home, 4 km north of Jerusalem, later Jeremiah’s town."
+     "t": "Abiathar’s home, 4 km north of Jerusalem, later Jeremiah’s town.",
+     "src": "tobd-AnathothPlaceAnathothite"
     }
    ],
    "discussion": "David’s charge was simple: walk in God’s ways and keep His commands (v.3). What would it look like for me to be “strong” in that way this week?",
@@ -397,6 +404,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tel_Shiloh_(biblical_site)_2017.jpg",
    "caption": "Tel Shiloh, where the tabernacle once stood (2017). Solomon removed Abiathar from the priesthood, “thus fulfilled the word that the LORD had spoken at Shiloh against the house of Eli” (1 Kings 2:27).",
    "credit": "Photo: Deg777, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-kings-2",
+   "timelineBible": "bsb-1-kings-2",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-samuel-16"
   }
  }
 }

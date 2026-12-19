@@ -164,31 +164,37 @@
    "history": [
     {
      "h": "Israel’s kings",
-     "t": "Saul was anointed some two centuries later."
+     "t": "Saul was anointed some two centuries later.",
+     "src": "tobd-KingsBooksofFirstandSecond"
     },
     {
      "h": "Solomon",
-     "t": "Broke all three limits."
+     "t": "Broke all three limits.",
+     "src": "bsb-deuteronomy-17"
     }
    ],
    "customs": [
     {
      "h": "Kings above law",
-     "t": "Ancient kings made the law."
+     "t": "Ancient kings made the law.",
+     "src": "tobd-KingsBooksofFirstandSecond"
     },
     {
      "h": "Royal horses",
-     "t": "Chariot horses were the strength of kings."
+     "t": "Chariot horses were the strength of kings.",
+     "src": "bsb-deuteronomy-17"
     }
    ],
    "archaeology": [
     {
      "h": "Megiddo stables",
-     "t": "Pillared buildings once thought to be Solomon’s stables."
+     "t": "Pillared buildings once thought to be Solomon’s stables.",
+     "src": "wiki-Tel_Megiddo"
     },
     {
      "h": "Hammurabi’s stele",
-     "t": "The king stands before the god of justice."
+     "t": "The king stands before the god of justice.",
+     "src": "tobd-HammurabiLawCodeof"
     }
    ],
    "discussion": "The king had to read God’s word daily so that he would not think himself better than others. How does Scripture keep me humble?",
@@ -259,6 +265,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gerizim_Samaritan_Torah_IMG_2118.JPG",
    "caption": "Samaritan Torah scrolls in their cases in the synagogue on Mount Gerizim (2013). The king was to write “a copy of this instruction on a scroll” (Deuteronomy 17:18) and keep it with him.",
    "credit": "Photo: Deror avi, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-17",
+   "timelineBible": "bsb-deuteronomy-17",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-1-kings-10"
   }
  }
 }

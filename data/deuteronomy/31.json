@@ -204,21 +204,25 @@
    "history": [
     {
      "h": "A hundred and twenty",
-     "t": "Moses’ age at the end."
+     "t": "Moses’ age at the end.",
+     "src": "tobd-HundredTowerofthe"
     },
     {
      "h": "The law written",
-     "t": "Given to the priests and elders."
+     "t": "Given to the priests and elders.",
+     "src": "tobd-LawBiblicalConceptof"
     }
    ],
    "customs": [
     {
      "h": "Public reading",
-     "t": "Treaties were read aloud at set times."
+     "t": "Treaties were read aloud at set times.",
+     "src": "bsb-deuteronomy-31"
     },
     {
      "h": "Songs",
-     "t": "Songs carried teaching in an oral culture."
+     "t": "Songs carried teaching in an oral culture.",
+     "src": "tobd-MosesSongof"
     }
    ],
    "archaeology": [
@@ -228,7 +232,8 @@
     },
     {
      "h": "Scrolls",
-     "t": "Leather and papyrus scrolls survive from Qumran."
+     "t": "Leather and papyrus scrolls survive from Qumran.",
+     "src": "tobd-DeadSeaScrolls"
     }
    ],
    "discussion": "God promised, “He will never leave you nor forsake you.” Where do I need that promise as I face something new?",
@@ -300,6 +305,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Great_Isaiah_Scroll_MS_A_(1QIsa)_-_Google_Art_Project.jpg",
    "caption": "The Great Isaiah Scroll from Qumran (about 125 BC, Israel Museum). Moses finished “writing in a book the words of this law from beginning to end” (Deuteronomy 31:24) and had the Levites put it beside the ark.",
    "credit": "Israel Museum, public domain / Google Art Project / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-31",
+   "timelineBible": "bsb-deuteronomy-31",
+   "setting": "tobd-DeuteronomyBookof",
+   "custom": "bsb-deuteronomy-31"
   }
  }
 }

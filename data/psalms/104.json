@@ -224,7 +224,8 @@
    "history": [
     {
      "h": "Creation",
-     "t": "The pattern of Genesis 1."
+     "t": "The pattern of Genesis 1.",
+     "src": "tobd-Creation"
     },
     {
      "h": "Akhenaten’s hymn",
@@ -234,17 +235,20 @@
    "customs": [
     {
      "h": "Bread, wine and oil",
-     "t": "The staples of life."
+     "t": "The staples of life.",
+     "src": "tobd-Oil"
     },
     {
      "h": "Day and night",
-     "t": "Lions by night, workers by day."
+     "t": "Lions by night, workers by day.",
+     "src": "tobd-Day"
     }
    ],
    "archaeology": [
     {
      "h": "The Great Hymn to the Aten",
-     "t": "Inscribed in the tomb of Ay at Amarna, 14th century BC."
+     "t": "Inscribed in the tomb of Ay at Amarna, 14th century BC.",
+     "src": "wiki-Great_Hymn_to_the_Aten"
     },
     {
      "h": "Olive presses",
@@ -313,12 +317,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalms_Scroll.jpg",
    "caption": "Part of the Great Psalms Scroll (11Q5) from Qumran Cave 11, copied in the first half of the first century AD. More copies of the Psalms were found among the Dead Sea Scrolls than of any other book.",
-   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PikiWiki_Israel_4281_Waterfall_in_Ein_Gedi.jpg",
    "caption": "The cliffs and waterfall of En Gedi, home of ibex and rock hyrax. “The high mountains are for the wild goats, the cliffs a refuge for the rock badgers” (Psalm 104:18).",
-   "credit": "PikiWiki Israel / Wikimedia Commons"
+   "credit": "PikiWiki Israel, CC BY 2.5 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-104",
+   "timelineBible": "bsb-psalms-104",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-deuteronomy-7"
   }
  }
 }

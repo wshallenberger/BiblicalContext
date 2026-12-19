@@ -184,27 +184,32 @@
    "history": [
     {
      "h": "Oreb and Zeeb",
-     "t": "Princes of Midian, ‘raven’ and ‘wolf.’"
+     "t": "Princes of Midian, ‘raven’ and ‘wolf.’",
+     "src": "tobd-Oreb"
     },
     {
      "h": "Ephraim",
-     "t": "Who seized the Jordan fords."
+     "t": "Who seized the Jordan fords.",
+     "src": "tobd-EphraimTribeof"
     }
    ],
    "customs": [
     {
      "h": "The night watches",
-     "t": "The night was divided into watches."
+     "t": "The night was divided into watches.",
+     "src": "tobd-Watch"
     },
     {
      "h": "Horns, jars and torches",
-     "t": "Noise and light to cause panic."
+     "t": "Noise and light to cause panic.",
+     "src": "bsb-judges-7"
     }
    ],
    "archaeology": [
     {
      "h": "Ein Harod",
-     "t": "A spring at the foot of Gilboa."
+     "t": "A spring at the foot of Gilboa.",
+     "src": "tobd-Harod"
     },
     {
      "h": "Clay jars",
@@ -291,6 +296,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PikiWiki_Israel_64727_gideon39s_spring_at_the_foot_of_mt_gilboa.jpg",
    "caption": "Gideon’s spring, Ein Harod, at the foot of Mount Gilboa, about 1950. Gideon’s men “camped beside the spring of Harod” (Judges 7:1).",
    "credit": "PikiWiki Israel (about 1950), public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JudgesBookof",
+   "audience": "tobd-JudgesBookof",
+   "timelineImmediate": "bsb-judges-7",
+   "timelineBible": "bsb-judges-7",
+   "setting": "tobd-JudgesBookof",
+   "custom": "bsb-deuteronomy-20"
   }
  }
 }

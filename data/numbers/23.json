@@ -204,27 +204,32 @@
    "history": [
     {
      "h": "Three heights",
-     "t": "Bamoth-baal, Pisgah and Peor."
+     "t": "Bamoth-baal, Pisgah and Peor.",
+     "src": "bsb-numbers-23"
     },
     {
      "h": "Balak’s frustration",
-     "t": "Each attempt produced a blessing."
+     "t": "Each attempt produced a blessing.",
+     "src": "tobd-Balak"
     }
    ],
    "customs": [
     {
      "h": "Seven altars",
-     "t": "A lavish offering to sway the gods."
+     "t": "A lavish offering to sway the gods.",
+     "src": "tobd-Altar"
     },
     {
      "h": "Omens",
-     "t": "Seers looked for signs in sacrifices."
+     "t": "Seers looked for signs in sacrifices.",
+     "src": "tobd-Omen"
     }
    ],
    "archaeology": [
     {
      "h": "Mount Nebo",
-     "t": "The Pisgah ridge looks down on the plains of Moab."
+     "t": "The Pisgah ridge looks down on the plains of Moab.",
+     "src": "tobd-PisgahMount"
     },
     {
      "h": "Moabite altars",
@@ -309,6 +314,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Overhead_view_from_Mount_Nebo_of_the_Dead_Sea_and_Jordan_Valley_area.jpg",
    "caption": "The Jordan valley and the north end of the Dead Sea from Mount Nebo. Balak took Balaam “to the field of Zophim, to the top of Pisgah” (Numbers 23:14), to look down on Israel’s camp.",
    "credit": "Photo: Mohammad hajeer, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-23",
+   "timelineBible": "bsb-numbers-23",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-numbers-23"
   }
  }
 }

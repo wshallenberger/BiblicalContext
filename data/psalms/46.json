@@ -129,7 +129,8 @@
    "history": [
     {
      "h": "Sennacherib’s siege",
-     "t": "701 BC, Jerusalem spared."
+     "t": "701 BC, Jerusalem spared.",
+     "src": "tobd-Sennacherib"
     },
     {
      "h": "Luther’s hymn",
@@ -139,21 +140,25 @@
    "customs": [
     {
      "h": "Burning weapons",
-     "t": "The end of war."
+     "t": "The end of war.",
+     "src": "tobd-ArmorandWeapons"
     },
     {
      "h": "Alamoth",
-     "t": "Perhaps a high voice."
+     "t": "Perhaps a high voice.",
+     "src": "bsb-psalms-46"
     }
    ],
    "archaeology": [
     {
      "h": "Hezekiah’s Tunnel",
-     "t": "Carved to bring the Gihon spring into the city."
+     "t": "Carved to bring the Gihon spring into the city.",
+     "src": "tobd-Hezekiah"
     },
     {
      "h": "Siloam inscription",
-     "t": "Tells how the tunnelers met in the middle."
+     "t": "Tells how the tunnelers met in the middle.",
+     "src": "tobd-SiloamPoolof"
     }
    ],
    "discussion": "“Be still and know that I am God” (v.10). What would it mean for me to stop striving and let God be God?",
@@ -210,12 +215,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalms_Scroll.jpg",
    "caption": "Part of the Great Psalms Scroll (11Q5) from Qumran Cave 11, copied in the first half of the first century AD. More copies of the Psalms were found among the Dead Sea Scrolls than of any other book.",
-   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hezekiah%27s_Tunnel_enlightened.jpg",
    "caption": "Water from the Gihon spring running through Hezekiah’s Tunnel under the City of David. Jerusalem had no great river, yet “there is a river whose streams delight the city of God” (Psalm 46:4).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Davidbena, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-46",
+   "timelineBible": "bsb-psalms-46",
+   "setting": "tobd-Jerusalem",
+   "custom": "tobd-GihonSpringof"
   }
  }
 }

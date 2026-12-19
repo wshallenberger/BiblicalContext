@@ -236,31 +236,37 @@
    "history": [
     {
      "h": "No capture of Jerusalem",
-     "t": "Sennacherib’s annals say he shut Hezekiah in but never claim the city."
+     "t": "Sennacherib’s annals say he shut Hezekiah in but never claim the city.",
+     "src": "bsb-isaiah-37"
     },
     {
      "h": "Sennacherib’s murder",
-     "t": "Killed by his sons in 681 BC; Esarhaddon reigned."
+     "t": "Killed by his sons in 681 BC; Esarhaddon reigned.",
+     "src": "tobd-Sennacherib"
     }
    ],
    "customs": [
     {
      "h": "Sackcloth in the temple",
-     "t": "Hezekiah humbles himself before God."
+     "t": "Hezekiah humbles himself before God.",
+     "src": "tobd-Sackcloth"
     },
     {
      "h": "A hook in the nose",
-     "t": "How Assyria led away captives."
+     "t": "How Assyria led away captives.",
+     "src": "bsb-isaiah-37"
     }
    ],
    "archaeology": [
     {
      "h": "Sennacherib’s prisms",
-     "t": "Copies of his annals in London, Chicago and Jerusalem."
+     "t": "Copies of his annals in London, Chicago and Jerusalem.",
+     "src": "wiki-Sennacherib's_Annals"
     },
     {
      "h": "The Lachish reliefs",
-     "t": "Sennacherib on his throne receiving the spoil of Lachish."
+     "t": "Sennacherib on his throne receiving the spoil of Lachish.",
+     "src": "tobd-Lachish"
     }
    ],
    "discussion": "Hezekiah “went up to the house of the LORD and spread it out before the LORD” (v.14). What threatening “letter” in my life do I need to spread out before God?",
@@ -362,6 +368,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Oriental_Institute_Prism_of_Sennacherib.jpg",
    "caption": "The Oriental Institute Prism of Sennacherib (689 BC, University of Chicago), another copy of his annals. It boasts of the siege of Jerusalem and Hezekiah’s tribute, but never claims that the city was taken. God had said, “He will not enter this city or shoot an arrow into it” (Isaiah 37:33).",
    "credit": "Oriental Institute (1924 photograph), public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-37",
+   "timelineBible": "bsb-isaiah-37",
+   "setting": "tobd-Jerusalem",
+   "custom": "tobd-Hezekiah"
   }
  }
 }

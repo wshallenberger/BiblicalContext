@@ -105,27 +105,32 @@
    "history": [
     {
      "h": "Thank offerings",
-     "t": "Brought for rescue and blessing."
+     "t": "Brought for rescue and blessing.",
+     "src": "tobd-OfferingsandSacrifices"
     },
     {
      "h": "The Old Hundredth",
-     "t": "Sung since the Reformation."
+     "t": "Sung since the Reformation.",
+     "src": "bsb-psalms-100"
     }
    ],
    "customs": [
     {
      "h": "Thanksgiving sacrifice",
-     "t": "A shared meal of praise."
+     "t": "A shared meal of praise.",
+     "src": "tobd-PsalmsBookof"
     },
     {
      "h": "Temple gates",
-     "t": "The way into the courts."
+     "t": "The way into the courts.",
+     "src": "tobd-Temple"
     }
    ],
    "archaeology": [
     {
      "h": "The Huldah Gates",
-     "t": "Blocked gates on the south side of the Temple Mount, where pilgrims entered in Herod’s time."
+     "t": "Blocked gates on the south side of the Temple Mount, where pilgrims entered in Herod’s time.",
+     "src": "wiki-Huldah_Gates"
     },
     {
      "h": "Offering vessels",
@@ -188,6 +193,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Judea_1_by_David_Shankbone.jpg",
    "caption": "Shepherds’ country in the Judean hills. “we are His people, and the sheep of His pasture” (Psalm 100:3).",
    "credit": "David Shankbone, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-100",
+   "timelineBible": "bsb-psalms-100",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-leviticus-7"
   }
  }
 }

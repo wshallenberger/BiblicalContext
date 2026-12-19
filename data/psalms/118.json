@@ -200,21 +200,25 @@
    "history": [
     {
      "h": "The Triumphal Entry",
-     "t": "Hosanna and palm branches."
+     "t": "Hosanna and palm branches.",
+     "src": "tobd-TriumphalEntry"
     },
     {
      "h": "Passover and Tabernacles",
-     "t": "The Hallel sung."
+     "t": "The Hallel sung.",
+     "src": "tobd-Hallelujah"
     }
    ],
    "customs": [
     {
      "h": "Processions",
-     "t": "Pilgrims entering the Temple gates."
+     "t": "Pilgrims entering the Temple gates.",
+     "src": "bsb-psalms-118"
     },
     {
      "h": "Waving branches",
-     "t": "At the Feast of Tabernacles."
+     "t": "At the Feast of Tabernacles.",
+     "src": "tobd-Branch"
     }
    ],
    "archaeology": [
@@ -224,7 +228,8 @@
     },
     {
      "h": "Psalm 118 at Qumran",
-     "t": "The Great Psalms Scroll writes God’s name in old Hebrew letters in this psalm."
+     "t": "The Great Psalms Scroll writes God’s name in old Hebrew letters in this psalm.",
+     "src": "tobd-Psalm151"
     }
    ],
    "discussion": "“The stone the builders rejected has become the cornerstone” (v.22). When has God used what people rejected, including something in my own life?",
@@ -285,12 +290,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalm_118_11Q5.jpg",
    "caption": "Psalm 118 in the Great Psalms Scroll (11Q5) from Qumran Cave 11. The scroll writes the divine name YHWH in old Paleo-Hebrew letters, set apart from the square script around it.",
-   "credit": "Israel Antiquities Authority, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_steps_that_led_to_the_Second_Temple,_and_now_to_The_Dome_of_the_Rock_(10805218213).jpg",
    "caption": "Steps on the Temple Mount, leading up to the Dome of the Rock where the Temple once stood. “Open to me the gates of righteousness, that I may enter and give thanks to the LORD” (Psalm 118:19).",
    "credit": "Photo: Jorge Láscar, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-118",
+   "timelineBible": "bsb-psalms-118",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-psalms-118"
   }
  }
 }

@@ -128,25 +128,30 @@
    "history": [
     {
      "h": "Jehu son of Hanani",
-     "t": "Son of the seer who rebuked Asa."
+     "t": "Son of the seer who rebuked Asa.",
+     "src": "tobd-Jehu"
     },
     {
      "h": "A court in Jerusalem",
-     "t": "Priests, Levites and family heads."
+     "t": "Priests, Levites and family heads.",
+     "src": "tobd-CourtsandTrials"
     }
    ],
    "customs": [
     {
      "h": "Justice at the gate",
-     "t": "Elders judged local cases."
+     "t": "Elders judged local cases.",
+     "src": "tobd-CivilLawandJustice"
     },
     {
      "h": "Bribes",
-     "t": "Strictly forbidden to judges."
+     "t": "Strictly forbidden to judges.",
+     "src": "bsb-2-chronicles-19"
     },
     {
      "h": "Religious and civil cases",
-     "t": "Under the chief priest and the king’s officer."
+     "t": "Under the chief priest and the king’s officer.",
+     "src": "tobd-CivilLawandJustice"
     }
    ],
    "archaeology": [
@@ -156,7 +161,8 @@
     },
     {
      "h": "Beersheba",
-     "t": "Tel Be’er Sheva, Judah’s southern city."
+     "t": "Tel Be’er Sheva, Judah’s southern city.",
+     "src": "tobd-Beersheba"
     }
    ],
    "discussion": "Jehoshaphat told the judges they judged “for the LORD” (v.6). How would my decisions change if I made them as for the LORD?",
@@ -235,6 +241,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PikiWiki_Israel_33680_Well_and_trough_in_Tel_Beer_Sheva.JPG",
    "caption": "A deep well at Tel Be’er Sheva, Judah’s southern city. Jehoshaphat went out among the people “from Beersheba to the hill country of Ephraim and turned them back to the LORD” (2 Chronicles 19:4).",
    "credit": "Photo: Avishai Teicher, PikiWiki Israel, CC BY 2.5 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-19",
+   "timelineBible": "bsb-2-chronicles-19",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-deuteronomy-17"
   }
  }
 }

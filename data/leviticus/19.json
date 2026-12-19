@@ -232,31 +232,37 @@
    "history": [
     {
      "h": "Gleaning",
-     "t": "The book of Ruth shows the law in practice."
+     "t": "The book of Ruth shows the law in practice.",
+     "src": "tobd-GleanGleaning"
     },
     {
      "h": "Hired workers",
-     "t": "Day laborers were paid at sunset."
+     "t": "Day laborers were paid at sunset.",
+     "src": "bsb-leviticus-19"
     }
    ],
    "customs": [
     {
      "h": "Field corners",
-     "t": "Jewish law later set a minimum share for the corners."
+     "t": "Jewish law later set a minimum share for the corners.",
+     "src": "tobd-CornerGate"
     },
     {
      "h": "Honest weights",
-     "t": "Merchants carried their own stone weights."
+     "t": "Merchants carried their own stone weights.",
+     "src": "tobd-WeightsandMeasures"
     }
    ],
    "archaeology": [
     {
      "h": "Inscribed weights",
-     "t": "Stone weights marked with shekel signs are common in Judah."
+     "t": "Stone weights marked with shekel signs are common in Judah.",
+     "src": "tobd-WeightsandMeasures"
     },
     {
      "h": "Yavneh-Yam letter",
-     "t": "A 7th-century BC reaper pleads for his seized garment."
+     "t": "A 7th-century BC reaper pleads for his seized garment.",
+     "src": "wiki-Yavne-Yam_ostracon"
     }
    ],
    "discussion": "Jesus said loving God and loving my neighbor go together. Which of the practical commands in this chapter do I most need to live out this week?",
@@ -321,6 +327,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Harvesting_olives_LOC_matpc.18895.jpg",
    "caption": "Harvesting olives, 1938 (Matson Collection). Leviticus 19 tells the farmer, “You must not strip your vineyard bare or gather its fallen grapes. Leave them for the poor and the foreigner” (Leviticus 19:10).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-LeviticusBookof",
+   "audience": "tobd-LeviticusBookof",
+   "timelineImmediate": "bsb-leviticus-19",
+   "timelineBible": "bsb-leviticus-19",
+   "setting": "tobd-LeviticusBookof",
+   "custom": "bsb-leviticus-19"
   }
  }
 }

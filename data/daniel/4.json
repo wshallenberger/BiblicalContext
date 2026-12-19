@@ -232,31 +232,37 @@
    "history": [
     {
      "h": "Nebuchadnezzar the builder",
-     "t": "His building inscriptions fill pages; the East India House inscription lists his works in Babylon."
+     "t": "His building inscriptions fill pages; the East India House inscription lists his works in Babylon.",
+     "src": "tobd-NebuchadnezzarNebuchadrezzar"
     },
     {
      "h": "Babylon’s size",
-     "t": "His city covered about 900 hectares inside its inner and outer walls."
+     "t": "His city covered about 900 hectares inside its inner and outer walls.",
+     "src": "bsb-daniel-4"
     }
    ],
    "customs": [
     {
      "h": "Royal letters",
-     "t": "Kings sent proclamations to all their peoples."
+     "t": "Kings sent proclamations to all their peoples.",
+     "src": "tobd-JamesLetterof"
     },
     {
      "h": "Palace roofs",
-     "t": "Flat roofs used for walking and viewing."
+     "t": "Flat roofs used for walking and viewing.",
+     "src": "bsb-daniel-4"
     },
     {
      "h": "Watchers",
-     "t": "Angels who watch over the world."
+     "t": "Angels who watch over the world.",
+     "src": "bsb-daniel-4"
     }
    ],
    "archaeology": [
     {
      "h": "Stamped bricks",
-     "t": "Millions of bricks from Babylon carry Nebuchadnezzar’s name and titles."
+     "t": "Millions of bricks from Babylon carry Nebuchadnezzar’s name and titles.",
+     "src": "tobd-BrickBrickKiln"
     },
     {
      "h": "The Prayer of Nabonidus",
@@ -331,6 +337,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Clay_brick_inscribed_with_the_name_of_Nebuchadnezzar_II,_604-562_BCE,_from_Babylon,_Iraq._Pergamon_Museum.jpg",
    "caption": "A clay brick stamped with the name and titles of Nebuchadnezzar II, from Babylon (Vorderasiatisches Museum, Berlin). Millions of such bricks went into his city. “Is this not Babylon the Great, which I myself have built” (Daniel 4:30).",
    "credit": "Photo: Osama Shukir Muhammed Amin, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DanielBookof",
+   "audience": "tobd-DanielBookof",
+   "timelineImmediate": "bsb-daniel-4",
+   "timelineBible": "bsb-daniel-4",
+   "setting": "tobd-DanielBookof",
+   "custom": "bsb-daniel-4"
   }
  }
 }

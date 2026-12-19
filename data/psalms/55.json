@@ -177,21 +177,25 @@
    "history": [
     {
      "h": "Ahithophel",
-     "t": "David’s counselor who joined Absalom."
+     "t": "David’s counselor who joined Absalom.",
+     "src": "tobd-Ahithophel"
     },
     {
      "h": "Absalom’s plot",
-     "t": "Brewed inside Jerusalem."
+     "t": "Brewed inside Jerusalem.",
+     "src": "tobd-Absalom"
     }
    ],
    "customs": [
     {
      "h": "Doves in the cliffs",
-     "t": "Safe, far-off nests."
+     "t": "Safe, far-off nests.",
+     "src": "bsb-psalms-55"
     },
     {
      "h": "Prayer three times a day",
-     "t": "Morning, noon and night."
+     "t": "Morning, noon and night.",
+     "src": "tobd-Prayer"
     }
    ],
    "archaeology": [
@@ -264,6 +268,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_10th_century_Stepped_Stone_Structure-ViewC_(3782447127).jpg",
    "caption": "The Stepped Stone Structure on the City of David, the hill David captured and made his capital (2 Samuel 5:6-9). Many archaeologists date it to the 10th or 9th century BC; the dating is debated.",
    "credit": "Photo: Wikimedia Commons, CC BY-SA 2.0"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-55",
+   "timelineBible": "bsb-psalms-55",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-jeremiah-48"
   }
  }
 }

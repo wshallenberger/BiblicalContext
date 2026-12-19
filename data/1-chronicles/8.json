@@ -244,35 +244,42 @@
    "history": [
     {
      "h": "Jerusalem on the border",
-     "t": "The city lay between Benjamin and Judah."
+     "t": "The city lay between Benjamin and Judah.",
+     "src": "tobd-Jerusalem"
     },
     {
      "h": "Saul’s line",
-     "t": "Traced at least ten generations after Jonathan."
+     "t": "Traced at least ten generations after Jonathan.",
+     "src": "bsb-1-chronicles-8"
     }
    ],
    "customs": [
     {
      "h": "Baal names",
-     "t": "Esh-baal became Ish-bosheth in Samuel."
+     "t": "Esh-baal became Ish-bosheth in Samuel.",
+     "src": "tobd-BaalIdol"
     },
     {
      "h": "Archers of Benjamin",
-     "t": "A tribe known for its fighters."
+     "t": "A tribe known for its fighters.",
+     "src": "tobd-BenjaminTribeof"
     },
     {
      "h": "Moving within the land",
-     "t": "Ehud’s family moved to Manahath."
+     "t": "Ehud’s family moved to Manahath.",
+     "src": "bsb-1-chronicles-8"
     }
    ],
    "archaeology": [
     {
      "h": "Gibeon",
-     "t": "el-Jib, with its great rock-cut pool."
+     "t": "el-Jib, with its great rock-cut pool.",
+     "src": "tobd-GibeonGibeonites"
     },
     {
      "h": "Tell el-Ful",
-     "t": "Identified with Gibeah, Saul’s home."
+     "t": "Identified with Gibeah, Saul’s home.",
+     "src": "tobd-Tell"
     }
    ],
    "discussion": "Saul’s family is still named, generations after his fall. How does God’s faithfulness reach people whose family stories have gone wrong?",
@@ -368,6 +375,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Air_views_of_Palestine._Various_points_of_interest_around_Jerusalem._Tell_el-Ful._Indentified_(i.e.,_identified)_as_Gibeah_of_Saul._I_Sam._10-_26_LOC_matpc.22167.jpg",
    "caption": "Tell el-Ful north of Jerusalem from the air, 1931 (Matson Collection), identified with Gibeah, Saul’s home town in Benjamin. Chapter 8 traces Benjamin’s families down to Saul and Jonathan.",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-chronicles-8",
+   "timelineBible": "bsb-1-chronicles-8",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "bsb-1-chronicles-8"
   }
  }
 }

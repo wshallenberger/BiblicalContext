@@ -276,21 +276,25 @@
    "history": [
     {
      "h": "Phinehas son of Eleazar",
-     "t": "Aaron’s grandson, who served before the ark."
+     "t": "Aaron’s grandson, who served before the ark.",
+     "src": "tobd-Phinehas"
     },
     {
      "h": "Benjamin",
-     "t": "A small tribe nearly wiped out."
+     "t": "A small tribe nearly wiped out.",
+     "src": "tobd-BenjaminTribeof"
     }
    ],
    "customs": [
     {
      "h": "Fasting and sacrifice",
-     "t": "Seeking God after defeat."
+     "t": "Seeking God after defeat.",
+     "src": "tobd-FastFasting"
     },
     {
      "h": "Slingers",
-     "t": "Left-handed slingers were prized."
+     "t": "Left-handed slingers were prized.",
+     "src": "bsb-judges-20"
     }
    ],
    "archaeology": [
@@ -300,7 +304,8 @@
     },
     {
      "h": "Tell en-Nasbeh",
-     "t": "Often identified with Mizpah."
+     "t": "Often identified with Mizpah.",
+     "src": "wiki-Tell_en-Nasbeh"
     }
    ],
    "discussion": "Israel united only to fight one of its own. Where do I need to seek justice with mercy rather than anger?",
@@ -401,6 +406,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Excavations_at_Tell_el-Nasbeh,_%27Mizpah%3F%27_Tell_el-Nasbeh,_%27Mizpah%3F%27_LOC_matpc.05505.jpg",
    "caption": "Excavations at Tell en-Nasbeh in 1926, often identified with Mizpah of Benjamin. “The congregation assembled as one man before the LORD at Mizpah” (Judges 20:1).",
    "credit": "Matson Collection (1926), Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JudgesBookof",
+   "audience": "tobd-JudgesBookof",
+   "timelineImmediate": "bsb-judges-20",
+   "timelineBible": "bsb-judges-20",
+   "setting": "tobd-JudgesBookof",
+   "custom": "bsb-joshua-8"
   }
  }
 }

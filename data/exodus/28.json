@@ -256,31 +256,37 @@
    "history": [
     {
      "h": "Aaron’s line",
-     "t": "Israel’s priests descended from Aaron through Eleazar and Ithamar."
+     "t": "Israel’s priests descended from Aaron through Eleazar and Ithamar.",
+     "src": "tobd-Aaron"
     },
     {
      "h": "Lost Urim",
-     "t": "After the exile no priest could consult the Urim and Thummim (Ezra 2:63)."
+     "t": "After the exile no priest could consult the Urim and Thummim (Ezra 2:63).",
+     "src": "tobd-UrimandThummim"
     }
    ],
    "customs": [
     {
      "h": "Seal engraving",
-     "t": "Names were cut into stones as on a signet ring."
+     "t": "Names were cut into stones as on a signet ring.",
+     "src": "tobd-CylinderSeals"
     },
     {
      "h": "Linen",
-     "t": "Priests wore linen, cool and clean, not wool (Ezekiel 44:17-18)."
+     "t": "Priests wore linen, cool and clean, not wool (Ezekiel 44:17-18).",
+     "src": "bsb-ezekiel-44"
     }
    ],
    "archaeology": [
     {
      "h": "Ketef Hinnom amulets",
-     "t": "Silver scrolls with the priestly blessing, from about 600 BC."
+     "t": "Silver scrolls with the priestly blessing, from about 600 BC.",
+     "src": "wiki-Ketef_Hinnom_scrolls"
     },
     {
      "h": "Egyptian pectorals",
-     "t": "Jeweled chest ornaments of gold and gems were worn by pharaohs and priests."
+     "t": "Jeweled chest ornaments of gold and gems were worn by pharaohs and priests.",
+     "src": "wiki-Pectoral_(Ancient_Egypt)"
     }
    ],
    "discussion": "Aaron carried the names of the tribes on his shoulders and over his heart (vv.12, 29). Whose names do I carry before God in prayer?",
@@ -345,6 +351,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jewelry_chest_of_Sithathoryunet_MET_DP311768.jpg",
    "caption": "The jewelry chest of Princess Sithathoryunet, from Lahun (about 1887-1813 BC, Metropolitan Museum of Art), from a tomb whose jewelry set gems in gold. The breastpiece held twelve stones in “gold filigree settings” (Exodus 28:20).",
    "credit": "Metropolitan Museum of Art, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-28",
+   "timelineBible": "bsb-exodus-28",
+   "setting": "tobd-MountSinai",
+   "custom": "bsb-numbers-27"
   }
  }
 }

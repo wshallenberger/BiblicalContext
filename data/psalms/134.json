@@ -97,31 +97,37 @@
    "history": [
     {
      "h": "Levite watches",
-     "t": "Day and night service."
+     "t": "Day and night service.",
+     "src": "tobd-Watch"
     },
     {
      "h": "End of the pilgrimage",
-     "t": "Going home blessed."
+     "t": "Going home blessed.",
+     "src": "bsb-psalms-134"
     }
    ],
    "customs": [
     {
      "h": "Lifted hands",
-     "t": "Prayer and blessing."
+     "t": "Prayer and blessing.",
+     "src": "tobd-Hand"
     },
     {
      "h": "Night service",
-     "t": "Lamps kept burning (Leviticus 24:3)."
+     "t": "Lamps kept burning (Leviticus 24:3).",
+     "src": "bsb-leviticus-24"
     }
    ],
    "archaeology": [
     {
      "h": "Temple lamps",
-     "t": "The seven-branched lampstand carved on the Arch of Titus."
+     "t": "The seven-branched lampstand carved on the Arch of Titus.",
+     "src": "tobd-LampLampstand"
     },
     {
      "h": "Ketef Hinnom amulets",
-     "t": "Silver scrolls with the priestly blessing."
+     "t": "Silver scrolls with the priestly blessing.",
+     "src": "wiki-Ketef_Hinnom_scrolls"
     }
    ],
    "discussion": "Blessing goes both ways: to God and from God (vv.1-3). Who could I bless today, and when will I take time to bless the LORD?",
@@ -174,12 +180,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalms_Scroll.jpg",
    "caption": "Part of the Great Psalms Scroll (11Q5) from Qumran Cave 11, copied in the first half of the first century AD. More copies of the Psalms were found among the Dead Sea Scrolls than of any other book.",
-   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_steps_that_led_to_the_Second_Temple,_and_now_to_The_Dome_of_the_Rock_(10805218213).jpg",
    "caption": "Steps on the Temple Mount, leading up to the Dome of the Rock where the Temple once stood. “Lift up your hands to the sanctuary and bless the LORD!” (Psalm 134:2).",
    "credit": "Photo: Jorge Láscar, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-134",
+   "timelineBible": "bsb-psalms-134",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-1-chronicles-9"
   }
  }
 }

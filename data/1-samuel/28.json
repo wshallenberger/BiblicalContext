@@ -193,25 +193,30 @@
    "history": [
     {
      "h": "Samuel’s death",
-     "t": "Repeated here to set the scene."
+     "t": "Repeated here to set the scene.",
+     "src": "tobd-SamuelBooksofFirstandSecond"
     },
     {
      "h": "The Chronicler’s verdict",
-     "t": "Saul died for consulting a medium."
+     "t": "Saul died for consulting a medium.",
+     "src": "bsb-1-samuel-28"
     }
    ],
    "customs": [
     {
      "h": "Mediums and spiritists",
-     "t": "Forbidden by the law."
+     "t": "Forbidden by the law.",
+     "src": "bsb-1-samuel-28"
     },
     {
      "h": "Calling up the dead",
-     "t": "Rituals at pits in the ground."
+     "t": "Rituals at pits in the ground.",
+     "src": "tobd-DeadPlaceofthe"
     },
     {
      "h": "A fattened calf",
-     "t": "A meal for an honored guest."
+     "t": "A meal for an honored guest.",
+     "src": "bsb-1-samuel-28"
     }
    ],
    "archaeology": [
@@ -221,7 +226,8 @@
     },
     {
      "h": "Endor",
-     "t": "A village on the north slope of the Hill of Moreh."
+     "t": "A village on the north slope of the Hill of Moreh.",
+     "src": "tobd-Endor"
     }
    ],
    "discussion": "“He inquired of the LORD, but the LORD did not answer him” (v.6). When God seems silent, where am I tempted to look for guidance instead of waiting on Him?",
@@ -317,6 +323,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Northern_views._Endor_LOC_matpc.06992.jpg",
    "caption": "The village of Endor on the slope of the Hill of Moreh, about 1900-1914 (Matson Collection). Saul came here by night in disguise to find “a medium at Endor” (1 Samuel 28:7).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-samuel-28",
+   "timelineBible": "bsb-1-samuel-28",
+   "setting": "tobd-Endor",
+   "custom": "bsb-leviticus-19"
   }
  }
 }

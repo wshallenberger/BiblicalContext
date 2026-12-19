@@ -188,35 +188,42 @@
    "history": [
     {
      "h": "Manasseh",
-     "t": "Reigned about 697-642 BC, a loyal vassal of Assyria."
+     "t": "Reigned about 697-642 BC, a loyal vassal of Assyria.",
+     "src": "tobd-ManassehTribeof"
     },
     {
      "h": "Amon",
-     "t": "Murdered about 640 BC."
+     "t": "Murdered about 640 BC.",
+     "src": "tobd-AmonPerson"
     }
    ],
    "customs": [
     {
      "h": "The host of heaven",
-     "t": "Star worship from Mesopotamia."
+     "t": "Star worship from Mesopotamia.",
+     "src": "tobd-HostHostofHeaven"
     },
     {
      "h": "Divination",
-     "t": "Omens, spells and consulting the dead."
+     "t": "Omens, spells and consulting the dead.",
+     "src": "bsb-2-kings-21"
     },
     {
      "h": "The people of the land",
-     "t": "Judah’s landowners."
+     "t": "Judah’s landowners.",
+     "src": "tobd-AllotmentoftheLand"
     }
    ],
    "archaeology": [
     {
      "h": "Esarhaddon’s list",
-     "t": "Names “Manasseh king of Judah” among vassals."
+     "t": "Names “Manasseh king of Judah” among vassals.",
+     "src": "tobd-Esarhaddon"
     },
     {
      "h": "Ashurbanipal’s records",
-     "t": "Again list Manasseh among tribute-bearing kings."
+     "t": "Again list Manasseh among tribute-bearing kings.",
+     "src": "tobd-Ashurbanipal"
     }
    ],
    "discussion": "Manasseh did great evil, yet 2 Chronicles 33 says God heard his prayer when he humbled himself. Do I believe anyone, even I, can be forgiven?",
@@ -296,6 +303,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-Hinnom-Kidron-Old-City-323.jpg",
    "caption": "The Hinnom valley below Mount Zion (2022). Here was Topheth, where children were burned in sacrifice; Manasseh “sacrificed his own son in the fire” (2 Kings 21:6), and Josiah later desecrated the place (23:10).",
    "credit": "Photo: Bukvoed, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-kings-21",
+   "timelineBible": "bsb-2-kings-21",
+   "setting": "tobd-Jerusalem",
+   "custom": "tobd-HostHostofHeaven"
   }
  }
 }

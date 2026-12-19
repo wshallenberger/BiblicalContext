@@ -124,35 +124,42 @@
    "history": [
     {
      "h": "The first deportation",
-     "t": "16 March 597 BC, dated by the Babylonian Chronicle."
+     "t": "16 March 597 BC, dated by the Babylonian Chronicle.",
+     "src": "tobd-ChronologyoftheBibleOldTestament"
     },
     {
      "h": "Zedekiah",
-     "t": "Jehoiachin’s uncle, placed on the throne by Nebuchadnezzar."
+     "t": "Jehoiachin’s uncle, placed on the throne by Nebuchadnezzar.",
+     "src": "tobd-Zedekiah"
     }
    ],
    "customs": [
     {
      "h": "First figs",
-     "t": "Early fruit, eaten fresh and highly prized."
+     "t": "Early fruit, eaten fresh and highly prized.",
+     "src": "bsb-jeremiah-24"
     },
     {
      "h": "First-fruits",
-     "t": "Brought in baskets to the temple."
+     "t": "Brought in baskets to the temple.",
+     "src": "tobd-FruitoftheSpirit"
     },
     {
      "h": "Deporting the skilled",
-     "t": "Conquerors removed leaders and craftsmen to prevent revolt."
+     "t": "Conquerors removed leaders and craftsmen to prevent revolt.",
+     "src": "bsb-jeremiah-24"
     }
    ],
    "archaeology": [
     {
      "h": "The Babylonian Chronicle",
-     "t": "Records that Nebuchadnezzar took the city of Judah, captured its king and appointed another."
+     "t": "Records that Nebuchadnezzar took the city of Judah, captured its king and appointed another.",
+     "src": "wiki-Babylonian_Chronicles"
     },
     {
      "h": "Al-Yahudu tablets",
-     "t": "Business records from ‘Judah-town’ in Babylonia show the exiles settled and working."
+     "t": "Business records from ‘Judah-town’ in Babylonia show the exiles settled and working.",
+     "src": "wiki-Al-Yahudu_Tablets"
     }
    ],
    "discussion": "God called the people who had lost most “good” (v.5). How might a loss in my life be where God is doing His best work?",
@@ -240,6 +247,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_cuneiform_inscription_highlights_the_conquest_of_Jerusalem_and_the_surrender_of_Jehoiakim,_king_of_Judah,_in_597_BCE._From_Babylon,_Iraq.jpg",
    "caption": "The Babylonian Chronicle for 605-594 BC (British Museum). It records that in his seventh year Nebuchadnezzar captured ‘the city of Judah’ and its king, in March 597 BC. Of those taken away God said, “so I regard as good the exiles from Judah” (Jeremiah 24:5).",
    "credit": "Photo: Osama Shukir Muhammed Amin, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-24",
+   "timelineBible": "bsb-jeremiah-24",
+   "setting": "tobd-JeremiahBookof",
+   "custom": "bsb-2-kings-24"
   }
  }
 }

@@ -268,27 +268,32 @@
    "history": [
     {
      "h": "Leviticus 8",
-     "t": "Moses ordains Aaron and his sons as commanded here."
+     "t": "Moses ordains Aaron and his sons as commanded here.",
+     "src": "tobd-LeviticusBookof"
     },
     {
      "h": "The daily offering",
-     "t": "Kept until the Romans destroyed the temple in AD 70."
+     "t": "Kept until the Romans destroyed the temple in AD 70.",
+     "src": "tobd-OfferingsandSacrifices"
     }
    ],
    "customs": [
     {
      "h": "Filling the hand",
-     "t": "The Hebrew idiom for ordaining a priest."
+     "t": "The Hebrew idiom for ordaining a priest.",
+     "src": "bsb-exodus-29"
     },
     {
      "h": "Wave offering",
-     "t": "Portions lifted toward God and then given to the priests."
+     "t": "Portions lifted toward God and then given to the priests.",
+     "src": "tobd-OfferingsandSacrifices"
     }
    ],
    "archaeology": [
     {
      "h": "The Arad sanctuary",
-     "t": "A small Judean temple with a courtyard altar of earth and stones."
+     "t": "A small Judean temple with a courtyard altar of earth and stones.",
+     "src": "tobd-AradPlace"
     },
     {
      "h": "Tel Dan",
@@ -357,6 +362,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Samaritan_Passover_on_Mt._Gerizim._Samaritan_family_eating_the_sacrifice._LOC_matpc.01862.jpg",
    "caption": "A Samaritan family eating the Passover lamb on Mount Gerizim, about 1900 (Matson Collection). Samaritan priests, who trace their line to Aaron, still sacrifice there each spring; the eating of the sacrifice by the priests is part of the ordination of Exodus 29:32-33.",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-29",
+   "timelineBible": "bsb-exodus-29",
+   "setting": "tobd-MountSinai",
+   "custom": "bsb-acts-3"
   }
  }
 }

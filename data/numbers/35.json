@@ -220,31 +220,37 @@
    "history": [
     {
      "h": "Six cities",
-     "t": "Three each side of the Jordan."
+     "t": "Three each side of the Jordan.",
+     "src": "tobd-CitiesofRefuge"
     },
     {
      "h": "Levite towns",
-     "t": "Spread through all the tribes."
+     "t": "Spread through all the tribes.",
+     "src": "bsb-numbers-35"
     }
    ],
    "customs": [
     {
      "h": "The avenger of blood",
-     "t": "The nearest kinsman of the dead."
+     "t": "The nearest kinsman of the dead.",
+     "src": "tobd-AvengerofBlood"
     },
     {
      "h": "Two witnesses",
-     "t": "No one was put to death on one witness."
+     "t": "No one was put to death on one witness.",
+     "src": "tobd-HammurabiLawCodeof"
     }
    ],
    "archaeology": [
     {
      "h": "Shechem and Hebron",
-     "t": "Both are excavated cities of refuge."
+     "t": "Both are excavated cities of refuge.",
+     "src": "tobd-ShechemPlace"
     },
     {
      "h": "Levitical towns",
-     "t": "Many are known sites, such as Gezer and Anathoth."
+     "t": "Many are known sites, such as Gezer and Anathoth.",
+     "src": "tobd-LeviticalCities"
     }
    ],
    "discussion": "God made a place of safety for someone whose life was in danger. Where do I run when I feel guilty or afraid?",
@@ -327,6 +333,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hebron_Cave_of_the_Patriarchs.jpg",
    "caption": "The Cave of the Patriarchs in Hebron, which Joshua later named one of the six cities of refuge (Joshua 20:7). Numbers 35 gives the Levites forty-eight cities, six of them places of refuge.",
    "credit": "Photo: Djampa, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-35",
+   "timelineBible": "bsb-numbers-35",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-joshua-20"
   }
  }
 }

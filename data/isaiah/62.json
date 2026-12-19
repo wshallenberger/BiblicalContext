@@ -132,31 +132,37 @@
    "history": [
     {
      "h": "Hephzibah",
-     "t": "Also the name of Hezekiah’s queen (2 Kings 21:1)."
+     "t": "Also the name of Hezekiah’s queen (2 Kings 21:1).",
+     "src": "tobd-Hephzibah"
     },
     {
      "h": "Rebuilding Jerusalem",
-     "t": "Walls rebuilt under Nehemiah in 445 BC."
+     "t": "Walls rebuilt under Nehemiah in 445 BC.",
+     "src": "tobd-Jerusalem"
     }
    ],
    "customs": [
     {
      "h": "New names",
-     "t": "Marked a new stage of life or a new relationship."
+     "t": "Marked a new stage of life or a new relationship.",
+     "src": "tobd-GodNamesof"
     },
     {
      "h": "Watchmen",
-     "t": "Called out the hours and dangers from the walls."
+     "t": "Called out the hours and dangers from the walls.",
+     "src": "bsb-isaiah-62"
     }
    ],
    "archaeology": [
     {
      "h": "Nehemiah’s wall",
-     "t": "Remains of a Persian-period wall in the City of David are debated."
+     "t": "Remains of a Persian-period wall in the City of David are debated.",
+     "src": "tobd-NehemiahBookof"
     },
     {
      "h": "Jerusalem’s gates",
-     "t": "The Old City gates today stand on earlier lines."
+     "t": "The Old City gates today stand on earlier lines.",
+     "src": "tobd-JerusalemNew"
     }
    ],
    "discussion": "God says, “As a bridegroom rejoices over his bride, so your God will rejoice over you” (v.5). How does it change my prayers to know that God delights in His people?",
@@ -223,6 +229,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/149072_jerusalem_damascus_gate_PikiWiki_Israel.jpg",
    "caption": "The Damascus Gate in the north wall of Jerusalem’s Old City, built by the Ottoman sultan Suleiman in the 1530s on the line of much older gates. “On your walls, O Jerusalem, I have posted watchmen; they will never be silent day or night” (Isaiah 62:6).",
    "credit": "Photo: Israel Zeller, PikiWiki Israel, CC BY 2.5 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-62",
+   "timelineBible": "bsb-isaiah-62",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-kings-21"
   }
  }
 }

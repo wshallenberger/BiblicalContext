@@ -180,27 +180,32 @@
    "history": [
     {
      "h": "David in old age",
-     "t": "Weak and threatened by rivals (1 Kings 1)."
+     "t": "Weak and threatened by rivals (1 Kings 1).",
+     "src": "tobd-Age"
     },
     {
      "h": "Untitled psalm",
-     "t": "Continues Psalm 70."
+     "t": "Continues Psalm 70.",
+     "src": "bsb-psalms-70"
     }
    ],
    "customs": [
     {
      "h": "Honor for the old",
-     "t": "Rise before the gray-headed."
+     "t": "Rise before the gray-headed.",
+     "src": "bsb-psalms-71"
     },
     {
      "h": "Passing on faith",
-     "t": "Teaching children."
+     "t": "Teaching children.",
+     "src": "tobd-CommandmentstheTen"
     }
    ],
    "archaeology": [
     {
      "h": "Lyres and harps",
-     "t": "Instruments shown on seals and in Assyrian reliefs."
+     "t": "Instruments shown on seals and in Assyrian reliefs.",
+     "src": "wiki-Lyres_of_Ur"
     },
     {
      "h": "Family tombs",
@@ -267,6 +272,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/One_of_the_oldest_olive_trees_in_the_Garden_of_Gethsemane..jpg",
    "caption": "An ancient olive tree in the Garden of Gethsemane, at the foot of the Mount of Olives in Jerusalem. Farming pictures of trees, fields, vineyards and harvests run all through Proverbs.",
    "credit": "Photo: Bogdan Kosar, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-71",
+   "timelineBible": "bsb-psalms-71",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-leviticus-19"
   }
  }
 }

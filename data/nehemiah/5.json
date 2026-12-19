@@ -164,31 +164,37 @@
     },
     {
      "h": "The king’s tax",
-     "t": "Paid in silver to Persia."
+     "t": "Paid in silver to Persia.",
+     "src": "tobd-TaxTaxation"
     }
    ],
    "customs": [
     {
      "h": "Debt slavery",
-     "t": "Children pledged to work off a loan."
+     "t": "Children pledged to work off a loan.",
+     "src": "tobd-Debt"
     },
     {
      "h": "Shaking out the robe",
-     "t": "An acted curse on oath-breakers."
+     "t": "An acted curse on oath-breakers.",
+     "src": "bsb-nehemiah-5"
     },
     {
      "h": "The governor’s table",
-     "t": "Hosting officials and foreign guests daily."
+     "t": "Hosting officials and foreign guests daily.",
+     "src": "tobd-Governor"
     }
    ],
    "archaeology": [
     {
      "h": "Babylonian loan tablets",
-     "t": "Records of land leases, pledges and interest from this period."
+     "t": "Records of land leases, pledges and interest from this period.",
+     "src": "tobd-NuziNuziTablets"
     },
     {
      "h": "Yehud coins",
-     "t": "Small silver coins of the province under its governors."
+     "t": "Small silver coins of the province under its governors.",
+     "src": "wiki-Yehud_coinage"
     }
    ],
    "discussion": "Nehemiah gave up what he was entitled to “because of my fear of God” (v.15). What right could I lay down for the good of others?",
@@ -258,6 +264,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PikiWiki_Israel_38200_Agriculture_in_Israel.JPG",
    "caption": "Ripe wheat in Israel. “We must get grain in order to eat and stay alive” (Nehemiah 5:2).",
    "credit": "Photo: Zachi Dvira, CC BY 2.5 / PikiWiki Israel / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NehemiahBookof",
+   "audience": "tobd-NehemiahBookof",
+   "timelineImmediate": "bsb-nehemiah-5",
+   "timelineBible": "bsb-nehemiah-5",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-exodus-22"
   }
  }
 }

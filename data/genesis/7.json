@@ -180,21 +180,25 @@
    "history": [
     {
      "h": "Mesopotamian floods",
-     "t": "River floods were a constant danger in Mesopotamia."
+     "t": "River floods were a constant danger in Mesopotamia.",
+     "src": "tobd-Floodthe"
     },
     {
      "h": "Utnapishtim",
-     "t": "The Babylonian flood hero of the Gilgamesh epic."
+     "t": "The Babylonian flood hero of the Gilgamesh epic.",
+     "src": "tobd-GenesisBookof"
     }
    ],
    "customs": [
     {
      "h": "Clean animals",
-     "t": "Fit for sacrifice and food."
+     "t": "Fit for sacrifice and food.",
+     "src": "tobd-Animals"
     },
     {
      "h": "Forty days",
-     "t": "A set time of testing in the Bible."
+     "t": "A set time of testing in the Bible.",
+     "src": "bsb-genesis-7"
     }
    ],
    "archaeology": [
@@ -204,7 +208,8 @@
     },
     {
      "h": "The Gilgamesh Flood Tablet",
-     "t": "Tablet 11 of the epic, from the library of Ashurbanipal at Nineveh (7th century BC)."
+     "t": "Tablet 11 of the epic, from the library of Ashurbanipal at Nineveh (7th century BC).",
+     "src": "tobd-GilgameshEpic"
     }
    ],
    "discussion": "“The LORD shut him in” (v.16). Where do I need to trust that God has closed the door behind me, and that I am safe inside?",
@@ -267,6 +272,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Euphrates_River_by_Dura-Europus,_Syria._(V)_(5532991132).jpg",
    "caption": "The Euphrates River in Syria. In Mesopotamia, the land between the Tigris and Euphrates, river floods could cover the whole flat plain, and the region’s own stories of a great flood are the background against which Genesis 6-9 was first heard.",
    "credit": "Photo: Erik Hermans / ISAW, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-7",
+   "timelineBible": "bsb-genesis-7",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-genesis-1"
   }
  }
 }

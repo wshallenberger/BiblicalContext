@@ -325,35 +325,42 @@
    "history": [
     {
      "h": "Fighting by champions",
-     "t": "Known from Homer and the ancient Near East."
+     "t": "Known from Homer and the ancient Near East.",
+     "src": "bsb-1-samuel-17"
     },
     {
      "h": "Goliath’s height",
-     "t": "Six cubits in the Hebrew, four in the Dead Sea Scroll and Greek."
+     "t": "Six cubits in the Hebrew, four in the Dead Sea Scroll and Greek.",
+     "src": "tobd-Goliath"
     }
    ],
    "customs": [
     {
      "h": "The sling",
-     "t": "A shepherd’s weapon and a soldier’s."
+     "t": "A shepherd’s weapon and a soldier’s.",
+     "src": "tobd-ArmorandWeapons"
     },
     {
      "h": "Scale armor",
-     "t": "Bronze plates sewn on leather."
+     "t": "Bronze plates sewn on leather.",
+     "src": "tobd-ArmorandWeapons"
     },
     {
      "h": "Provisions for the army",
-     "t": "Families fed their own soldiers."
+     "t": "Families fed their own soldiers.",
+     "src": "bsb-1-samuel-17"
     }
    ],
    "archaeology": [
     {
      "h": "Khirbet Qeiyafa",
-     "t": "A fortified town above the valley, about 1000 BC."
+     "t": "A fortified town above the valley, about 1000 BC.",
+     "src": "wiki-Khirbet_Qeiyafa"
     },
     {
      "h": "Gath inscription",
-     "t": "A potsherd from Tell es-Safi with two names similar to Goliath."
+     "t": "A potsherd from Tell es-Safi with two names similar to Goliath.",
+     "src": "wiki-Gath_(city)"
     }
    ],
    "discussion": "“The battle is the LORD’s” (v.47). What giant am I facing, and what would it mean to face it in the name of the LORD rather than in borrowed armor?",
@@ -456,6 +463,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Southern_Palestine,_Hebron,_Beersheba_and_Gaza_area._Valley_of_Elah._I_Sam._17-1_LOC_matpc.22878.jpg",
    "caption": "The Valley of Elah in the Judean lowlands (Matson Collection), where the two armies faced each other: “The Philistines stood on one hill and the Israelites stood on another, with the valley between them” (1 Samuel 17:3).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-samuel-17",
+   "timelineBible": "bsb-1-samuel-17",
+   "setting": "tobd-SamuelBooksofFirstandSecond",
+   "custom": "bsb-judges-20"
   }
  }
 }

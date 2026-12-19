@@ -173,21 +173,25 @@
    "history": [
     {
      "h": "Sinai",
-     "t": "God proclaims His name to Moses."
+     "t": "God proclaims His name to Moses.",
+     "src": "tobd-SinaSinai"
     },
     {
      "h": "David’s forgiveness",
-     "t": "After his sin (2 Samuel 12:13)."
+     "t": "After his sin (2 Samuel 12:13).",
+     "src": "tobd-David"
     }
    ],
    "customs": [
     {
      "h": "A father’s compassion",
-     "t": "The head of the household."
+     "t": "The head of the household.",
+     "src": "tobd-Compassion"
     },
     {
      "h": "Grass and flowers",
-     "t": "Short-lived after the rains."
+     "t": "Short-lived after the rains.",
+     "src": "bsb-psalms-103"
     }
    ],
    "archaeology": [
@@ -264,6 +268,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Judea_1_by_David_Shankbone.jpg",
    "caption": "The bare hills of the Judean desert, green only briefly after rain. “As for man, his days are like grass— he blooms like a flower of the field” (Psalm 103:15).",
    "credit": "David Shankbone, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-103",
+   "timelineBible": "bsb-psalms-103",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-exodus-34"
   }
  }
 }

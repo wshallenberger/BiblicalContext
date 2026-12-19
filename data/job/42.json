@@ -152,21 +152,25 @@
    "history": [
     {
      "h": "Inheritance",
-     "t": "Daughters rarely inherited alongside sons."
+     "t": "Daughters rarely inherited alongside sons.",
+     "src": "tobd-Inheritance"
     },
     {
      "h": "A long life",
-     "t": "140 years, like the patriarchs."
+     "t": "140 years, like the patriarchs.",
+     "src": "tobd-TreeofLife"
     }
    ],
    "customs": [
     {
      "h": "Sacrifice for the friends",
-     "t": "Job prays and offers for them."
+     "t": "Job prays and offers for them.",
+     "src": "bsb-job-42"
     },
     {
      "h": "Gifts of comfort",
-     "t": "Silver pieces and gold rings."
+     "t": "Silver pieces and gold rings.",
+     "src": "bsb-job-42"
     }
    ],
    "archaeology": [
@@ -176,7 +180,8 @@
     },
     {
      "h": "Kesitah",
-     "t": "The “piece of silver” (qesitah) also appears in Jacob’s day (Genesis 33:19)."
+     "t": "The “piece of silver” (qesitah) also appears in Jacob’s day (Genesis 33:19).",
+     "src": "wiki-Kesitah"
     }
    ],
    "discussion": "Job says, “My ears had heard of You, but now my eyes have seen You” (v.5). What is the difference between knowing about God and meeting Him, and where have I experienced it?",
@@ -233,12 +238,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Blake_-_Book_of_Job,_Plate_21,_Job_and_His_Family_Restored_to_Prosperity_-_B1978.43.1523_-_Yale_Center_for_British_Art.jpg",
    "caption": "Job and His Family Restored to Prosperity, by William Blake (1825, Plate 21). The instruments that hung on the tree in Plate 1 are now played: “So the LORD blessed Job’s latter days more than his first” (Job 42:12).",
-   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 21, Yale Center for British Art, public domain / Wikimedia Commons"
+   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 21, Yale Center for British Art, CC0 / Wikimedia Commons"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Job%27s_Tomb2.jpg",
    "caption": "The Tomb of Job near Salalah, Oman, one of several places that tradition links with Job. The Bible says only that he lived in “the land of Uz” (Job 1:1).",
    "credit": "Photo: 9591353082 at English Wikipedia, CC BY 2.5 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-42",
+   "timelineBible": "bsb-job-42",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-numbers-27"
   }
  }
 }

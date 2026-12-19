@@ -224,27 +224,32 @@
    "history": [
     {
      "h": "Command and fulfillment",
-     "t": "Ancient building accounts repeat the plan as the record of the work."
+     "t": "Ancient building accounts repeat the plan as the record of the work.",
+     "src": "bsb-exodus-35"
     },
     {
      "h": "From calf to tabernacle",
-     "t": "The same gold now goes to God’s dwelling."
+     "t": "The same gold now goes to God’s dwelling.",
+     "src": "tobd-CalfGolden"
     }
    ],
    "customs": [
     {
      "h": "Spinning",
-     "t": "Women spun thread on hand spindles in every household."
+     "t": "Women spun thread on hand spindles in every household.",
+     "src": "tobd-SpinnerSpinning"
     },
     {
      "h": "No fire on the Sabbath",
-     "t": "Still kept by observant Jews today."
+     "t": "Still kept by observant Jews today.",
+     "src": "tobd-Sabbath"
     }
    ],
    "archaeology": [
     {
      "h": "Spindle whorls",
-     "t": "Stone and clay weights for hand spindles are found at nearly every site in Israel."
+     "t": "Stone and clay weights for hand spindles are found at nearly every site in Israel.",
+     "src": "wiki-Spindle_whorl"
     },
     {
      "h": "Timna textiles",
@@ -312,7 +317,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MakhteshGadolAcacia.jpg",
    "caption": "An acacia tree in Makhtesh Gadol in the Negev. When Moses asked for gifts, “everyone who had acacia wood for any part of the service brought it” (Exodus 35:24).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Wilson44691 at English Wikipedia, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-35",
+   "timelineBible": "bsb-exodus-35",
+   "setting": "tobd-MountSinai",
+   "custom": "bsb-exodus-35"
   }
  }
 }

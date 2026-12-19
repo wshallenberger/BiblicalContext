@@ -236,7 +236,8 @@
    "history": [
     {
      "h": "The battle of Carchemish",
-     "t": "605 BC: Babylon broke Egypt’s power."
+     "t": "605 BC: Babylon broke Egypt’s power.",
+     "src": "tobd-Carchemish"
     },
     {
      "h": "Seventy years",
@@ -246,25 +247,30 @@
    "customs": [
     {
      "h": "The cup",
-     "t": "A host handed each guest his cup; so God assigns each nation its portion."
+     "t": "A host handed each guest his cup; so God assigns each nation its portion.",
+     "src": "tobd-Cup"
     },
     {
      "h": "Millstones and lamps",
-     "t": "The daily sounds and lights of a living village (v.10)."
+     "t": "The daily sounds and lights of a living village (v.10).",
+     "src": "tobd-LampLampstand"
     },
     {
      "h": "Atbash",
-     "t": "A letter-swapping code, used for ‘Sheshach.’"
+     "t": "A letter-swapping code, used for ‘Sheshach.’",
+     "src": "bsb-jeremiah-25"
     }
    ],
    "archaeology": [
     {
      "h": "The Babylonian Chronicle",
-     "t": "Describes the victory at Carchemish and Nebuchadnezzar’s hurried return to be crowned."
+     "t": "Describes the victory at Carchemish and Nebuchadnezzar’s hurried return to be crowned.",
+     "src": "wiki-Babylonian_Chronicles"
     },
     {
      "h": "Babylon’s Processional Way",
-     "t": "Lined with glazed-brick lions, built by Nebuchadnezzar."
+     "t": "Lined with glazed-brick lions, built by Nebuchadnezzar.",
+     "src": "wiki-Babylon"
     }
    ],
    "discussion": "Twenty-three years of preaching with no result (v.3). What keeps a person faithful when no one listens?",
@@ -376,6 +382,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lion_-_Processional_Way_of_Babylon_-_Pergamonmuseum_-_Berlin_-_Germany_2017.jpg",
    "caption": "A lion in glazed brick from the Processional Way of Babylon, built by Nebuchadnezzar II (Pergamon Museum, Berlin). “These nations will serve the king of Babylon for seventy years” (Jeremiah 25:11).",
    "credit": "Photo: José Luiz, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-25",
+   "timelineBible": "bsb-jeremiah-25",
+   "setting": "tobd-Jerusalem",
+   "custom": "tobd-EgyptEgyptian"
   }
  }
 }

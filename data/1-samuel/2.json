@@ -228,25 +228,30 @@
    "history": [
     {
      "h": "The priests’ portions",
-     "t": "Breast and thigh, after the fat was burned."
+     "t": "Breast and thigh, after the fat was burned.",
+     "src": "tobd-PriestsandLevites"
     },
     {
      "h": "The fall of Eli’s line",
-     "t": "Completed under Solomon (1 Kings 2:27)."
+     "t": "Completed under Solomon (1 Kings 2:27).",
+     "src": "bsb-1-kings-2"
     }
    ],
    "customs": [
     {
      "h": "The linen ephod",
-     "t": "A plain priestly garment."
+     "t": "A plain priestly garment.",
+     "src": "tobd-EphodGarment"
     },
     {
      "h": "The horn",
-     "t": "A picture of strength and honor."
+     "t": "A picture of strength and honor.",
+     "src": "tobd-Horn"
     },
     {
      "h": "Meat forks",
-     "t": "Three-pronged forks for boiling meat."
+     "t": "Three-pronged forks for boiling meat.",
+     "src": "bsb-1-samuel-2"
     }
    ],
    "archaeology": [
@@ -338,6 +343,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shofar-16-Zachi-Evenor.jpg",
    "caption": "A ram’s horn (shofar). In the Bible a horn is a picture of strength and honor, and Hannah begins her song, “My heart rejoices in the LORD in whom my horn is exalted” (1 Samuel 2:1).",
    "credit": "Photo: Zachi Evenor, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-samuel-2",
+   "timelineBible": "bsb-1-samuel-2",
+   "setting": "tobd-Shiloh",
+   "custom": "bsb-leviticus-3"
   }
  }
 }

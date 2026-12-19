@@ -172,31 +172,37 @@
    "history": [
     {
      "h": "Samuel’s sons",
-     "t": "Joel and Abijah, judges at Beersheba."
+     "t": "Joel and Abijah, judges at Beersheba.",
+     "src": "tobd-SamuelBooksofFirstandSecond"
     },
     {
      "h": "Kings of the nations",
-     "t": "Standing armies, taxes and forced labor."
+     "t": "Standing armies, taxes and forced labor.",
+     "src": "tobd-KingsBooksofFirstandSecond"
     }
    ],
    "customs": [
     {
      "h": "The tenth",
-     "t": "A royal tax on grain and flocks."
+     "t": "A royal tax on grain and flocks.",
+     "src": "bsb-1-samuel-8"
     },
     {
      "h": "Royal land grants",
-     "t": "Fields given to the king’s servants."
+     "t": "Fields given to the king’s servants.",
+     "src": "bsb-1-samuel-8"
     }
    ],
    "archaeology": [
     {
      "h": "Ugarit texts",
-     "t": "Kings granting seized land to officials."
+     "t": "Kings granting seized land to officials.",
+     "src": "wiki-Ugaritic_texts"
     },
     {
      "h": "Chariots",
-     "t": "The costly strike force of ancient kings."
+     "t": "The costly strike force of ancient kings.",
+     "src": "tobd-Chariot"
     }
    ],
    "discussion": "“Then we will be like all the other nations” (v.20). Where am I tempted to want to be like everyone around me rather than trust God to lead me?",
@@ -270,6 +276,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chariot_of_Tutankhamun.jpg",
    "caption": "A chariot from the tomb of Tutankhamun (about 1325 BC, Egyptian Museum, Cairo). Samuel warned that a king would take Israel’s sons “to his own chariots and horses, to run in front of his chariots” (1 Samuel 8:11).",
    "credit": "Photo: Heidi Kontkanen, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-samuel-8",
+   "timelineBible": "bsb-1-samuel-8",
+   "setting": "tobd-Ramah",
+   "custom": "bsb-deuteronomy-17"
   }
  }
 }

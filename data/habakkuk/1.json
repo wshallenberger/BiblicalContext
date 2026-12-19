@@ -152,35 +152,42 @@
    "history": [
     {
      "h": "Carchemish",
-     "t": "In 605 BC Babylon defeated Egypt and became master of Syria and Judah."
+     "t": "In 605 BC Babylon defeated Egypt and became master of Syria and Judah.",
+     "src": "tobd-Carchemish"
     },
     {
      "h": "Jehoiakim",
-     "t": "King of Judah (609-598 BC), whose reign Jeremiah condemned for injustice."
+     "t": "King of Judah (609-598 BC), whose reign Jeremiah condemned for injustice.",
+     "src": "tobd-Jehoiakim"
     }
    ],
    "customs": [
     {
      "h": "Lament",
-     "t": "Honest prayer that brings complaint before God."
+     "t": "Honest prayer that brings complaint before God.",
+     "src": "bsb-habakkuk-1"
     },
     {
      "h": "Cavalry",
-     "t": "Babylon’s mounted troops moved fast."
+     "t": "Babylon’s mounted troops moved fast.",
+     "src": "bsb-habakkuk-1"
     },
     {
      "h": "Siege ramps",
-     "t": "Earth ramps built against city walls."
+     "t": "Earth ramps built against city walls.",
+     "src": "bsb-habakkuk-1"
     }
    ],
    "archaeology": [
     {
      "h": "Babylonian Chronicle",
-     "t": "Records Nebuchadnezzar’s victory at Carchemish and his campaigns in the west."
+     "t": "Records Nebuchadnezzar’s victory at Carchemish and his campaigns in the west.",
+     "src": "wiki-Babylonian_Chronicles"
     },
     {
      "h": "Arad and Lachish letters",
-     "t": "Military letters from Judah’s last years before Babylon."
+     "t": "Military letters from Judah’s last years before Babylon.",
+     "src": "tobd-LachishLetters"
     }
    ],
    "discussion": "Habakkuk brings his hardest questions straight to God: “How long, O LORD?” (v.2). What question would I bring to God if I were as honest as Habakkuk?",
@@ -254,6 +261,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ishtar_Gate_at_Berlin_Museum.jpg",
    "caption": "The Ishtar Gate of Babylon, rebuilt in the Pergamon Museum, Berlin, from glazed bricks of Nebuchadnezzar’s day. The Chaldeans of Babylon were the new power God was raising up. “For behold, I am raising up the Chaldeans— that ruthless and impetuous nation” (Habakkuk 1:6).",
    "credit": "Rictor Norton, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-HabakkukBookof",
+   "audience": "tobd-HabakkukBookof",
+   "timelineImmediate": "bsb-habakkuk-1",
+   "timelineBible": "bsb-habakkuk-1",
+   "setting": "tobd-Jerusalem",
+   "custom": "tobd-ChaldeaChaldeans"
   }
  }
 }

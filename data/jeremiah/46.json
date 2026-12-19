@@ -196,7 +196,8 @@
    "history": [
     {
      "h": "The battle of Carchemish",
-     "t": "605 BC: the crown prince Nebuchadnezzar routed the Egyptian army."
+     "t": "605 BC: the crown prince Nebuchadnezzar routed the Egyptian army.",
+     "src": "tobd-ChaldeaChaldeans"
     },
     {
      "h": "Babylon in Egypt",
@@ -206,25 +207,30 @@
    "customs": [
     {
      "h": "Mercenaries",
-     "t": "Egypt’s army included hired troops from Cush, Libya and Lydia (v.9)."
+     "t": "Egypt’s army included hired troops from Cush, Libya and Lydia (v.9).",
+     "src": "bsb-jeremiah-46"
     },
     {
      "h": "The Nile flood",
-     "t": "The yearly rise of the river, a picture of an advancing army."
+     "t": "The yearly rise of the river, a picture of an advancing army.",
+     "src": "tobd-NileRiver"
     },
     {
      "h": "Balm",
-     "t": "Even Gilead’s medicine cannot heal Egypt (v.11)."
+     "t": "Even Gilead’s medicine cannot heal Egypt (v.11).",
+     "src": "tobd-GileadBalmof"
     }
    ],
    "archaeology": [
     {
      "h": "Carchemish",
-     "t": "British Museum excavations before the First World War found a house full of arrowheads and a Greek mercenary’s shield from the battle."
+     "t": "British Museum excavations before the First World War found a house full of arrowheads and a Greek mercenary’s shield from the battle.",
+     "src": "tobd-Carchemish"
     },
     {
      "h": "The Babylonian Chronicle",
-     "t": "Describes the victory: the Egyptians were beaten ‘to non-existence.’"
+     "t": "Describes the victory: the Egyptians were beaten ‘to non-existence.’",
+     "src": "wiki-Babylonian_Chronicles"
     }
    ],
    "discussion": "Judah kept trusting Egypt, and Egypt fell. What do I lean on that God has shown to be unreliable?",
@@ -303,12 +309,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Prophet_Jeremiah,_from_the_series_of_Prophets_and_Sibyls_in_the_Sistine_Chapel_MET_DP821566.jpg",
    "caption": "The Prophet Jeremiah, an engraving by Giorgio Ghisi after Michelangelo’s figure on the Sistine Chapel ceiling (1570-75, Metropolitan Museum of Art). “This is the word of the LORD about the nations—the word that came to Jeremiah the prophet” (Jeremiah 46:1).",
-   "credit": "Giorgio Ghisi after Michelangelo (1570-75), Metropolitan Museum of Art, public domain / Wikimedia Commons"
+   "credit": "Giorgio Ghisi after Michelangelo (1570-75), Metropolitan Museum of Art, CC0 / Wikimedia Commons"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carchemish_excavations_(early_1910%27s).png",
    "caption": "The British Museum’s excavations at Carchemish on the Euphrates, about 1910. Here Egypt’s army “was defeated at Carchemish on the Euphrates River by Nebuchadnezzar king of Babylon in the fourth year of Jehoiakim” (Jeremiah 46:2).",
    "credit": "British Museum excavations at Carchemish (about 1910), public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-46",
+   "timelineBible": "bsb-jeremiah-46",
+   "setting": "tobd-JeremiahBookof",
+   "custom": "bsb-2-kings-23"
   }
  }
 }

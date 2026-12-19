@@ -212,31 +212,37 @@
    "history": [
     {
      "h": "Dathan and Abiram",
-     "t": "Swallowed by the earth (Numbers 16)."
+     "t": "Swallowed by the earth (Numbers 16).",
+     "src": "tobd-Abiram"
     },
     {
      "h": "Gerizim and Ebal",
-     "t": "Two mountains at Shechem."
+     "t": "Two mountains at Shechem.",
+     "src": "tobd-GerizimMount"
     }
    ],
    "customs": [
     {
      "h": "Irrigating on foot",
-     "t": "Egyptian farmers opened channels with the foot."
+     "t": "Egyptian farmers opened channels with the foot.",
+     "src": "bsb-deuteronomy-11"
     },
     {
      "h": "Two rains",
-     "t": "Autumn and spring rains framed the year."
+     "t": "Autumn and spring rains framed the year.",
+     "src": "tobd-LatterRain"
     }
    ],
    "archaeology": [
     {
      "h": "Baal myths",
-     "t": "Texts from Ugarit make Baal the giver of rain."
+     "t": "Texts from Ugarit make Baal the giver of rain.",
+     "src": "tobd-CreationMyths"
     },
     {
      "h": "Cisterns",
-     "t": "Plastered cisterns stored rainwater in the hills."
+     "t": "Plastered cisterns stored rainwater in the hills.",
+     "src": "tobd-Cistern"
     }
    ],
    "discussion": "The land made Israel look up for rain every year. What in my life reminds me daily that I depend on God?",
@@ -316,6 +322,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mezuzah_IMG_2124.JPG",
    "caption": "A Samaritan mezuzah, a carved stone at a doorway on Mount Gerizim (2013). Jews fix a small scroll case to the doorpost and Samaritans carve verses in stone, after the command, “Write them on the doorposts of your houses and on your gates” (Deuteronomy 11:20).",
    "credit": "Photo: Deror avi, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-11",
+   "timelineBible": "bsb-deuteronomy-11",
+   "setting": "tobd-DeuteronomyBookof",
+   "custom": "bsb-deuteronomy-11"
   }
  }
 }

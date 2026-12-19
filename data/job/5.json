@@ -192,21 +192,25 @@
    "history": [
     {
      "h": "El Shaddai",
-     "t": "The patriarchs’ name for God, used often in Job."
+     "t": "The patriarchs’ name for God, used often in Job.",
+     "src": "tobd-GodNamesof"
     },
     {
      "h": "Farm life",
-     "t": "Rain, stones and wild animals decided a harvest."
+     "t": "Rain, stones and wild animals decided a harvest.",
+     "src": "bsb-job-5"
     }
    ],
    "customs": [
     {
      "h": "Holy ones",
-     "t": "Heavenly beings around God’s throne."
+     "t": "Heavenly beings around God’s throne.",
+     "src": "tobd-AnointedOneAnointedOnes"
     },
     {
      "h": "A sheaf in season",
-     "t": "Grain gathered fully ripe."
+     "t": "Grain gathered fully ripe.",
+     "src": "bsb-job-5"
     }
    ],
    "archaeology": [
@@ -286,6 +290,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hula_Papyrus.JPG",
    "caption": "Papyrus in the Hula Valley. “Does papyrus grow where there is no marsh?… they dry up quicker than grass” (Job 8:11-12).",
    "credit": "Photo: Amnon_s, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-5",
+   "timelineBible": "bsb-job-5",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-psalms-89"
   }
  }
 }

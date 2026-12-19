@@ -204,27 +204,32 @@
    "history": [
     {
      "h": "Deposits and loans",
-     "t": "With no banks, people left goods in each other’s keeping."
+     "t": "With no banks, people left goods in each other’s keeping.",
+     "src": "bsb-leviticus-6"
     },
     {
      "h": "Hebrew numbering",
-     "t": "Hebrew Bibles count 6:1-7 as 5:20-26."
+     "t": "Hebrew Bibles count 6:1-7 as 5:20-26.",
+     "src": "tobd-NumbersandNumerology"
     }
    ],
    "customs": [
     {
      "h": "Linen garments",
-     "t": "Priests wore linen at the altar."
+     "t": "Priests wore linen at the altar.",
+     "src": "tobd-EphodGarment"
     },
     {
      "h": "Breaking pots",
-     "t": "Clay pots used for holy meat were broken afterward."
+     "t": "Clay pots used for holy meat were broken afterward.",
+     "src": "bsb-leviticus-6"
     }
    ],
    "archaeology": [
     {
      "h": "Altar ash",
-     "t": "Thick ash layers are found at ancient sacrificial altars."
+     "t": "Thick ash layers are found at ancient sacrificial altars.",
+     "src": "tobd-Ashes"
     },
     {
      "h": "Bronze vessels",
@@ -293,7 +298,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MakhteshGadolAcacia.jpg",
    "caption": "An acacia tree in the Negev. The altar of burnt offering was acacia wood overlaid with bronze (Exodus 27:1-2), and its fire was never to go out: “Every morning the priest is to add wood to the fire” (Leviticus 6:12).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Wilson44691 at English Wikipedia, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-LeviticusBookof",
+   "audience": "tobd-LeviticusBookof",
+   "timelineImmediate": "bsb-leviticus-6",
+   "timelineBible": "bsb-leviticus-6",
+   "setting": "tobd-LeviticusBookof",
+   "custom": "bsb-leviticus-6"
   }
  }
 }

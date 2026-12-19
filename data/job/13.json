@@ -196,27 +196,32 @@
    "history": [
     {
      "h": "Court procedure",
-     "t": "A case was prepared and set out in order."
+     "t": "A case was prepared and set out in order.",
+     "src": "tobd-CourtsandTrials"
     },
     {
      "h": "Physicians",
-     "t": "Ancient healers used salves and charms."
+     "t": "Ancient healers used salves and charms.",
+     "src": "tobd-Physician"
     }
    ],
    "customs": [
     {
      "h": "Stocks",
-     "t": "Wooden frames that held a prisoner’s feet."
+     "t": "Wooden frames that held a prisoner’s feet.",
+     "src": "bsb-job-13"
     },
     {
      "h": "Clothing",
-     "t": "A valuable possession, ruined by moths."
+     "t": "A valuable possession, ruined by moths.",
+     "src": "tobd-Clothing"
     }
    ],
    "archaeology": [
     {
      "h": "Medical texts",
-     "t": "Babylonian and Egyptian medical tablets list remedies for skin diseases."
+     "t": "Babylonian and Egyptian medical tablets list remedies for skin diseases.",
+     "src": "tobd-MedicineandMedicalPractice"
     },
     {
      "h": "Stocks",
@@ -283,6 +288,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Siq,_Petra,_Jordan5.jpg",
    "caption": "The Siq, the narrow gorge into Petra in the mountains of Edom. “He has blocked my way so I cannot pass” (Job 19:8).",
    "credit": "Photo: Diego Delso, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-13",
+   "timelineBible": "bsb-job-13",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-job-13"
   }
  }
 }

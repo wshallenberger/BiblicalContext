@@ -184,31 +184,37 @@
    "history": [
     {
      "h": "The city gate",
-     "t": "Court, council and market in one."
+     "t": "Court, council and market in one.",
+     "src": "tobd-FishGate"
     },
     {
      "h": "Elders",
-     "t": "Respected men who judged and advised."
+     "t": "Respected men who judged and advised.",
+     "src": "tobd-Elder"
     }
    ],
    "customs": [
     {
      "h": "Clothed with righteousness",
-     "t": "Character pictured as clothing."
+     "t": "Character pictured as clothing.",
+     "src": "tobd-Righteousness"
     },
     {
      "h": "Rain",
-     "t": "Words as welcome as spring showers."
+     "t": "Words as welcome as spring showers.",
+     "src": "tobd-LatterRain"
     }
    ],
    "archaeology": [
     {
      "h": "Tel Dan gate",
-     "t": "A stone bench for elders survives at the Israelite gate."
+     "t": "A stone bench for elders survives at the Israelite gate.",
+     "src": "wiki-Dan_(ancient_city)"
     },
     {
      "h": "Gate complexes",
-     "t": "Megiddo, Gezer and Hazor had chambered gates."
+     "t": "Megiddo, Gezer and Hazor had chambered gates.",
+     "src": "tobd-GuardGateofthe"
     }
    ],
    "discussion": "Job was “eyes to the blind and… feet to the lame” (v.15). Who around me needs someone to be their eyes, feet or father this week?",
@@ -265,12 +271,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Blake_-_Book_of_Job,_Plate_1,_Job_and_His_Family_-_B1978.43.1503_-_Yale_Center_for_British_Art.jpg",
    "caption": "Job and His Family, by William Blake (Illustrations of the Book of Job, 1825, Plate 1). Job and his wife pray under a great tree with their children around them, their flocks resting and instruments hanging unused. Blake wrote around it: “Our Father which art in Heaven.”",
-   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 1, Yale Center for British Art, public domain / Wikimedia Commons"
+   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 1, Yale Center for British Art, CC0 / Wikimedia Commons"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tel-dan-israelite-gate-a.JPG",
    "caption": "The Israelite city gate at Tel Dan. Elders sat at the gate to judge; Job remembers taking his seat “in the public square” by the gate, where young men stepped aside for him (Job 29:7-8).",
    "credit": "Photo: Mboesch, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-29",
+   "timelineBible": "bsb-job-29",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-ruth-4"
   }
  }
 }

@@ -108,35 +108,42 @@
    "history": [
     {
      "h": "400 years",
-     "t": "No prophet spoke from Malachi until John the Baptist."
+     "t": "No prophet spoke from Malachi until John the Baptist.",
+     "src": "bsb-malachi-4"
     },
     {
      "h": "Passover",
-     "t": "Jews still set a cup for Elijah at the Passover meal."
+     "t": "Jews still set a cup for Elijah at the Passover meal.",
+     "src": "bsb-malachi-4"
     }
    ],
    "customs": [
     {
      "h": "Stall-fed calves",
-     "t": "Kept indoors in winter, released in spring."
+     "t": "Kept indoors in winter, released in spring.",
+     "src": "bsb-malachi-4"
     },
     {
      "h": "Elijah’s cup",
-     "t": "A cup of wine left for Elijah at Passover."
+     "t": "A cup of wine left for Elijah at Passover.",
+     "src": "tobd-CupofBlessing"
     },
     {
      "h": "Winged sun",
-     "t": "A symbol of divine power in the ancient Near East."
+     "t": "A symbol of divine power in the ancient Near East.",
+     "src": "tobd-Sun"
     }
    ],
    "archaeology": [
     {
      "h": "Winged sun symbols",
-     "t": "Royal seal impressions from Judah (the lmlk handles) sometimes show a winged sun disk."
+     "t": "Royal seal impressions from Judah (the lmlk handles) sometimes show a winged sun disk.",
+     "src": "wiki-Winged_sun"
     },
     {
      "h": "Persian reliefs",
-     "t": "Persian royal art shows a winged disk over the king."
+     "t": "Persian royal art shows a winged disk over the king.",
+     "src": "tobd-PersiaPersians"
     }
    ],
    "discussion": "Malachi promises that God will “turn the hearts of the fathers to their children” (v.6). Where in my family do hearts need turning toward one another?",
@@ -210,6 +217,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SenwosretI-WingedSunDiskAndDietyProcession_MetropolitanMuseum.png",
    "caption": "A winged sun disk carved above a procession of gods, from the pyramid complex of Senusret I at Lisht in Egypt (about 1961-1917 BC, Metropolitan Museum of Art). The winged sun was a familiar symbol across the ancient Near East. “the sun of righteousness will rise with healing in its wings” (Malachi 4:2).",
    "credit": "Photo: Keith Schengili-Roberts, CC BY-SA 2.5 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-MalachiBookof",
+   "audience": "tobd-MalachiBookof",
+   "timelineImmediate": "bsb-malachi-4",
+   "timelineBible": "bsb-malachi-4",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-malachi-4"
   }
  }
 }

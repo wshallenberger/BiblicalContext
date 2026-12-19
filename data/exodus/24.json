@@ -156,27 +156,32 @@
    "history": [
     {
      "h": "Treaty forms",
-     "t": "Hittite and Assyrian treaties were sealed with oaths and sacrifices."
+     "t": "Hittite and Assyrian treaties were sealed with oaths and sacrifices.",
+     "src": "bsb-exodus-24"
     },
     {
      "h": "Forty days",
-     "t": "Moses’ time on the mountain, repeated in chapter 34."
+     "t": "Moses’ time on the mountain, repeated in chapter 34.",
+     "src": "bsb-exodus-24"
     }
    ],
    "customs": [
     {
      "h": "Pillars",
-     "t": "Standing stones marked a covenant or a place of meeting with God."
+     "t": "Standing stones marked a covenant or a place of meeting with God.",
+     "src": "tobd-PillarofFireandCloud"
     },
     {
      "h": "A covenant meal",
-     "t": "Eating together sealed peace between the parties."
+     "t": "Eating together sealed peace between the parties.",
+     "src": "tobd-MealsSignificanceof"
     }
    ],
    "archaeology": [
     {
      "h": "Lapis lazuli",
-     "t": "The deep blue “sapphire” of the ancient world, mined in Afghanistan."
+     "t": "The deep blue “sapphire” of the ancient world, mined in Afghanistan.",
+     "src": "tobd-LapisLazuli"
     },
     {
      "h": "Standing stones",
@@ -247,6 +252,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Sinai_morning_01.jpg",
    "caption": "Morning on Jebel Musa, the traditional Mount Sinai (2008). Here, by tradition, “the glory of the LORD settled on Mount Sinai,” and the cloud covered it six days (Exodus 24:16).",
    "credit": "Photo: Abraham, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-24",
+   "timelineBible": "bsb-exodus-24",
+   "setting": "tobd-MountSinai",
+   "custom": "bsb-leviticus-10"
   }
  }
 }

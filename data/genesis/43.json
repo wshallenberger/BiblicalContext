@@ -220,27 +220,32 @@
    "history": [
     {
      "h": "Gifts",
-     "t": "Balm, honey and nuts were the luxury goods of Canaan."
+     "t": "Balm, honey and nuts were the luxury goods of Canaan.",
+     "src": "tobd-SpiritualGifts"
     },
     {
      "h": "Egyptian custom",
-     "t": "Egyptians kept apart from foreigners at meals."
+     "t": "Egyptians kept apart from foreigners at meals.",
+     "src": "tobd-BurialBurialCustoms"
     }
    ],
    "customs": [
     {
      "h": "Washing feet",
-     "t": "The first kindness to a guest arriving on foot."
+     "t": "The first kindness to a guest arriving on foot.",
+     "src": "bsb-genesis-43"
     },
     {
      "h": "Portions",
-     "t": "The host honored a guest by sending him the best portion."
+     "t": "The host honored a guest by sending him the best portion.",
+     "src": "bsb-genesis-43"
     }
    ],
    "archaeology": [
     {
      "h": "Tomb banquet scenes",
-     "t": "Show Egyptians at feasts, served by attendants."
+     "t": "Show Egyptians at feasts, served by attendants.",
+     "src": "tobd-Banquet"
     },
     {
      "h": "Trade goods",
@@ -309,6 +314,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Banquet_scene,_painting_on_straw_and_mud,_Thebes,_New_Kingdom,_18th_Dynasty,_c._1400_BCE_-_Nelson-Atkins_Museum_of_Art_-_DSC08157.JPG",
    "caption": "A banquet scene painted on mud plaster from a tomb at Thebes (about 1400 BC, Nelson-Atkins Museum of Art). At Joseph’s feast “They separately served Joseph, his brothers, and the Egyptians” (Genesis 43:32).",
    "credit": "Photo: Daderot, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-43",
+   "timelineBible": "bsb-genesis-43",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-genesis-43"
   }
  }
 }

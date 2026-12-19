@@ -172,25 +172,30 @@
    "history": [
     {
      "h": "Rain and survival",
-     "t": "A failed rainy season meant famine within a year."
+     "t": "A failed rainy season meant famine within a year.",
+     "src": "tobd-LatterRain"
     },
     {
      "h": "Prophets of peace",
-     "t": "Many prophets assured Jerusalem it was safe, against Jeremiah."
+     "t": "Many prophets assured Jerusalem it was safe, against Jeremiah.",
+     "src": "tobd-ProphetsFalse"
     }
    ],
    "customs": [
     {
      "h": "Cisterns",
-     "t": "Stored rainwater was all a hill town had in summer."
+     "t": "Stored rainwater was all a hill town had in summer.",
+     "src": "tobd-Cistern"
     },
     {
      "h": "Fasting",
-     "t": "Public fasts were called in times of disaster."
+     "t": "Public fasts were called in times of disaster.",
+     "src": "tobd-FastFasting"
     },
     {
      "h": "Divination",
-     "t": "Reading signs to tell the future, forbidden in Israel."
+     "t": "Reading signs to tell the future, forbidden in Israel.",
+     "src": "bsb-jeremiah-14"
     }
    ],
    "archaeology": [
@@ -200,7 +205,8 @@
     },
     {
      "h": "Baal texts",
-     "t": "Tablets from Ugarit describe Baal as rider of the clouds and giver of rain."
+     "t": "Tablets from Ugarit describe Baal as rider of the clouds and giver of rain.",
+     "src": "wiki-Baal"
     }
    ],
    "discussion": "The people asked God to act “for the sake of Your name” (v.7) while keeping their ways. When have I wanted God’s help without His correction?",
@@ -270,6 +276,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Negev_Desert_landscape.jpg",
    "caption": "The Negev desert in southern Israel. “The ground is cracked because no rain has fallen on the land. The farmers are ashamed; they cover their heads” (Jeremiah 14:4).",
    "credit": "Photo: Rosewoman, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-14",
+   "timelineBible": "bsb-jeremiah-14",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-deuteronomy-28"
   }
  }
 }

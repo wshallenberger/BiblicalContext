@@ -228,31 +228,37 @@
    "history": [
     {
      "h": "Hammurabi’s laws",
-     "t": "A Babylonian collection of about 280 laws, written about 1754 BC."
+     "t": "A Babylonian collection of about 280 laws, written about 1754 BC.",
+     "src": "tobd-HammurabiLawCodeof"
     },
     {
      "h": "Debt slavery",
-     "t": "People sold themselves or their children to pay debts."
+     "t": "People sold themselves or their children to pay debts.",
+     "src": "tobd-Debt"
     }
    ],
    "customs": [
     {
      "h": "The pierced ear",
-     "t": "A servant who chose to stay was marked at the doorpost of the house."
+     "t": "A servant who chose to stay was marked at the doorpost of the house.",
+     "src": "bsb-exodus-21"
     },
     {
      "h": "Places of refuge",
-     "t": "Later the cities of refuge protected those who killed by accident."
+     "t": "Later the cities of refuge protected those who killed by accident.",
+     "src": "tobd-CitiesofRefuge"
     }
    ],
    "archaeology": [
     {
      "h": "The stele of Hammurabi",
-     "t": "Found at Susa in 1901, now in the Louvre."
+     "t": "Found at Susa in 1901, now in the Louvre.",
+     "src": "tobd-HammurabiLawCodeof"
     },
     {
      "h": "Laws of Eshnunna",
-     "t": "Older Babylonian laws that also rule on an ox that gores."
+     "t": "Older Babylonian laws that also rule on an ox that gores.",
+     "src": "wiki-Laws_of_Eshnunna"
     }
    ],
    "discussion": "“Eye for eye” was meant to stop revenge from growing (v.24), and Jesus asks even more (Matthew 5:39). When I am wronged, do I want justice, or more than justice?",
@@ -317,6 +323,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P1050763_Louvre_code_Hammurabi_face_rwk.JPG",
    "caption": "The stele of Hammurabi’s laws (about 1754 BC, Louvre, Paris), a black stone pillar over two meters tall. Like Exodus 21 it rules on goring oxen and on injuries, “eye for eye, tooth for tooth” (Exodus 21:24), but its penalties depend on the victim’s class.",
    "credit": "Photo: Mbzt, CC BY 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-21",
+   "timelineBible": "bsb-exodus-21",
+   "setting": "tobd-MountSinai",
+   "custom": "bsb-exodus-21"
   }
  }
 }

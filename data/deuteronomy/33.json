@@ -200,31 +200,37 @@
    "history": [
     {
      "h": "Twelve tribes",
-     "t": "Each received a word."
+     "t": "Each received a word.",
+     "src": "tobd-JamesLetterof"
     },
     {
      "h": "Simeon",
-     "t": "Not named, later absorbed into Judah."
+     "t": "Not named, later absorbed into Judah.",
+     "src": "tobd-SimeonTribeof"
     }
    ],
    "customs": [
     {
      "h": "Deathbed blessing",
-     "t": "A father’s last words to his children."
+     "t": "A father’s last words to his children.",
+     "src": "tobd-CupofBlessing"
     },
     {
      "h": "Tribal callings",
-     "t": "Each blessing fit a tribe’s land or role."
+     "t": "Each blessing fit a tribe’s land or role.",
+     "src": "bsb-deuteronomy-33"
     }
    ],
    "archaeology": [
     {
      "h": "Tribal lands",
-     "t": "Joshua 13-19 records where each tribe settled."
+     "t": "Joshua 13-19 records where each tribe settled.",
+     "src": "tobd-ConquestandAllotmentoftheLand"
     },
     {
      "h": "Nebo views",
-     "t": "The tribes’ lands can be seen from Nebo on clear days."
+     "t": "The tribes’ lands can be seen from Nebo on clear days.",
+     "src": "tobd-NeboMount"
     }
    ],
    "discussion": "“Underneath are the everlasting arms.” What does it mean to me that God holds me up from below?",
@@ -309,6 +315,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Overhead_view_from_Mount_Nebo_of_the_Dead_Sea_and_Jordan_Valley_area.jpg",
    "caption": "The Dead Sea, the Jordan valley and Jericho from the top of Mount Nebo (2024). “Then Moses went up from the plains of Moab to Mount Nebo, to the top of Pisgah, which faces Jericho” (Deuteronomy 34:1).",
    "credit": "Photo: Mohammad hajeer, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-33",
+   "timelineBible": "bsb-deuteronomy-33",
+   "setting": "tobd-DeuteronomyBookof",
+   "custom": "bsb-genesis-49"
   }
  }
 }

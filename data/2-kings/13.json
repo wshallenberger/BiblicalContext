@@ -184,35 +184,42 @@
    "history": [
     {
      "h": "Jehoahaz and Jehoash",
-     "t": "Kings of Israel about 814-782 BC."
+     "t": "Kings of Israel about 814-782 BC.",
+     "src": "tobd-Jehoahaz"
     },
     {
      "h": "Aram weakened",
-     "t": "Assyria’s attacks on Damascus helped Israel recover."
+     "t": "Assyria’s attacks on Damascus helped Israel recover.",
+     "src": "tobd-AramNaharaim"
     }
    ],
    "customs": [
     {
      "h": "The arrow of victory",
-     "t": "An acted declaration of war."
+     "t": "An acted declaration of war.",
+     "src": "bsb-2-kings-13"
     },
     {
      "h": "Family tombs",
-     "t": "Reused rock-cut chambers."
+     "t": "Reused rock-cut chambers.",
+     "src": "tobd-RachelsTomb"
     },
     {
      "h": "Spring raids",
-     "t": "The season of war."
+     "t": "The season of war.",
+     "src": "bsb-2-kings-13"
     }
    ],
    "archaeology": [
     {
      "h": "Adad-nirari III",
-     "t": "An Assyrian stele names ‘Joash of Samaria’ paying tribute."
+     "t": "An Assyrian stele names ‘Joash of Samaria’ paying tribute.",
+     "src": "wiki-Adad-nirari_III"
     },
     {
      "h": "Zakkur inscription",
-     "t": "Records Ben-hadad son of Hazael leading a coalition."
+     "t": "Records Ben-hadad son of Hazael leading a coalition.",
+     "src": "wiki-Stele_of_Zakkur"
     }
    ],
    "discussion": "Jehoash struck three times and stopped (v.18). Where am I asking God for too little?",
@@ -313,6 +320,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kerak_Castle_from_away.jpg",
    "caption": "Kerak in Moab, the old Kir-hareseth, on its hill east of the Dead Sea. In Elisha’s last days “the Moabite raiders used to come into the land every spring” (2 Kings 13:20).",
    "credit": "Photo: Justwiki, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-kings-13",
+   "timelineBible": "bsb-2-kings-13",
+   "setting": "tobd-Samaria",
+   "custom": "bsb-2-kings-13"
   }
  }
 }

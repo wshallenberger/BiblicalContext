@@ -188,25 +188,30 @@
    "history": [
     {
      "h": "Ittobaal III",
-     "t": "King of Tyre during Nebuchadnezzar’s siege; Babylonian records later list the king of Tyre among the captives at Babylon."
+     "t": "King of Tyre during Nebuchadnezzar’s siege; Babylonian records later list the king of Tyre among the captives at Babylon.",
+     "src": "bsb-ezekiel-28"
     },
     {
      "h": "Sidon",
-     "t": "Sidon was Tyre’s older rival; Babylonian records mention the king of Sidon as a vassal."
+     "t": "Sidon was Tyre’s older rival; Babylonian records mention the king of Sidon as a vassal.",
+     "src": "tobd-SidonPlaceSidonian"
     }
    ],
    "customs": [
     {
      "h": "Divine kingship",
-     "t": "Rulers claimed descent from or likeness to the gods."
+     "t": "Rulers claimed descent from or likeness to the gods.",
+     "src": "bsb-ezekiel-28"
     },
     {
      "h": "Precious stones",
-     "t": "Royal and priestly garments were set with gems."
+     "t": "Royal and priestly garments were set with gems.",
+     "src": "tobd-StonesPrecious"
     },
     {
      "h": "The uncircumcised",
-     "t": "A shameful death without honour."
+     "t": "A shameful death without honour.",
+     "src": "bsb-ezekiel-28"
     }
    ],
    "archaeology": [
@@ -216,7 +221,8 @@
     },
     {
      "h": "Phoenician temples",
-     "t": "The temple of Eshmun near Sidon has inscriptions of Sidonian kings of the 6th-5th centuries BC."
+     "t": "The temple of Eshmun near Sidon has inscriptions of Sidonian kings of the 6th-5th centuries BC.",
+     "src": "tobd-PhoeniciaPhoenicians"
     }
    ],
    "discussion": "The king said, “I am a god” (v.2), and the lament says, “Your heart grew proud of your beauty” (v.17). Where does my success tempt me to act as if I need no one, not even God?",
@@ -304,6 +310,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sidon_Sea_Castle,_Mediterranean_Sea,_Sidon,_Lebanon.jpg",
    "caption": "The Sea Castle of Sidon, built by crusaders in 1228 on an island off the old Phoenician port. “Behold, I am against you, O Sidon, and I will be glorified within you” (Ezekiel 28:22).",
    "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-28",
+   "timelineBible": "bsb-ezekiel-28",
+   "setting": "tobd-Tyre",
+   "custom": "bsb-exodus-28"
   }
  }
 }

@@ -128,35 +128,42 @@
    "history": [
     {
      "h": "Jeroboam II",
-     "t": "Israel’s most prosperous king (about 793-753 BC), who restored its borders (2 Kings 14:25)."
+     "t": "Israel’s most prosperous king (about 793-753 BC), who restored its borders (2 Kings 14:25).",
+     "src": "tobd-Jeroboam"
     },
     {
      "h": "Collapse",
-     "t": "After his death Israel had six kings in about 30 years, four of them murdered."
+     "t": "After his death Israel had six kings in about 30 years, four of them murdered.",
+     "src": "bsb-hosea-1"
     }
    ],
    "customs": [
     {
      "h": "Symbolic names",
-     "t": "Children named to carry a message."
+     "t": "Children named to carry a message.",
+     "src": "tobd-HoseaBookof"
     },
     {
      "h": "Marriage covenant",
-     "t": "Faithfulness pledged before God."
+     "t": "Faithfulness pledged before God.",
+     "src": "tobd-MarriageMarriageCustoms"
     },
     {
      "h": "Weaning",
-     "t": "Children were weaned at about two or three."
+     "t": "Children were weaned at about two or three.",
+     "src": "tobd-EgyptEgyptian"
     }
    ],
    "archaeology": [
     {
      "h": "Jezreel",
-     "t": "Excavations at Tel Jezreel uncovered the royal enclosure of Ahab’s dynasty."
+     "t": "Excavations at Tel Jezreel uncovered the royal enclosure of Ahab’s dynasty.",
+     "src": "tobd-JezreelPlace"
     },
     {
      "h": "Samaria ostraca",
-     "t": "Ink-written potsherds from Samaria (8th century BC) record deliveries of wine and oil and include names with Baal."
+     "t": "Ink-written potsherds from Samaria (8th century BC) record deliveries of wine and oil and include names with Baal.",
+     "src": "wiki-Samaria_Ostraca"
     }
    ],
    "discussion": "God says that where people were called ‘Not My People’ they will be called “sons of the living God” (v.10). How does it feel to be named by God’s mercy rather than by my past?",
@@ -240,6 +247,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jezreel_Valley_0674_(520285868).jpg",
    "caption": "The Jezreel Valley, the broad, fertile plain of northern Israel. Hosea named his first son after it. “And on that day I will break the bow of Israel in the Valley of Jezreel” (Hosea 1:5).",
    "credit": "Photo: James Emery, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-HoseaBookof",
+   "audience": "tobd-HoseaBookof",
+   "timelineImmediate": "bsb-hosea-1",
+   "timelineBible": "bsb-hosea-1",
+   "setting": "tobd-HoseaBookof",
+   "custom": "bsb-isaiah-8"
   }
  }
 }

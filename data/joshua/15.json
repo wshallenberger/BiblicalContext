@@ -336,27 +336,32 @@
    "history": [
     {
      "h": "Othniel son of Kenaz",
-     "t": "Caleb’s nephew, later the first judge."
+     "t": "Caleb’s nephew, later the first judge.",
+     "src": "tobd-Othniel"
     },
     {
      "h": "Jebus",
-     "t": "Jerusalem stayed Jebusite until David."
+     "t": "Jerusalem stayed Jebusite until David.",
+     "src": "tobd-JebusJebusite"
     }
    ],
    "customs": [
     {
      "h": "A bride price",
-     "t": "A brave deed could win a bride."
+     "t": "A brave deed could win a bride.",
+     "src": "tobd-BrideofChrist"
     },
     {
      "h": "Springs in the Negev",
-     "t": "Water made land worth having."
+     "t": "Water made land worth having.",
+     "src": "tobd-GihonSpringof"
     }
    ],
    "archaeology": [
     {
      "h": "Khirbet Rabud",
-     "t": "Many identify it with Debir."
+     "t": "Many identify it with Debir.",
+     "src": "wiki-Rabud"
     },
     {
      "h": "Town lists",
@@ -450,6 +455,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TelDvir5417.JPG",
    "caption": "Khirbet Rabud southwest of Hebron, which many identify with Debir (2013). Caleb promised his daughter to the man who took it, and Othniel captured it (Joshua 15:15-17).",
    "credit": "Photo: Yaakov, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JoshuaBookof",
+   "audience": "tobd-JoshuaBookof",
+   "timelineImmediate": "bsb-joshua-15",
+   "timelineBible": "bsb-joshua-15",
+   "setting": "tobd-JoshuaBookof",
+   "custom": "bsb-joshua-15"
   }
  }
 }

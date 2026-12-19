@@ -200,25 +200,30 @@
    "history": [
     {
      "h": "Three months later",
-     "t": "After the ark’s stay with Obed-edom (13:14)."
+     "t": "After the ark’s stay with Obed-edom (13:14).",
+     "src": "tobd-ObedEdom"
     },
     {
      "h": "The first temple musicians",
-     "t": "Heman, Asaph and Ethan appointed (v.17)."
+     "t": "Heman, Asaph and Ethan appointed (v.17).",
+     "src": "bsb-1-chronicles-15"
     }
    ],
    "customs": [
     {
      "h": "Consecration",
-     "t": "Washing and preparing to handle holy things."
+     "t": "Washing and preparing to handle holy things.",
+     "src": "tobd-Consecration"
     },
     {
      "h": "Poles on the shoulders",
-     "t": "The ark was never to be touched."
+     "t": "The ark was never to be touched.",
+     "src": "bsb-1-chronicles-15"
     },
     {
      "h": "The linen ephod",
-     "t": "A priestly garment worn by the king."
+     "t": "A priestly garment worn by the king.",
+     "src": "tobd-EphodGarment"
     }
    ],
    "archaeology": [
@@ -228,7 +233,8 @@
     },
     {
      "h": "The City of David",
-     "t": "Where David pitched the tent."
+     "t": "Where David pitched the tent.",
+     "src": "wiki-City_of_David_(archaeological_site)"
     }
    ],
    "discussion": "David did not give up on bringing the ark; he went back and did it God’s way. Is there something I gave up on after a failure that I should try again, God’s way?",
@@ -307,6 +313,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Remote_view_from_Mount_of_Olives_of_the_Stepped_Stone_Structure_in_the_City_of_David.jpg",
    "caption": "The Stepped Stone Structure in the City of David, seen from the Mount of Olives. Here David “prepared a place for the ark of God and pitched a tent for it” (1 Chronicles 15:1).",
    "credit": "Photo: Chris Yunker, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-chronicles-15",
+   "timelineBible": "bsb-1-chronicles-15",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-exodus-25"
   }
  }
 }

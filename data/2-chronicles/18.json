@@ -220,35 +220,42 @@
    "history": [
     {
      "h": "Ahab’s death",
-     "t": "About 853 BC."
+     "t": "About 853 BC.",
+     "src": "tobd-Ahab"
     },
     {
      "h": "A marriage alliance",
-     "t": "Jehoram married Athaliah, Ahab’s daughter."
+     "t": "Jehoram married Athaliah, Ahab’s daughter.",
+     "src": "tobd-MarriageMarriageCustoms"
     }
    ],
    "customs": [
     {
      "h": "Court prophets",
-     "t": "Paid to advise the king."
+     "t": "Paid to advise the king.",
+     "src": "tobd-CourtsandTrials"
     },
     {
      "h": "Thrones at the gate",
-     "t": "Kings held court at the city gate."
+     "t": "Kings held court at the city gate.",
+     "src": "tobd-BenjaminGateof"
     },
     {
      "h": "Iron horns",
-     "t": "A prophet’s acted sign (v.10)."
+     "t": "A prophet’s acted sign (v.10).",
+     "src": "tobd-Horn"
     }
    ],
    "archaeology": [
     {
      "h": "Samaria",
-     "t": "Royal capital with ivory-decorated palaces."
+     "t": "Royal capital with ivory-decorated palaces.",
+     "src": "tobd-Samaria"
     },
     {
      "h": "Ramoth-gilead",
-     "t": "Probably Tell er-Rumeith in Jordan."
+     "t": "Probably Tell er-Rumeith in Jordan.",
+     "src": "tobd-RamothGilead"
     }
    ],
    "discussion": "Micaiah said what God told him even when it cost him. Where am I tempted to say only what people want to hear?",
@@ -328,6 +335,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drone_Aerial_View_of_the_Acropolis_and_Palace_Site_of_King_Omri_in_Samaria_Sebastia.jpg",
    "caption": "The hill of Samaria (Sebastia) from the air. Jehoshaphat “went down to visit Ahab in Samaria” (2 Chronicles 18:2), and the kings sat “at the threshing floor by the entrance of the gate of Samaria” (2 Chronicles 18:9).",
    "credit": "Photo: Yong Woo Park, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-18",
+   "timelineBible": "bsb-2-chronicles-18",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "bsb-1-kings-22"
   }
  }
 }

@@ -212,31 +212,37 @@
    "history": [
     {
      "h": "Shiloh, then Jerusalem",
-     "t": "The tabernacle stood at Shiloh before the temple."
+     "t": "The tabernacle stood at Shiloh before the temple.",
+     "src": "tobd-Shiloh"
     },
     {
      "h": "Reforms",
-     "t": "Hezekiah and Josiah closed the high places."
+     "t": "Hezekiah and Josiah closed the high places.",
+     "src": "bsb-deuteronomy-12"
     }
    ],
    "customs": [
     {
      "h": "High places",
-     "t": "Hilltop shrines across Canaan."
+     "t": "Hilltop shrines across Canaan.",
+     "src": "tobd-HighPlace"
     },
     {
      "h": "Blood poured out",
-     "t": "Life belonged to God."
+     "t": "Life belonged to God.",
+     "src": "tobd-Blood"
     }
    ],
    "archaeology": [
     {
      "h": "Tel Arad shrine",
-     "t": "A Judean shrine with a standing stone and altars."
+     "t": "A Judean shrine with a standing stone and altars.",
+     "src": "wiki-Tel_Arad"
     },
     {
      "h": "Shiloh",
-     "t": "Excavations at Tel Shiloh show a major Iron Age site."
+     "t": "Excavations at Tel Shiloh show a major Iron Age site.",
+     "src": "tobd-Shiloh"
     }
    ],
    "discussion": "God chose where Israel would meet Him and told them to rejoice there together. How do I make worship a joyful gathering, not just a duty?",
@@ -307,6 +313,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tel_Arad_280321_01_Temple_Dvir.jpg",
    "caption": "The holy of holies of the Judean shrine at Tel Arad, with a standing stone and two incense altars (replicas; 2021). The shrine was later filled in, perhaps in a king’s reform that kept sacrifice to “the place the LORD will choose” (Deuteronomy 12:14).",
    "credit": "Photo: Oren Rozen, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-12",
+   "timelineBible": "bsb-deuteronomy-12",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-deuteronomy-12"
   }
  }
 }

@@ -152,35 +152,42 @@
    "history": [
     {
      "h": "Judas",
-     "t": "Was paid thirty pieces of silver to betray Jesus about AD 30."
+     "t": "Was paid thirty pieces of silver to betray Jesus about AD 30.",
+     "src": "tobd-Judas"
     },
     {
      "h": "The potter’s field",
-     "t": "Bought with Judas’s silver as a burial ground for foreigners."
+     "t": "Bought with Judas’s silver as a burial ground for foreigners.",
+     "src": "tobd-BloodFieldof"
     }
    ],
    "customs": [
     {
      "h": "Shepherd’s staff",
-     "t": "Used to guide and count the sheep."
+     "t": "Used to guide and count the sheep.",
+     "src": "tobd-Shepherd"
     },
     {
      "h": "Weighing silver",
-     "t": "Money was weighed, not counted."
+     "t": "Money was weighed, not counted.",
+     "src": "bsb-zechariah-11"
     },
     {
      "h": "Prophetic sign-acts",
-     "t": "Prophets acted out God’s message."
+     "t": "Prophets acted out God’s message.",
+     "src": "tobd-Sign"
     }
    ],
    "archaeology": [
     {
      "h": "Tyrian shekels",
-     "t": "Silver coins of Tyre were the standard temple currency in Jesus’ day."
+     "t": "Silver coins of Tyre were the standard temple currency in Jesus’ day.",
+     "src": "wiki-Tyrian_shekel"
     },
     {
      "h": "Akeldama",
-     "t": "The traditional site of the potter’s field lies in the Hinnom Valley."
+     "t": "The traditional site of the potter’s field lies in the Hinnom Valley.",
+     "src": "wiki-Akeldama"
     }
    ],
    "discussion": "The Shepherd was valued at “thirty pieces of silver” (v.12). How highly do I value Jesus, and how does that show in my life?",
@@ -275,7 +282,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TyrianHalfShekel102-101-BNF-Gallica.jpg",
    "caption": "A Tyrian half-shekel of 102-101 BC, with the god Melqart and an eagle (Bibliothèque nationale de France). Silver shekels of Tyre were used for the temple tax and were probably the coins paid to Judas. “So they weighed out my wages, thirty pieces of silver” (Zechariah 11:12).",
-   "credit": "Bibliothèque nationale de France (coin of 102-101 BC), public domain / Wikimedia Commons"
+   "credit": "Bibliothèque nationale de France (coin of 102-101 BC), CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ZechariahBookof",
+   "audience": "tobd-ZechariahBookof",
+   "timelineImmediate": "bsb-zechariah-11",
+   "timelineBible": "bsb-zechariah-11",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-jeremiah-13"
   }
  }
 }

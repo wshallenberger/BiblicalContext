@@ -272,35 +272,42 @@
    "history": [
     {
      "h": "Moab and Israel",
-     "t": "Sometimes subject to Israel, sometimes its enemy."
+     "t": "Sometimes subject to Israel, sometimes its enemy.",
+     "src": "tobd-MoabMoabites"
     },
     {
      "h": "The end of Moab",
-     "t": "After the Babylonian period Moab disappears as a nation."
+     "t": "After the Babylonian period Moab disappears as a nation.",
+     "src": "tobd-MoabMoabites"
     }
    ],
    "customs": [
     {
      "h": "Wine-making",
-     "t": "New wine was racked off its sediment into clean jars."
+     "t": "New wine was racked off its sediment into clean jars.",
+     "src": "tobd-Wine"
     },
     {
      "h": "National gods",
-     "t": "Each people had its god; a conquered god was carried into exile."
+     "t": "Each people had its god; a conquered god was carried into exile.",
+     "src": "tobd-GodsandGoddesses"
     },
     {
      "h": "Laments",
-     "t": "Shaved heads, cut hands and sackcloth (v.37)."
+     "t": "Shaved heads, cut hands and sackcloth (v.37).",
+     "src": "bsb-jeremiah-48"
     }
    ],
    "archaeology": [
     {
      "h": "The Mesha Stele",
-     "t": "Set up at Dibon about 840 BC by a king of Moab; it names Chemosh, Nebo, Dibon, Kiriathaim and other towns of this chapter."
+     "t": "Set up at Dibon about 840 BC by a king of Moab; it names Chemosh, Nebo, Dibon, Kiriathaim and other towns of this chapter.",
+     "src": "wiki-Mesha_Stele"
     },
     {
      "h": "Dhiban",
-     "t": "The mound of ancient Dibon lies north of the Arnon gorge in Jordan."
+     "t": "The mound of ancient Dibon lies north of the Arnon gorge in Jordan.",
+     "src": "wiki-Dhiban,_Jordan"
     }
    ],
    "discussion": "Moab was never shaken, so it never changed (v.11). How has being ‘poured from vessel to vessel’ been good for me?",
@@ -401,6 +408,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dhiban,_Jordan.jpg",
    "caption": "Dhiban in Jordan, the mound of ancient Dibon, a chief city of Moab, where the Mesha Stele was found in 1868. “Come down from your glory; sit on parched ground, O daughter dwelling in Dibon” (Jeremiah 48:18).",
    "credit": "Photo: Bashar Tabbah, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-48",
+   "timelineBible": "bsb-jeremiah-48",
+   "setting": "tobd-JeremiahBookof",
+   "custom": "bsb-genesis-19"
   }
  }
 }

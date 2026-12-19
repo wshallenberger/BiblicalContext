@@ -129,31 +129,37 @@
    "history": [
     {
      "h": "Book Two begins",
-     "t": "Psalms 42-72."
+     "t": "Psalms 42-72.",
+     "src": "tobd-PsalmsBookof"
     },
     {
      "h": "The sons of Korah",
-     "t": "Levite singers and gatekeepers."
+     "t": "Levite singers and gatekeepers.",
+     "src": "tobd-Korah"
     }
    ],
    "customs": [
     {
      "h": "Pilgrim feasts",
-     "t": "Crowds going up to Jerusalem."
+     "t": "Crowds going up to Jerusalem.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     },
     {
      "h": "Dry wadis",
-     "t": "Streams that vanish in summer."
+     "t": "Streams that vanish in summer.",
+     "src": "tobd-Wadi"
     }
    ],
    "archaeology": [
     {
      "h": "Tel Dan",
-     "t": "An Israelite city at the springs of the Jordan, with a gate and high place."
+     "t": "An Israelite city at the springs of the Jordan, with a gate and high place.",
+     "src": "tobd-TelMelah"
     },
     {
      "h": "Banias",
-     "t": "The spring at the foot of Hermon, later Caesarea Philippi."
+     "t": "The spring at the foot of Hermon, later Caesarea Philippi.",
+     "src": "wiki-Banias"
     }
    ],
    "discussion": "The psalmist talks to his own soul: “Why are you downcast?” (v.5). What would I say to my own soul today?",
@@ -226,12 +232,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalms_Scroll.jpg",
    "caption": "Part of the Great Psalms Scroll (11Q5) from Qumran Cave 11, copied in the first half of the first century AD. More copies of the Psalms were found among the Dead Sea Scrolls than of any other book.",
-   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Banias_Spring_Cliff_Pan%27s_Cave.JPG",
    "caption": "The Banias spring at the foot of Mount Hermon, one of the sources of the Jordan. “I remember You from the land of Jordan and the peaks of Hermon… Deep calls to deep in the roar of Your waterfalls” (Psalm 42:6-7).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: gugganij, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-42",
+   "timelineBible": "bsb-psalms-42",
+   "setting": "tobd-PsalmsBookof",
+   "custom": "bsb-psalms-122"
   }
  }
 }

@@ -180,31 +180,37 @@
    "history": [
     {
      "h": "Hezekiah’s tribute",
-     "t": "Thirty talents of gold and 300 of silver (2 Kings 18:14)."
+     "t": "Thirty talents of gold and 300 of silver (2 Kings 18:14).",
+     "src": "tobd-Hezekiah"
     },
     {
      "h": "Assyrian scribes",
-     "t": "Officials counted tribute and listed captured towns."
+     "t": "Officials counted tribute and listed captured towns.",
+     "src": "tobd-AssyriaAssyrians"
     }
    ],
    "customs": [
     {
      "h": "Tents and pegs",
-     "t": "A nomad’s tent was moved often; this one never will be."
+     "t": "A nomad’s tent was moved often; this one never will be.",
+     "src": "bsb-isaiah-33"
     },
     {
      "h": "Bribes",
-     "t": "The law forbade judges to take them (Exodus 23:8)."
+     "t": "The law forbade judges to take them (Exodus 23:8).",
+     "src": "bsb-exodus-23"
     }
    ],
    "archaeology": [
     {
      "h": "Sennacherib’s prism",
-     "t": "Lists Hezekiah’s tribute sent to Nineveh."
+     "t": "Lists Hezekiah’s tribute sent to Nineveh.",
+     "src": "tobd-Sennacherib"
     },
     {
      "h": "Jerusalem’s water",
-     "t": "The Gihon spring and pools were its only supply."
+     "t": "The Gihon spring and pools were its only supply.",
+     "src": "tobd-Jerusalem"
     }
    ],
    "discussion": "“Who of us can dwell with a consuming fire?” (v.14). Isaiah’s answer is a life of honesty and clean hands. What would change if I took God’s holiness this seriously?",
@@ -298,6 +304,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_of_Olives_and_Gethsemane,_general_view,_Jerusalem-LCCN2002725021.jpg",
    "caption": "The Mount of Olives and Gethsemane, east of Jerusalem, in the 1890s (Library of Congress). From the city walls the land stretched away to the east: “Look upon Zion, the city of our appointed feasts. Your eyes will see Jerusalem, a peaceful pasture” (Isaiah 33:20).",
    "credit": "Detroit Publishing Co. (1890s), Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-33",
+   "timelineBible": "bsb-isaiah-33",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-kings-18"
   }
  }
 }

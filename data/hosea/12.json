@@ -140,35 +140,42 @@
    "history": [
     {
      "h": "Treaties with Assyria and Egypt",
-     "t": "King Hoshea paid tribute to Assyria and then sought help from Egypt (2 Kings 17:3-4)."
+     "t": "King Hoshea paid tribute to Assyria and then sought help from Egypt (2 Kings 17:3-4).",
+     "src": "tobd-AssyriaAssyrians"
     },
     {
      "h": "Olive oil",
-     "t": "Israel exported olive oil, a major product of the hill country."
+     "t": "Israel exported olive oil, a major product of the hill country.",
+     "src": "tobd-Oil"
     }
    ],
    "customs": [
     {
      "h": "Dishonest scales",
-     "t": "Weights shaved to cheat buyers."
+     "t": "Weights shaved to cheat buyers.",
+     "src": "bsb-hosea-12"
     },
     {
      "h": "Tents",
-     "t": "Recalling the wilderness and the Feast of Booths."
+     "t": "Recalling the wilderness and the Feast of Booths.",
+     "src": "tobd-Worship"
     },
     {
      "h": "Name changes",
-     "t": "Jacob renamed Israel after wrestling with God."
+     "t": "Jacob renamed Israel after wrestling with God.",
+     "src": "tobd-Jacob"
     }
    ],
    "archaeology": [
     {
      "h": "The Jabbok",
-     "t": "The Jabbok (modern Zarqa) flows west through Gilead into the Jordan."
+     "t": "The Jabbok (modern Zarqa) flows west through Gilead into the Jordan.",
+     "src": "tobd-Jabbok"
     },
     {
      "h": "Oil presses",
-     "t": "Olive-oil installations are common finds at Iron Age sites in Israel."
+     "t": "Olive-oil installations are common finds at Iron Age sites in Israel.",
+     "src": "tobd-Oil"
     }
    ],
    "discussion": "Jacob “wept and sought His favor” (v.4) and so prevailed. What would it mean for me to wrestle with God in prayer rather than run from Him?",
@@ -276,6 +283,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Trans_Jordan._River_Jabbok_near_Zerka._Gen_32-22_LOC_matpc.22908.jpg",
    "caption": "The river Jabbok near Zarqa in Jordan (Matson Collection), where Jacob wrestled through the night. “In the womb he grasped his brother’s heel, and in his vigor he wrestled with God” (Hosea 12:3).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-HoseaBookof",
+   "audience": "tobd-HoseaBookof",
+   "timelineImmediate": "bsb-hosea-12",
+   "timelineBible": "bsb-hosea-12",
+   "setting": "tobd-HoseaBookof",
+   "custom": "bsb-genesis-32"
   }
  }
 }

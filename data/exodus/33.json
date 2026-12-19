@@ -176,31 +176,37 @@
    "history": [
     {
      "h": "The tent outside the camp",
-     "t": "A meeting place before the tabernacle was built."
+     "t": "A meeting place before the tabernacle was built.",
+     "src": "bsb-exodus-33"
     },
     {
      "h": "Joshua",
-     "t": "Moses’ young assistant, who stayed in the tent."
+     "t": "Moses’ young assistant, who stayed in the tent.",
+     "src": "tobd-JoshuaPerson"
     }
    ],
    "customs": [
     {
      "h": "Mourning",
-     "t": "Jewelry and fine clothes were put away in grief."
+     "t": "Jewelry and fine clothes were put away in grief.",
+     "src": "tobd-Mourning"
     },
     {
      "h": "Seeing a king’s face",
-     "t": "In the ancient world few could come before the king himself."
+     "t": "In the ancient world few could come before the king himself.",
+     "src": "bsb-exodus-33"
     }
    ],
    "archaeology": [
     {
      "h": "Jebel Musa",
-     "t": "The granite peak honored as Mount Sinai since at least the 4th century AD."
+     "t": "The granite peak honored as Mount Sinai since at least the 4th century AD.",
+     "src": "wiki-Mount_Sinai"
     },
     {
      "h": "Elijah’s cave",
-     "t": "A small chapel near the summit marks the traditional cave."
+     "t": "A small chapel near the summit marks the traditional cave.",
+     "src": "tobd-Elijah"
     }
    ],
    "discussion": "Moses would not go on without God’s Presence (v.15), even with the land promised. What good things would I accept without God, and what does it mean to want Him more?",
@@ -276,6 +282,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Sinai_morning_01.jpg",
    "caption": "Morning on Jebel Musa, the traditional Mount Sinai (2008), among the granite peaks and clefts of southern Sinai. God told Moses, “I will put you in a cleft of the rock and cover you with My hand until I have passed by” (Exodus 33:22).",
    "credit": "Photo: Abraham, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-33",
+   "timelineBible": "bsb-exodus-33",
+   "setting": "tobd-MountSinai",
+   "custom": "bsb-1-kings-19"
   }
  }
 }

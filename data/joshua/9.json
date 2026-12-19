@@ -192,31 +192,37 @@
    "history": [
     {
      "h": "Gibeon",
-     "t": "A great city, larger than Ai, on the central ridge."
+     "t": "A great city, larger than Ai, on the central ridge.",
+     "src": "tobd-GibeonGibeonites"
     },
     {
      "h": "The Hivite league",
-     "t": "Gibeon and three nearby towns."
+     "t": "Gibeon and three nearby towns.",
+     "src": "bsb-joshua-9"
     }
    ],
    "customs": [
     {
      "h": "Treaties by oath",
-     "t": "Sworn in the name of God and binding."
+     "t": "Sworn in the name of God and binding.",
+     "src": "tobd-Oath"
     },
     {
      "h": "Wineskins",
-     "t": "Goatskins that cracked with age and were patched."
+     "t": "Goatskins that cracked with age and were patched.",
+     "src": "tobd-Wineskins"
     }
    ],
    "archaeology": [
     {
      "h": "El-Jib",
-     "t": "Jar handles inscribed ‘Gibeon’ were found there."
+     "t": "Jar handles inscribed ‘Gibeon’ were found there.",
+     "src": "wiki-Al_Jib"
     },
     {
      "h": "The great pool",
-     "t": "A rock-cut shaft with a spiral stair to the water."
+     "t": "A rock-cut shaft with a spiral stair to the water.",
+     "src": "tobd-SolomonPoolsof"
     }
    ],
    "discussion": "Israel looked at the evidence but did not ask God. In what decision am I relying on what I can see without praying?",
@@ -291,6 +297,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PikiWiki_Israel_71363_el_jib_givon.jpg",
    "caption": "The great rock-cut pool at el-Jib, ancient Gibeon, photographed in 1968. Jar handles stamped with the name Gibeon were found here. The Gibeonites became “woodcutters and water carriers” for Israel (Joshua 9:21).",
    "credit": "Photo: Roni Kenigsberg (1968), CC BY 2.5 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JoshuaBookof",
+   "audience": "tobd-JoshuaBookof",
+   "timelineImmediate": "bsb-joshua-9",
+   "timelineBible": "bsb-joshua-9",
+   "setting": "tobd-JoshuaBookof",
+   "custom": "bsb-exodus-23"
   }
  }
 }

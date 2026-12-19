@@ -220,35 +220,42 @@
    "history": [
     {
      "h": "Bethel",
-     "t": "Jeroboam’s southern sanctuary, near Judah’s border."
+     "t": "Jeroboam’s southern sanctuary, near Judah’s border.",
+     "src": "tobd-BethelPlaceBethelite"
     },
     {
      "h": "Josiah’s reform",
-     "t": "About 622 BC, roughly three centuries later."
+     "t": "About 622 BC, roughly three centuries later.",
+     "src": "tobd-Josiah"
     }
    ],
    "customs": [
     {
      "h": "A near sign",
-     "t": "Confirmed a word about the far future."
+     "t": "Confirmed a word about the far future.",
+     "src": "tobd-Sign"
     },
     {
      "h": "Eating together",
-     "t": "A sign of fellowship and alliance."
+     "t": "A sign of fellowship and alliance.",
+     "src": "bsb-1-kings-13"
     },
     {
      "h": "Family tombs",
-     "t": "Burial away from them was a disgrace."
+     "t": "Burial away from them was a disgrace.",
+     "src": "tobd-RachelsTomb"
     }
    ],
    "archaeology": [
     {
      "h": "Bethel (Beitin)",
-     "t": "The site lies 17 km north of Jerusalem."
+     "t": "The site lies 17 km north of Jerusalem.",
+     "src": "wiki-Beitin"
     },
     {
      "h": "Horned altars",
-     "t": "Iron Age altars with corner horns are known from Dan, Megiddo and Beersheba."
+     "t": "Iron Age altars with corner horns are known from Dan, Megiddo and Beersheba.",
+     "src": "tobd-Horn"
     }
    ],
    "discussion": "The man of God held firm before the king but gave way to a friendly voice (vv.8-19). Which do I find harder to resist: open opposition, or a persuasive friend?",
@@ -327,6 +334,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bethel_from_the_South_(4879201735).jpg",
    "caption": "Bethel seen from the south, in a lantern-slide photograph of about 1915. The man of God from Judah came to Jeroboam’s new altar here and “cried out against the altar” (1 Kings 13:2).",
    "credit": "Oregon State University Special Collections, no known restrictions / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-kings-13",
+   "timelineBible": "bsb-1-kings-13",
+   "setting": "tobd-KingsBooksofFirstandSecond",
+   "custom": "bsb-1-kings-13"
   }
  }
 }

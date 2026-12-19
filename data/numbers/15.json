@@ -248,31 +248,37 @@
    "history": [
     {
      "h": "A promise kept alive",
-     "t": "God still speaks of entering the land."
+     "t": "God still speaks of entering the land.",
+     "src": "tobd-Promise"
     },
     {
      "h": "The Sabbath-breaker",
-     "t": "A test case of defiant sin."
+     "t": "A test case of defiant sin.",
+     "src": "tobd-Sabbath"
     }
    ],
    "customs": [
     {
      "h": "Drink offerings",
-     "t": "Wine poured out beside the altar."
+     "t": "Wine poured out beside the altar.",
+     "src": "tobd-OfferingsandSacrifices"
     },
     {
      "h": "Royal blue",
-     "t": "Tekhelet dye was very costly."
+     "t": "Tekhelet dye was very costly.",
+     "src": "bsb-numbers-15"
     }
    ],
    "archaeology": [
     {
      "h": "Dye works",
-     "t": "Murex shell heaps have been found at Tel Shiqmona and Tyre."
+     "t": "Murex shell heaps have been found at Tel Shiqmona and Tyre.",
+     "src": "tobd-DyeDyeingDyer"
     },
     {
      "h": "Purple wool",
-     "t": "Wool dyed with sea-snail purple, from about 1000 BC, was found at Timna."
+     "t": "Wool dyed with sea-snail purple, from about 1000 BC, was found at Timna.",
+     "src": "tobd-Purple"
     }
    ],
    "discussion": "God gave Israel something to look at to remind them of His word. What reminders have I put in my life to keep God’s word in front of me?",
@@ -344,6 +350,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Talith_with_tassels_(tzitzit),_Rambam%27s_method.jpg",
    "caption": "A prayer shawl with tassels (tzitzit), tied in the Yemenite Jewish way (2014). God told Israel to make tassels on the corners of their garments, “These will serve as tassels for you to look at, so that you may remember all the commandments of the LORD” (Numbers 15:39).",
    "credit": "Photo: Davidbena, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-15",
+   "timelineBible": "bsb-numbers-15",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-numbers-15"
   }
  }
 }

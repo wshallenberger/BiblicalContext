@@ -140,25 +140,30 @@
    "history": [
     {
      "h": "The night between the banquets",
-     "t": "474 BC."
+     "t": "474 BC.",
+     "src": "tobd-Banquet"
     },
     {
      "h": "A five-year-old record",
-     "t": "The plot of 2:21-23."
+     "t": "The plot of 2:21-23.",
+     "src": "bsb-esther-6"
     }
    ],
    "customs": [
     {
      "h": "Royal chronicles",
-     "t": "Daily records of the court."
+     "t": "Daily records of the court.",
+     "src": "tobd-ChroniclesBooksofFirstandSecond"
     },
     {
      "h": "Rewarding benefactors",
-     "t": "A point of honour for Persian kings."
+     "t": "A point of honour for Persian kings.",
+     "src": "tobd-Reward"
     },
     {
      "h": "The king’s robe and horse",
-     "t": "The highest public honour."
+     "t": "The highest public honour.",
+     "src": "bsb-esther-6"
     }
    ],
    "archaeology": [
@@ -258,6 +263,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Behistun_inscription_reliefs.jpg",
    "caption": "The relief and inscription of Darius I at Behistun in Iran (about 520 BC), a royal record carved in three languages. Persian kings kept careful records: “he ordered the Book of Records, the Chronicles, to be brought in and read to him” (Esther 6:1).",
    "credit": "Relief of Darius I at Behistun (about 520 BC), public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EstherBookof",
+   "audience": "tobd-EstherBookof",
+   "timelineImmediate": "bsb-esther-6",
+   "timelineBible": "bsb-esther-6",
+   "setting": "tobd-EstherBookof",
+   "custom": "bsb-esther-6"
   }
  }
 }

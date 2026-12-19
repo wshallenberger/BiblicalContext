@@ -208,31 +208,37 @@
    "history": [
     {
      "h": "Hivites",
-     "t": "One of the peoples of Canaan, here ruling Shechem."
+     "t": "One of the peoples of Canaan, here ruling Shechem.",
+     "src": "tobd-Hivites"
     },
     {
      "h": "Shechem",
-     "t": "A strong city at a crossroads of the central hill country."
+     "t": "A strong city at a crossroads of the central hill country.",
+     "src": "tobd-ShechemPlace"
     }
    ],
    "customs": [
     {
      "h": "Marriage alliances",
-     "t": "Clans joined by exchanging daughters, land and trade."
+     "t": "Clans joined by exchanging daughters, land and trade.",
+     "src": "tobd-MarriageMarriageCustoms"
     },
     {
      "h": "Bride-price",
-     "t": "Shechem offers to pay whatever they ask."
+     "t": "Shechem offers to pay whatever they ask.",
+     "src": "tobd-BrideofChrist"
     }
    ],
    "archaeology": [
     {
      "h": "Tell Balata",
-     "t": "Middle Bronze Age Shechem had massive walls and gates."
+     "t": "Middle Bronze Age Shechem had massive walls and gates.",
+     "src": "wiki-Tell_Balata"
     },
     {
      "h": "Hivites",
-     "t": "Not yet identified in texts outside the Bible; some link them with the Hurrians."
+     "t": "Not yet identified in texts outside the Bible; some link them with the Hurrians.",
+     "src": "tobd-Hivites"
     }
    ],
    "discussion": "Jacob stayed silent while others acted, and his sons answered wrong with greater wrong (vv.5, 25). How should I respond when someone I love has been badly wronged?",
@@ -299,6 +305,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shechem_and_Mount_Gerizim_(4879170359).jpg",
    "caption": "Shechem (Nablus) in the pass below Mount Gerizim, in a lantern slide from about 1915. Abram’s first stop in Canaan was “the site of the Oak of Moreh at Shechem,” where he built his first altar (Genesis 12:6-7).",
    "credit": "Oregon State University Special Collections, no known copyright restrictions / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-34",
+   "timelineBible": "bsb-genesis-34",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-deuteronomy-22"
   }
  }
 }

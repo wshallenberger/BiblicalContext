@@ -245,31 +245,37 @@
    "history": [
     {
      "h": "Land inheritance",
-     "t": "Every family had its share."
+     "t": "Every family had its share.",
+     "src": "tobd-Inheritance"
     },
     {
      "h": "Acrostics",
-     "t": "Every second verse starts a new letter."
+     "t": "Every second verse starts a new letter.",
+     "src": "tobd-Acrostic"
     }
    ],
    "customs": [
     {
      "h": "Inheriting land",
-     "t": "A lasting future."
+     "t": "A lasting future.",
+     "src": "tobd-Apocrypha"
     },
     {
      "h": "Grass in summer",
-     "t": "Green one week, dry the next."
+     "t": "Green one week, dry the next.",
+     "src": "bsb-psalms-37"
     }
    ],
    "archaeology": [
     {
      "h": "Boundary stones",
-     "t": "Moving them was forbidden (Deuteronomy 19:14)."
+     "t": "Moving them was forbidden (Deuteronomy 19:14).",
+     "src": "wiki-Boundary_Stones"
     },
     {
      "h": "Samaria ostraca",
-     "t": "Records of wine and oil shipments from family estates, about 780 BC."
+     "t": "Records of wine and oil shipments from family estates, about 780 BC.",
+     "src": "wiki-Samaria_Ostraca"
     }
    ],
    "discussion": "“Do not fret” appears three times (vv.1, 7, 8). What do I fret about, and what would “be still before the LORD” look like?",
@@ -326,12 +332,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalms_Scroll.jpg",
    "caption": "Part of the Great Psalms Scroll (11Q5) from Qumran Cave 11, copied in the first half of the first century AD. More copies of the Psalms were found among the Dead Sea Scrolls than of any other book.",
-   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/One_of_the_oldest_olive_trees_in_the_Garden_of_Gethsemane..jpg",
    "caption": "An ancient olive tree in the Garden of Gethsemane, at the foot of the Mount of Olives in Jerusalem. Farming pictures of trees, fields, vineyards and harvests run all through Proverbs.",
    "credit": "Photo: Bogdan Kosar, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-37",
+   "timelineBible": "bsb-psalms-37",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-numbers-26"
   }
  }
 }

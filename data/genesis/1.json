@@ -208,27 +208,32 @@
    "history": [
     {
      "h": "Creation stories",
-     "t": "Babylon told of gods at war; Genesis of one God who speaks."
+     "t": "Babylon told of gods at war; Genesis of one God who speaks.",
+     "src": "tobd-CreationMyths"
     },
     {
      "h": "The sun and moon",
-     "t": "Gods to the nations; lamps in Genesis."
+     "t": "Gods to the nations; lamps in Genesis.",
+     "src": "tobd-Moon"
     }
    ],
    "customs": [
     {
      "h": "Seven days",
-     "t": "The week ends in rest, the pattern of the Sabbath."
+     "t": "The week ends in rest, the pattern of the Sabbath.",
+     "src": "bsb-genesis-1"
     },
     {
      "h": "The image",
-     "t": "Kings set up their image to show their rule."
+     "t": "Kings set up their image to show their rule.",
+     "src": "tobd-ImageofGod"
     }
    ],
    "archaeology": [
     {
      "h": "Enuma Elish",
-     "t": "The Babylonian creation epic, known from tablets found at Nineveh and elsewhere."
+     "t": "The Babylonian creation epic, known from tablets found at Nineveh and elsewhere.",
+     "src": "tobd-EnumaElish"
     },
     {
      "h": "Royal statues",
@@ -295,6 +300,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hubble_ultra_deep_field.jpg",
    "caption": "The Hubble Ultra Deep Field (2004): a tiny patch of sky in the constellation Fornax, about a tenth of the width of the full moon, holding about 10,000 galaxies. Genesis gives the stars one short line: “And He made the stars as well” (Genesis 1:16).",
    "credit": "NASA and the European Space Agency, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-1",
+   "timelineBible": "bsb-genesis-1",
+   "setting": "tobd-GardenofEden",
+   "custom": "bsb-genesis-1"
   }
  }
 }

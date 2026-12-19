@@ -228,25 +228,30 @@
    "history": [
     {
      "h": "Departure",
-     "t": "The twelfth day of the first month."
+     "t": "The twelfth day of the first month.",
+     "src": "bsb-ezra-8"
     },
     {
      "h": "Arrival",
-     "t": "The first day of the fifth month (7:9)."
+     "t": "The first day of the fifth month (7:9).",
+     "src": "tobd-ChronologyoftheBibleNewTestament"
     }
    ],
    "customs": [
     {
      "h": "Fasting before a journey",
-     "t": "Humbling themselves to ask God’s protection."
+     "t": "Humbling themselves to ask God’s protection.",
+     "src": "tobd-FastFasting"
     },
     {
      "h": "Weighing treasure",
-     "t": "Before witnesses at both ends."
+     "t": "Before witnesses at both ends.",
+     "src": "bsb-ezra-8"
     },
     {
      "h": "Armed escorts",
-     "t": "Usual for caravans carrying valuables."
+     "t": "Usual for caravans carrying valuables.",
+     "src": "bsb-ezra-8"
     }
    ],
    "archaeology": [
@@ -256,7 +261,8 @@
     },
     {
      "h": "Persian darics",
-     "t": "The gold coin named in v.27."
+     "t": "The gold coin named in v.27.",
+     "src": "wiki-Daric"
     }
    ],
    "discussion": "Ezra chose to trust God in a way that matched what he had said about Him (v.22). Where do my words about God need to be backed by my choices?",
@@ -347,6 +353,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Euphrates_River_by_Dura-Europus,_Syria._(V)_(5532991132).jpg",
    "caption": "The Euphrates River in Syria. Ezra’s caravan gathered “at the canal that flows to Ahava” (Ezra 8:15) in Babylonia and then followed the river north-west, a journey of about four months.",
    "credit": "Photo: Erik Hermans / ISAW, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzraBookof",
+   "audience": "tobd-EzraBookof",
+   "timelineImmediate": "bsb-ezra-8",
+   "timelineBible": "bsb-ezra-8",
+   "setting": "tobd-EzraBookof",
+   "custom": "bsb-nehemiah-2"
   }
  }
 }

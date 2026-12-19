@@ -168,35 +168,42 @@
    "history": [
     {
      "h": "Pharaoh Hophra",
-     "t": "Called Apries by the Greeks; king of Egypt 589-570 BC."
+     "t": "Called Apries by the Greeks; king of Egypt 589-570 BC.",
+     "src": "tobd-Pharaoh"
     },
     {
      "h": "Zedekiah’s revolt",
-     "t": "He broke his oath to Nebuchadnezzar about 589 BC."
+     "t": "He broke his oath to Nebuchadnezzar about 589 BC.",
+     "src": "tobd-Zedekiah"
     }
    ],
    "customs": [
     {
      "h": "City gates",
-     "t": "Guards controlled who went in and out in wartime."
+     "t": "Guards controlled who went in and out in wartime.",
+     "src": "bsb-jeremiah-37"
     },
     {
      "h": "House prisons",
-     "t": "A private house and its cistern served as a jail."
+     "t": "A private house and its cistern served as a jail.",
+     "src": "bsb-jeremiah-37"
     },
     {
      "h": "Bread rations",
-     "t": "One round loaf a day."
+     "t": "One round loaf a day.",
+     "src": "tobd-BreadofthePresence"
     }
    ],
    "archaeology": [
     {
      "h": "The Lachish Letters",
-     "t": "Mention a Judean commander travelling to Egypt in these months."
+     "t": "Mention a Judean commander travelling to Egypt in these months.",
+     "src": "tobd-LachishLetters"
     },
     {
      "h": "Apries",
-     "t": "Statues and inscriptions of this pharaoh survive in Egypt and in museums."
+     "t": "Statues and inscriptions of this pharaoh survive in Egypt and in museums.",
+     "src": "wiki-Apries"
     }
    ],
    "discussion": "Zedekiah kept asking for God’s word and never obeyed it (vv.3, 17). Is there something God has already told me that I keep asking about?",
@@ -288,6 +295,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Walls_of_Jerusalem_viewing_north.jpg",
    "caption": "Looking along the walls of Jerusalem’s Old City (2022). The present walls are Ottoman; the Gate of Benjamin of Jeremiah’s day was on the north side, on the road to his home. “But when he reached the Gate of Benjamin, the captain of the guard ... seized him” (Jeremiah 37:13).",
    "credit": "Photo: DGtal, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-37",
+   "timelineBible": "bsb-jeremiah-37",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-ezekiel-17"
   }
  }
 }

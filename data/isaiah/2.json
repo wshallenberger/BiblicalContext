@@ -172,21 +172,25 @@
    "history": [
     {
      "h": "Judah’s wealth",
-     "t": "Uzziah built towers, armies and trade (2 Chronicles 26)."
+     "t": "Uzziah built towers, armies and trade (2 Chronicles 26).",
+     "src": "bsb-2-chronicles-26"
     },
     {
      "h": "Ships of Tarshish",
-     "t": "Large seagoing ships for long voyages."
+     "t": "Large seagoing ships for long voyages.",
+     "src": "tobd-TarshishPlace"
     }
    ],
    "customs": [
     {
      "h": "Plowshares",
-     "t": "Iron plow blades, costly in a land with few smiths."
+     "t": "Iron plow blades, costly in a land with few smiths.",
+     "src": "bsb-isaiah-2"
     },
     {
      "h": "Idols of silver and gold",
-     "t": "Household images were common despite the law."
+     "t": "Household images were common despite the law.",
+     "src": "tobd-IdolsIdolatry"
     }
    ],
    "archaeology": [
@@ -196,7 +200,8 @@
     },
     {
      "h": "Judean figurines",
-     "t": "Hundreds of small clay figurines found in Jerusalem homes of Isaiah’s time."
+     "t": "Hundreds of small clay figurines found in Jerusalem homes of Isaiah’s time.",
+     "src": "wiki-Judean_pillar_figure"
     }
    ],
    "discussion": "The nations come to learn God’s ways and walk in His paths (v.3). What in my life would need to be beaten into a plowshare for that peace to begin in me?",
@@ -271,6 +276,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Image-UN_Swords_into_Plowshares_Statue.JPG",
    "caption": "‘Let Us Beat Swords into Plowshares,’ a bronze statue by Evgeny Vuchetich given by the Soviet Union to the United Nations in New York (1959). Its title comes from Isaiah: “They will beat their swords into plowshares and their spears into pruning hooks” (Isaiah 2:4).",
    "credit": "Photo: Rodsan18, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-2",
+   "timelineBible": "bsb-isaiah-2",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "bsb-micah-4"
   }
  }
 }

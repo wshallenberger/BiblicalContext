@@ -228,31 +228,37 @@
    "history": [
     {
      "h": "A public ceremony",
-     "t": "The whole people watched the priests installed."
+     "t": "The whole people watched the priests installed.",
+     "src": "bsb-leviticus-8"
     },
     {
      "h": "Exodus 29 fulfilled",
-     "t": "The commands are carried out step by step."
+     "t": "The commands are carried out step by step.",
+     "src": "tobd-ExodusBookof"
     }
    ],
    "customs": [
     {
      "h": "Anointing with oil",
-     "t": "Kings and priests were anointed to set them apart."
+     "t": "Kings and priests were anointed to set them apart.",
+     "src": "tobd-Anoint"
     },
     {
      "h": "Seven days",
-     "t": "Ordination lasted a full week, like creation."
+     "t": "Ordination lasted a full week, like creation.",
+     "src": "tobd-LastDays"
     }
    ],
    "archaeology": [
     {
      "h": "Anointing horns",
-     "t": "Horn and stone flasks for oil are known from the period."
+     "t": "Horn and stone flasks for oil are known from the period.",
+     "src": "tobd-Anoint"
     },
     {
      "h": "Priestly seals",
-     "t": "Seals naming priests have been found in Jerusalem."
+     "t": "Seals naming priests have been found in Jerusalem.",
+     "src": "tobd-Seal"
     }
    ],
    "discussion": "Blood was put on Aaron’s ear, hand and foot. What would it look like for my hearing, my work and my walk to be set apart for God?",
@@ -318,6 +324,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Sinai_morning_01.jpg",
    "caption": "Morning on Jebel Musa, the traditional Mount Sinai (2008). Israel was still camped at Sinai when Aaron and his sons were ordained; for seven days they stayed at the entrance to the Tent of Meeting (Leviticus 8:33).",
    "credit": "Photo: Abraham, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-LeviticusBookof",
+   "audience": "tobd-LeviticusBookof",
+   "timelineImmediate": "bsb-leviticus-8",
+   "timelineBible": "bsb-leviticus-8",
+   "setting": "tobd-LeviticusBookof",
+   "custom": "bsb-exodus-29"
   }
  }
 }

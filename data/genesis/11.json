@@ -212,27 +212,32 @@
    "history": [
     {
      "h": "Ziggurats",
-     "t": "Stepped temple towers in every great city."
+     "t": "Stepped temple towers in every great city.",
+     "src": "tobd-Ziggurat"
     },
     {
      "h": "Ur and Haran",
-     "t": "Both cities honored the moon god."
+     "t": "Both cities honored the moon god.",
+     "src": "tobd-HaranPerson"
     }
    ],
    "customs": [
     {
      "h": "Baked brick",
-     "t": "Mud brick fired hard, with tar for mortar."
+     "t": "Mud brick fired hard, with tar for mortar.",
+     "src": "tobd-BrickBrickKiln"
     },
     {
      "h": "A name",
-     "t": "Lasting fame was the hope of kings."
+     "t": "Lasting fame was the hope of kings.",
+     "src": "bsb-genesis-11"
     }
    ],
    "archaeology": [
     {
      "h": "Etemenanki",
-     "t": "Babylon’s ziggurat, rebuilt by Nebuchadnezzar II; only its foundations remain."
+     "t": "Babylon’s ziggurat, rebuilt by Nebuchadnezzar II; only its foundations remain.",
+     "src": "wiki-Etemenanki"
     },
     {
      "h": "Ur",
@@ -321,6 +326,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ancient_ziggurat_at_Ali_Air_Base_Iraq_2005.jpg",
    "caption": "The ziggurat of Ur in southern Iraq, built about 2100 BC for the moon god Nanna and partly restored in the 1980s. Stepped temple towers of mud brick like this are the likely background of the tower of Babel, built with “brick instead of stone, and tar instead of mortar” (Genesis 11:3).",
    "credit": "Photo: Hardnfast, CC BY 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-11",
+   "timelineBible": "bsb-genesis-11",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-genesis-11"
   }
  }
 }

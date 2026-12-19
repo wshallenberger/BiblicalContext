@@ -225,35 +225,42 @@
    "history": [
     {
      "h": "The wise woman of Tekoa",
-     "t": "A woman known for her counsel."
+     "t": "A woman known for her counsel.",
+     "src": "tobd-TekoaTekoites"
     },
     {
      "h": "Absalom’s return",
-     "t": "After three years in Geshur."
+     "t": "After three years in Geshur.",
+     "src": "tobd-Absalom"
     }
    ],
    "customs": [
     {
      "h": "The avenger of blood",
-     "t": "A relative’s duty, limited by law."
+     "t": "A relative’s duty, limited by law.",
+     "src": "tobd-AvengerofBlood"
     },
     {
      "h": "A coal that is left",
-     "t": "A picture of the last heir."
+     "t": "A picture of the last heir.",
+     "src": "tobd-Coal"
     },
     {
      "h": "The king’s kiss",
-     "t": "A sign of favor restored."
+     "t": "A sign of favor restored.",
+     "src": "tobd-KissKissofPeace"
     }
    ],
    "archaeology": [
     {
      "h": "Tekoa",
-     "t": "Khirbet Tequ, on the edge of the wilderness."
+     "t": "Khirbet Tequ, on the edge of the wilderness.",
+     "src": "tobd-TekoaTekoites"
     },
     {
      "h": "Herodium",
-     "t": "Herod’s later fortress, visible from Tekoa."
+     "t": "Herod’s later fortress, visible from Tekoa.",
+     "src": "wiki-Herodium"
     }
    ],
    "discussion": "“God…devises ways that the banished one may not be cast out from Him” (v.14). Who do I know who feels far from God, and how might I help them find the way back?",
@@ -343,6 +350,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tkoa-25530.jpg",
    "caption": "The road from Tekoa toward Nahal Tekoa, with Herodium on the horizon (2017). Joab “sent to Tekoa to bring a wise woman from there” (2 Samuel 14:2) to win Absalom’s return.",
    "credit": "Photo: Bukvoed, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-samuel-14",
+   "timelineBible": "bsb-2-samuel-14",
+   "setting": "tobd-SamuelBooksofFirstandSecond",
+   "custom": "bsb-2-samuel-14"
   }
  }
 }

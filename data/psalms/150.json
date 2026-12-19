@@ -108,21 +108,25 @@
    "history": [
     {
      "h": "David’s musicians",
-     "t": "The Temple orchestra."
+     "t": "The Temple orchestra.",
+     "src": "tobd-DavidCityof"
     },
     {
      "h": "The end of the Psalter",
-     "t": "Five books closed in praise."
+     "t": "Five books closed in praise.",
+     "src": "bsb-psalms-150"
     }
    ],
    "customs": [
     {
      "h": "Temple instruments",
-     "t": "Horn, harp, lyre, drum, flute, cymbals."
+     "t": "Horn, harp, lyre, drum, flute, cymbals.",
+     "src": "tobd-MusicalInstruments"
     },
     {
      "h": "Dancing in worship",
-     "t": "At festivals."
+     "t": "At festivals.",
+     "src": "tobd-Worship"
     }
    ],
    "archaeology": [
@@ -198,7 +202,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shofar-16-Zachi-Evenor.jpg",
    "caption": "A shofar, the ram’s horn trumpet. “Praise Him with the sound of the horn; praise Him with the harp and lyre” (Psalm 150:3).",
-   "credit": "Zachi Evenor, CC BY / Wikimedia Commons"
+   "credit": "Zachi Evenor, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-150",
+   "timelineBible": "bsb-psalms-150",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-1-chronicles-15"
   }
  }
 }

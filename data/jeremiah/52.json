@@ -220,25 +220,30 @@
    "history": [
     {
      "h": "The fall of Jerusalem",
-     "t": "The city fell in July and was burned in August 586 BC."
+     "t": "The city fell in July and was burned in August 586 BC.",
+     "src": "tobd-Jerusalem"
     },
     {
      "h": "Jehoiachin released",
-     "t": "561 BC, in the first year of Amel-Marduk."
+     "t": "561 BC, in the first year of Amel-Marduk.",
+     "src": "tobd-Jehoiachin"
     }
    ],
    "customs": [
     {
      "h": "Siege walls",
-     "t": "An earth rampart built round a city to cut it off."
+     "t": "An earth rampart built round a city to cut it off.",
+     "src": "bsb-jeremiah-52"
     },
     {
      "h": "Temple bronze",
-     "t": "Broken up and carried off as scrap."
+     "t": "Broken up and carried off as scrap.",
+     "src": "tobd-BronzeSea"
     },
     {
      "h": "The king’s table",
-     "t": "A place there meant honour and a pension."
+     "t": "A place there meant honour and a pension.",
+     "src": "bsb-jeremiah-52"
     }
    ],
    "archaeology": [
@@ -248,7 +253,8 @@
     },
     {
      "h": "The burnt layer",
-     "t": "Excavations in Jerusalem show houses destroyed by fire in 586 BC, with arrowheads in the ash."
+     "t": "Excavations in Jerusalem show houses destroyed by fire in 586 BC, with arrowheads in the ash.",
+     "src": "wiki-Burnt_layer"
     }
    ],
    "discussion": "The book ends with a captive king eating at a table (v.33). Where do I see small signs that God has not finished with His promises?",
@@ -347,6 +353,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jehoiachin_Ration_Tablet.JPG",
    "caption": "A ration tablet from Nebuchadnezzar’s palace in Babylon (about 592 BC), listing oil for ‘Ya’ukin, king of the land of Judah.’ The book ends with the same king: “the king of Babylon provided Jehoiachin a daily portion for the rest of his life” (Jeremiah 52:34).",
    "credit": "Photo: Scallaham, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-52",
+   "timelineBible": "bsb-jeremiah-52",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-jeremiah-52"
   }
  }
 }

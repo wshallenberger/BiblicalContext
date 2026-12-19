@@ -113,31 +113,37 @@
    "history": [
     {
      "h": "The Ziphites",
-     "t": "Twice reported David to Saul."
+     "t": "Twice reported David to Saul.",
+     "src": "bsb-psalms-54"
     },
     {
      "h": "Saul’s pursuit",
-     "t": "Broken off by a Philistine raid."
+     "t": "Broken off by a Philistine raid.",
+     "src": "tobd-Saul"
     }
    ],
    "customs": [
     {
      "h": "God’s name",
-     "t": "His character and presence."
+     "t": "His character and presence.",
+     "src": "bsb-psalms-54"
     },
     {
      "h": "Freewill offerings",
-     "t": "Given in thanks."
+     "t": "Given in thanks.",
+     "src": "tobd-OfferingsandSacrifices"
     }
    ],
    "archaeology": [
     {
      "h": "Tel Zif",
-     "t": "The mound of ancient Ziph, south-east of Hebron."
+     "t": "The mound of ancient Ziph, south-east of Hebron.",
+     "src": "wiki-Ziph_(Bible)"
     },
     {
      "h": "Lmlk jars",
-     "t": "Royal jar handles stamped “Ziph” show it was a Judean administrative town in Hezekiah’s day."
+     "t": "Royal jar handles stamped “Ziph” show it was a Judean administrative town in Hezekiah’s day.",
+     "src": "wiki-LMLK_seal"
     }
    ],
    "discussion": "“Surely God is my helper” (v.4). When people I live among turn against me, where do I look for help?",
@@ -207,6 +213,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Judea_1_by_David_Shankbone.jpg",
    "caption": "The dry hills and ravines of the Judean wilderness, the kind of country around Ziph where David hid from Saul (1 Samuel 23:14-15).",
    "credit": "David Shankbone, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-54",
+   "timelineBible": "bsb-psalms-54",
+   "setting": "tobd-PsalmsBookof",
+   "custom": "bsb-proverbs-18"
   }
  }
 }

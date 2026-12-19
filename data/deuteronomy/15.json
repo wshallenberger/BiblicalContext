@@ -176,21 +176,25 @@
    "history": [
     {
      "h": "Seventh-year release",
-     "t": "Debts and servants freed."
+     "t": "Debts and servants freed.",
+     "src": "bsb-deuteronomy-15"
     },
     {
      "h": "Nehemiah",
-     "t": "Enforced the release after the exile."
+     "t": "Enforced the release after the exile.",
+     "src": "tobd-NehemiahBookof"
     }
    ],
    "customs": [
     {
      "h": "Debt slavery",
-     "t": "The poor sold themselves to pay debts."
+     "t": "The poor sold themselves to pay debts.",
+     "src": "tobd-SlaveSlavery"
     },
     {
      "h": "The pierced ear",
-     "t": "The mark of a servant who chose to stay."
+     "t": "The mark of a servant who chose to stay.",
+     "src": "bsb-deuteronomy-15"
     }
    ],
    "archaeology": [
@@ -271,7 +275,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Liberty_Bell_2008.jpg",
    "caption": "The Liberty Bell in Philadelphia, cast with words from Leviticus 25:10 (2008). Deuteronomy 15 adds a release of debts every seventh year, “because the LORD’s time of release has been proclaimed” (Deuteronomy 15:2).",
-   "credit": "Photo: Tony the Misfit, CC BY-SA 2.0 / Wikimedia Commons"
+   "credit": "Photo: Tony the Misfit, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-15",
+   "timelineBible": "bsb-deuteronomy-15",
+   "setting": "tobd-DeuteronomyBookof",
+   "custom": "bsb-exodus-21"
   }
  }
 }

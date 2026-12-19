@@ -320,31 +320,37 @@
    "history": [
     {
      "h": "Not modern leprosy",
-     "t": "Hansen’s disease is rare in ancient remains of the region."
+     "t": "Hansen’s disease is rare in ancient remains of the region.",
+     "src": "tobd-LeperLeprosy"
     },
     {
      "h": "Quarantine",
-     "t": "Seven-day isolation is one of the oldest public health rules known."
+     "t": "Seven-day isolation is one of the oldest public health rules known.",
+     "src": "bsb-leviticus-13"
     }
    ],
    "customs": [
     {
      "h": "Living apart",
-     "t": "The unclean lived outside the camp or town."
+     "t": "The unclean lived outside the camp or town.",
+     "src": "bsb-leviticus-13"
     },
     {
      "h": "Covering the mouth",
-     "t": "A sign of mourning and of shame."
+     "t": "A sign of mourning and of shame.",
+     "src": "tobd-CoveringoftheHead"
     }
    ],
    "archaeology": [
     {
      "h": "Leprosy in Jerusalem",
-     "t": "A man buried near Akeldama in the 1st century AD had Hansen’s disease."
+     "t": "A man buried near Akeldama in the 1st century AD had Hansen’s disease.",
+     "src": "tobd-LeperLeprosy"
     },
     {
      "h": "Linen and wool",
-     "t": "Textiles from Timna and Qumran show the fabrics of the time."
+     "t": "Textiles from Timna and Qumran show the fabrics of the time.",
+     "src": "tobd-Wool"
     }
    ],
    "discussion": "Jesus touched the man everyone else kept away from. Who are the people today who feel “outside the camp,” and how could I come near them?",
@@ -410,6 +416,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sinai._Wady_Feiran,_Bedouin_tents_LOC_matpc.23014.jpg",
    "caption": "Bedouin tents under the trees in Wadi Feiran, Sinai (Matson Collection). A person with a skin disease had to leave the camp: “He must live alone in a place outside the camp” (Leviticus 13:46).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-LeviticusBookof",
+   "audience": "tobd-LeviticusBookof",
+   "timelineImmediate": "bsb-leviticus-13",
+   "timelineBible": "bsb-leviticus-13",
+   "setting": "tobd-LeviticusBookof",
+   "custom": "bsb-leviticus-13"
   }
  }
 }

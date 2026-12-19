@@ -200,21 +200,25 @@
    "history": [
     {
      "h": "Land grabbing",
-     "t": "The powerful seized the houses of the poor."
+     "t": "The powerful seized the houses of the poor.",
+     "src": "bsb-job-20"
     },
     {
      "h": "Weapons",
-     "t": "Iron swords and bronze-tipped arrows."
+     "t": "Iron swords and bronze-tipped arrows.",
+     "src": "tobd-ArmorandWeapons"
     }
    ],
    "customs": [
     {
      "h": "Honey and cream",
-     "t": "Signs of rich pasture."
+     "t": "Signs of rich pasture.",
+     "src": "bsb-job-20"
     },
     {
      "h": "A portion",
-     "t": "The share each person receives."
+     "t": "The share each person receives.",
+     "src": "tobd-OfferingsandSacrifices"
     }
    ],
    "archaeology": [
@@ -224,7 +228,8 @@
     },
     {
      "h": "Egyptian cobra",
-     "t": "The cobra was a symbol of royal power in Egypt."
+     "t": "The cobra was a symbol of royal power in Egypt.",
+     "src": "wiki-Egyptian_cobra"
     }
    ],
    "discussion": "Zophar says the joy of the godless is momentary (v.5), and Job will dispute it. When have I seen wrong seem to win for a long time, and how did I hold on?",
@@ -296,6 +301,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bozrah_(1).jpg",
    "caption": "Buseirah in Jordan, ancient Bozrah, the capital of Edom. The region of Teman, home of Eliphaz, lay in Edom (Job 2:11).",
    "credit": "Photo: Bashar Tabbah, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-20",
+   "timelineBible": "bsb-job-20",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-micah-2"
   }
  }
 }

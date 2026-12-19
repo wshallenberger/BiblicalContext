@@ -280,21 +280,25 @@
    "history": [
     {
      "h": "Three cities",
-     "t": "Bezer, Ramoth in Gilead and Golan."
+     "t": "Bezer, Ramoth in Gilead and Golan.",
+     "src": "tobd-CitiesofRefuge"
     },
     {
      "h": "Looking to exile",
-     "t": "Moses foresees scattering and return."
+     "t": "Moses foresees scattering and return.",
+     "src": "bsb-deuteronomy-4"
     }
    ],
    "customs": [
     {
      "h": "Images of gods",
-     "t": "Every temple around Israel held a statue."
+     "t": "Every temple around Israel held a statue.",
+     "src": "tobd-GodsandGoddesses"
     },
     {
      "h": "Star worship",
-     "t": "Sun, moon and stars were gods to many nations."
+     "t": "Sun, moon and stars were gods to many nations.",
+     "src": "tobd-Heaven"
     }
    ],
    "archaeology": [
@@ -304,7 +308,8 @@
     },
     {
      "h": "Ramoth-gilead",
-     "t": "Often placed at Tell Ramith in northern Jordan."
+     "t": "Often placed at Tell Ramith in northern Jordan.",
+     "src": "tobd-RamothGilead"
     }
    ],
    "discussion": "Israel heard God’s voice but saw no form. How do I relate to a God I cannot see but who speaks?",
@@ -407,6 +412,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Snow_in_mount_hermon,_Golan_Heights.jpg",
    "caption": "Snow on Mount Hermon above an olive tree (2010). Israel’s land east of the Jordan reached north “as far as Mount Siyon (that is, Hermon)” (Deuteronomy 4:48).",
    "credit": "Photo: Someone35, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-4",
+   "timelineBible": "bsb-deuteronomy-4",
+   "setting": "tobd-DeuteronomyBookof",
+   "custom": "bsb-deuteronomy-4"
   }
  }
 }

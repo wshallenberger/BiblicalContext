@@ -108,27 +108,32 @@
    "history": [
     {
      "h": "The revolt of Ashdod",
-     "t": "About 713-711 BC, with hopes of Egyptian help."
+     "t": "About 713-711 BC, with hopes of Egyptian help.",
+     "src": "tobd-AshdodAshdoditeAshdothite"
     },
     {
      "h": "Sargon II",
-     "t": "King of Assyria 722-705 BC; Ashdod fell to his army."
+     "t": "King of Assyria 722-705 BC; Ashdod fell to his army.",
+     "src": "tobd-Sargon"
     }
    ],
    "customs": [
     {
      "h": "Sackcloth",
-     "t": "A coarse garment worn by mourners and prophets."
+     "t": "A coarse garment worn by mourners and prophets.",
+     "src": "tobd-Sackcloth"
     },
     {
      "h": "Prisoners stripped",
-     "t": "Captives were marched off with little clothing and no shoes."
+     "t": "Captives were marched off with little clothing and no shoes.",
+     "src": "bsb-isaiah-20"
     }
    ],
    "archaeology": [
     {
      "h": "Sargon’s Ashdod stele",
-     "t": "Fragments of a victory stele of Sargon found at Ashdod."
+     "t": "Fragments of a victory stele of Sargon found at Ashdod.",
+     "src": "tobd-AshdodAshdoditeAshdothite"
     },
     {
      "h": "Khorsabad",
@@ -215,6 +220,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tel_Ashdod_087.jpg",
    "caption": "Tel Ashdod, the mound of the Philistine city on the coastal plain. Ashdod rebelled against Assyria and was taken by Sargon’s army in 711 BC, the year Isaiah walked “naked and barefoot” as a sign (Isaiah 20:1-3).",
    "credit": "Photo: Ori~, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-20",
+   "timelineBible": "bsb-isaiah-20",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "bsb-jeremiah-27"
   }
  }
 }

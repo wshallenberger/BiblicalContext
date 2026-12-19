@@ -204,35 +204,42 @@
    "history": [
     {
      "h": "586 BC",
-     "t": "Jerusalem and the temple destroyed."
+     "t": "Jerusalem and the temple destroyed.",
+     "src": "tobd-OlivesMountof"
     },
     {
      "h": "561 BC",
-     "t": "Evil-merodach (Amel-Marduk) releases Jehoiachin."
+     "t": "Evil-merodach (Amel-Marduk) releases Jehoiachin.",
+     "src": "tobd-ChaldeaChaldeans"
     }
    ],
    "customs": [
     {
      "h": "Blinding a rebel",
-     "t": "Ending his line and rule."
+     "t": "Ending his line and rule.",
+     "src": "bsb-2-kings-25"
     },
     {
      "h": "The ninth of Av",
-     "t": "Still a fast day for the fall of Jerusalem."
+     "t": "Still a fast day for the fall of Jerusalem.",
+     "src": "bsb-2-kings-25"
     },
     {
      "h": "A seat at the king’s table",
-     "t": "A mark of royal honor."
+     "t": "A mark of royal honor.",
+     "src": "tobd-King"
     }
    ],
    "archaeology": [
     {
      "h": "Burnt Jerusalem",
-     "t": "Burnt houses and Babylonian arrowheads from 586 BC in the City of David."
+     "t": "Burnt houses and Babylonian arrowheads from 586 BC in the City of David.",
+     "src": "wiki-Burnt_House"
     },
     {
      "h": "Jehoiachin ration tablets",
-     "t": "Oil rations for the king of Judah in Babylon."
+     "t": "Oil rations for the king of Judah in Babylon.",
+     "src": "tobd-Jehoiachin"
     }
    ],
    "discussion": "Kings ends with a captive king lifted up and fed at the king’s table (vv.27-30). Where do I need to remember that God’s story does not end in ruin?",
@@ -367,6 +374,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jehoiachin_Ration_Tablet.JPG",
    "caption": "A ration tablet from Babylon listing oil for “Ya’u-kinu, king of the land of Yahudu” and his sons (about 592 BC, Pergamon Museum, Berlin). The book ends with the same exile: Jehoiachin “dined regularly at the king’s table for the rest of his life” (2 Kings 25:29).",
    "credit": "Photo: Scallaham, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-kings-25",
+   "timelineBible": "bsb-2-kings-25",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-kings-25"
   }
  }
 }

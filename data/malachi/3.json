@@ -156,25 +156,30 @@
    "history": [
     {
      "h": "John the Baptist",
-     "t": "Came about AD 28 as the messenger preparing the way."
+     "t": "Came about AD 28 as the messenger preparing the way.",
+     "src": "tobd-JohnGospelof"
     },
     {
      "h": "Tithes",
-     "t": "Nehemiah restored tithes for the Levites (Nehemiah 13)."
+     "t": "Nehemiah restored tithes for the Levites (Nehemiah 13).",
+     "src": "tobd-TitheTithing"
     }
    ],
    "customs": [
     {
      "h": "Refining silver",
-     "t": "Heating metal to remove impurities."
+     "t": "Heating metal to remove impurities.",
+     "src": "bsb-malachi-3"
     },
     {
      "h": "Fuller’s soap",
-     "t": "Alkaline soap for cleaning cloth."
+     "t": "Alkaline soap for cleaning cloth.",
+     "src": "tobd-Soap"
     },
     {
      "h": "Book of remembrance",
-     "t": "A record of loyal service."
+     "t": "A record of loyal service.",
+     "src": "tobd-BookofRemembrance"
     }
    ],
    "archaeology": [
@@ -259,6 +264,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dagon_Museum,_Storage_Jars,_Iron_Age.JPG",
    "caption": "Iron Age storage jars for grain in the Dagon Museum, Haifa (2011). Tithes of grain, wine and oil were stored in the temple’s storerooms. “Bring the full tithe into the storehouse, so that there may be food in My house” (Malachi 3:10).",
    "credit": "Photo: Hanay, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-MalachiBookof",
+   "audience": "tobd-MalachiBookof",
+   "timelineImmediate": "bsb-malachi-3",
+   "timelineBible": "bsb-malachi-3",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-nehemiah-13"
   }
  }
 }

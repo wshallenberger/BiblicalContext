@@ -156,35 +156,42 @@
    "history": [
     {
      "h": "Fall of Nineveh",
-     "t": "Nineveh fell to the Babylonians and Medes in 612 BC."
+     "t": "Nineveh fell to the Babylonians and Medes in 612 BC.",
+     "src": "tobd-NinevehNinevite"
     },
     {
      "h": "End of Assyria",
-     "t": "The last Assyrian king, Ashur-uballit II, vanished after defeat at Haran in 609 BC, despite help from Egypt."
+     "t": "The last Assyrian king, Ashur-uballit II, vanished after defeat at Haran in 609 BC, despite help from Egypt.",
+     "src": "tobd-AssyriaAssyrians"
     }
    ],
    "customs": [
     {
      "h": "The world tree",
-     "t": "A cosmic tree as a picture of a kingdom."
+     "t": "A cosmic tree as a picture of a kingdom.",
+     "src": "tobd-TreeofLife"
     },
     {
      "h": "Cedars in Eden",
-     "t": "Lebanon’s forests pictured as the garden of God."
+     "t": "Lebanon’s forests pictured as the garden of God.",
+     "src": "tobd-GardenofEden"
     },
     {
      "h": "Mourning nature",
-     "t": "The deep and Lebanon mourn the fallen tree."
+     "t": "The deep and Lebanon mourn the fallen tree.",
+     "src": "tobd-Mourning"
     }
    ],
    "archaeology": [
     {
      "h": "Nineveh’s ruins",
-     "t": "The mounds of Kuyunjik and Nebi Yunus at Mosul hide Nineveh’s palaces."
+     "t": "The mounds of Kuyunjik and Nebi Yunus at Mosul hide Nineveh’s palaces.",
+     "src": "tobd-NinevehNinevite"
     },
     {
      "h": "Cedar timber in Mesopotamia",
-     "t": "Assyrian kings boast of cutting cedars in Lebanon for their palaces."
+     "t": "Assyrian kings boast of cutting cedars in Lebanon for their palaces.",
+     "src": "wiki-Cedars_of_God"
     }
    ],
    "discussion": "The cedar fell because “it grew proud on account of its height” (v.10). What warning does this give to anyone, or any nation, that is great?",
@@ -261,6 +268,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cedars_of_God_(Lebanon_cedar_forest),_Lebanon.jpg",
    "caption": "The Cedars of God in the Kadisha valley of Lebanon (2008), among the last old cedar groves. Ezekiel pictures Assyria as a cedar greater than all: “The cedars in the garden of God could not rival it” (Ezekiel 31:8).",
    "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-31",
+   "timelineBible": "bsb-ezekiel-31",
+   "setting": "tobd-Lebanon",
+   "custom": "bsb-ezekiel-31"
   }
  }
 }

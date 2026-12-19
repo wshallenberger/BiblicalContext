@@ -148,35 +148,42 @@
    "history": [
     {
      "h": "Prosperity",
-     "t": "Under Jeroboam II Israel grew rich, but wealth gathered in few hands."
+     "t": "Under Jeroboam II Israel grew rich, but wealth gathered in few hands.",
+     "src": "bsb-amos-2"
     },
     {
      "h": "Moab and Edom",
-     "t": "Long-running enemies on the east of the Dead Sea."
+     "t": "Long-running enemies on the east of the Dead Sea.",
+     "src": "tobd-MoabMoabites"
     }
    ],
    "customs": [
     {
      "h": "Pledged cloak",
-     "t": "Taken as security for a loan, to be returned at night."
+     "t": "Taken as security for a loan, to be returned at night.",
+     "src": "bsb-amos-2"
     },
     {
      "h": "Nazirite vow",
-     "t": "No wine, no haircut, no touching the dead."
+     "t": "No wine, no haircut, no touching the dead.",
+     "src": "tobd-NazariteNazirite"
     },
     {
      "h": "Fines",
-     "t": "Paid in wine and spent on feasts."
+     "t": "Paid in wine and spent on feasts.",
+     "src": "bsb-amos-2"
     }
    ],
    "archaeology": [
     {
      "h": "Samaria ostraca",
-     "t": "Potsherds from Samaria record shipments of wine and oil to the royal court in the 8th century BC."
+     "t": "Potsherds from Samaria record shipments of wine and oil to the royal court in the 8th century BC.",
+     "src": "wiki-Samaria_Ostraca"
     },
     {
      "h": "Mesha Stele",
-     "t": "Moab’s 9th-century BC inscription tells of its wars with Israel."
+     "t": "Moab’s 9th-century BC inscription tells of its wars with Israel.",
+     "src": "tobd-MeshaPerson"
     }
    ],
    "discussion": "God says, “they sell the righteous for silver and the needy for a pair of sandals” (v.6). Where does my comfort depend on someone else paying too much?",
@@ -282,6 +289,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Threshing_sledge.jpg",
    "caption": "A wooden threshing sledge set with sharp stones underneath, dragged over grain to separate it from the straw. Damascus had threshed Gilead “with sledges of iron” (Amos 1:3), and now God says of Israel, “I am about to crush you in your place as with a cart full of grain” (Amos 2:13).",
    "credit": "Photo: Eitan F, CC BY 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-AmosBookof",
+   "audience": "tobd-AmosBookof",
+   "timelineImmediate": "bsb-amos-2",
+   "timelineBible": "bsb-amos-2",
+   "setting": "tobd-AmosBookof",
+   "custom": "bsb-exodus-22"
   }
  }
 }

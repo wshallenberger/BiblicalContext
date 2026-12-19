@@ -120,21 +120,25 @@
    "history": [
     {
      "h": "Miriam’s song",
-     "t": "Tambourines at the sea."
+     "t": "Tambourines at the sea.",
+     "src": "tobd-Miriam"
     },
     {
      "h": "Nehemiah’s builders",
-     "t": "Armed while building."
+     "t": "Armed while building.",
+     "src": "tobd-NehemiahBookof"
     }
    ],
    "customs": [
     {
      "h": "Victory dances",
-     "t": "Led by women with tambourines."
+     "t": "Led by women with tambourines.",
+     "src": "bsb-psalms-149"
     },
     {
      "h": "Written judgments",
-     "t": "Royal decrees."
+     "t": "Royal decrees.",
+     "src": "tobd-LastJudgment"
     }
    ],
    "archaeology": [
@@ -203,6 +207,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_Mount_(Aerial_view,_2007)_01.jpg",
    "caption": "The Temple Mount in Jerusalem. “Let Israel rejoice in their Maker; let the children of Zion rejoice in their King” (Psalm 149:2).",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-149",
+   "timelineBible": "bsb-psalms-149",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-exodus-15"
   }
  }
 }

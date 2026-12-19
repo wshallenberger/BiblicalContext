@@ -180,31 +180,37 @@
    "history": [
     {
      "h": "Psalm 59",
-     "t": "Linked to this night."
+     "t": "Linked to this night.",
+     "src": "tobd-PsalmsBookof"
     },
     {
      "h": "Samuel’s prophets",
-     "t": "A community at Naioth."
+     "t": "A community at Naioth.",
+     "src": "tobd-ProphetProphetess"
     }
    ],
    "customs": [
     {
      "h": "Houses on the wall",
-     "t": "Windows to the outside."
+     "t": "Windows to the outside.",
+     "src": "bsb-1-samuel-19"
     },
     {
      "h": "Household idols",
-     "t": "Small images kept at home."
+     "t": "Small images kept at home.",
+     "src": "tobd-IdolsIdolatry"
     },
     {
      "h": "Ecstatic prophecy",
-     "t": "The Spirit overpowering the body."
+     "t": "The Spirit overpowering the body.",
+     "src": "tobd-Prophecy"
     }
    ],
    "archaeology": [
     {
      "h": "Teraphim",
-     "t": "Clay figurines found in Israelite houses."
+     "t": "Clay figurines found in Israelite houses.",
+     "src": "tobd-Teraphim"
     },
     {
      "h": "Casemate walls",
@@ -289,6 +295,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ancient_Canaanite_Teraphim._Figurines_of_fertility_goddess._Wellcome_M0008439.jpg",
    "caption": "Small clay figurines from ancient Canaan, the kind of household images called teraphim. Michal laid a household idol in David’s bed to deceive Saul’s men (1 Samuel 19:13).",
    "credit": "Wellcome Collection, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-samuel-19",
+   "timelineBible": "bsb-1-samuel-19",
+   "setting": "tobd-SamuelBooksofFirstandSecond",
+   "custom": "bsb-joshua-2"
   }
  }
 }

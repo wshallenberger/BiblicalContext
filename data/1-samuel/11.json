@@ -144,35 +144,42 @@
    "history": [
     {
      "h": "Nahash king of Ammon",
-     "t": "Later friendly to David (2 Samuel 10:2)."
+     "t": "Later friendly to David (2 Samuel 10:2).",
+     "src": "tobd-AmmonAmmonites"
     },
     {
      "h": "The Dead Sea Scroll",
-     "t": "A longer text of this chapter in 4QSamᵃ."
+     "t": "A longer text of this chapter in 4QSamᵃ.",
+     "src": "tobd-DeadSeaScrolls"
     }
    ],
    "customs": [
     {
      "h": "The right eye",
-     "t": "Gouged out to shame and disable."
+     "t": "Gouged out to shame and disable.",
+     "src": "bsb-1-samuel-11"
     },
     {
      "h": "A summons with a curse",
-     "t": "Pieces of oxen sent to the tribes."
+     "t": "Pieces of oxen sent to the tribes.",
+     "src": "tobd-CurseCursed"
     },
     {
      "h": "The morning watch",
-     "t": "The hours before dawn."
+     "t": "The hours before dawn.",
+     "src": "tobd-Watch"
     }
    ],
    "archaeology": [
     {
      "h": "Rabbah of Ammon",
-     "t": "The citadel of Amman, the Ammonite capital."
+     "t": "The citadel of Amman, the Ammonite capital.",
+     "src": "tobd-AmmonAmmonites"
     },
     {
      "h": "4QSamᵃ",
-     "t": "A Samuel scroll from Qumran Cave 4."
+     "t": "A Samuel scroll from Qumran Cave 4.",
+     "src": "wiki-The_Samuel_Scroll"
     }
    ],
    "discussion": "“Today the LORD has worked salvation in Israel” (v.13). Saul gave God the credit and spared his critics. How do I respond to people who doubted me when things go well?",
@@ -270,6 +277,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agriculture,_etc._Sowing_a_field_near_Rama_showing_a_cow_and_donkey_yoked_to_the_plow_LOC_matpc.15637.jpg",
    "caption": "Plowing a field near Ramah, about 1920 (Matson Collection). The newly chosen king was still a farmer: “Just then Saul was returning from the field, behind his oxen” (1 Samuel 11:5).",
    "credit": "Matson Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-samuel-11",
+   "timelineBible": "bsb-1-samuel-11",
+   "setting": "tobd-SamuelBooksofFirstandSecond",
+   "custom": "bsb-judges-19"
   }
  }
 }

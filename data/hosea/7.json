@@ -148,25 +148,30 @@
    "history": [
     {
      "h": "Four kings murdered",
-     "t": "Zechariah, Shallum, Pekahiah and Pekah were all assassinated (2 Kings 15)."
+     "t": "Zechariah, Shallum, Pekahiah and Pekah were all assassinated (2 Kings 15).",
+     "src": "bsb-2-kings-15"
     },
     {
      "h": "Between Egypt and Assyria",
-     "t": "Israel’s last kings sought help from both powers."
+     "t": "Israel’s last kings sought help from both powers.",
+     "src": "tobd-AssyriaAssyrians"
     }
    ],
    "customs": [
     {
      "h": "Clay ovens",
-     "t": "The tannur, a clay oven heated from within."
+     "t": "The tannur, a clay oven heated from within.",
+     "src": "tobd-OvensTowerofthe"
     },
     {
      "h": "Flat cakes",
-     "t": "Turned to bake evenly."
+     "t": "Turned to bake evenly.",
+     "src": "bsb-hosea-7"
     },
     {
      "h": "Wailing on beds",
-     "t": "Lament without true repentance."
+     "t": "Lament without true repentance.",
+     "src": "bsb-hosea-7"
     }
    ],
    "archaeology": [
@@ -176,7 +181,8 @@
     },
     {
      "h": "Samaria palace",
-     "t": "The royal acropolis of Samaria, where plots were hatched, was excavated by Harvard and later expeditions."
+     "t": "The royal acropolis of Samaria, where plots were hatched, was excavated by Harvard and later expeditions.",
+     "src": "wiki-Samaria_(ancient_city)"
     }
    ],
    "discussion": "Ephraim’s hair turned gray “but he does not know” (v.9). What slow drifts in my life might I not be noticing?",
@@ -260,6 +266,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Village_oven.JPG",
    "caption": "A village clay oven in Palestine, photographed by the American Colony in Jerusalem (between 1898 and 1914). Flat cakes were baked on hot surfaces like this and had to be turned. “Ephraim mixes with the nations; Ephraim is an unturned cake” (Hosea 7:8).",
    "credit": "American Colony Photo Department (1898-1914), public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-HoseaBookof",
+   "audience": "tobd-HoseaBookof",
+   "timelineImmediate": "bsb-hosea-7",
+   "timelineBible": "bsb-hosea-7",
+   "setting": "tobd-Samaria",
+   "custom": "bsb-2-kings-17"
   }
  }
 }

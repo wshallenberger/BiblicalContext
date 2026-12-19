@@ -140,31 +140,37 @@
    "history": [
     {
      "h": "Moab’s sheep",
-     "t": "Its king paid tribute in lambs and wool."
+     "t": "Its king paid tribute in lambs and wool.",
+     "src": "tobd-Animals"
     },
     {
      "h": "Assyria in Moab",
-     "t": "Sargon II campaigned in the region about 711 BC."
+     "t": "Sargon II campaigned in the region about 711 BC.",
+     "src": "tobd-MoabMoabites"
     }
    ],
    "customs": [
     {
      "h": "Tribute lambs",
-     "t": "Sending lambs to a king meant submitting to him."
+     "t": "Sending lambs to a king meant submitting to him.",
+     "src": "tobd-LambofGod"
     },
     {
      "h": "Raisin cakes",
-     "t": "Pressed dried grapes, a festive food."
+     "t": "Pressed dried grapes, a festive food.",
+     "src": "tobd-RaisinCake"
     }
    ],
    "archaeology": [
     {
      "h": "Moabite inscriptions",
-     "t": "Besides the Mesha Stele, a few other Moabite texts survive."
+     "t": "Besides the Mesha Stele, a few other Moabite texts survive.",
+     "src": "tobd-Inscriptions"
     },
     {
      "h": "Kerak",
-     "t": "The probable site of Kir-hareseth, now a hilltop town with a Crusader castle."
+     "t": "The probable site of Kir-hareseth, now a hilltop town with a Crusader castle.",
+     "src": "wiki-Kerak_Castle"
     }
    ],
    "discussion": "Moab could have found refuge but was too proud to seek it (vv.4-6). Is pride keeping me from asking for help from God or from others?",
@@ -267,6 +273,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Petra_Jordan_BW_0.jpg",
    "caption": "The rocky desert of Edom near Petra in southern Jordan. Moab’s refugees are told to send tribute to Zion “from Sela in the desert” (Isaiah 16:1); Sela, “the rock,” was a stronghold in Edom.",
    "credit": "Photo: Berthold Werner, CC BY 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-16",
+   "timelineBible": "bsb-isaiah-16",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "bsb-2-kings-3"
   }
  }
 }

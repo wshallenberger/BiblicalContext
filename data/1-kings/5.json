@@ -156,31 +156,37 @@
    "history": [
     {
      "h": "Hiram of Tyre",
-     "t": "King of Tyre in the 10th century BC, a friend of David."
+     "t": "King of Tyre in the 10th century BC, a friend of David.",
+     "src": "tobd-Tyre"
     },
     {
      "h": "Phoenician trade",
-     "t": "Tyre traded timber and goods across the Mediterranean."
+     "t": "Tyre traded timber and goods across the Mediterranean.",
+     "src": "tobd-PhoeniciaPhoenicians"
     }
    ],
    "customs": [
     {
      "h": "Timber rafts",
-     "t": "Logs floated down the coast."
+     "t": "Logs floated down the coast.",
+     "src": "bsb-1-kings-5"
     },
     {
      "h": "Forced labor",
-     "t": "Israelite workers drafted by the crown."
+     "t": "Israelite workers drafted by the crown.",
+     "src": "bsb-1-kings-5"
     },
     {
      "h": "Payment in kind",
-     "t": "Wheat and oil for timber."
+     "t": "Wheat and oil for timber.",
+     "src": "bsb-1-kings-5"
     }
    ],
    "archaeology": [
     {
      "h": "Cedar of Lebanon",
-     "t": "Cedrus libani, a few ancient groves survive."
+     "t": "Cedrus libani, a few ancient groves survive.",
+     "src": "tobd-PalaceoftheForestofLebanon"
     },
     {
      "h": "Ashlar masonry",
@@ -269,6 +275,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cedars_of_God_(Lebanon_cedar_forest),_Lebanon.jpg",
    "caption": "The Cedars of God in the Kadisha valley of Lebanon, one of the last groves of the great cedars (2008). Hiram’s men floated the logs “as rafts by sea” to the place Solomon chose (1 Kings 5:9).",
    "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-kings-5",
+   "timelineBible": "bsb-1-kings-5",
+   "setting": "tobd-KingsBooksofFirstandSecond",
+   "custom": "bsb-2-chronicles-2"
   }
  }
 }

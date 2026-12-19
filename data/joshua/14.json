@@ -144,31 +144,37 @@
    "history": [
     {
      "h": "Caleb at eighty-five",
-     "t": "Forty-five years after Kadesh."
+     "t": "Forty-five years after Kadesh.",
+     "src": "bsb-joshua-14"
     },
     {
      "h": "Kiriath-arba",
-     "t": "Hebron’s older name."
+     "t": "Hebron’s older name.",
+     "src": "tobd-KirjathArba"
     }
    ],
    "customs": [
     {
      "h": "Blessing",
-     "t": "Joshua blessed Caleb as he gave the land."
+     "t": "Joshua blessed Caleb as he gave the land.",
+     "src": "bsb-joshua-14"
     },
     {
      "h": "Inheritance forever",
-     "t": "Land was meant to stay in a family."
+     "t": "Land was meant to stay in a family.",
+     "src": "tobd-Inheritance"
     }
    ],
    "archaeology": [
     {
      "h": "Tel Hebron",
-     "t": "Remains of a walled Middle Bronze city."
+     "t": "Remains of a walled Middle Bronze city.",
+     "src": "wiki-Tel_Rumeida"
     },
     {
      "h": "The Cave of Machpelah",
-     "t": "The traditional tomb of the patriarchs."
+     "t": "The traditional tomb of the patriarchs.",
+     "src": "tobd-Machpelah"
     }
    ],
    "discussion": "At eighty-five Caleb asked for the hardest land. What would wholehearted faith look like for me at my age?",
@@ -254,6 +260,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oak_of_Mamre_1.jpg",
    "caption": "The traditional site of Mamre near Hebron. “Joshua blessed Caleb son of Jephunneh and gave him Hebron as his inheritance” (Joshua 14:13).",
    "credit": "Photo: Copper Kettle, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JoshuaBookof",
+   "audience": "tobd-JoshuaBookof",
+   "timelineImmediate": "bsb-joshua-14",
+   "timelineBible": "bsb-joshua-14",
+   "setting": "tobd-JoshuaBookof",
+   "custom": "bsb-genesis-36"
   }
  }
 }

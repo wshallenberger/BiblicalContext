@@ -208,35 +208,42 @@
    "history": [
     {
      "h": "A lasting statute",
-     "t": "Equal shares for those who stay behind."
+     "t": "Equal shares for those who stay behind.",
+     "src": "bsb-1-samuel-30"
     },
     {
      "h": "Gifts to Judah",
-     "t": "Preparing the way to Hebron."
+     "t": "Preparing the way to Hebron.",
+     "src": "tobd-JudahTribeof"
     }
    ],
    "customs": [
     {
      "h": "Desert raids",
-     "t": "Captives taken to be sold."
+     "t": "Captives taken to be sold.",
+     "src": "bsb-1-samuel-30"
     },
     {
      "h": "Dividing the plunder",
-     "t": "By custom and law."
+     "t": "By custom and law.",
+     "src": "bsb-1-samuel-30"
     },
     {
      "h": "Fig cakes and raisins",
-     "t": "Food to revive the starving."
+     "t": "Food to revive the starving.",
+     "src": "tobd-RaisinCake"
     }
    ],
    "archaeology": [
     {
      "h": "Nahal Besor",
-     "t": "The great stream bed of the northern Negev."
+     "t": "The great stream bed of the northern Negev.",
+     "src": "wiki-Wadi_Gaza"
     },
     {
      "h": "Negev towns",
-     "t": "Aroer, Eshtemoa and Hebron among those David honored."
+     "t": "Aroer, Eshtemoa and Hebron among those David honored.",
+     "src": "tobd-NegebNegev"
     }
    ],
    "discussion": "“But David found strength in the LORD his God” (v.6). When everything is lost and people turn against me, where do I go first for strength?",
@@ -321,6 +328,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nahal-besor-revuva-well.jpg",
    "caption": "The Revuva well in the Besor reserve in the northern Negev. Two hundred of David’s men stayed at “the Brook of Besor” (1 Samuel 30:9), too exhausted to cross it, and guarded the supplies.",
    "credit": "Photo: Mboesch, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-samuel-30",
+   "timelineBible": "bsb-1-samuel-30",
+   "setting": "tobd-Ziklag",
+   "custom": "bsb-numbers-31"
   }
  }
 }

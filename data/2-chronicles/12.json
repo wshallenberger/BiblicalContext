@@ -152,31 +152,37 @@
     },
     {
      "h": "Rehoboam’s seventeen years",
-     "t": "About 930-913 BC (v.13)."
+     "t": "About 930-913 BC (v.13).",
+     "src": "tobd-Rehoboam"
     }
    ],
    "customs": [
     {
      "h": "Gold shields",
-     "t": "Ceremonial, carried before the king."
+     "t": "Ceremonial, carried before the king.",
+     "src": "bsb-2-chronicles-12"
     },
     {
      "h": "Bronze replacements",
-     "t": "A sign of lost glory."
+     "t": "A sign of lost glory.",
+     "src": "bsb-2-chronicles-12"
     },
     {
      "h": "Tribute",
-     "t": "Serving a foreign king."
+     "t": "Serving a foreign king.",
+     "src": "bsb-2-chronicles-12"
     }
    ],
    "archaeology": [
     {
      "h": "The Karnak relief",
-     "t": "Shoshenq’s list of conquered towns in Canaan."
+     "t": "Shoshenq’s list of conquered towns in Canaan.",
+     "src": "wiki-Karnak"
     },
     {
      "h": "A Shoshenq stele at Megiddo",
-     "t": "A fragment of his victory monument was found there."
+     "t": "A fragment of his victory monument was found there.",
+     "src": "wiki-Tel_Megiddo"
     }
    ],
    "discussion": "God let Judah learn “the difference between serving Me and serving the kings of other lands” (v.8). What have I learned about serving other masters?",
@@ -258,6 +264,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem_panorama_early_twentieth_century.jpg",
    "caption": "Jerusalem in an early 20th-century panorama. When Shishak came, God said, “My wrath will not be poured out on Jerusalem through Shishak” (2 Chronicles 12:7).",
    "credit": "American Colony Photo Dept., public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-12",
+   "timelineBible": "bsb-2-chronicles-12",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-chronicles-12"
   }
  }
 }

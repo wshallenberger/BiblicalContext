@@ -212,31 +212,37 @@
    "history": [
     {
      "h": "Pentecost",
-     "t": "About AD 30, Peter said Joel’s promise of the Spirit was being fulfilled."
+     "t": "About AD 30, Peter said Joel’s promise of the Spirit was being fulfilled.",
+     "src": "tobd-Pentecost"
     },
     {
      "h": "Rains",
-     "t": "Judah’s farming depended on the autumn and spring rains."
+     "t": "Judah’s farming depended on the autumn and spring rains.",
+     "src": "tobd-LatterRain"
     }
    ],
    "customs": [
     {
      "h": "Shofar",
-     "t": "The ram’s horn blown for alarm and for holy assemblies."
+     "t": "The ram’s horn blown for alarm and for holy assemblies.",
+     "src": "bsb-joel-2"
     },
     {
      "h": "Tearing garments",
-     "t": "A sign of grief; Joel asks for torn hearts."
+     "t": "A sign of grief; Joel asks for torn hearts.",
+     "src": "bsb-joel-2"
     },
     {
      "h": "Bridal chamber",
-     "t": "Even newlyweds, usually excused, must come."
+     "t": "Even newlyweds, usually excused, must come.",
+     "src": "bsb-joel-2"
     }
    ],
    "archaeology": [
     {
      "h": "Shofar",
-     "t": "Rams’ horns have been blown in Israel’s worship from ancient times to today."
+     "t": "Rams’ horns have been blown in Israel’s worship from ancient times to today.",
+     "src": "wiki-Shofar"
     },
     {
      "h": "Threshing floors",
@@ -321,6 +327,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr_-_Government_Press_Office_(GPO)_-_Blowing_the_Shofar_at_the_Western_Wall_(cropped-01).jpg",
    "caption": "Blowing the shofar, the ram’s horn, at the Western Wall in Jerusalem on the eve of Rosh Hashanah (1998). “Blow the ram’s horn in Zion, consecrate a fast, proclaim a sacred assembly” (Joel 2:15).",
    "credit": "Photo: Avi Ohayon, Government Press Office (Israel), CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JoelBookof",
+   "audience": "tobd-JoelBookof",
+   "timelineImmediate": "bsb-joel-2",
+   "timelineBible": "bsb-joel-2",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-numbers-10"
   }
  }
 }

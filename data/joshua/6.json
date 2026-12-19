@@ -192,27 +192,32 @@
    "history": [
     {
      "h": "Ahab’s day",
-     "t": "Hiel of Bethel rebuilt Jericho at the cost of his sons."
+     "t": "Hiel of Bethel rebuilt Jericho at the cost of his sons.",
+     "src": "tobd-Ahab"
     },
     {
      "h": "Jericho later",
-     "t": "The site was occupied again in the time of the judges and kings."
+     "t": "The site was occupied again in the time of the judges and kings.",
+     "src": "tobd-Jericho"
     }
    ],
    "customs": [
     {
      "h": "The shofar",
-     "t": "A ram’s horn blown in war and worship."
+     "t": "A ram’s horn blown in war and worship.",
+     "src": "bsb-joshua-6"
     },
     {
      "h": "Herem",
-     "t": "A city given wholly to God."
+     "t": "A city given wholly to God.",
+     "src": "bsb-joshua-6"
     }
    ],
    "archaeology": [
     {
      "h": "Garstang and Kenyon",
-     "t": "Excavators disagree about Jericho in the Late Bronze Age."
+     "t": "Excavators disagree about Jericho in the Late Bronze Age.",
+     "src": "wiki-Tower_of_Jericho"
     },
     {
      "h": "Fallen walls",
@@ -294,6 +299,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tell_es-Sultan,_Jericho,_Palestine2.jpg",
    "caption": "Tell es-Sultan, the mound of ancient Jericho, with excavation trenches (2011). Excavators have long debated what remains of the city from Joshua’s time.",
    "credit": "Photo: Diego Delso, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JoshuaBookof",
+   "audience": "tobd-JoshuaBookof",
+   "timelineImmediate": "bsb-joshua-6",
+   "timelineBible": "bsb-joshua-6",
+   "setting": "tobd-Jericho",
+   "custom": "bsb-leviticus-25"
   }
  }
 }

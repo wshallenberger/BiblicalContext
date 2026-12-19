@@ -220,31 +220,37 @@
    "history": [
     {
      "h": "Yom Kippur",
-     "t": "Still the holiest day of the Jewish year."
+     "t": "Still the holiest day of the Jewish year.",
+     "src": "tobd-CalendarsAncientandModern"
     },
     {
      "h": "Second Temple",
-     "t": "The Mishnah tractate Yoma describes how the day was kept."
+     "t": "The Mishnah tractate Yoma describes how the day was kept.",
+     "src": "tobd-KingsBooksofFirstandSecond"
     }
    ],
    "customs": [
     {
      "h": "Linen garments",
-     "t": "The high priest wore simple white linen."
+     "t": "The high priest wore simple white linen.",
+     "src": "tobd-EphodGarment"
     },
     {
      "h": "Fasting",
-     "t": "“Humble yourselves” was kept as a day of fasting."
+     "t": "“Humble yourselves” was kept as a day of fasting.",
+     "src": "tobd-FastFasting"
     }
    ],
    "archaeology": [
     {
      "h": "The holy of holies",
-     "t": "At Arad a small raised room held standing stones."
+     "t": "At Arad a small raised room held standing stones.",
+     "src": "wiki-Holy_of_Holies"
     },
     {
      "h": "The Temple Mount",
-     "t": "The Most Holy Place stood on Jerusalem’s temple mount."
+     "t": "The Most Holy Place stood on Jerusalem’s temple mount.",
+     "src": "tobd-OlivesMountof"
     }
    ],
    "discussion": "The goat carried “all their iniquities into a solitary place” (v.22). What would it mean for me to believe my sins have been carried away?",
@@ -320,6 +326,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Judea_1_by_David_Shankbone.jpg",
    "caption": "Bare hills of the Judean desert. The scapegoat was led out by a man appointed for the task, “and the man will release it into the wilderness” (Leviticus 16:22).",
    "credit": "David Shankbone, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-LeviticusBookof",
+   "audience": "tobd-LeviticusBookof",
+   "timelineImmediate": "bsb-leviticus-16",
+   "timelineBible": "bsb-leviticus-16",
+   "setting": "tobd-LeviticusBookof",
+   "custom": "bsb-leviticus-16"
   }
  }
 }

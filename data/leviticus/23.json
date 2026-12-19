@@ -260,27 +260,32 @@
    "history": [
     {
      "h": "The farming year",
-     "t": "The feasts match the harvests of the land."
+     "t": "The feasts match the harvests of the land.",
+     "src": "bsb-leviticus-23"
     },
     {
      "h": "Pentecost",
-     "t": "Greek for fiftieth, the Feast of Weeks."
+     "t": "Greek for fiftieth, the Feast of Weeks.",
+     "src": "tobd-Pentecost"
     }
    ],
    "customs": [
     {
      "h": "Booths",
-     "t": "Families still build sukkot each autumn."
+     "t": "Families still build sukkot each autumn.",
+     "src": "tobd-Booth"
     },
     {
      "h": "The omer",
-     "t": "Jews count the fifty days from Passover to Weeks."
+     "t": "Jews count the fifty days from Passover to Weeks.",
+     "src": "bsb-leviticus-23"
     }
    ],
    "archaeology": [
     {
      "h": "The Gezer Calendar",
-     "t": "A 10th-century BC tablet lists the farming months."
+     "t": "A 10th-century BC tablet lists the farming months.",
+     "src": "tobd-Gezer"
     },
     {
      "h": "Pilgrim roads",
@@ -366,7 +371,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalemsukkas.jpg",
    "caption": "Sukkot on a Jerusalem street and on apartment balconies (2005). Leviticus 23 commands, “You are to dwell in booths for seven days” (Leviticus 23:42), to remember the years in the wilderness.",
-   "credit": "Photo: Yoninah, CC BY-SA 3.0 / Wikimedia Commons"
+   "credit": "Photo: Yoninah, CC BY 2.5 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-LeviticusBookof",
+   "audience": "tobd-LeviticusBookof",
+   "timelineImmediate": "bsb-leviticus-23",
+   "timelineBible": "bsb-leviticus-23",
+   "setting": "tobd-LeviticusBookof",
+   "custom": "bsb-deuteronomy-16"
   }
  }
 }

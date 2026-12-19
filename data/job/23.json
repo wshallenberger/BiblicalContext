@@ -152,21 +152,25 @@
    "history": [
     {
      "h": "Refining",
-     "t": "Gold was melted and skimmed in crucibles."
+     "t": "Gold was melted and skimmed in crucibles.",
+     "src": "bsb-job-23"
     },
     {
      "h": "Courts",
-     "t": "The judge sat on a seat to hear cases."
+     "t": "The judge sat on a seat to hear cases.",
+     "src": "tobd-CourtsandTrials"
     }
    ],
    "customs": [
     {
      "h": "Directions",
-     "t": "Facing east: west behind, north left, south right."
+     "t": "Facing east: west behind, north left, south right.",
+     "src": "bsb-job-23"
     },
     {
      "h": "Daily bread",
-     "t": "The staple food of every meal."
+     "t": "The staple food of every meal.",
+     "src": "tobd-Bread"
     }
    ],
    "archaeology": [
@@ -176,7 +180,8 @@
     },
     {
      "h": "Timna",
-     "t": "Furnaces for smelting copper ore stood in the Arabah."
+     "t": "Furnaces for smelting copper ore stood in the Arabah.",
+     "src": "tobd-TimnaPerson"
     }
    ],
    "discussion": "Job says, “He knows the way I have taken; when He has tested me, I will come forth as gold” (v.10). What would it mean to trust that God knows my path when I cannot find Him?",
@@ -235,6 +240,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Timna_Timna-Tal_Kupferminen_05.JPG",
    "caption": "Ancient copper mines in the Timna Valley, Negev, near Edom. Job 28 describes miners who cut shafts “far from human habitation” to bring ore to light.",
    "credit": "Photo: Zairon, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-23",
+   "timelineBible": "bsb-job-23",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-job-23"
   }
  }
 }

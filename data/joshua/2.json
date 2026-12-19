@@ -180,21 +180,25 @@
    "history": [
     {
      "h": "Jericho",
-     "t": "One of the oldest cities in the world, by a great spring."
+     "t": "One of the oldest cities in the world, by a great spring.",
+     "src": "tobd-Jericho"
     },
     {
      "h": "The king of Jericho",
-     "t": "Canaanite cities each had their own king."
+     "t": "Canaanite cities each had their own king.",
+     "src": "tobd-Jericho"
     }
    ],
    "customs": [
     {
      "h": "Flax on the roof",
-     "t": "Flax stalks were dried on flat roofs."
+     "t": "Flax stalks were dried on flat roofs.",
+     "src": "bsb-joshua-2"
     },
     {
      "h": "Houses in the wall",
-     "t": "Some homes were built into city walls."
+     "t": "Some homes were built into city walls.",
+     "src": "bsb-joshua-2"
     }
    ],
    "archaeology": [
@@ -204,7 +208,8 @@
     },
     {
      "h": "Tell es-Sultan",
-     "t": "The mound of ancient Jericho."
+     "t": "The mound of ancient Jericho.",
+     "src": "tobd-Tell"
     }
    ],
    "discussion": "Rahab had heard the same news as everyone else in Jericho, but she alone acted on it. What do I know about God that I have not yet acted on?",
@@ -290,6 +295,14 @@
    "caption": "Rahab hangs the scarlet cord from her window, an autotype after Frederic Shields (1877, Wellcome Collection). “She tied the scarlet cord in the window” (Joshua 2:21).",
    "credit": "After Frederic Shields (1877), Wellcome Collection, CC BY 4.0 / Wikimedia Commons",
    "kind": "art"
+  },
+  "src": {
+   "author": "tobd-JoshuaBookof",
+   "audience": "tobd-JoshuaBookof",
+   "timelineImmediate": "bsb-joshua-2",
+   "timelineBible": "bsb-joshua-2",
+   "setting": "tobd-Jericho",
+   "custom": "bsb-exodus-15"
   }
  }
 }

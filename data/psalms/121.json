@@ -117,27 +117,32 @@
    "history": [
     {
      "h": "Pilgrim roads",
-     "t": "Through the Judean hills."
+     "t": "Through the Judean hills.",
+     "src": "bsb-psalms-121"
     },
     {
      "h": "Elijah and Baal",
-     "t": "A god who might be asleep."
+     "t": "A god who might be asleep.",
+     "src": "tobd-BaalZebub"
     }
    ],
    "customs": [
     {
      "h": "Travelers’ blessings",
-     "t": "Spoken at departure."
+     "t": "Spoken at departure.",
+     "src": "tobd-BlessBlessing"
     },
     {
      "h": "Shade on the road",
-     "t": "Protection from the sun."
+     "t": "Protection from the sun.",
+     "src": "bsb-psalms-121"
     }
    ],
    "archaeology": [
     {
      "h": "Ketef Hinnom amulets",
-     "t": "Silver scrolls from about 600 BC with the priestly blessing, ‘The LORD bless you and keep you.’"
+     "t": "Silver scrolls from about 600 BC with the priestly blessing, ‘The LORD bless you and keep you.’",
+     "src": "wiki-Ketef_Hinnom_scrolls"
     },
     {
      "h": "Ancient roads",
@@ -200,6 +205,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Judea_1_by_David_Shankbone.jpg",
    "caption": "The Judean hills, the pilgrims’ road to Jerusalem. “I lift up my eyes to the hills. From where does my help come?” (Psalm 121:1).",
    "credit": "David Shankbone, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-121",
+   "timelineBible": "bsb-psalms-121",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-luke-10"
   }
  }
 }

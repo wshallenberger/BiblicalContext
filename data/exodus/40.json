@@ -236,21 +236,25 @@
    "history": [
     {
      "h": "The second year",
-     "t": "The tabernacle was raised about a year after leaving Egypt."
+     "t": "The tabernacle was raised about a year after leaving Egypt.",
+     "src": "tobd-SamuelBooksofFirstandSecond"
     },
     {
      "h": "From Exodus to Leviticus",
-     "t": "God now speaks from the tent instead of the mountain."
+     "t": "God now speaks from the tent instead of the mountain.",
+     "src": "tobd-LeviticusBookof"
     }
    ],
    "customs": [
     {
      "h": "Moving camp",
-     "t": "The Levites took down, carried and set up the tent at each stage."
+     "t": "The Levites took down, carried and set up the tent at each stage.",
+     "src": "bsb-exodus-40"
     },
     {
      "h": "The new year",
-     "t": "The first month, Abib or Nisan, falls in March or April."
+     "t": "The first month, Abib or Nisan, falls in March or April.",
+     "src": "tobd-CalendarsAncientandModern"
     }
    ],
    "archaeology": [
@@ -325,6 +329,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_Thomas_Daniell_-_Summit_of_Mount_Sinai_or_Jebel_Musa_-_B1977.14.4637_-_Yale_Center_for_British_Art.jpg",
    "caption": "The Summit of Mount Sinai, or Jebel Musa, a watercolor by Edward Thomas Daniell (1840, Yale Center for British Art). Israel camped below the mountain almost a year, and there “the tabernacle was set up on the first day of the first month of the second year” (Exodus 40:17).",
    "credit": "Edward Thomas Daniell (1840), Yale Center for British Art, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-40",
+   "timelineBible": "bsb-exodus-40",
+   "setting": "tobd-MountSinai",
+   "custom": "bsb-numbers-9"
   }
  }
 }

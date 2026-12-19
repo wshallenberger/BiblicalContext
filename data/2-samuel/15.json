@@ -232,35 +232,42 @@
    "history": [
     {
      "h": "Ahithophel",
-     "t": "David’s counsellor, Bathsheba’s grandfather."
+     "t": "David’s counsellor, Bathsheba’s grandfather.",
+     "src": "tobd-Ahithophel"
     },
     {
      "h": "Ittai the Gittite",
-     "t": "A Philistine from Gath loyal to David."
+     "t": "A Philistine from Gath loyal to David.",
+     "src": "tobd-Ittai"
     },
     {
      "h": "Zadok and Abiathar",
-     "t": "The two priests."
+     "t": "The two priests.",
+     "src": "tobd-Abiathar"
     }
    ],
    "customs": [
     {
      "h": "Justice at the gate",
-     "t": "Lawsuits heard by the city gate."
+     "t": "Lawsuits heard by the city gate.",
+     "src": "tobd-CivilLawandJustice"
     },
     {
      "h": "Runners before a chariot",
-     "t": "A display of royal power."
+     "t": "A display of royal power.",
+     "src": "bsb-2-samuel-15"
     },
     {
      "h": "Head covered and barefoot",
-     "t": "Signs of grief."
+     "t": "Signs of grief.",
+     "src": "tobd-CoveringoftheHead"
     }
    ],
    "archaeology": [
     {
      "h": "The Kidron Valley",
-     "t": "The ravine east of the City of David."
+     "t": "The ravine east of the City of David.",
+     "src": "tobd-JehoshaphatValleyof"
     },
     {
      "h": "Iron Age gates",
@@ -369,6 +376,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kidron_Valley_Jerusalem.jpg",
    "caption": "The Kidron Valley between the City of David and the Mount of Olives. “as the king crossed the Kidron Valley, all the people also passed toward the way of the wilderness” (2 Samuel 15:23).",
    "credit": "Photo: Radosław Botev, CC BY 3.0 PL / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-samuel-15",
+   "timelineBible": "bsb-2-samuel-15",
+   "setting": "tobd-SamuelBooksofFirstandSecond",
+   "custom": "bsb-1-samuel-8"
   }
  }
 }

@@ -192,31 +192,37 @@
    "history": [
     {
      "h": "Samson and Samuel",
-     "t": "Both were given to God as Nazirites."
+     "t": "Both were given to God as Nazirites.",
+     "src": "tobd-Samson"
     },
     {
      "h": "Paul’s vow",
-     "t": "Paul cut his hair at Cenchreae because of a vow (Acts 18:18)."
+     "t": "Paul cut his hair at Cenchreae because of a vow (Acts 18:18).",
+     "src": "tobd-PaultheApostle"
     }
    ],
    "customs": [
     {
      "h": "Uncut hair",
-     "t": "Long hair marked a Nazirite as God’s."
+     "t": "Long hair marked a Nazirite as God’s.",
+     "src": "bsb-numbers-6"
     },
     {
      "h": "Three lines",
-     "t": "The blessing names the LORD three times."
+     "t": "The blessing names the LORD three times.",
+     "src": "bsb-numbers-6"
     }
    ],
    "archaeology": [
     {
      "h": "Ketef Hinnom scrolls",
-     "t": "Silver amulets from about 600 BC carry this blessing."
+     "t": "Silver amulets from about 600 BC carry this blessing.",
+     "src": "wiki-Ketef_Hinnom_scrolls"
     },
     {
      "h": "Oldest Bible text",
-     "t": "They are older than the Dead Sea Scrolls by four centuries."
+     "t": "They are older than the Dead Sea Scrolls by four centuries.",
+     "src": "tobd-BibleManuscriptsandTextoftheOldTestament"
     }
    ],
    "discussion": "God told the priests to put His name on His people. How would I live differently if I really believed God wanted to bless me and give me peace?",
@@ -279,6 +285,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ketef_hinom_scrolls.JPG",
    "caption": "The two silver scrolls from Ketef Hinnom in Jerusalem (about 600 BC, Israel Museum). Rolled up as amulets, they carry the words of the priestly blessing of Numbers 6:24-26, the oldest known text from the Bible.",
    "credit": "Photo: Bachrach44, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-6",
+   "timelineBible": "bsb-numbers-6",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-numbers-6"
   }
  }
 }

@@ -160,21 +160,25 @@
    "history": [
     {
      "h": "Jacob in Aram",
-     "t": "Lived twenty years with Laban in Haran."
+     "t": "Lived twenty years with Laban in Haran.",
+     "src": "tobd-AramNaharaim"
     },
     {
      "h": "The Seder",
-     "t": "Verses 5-8 are retold at Passover."
+     "t": "Verses 5-8 are retold at Passover.",
+     "src": "bsb-deuteronomy-26"
     }
    ],
    "customs": [
     {
      "h": "Firstfruits",
-     "t": "The first of the harvest belonged to God."
+     "t": "The first of the harvest belonged to God.",
+     "src": "tobd-Firstfruits"
     },
     {
      "h": "A creed",
-     "t": "Each worshiper told Israel’s story as his own."
+     "t": "Each worshiper told Israel’s story as his own.",
+     "src": "bsb-deuteronomy-26"
     }
    ],
    "archaeology": [
@@ -184,7 +188,8 @@
     },
     {
      "h": "Haran",
-     "t": "Jacob’s refuge, in southern Turkey."
+     "t": "Jacob’s refuge, in southern Turkey.",
+     "src": "tobd-HaranPlace"
     }
    ],
    "discussion": "The farmer told God’s saving story every time he brought his gift. What story of God’s goodness do I tell when I give?",
@@ -263,6 +268,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pomegranate_tree_in_Beit_Castel,_Safed,_Israel.jpg",
    "caption": "A pomegranate tree in Safed (2018). Pomegranates were among the fruits of the land, and the Israelite was to bring “some of the firstfruits of all your produce” (Deuteronomy 26:2) in a basket.",
    "credit": "Photo: Homerethegreat, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-26",
+   "timelineBible": "bsb-deuteronomy-26",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-deuteronomy-26"
   }
  }
 }

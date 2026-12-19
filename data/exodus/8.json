@@ -212,27 +212,32 @@
    "history": [
     {
      "h": "Heqet",
-     "t": "A frog-headed goddess of childbirth and new life."
+     "t": "A frog-headed goddess of childbirth and new life.",
+     "src": "tobd-Animals"
     },
     {
      "h": "Sacred animals",
-     "t": "Egyptians kept and buried animals linked with their gods."
+     "t": "Egyptians kept and buried animals linked with their gods.",
+     "src": "tobd-Animals"
     }
    ],
    "customs": [
     {
      "h": "Ovens and bowls",
-     "t": "Bread was kneaded in bowls and baked in clay ovens in every house."
+     "t": "Bread was kneaded in bowls and baked in clay ovens in every house.",
+     "src": "tobd-OvensTowerofthe"
     },
     {
      "h": "Fly whisks",
-     "t": "Wealthy Egyptians had servants keep insects away."
+     "t": "Wealthy Egyptians had servants keep insects away.",
+     "src": "bsb-exodus-8"
     }
    ],
    "archaeology": [
     {
      "h": "Frog amulets",
-     "t": "Small frog charms were worn for fertility and new life."
+     "t": "Small frog charms were worn for fertility and new life.",
+     "src": "tobd-Amulet"
     },
     {
      "h": "Animal cemeteries",
@@ -310,6 +315,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frog_Amulet_MET_DP169205.jpg",
    "caption": "A frog amulet from New Kingdom Egypt (about 1300 BC, Metropolitan Museum of Art). Egyptians linked the frog with new life and with the birth goddess Heqet. In the second plague frogs “came up and covered the land of Egypt” (Exodus 8:6).",
    "credit": "Metropolitan Museum of Art, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-8",
+   "timelineBible": "bsb-exodus-8",
+   "setting": "tobd-ExodusBookof",
+   "custom": "bsb-exodus-8"
   }
  }
 }

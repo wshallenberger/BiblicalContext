@@ -216,31 +216,37 @@
    "history": [
     {
      "h": "The fall of Jerusalem",
-     "t": "The city wall was breached in July 586 BC, and the temple was burned in August."
+     "t": "The city wall was breached in July 586 BC, and the temple was burned in August.",
+     "src": "tobd-Jerusalem"
     },
     {
      "h": "Those left behind",
-     "t": "After Gedaliah’s murder many fled to Egypt; others lived among the ruins."
+     "t": "After Gedaliah’s murder many fled to Egypt; others lived among the ruins.",
+     "src": "bsb-ezekiel-33"
     }
    ],
    "customs": [
     {
      "h": "Watchmen",
-     "t": "Lookouts on walls and towers."
+     "t": "Lookouts on walls and towers.",
+     "src": "bsb-ezekiel-33"
     },
     {
      "h": "The shofar",
-     "t": "Blown to warn of danger."
+     "t": "Blown to warn of danger.",
+     "src": "bsb-ezekiel-33"
     },
     {
      "h": "Gathering to hear a prophet",
-     "t": "Exiles met in Ezekiel’s house and at their doors."
+     "t": "Exiles met in Ezekiel’s house and at their doors.",
+     "src": "tobd-ProphetsFalse"
     }
    ],
    "archaeology": [
     {
      "h": "Watchtowers",
-     "t": "Stone field towers still stand in the hills of Judah and Samaria."
+     "t": "Stone field towers still stand in the hills of Judah and Samaria.",
+     "src": "tobd-Watchtower"
     },
     {
      "h": "The burned city",
@@ -340,6 +346,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agricultural_watchtower_(%22Shomera%22)_near_Jerusalem,_Israel.jpg",
    "caption": "A stone watchtower in the fields near Jerusalem, where a watchman guarded crops and looked out for danger. “he sees the sword coming against that land and blows the ram’s horn to warn the people” (Ezekiel 33:3).",
    "credit": "Photo: Tombah, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzekielBookof",
+   "audience": "tobd-EzekielBookof",
+   "timelineImmediate": "bsb-ezekiel-33",
+   "timelineBible": "bsb-ezekiel-33",
+   "setting": "tobd-EzekielBookof",
+   "custom": "bsb-ezra-7"
   }
  }
 }

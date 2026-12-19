@@ -184,31 +184,37 @@
    "history": [
     {
      "h": "Forty years of Philistine rule",
-     "t": "The longest oppression in the book."
+     "t": "The longest oppression in the book.",
+     "src": "bsb-judges-13"
     },
     {
      "h": "The tribe of Dan",
-     "t": "Pressed between the hills and the plain."
+     "t": "Pressed between the hills and the plain.",
+     "src": "tobd-MahanehDan"
     }
    ],
    "customs": [
     {
      "h": "The Nazirite vow",
-     "t": "No wine, no dead bodies, no razor."
+     "t": "No wine, no dead bodies, no razor.",
+     "src": "tobd-NazariteNazirite"
     },
     {
      "h": "Asking a name",
-     "t": "To know a name was to know a person’s nature."
+     "t": "To know a name was to know a person’s nature.",
+     "src": "bsb-judges-13"
     }
    ],
    "archaeology": [
     {
      "h": "Tel Tzora",
-     "t": "The hill of Zorah above the valley."
+     "t": "The hill of Zorah above the valley.",
+     "src": "wiki-Tzora"
     },
     {
      "h": "Beth-shemesh",
-     "t": "A nearby town excavated since the 1910s."
+     "t": "A nearby town excavated since the 1910s.",
+     "src": "tobd-BethShemite"
     }
    ],
    "discussion": "Manoah prayed, “teach us how to raise the boy.” Who has God placed in my care, and how am I asking Him for help?",
@@ -278,6 +284,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tel-Tzora-2026.jpg",
    "caption": "Tel Tzora, ancient Zorah, above the Sorek valley (2021). “Now there was a man from Zorah named Manoah, from the clan of the Danites” (Judges 13:2).",
    "credit": "Photo: Bukvoed, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JudgesBookof",
+   "audience": "tobd-JudgesBookof",
+   "timelineImmediate": "bsb-judges-13",
+   "timelineBible": "bsb-judges-13",
+   "setting": "tobd-JudgesBookof",
+   "custom": "bsb-numbers-6"
   }
  }
 }

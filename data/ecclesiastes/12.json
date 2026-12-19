@@ -140,27 +140,32 @@
    "history": [
     {
      "h": "The epilogue",
-     "t": "An editor’s note about the Teacher."
+     "t": "An editor’s note about the Teacher.",
+     "src": "bsb-ecclesiastes-12"
     },
     {
      "h": "Many books",
-     "t": "Even then, writing never ended."
+     "t": "Even then, writing never ended.",
+     "src": "tobd-LeviticusBookof"
     }
    ],
    "customs": [
     {
      "h": "Goads",
-     "t": "Sharp sticks for driving oxen."
+     "t": "Sharp sticks for driving oxen.",
+     "src": "tobd-Goad"
     },
     {
      "h": "Mourners",
-     "t": "Paid mourners walked in funeral processions."
+     "t": "Paid mourners walked in funeral processions.",
+     "src": "bsb-ecclesiastes-12"
     }
    ],
    "archaeology": [
     {
      "h": "Lamps and bowls",
-     "t": "Clay oil lamps hung by cords from the ceiling; a golden bowl may picture such a lamp."
+     "t": "Clay oil lamps hung by cords from the ceiling; a golden bowl may picture such a lamp.",
+     "src": "tobd-LampLampstand"
     },
     {
      "h": "Wells and wheels",
@@ -234,7 +239,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hezir_tomb.JPG",
    "caption": "The rock-cut tomb of the priestly family of Hezir in the Kidron Valley, Jerusalem (2nd century BC). “Man goes to his eternal home and mourners walk the streets” (Ecclesiastes 12:5).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Wikimedia Commons contributor, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EcclesiastesBookof",
+   "audience": "tobd-EcclesiastesBookof",
+   "timelineImmediate": "bsb-ecclesiastes-12",
+   "timelineBible": "bsb-ecclesiastes-12",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-ecclesiastes-12"
   }
  }
 }

@@ -128,35 +128,42 @@
    "history": [
     {
      "h": "Shinar",
-     "t": "Babylonia, the land of Israel’s exile."
+     "t": "Babylonia, the land of Israel’s exile.",
+     "src": "tobd-Shinar"
     },
     {
      "h": "Dishonesty",
-     "t": "Nehemiah later fought fraud and oppression in Judah (Nehemiah 5)."
+     "t": "Nehemiah later fought fraud and oppression in Judah (Nehemiah 5).",
+     "src": "bsb-nehemiah-5"
     }
    ],
    "customs": [
     {
      "h": "Oaths",
-     "t": "Swearing by God’s name in agreements and courts."
+     "t": "Swearing by God’s name in agreements and courts.",
+     "src": "tobd-Oath"
     },
     {
      "h": "Ephah measure",
-     "t": "A standard measure for grain trading."
+     "t": "A standard measure for grain trading.",
+     "src": "tobd-WeightsandMeasures"
     },
     {
      "h": "Lead weights",
-     "t": "Lead was heavy and used for weights and seals."
+     "t": "Lead was heavy and used for weights and seals.",
+     "src": "tobd-Lead"
     }
    ],
    "archaeology": [
     {
      "h": "Lead weights",
-     "t": "Lead weights and seals are found at many ancient sites."
+     "t": "Lead weights and seals are found at many ancient sites.",
+     "src": "tobd-WeightsandMeasures"
     },
     {
      "h": "Ziggurats",
-     "t": "The temple towers of Babylonia, like the one at Babel, still stand in ruins in Iraq."
+     "t": "The temple towers of Babylonia, like the one at Babel, still stand in ruins in Iraq.",
+     "src": "tobd-Ziggurat"
     }
    ],
    "discussion": "Wickedness is carried far away to Shinar (v.11). What would it mean for God to carry a particular sin far away from my life?",
@@ -230,6 +237,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/White_stork_(Ciconia_ciconia)_in_flight_carrying_twig.jpg",
    "caption": "A white stork in flight (2022). Storks pass over Israel in huge numbers on their migrations. “Their wings were like those of a stork, and they lifted up the basket between heaven and earth” (Zechariah 5:9).",
    "credit": "Photo: Charles J. Sharp, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ZechariahBookof",
+   "audience": "tobd-ZechariahBookof",
+   "timelineImmediate": "bsb-zechariah-5",
+   "timelineBible": "bsb-zechariah-5",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-1-kings-6"
   }
  }
 }

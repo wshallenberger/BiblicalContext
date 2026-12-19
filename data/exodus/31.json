@@ -156,27 +156,32 @@
    "history": [
     {
      "h": "Judah and Dan",
-     "t": "The craftsmen come from a leading tribe and a small one."
+     "t": "The craftsmen come from a leading tribe and a small one.",
+     "src": "tobd-DanTribeof"
     },
     {
      "h": "Two tablets",
-     "t": "Perhaps two copies of the covenant, one for each party."
+     "t": "Perhaps two copies of the covenant, one for each party.",
+     "src": "tobd-AmarnaTablets"
     }
    ],
    "customs": [
     {
      "h": "Covenant signs",
-     "t": "The rainbow, circumcision and the Sabbath."
+     "t": "The rainbow, circumcision and the Sabbath.",
+     "src": "tobd-Covenant"
     },
     {
      "h": "Temple artisans",
-     "t": "Egyptian workshops made the gods’ furnishings."
+     "t": "Egyptian workshops made the gods’ furnishings.",
+     "src": "bsb-exodus-31"
     }
    ],
    "archaeology": [
     {
      "h": "Deir el-Medina",
-     "t": "A village of Egyptian royal craftsmen with records of their work and days off."
+     "t": "A village of Egyptian royal craftsmen with records of their work and days off.",
+     "src": "wiki-Deir_el-Medina"
     },
     {
      "h": "Treaty copies",
@@ -245,6 +250,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2nd_century_Hebrew_decalogue.jpg",
    "caption": "The Nash Papyrus (2nd-1st century BC, Cambridge University Library), a single sheet with the Ten Commandments and the Shema, including the Sabbath command. The original words were on “tablets of stone inscribed by the finger of God” (Exodus 31:18).",
    "credit": "Public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-31",
+   "timelineBible": "bsb-exodus-31",
+   "setting": "tobd-MountSinai",
+   "custom": "bsb-exodus-31"
   }
  }
 }

@@ -176,29 +176,35 @@
    "history": [
     {
      "h": "Twenty years at Kiriath-jearim",
-     "t": "The ark’s home since the Philistine war."
+     "t": "The ark’s home since the Philistine war.",
+     "src": "tobd-KiriathJearim"
     },
     {
      "h": "Obed-edom the Gittite",
-     "t": "Perhaps from Gath-rimmon, a Levite town."
+     "t": "Perhaps from Gath-rimmon, a Levite town.",
+     "src": "tobd-ObedEdom"
     },
     {
      "h": "The tent of David",
-     "t": "The ark’s home until Solomon’s temple."
+     "t": "The ark’s home until Solomon’s temple.",
+     "src": "tobd-DavidCityof"
     }
    ],
    "customs": [
     {
      "h": "Carrying the ark",
-     "t": "On poles, by Levites (Numbers 7:9)."
+     "t": "On poles, by Levites (Numbers 7:9).",
+     "src": "tobd-ArkoftheCovenant"
     },
     {
      "h": "The linen ephod",
-     "t": "A plain garment for worship."
+     "t": "A plain garment for worship.",
+     "src": "tobd-EphodGarment"
     },
     {
      "h": "Festival gifts",
-     "t": "Bread, dates and raisins for all."
+     "t": "Bread, dates and raisins for all.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     }
    ],
    "archaeology": [
@@ -208,7 +214,8 @@
     },
     {
      "h": "Kiriath-jearim",
-     "t": "A large Iron Age platform has been found on the hill."
+     "t": "A large Iron Age platform has been found on the hill.",
+     "src": "tobd-JearimMount"
     }
    ],
    "discussion": "David was angry when God judged Uzzah (v.8), yet returned and worshiped with joy (v.14). Do I want God’s presence on my terms, or on His?",
@@ -288,6 +295,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Remote_view_from_Mount_of_Olives_of_the_Stepped_Stone_Structure_in_the_City_of_David.jpg",
    "caption": "The City of David seen from the Mount of Olives, with the Stepped Stone Structure on its ridge (2007). The ark was brought up into “the City of David with rejoicing” (2 Samuel 6:12).",
    "credit": "Photo: Chris Yunker, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-samuel-6",
+   "timelineBible": "bsb-2-samuel-6",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-1-samuel-7"
   }
  }
 }

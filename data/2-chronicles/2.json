@@ -156,35 +156,42 @@
    "history": [
     {
      "h": "Tyre and Israel",
-     "t": "A friendship from David’s time."
+     "t": "A friendship from David’s time.",
+     "src": "tobd-Tyre"
     },
     {
      "h": "Conscripted labour",
-     "t": "Foreigners in the land set to work."
+     "t": "Foreigners in the land set to work.",
+     "src": "bsb-2-chronicles-2"
     }
    ],
    "customs": [
     {
      "h": "Letters between kings",
-     "t": "Trade framed as gifts."
+     "t": "Trade framed as gifts.",
+     "src": "tobd-LetterofJeremiah"
     },
     {
      "h": "Timber rafts",
-     "t": "Floated down the coast to Joppa."
+     "t": "Floated down the coast to Joppa.",
+     "src": "bsb-2-chronicles-2"
     },
     {
      "h": "Payment in food",
-     "t": "Wheat, barley, wine and oil."
+     "t": "Wheat, barley, wine and oil.",
+     "src": "tobd-FoodandFoodPreparation"
     }
    ],
    "archaeology": [
     {
      "h": "Joppa",
-     "t": "Tel Yafo, Jerusalem’s port."
+     "t": "Tel Yafo, Jerusalem’s port.",
+     "src": "tobd-Joppa"
     },
     {
      "h": "Phoenician craftsmanship",
-     "t": "Famous for metalwork, ivory and building."
+     "t": "Famous for metalwork, ivory and building.",
+     "src": "wiki-Phoenicia"
     }
    ],
    "discussion": "Solomon built something great and still said God could not be contained by it. How do I keep my best efforts for God in proportion?",
@@ -269,6 +276,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cedars_of_God_(Lebanon_cedar_forest),_Lebanon.jpg",
    "caption": "The Cedars of God in the Kadisha valley of Lebanon (2008). Solomon asked Hiram for “cedar, cypress, and algum logs from Lebanon” (2 Chronicles 2:8).",
    "credit": "Photo: Vyacheslav Argenberg, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-2",
+   "timelineBible": "bsb-2-chronicles-2",
+   "setting": "tobd-Tyre",
+   "custom": "bsb-exodus-31"
   }
  }
 }

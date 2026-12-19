@@ -168,21 +168,25 @@
    "history": [
     {
      "h": "Hard times after the return",
-     "t": "Poverty, injustice and poor harvests (Haggai 1:6; Nehemiah 5)."
+     "t": "Poverty, injustice and poor harvests (Haggai 1:6; Nehemiah 5).",
+     "src": "bsb-haggai-1"
     },
     {
      "h": "Lament and answer",
-     "t": "Community confessions like Nehemiah 9."
+     "t": "Community confessions like Nehemiah 9.",
+     "src": "bsb-nehemiah-9"
     }
    ],
    "customs": [
     {
      "h": "Armor",
-     "t": "Breastplate, helmet and cloak of a warrior."
+     "t": "Breastplate, helmet and cloak of a warrior.",
+     "src": "tobd-ArmorandWeapons"
     },
     {
      "h": "The public square",
-     "t": "The city gate where justice was done."
+     "t": "The city gate where justice was done.",
+     "src": "bsb-isaiah-59"
     }
    ],
    "archaeology": [
@@ -257,6 +261,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Neo-Assyrian_Iron_Helmet,_Nimrud,_800-700_BC.jpg",
    "caption": "An Assyrian iron helmet from Nimrud (800-700 BC, British Museum), the pointed helmet of the soldiers who once threatened Jerusalem. Isaiah pictures the LORD Himself as the warrior: “He put on righteousness like a breastplate, and the helmet of salvation on His head” (Isaiah 59:17).",
    "credit": "Photo: Gary Todd, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-59",
+   "timelineBible": "bsb-isaiah-59",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "bsb-exodus-15"
   }
  }
 }

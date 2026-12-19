@@ -200,31 +200,37 @@
    "history": [
     {
      "h": "Egypt’s Canaan",
-     "t": "The borders match Egypt’s old province."
+     "t": "The borders match Egypt’s old province.",
+     "src": "tobd-CanaanCanaanite"
     },
     {
      "h": "Caleb first",
-     "t": "Named first of the tribal leaders."
+     "t": "Named first of the tribal leaders.",
+     "src": "tobd-Caleb"
     }
    ],
    "customs": [
     {
      "h": "Boundary markers",
-     "t": "Fields and lands were marked by stones."
+     "t": "Fields and lands were marked by stones.",
+     "src": "bsb-numbers-34"
     },
     {
      "h": "Dividing by lot",
-     "t": "Leaders oversaw the drawing."
+     "t": "Leaders oversaw the drawing.",
+     "src": "tobd-Lot"
     }
    ],
    "archaeology": [
     {
      "h": "Brook of Egypt",
-     "t": "Usually identified with Wadi el-Arish."
+     "t": "Usually identified with Wadi el-Arish.",
+     "src": "tobd-BrookofEgypt"
     },
     {
      "h": "Lebo-hamath",
-     "t": "Probably Lebweh in Lebanon’s Beqaa valley."
+     "t": "Probably Lebweh in Lebanon’s Beqaa valley.",
+     "src": "tobd-Hamath"
     }
    ],
    "discussion": "God gave Israel a land with real borders. How do I trust God with the boundaries He has set in my life?",
@@ -317,6 +323,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Salt_crust_on_the_Dead_Sea_shore,_Jordan,_2023.jpg",
    "caption": "Salt crust on the shore of the Dead Sea in Jordan (2023). The Salt Sea marked the land’s eastern border: “the border will go down along the Jordan and end at the Salt Sea” (Numbers 34:12).",
    "credit": "Photo: MENA Water Review, CC BY 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-34",
+   "timelineBible": "bsb-numbers-34",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-1-kings-8"
   }
  }
 }

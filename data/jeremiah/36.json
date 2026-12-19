@@ -212,25 +212,30 @@
    "history": [
     {
      "h": "The year of Carchemish",
-     "t": "605 BC: Babylon became master of the region."
+     "t": "605 BC: Babylon became master of the region.",
+     "src": "tobd-Carchemish"
     },
     {
      "h": "The sack of Ashkelon",
-     "t": "December 604 BC, the month of the fast."
+     "t": "December 604 BC, the month of the fast.",
+     "src": "tobd-Ashkelon"
     }
    ],
    "customs": [
     {
      "h": "Dictation",
-     "t": "Authors spoke; trained scribes wrote."
+     "t": "Authors spoke; trained scribes wrote.",
+     "src": "bsb-jeremiah-36"
     },
     {
      "h": "Fast days",
-     "t": "Proclaimed in national emergencies, drawing crowds to the temple."
+     "t": "Proclaimed in national emergencies, drawing crowds to the temple.",
+     "src": "tobd-FastFasting"
     },
     {
      "h": "Braziers",
-     "t": "A pan of burning charcoal heated a room in winter."
+     "t": "A pan of burning charcoal heated a room in winter.",
+     "src": "bsb-jeremiah-36"
     }
    ],
    "archaeology": [
@@ -240,7 +245,8 @@
     },
     {
      "h": "Scribes’ sealings",
-     "t": "Other sealings of the period name ‘Jerahmeel the king’s son’ and ‘Elishama servant of the king.’"
+     "t": "Other sealings of the period name ‘Jerahmeel the king’s son’ and ‘Elishama servant of the king.’",
+     "src": "tobd-CylinderSeals"
     }
    ],
    "discussion": "Three groups heard the same scroll: the people, the officials and the king. How do I respond when Scripture says something I do not want to hear?",
@@ -323,6 +329,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City_of_David_-_The_House_of_the_Bullae_IMG_5856.JPG",
    "caption": "The ‘House of the Bullae’ in the City of David, Jerusalem, burned in 586 BC. In its ruins were 51 clay sealings from documents, one of them stamped ‘Gemaryahu son of Shaphan,’ the name of the official from whose room Baruch read: “From the chamber of Gemariah son of Shaphan the scribe” (Jeremiah 36:10).",
    "credit": "Photo: Deror Avi, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-36",
+   "timelineBible": "bsb-jeremiah-36",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-kings-22"
   }
  }
 }

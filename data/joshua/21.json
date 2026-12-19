@@ -264,21 +264,25 @@
    "history": [
     {
      "h": "Forty-eight towns",
-     "t": "Including the six cities of refuge."
+     "t": "Including the six cities of refuge.",
+     "src": "bsb-joshua-21"
     },
     {
      "h": "Anathoth",
-     "t": "A priestly town, later Jeremiah’s home."
+     "t": "A priestly town, later Jeremiah’s home.",
+     "src": "tobd-AnathothPlaceAnathothite"
     }
    ],
    "customs": [
     {
      "h": "Pasturelands",
-     "t": "Common land around a town for flocks."
+     "t": "Common land around a town for flocks.",
+     "src": "bsb-joshua-21"
     },
     {
      "h": "Levites among the tribes",
-     "t": "Teachers spread through Israel."
+     "t": "Teachers spread through Israel.",
+     "src": "tobd-PriestsandLevites"
     }
    ],
    "archaeology": [
@@ -288,7 +292,8 @@
     },
     {
      "h": "Anathoth",
-     "t": "Placed near modern Anata, north of Jerusalem."
+     "t": "Placed near modern Anata, north of Jerusalem.",
+     "src": "tobd-AnathothPlaceAnathothite"
     }
    ],
    "discussion": "“Not one of all the LORD’s good promises … had failed.” Which promise of God have I seen Him keep?",
@@ -403,6 +408,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hebron_Cave_of_the_Patriarchs.jpg",
    "caption": "The Cave of the Patriarchs in Hebron. Hebron was given to the priests, the descendants of Aaron, as a city of refuge, though its fields went to Caleb (Joshua 21:11-13).",
    "credit": "Photo: Djampa, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JoshuaBookof",
+   "audience": "tobd-JoshuaBookof",
+   "timelineImmediate": "bsb-joshua-21",
+   "timelineBible": "bsb-joshua-21",
+   "setting": "tobd-Shiloh",
+   "custom": "bsb-deuteronomy-33"
   }
  }
 }

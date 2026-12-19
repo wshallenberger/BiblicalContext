@@ -196,35 +196,42 @@
    "history": [
     {
      "h": "Shiloh",
-     "t": "Israel’s sanctuary since Joshua (Joshua 18:1)."
+     "t": "Israel’s sanctuary since Joshua (Joshua 18:1).",
+     "src": "tobd-Shiloh"
     },
     {
      "h": "Eli’s house",
-     "t": "The priestly family serving at Shiloh."
+     "t": "The priestly family serving at Shiloh.",
+     "src": "tobd-Eli"
     },
     {
      "h": "A date",
-     "t": "About 1100 BC, at the end of the judges."
+     "t": "About 1100 BC, at the end of the judges.",
+     "src": "tobd-JudgesBookof"
     }
    ],
    "customs": [
     {
      "h": "Yearly sacrifice",
-     "t": "Families went up to Shiloh to worship and eat before the LORD."
+     "t": "Families went up to Shiloh to worship and eat before the LORD.",
+     "src": "bsb-1-samuel-1"
     },
     {
      "h": "The Nazirite vow",
-     "t": "No razor on the head (Numbers 6:5)."
+     "t": "No razor on the head (Numbers 6:5).",
+     "src": "tobd-NazariteNazirite"
     },
     {
      "h": "Weaning",
-     "t": "Children were often nursed until about three."
+     "t": "Children were often nursed until about three.",
+     "src": "tobd-Nurse"
     }
    ],
    "archaeology": [
     {
      "h": "Tel Shiloh",
-     "t": "Excavations show a large town of the 12th-11th centuries BC, destroyed by fire."
+     "t": "Excavations show a large town of the 12th-11th centuries BC, destroyed by fire.",
+     "src": "tobd-Shiloh"
     },
     {
      "h": "Storage jars",
@@ -313,6 +320,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tel_Shiloh_(biblical_site)_2017.jpg",
    "caption": "Tel Shiloh in the hill country of Ephraim, with the modern visitor center beyond (2017). The tabernacle stood here in the days of Eli, and Elkanah’s family came every year “to worship and sacrifice to the LORD of Hosts at Shiloh” (1 Samuel 1:3).",
    "credit": "Photo: Deg777, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-samuel-1",
+   "timelineBible": "bsb-1-samuel-1",
+   "setting": "tobd-Shiloh",
+   "custom": "bsb-joshua-18"
   }
  }
 }

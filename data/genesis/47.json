@@ -208,27 +208,32 @@
    "history": [
     {
      "h": "Pharaoh’s land",
-     "t": "The famine turns farmers into tenants paying a fifth."
+     "t": "The famine turns farmers into tenants paying a fifth.",
+     "src": "bsb-genesis-47"
     },
     {
      "h": "Rameses",
-     "t": "The district takes the name of the later delta capital."
+     "t": "The district takes the name of the later delta capital.",
+     "src": "tobd-RamesesPerson"
     }
    ],
    "customs": [
     {
      "h": "Oaths",
-     "t": "A hand under the thigh made a solemn promise."
+     "t": "A hand under the thigh made a solemn promise.",
+     "src": "tobd-Oath"
     },
     {
      "h": "Burial in the homeland",
-     "t": "Jacob wants to lie with his fathers in Canaan."
+     "t": "Jacob wants to lie with his fathers in Canaan.",
+     "src": "tobd-BurialBurialCustoms"
     }
    ],
    "archaeology": [
     {
      "h": "Tell el-Dab’a",
-     "t": "Ancient Avaris and later Pi-Ramesses lay in the eastern delta."
+     "t": "Ancient Avaris and later Pi-Ramesses lay in the eastern delta.",
+     "src": "wiki-Tell_el-Dab'a"
     },
     {
      "h": "Temple estates",
@@ -308,6 +313,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tell_el-Daba.jpg",
    "caption": "Tell el-Dab’a in the eastern Nile delta, ancient Avaris, where Austrian excavations found a large town of people from Canaan and Syria living in Egypt in the Middle Bronze Age. Many place the land of Goshen in this region (Genesis 47:27).",
    "credit": "Photo: Didia, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-47",
+   "timelineBible": "bsb-genesis-47",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-genesis-47"
   }
  }
 }

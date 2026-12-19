@@ -192,7 +192,8 @@
    "history": [
     {
      "h": "Beersheba",
-     "t": "Judah’s southern sanctuary, visited by pilgrims from the north."
+     "t": "Judah’s southern sanctuary, visited by pilgrims from the north.",
+     "src": "tobd-Beersheba"
     },
     {
      "h": "Exile",
@@ -202,15 +203,18 @@
    "customs": [
     {
      "h": "The gate",
-     "t": "Where elders heard lawsuits."
+     "t": "Where elders heard lawsuits.",
+     "src": "tobd-WaterGate"
     },
     {
      "h": "Funeral lament",
-     "t": "A dirge sung for the dead, here for Israel."
+     "t": "A dirge sung for the dead, here for Israel.",
+     "src": "tobd-FuneralCustoms"
     },
     {
      "h": "Feasts",
-     "t": "Pilgrim festivals with sacrifices and music."
+     "t": "Pilgrim festivals with sacrifices and music.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     }
    ],
    "archaeology": [
@@ -220,7 +224,8 @@
     },
     {
      "h": "Beersheba altar",
-     "t": "A large horned altar from Beersheba was taken apart and reused in a wall, perhaps in a religious reform."
+     "t": "A large horned altar from Beersheba was taken apart and reused in a wall, perhaps in a religious reform.",
+     "src": "tobd-Altar"
     }
    ],
    "discussion": "God says, “let justice roll on like a river” (v.24). Is there one place where I could help justice flow more freely this week?",
@@ -317,6 +322,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Banias_Waterfall_%D7%9E%D7%A4%D7%9C%D7%99_%D7%94%D7%91%D7%A0%D7%99%D7%90%D7%A1.jpg",
    "caption": "The Banias waterfall, on one of the springs of the Jordan in northern Israel (2011). Most streams in Israel dry up in summer; this one keeps flowing. “But let justice roll on like a river, and righteousness like an ever-flowing stream” (Amos 5:24).",
    "credit": "Photo: CarmelH1, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-AmosBookof",
+   "audience": "tobd-AmosBookof",
+   "timelineImmediate": "bsb-amos-5",
+   "timelineBible": "bsb-amos-5",
+   "setting": "tobd-AmosBookof",
+   "custom": "bsb-amos-5"
   }
  }
 }

@@ -129,31 +129,37 @@
    "history": [
     {
      "h": "Land allotment",
-     "t": "Each family received an inheritance."
+     "t": "Each family received an inheritance.",
+     "src": "tobd-ConquestandAllotmentoftheLand"
     },
     {
      "h": "Pentecost",
-     "t": "Peter preached from this psalm."
+     "t": "Peter preached from this psalm.",
+     "src": "tobd-Pentecost"
     }
    ],
    "customs": [
     {
      "h": "Lots and lines",
-     "t": "Measuring out shares of land."
+     "t": "Measuring out shares of land.",
+     "src": "tobd-LotsCastingof"
     },
     {
      "h": "Drink offerings",
-     "t": "Poured out to gods."
+     "t": "Poured out to gods.",
+     "src": "tobd-OfferingsandSacrifices"
     }
    ],
    "archaeology": [
     {
      "h": "Boundary stones",
-     "t": "Babylonian kudurru stones recorded land grants and cursed anyone who moved them."
+     "t": "Babylonian kudurru stones recorded land grants and cursed anyone who moved them.",
+     "src": "wiki-Boundary_Stones"
     },
     {
      "h": "David’s tomb",
-     "t": "Peter said David’s tomb was in Jerusalem “to this day” (Acts 2:29); its site is not known."
+     "t": "Peter said David’s tomb was in Jerusalem “to this day” (Acts 2:29); its site is not known.",
+     "src": "tobd-DavidCityof"
     }
    ],
    "discussion": "“Apart from You I have no good thing” (v.2). What would change if God really were my portion and my cup?",
@@ -210,12 +216,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalms_Scroll.jpg",
    "caption": "Part of the Great Psalms Scroll (11Q5) from Qumran Cave 11, copied in the first half of the first century AD. More copies of the Psalms were found among the Dead Sea Scrolls than of any other book.",
-   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_10th_century_Stepped_Stone_Structure-ViewC_(3782447127).jpg",
    "caption": "The Stepped Stone Structure on the City of David, the hill David captured and made his capital (2 Samuel 5:6-9). Many archaeologists date it to the 10th or 9th century BC; the dating is debated.",
    "credit": "Photo: Wikimedia Commons, CC BY-SA 2.0"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-16",
+   "timelineBible": "bsb-psalms-16",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-joshua-18"
   }
  }
 }

@@ -244,31 +244,37 @@
    "history": [
     {
      "h": "Oaths of clearance",
-     "t": "An accused man swore before God."
+     "t": "An accused man swore before God.",
+     "src": "tobd-Oath"
     },
     {
      "h": "Sun and moon worship",
-     "t": "Common across the ancient Near East."
+     "t": "Common across the ancient Near East.",
+     "src": "tobd-Moon"
     }
    ],
    "customs": [
     {
      "h": "A kiss to the sun",
-     "t": "A gesture of worship."
+     "t": "A gesture of worship.",
+     "src": "tobd-KissKissofPeace"
     },
     {
      "h": "The mark tav",
-     "t": "A signature at the end of a document."
+     "t": "A signature at the end of a document.",
+     "src": "bsb-job-31"
     }
    ],
    "archaeology": [
     {
      "h": "Old Hebrew script",
-     "t": "The letter tav was written as an X or cross."
+     "t": "The letter tav was written as an X or cross.",
+     "src": "tobd-HebrewLanguage"
     },
     {
      "h": "Legal tablets",
-     "t": "Contracts ended with the marks or seals of witnesses."
+     "t": "Contracts ended with the marks or seals of witnesses.",
+     "src": "tobd-NuziNuziTablets"
     }
    ],
    "discussion": "Job’s list starts with a covenant with his eyes (v.1). What covenants might I need to make about what I look at, how I treat workers, or how I share my bread?",
@@ -329,12 +335,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Blake_-_Book_of_Job,_Plate_18,_Job%27s_Sacrifice_-_B1978.43.1520_-_Yale_Center_for_British_Art.jpg",
    "caption": "Job’s Sacrifice, by William Blake (1825, Plate 18). Job offers burnt offerings and prays for his friends (Job 42:8-10).",
-   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 18, Yale Center for British Art, public domain / Wikimedia Commons"
+   "credit": "William Blake, Illustrations of the Book of Job (1825), Plate 18, Yale Center for British Art, CC0 / Wikimedia Commons"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bedouin_life_in_Trans-Jordan._Guests_in_the_sheik%27s_tent_LOC_matpc.15659.jpg",
    "caption": "Guests in a sheikh’s tent in Transjordan, about 1920 (Matson Photograph Collection). Job was a great man of the East whose tent was open to strangers (Job 31:32).",
    "credit": "Matson Photograph Collection, Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JobBookof",
+   "audience": "tobd-JobBookof",
+   "timelineImmediate": "bsb-job-31",
+   "timelineBible": "bsb-job-31",
+   "setting": "tobd-JobBookof",
+   "custom": "bsb-exodus-22"
   }
  }
 }

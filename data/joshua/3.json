@@ -152,31 +152,37 @@
    "history": [
     {
      "h": "Adam",
-     "t": "Usually placed at Tell ed-Damiyeh, upstream."
+     "t": "Usually placed at Tell ed-Damiyeh, upstream.",
+     "src": "tobd-AdamPlace"
     },
     {
      "h": "Harvest season",
-     "t": "The barley harvest came in spring, with the flood."
+     "t": "The barley harvest came in spring, with the flood.",
+     "src": "tobd-Harvest"
     }
    ],
    "customs": [
     {
      "h": "The ark leads",
-     "t": "The ark went ahead as the sign of God’s presence."
+     "t": "The ark went ahead as the sign of God’s presence.",
+     "src": "tobd-ArkoftheCovenant"
     },
     {
      "h": "Consecration",
-     "t": "Washing and abstaining before meeting God."
+     "t": "Washing and abstaining before meeting God.",
+     "src": "tobd-Consecration"
     }
    ],
    "archaeology": [
     {
      "h": "Tell ed-Damiyeh",
-     "t": "The site of Adam, where landslides have blocked the river."
+     "t": "The site of Adam, where landslides have blocked the river.",
+     "src": "wiki-Tall_Damiyah"
     },
     {
      "h": "The Jordan valley",
-     "t": "A rift valley far below sea level."
+     "t": "A rift valley far below sea level.",
+     "src": "tobd-JordanRiver"
     }
    ],
    "discussion": "The water did not stop until the priests stepped in. Where is God asking me to take a step before I see the way?",
@@ -270,6 +276,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Jordan_River_near_Jericho_(27306337895).jpg",
    "caption": "The Jordan River near Jericho (2016). It now carries a small part of its ancient flow. In Joshua’s day “the Jordan overflows its banks throughout the harvest season” (Joshua 3:15).",
    "credit": "Photo: Ian Scott, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JoshuaBookof",
+   "audience": "tobd-JoshuaBookof",
+   "timelineImmediate": "bsb-joshua-3",
+   "timelineBible": "bsb-joshua-3",
+   "setting": "tobd-JoshuaBookof",
+   "custom": "bsb-joshua-3"
   }
  }
 }

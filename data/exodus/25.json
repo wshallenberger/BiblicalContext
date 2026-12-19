@@ -244,27 +244,32 @@
    "history": [
     {
      "h": "The ark’s fate",
-     "t": "Lost when Babylon destroyed the temple in 586 BC."
+     "t": "Lost when Babylon destroyed the temple in 586 BC.",
+     "src": "tobd-ArkoftheCovenant"
     },
     {
      "h": "The menorah",
-     "t": "Taken to Rome when the second temple fell in AD 70."
+     "t": "Taken to Rome when the second temple fell in AD 70.",
+     "src": "tobd-Menorah"
     }
    ],
    "customs": [
     {
      "h": "The cubit",
-     "t": "About 45 cm, the length of a forearm."
+     "t": "About 45 cm, the length of a forearm.",
+     "src": "tobd-WeightsandMeasures"
     },
     {
      "h": "Carrying poles",
-     "t": "Holy objects were carried on poles, never touched by hand."
+     "t": "Holy objects were carried on poles, never touched by hand.",
+     "src": "bsb-exodus-25"
     }
    ],
    "archaeology": [
     {
      "h": "The Arch of Titus",
-     "t": "Shows the temple’s lampstand carried through Rome."
+     "t": "Shows the temple’s lampstand carried through Rome.",
+     "src": "tobd-TitusLetterto"
     },
     {
      "h": "Egyptian shrines",
@@ -334,6 +339,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carrying_off_the_Menorah_from_the_Temple_in_Jerusalem_depicted_on_a_frieze_on_the_Arch_of_Titus_in_the_Forum_Romanum.JPG",
    "caption": "Roman soldiers carry the lampstand of the Jerusalem temple in triumph, a relief on the Arch of Titus in Rome (about AD 81). Like the lampstand of Exodus it has six branches out of a central shaft, “three on one side and three on the other” (Exodus 25:32).",
    "credit": "Public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-25",
+   "timelineBible": "bsb-exodus-25",
+   "setting": "tobd-MountSinai",
+   "custom": "tobd-WeightsandMeasures"
   }
  }
 }

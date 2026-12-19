@@ -160,21 +160,25 @@
    "history": [
     {
      "h": "Edom’s end",
-     "t": "Overrun by Arab tribes in the Persian period."
+     "t": "Overrun by Arab tribes in the Persian period.",
+     "src": "tobd-EdomEdomites"
     },
     {
      "h": "The ruined temple",
-     "t": "Lay in ruins from 586 to 516 BC."
+     "t": "Lay in ruins from 586 to 516 BC.",
+     "src": "tobd-Altar"
     }
    ],
    "customs": [
     {
      "h": "Treading grapes",
-     "t": "Done barefoot in rock-cut winepresses."
+     "t": "Done barefoot in rock-cut winepresses.",
+     "src": "bsb-isaiah-63"
     },
     {
      "h": "Calling God Father",
-     "t": "Rare in the Old Testament, common in the New."
+     "t": "Rare in the Old Testament, common in the New.",
+     "src": "bsb-isaiah-63"
     }
    ],
    "archaeology": [
@@ -258,6 +262,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dana_Nature_Reserve,_May_2010.jpg",
    "caption": "The Dana Nature Reserve in southern Jordan, in the red mountains of ancient Edom, a few miles from Buseira, the site of Bozrah. “Who is this coming from Edom, from Bozrah with crimson-stained garments?” (Isaiah 63:1).",
    "credit": "Photo: Philipp Dennert, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-63",
+   "timelineBible": "bsb-isaiah-63",
+   "setting": "tobd-Bozrah",
+   "custom": "bsb-isaiah-63"
   }
  }
 }

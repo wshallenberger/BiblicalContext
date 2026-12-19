@@ -196,27 +196,32 @@
    "history": [
     {
      "h": "The Red Sea crossing",
-     "t": "Israel’s founding rescue, remembered at Passover."
+     "t": "Israel’s founding rescue, remembered at Passover.",
+     "src": "tobd-RedSea"
     },
     {
      "h": "Persia and Egypt",
-     "t": "Cambyses, son of Cyrus, conquered Egypt in 525 BC."
+     "t": "Cambyses, son of Cyrus, conquered Egypt in 525 BC.",
+     "src": "tobd-PersiaPersians"
     }
    ],
    "customs": [
     {
      "h": "Witnesses",
-     "t": "Testified to the facts in a court case."
+     "t": "Testified to the facts in a court case.",
+     "src": "bsb-isaiah-43"
     },
     {
      "h": "Names",
-     "t": "To name someone was to claim and care for them."
+     "t": "To name someone was to claim and care for them.",
+     "src": "tobd-NamesSignificanceof"
     }
    ],
    "archaeology": [
     {
      "h": "Babylon’s river ships",
-     "t": "The Chaldeans traded and traveled on the Euphrates (v.14)."
+     "t": "The Chaldeans traded and traveled on the Euphrates (v.14).",
+     "src": "tobd-EuphratesRiver"
     },
     {
      "h": "Exile records",
@@ -303,6 +308,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nahal_David_waterfall,_Ein_Gedi_(531059035).jpg",
    "caption": "The waterfall of Nahal David at Ein Gedi, a spring in the bare desert above the Dead Sea. “Indeed, I will make a way in the wilderness and streams in the desert” (Isaiah 43:19).",
    "credit": "Photo: Mary Madigan, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-43",
+   "timelineBible": "bsb-isaiah-43",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "tobd-RedSea"
   }
  }
 }

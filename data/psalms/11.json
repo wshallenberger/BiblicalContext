@@ -113,27 +113,32 @@
    "history": [
     {
      "h": "David hunted",
-     "t": "Saul pursued David for years."
+     "t": "Saul pursued David for years.",
+     "src": "tobd-Hunting"
     },
     {
      "h": "Shaken foundations",
-     "t": "When justice breaks down."
+     "t": "When justice breaks down.",
+     "src": "tobd-FoundationGate"
     }
    ],
    "customs": [
     {
      "h": "Fleeing to the hills",
-     "t": "Escape from danger."
+     "t": "Escape from danger.",
+     "src": "bsb-psalms-11"
     },
     {
      "h": "Archery",
-     "t": "Ambush from hiding."
+     "t": "Ambush from hiding.",
+     "src": "tobd-ArcherArchery"
     }
    ],
    "archaeology": [
     {
      "h": "Arrowheads",
-     "t": "Iron Age arrowheads, some inscribed with owners’ names, are known from Canaan and Lebanon."
+     "t": "Iron Age arrowheads, some inscribed with owners’ names, are known from Canaan and Lebanon.",
+     "src": "wiki-Phoenician_arrowheads"
     },
     {
      "h": "Cave refuges",
@@ -199,7 +204,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Roman_siege_ramp_seen_from_the_hilltop,_Masada_(15444361849).jpg",
    "caption": "The view down from Masada above the Dead Sea, with the siege ramp the Romans built in AD 73-74. The name Masada comes from the Hebrew metsudah, “fortress,” the word David uses in Psalm 18:2: “The LORD is my rock, my fortress, and my deliverer.” David hid in the strongholds of this wilderness when Saul hunted him (1 Samuel 23:29).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Carole Raddato, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-11",
+   "timelineBible": "bsb-psalms-11",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-1-samuel-26"
   }
  }
 }

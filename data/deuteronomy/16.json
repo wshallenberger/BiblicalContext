@@ -172,21 +172,25 @@
    "history": [
     {
      "h": "Abib",
-     "t": "The spring month of the exodus."
+     "t": "The spring month of the exodus.",
+     "src": "tobd-TelAbib"
     },
     {
      "h": "Three pilgrimages",
-     "t": "The tribes gathered three times a year."
+     "t": "The tribes gathered three times a year.",
+     "src": "bsb-deuteronomy-16"
     }
    ],
    "customs": [
     {
      "h": "Pilgrim feasts",
-     "t": "Families traveled to worship together."
+     "t": "Families traveled to worship together.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     },
     {
      "h": "Judges at the gate",
-     "t": "Courts met at the town gate."
+     "t": "Courts met at the town gate.",
+     "src": "tobd-BeautifulGate"
     }
    ],
    "archaeology": [
@@ -196,7 +200,8 @@
     },
     {
      "h": "Gezer Calendar",
-     "t": "A school text lists the farming months."
+     "t": "A school text lists the farming months.",
+     "src": "tobd-CalendarsAncientandModern"
     }
    ],
    "discussion": "Deuteronomy puts joyful feasts and fair courts side by side. How do my worship and the way I treat people belong together?",
@@ -274,7 +279,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalemsukkas.jpg",
    "caption": "Booths on balconies in Jerusalem during Sukkot. “You are to celebrate the Feast of Tabernacles for seven days after you have gathered the produce of your threshing floor and your winepress” (Deuteronomy 16:13).",
-   "credit": "Photo: Yoninah, CC BY-SA 3.0 / Wikimedia Commons"
+   "credit": "Photo: Yoninah, CC BY 2.5 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-DeuteronomyBookof",
+   "audience": "tobd-DeuteronomyBookof",
+   "timelineImmediate": "bsb-deuteronomy-16",
+   "timelineBible": "bsb-deuteronomy-16",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-deuteronomy-16"
   }
  }
 }

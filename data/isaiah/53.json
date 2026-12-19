@@ -132,31 +132,37 @@
    "history": [
     {
      "h": "The Ethiopian official",
-     "t": "Read this chapter on the road to Gaza (Acts 8)."
+     "t": "Read this chapter on the road to Gaza (Acts 8).",
+     "src": "bsb-acts-8"
     },
     {
      "h": "Jewish readings",
-     "t": "Later rabbis often read the Servant as Israel, others as the Messiah."
+     "t": "Later rabbis often read the Servant as Israel, others as the Messiah.",
+     "src": "bsb-isaiah-53"
     }
    ],
    "customs": [
     {
      "h": "Sheep shearing",
-     "t": "Done in spring; the sheep lie still under the shears."
+     "t": "Done in spring; the sheep lie still under the shears.",
+     "src": "tobd-ShearingHouse"
     },
     {
      "h": "Guilt offerings",
-     "t": "A ram offered to pay for a wrong."
+     "t": "A ram offered to pay for a wrong.",
+     "src": "tobd-OfferingsandSacrifices"
     }
    ],
    "archaeology": [
     {
      "h": "The Great Isaiah Scroll",
-     "t": "Has chapter 53 complete, from about 125 BC."
+     "t": "Has chapter 53 complete, from about 125 BC.",
+     "src": "tobd-IsaiahBookof"
     },
     {
      "h": "Crucifixion evidence",
-     "t": "A heel bone pierced by a nail, found in Jerusalem in 1968."
+     "t": "A heel bone pierced by a nail, found in Jerusalem in 1968.",
+     "src": "tobd-Crucifixion"
     }
    ],
    "discussion": "“The LORD has laid upon Him the iniquity of us all” (v.6). What does it mean to me personally that Jesus carried what I deserved?",
@@ -219,6 +225,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bethlehem_and_surroundings._Flocks_in_the_Field_of_Boaz._Sheep_in_harvested_fields._Standing_grain_in_background_LOC_matpc.02612.jpg",
    "caption": "Flocks of sheep in the harvested fields near Bethlehem, 1920 (Matson Collection). “We all like sheep have gone astray, each one has turned to his own way; and the LORD has laid upon Him the iniquity of us all” (Isaiah 53:6).",
    "credit": "Matson Collection (1920), Library of Congress, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-53",
+   "timelineBible": "bsb-isaiah-53",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-leviticus-5"
   }
  }
 }

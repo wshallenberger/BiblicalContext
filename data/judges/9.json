@@ -312,27 +312,32 @@
    "history": [
     {
      "h": "Abimelech",
-     "t": "‘My father is king,’ the first to call himself king in Israel."
+     "t": "‘My father is king,’ the first to call himself king in Israel.",
+     "src": "tobd-Abimelech"
     },
     {
      "h": "Gaal son of Ebed",
-     "t": "Who led Shechem’s revolt."
+     "t": "Who led Shechem’s revolt.",
+     "src": "tobd-Ebed"
     }
    ],
    "customs": [
     {
      "h": "Fables",
-     "t": "Stories where plants or animals speak."
+     "t": "Stories where plants or animals speak.",
+     "src": "bsb-judges-9"
     },
     {
      "h": "Sowing with salt",
-     "t": "A curse on a destroyed city."
+     "t": "A curse on a destroyed city.",
+     "src": "tobd-CovenantofSalt"
     }
    ],
    "archaeology": [
     {
      "h": "Tell Balata",
-     "t": "A fortress-temple has been found at ancient Shechem."
+     "t": "A fortress-temple has been found at ancient Shechem.",
+     "src": "wiki-Tell_Balata"
     },
     {
      "h": "Millstones",
@@ -426,6 +431,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shechem_and_Mount_Gerizim_(4879170359).jpg",
    "caption": "Shechem below Mount Gerizim, a lantern slide of about 1915. Jotham “climbed to the top of Mount Gerizim, raised his voice, and cried out” (Judges 9:7).",
    "credit": "Lantern slide (about 1915), OSU Special Collections & Archives, no known copyright restrictions / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JudgesBookof",
+   "audience": "tobd-JudgesBookof",
+   "timelineImmediate": "bsb-judges-9",
+   "timelineBible": "bsb-judges-9",
+   "setting": "tobd-JudgesBookof",
+   "custom": "bsb-2-kings-14"
   }
  }
 }

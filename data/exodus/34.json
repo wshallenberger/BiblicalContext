@@ -228,27 +228,32 @@
     },
     {
      "h": "The horned Moses",
-     "t": "Came from the Latin translation of verse 29."
+     "t": "Came from the Latin translation of verse 29.",
+     "src": "tobd-Horn"
     }
    ],
    "customs": [
     {
      "h": "A veil",
-     "t": "Moses covered his face after speaking God’s words to the people."
+     "t": "Moses covered his face after speaking God’s words to the people.",
+     "src": "tobd-Moses"
     },
     {
      "h": "Asherah poles",
-     "t": "Wooden poles honoring the goddess Asherah stood beside Canaanite altars (v.13)."
+     "t": "Wooden poles honoring the goddess Asherah stood beside Canaanite altars (v.13).",
+     "src": "tobd-CanaaniteDeitiesandReligion"
     }
    ],
    "archaeology": [
     {
      "h": "Kuntillet Ajrud",
-     "t": "Inscriptions from Sinai (about 800 BC) name Yahweh together with his Asherah, the mixing this chapter forbids."
+     "t": "Inscriptions from Sinai (about 800 BC) name Yahweh together with his Asherah, the mixing this chapter forbids.",
+     "src": "wiki-Kuntillet_Ajrud_inscriptions"
     },
     {
      "h": "Michelangelo’s Moses",
-     "t": "Marble statue with horns, about 1513-15, in Rome."
+     "t": "Marble statue with horns, about 1513-15, in Rome.",
+     "src": "wiki-Moses_(Michelangelo)"
     }
    ],
    "discussion": "When Moses asked to see God’s glory, God showed him His name: compassionate, gracious, slow to anger (v.6). Which of these do I find hardest to believe God feels toward me?",
@@ -315,6 +320,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rome-Basilique_San_Pietro_in_Vincoli-Moise_MichelAnge.jpg",
    "caption": "Michelangelo’s Moses (about 1513-15, San Pietro in Vincoli, Rome), with two horns on his head. The Latin Vulgate translated the Hebrew “his face had become radiant” (Exodus 34:29) as his face was horned, because the verb comes from the word for a horn.",
    "credit": "Photo: Jean-Christophe Benoist, CC BY 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ExodusBookof",
+   "audience": "tobd-ExodusBookof",
+   "timelineImmediate": "bsb-exodus-34",
+   "timelineBible": "bsb-exodus-34",
+   "setting": "tobd-MountSinai",
+   "custom": "bsb-numbers-14"
   }
  }
 }

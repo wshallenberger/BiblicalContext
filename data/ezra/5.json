@@ -152,31 +152,37 @@
    "history": [
     {
      "h": "The second year of Darius",
-     "t": "520 BC."
+     "t": "520 BC.",
+     "src": "tobd-Darius"
     },
     {
      "h": "Tattenai",
-     "t": "Governor of the province west of the Euphrates."
+     "t": "Governor of the province west of the Euphrates.",
+     "src": "tobd-Tattenai"
     }
    ],
    "customs": [
     {
      "h": "Official inspections",
-     "t": "A governor checking building permits."
+     "t": "A governor checking building permits.",
+     "src": "bsb-ezra-5"
     },
     {
      "h": "Lists of names",
-     "t": "Asked for in case of punishment (v.4)."
+     "t": "Asked for in case of punishment (v.4).",
+     "src": "tobd-NamesSignificanceof"
     },
     {
      "h": "Royal archives",
-     "t": "Where decrees were filed."
+     "t": "Where decrees were filed.",
+     "src": "tobd-HouseoftheArchives"
     }
    ],
    "archaeology": [
     {
      "h": "A tablet naming Tattenai",
-     "t": "A Babylonian document of 502 BC names ‘Tattannu, governor of Across-the-River.’"
+     "t": "A Babylonian document of 502 BC names ‘Tattannu, governor of Across-the-River.’",
+     "src": "tobd-Tattenai"
     },
     {
      "h": "Great stones and timbers",
@@ -270,6 +276,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_steps_that_led_to_the_Second_Temple,_and_now_to_The_Dome_of_the_Rock_(10805218213).jpg",
    "caption": "Steps on the Temple Mount in Jerusalem. “Then Zerubbabel son of Shealtiel and Jeshua son of Jozadak rose up and began to rebuild the house of God in Jerusalem” (Ezra 5:2).",
    "credit": "Photo: Jorge Láscar, CC BY 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EzraBookof",
+   "audience": "tobd-EzraBookof",
+   "timelineImmediate": "bsb-ezra-5",
+   "timelineBible": "bsb-ezra-5",
+   "setting": "tobd-EzraBookof",
+   "custom": "bsb-ezra-5"
   }
  }
 }

@@ -105,21 +105,25 @@
    "history": [
     {
      "h": "The tent on Zion",
-     "t": "David housed the ark in a tent."
+     "t": "David housed the ark in a tent.",
+     "src": "tobd-Zion"
     },
     {
      "h": "Entrance liturgies",
-     "t": "Questions and answers at the sanctuary gate."
+     "t": "Questions and answers at the sanctuary gate.",
+     "src": "bsb-psalms-15"
     }
    ],
    "customs": [
     {
      "h": "Loans",
-     "t": "Interest was forbidden among Israelites."
+     "t": "Interest was forbidden among Israelites.",
+     "src": "bsb-psalms-15"
     },
     {
      "h": "Oaths",
-     "t": "A promise kept even when it costs."
+     "t": "A promise kept even when it costs.",
+     "src": "tobd-Oath"
     }
    ],
    "archaeology": [
@@ -192,6 +196,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_Mount_(Aerial_view,_2007)_01.jpg",
    "caption": "The Temple Mount in Jerusalem from the air, Mount Zion of the Psalms: “I have installed My King on Zion, upon My holy mountain” (Psalm 2:6).",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-15",
+   "timelineBible": "bsb-psalms-15",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-psalms-24"
   }
  }
 }

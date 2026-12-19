@@ -172,31 +172,37 @@
    "history": [
     {
      "h": "A dying generation",
-     "t": "Contact with death was a daily fact of life."
+     "t": "Contact with death was a daily fact of life.",
+     "src": "bsb-numbers-19"
     },
     {
      "h": "Eleazar",
-     "t": "Aaron’s son oversees the rite."
+     "t": "Aaron’s son oversees the rite.",
+     "src": "tobd-Eleazar"
     }
    ],
    "customs": [
     {
      "h": "Third and seventh day",
-     "t": "The unclean were sprinkled twice."
+     "t": "The unclean were sprinkled twice.",
+     "src": "tobd-LordsDaythe"
     },
     {
      "h": "Hyssop",
-     "t": "A small plant used as a sprinkler."
+     "t": "A small plant used as a sprinkler.",
+     "src": "tobd-Plants"
     }
    ],
    "archaeology": [
     {
      "h": "Stone vessels",
-     "t": "Jews of Jesus’ day used stone jars that could not become unclean."
+     "t": "Jews of Jesus’ day used stone jars that could not become unclean.",
+     "src": "wiki-Stone_vessels_in_ancient_Egypt"
     },
     {
      "h": "Ritual baths",
-     "t": "Stepped pools (mikvaot) are found all over Judea."
+     "t": "Stepped pools (mikvaot) are found all over Judea.",
+     "src": "tobd-BatheBathing"
     }
    ],
    "discussion": "God gave a way to be clean again after touching death. What in my life feels marked by death or loss, and how does Christ make me clean?",
@@ -259,6 +265,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cave_of_the_Patriarchs,_Hebron_2007.jpg",
    "caption": "The building over the Cave of the Patriarchs in Hebron. Touching a grave made a person unclean for seven days, until cleansed with the water made from the red heifer’s ashes (Numbers 19:16-19).",
    "credit": "Photo: eman, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-NumbersBookof",
+   "audience": "tobd-NumbersBookof",
+   "timelineImmediate": "bsb-numbers-19",
+   "timelineBible": "bsb-numbers-19",
+   "setting": "tobd-NumbersBookof",
+   "custom": "bsb-exodus-12"
   }
  }
 }

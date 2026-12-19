@@ -212,25 +212,30 @@
    "history": [
     {
      "h": "David’s fortieth year",
-     "t": "The records were searched (v.31)."
+     "t": "The records were searched (v.31).",
+     "src": "tobd-David"
     },
     {
      "h": "Dedicated spoils",
-     "t": "From Samuel, Saul, Abner and Joab."
+     "t": "From Samuel, Saul, Abner and Joab.",
+     "src": "bsb-1-chronicles-26"
     }
    ],
    "customs": [
     {
      "h": "Gatekeepers",
-     "t": "Guards and keepers of God’s house."
+     "t": "Guards and keepers of God’s house.",
+     "src": "tobd-Gatekeepers"
     },
     {
      "h": "Temple treasuries",
-     "t": "Storehouses for gifts and spoils."
+     "t": "Storehouses for gifts and spoils.",
+     "src": "tobd-Temple"
     },
     {
      "h": "Levites as judges",
-     "t": "Carrying God’s law into daily life."
+     "t": "Carrying God’s law into daily life.",
+     "src": "tobd-PriestsandLevites"
     }
    ],
    "archaeology": [
@@ -240,7 +245,8 @@
     },
     {
      "h": "Jazer in Gilead",
-     "t": "East of the Jordan; its site is uncertain."
+     "t": "East of the Jordan; its site is uncertain.",
+     "src": "tobd-Jazer"
     }
    ],
    "discussion": "Obed-edom’s family was blessed because he welcomed the ark. How has making room for God in my home shaped my family?",
@@ -331,6 +337,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Large_Stone_Structure_Jerusalem_(30182).jpg",
    "caption": "The Large Stone Structure in the City of David, which some archaeologists identify with David’s palace (the identification is debated). Chapter 26 lists the Levites who kept the gates and the treasuries.",
    "credit": "Photo: Rhododendrites, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-chronicles-26",
+   "timelineBible": "bsb-1-chronicles-26",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "bsb-1-chronicles-26"
   }
  }
 }

@@ -120,31 +120,37 @@
    "history": [
     {
      "h": "Mesha’s revolt",
-     "t": "Moab broke free of Israel about 840 BC."
+     "t": "Moab broke free of Israel about 840 BC.",
+     "src": "tobd-MeshaPerson"
     },
     {
      "h": "Assyrian raids",
-     "t": "Moab paid tribute to Assyria and suffered attacks from desert tribes."
+     "t": "Moab paid tribute to Assyria and suffered attacks from desert tribes.",
+     "src": "tobd-AssyriaAssyrians"
     }
    ],
    "customs": [
     {
      "h": "Shaved heads",
-     "t": "A sign of mourning across the region."
+     "t": "A sign of mourning across the region.",
+     "src": "bsb-isaiah-15"
     },
     {
      "h": "Mourning on rooftops",
-     "t": "Flat roofs were where people gathered and wept."
+     "t": "Flat roofs were where people gathered and wept.",
+     "src": "bsb-isaiah-15"
     }
    ],
    "archaeology": [
     {
      "h": "The Mesha Stele",
-     "t": "Found at Dibon in 1868, now in the Louvre."
+     "t": "Found at Dibon in 1868, now in the Louvre.",
+     "src": "wiki-Mesha_Stele"
     },
     {
      "h": "Dhiban",
-     "t": "Excavations at Dibon show its Iron Age walls and temple area."
+     "t": "Excavations at Dibon show its Iron Age walls and temple area.",
+     "src": "wiki-Dhiban,_Jordan"
     }
    ],
    "discussion": "Isaiah weeps over Moab, an old enemy (v.5). Can I grieve for people I find it hard to love?",
@@ -245,6 +251,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kerak_Castle_from_away.jpg",
    "caption": "Kerak in Jordan, on its steep hill above the wadi, with its Crusader castle. Kerak is usually identified with Kir-hareseth and Kir of Moab: “Kir in Moab is devastated, destroyed in a night!” (Isaiah 15:1).",
    "credit": "Photo: Justwiki, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-IsaiahBookof",
+   "audience": "tobd-IsaiahBookof",
+   "timelineImmediate": "bsb-isaiah-15",
+   "timelineBible": "bsb-isaiah-15",
+   "setting": "tobd-IsaiahBookof",
+   "custom": "bsb-genesis-19"
   }
  }
 }

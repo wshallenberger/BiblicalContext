@@ -196,27 +196,32 @@
    "history": [
     {
      "h": "Hezekiah",
-     "t": "King of Judah about 715-686 BC."
+     "t": "King of Judah about 715-686 BC.",
+     "src": "tobd-Hezekiah"
     },
     {
      "h": "Royal scribes",
-     "t": "Shebna and others served the court."
+     "t": "Shebna and others served the court.",
+     "src": "bsb-proverbs-25"
     }
    ],
    "customs": [
     {
      "h": "Snow at harvest",
-     "t": "Mountain snow cooled drinks."
+     "t": "Mountain snow cooled drinks.",
+     "src": "bsb-proverbs-25"
     },
     {
      "h": "Seats of honor",
-     "t": "Guests were placed by rank."
+     "t": "Guests were placed by rank.",
+     "src": "tobd-MosesSeat"
     }
    ],
    "archaeology": [
     {
      "h": "Siloam inscription",
-     "t": "Hebrew writing from Hezekiah’s tunnel, about 700 BC."
+     "t": "Hebrew writing from Hezekiah’s tunnel, about 700 BC.",
+     "src": "tobd-SiloamPoolof"
     },
     {
      "h": "Hezekiah’s seal",
@@ -291,6 +296,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013-Aerial-Temple_Mount_03.jpg",
    "caption": "The Temple Mount and the Old City of Jerusalem from the air, the royal city of Solomon and, later, of Hezekiah.",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ProverbsBookof",
+   "audience": "tobd-ProverbsBookof",
+   "timelineImmediate": "bsb-proverbs-25",
+   "timelineBible": "bsb-proverbs-25",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-2-kings-18"
   }
  }
 }

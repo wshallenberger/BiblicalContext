@@ -176,31 +176,37 @@
    "history": [
     {
      "h": "Hebrew slaves",
-     "t": "Egyptian records list many Semitic household servants in the Middle Kingdom."
+     "t": "Egyptian records list many Semitic household servants in the Middle Kingdom.",
+     "src": "tobd-HebrewLanguage"
     },
     {
      "h": "Captain of the guard",
-     "t": "A high official, perhaps over the royal bodyguard."
+     "t": "A high official, perhaps over the royal bodyguard.",
+     "src": "bsb-genesis-39"
     }
    ],
    "customs": [
     {
      "h": "Stewards",
-     "t": "A trusted slave could run a great man’s estate."
+     "t": "A trusted slave could run a great man’s estate.",
+     "src": "bsb-genesis-39"
     },
     {
      "h": "The cloak",
-     "t": "A garment again becomes false evidence."
+     "t": "A garment again becomes false evidence.",
+     "src": "bsb-genesis-39"
     }
    ],
    "archaeology": [
     {
      "h": "Tale of Two Brothers",
-     "t": "An Egyptian story with a false accusation like this one."
+     "t": "An Egyptian story with a false accusation like this one.",
+     "src": "wiki-Tale_of_Two_Brothers"
     },
     {
      "h": "Brooklyn Papyrus",
-     "t": "A list of servants in an Egyptian household includes many Asiatics."
+     "t": "A list of servants in an Egyptian household includes many Asiatics.",
+     "src": "wiki-Brooklyn_Medical_Papyrus"
     }
    ],
    "discussion": "Joseph did the right thing and landed in prison, and the LORD was still with him (vv.20-21). How do I keep faith when doing right makes things worse?",
@@ -265,6 +271,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Model_of_a_Porch_and_Garden_MET_DP350592.jpg",
    "caption": "A model of a house porch and garden pool from the tomb of Meketre at Thebes (about 1981-1975 BC, Metropolitan Museum of Art). A wealthy Egyptian household like Potiphar’s, where Joseph was put “in charge of his household” (Genesis 39:4).",
    "credit": "Metropolitan Museum of Art, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-39",
+   "timelineBible": "bsb-genesis-39",
+   "setting": "tobd-GenesisBookof",
+   "custom": "bsb-genesis-39"
   }
  }
 }

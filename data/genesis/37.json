@@ -228,27 +228,32 @@
    "history": [
     {
      "h": "Caravan trade",
-     "t": "Spices and gums from Gilead were sold in Egypt."
+     "t": "Spices and gums from Gilead were sold in Egypt.",
+     "src": "tobd-Caravan"
     },
     {
      "h": "Twenty shekels",
-     "t": "A price for a slave in the early second millennium BC."
+     "t": "A price for a slave in the early second millennium BC.",
+     "src": "tobd-HalfShekelTax"
     }
    ],
    "customs": [
     {
      "h": "A special robe",
-     "t": "A favorite son’s robe set him apart from his brothers."
+     "t": "A favorite son’s robe set him apart from his brothers.",
+     "src": "bsb-genesis-37"
     },
     {
      "h": "Cisterns",
-     "t": "Pits cut in rock to store rainwater."
+     "t": "Pits cut in rock to store rainwater.",
+     "src": "tobd-Cistern"
     }
    ],
    "archaeology": [
     {
      "h": "Tel Dothan",
-     "t": "A large mound on the route from the hills to the coast road."
+     "t": "A large mound on the route from the hills to the coast road.",
+     "src": "tobd-Dothan"
     },
     {
      "h": "Slave prices",
@@ -345,6 +350,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dothan,_where_Joseph_was_sold_by_his_brethren_American_Colony,_Jerusalem.jpg",
    "caption": "Dothan, where Joseph was sold by his brothers, photographed by the American Colony in Jerusalem (early 20th century). Joseph followed his brothers there from Shechem; the caravan road to Egypt ran close by (Genesis 37:17, 25).",
    "credit": "American Colony, Jerusalem, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-37",
+   "timelineBible": "bsb-genesis-37",
+   "setting": "tobd-Dothan",
+   "custom": "bsb-2-samuel-13"
   }
  }
 }

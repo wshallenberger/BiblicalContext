@@ -117,21 +117,25 @@
    "history": [
     {
      "h": "Absalom’s revolt",
-     "t": "David across the Jordan."
+     "t": "David across the Jordan.",
+     "src": "tobd-Absalom"
     },
     {
      "h": "Royal prayers",
-     "t": "Long life for the king."
+     "t": "Long life for the king.",
+     "src": "tobd-PrayerofManasseh"
     }
    ],
    "customs": [
     {
      "h": "High rocks",
-     "t": "Refuges from enemies."
+     "t": "Refuges from enemies.",
+     "src": "tobd-HighPlace"
     },
     {
      "h": "Vows",
-     "t": "Promised in trouble, paid in thanks."
+     "t": "Promised in trouble, paid in thanks.",
+     "src": "tobd-VowVows"
     }
    ],
    "archaeology": [
@@ -141,7 +145,8 @@
     },
     {
      "h": "Mahanaim",
-     "t": "Its site east of the Jordan is uncertain."
+     "t": "Its site east of the Jordan is uncertain.",
+     "src": "tobd-Mahanaim"
     }
    ],
    "discussion": "“Lead me to the rock that is higher than I” (v.2). What am I trying to stand on that is not high enough?",
@@ -203,7 +208,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Roman_siege_ramp_seen_from_the_hilltop,_Masada_(15444361849).jpg",
    "caption": "The view down from the high rock of Masada above the Dead Sea. “Lead me to the rock that is higher than I” (Psalm 61:2).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Carole Raddato, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-61",
+   "timelineBible": "bsb-psalms-61",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-psalms-66"
   }
  }
 }

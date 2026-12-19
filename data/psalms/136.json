@@ -188,21 +188,25 @@
    "history": [
     {
      "h": "The exodus",
-     "t": "The Red Sea divided."
+     "t": "The Red Sea divided.",
+     "src": "tobd-Exodusthe"
     },
     {
      "h": "The Temple’s dedication",
-     "t": "The refrain sung as fire fell."
+     "t": "The refrain sung as fire fell.",
+     "src": "tobd-Temple"
     }
    ],
    "customs": [
     {
      "h": "Call and response",
-     "t": "Leader and congregation."
+     "t": "Leader and congregation.",
+     "src": "bsb-psalms-136"
     },
     {
      "h": "Passover",
-     "t": "The Great Hallel sung at the meal."
+     "t": "The Great Hallel sung at the meal.",
+     "src": "tobd-Hallelujah"
     }
    ],
    "archaeology": [
@@ -212,7 +216,8 @@
     },
     {
      "h": "Egyptian chariots",
-     "t": "Tomb and temple reliefs show the chariot armies of the New Kingdom."
+     "t": "Tomb and temple reliefs show the chariot armies of the New Kingdom.",
+     "src": "tobd-EgyptEgyptian"
     }
    ],
    "discussion": "The refrain repeats 26 times. Which line of this psalm would I most want to answer with “His loving devotion endures forever” today?",
@@ -282,7 +287,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Moses.jpg",
    "caption": "The mountains of southern Sinai. “He led His people through the wilderness. His loving devotion endures forever” (Psalm 136:16).",
-   "credit": "Wikimedia Commons"
+   "credit": "Photo: Mohammed Moussa, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-136",
+   "timelineBible": "bsb-psalms-136",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-psalms-136"
   }
  }
 }

@@ -204,35 +204,42 @@
    "history": [
     {
      "h": "Siege warfare",
-     "t": "Babylon, like Assyria, took cities with ramps, rams and starvation."
+     "t": "Babylon, like Assyria, took cities with ramps, rams and starvation.",
+     "src": "tobd-Warfare"
     },
     {
      "h": "The incense trade",
-     "t": "Caravans from south Arabia supplied temple incense."
+     "t": "Caravans from south Arabia supplied temple incense.",
+     "src": "tobd-Incense"
     }
    ],
    "customs": [
     {
      "h": "Signal fires",
-     "t": "Beacons on hilltops warned of invasion."
+     "t": "Beacons on hilltops warned of invasion.",
+     "src": "bsb-jeremiah-6"
     },
     {
      "h": "Gleaning",
-     "t": "After harvest the vines were picked over a second time (v.9)."
+     "t": "After harvest the vines were picked over a second time (v.9).",
+     "src": "tobd-GleanGleaning"
     },
     {
      "h": "Refining silver",
-     "t": "Bellows, fire and lead separated silver from dross."
+     "t": "Bellows, fire and lead separated silver from dross.",
+     "src": "bsb-jeremiah-6"
     }
    ],
    "archaeology": [
     {
      "h": "Ramat Rahel",
-     "t": "A royal building of the kings of Judah stood on this hill south of Jerusalem, probably Beth-haccherem."
+     "t": "A royal building of the kings of Judah stood on this hill south of Jerusalem, probably Beth-haccherem.",
+     "src": "wiki-Ramat_Rachel"
     },
     {
      "h": "Tekoa",
-     "t": "The site, Khirbet Tequ‘, lies about ten miles south of Jerusalem."
+     "t": "The site, Khirbet Tequ‘, lies about ten miles south of Jerusalem.",
+     "src": "tobd-TekoaTekoites"
     }
    ],
    "discussion": "Where am I at a crossroads, and what would “the good way” (v.16) be there?",
@@ -320,6 +327,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Proto-aeolic.JPG",
    "caption": "A carved stone capital from the royal building of the kings of Judah at Ramat Rahel, between Jerusalem and Bethlehem, probably the Beth-haccherem where a warning signal was to be raised: “send up a signal over Beth-haccherem, for disaster looms from the north” (Jeremiah 6:1).",
    "credit": "Photo: Agus Santoso, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JeremiahBookof",
+   "audience": "tobd-JeremiahBookof",
+   "timelineImmediate": "bsb-jeremiah-6",
+   "timelineBible": "bsb-jeremiah-6",
+   "setting": "tobd-JeremiahBookof",
+   "custom": "bsb-jeremiah-6"
   }
  }
 }

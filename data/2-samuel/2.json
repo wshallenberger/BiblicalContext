@@ -212,35 +212,42 @@
    "history": [
     {
      "h": "Two kingdoms",
-     "t": "Judah under David, Israel under Ish-bosheth."
+     "t": "Judah under David, Israel under Ish-bosheth.",
+     "src": "tobd-KingdomofGodKingdomofHeaven"
     },
     {
      "h": "Seven and a half years",
-     "t": "David’s reign at Hebron (v.11)."
+     "t": "David’s reign at Hebron (v.11).",
+     "src": "bsb-2-samuel-2"
     }
    ],
    "customs": [
     {
      "h": "Anointing by the people",
-     "t": "The elders of a tribe made the king."
+     "t": "The elders of a tribe made the king.",
+     "src": "tobd-Anoint"
     },
     {
      "h": "Contest of champions",
-     "t": "Picked men fought before the armies."
+     "t": "Picked men fought before the armies.",
+     "src": "bsb-2-samuel-2"
     },
     {
      "h": "The trumpet",
-     "t": "A ram’s horn called the troops to stop."
+     "t": "A ram’s horn called the troops to stop.",
+     "src": "tobd-Trumpet"
     }
    ],
    "archaeology": [
     {
      "h": "The pool of Gibeon",
-     "t": "A rock-cut shaft with 79 steps, excavated 1956."
+     "t": "A rock-cut shaft with 79 steps, excavated 1956.",
+     "src": "tobd-GibeonGibeonites"
     },
     {
      "h": "Gibeon jar handles",
-     "t": "Handles stamped with the name Gibeon were found there."
+     "t": "Handles stamped with the name Gibeon were found there.",
+     "src": "tobd-GibeonGibeonites"
     }
    ],
    "discussion": "Before acting, David “inquired of the LORD” (v.1). What decision am I facing that I have not yet brought to God in prayer?",
@@ -349,6 +356,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Pool_of_Gibeon.png",
    "caption": "The excavated site of Gibeon (el-Jib) north of Jerusalem, where a great rock-cut pool with a spiral stair was found in 1956. Joab and Abner’s men “took up positions on opposite sides of the pool” (2 Samuel 2:13).",
    "credit": "Photo: Natritmeyer, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-SamuelBooksofFirstandSecond",
+   "audience": "tobd-SamuelBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-samuel-2",
+   "timelineBible": "bsb-2-samuel-2",
+   "setting": "tobd-SamuelBooksofFirstandSecond",
+   "custom": "tobd-JudahTribeof"
   }
  }
 }

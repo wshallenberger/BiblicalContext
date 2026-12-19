@@ -121,31 +121,37 @@
    "history": [
     {
      "h": "The king and the people",
-     "t": "David prays for both."
+     "t": "David prays for both.",
+     "src": "tobd-King"
     },
     {
      "h": "The Most Holy Place",
-     "t": "The inner room of God’s house."
+     "t": "The inner room of God’s house.",
+     "src": "tobd-Tabernacle"
     }
    ],
    "customs": [
     {
      "h": "Lifted hands",
-     "t": "The posture of prayer."
+     "t": "The posture of prayer.",
+     "src": "tobd-Hand"
     },
     {
      "h": "The Pit",
-     "t": "A picture of death."
+     "t": "A picture of death.",
+     "src": "tobd-BottomlessPit"
     }
    ],
    "archaeology": [
     {
      "h": "Cisterns",
-     "t": "Plastered pits stored water and sometimes held prisoners (Jeremiah 38:6)."
+     "t": "Plastered pits stored water and sometimes held prisoners (Jeremiah 38:6).",
+     "src": "tobd-Cistern"
     },
     {
      "h": "Temple plans",
-     "t": "Temples at Ain Dara and Tell Tayinat have the same three rooms as Solomon’s Temple."
+     "t": "Temples at Ain Dara and Tell Tayinat have the same three rooms as Solomon’s Temple.",
+     "src": "tobd-Temple"
     }
    ],
    "discussion": "Some “speak peace… while malice is in their hearts” (v.3). Where do my words and my heart not match?",
@@ -208,6 +214,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_Mount_(Aerial_view,_2007)_01.jpg",
    "caption": "The Temple Mount in Jerusalem from the air, Mount Zion of the Psalms: “I have installed My King on Zion, upon My holy mountain” (Psalm 2:6).",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-28",
+   "timelineBible": "bsb-psalms-28",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-1-kings-8"
   }
  }
 }

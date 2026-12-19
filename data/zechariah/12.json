@@ -140,35 +140,42 @@
    "history": [
     {
      "h": "Josiah’s death",
-     "t": "Killed at Megiddo in 609 BC; Jeremiah wrote laments for him."
+     "t": "Killed at Megiddo in 609 BC; Jeremiah wrote laments for him.",
+     "src": "tobd-Josiah"
     },
     {
      "h": "The crucifixion",
-     "t": "A soldier pierced Jesus’ side about AD 30."
+     "t": "A soldier pierced Jesus’ side about AD 30.",
+     "src": "tobd-Crucifixion"
     }
    ],
    "customs": [
     {
      "h": "Mourning for an only son",
-     "t": "The deepest family grief."
+     "t": "The deepest family grief.",
+     "src": "tobd-Mourning"
     },
     {
      "h": "Families mourning apart",
-     "t": "Men and women lamented separately."
+     "t": "Men and women lamented separately.",
+     "src": "tobd-Mourning"
     },
     {
      "h": "Cup of judgment",
-     "t": "A picture of God’s wrath."
+     "t": "A picture of God’s wrath.",
+     "src": "tobd-Cup"
     }
    ],
    "archaeology": [
     {
      "h": "Megiddo",
-     "t": "The great tell guarding the pass into the Jezreel valley."
+     "t": "The great tell guarding the pass into the Jezreel valley.",
+     "src": "tobd-MegiddoMegiddon"
     },
     {
      "h": "Crucifixion evidence",
-     "t": "A heel bone pierced by a nail, found in a Jerusalem tomb, shows how crucifixion was done."
+     "t": "A heel bone pierced by a nail, found in a Jerusalem tomb, shows how crucifixion was done.",
+     "src": "tobd-Crucifixion"
     }
    ],
    "discussion": "“They will look on Me, the One they have pierced” (v.10). What happens in my heart when I look at Jesus on the cross?",
@@ -242,6 +249,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AERIAL_VIEW_OF_TEL_MEGIDDO_(7723470910).jpg",
    "caption": "Tel Megiddo from the air, above the Jezreel plain (2012). King Josiah was killed near here, and the mourning for him was remembered for generations. “On that day the wailing in Jerusalem will be as great as the wailing of Hadad-rimmon in the plain of Megiddo” (Zechariah 12:11).",
    "credit": "Photo: Israel Ministry of Tourism, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ZechariahBookof",
+   "audience": "tobd-ZechariahBookof",
+   "timelineImmediate": "bsb-zechariah-12",
+   "timelineBible": "bsb-zechariah-12",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-isaiah-51"
   }
  }
 }

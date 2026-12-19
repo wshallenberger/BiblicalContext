@@ -120,35 +120,42 @@
    "history": [
     {
      "h": "Gethsemane",
-     "t": "Jesus quoted verse 7 on the night of His arrest."
+     "t": "Jesus quoted verse 7 on the night of His arrest.",
+     "src": "tobd-Gethsemane"
     },
     {
      "h": "The disciples",
-     "t": "All fled when Jesus was arrested (Mark 14:50)."
+     "t": "All fled when Jesus was arrested (Mark 14:50).",
+     "src": "bsb-mark-14"
     }
    ],
    "customs": [
     {
      "h": "Ritual washing",
-     "t": "Water to cleanse impurity."
+     "t": "Water to cleanse impurity.",
+     "src": "bsb-zechariah-13"
     },
     {
      "h": "Prophet’s cloak",
-     "t": "A hairy mantle like Elijah’s."
+     "t": "A hairy mantle like Elijah’s.",
+     "src": "bsb-zechariah-13"
     },
     {
      "h": "Refining",
-     "t": "Melting metal to remove dross."
+     "t": "Melting metal to remove dross.",
+     "src": "bsb-zechariah-13"
     }
    ],
    "archaeology": [
     {
      "h": "Gihon Spring",
-     "t": "Jerusalem’s spring, source of its water from earliest times."
+     "t": "Jerusalem’s spring, source of its water from earliest times.",
+     "src": "tobd-GihonSpringof"
     },
     {
      "h": "Mikvehs",
-     "t": "Ritual baths for purification are common in Jerusalem from the Second Temple period."
+     "t": "Ritual baths for purification are common in Jerusalem from the Second Temple period.",
+     "src": "wiki-Mikveh"
     }
    ],
    "discussion": "God says, “I will refine them like silver and test them like gold” (v.9). How has God used hard times to purify my faith?",
@@ -213,6 +220,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gihon_Spring_IMG_5895.JPG",
    "caption": "The Gihon Spring in the City of David, Jerusalem’s ancient water source (2013). “On that day a fountain will be opened to the house of David and the people of Jerusalem, to cleanse them from sin and impurity” (Zechariah 13:1).",
    "credit": "Photo: Deror avi, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ZechariahBookof",
+   "audience": "tobd-ZechariahBookof",
+   "timelineImmediate": "bsb-zechariah-13",
+   "timelineBible": "bsb-zechariah-13",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-numbers-19"
   }
  }
 }

@@ -133,31 +133,37 @@
    "history": [
     {
      "h": "The Gihon spring",
-     "t": "Jerusalem’s water source."
+     "t": "Jerusalem’s water source.",
+     "src": "tobd-GihonSpringof"
     },
     {
      "h": "Temple feasts",
-     "t": "Meals from the peace offerings."
+     "t": "Meals from the peace offerings.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     }
    ],
    "customs": [
     {
      "h": "Springs",
-     "t": "Life in a dry land."
+     "t": "Life in a dry land.",
+     "src": "tobd-SimeonTribeof"
     },
     {
      "h": "Feasting",
-     "t": "Eating before the LORD."
+     "t": "Eating before the LORD.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     }
    ],
    "archaeology": [
     {
      "h": "Gihon spring",
-     "t": "Its waters were brought into the city by Hezekiah’s tunnel."
+     "t": "Its waters were brought into the city by Hezekiah’s tunnel.",
+     "src": "tobd-GihonSpringof"
     },
     {
      "h": "Warren’s Shaft",
-     "t": "An early water system in the City of David."
+     "t": "An early water system in the City of David.",
+     "src": "wiki-Warren's_Shaft"
     }
    ],
    "discussion": "“In Your light we see light” (v.9). How does knowing God change the way I see everything else?",
@@ -214,12 +220,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalm_118_11Q5.jpg",
    "caption": "Psalm 118 in the Great Psalms Scroll (11Q5) from Qumran Cave 11. The scroll writes the divine name YHWH in old Paleo-Hebrew letters, set apart from the square script around it.",
-   "credit": "Israel Antiquities Authority, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/One_of_the_oldest_olive_trees_in_the_Garden_of_Gethsemane..jpg",
    "caption": "An ancient olive tree in the Garden of Gethsemane, at the foot of the Mount of Olives in Jerusalem. Farming pictures of trees, fields, vineyards and harvests run all through Proverbs.",
    "credit": "Photo: Bogdan Kosar, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-36",
+   "timelineBible": "bsb-psalms-36",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-leviticus-7"
   }
  }
 }

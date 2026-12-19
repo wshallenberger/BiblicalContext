@@ -244,27 +244,32 @@
    "history": [
     {
      "h": "The land of Tob",
-     "t": "North of Gilead, where Jephthah lived as an outlaw."
+     "t": "North of Gilead, where Jephthah lived as an outlaw.",
+     "src": "tobd-Tob"
     },
     {
      "h": "The Ammonite claim",
-     "t": "Land between the Arnon and the Jabbok."
+     "t": "Land between the Arnon and the Jabbok.",
+     "src": "bsb-judges-11"
     }
    ],
    "customs": [
     {
      "h": "Women’s victory dances",
-     "t": "Women came out with tambourines after a battle."
+     "t": "Women came out with tambourines after a battle.",
+     "src": "bsb-judges-11"
     },
     {
      "h": "Vows",
-     "t": "Promises made to God, often in danger."
+     "t": "Promises made to God, often in danger.",
+     "src": "tobd-VowVows"
     }
    ],
    "archaeology": [
     {
      "h": "Gilead",
-     "t": "Wooded hills east of the Jordan."
+     "t": "Wooded hills east of the Jordan.",
+     "src": "tobd-GileadPlace"
     },
     {
      "h": "Tambourines",
@@ -361,6 +366,14 @@
    "caption": "Landscape with the story of Jephthah’s daughter, a Flemish painting of about 1580-85 (Rijksmuseum). It shows her coming out to meet her father and going to the mountains with her friends.",
    "credit": "Painting (about 1580-85), Rijksmuseum, Amsterdam, CC0 / Wikimedia Commons",
    "kind": "art"
+  },
+  "src": {
+   "author": "tobd-JudgesBookof",
+   "audience": "tobd-JudgesBookof",
+   "timelineImmediate": "bsb-judges-11",
+   "timelineBible": "bsb-judges-11",
+   "setting": "tobd-JudgesBookof",
+   "custom": "bsb-numbers-20"
   }
  }
 }

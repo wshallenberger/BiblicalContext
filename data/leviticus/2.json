@@ -148,27 +148,32 @@
    "history": [
     {
      "h": "Frankincense trade",
-     "t": "Caravans brought frankincense north from Sheba and Arabia."
+     "t": "Caravans brought frankincense north from Sheba and Arabia.",
+     "src": "tobd-Frankincense"
     },
     {
      "h": "Bread of the poor",
-     "t": "Grain was the cheapest offering a person could bring."
+     "t": "Grain was the cheapest offering a person could bring.",
+     "src": "tobd-Bread"
     }
    ],
    "customs": [
     {
      "h": "Baking",
-     "t": "Flat cakes were baked in clay ovens or on griddles."
+     "t": "Flat cakes were baked in clay ovens or on griddles.",
+     "src": "bsb-leviticus-2"
     },
     {
      "h": "Salt and covenants",
-     "t": "Eating salt together sealed friendship and treaties."
+     "t": "Eating salt together sealed friendship and treaties.",
+     "src": "tobd-CovenantofSalt"
     }
    ],
    "archaeology": [
     {
      "h": "Incense altars",
-     "t": "Small stone incense altars are common at Iron Age sites."
+     "t": "Small stone incense altars are common at Iron Age sites.",
+     "src": "tobd-Altar"
     },
     {
      "h": "Grinding stones",
@@ -237,6 +242,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Model_Bakery_and_Brewery_from_the_Tomb_of_Meketre_MET_DT208237.jpg",
    "caption": "A model bakery from the tomb of Meketre (about 1981-1975 BC, Metropolitan Museum of Art): grinding, kneading and baking. Grain offerings could be brought as flour, or as cakes “baked in an oven,” on a griddle or in a pan (Leviticus 2:4-7).",
    "credit": "Metropolitan Museum of Art, CC0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-LeviticusBookof",
+   "audience": "tobd-LeviticusBookof",
+   "timelineImmediate": "bsb-leviticus-2",
+   "timelineBible": "bsb-leviticus-2",
+   "setting": "tobd-LeviticusBookof",
+   "custom": "bsb-numbers-18"
   }
  }
 }

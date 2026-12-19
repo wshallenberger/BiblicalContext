@@ -172,31 +172,37 @@
    "history": [
     {
      "h": "No title",
-     "t": "One of only four untitled psalms in Book One."
+     "t": "One of only four untitled psalms in Book One.",
+     "src": "bsb-psalms-33"
     },
     {
      "h": "Royal armies",
-     "t": "Kings boasted of numbers."
+     "t": "Kings boasted of numbers.",
+     "src": "bsb-psalms-33"
     }
    ],
    "customs": [
     {
      "h": "Ten strings",
-     "t": "A harp or zither."
+     "t": "A harp or zither.",
+     "src": "tobd-MusicalInstruments"
     },
     {
      "h": "A new song",
-     "t": "For a new act of God."
+     "t": "For a new act of God.",
+     "src": "tobd-MosesSongof"
     }
    ],
    "archaeology": [
     {
      "h": "Megiddo ivory",
-     "t": "An ivory from Megiddo shows a lyre player before a ruler."
+     "t": "An ivory from Megiddo shows a lyre player before a ruler.",
+     "src": "tobd-Ivory"
     },
     {
      "h": "Creation texts",
-     "t": "Babylonian Enuma Elish tells creation by battle; Genesis and this psalm by word."
+     "t": "Babylonian Enuma Elish tells creation by battle; Genesis and this psalm by word.",
+     "src": "tobd-CreationMyths"
     }
    ],
    "discussion": "“He spoke, and it came to be” (v.9). What would change if I believed God’s word is that powerful?",
@@ -259,6 +265,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_Mount_(Aerial_view,_2007)_01.jpg",
    "caption": "The Temple Mount in Jerusalem from the air, Mount Zion of the Psalms: “I have installed My King on Zion, upon My holy mountain” (Psalm 2:6).",
    "credit": "Photo: Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-33",
+   "timelineBible": "bsb-psalms-33",
+   "setting": "tobd-Jerusalem",
+   "custom": "tobd-MusicalInstruments"
   }
  }
 }

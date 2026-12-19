@@ -288,21 +288,25 @@
    "history": [
     {
      "h": "Simeon inside Judah",
-     "t": "Simeon was later absorbed into Judah."
+     "t": "Simeon was later absorbed into Judah.",
+     "src": "tobd-JudahTribeof"
     },
     {
      "h": "Dan’s move north",
-     "t": "Told in Judges 18."
+     "t": "Told in Judges 18.",
+     "src": "tobd-DanTribeof"
     }
    ],
    "customs": [
     {
      "h": "The leader last",
-     "t": "Joshua took his share after all the tribes."
+     "t": "Joshua took his share after all the tribes.",
+     "src": "bsb-joshua-19"
     },
     {
      "h": "Rebuilding a town",
-     "t": "Joshua rebuilt Timnath-serah."
+     "t": "Joshua rebuilt Timnath-serah.",
+     "src": "bsb-joshua-19"
     }
    ],
    "archaeology": [
@@ -312,7 +316,8 @@
     },
     {
      "h": "Khirbet Tibneh",
-     "t": "A likely site of Timnath-serah."
+     "t": "A likely site of Timnath-serah.",
+     "src": "wiki-Khirbet_Tibnah"
     }
    ],
    "discussion": "Joshua could have taken the best land first, but he waited until everyone else had theirs. Where can I put others first?",
@@ -413,6 +418,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tel_Dan_-_Canaanite_Gate.jpg",
    "caption": "The mud-brick Canaanite gate at Tel Dan, from the Middle Bronze Age. The tribe of Dan “went up and fought against Leshem, captured it” and renamed it Dan (Joshua 19:47).",
    "credit": "Photo: Adrianlw, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-JoshuaBookof",
+   "audience": "tobd-JoshuaBookof",
+   "timelineImmediate": "bsb-joshua-19",
+   "timelineBible": "bsb-joshua-19",
+   "setting": "tobd-JoshuaBookof",
+   "custom": "bsb-genesis-49"
   }
  }
 }

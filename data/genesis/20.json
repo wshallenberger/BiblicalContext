@@ -156,31 +156,37 @@
    "history": [
     {
      "h": "Gerar",
-     "t": "A town in the western Negev."
+     "t": "A town in the western Negev.",
+     "src": "tobd-Gerar"
     },
     {
      "h": "Royal harems",
-     "t": "Kings took women into their households."
+     "t": "Kings took women into their households.",
+     "src": "bsb-genesis-20"
     }
    ],
    "customs": [
     {
      "h": "The great sin",
-     "t": "Adultery, as ancient texts call it."
+     "t": "Adultery, as ancient texts call it.",
+     "src": "tobd-Sin"
     },
     {
      "h": "Silver for honor",
-     "t": "A payment to clear Sarah’s name."
+     "t": "A payment to clear Sarah’s name.",
+     "src": "bsb-genesis-20"
     }
    ],
    "archaeology": [
     {
      "h": "Tel Haror",
-     "t": "A large Middle Bronze Age town in the western Negev, likely Gerar."
+     "t": "A large Middle Bronze Age town in the western Negev, likely Gerar.",
+     "src": "wiki-Tel_Haror"
     },
     {
      "h": "Ugaritic texts",
-     "t": "Legal texts from Ugarit in Syria call adultery ‘the great sin.’"
+     "t": "Legal texts from Ugarit in Syria call adultery ‘the great sin.’",
+     "src": "wiki-Ugaritic_texts"
     }
    ],
    "discussion": "Abraham feared there was “no fear of God in this place” (v.11), but he was wrong. Where have I assumed the worst about people and acted out of fear?",
@@ -263,7 +269,15 @@
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Israel-2013-Ein_Avdat_02.jpg",
    "caption": "The canyon of Ein Avdat in the Negev. “Now Abraham journeyed from there to the region of the Negev and settled between Kadesh and Shur” (Genesis 20:1). Gerar lay in the western Negev toward Gaza.",
-   "credit": "Godot13 / Wikimedia Commons"
+   "credit": "Godot13, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-GenesisBookof",
+   "audience": "tobd-GenesisBookof",
+   "timelineImmediate": "bsb-genesis-20",
+   "timelineBible": "bsb-genesis-20",
+   "setting": "tobd-Gerar",
+   "custom": "bsb-leviticus-18"
   }
  }
 }

@@ -244,35 +244,42 @@
    "history": [
     {
      "h": "Records of the north",
-     "t": "Some tribes’ lists are short, perhaps because of the Assyrian conquest."
+     "t": "Some tribes’ lists are short, perhaps because of the Assyrian conquest.",
+     "src": "tobd-NorthNorthCountry"
     },
     {
      "h": "Joshua’s family",
-     "t": "Ten generations from Ephraim (vv.20-27)."
+     "t": "Ten generations from Ephraim (vv.20-27).",
+     "src": "tobd-JoshuaBookof"
     }
    ],
    "customs": [
     {
      "h": "Counted by clans",
-     "t": "Armies were raised by families."
+     "t": "Armies were raised by families.",
+     "src": "bsb-1-chronicles-7"
     },
     {
      "h": "Livestock raids",
-     "t": "A cause of feuds."
+     "t": "A cause of feuds.",
+     "src": "bsb-1-chronicles-7"
     },
     {
      "h": "Naming a child",
-     "t": "Beriah recalls a tragedy."
+     "t": "Beriah recalls a tragedy.",
+     "src": "tobd-NamesSignificanceof"
     }
    ],
    "archaeology": [
     {
      "h": "Beth-horon",
-     "t": "Two villages on the ascent from the coast to the hills."
+     "t": "Two villages on the ascent from the coast to the hills.",
+     "src": "tobd-BethHoron"
     },
     {
      "h": "Shechem",
-     "t": "Tell Balata, between Ebal and Gerizim."
+     "t": "Tell Balata, between Ebal and Gerizim.",
+     "src": "tobd-ShechemPlace"
     }
    ],
    "discussion": "Ephraim named his son for his grief, but the family went on to give Israel Joshua. Where have I seen God bring something good after a loss?",
@@ -376,6 +383,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shechem_and_Mount_Gerizim_(4879170359).jpg",
    "caption": "Shechem in the valley between Mount Ebal and Mount Gerizim, in the hill country of Ephraim and Manasseh. Ephraim’s lands reached “Shechem and its villages” (1 Chronicles 7:28).",
    "credit": "Oregon State University Special Collections, no known copyright restrictions / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-chronicles-7",
+   "timelineBible": "bsb-1-chronicles-7",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "bsb-1-chronicles-7"
   }
  }
 }

@@ -181,31 +181,37 @@
    "history": [
     {
      "h": "David hunted",
-     "t": "He was betrayed and trapped more than once (1 Samuel 23:7-12)."
+     "t": "He was betrayed and trapped more than once (1 Samuel 23:7-12).",
+     "src": "tobd-Hunting"
     },
     {
      "h": "Jewish night prayer",
-     "t": "Verse 5 is said before sleep."
+     "t": "Verse 5 is said before sleep.",
+     "src": "tobd-PrayerofManasseh"
     }
    ],
    "customs": [
     {
      "h": "Deposits",
-     "t": "Valuables entrusted to a guardian."
+     "t": "Valuables entrusted to a guardian.",
+     "src": "bsb-psalms-31"
     },
     {
      "h": "Broken pots",
-     "t": "Thrown on the rubbish heap."
+     "t": "Thrown on the rubbish heap.",
+     "src": "bsb-psalms-31"
     }
    ],
    "archaeology": [
     {
      "h": "Potsherds",
-     "t": "Broken pottery fills every tell and dates its layers."
+     "t": "Broken pottery fills every tell and dates its layers.",
+     "src": "tobd-Potsherd"
     },
     {
      "h": "Keilah",
-     "t": "David was nearly handed over to Saul there (1 Samuel 23:12); identified with Khirbet Qila."
+     "t": "David was nearly handed over to Saul there (1 Samuel 23:12); identified with Khirbet Qila.",
+     "src": "tobd-KeilahPlace"
     }
    ],
    "discussion": "“My times are in Your hands” (v.15). What part of my future am I trying to hold in my own hands?",
@@ -268,6 +274,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_10th_century_Stepped_Stone_Structure-ViewC_(3782447127).jpg",
    "caption": "The Stepped Stone Structure on the City of David, the hill David captured and made his capital (2 Samuel 5:6-9). Many archaeologists date it to the 10th or 9th century BC; the dating is debated.",
    "credit": "Photo: Wikimedia Commons, CC BY-SA 2.0"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-31",
+   "timelineBible": "bsb-psalms-31",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-leviticus-6"
   }
  }
 }

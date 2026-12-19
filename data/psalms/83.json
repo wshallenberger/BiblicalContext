@@ -157,27 +157,32 @@
    "history": [
     {
      "h": "Deborah and Barak",
-     "t": "Sisera defeated at the Kishon."
+     "t": "Sisera defeated at the Kishon.",
+     "src": "tobd-DeborahSongof"
     },
     {
      "h": "Jehoshaphat’s crisis",
-     "t": "Moab and Ammon invade (2 Chronicles 20)."
+     "t": "Moab and Ammon invade (2 Chronicles 20).",
+     "src": "bsb-2-chronicles-20"
     }
    ],
    "customs": [
     {
      "h": "Alliances of kings",
-     "t": "Small states joined against a common foe."
+     "t": "Small states joined against a common foe.",
+     "src": "tobd-KingsBooksofFirstandSecond"
     },
     {
      "h": "Naming the enemy",
-     "t": "Laments listed the foes before God."
+     "t": "Laments listed the foes before God.",
+     "src": "tobd-GodNamesof"
     }
    ],
    "archaeology": [
     {
      "h": "The Kurkh Monolith",
-     "t": "Shalmaneser III lists Ahab among the kings allied against him at Qarqar."
+     "t": "Shalmaneser III lists Ahab among the kings allied against him at Qarqar.",
+     "src": "wiki-Kurkh_Monoliths"
     },
     {
      "h": "Byblos",
@@ -266,12 +271,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalms_Scroll.jpg",
    "caption": "Part of the Great Psalms Scroll (11Q5) from Qumran Cave 11, copied in the first half of the first century AD. More copies of the Psalms were found among the Dead Sea Scrolls than of any other book.",
-   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AERIAL_VIEW_OF_TEL_MEGIDDO_(7723470910).jpg",
    "caption": "The mound of Megiddo above the Jezreel Valley, where the River Kishon runs toward the sea. Deborah’s song places the battle with Sisera “by the waters of Megiddo” (Judges 5:19).",
    "credit": "Photo: Israel Tourism, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-83",
+   "timelineBible": "bsb-psalms-83",
+   "setting": "tobd-PsalmsBookof",
+   "custom": "bsb-2-chronicles-20"
   }
  }
 }

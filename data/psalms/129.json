@@ -117,21 +117,25 @@
    "history": [
     {
      "h": "Slavery in Egypt",
-     "t": "Israel’s youth."
+     "t": "Israel’s youth.",
+     "src": "tobd-EgyptEgyptian"
     },
     {
      "h": "Assyria and Babylon",
-     "t": "Later oppressors."
+     "t": "Later oppressors.",
+     "src": "tobd-AssyriaAssyrians"
     }
    ],
    "customs": [
     {
      "h": "Rooftop grass",
-     "t": "Sprouting and withering."
+     "t": "Sprouting and withering.",
+     "src": "bsb-psalms-129"
     },
     {
      "h": "Harvest greetings",
-     "t": "Blessings exchanged in the fields."
+     "t": "Blessings exchanged in the fields.",
+     "src": "tobd-Harvest"
     }
    ],
    "archaeology": [
@@ -194,12 +198,20 @@
   "historicalImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalms_Scroll.jpg",
    "caption": "Part of the Great Psalms Scroll (11Q5) from Qumran Cave 11, copied in the first half of the first century AD. More copies of the Psalms were found among the Dead Sea Scrolls than of any other book.",
-   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons"
+   "credit": "Israel Antiquities Authority / Library of Congress, via Wikimedia Commons (public domain)"
   },
   "currentImage": {
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Judea_1_by_David_Shankbone.jpg",
    "caption": "Hills of Judea. “The plowmen plowed over my back; they made their furrows long” (Psalm 129:3).",
    "credit": "David Shankbone, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-PsalmsBookof",
+   "audience": "tobd-PsalmsBookof",
+   "timelineImmediate": "bsb-psalms-129",
+   "timelineBible": "bsb-psalms-129",
+   "setting": "tobd-Jerusalem",
+   "custom": "bsb-hosea-11"
   }
  }
 }

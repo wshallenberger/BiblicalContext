@@ -196,25 +196,30 @@
    "history": [
     {
      "h": "Gezer as dowry",
-     "t": "Pharaoh burned Gezer and gave it with his daughter (v.16)."
+     "t": "Pharaoh burned Gezer and gave it with his daughter (v.16).",
+     "src": "tobd-Gezer"
     },
     {
      "h": "The Red Sea fleet",
-     "t": "Joint ventures with Phoenician sailors to Ophir."
+     "t": "Joint ventures with Phoenician sailors to Ophir.",
+     "src": "tobd-RedSea"
     }
    ],
    "customs": [
     {
      "h": "Towns as payment",
-     "t": "Allies were paid in land."
+     "t": "Allies were paid in land.",
+     "src": "bsb-1-kings-9"
     },
     {
      "h": "Store and chariot cities",
-     "t": "Royal bases for supplies and horses."
+     "t": "Royal bases for supplies and horses.",
+     "src": "tobd-Chariot"
     },
     {
      "h": "Three yearly feasts",
-     "t": "Unleavened Bread, Weeks and Tabernacles."
+     "t": "Unleavened Bread, Weeks and Tabernacles.",
+     "src": "tobd-FeastsandFestivalsofIsrael"
     }
    ],
    "archaeology": [
@@ -224,7 +229,8 @@
     },
     {
      "h": "Ophir ostracon",
-     "t": "A pottery note from Tell Qasile mentions ‘gold of Ophir.’"
+     "t": "A pottery note from Tell Qasile mentions ‘gold of Ophir.’",
+     "src": "wiki-Tel_Qasile_ostraca"
     }
    ],
    "discussion": "God’s blessing came with a warning (vv.6-9). Do I listen to God’s warnings as seriously as to His promises?",
@@ -340,6 +346,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_six-chambered_gate_of_iron-age_Gezer_(5752467334).jpg",
    "caption": "The six-chambered gate of Iron Age Gezer (2011). Solomon built “Hazor, Megiddo, and Gezer” (1 Kings 9:15), and similar gates have been found at all three; how they should be dated is still argued.",
    "credit": "Photo: Ian Scott, CC BY-SA 2.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-KingsBooksofFirstandSecond",
+   "audience": "tobd-KingsBooksofFirstandSecond",
+   "timelineImmediate": "bsb-1-kings-9",
+   "timelineBible": "bsb-1-kings-9",
+   "setting": "tobd-Gezer",
+   "custom": "bsb-1-kings-9"
   }
  }
 }

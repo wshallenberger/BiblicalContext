@@ -120,25 +120,30 @@
    "history": [
     {
      "h": "The end of the northern kingdom",
-     "t": "Samaria fell in 722 BC, probably not long after Hosea’s last words."
+     "t": "Samaria fell in 722 BC, probably not long after Hosea’s last words.",
+     "src": "tobd-KingdomofGodKingdomofHeaven"
     },
     {
      "h": "Hosea’s book in Judah",
-     "t": "His words were kept and read in Judah, which survived for another 136 years."
+     "t": "His words were kept and read in Judah, which survived for another 136 years.",
+     "src": "tobd-HoseaBookof"
     }
    ],
    "customs": [
     {
      "h": "Dew in summer",
-     "t": "The only moisture for crops in the dry season."
+     "t": "The only moisture for crops in the dry season.",
+     "src": "tobd-Dew"
     },
     {
      "h": "Lilies",
-     "t": "Wild Madonna lilies in Galilee and Carmel."
+     "t": "Wild Madonna lilies in Galilee and Carmel.",
+     "src": "bsb-hosea-14"
     },
     {
      "h": "Cedars of Lebanon",
-     "t": "Deep-rooted, fragrant, long-lived trees."
+     "t": "Deep-rooted, fragrant, long-lived trees.",
+     "src": "tobd-Lebanon"
     }
    ],
    "archaeology": [
@@ -148,7 +153,8 @@
     },
     {
      "h": "Cedar forests",
-     "t": "Small groves of ancient cedars survive in the mountains of Lebanon."
+     "t": "Small groves of ancient cedars survive in the mountains of Lebanon.",
+     "src": "tobd-PalaceoftheForestofLebanon"
     }
    ],
    "discussion": "God says, “I will heal their apostasy; I will freely love them” (v.4). What would it mean for me to accept God’s free love today?",
@@ -224,6 +230,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lilium_candidum_in_Wadi_Kelah_1.jpg",
    "caption": "Wild Madonna lilies in Wadi Kelah on Mount Carmel, Israel (2013). “I will be like the dew to Israel; he will blossom like the lily and take root like the cedars of Lebanon” (Hosea 14:5).",
    "credit": "Photo: Gideon Pisanty, CC BY 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-HoseaBookof",
+   "audience": "tobd-HoseaBookof",
+   "timelineImmediate": "bsb-hosea-14",
+   "timelineBible": "bsb-hosea-14",
+   "setting": "tobd-Samaria",
+   "custom": "bsb-hosea-14"
   }
  }
 }

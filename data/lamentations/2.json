@@ -172,31 +172,37 @@
    "history": [
     {
      "h": "The temple burned",
-     "t": "Nebuzaradan, captain of Nebuchadnezzar’s guard, burned the temple, the palace and the houses of Jerusalem and broke down the walls (2 Kings 25:8-10)."
+     "t": "Nebuzaradan, captain of Nebuchadnezzar’s guard, burned the temple, the palace and the houses of Jerusalem and broke down the walls (2 Kings 25:8-10).",
+     "src": "tobd-Temple"
     },
     {
      "h": "The king exiled",
-     "t": "Zedekiah was captured, blinded and taken to Babylon (2 Kings 25:7)."
+     "t": "Zedekiah was captured, blinded and taken to Babylon (2 Kings 25:7).",
+     "src": "bsb-2-kings-25"
     }
    ],
    "customs": [
     {
      "h": "Sackcloth and dust",
-     "t": "Signs of mourning and repentance."
+     "t": "Signs of mourning and repentance.",
+     "src": "tobd-Sackcloth"
     },
     {
      "h": "Gestures of scorn",
-     "t": "Clapping, hissing and shaking the head at a fallen enemy."
+     "t": "Clapping, hissing and shaking the head at a fallen enemy.",
+     "src": "bsb-lamentations-2"
     },
     {
      "h": "Night watches",
-     "t": "The night was divided into three watches of about four hours."
+     "t": "The night was divided into three watches of about four hours.",
+     "src": "tobd-Night"
     }
    ],
    "archaeology": [
     {
      "h": "Burned houses in the City of David",
-     "t": "Excavations found houses destroyed by fire in 586 BC, with arrowheads, burned wood and clay seal impressions."
+     "t": "Excavations found houses destroyed by fire in 586 BC, with arrowheads, burned wood and clay seal impressions.",
+     "src": "wiki-City_of_David_(archaeological_site)"
     },
     {
      "h": "The alphabet in order",
@@ -301,6 +307,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JRSLM_210416_City_of_David_Area_G_01.jpg",
    "caption": "Area G in the City of David, Jerusalem (2017). Excavations on this slope found the burned remains of houses destroyed when Babylon took the city in 586 BC. “He has swallowed up all her palaces and destroyed her strongholds” (Lamentations 2:5).",
    "credit": "Photo: Oren Rozen, CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-LamentationsBookof",
+   "audience": "tobd-LamentationsBookof",
+   "timelineImmediate": "bsb-lamentations-2",
+   "timelineBible": "bsb-lamentations-2",
+   "setting": "tobd-LamentationsBookof",
+   "custom": "bsb-lamentations-2"
   }
  }
 }

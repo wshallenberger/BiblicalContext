@@ -216,27 +216,32 @@
    "history": [
     {
      "h": "Bought slaves",
-     "t": "Belonged to the priest’s household and ate the holy food."
+     "t": "Belonged to the priest’s household and ate the holy food.",
+     "src": "bsb-leviticus-22"
     },
     {
      "h": "Foreign offerings",
-     "t": "Foreigners could bring offerings too."
+     "t": "Foreigners could bring offerings too.",
+     "src": "tobd-OfferingsandSacrifices"
     }
    ],
    "customs": [
     {
      "h": "Firstborn animals",
-     "t": "Stayed with the mother at least seven days."
+     "t": "Stayed with the mother at least seven days.",
+     "src": "tobd-Firstborn"
     },
     {
      "h": "Freewill gifts",
-     "t": "A little more freedom than for vows."
+     "t": "A little more freedom than for vows.",
+     "src": "bsb-leviticus-22"
     }
    ],
    "archaeology": [
     {
      "h": "Animal bones",
-     "t": "Bones from temple areas show selected young, healthy animals."
+     "t": "Bones from temple areas show selected young, healthy animals.",
+     "src": "tobd-Animals"
     },
     {
      "h": "Seals of priests",
@@ -305,6 +310,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Procession_of_the_Aamu,_Tomb_of_Khnumhotep_II_(composite).jpg",
    "caption": "The procession of the Aamu, visitors from Canaan, painted in the tomb of Khnumhotep II at Beni Hasan (about 1890 BC). Even an animal bought from a foreigner had to be without defect (Leviticus 22:25).",
    "credit": "Composite by A.D. Riddle, public domain / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-LeviticusBookof",
+   "audience": "tobd-LeviticusBookof",
+   "timelineImmediate": "bsb-leviticus-22",
+   "timelineBible": "bsb-leviticus-22",
+   "setting": "tobd-LeviticusBookof",
+   "custom": "bsb-exodus-23"
   }
  }
 }

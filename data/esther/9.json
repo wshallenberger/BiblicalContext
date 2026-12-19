@@ -225,27 +225,32 @@
     },
     {
      "h": "Purim established",
-     "t": "By two letters, from Mordecai and from Esther."
+     "t": "By two letters, from Mordecai and from Esther.",
+     "src": "bsb-esther-9"
     }
    ],
    "customs": [
     {
      "h": "No plunder taken",
-     "t": "Noted three times."
+     "t": "Noted three times.",
+     "src": "bsb-esther-9"
     },
     {
      "h": "Gifts of food",
-     "t": "Portions sent to friends."
+     "t": "Portions sent to friends.",
+     "src": "tobd-FoodandFoodPreparation"
     },
     {
      "h": "Gifts to the poor",
-     "t": "Part of the feast from the start."
+     "t": "Part of the feast from the start.",
+     "src": "tobd-SpiritualGifts"
     }
    ],
    "archaeology": [
     {
      "h": "Esther scrolls",
-     "t": "Hand-written megillot, often illustrated, read aloud at Purim."
+     "t": "Hand-written megillot, often illustrated, read aloud at Purim.",
+     "src": "tobd-EstherBookof"
     },
     {
      "h": "Purim in 2 Maccabees",
@@ -331,6 +336,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Esther_Megillah_Italy_1616.jpg",
    "caption": "An illustrated Esther scroll from Italy (1616, National Library of Israel). “These days should be remembered and celebrated by every generation, family, province, and city” (Esther 9:28).",
    "credit": "National Library of Israel, CC BY-SA 3.0 / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-EstherBookof",
+   "audience": "tobd-EstherBookof",
+   "timelineImmediate": "bsb-esther-9",
+   "timelineBible": "bsb-esther-9",
+   "setting": "tobd-EstherBookof",
+   "custom": "bsb-1-samuel-15"
   }
  }
 }

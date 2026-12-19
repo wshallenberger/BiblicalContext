@@ -232,35 +232,42 @@
    "history": [
     {
      "h": "An eastern coalition",
-     "t": "Moab, Ammon and Mount Seir."
+     "t": "Moab, Ammon and Mount Seir.",
+     "src": "bsb-2-chronicles-20"
     },
     {
      "h": "Ships at Ezion-geber",
-     "t": "Wrecked before sailing (v.37)."
+     "t": "Wrecked before sailing (v.37).",
+     "src": "tobd-EzionGeber"
     }
    ],
    "customs": [
     {
      "h": "A national fast",
-     "t": "Humbling the whole people."
+     "t": "Humbling the whole people.",
+     "src": "tobd-FastFasting"
     },
     {
      "h": "Singers before the army",
-     "t": "Praise as the battle cry."
+     "t": "Praise as the battle cry.",
+     "src": "tobd-Singer"
     },
     {
      "h": "Three days of plunder",
-     "t": "Wealth left by the dead."
+     "t": "Wealth left by the dead.",
+     "src": "bsb-2-chronicles-20"
     }
    ],
    "archaeology": [
     {
      "h": "En-gedi",
-     "t": "Oasis on the Dead Sea with an ancient settlement."
+     "t": "Oasis on the Dead Sea with an ancient settlement.",
+     "src": "tobd-EnGedi"
     },
     {
      "h": "Tekoa",
-     "t": "Khirbet Tequ’, south of Bethlehem."
+     "t": "Khirbet Tequ’, south of Bethlehem.",
+     "src": "tobd-TekoaTekoites"
     }
    ],
    "discussion": "“We do not know what to do, but our eyes are upon You” (v.12). Where do I need to pray that prayer now?",
@@ -360,6 +367,14 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David_river_waterfall_-_Ein_Gedi_National_Park_(1).jpg",
    "caption": "The waterfall of Nahal David at En-gedi above the Dead Sea. The invaders were “already in Hazazon-tamar” (that is, En-gedi) (2 Chronicles 20:2).",
    "credit": "Photo: Radosław Botev, CC BY 3.0 PL / Wikimedia Commons"
+  },
+  "src": {
+   "author": "tobd-ChroniclesBooksofFirstandSecond",
+   "audience": "tobd-ChroniclesBooksofFirstandSecond",
+   "timelineImmediate": "bsb-2-chronicles-20",
+   "timelineBible": "bsb-2-chronicles-20",
+   "setting": "tobd-ChroniclesBooksofFirstandSecond",
+   "custom": "bsb-2-chronicles-20"
   }
  }
 }
