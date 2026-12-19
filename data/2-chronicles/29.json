@@ -228,11 +228,13 @@
    "history": [
     {
      "h": "Hezekiah’s twenty-nine years",
-     "t": "About 715-686 BC."
+     "t": "About 715-686 BC.",
+     "src": "tobd-Hezekiah"
     },
     {
      "h": "After Samaria’s fall",
-     "t": "The north had fallen to Assyria in 722 BC."
+     "t": "The north had fallen to Assyria in 722 BC.",
+     "src": "tobd-Samaria"
     }
    ],
    "customs": [
@@ -255,7 +257,8 @@
    "archaeology": [
     {
      "h": "A bulla of Hezekiah",
-     "t": "A seal impression reading ‘Belonging to Hezekiah son of Ahaz, king of Judah’ found near the Temple Mount."
+     "t": "A seal impression reading ‘Belonging to Hezekiah son of Ahaz, king of Judah’ found near the Temple Mount.",
+     "src": "tobd-Hezekiah"
     },
     {
      "h": "The Kidron Valley",

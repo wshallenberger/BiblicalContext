@@ -205,7 +205,8 @@
       "customs": [
         {
           "h": "Patrons and Followers",
-          "t": "Greek teachers had loyal students who defended them against rivals, a pattern Paul says has crept into the church."
+          "t": "Greek teachers had loyal students who defended them against rivals, a pattern Paul says has crept into the church.",
+          "src": "web-36bc084ad3"
         },
         {
           "h": "Crucifixion",
@@ -307,7 +308,8 @@
       "audience": "tobd-CorinthiansFirstLettertothe",
       "timelineImmediate": "bsb-1-corinthians-1",
       "timelineBible": "bsb-1-corinthians-1",
-      "setting": "tobd-Corinth"
+      "setting": "tobd-Corinth",
+      "custom": "web-36bc084ad3"
     }
   }
 }
