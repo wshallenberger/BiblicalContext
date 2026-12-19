@@ -97,7 +97,7 @@
     "setting": "Paul tells how, fourteen years later, he went to Jerusalem with Barnabas and Titus and laid out his gospel to the leaders. They added nothing to it and agreed that he would go to the Gentiles. Then he tells of a later confrontation with Peter at Antioch, where Peter withdrew from eating with Gentiles.",
     "custom": "Jews did not normally eat with Gentiles because of food laws and purity rules. Peter had eaten freely with Gentiles until emissaries came from James. Paul saw this as a statement that Gentile believers were second class.",
     "timelineImmediate": "Chapter 3 turns to the heart of the argument: how did the Galatians receive the Spirit?",
-    "timelineBible": "Paul quotes Psalm 143:2 in v.16, “no one will be justified by works of the law.” Verse 20 is one of the most personal statements in the letter.",
+    "timelineBible": "Paul quotes Psalm 143:2 in v.16, “by works of the law no one will be justified.” Verse 20 is one of the most personal statements in the letter.",
     "sparkNotes": "Paul went to Jerusalem and the leaders, including James, Cephas, and John, gave him the right hand of fellowship. Titus, a Greek, was not compelled to be circumcised. At Antioch, Paul opposed Peter to his face, because he drew back from table fellowship. A person is justified by faith in Christ, not by works of the law. “I have been crucified with Christ.”",
     "translation": [
       {
@@ -113,13 +113,23 @@
         "verseRef": "v.13",
         "meaning": "Playing a part on a stage. Even Barnabas went along.",
         "gloss": "Acting a part"
+      },
+      {
+        "english": "circumcision",
+        "greek": "περιτομή (peritomē)",
+        "verseRef": "v.7",
+        "meaning": "Abbott-Smith’s lexicon defines it as circumcision; of the rite itself; of the state of circumcision; the circumcised. It appears 4 times in this chapter.",
+        "gloss": "Circumcision",
+        "strongs": "G4061",
+        "lang": "Greek",
+        "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922), via STEPBible TBESG (CC BY 4.0)"
       }
     ],
     "gospelParallels": [],
     "otBackground": [
       {
         "ref": "Psalm 143:2",
-        "note": "“No one living is righteous before you.”"
+        "note": "“no one alive is righteous before You.”"
       },
       {
         "ref": "Genesis 12:3",

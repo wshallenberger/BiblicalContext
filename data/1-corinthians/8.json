@@ -65,7 +65,7 @@
     "setting": "Corinth had many temples, and much of the meat sold in its markets had first been offered to idols. Some believers thought this meat was harmless because idols are nothing. Others, still troubled, thought eating it was worship. Paul says knowledge puffs up but love builds up.",
     "custom": "Public meals often took place in temple dining rooms for guilds, weddings, and festivals. Declining an invitation could mean social isolation. Leftover meat from sacrifices was sold in the markets.",
     "timelineImmediate": "Chapter 9 gives Paul’s own example of giving up rights for others. Chapter 10 warns that going to idol feasts is a different matter.",
-    "timelineBible": "Paul affirms the Shema, “the Lord our God, the Lord is one” (Deuteronomy 6:4), in v.6, adding Christ to the confession: “one Lord, Jesus Christ, through whom are all things.”",
+    "timelineBible": "Paul affirms the Shema, “the Lord our God, the Lord is one” (Deuteronomy 6:4), in v.6, adding Christ to the confession: “one Lord, Jesus Christ, through whom all things came”",
     "sparkNotes": "Believers who know idols are nothing feel free to eat meat offered to them. But others with weaker consciences are wounded when they see it. Knowledge makes people proud, but love builds up. Paul says he would never eat meat if it made his brother fall.",
     "translation": [
       {
@@ -81,6 +81,16 @@
         "verseRef": "v.1",
         "meaning": "The building word again (as in chapter 3). Love constructs people.",
         "gloss": "Constructs"
+      },
+      {
+        "english": "sacrificed to idols",
+        "greek": "εἰδωλόθυτος (eidōlothutos)",
+        "verseRef": "v.1",
+        "meaning": "Abbott-Smith’s lexicon defines it as sacrificed to idols. It appears 4 times in this chapter.",
+        "gloss": "Sacrificed to idols",
+        "strongs": "G1494",
+        "lang": "Greek",
+        "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922), via STEPBible TBESG (CC BY 4.0)"
       }
     ],
     "gospelParallels": [],
@@ -121,7 +131,7 @@
       "customs": [
         {
           "h": "Dining in Temples",
-          "t": "Temples had dining rooms. Paul mentions someone “reclining at table in an idol’s temple” (v.10)."
+          "t": "Temples had dining rooms. Paul mentions someone “eating in an idol’s temple” (v.10)."
         },
         {
           "h": "Conscience",

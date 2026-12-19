@@ -134,9 +134,9 @@
     "genre": "Letter, answering reports and questions point by point",
     "audience": "The church in Corinth, founded by Paul a few years earlier",
     "mapLabel": "CORINTH, THE GIFTS OF THE SPIRIT",
-    "setting": "The Corinthians had asked about spiritual gifts. Paul says that all gifts come from the same Spirit and are given for the good of all. He uses the human body to show that every member is needed and none can say to another, “I don’t need you.”",
+    "setting": "The Corinthians had asked about spiritual gifts. Paul says that all gifts come from the same Spirit and are given for the good of all. He uses the human body to show that every member is needed and none can say to another, “I do not need you.”",
     "custom": "Greek writers used a body as a picture of the city, with the belly representing the people and the head the rulers, to urge unity. Paul adapts it: Christ is the head, and every member, including the weak, matters.",
-    "timelineImmediate": "Chapter 13, the love chapter, shows the “still more excellent way” (v.31) in which all the gifts are to be used.",
+    "timelineImmediate": "Chapter 13, the love chapter, shows the “the most excellent way” (v.31) in which all the gifts are to be used.",
     "timelineBible": "“Jesus is Lord” (v.3) is the basic Christian confession, which also appears in Romans 10:9. The Trinity appears in vv.4-6: Spirit, Lord, God.",
     "sparkNotes": "No one can say “Jesus is Lord” except by the Spirit. There are many gifts but one Spirit, many services but one Lord, many workings but one God. The body has many parts, and the weaker ones are indispensable. If one suffers, all suffer, and if one is honored, all rejoice.",
     "translation": [
@@ -153,6 +153,16 @@
         "verseRef": "v.7",
         "meaning": "Benefit that is shared. Gifts are for the church, not personal showing.",
         "gloss": "The shared benefit"
+      },
+      {
+        "english": "member",
+        "greek": "μέλος (melos)",
+        "verseRef": "v.12",
+        "meaning": "Abbott-Smith’s lexicon defines it as a member, limb of the body. It appears 13 times in this chapter.",
+        "gloss": "Member",
+        "strongs": "G3196",
+        "lang": "Greek",
+        "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922), via STEPBible TBESG (CC BY 4.0)"
       }
     ],
     "gospelParallels": [],

@@ -127,9 +127,9 @@
     "audience": "The Christians in Rome, a mixed community of Jews and Gentiles",
     "mapLabel": "ROME, A MIXED CHURCH OF JEWS AND GENTILES",
     "setting": "Paul turns to someone who condemns the people described in chapter 1. He is probably speaking to a moral, religious person, and soon addresses a Jew by name (v.17). He argues that God judges everyone by the same standard, with no exceptions for those who have the law or the right heritage.",
-    "custom": "Jews were proud of having the law, circumcision, and being “a guide to the blind” (vv.17-20). Paul answers by saying that what counts is a changed heart. He ends with a play on words: a true Jew is one “inwardly,” and his praise is from God, not people (vv.28-29).",
+    "custom": "Jews were proud of having the law, circumcision, and being “a guide for the blind” (vv.17-20). Paul answers by saying that what counts is a changed heart. He ends with a play on words: a true Jew is one “inwardly,” and his praise is from God, not people (vv.28-29).",
     "timelineImmediate": "Paul’s argument tightens in chapter 3: if everyone is guilty, what advantage does the Jew have? Then he gives the verdict in 3:9-20.",
-    "timelineBible": "“God will repay each person according to what he has done” (v.6) quotes Psalm 62:12 and Proverbs 24:12. The idea of the law written on the heart (v.15) recalls Jeremiah 31:33. Verse 24 quotes Isaiah 52:5.",
+    "timelineBible": "“will repay each one according to his deeds” (v.6) quotes Psalm 62:12 and Proverbs 24:12. The idea of the law written on the heart (v.15) recalls Jeremiah 31:33. Verse 24 quotes Isaiah 52:5.",
     "sparkNotes": "Paul says anyone who judges others is doing the same things himself, and that God judges fairly with no favorites. Those without the law have a conscience, while Jews who boast in the law but break it dishonor God. Real circumcision is a matter of the heart.",
     "translation": [
       {
@@ -145,6 +145,16 @@
         "verseRef": "v.4",
         "meaning": "God’s goodness. Paul says it is meant to lead to repentance, not to be taken as permission to ignore him.",
         "gloss": "Goodness"
+      },
+      {
+        "english": "circumcision",
+        "greek": "περιτομή (peritomē)",
+        "verseRef": "v.25",
+        "meaning": "Abbott-Smith’s lexicon defines it as circumcision; of the rite itself; of the state of circumcision; the circumcised. It appears 6 times in this chapter.",
+        "gloss": "Circumcision",
+        "strongs": "G4061",
+        "lang": "Greek",
+        "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922), via STEPBible TBESG (CC BY 4.0)"
       }
     ],
     "gospelParallels": [],
@@ -199,7 +209,7 @@
         },
         {
           "h": "Torah Scrolls",
-          "t": "Scrolls like those found at Qumran show how a Jew “rested in the law” by studying it."
+          "t": "Scrolls like those found at Qumran show how a Jew “rely on the law” by studying it."
         }
       ],
       "discussion": "Paul says that judging others is easy because we excuse ourselves. Where do I most easily see someone else’s fault but miss my own?",

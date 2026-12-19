@@ -133,7 +133,7 @@
   "setting": "Paul asks the Philippians to be of one mind, putting others first. As an example, he quotes or composes a hymn: Christ, who was equal with God, made himself nothing, took a servant’s form, and died on a cross, and God exalted him above every name. Paul then sends news about Timothy and Epaphroditus.",
   "custom": "Roman society prized honor and rank. In a colony that valued status, the picture of Christ giving up rank was a challenge. The hymn moves from humbling to exalting, like the descent and rise of a story.",
   "timelineImmediate": "Chapter 3 gives Paul’s own example of giving up status for Christ.",
-  "timelineBible": "The ending of the hymn quotes Isaiah 45:23, “To me every knee will bow.” Paul applies this to Jesus. The picture of Christ as servant echoes Isaiah 52-53.",
+  "timelineBible": "The ending of the hymn quotes Isaiah 45:23, “every knee will bow before Me” Paul applies this to Jesus. The picture of Christ as servant echoes Isaiah 52-53.",
   "sparkNotes": "Do nothing from rivalry or conceit, but count others more significant. Have the mind of Christ, who did not grasp equality with God but emptied himself, taking the form of a servant, becoming obedient to death on a cross. God exalted him, and every knee should bow. Work out your salvation with fear and trembling. Shine like stars. Paul hopes to send Timothy, and Epaphroditus has recovered from a near-fatal illness.",
   "translation": [
    {
@@ -149,13 +149,23 @@
     "verseRef": "v.6-7",
     "meaning": "The outward shape that expresses what something really is.",
     "gloss": "Shape"
+   },
+   {
+    "english": "form",
+    "greek": "μορφή (morphē)",
+    "verseRef": "v.6",
+    "meaning": "Abbott-Smith’s lexicon defines it as form, shape, appearance. It appears 2 times in this chapter.",
+    "gloss": "Form",
+    "strongs": "G3444",
+    "lang": "Greek",
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922), via STEPBible TBESG (CC BY 4.0)"
    }
   ],
   "gospelParallels": [],
   "otBackground": [
    {
     "ref": "Isaiah 45:23",
-    "note": "“Every knee will bow, every tongue will swear.”"
+    "note": "“Every knee will bow before Me, every tongue will swear allegiance.”"
    },
    {
     "ref": "Isaiah 53:12",

@@ -74,7 +74,7 @@
     "genre": "Letter, answering reports and questions point by point",
     "audience": "The church in Corinth, founded by Paul a few years earlier",
     "mapLabel": "CORINTH, FOUNDED ON THE SPIRIT’S POWER",
-    "setting": "Paul recalls how he first came to Corinth “in weakness and fear and much trembling,” preaching only Jesus Christ crucified. He says true wisdom comes from the Spirit, who reveals what no human eye has seen, and he contrasts the natural person with the one who has the Spirit.",
+    "setting": "Paul recalls how he first came to Corinth “in weakness and fear, and with much trembling.” preaching only Jesus Christ crucified. He says true wisdom comes from the Spirit, who reveals what no human eye has seen, and he contrasts the natural person with the one who has the Spirit.",
     "custom": "Greek orators prided themselves on style. Paul refused to put on a show, preaching plainly so that faith would rest on God’s power, not human skill. The phrase “mature” (v.6) may recall the initiated in mystery religions, a term Paul reuses.",
     "timelineImmediate": "Chapter 3 tells the Corinthians they are still infants because of their quarrels, then compares leaders to builders on a foundation.",
     "timelineBible": "Verse 9 quotes a blend of Isaiah 64:4 and 65:17. “Who has known the mind of the Lord?” (v.16) quotes Isaiah 40:13, which Paul also uses in Romans 11:34.",
@@ -93,6 +93,16 @@
         "verseRef": "v.14",
         "meaning": "A person who has only natural life and not the Spirit. The word comes from psychē, soul.",
         "gloss": "Soulish person"
+      },
+      {
+        "english": "wisdom",
+        "greek": "σοφία (sophia)",
+        "verseRef": "v.1",
+        "meaning": "Abbott-Smith’s lexicon defines it as skill, intelligence, wisdom; of human wisdom; of wisdom in spiritual things; of divine wisdom. It appears 7 times in this chapter.",
+        "gloss": "Wisdom",
+        "strongs": "G4678",
+        "lang": "Greek",
+        "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922), via STEPBible TBESG (CC BY 4.0)"
       }
     ],
     "gospelParallels": [],

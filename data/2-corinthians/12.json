@@ -94,7 +94,7 @@
     "genre": "Letter, personal and defensive, among Paul’s most emotional",
     "audience": "The church in Corinth, after a painful period of conflict",
     "mapLabel": "CORINTH, PAUL’S THORN IN THE FLESH",
-    "setting": "Paul tells of a vision fourteen years before in which he was caught up into the third heaven, then describes a thorn in the flesh given to keep him humble. He asked the Lord three times to remove it. The Lord answered, “My grace is sufficient for you, for my power is made perfect in weakness.”",
+    "setting": "Paul tells of a vision fourteen years before in which he was caught up into the third heaven, then describes a thorn in the flesh given to keep him humble. He asked the Lord three times to remove it. The Lord answered, “My grace is sufficient for you, for My power is perfected in weakness.”",
     "custom": "Paul speaks of himself in the third person, out of humility. Some Jewish writers counted three or seven heavens, and the “third heaven” is usually taken as the place of God’s presence. The thorn (skolops) is a stake or splinter. Its nature is unknown: an illness, an opponent, or a temptation have all been suggested.",
     "timelineImmediate": "Chapter 13 closes the letter with warnings of his coming visit.",
     "timelineBible": "Paul’s three prayers are often compared with Jesus’ prayers in Gethsemane. The “paradise” of v.4 appears in Luke 23:43 and Revelation 2:7. The “thorns” image may recall Numbers 33:55 and Ezekiel 28:24.",
@@ -113,6 +113,16 @@
         "verseRef": "v.9",
         "meaning": "Enough. God’s grace is enough, not a bit short.",
         "gloss": "Is enough"
+      },
+      {
+        "english": "weakness",
+        "greek": "ἀσθένεια (astheneia)",
+        "verseRef": "v.5",
+        "meaning": "Abbott-Smith’s lexicon defines it as weakness, frailty, sickness. It appears 4 times in this chapter.",
+        "gloss": "Weakness: weak",
+        "strongs": "G769",
+        "lang": "Greek",
+        "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922), via STEPBible TBESG (CC BY 4.0)"
       }
     ],
     "gospelParallels": [],

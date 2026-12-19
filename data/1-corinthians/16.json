@@ -109,7 +109,7 @@
     "setting": "Paul ends with the collection for the poor Christians in Jerusalem, his travel plans, and greetings. He expects to stay in Ephesus until Pentecost and then to come to Corinth through Macedonia. He ends with a handwritten greeting and the word “Maranatha.”",
     "custom": "Paul tells the Corinthians to set aside money on the first day of the week, probably the day of worship. The word “Maranatha” is Aramaic for “Our Lord, come!” or “Our Lord has come,” and it was preserved untranslated among Greek-speaking Christians.",
     "timelineImmediate": "Paul wrote 2 Corinthians later, after more trouble and after meeting Titus in Macedonia.",
-    "timelineBible": "Paul ties his plans to the church calendar: Pentecost (v.8) was the feast of weeks. “Be on your guard, stand firm in the faith” echoes Joshua 1:6-9 and Psalm 31:24.",
+    "timelineBible": "Paul ties his plans to the church calendar: Pentecost (v.8) was the feast of weeks. “Be on the alert. Stand firm in the faith.” echoes Joshua 1:6-9 and Psalm 31:24.",
     "sparkNotes": "Paul tells them to save up a gift each week for the believers in Jerusalem. He plans to visit after traveling through Macedonia, but will stay in Ephesus for now because a great door has opened. He recommends Timothy and Apollos and greets them from Aquila and Priscilla and the churches of Asia. He writes the last lines himself.",
     "translation": [
       {
@@ -125,13 +125,23 @@
         "verseRef": "v.1-2",
         "meaning": "A rare word for a gathering of money for a religious or charitable purpose.",
         "gloss": "A gathering of gifts"
+      },
+      {
+        "english": "collection",
+        "greek": "λογία (logia)",
+        "verseRef": "v.1",
+        "meaning": "Abbott-Smith’s lexicon defines it as a collection. It appears 2 times in this chapter.",
+        "gloss": "Collection",
+        "strongs": "G3048",
+        "lang": "Greek",
+        "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922), via STEPBible TBESG (CC BY 4.0)"
       }
     ],
     "gospelParallels": [],
     "otBackground": [
       {
         "ref": "Psalm 31:24",
-        "note": "“Be strong and take heart, all you who hope in the Lord.”"
+        "note": "“Be strong and courageous, all you who hope in the LORD.”"
       },
       {
         "ref": "Joshua 1:9",

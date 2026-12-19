@@ -93,7 +93,7 @@
   "setting": "John sees the Lamb standing on Mount Zion with the 144,000 who have his name written on their foreheads. Angels announce the gospel, the fall of Babylon, and judgment on those who worship the beast. A voice says, “Blessed are the dead—those who die in the Lord” Then the earth is harvested like grain and grapes.",
   "custom": "Grain harvest and grape vintage were common pictures of judgment (Joel 3:13). The winepress is trodden outside the city. “Babylon” is a code name for Rome.",
   "timelineImmediate": "Chapter 15 introduces the seven bowls.",
-  "timelineBible": "Joel 3:13 (“Put in the sickle”), Isaiah 63:1-6 (the winepress), and Daniel 7:13 (“One like the Son of Man,” v.14) all lie behind this chapter.",
+  "timelineBible": "Joel 3:13 (“Swing the sickle”), Isaiah 63:1-6 (the winepress), and Daniel 7:13 (“One like the Son of Man,” v.14) all lie behind this chapter.",
   "translation": [
    {
     "english": "firstfruits",
@@ -108,13 +108,23 @@
     "verseRef": "v.6",
     "meaning": "Good news that does not end.",
     "gloss": "Lasting good news"
+   },
+   {
+    "english": "sickle",
+    "greek": "δρέπανον (drepanon)",
+    "verseRef": "v.14",
+    "meaning": "Abbott-Smith’s lexicon defines it as a sickle, pruning-hook. It appears 7 times in this chapter.",
+    "gloss": "Sickle",
+    "strongs": "G1407",
+    "lang": "Greek",
+    "source": "Abbott-Smith, Manual Greek Lexicon of the New Testament (1922), via STEPBible TBESG (CC BY 4.0)"
    }
   ],
   "gospelParallels": [],
   "otBackground": [
    {
     "ref": "Joel 3:13",
-    "note": "“Put in the sickle, for the harvest is ripe.”"
+    "note": "“Swing the sickle, for the harvest is ripe.”"
    },
    {
     "ref": "Isaiah 63:1-6",
