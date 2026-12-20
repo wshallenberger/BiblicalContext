@@ -178,7 +178,7 @@
     {
      "h": "Gibeah of Saul",
      "t": "Saul’s hometown in Benjamin, north of Jerusalem (Tell el-Ful).",
-     "src": "tobd-Saul"
+     "src": "tobd-Gibeah"
     },
     {
      "h": "Bows and arrows",
@@ -249,7 +249,7 @@
   },
   "src": {
    "author": "tobd-PsalmsBookof",
-   "audience": "tobd-PsalmsBookof",
+   "audience": "isbe-psalms-book-of",
    "timelineImmediate": "bsb-psalms-8",
    "timelineBible": "bsbm-5d8cc44539",
    "custom": "bsb-numbers-5",

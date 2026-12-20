@@ -256,7 +256,7 @@
     {
      "h": "Gall and sour wine",
      "t": "Bitter drinks.",
-     "src": "tobd-Wine"
+     "src": "isbe-gall"
     }
    ],
    "archaeology": [
@@ -338,7 +338,7 @@
   },
   "src": {
    "author": "tobd-PsalmsBookof",
-   "audience": "tobd-PsalmsBookof",
+   "audience": "isbe-psalms-book-of",
    "timelineImmediate": "bsbm-5cdb1979e9",
    "timelineBible": "bsbm-d593097617",
    "setting": "bsb-psalms-69",

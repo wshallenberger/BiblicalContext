@@ -155,7 +155,7 @@
     {
      "h": "Paying vows",
      "t": "Thanks at harvest.",
-     "src": "tobd-VowVows"
+     "src": "bsb-psalms-65"
     }
    ],
    "archaeology": [
@@ -233,7 +233,7 @@
   },
   "src": {
    "author": "tobd-PsalmsBookof",
-   "audience": "tobd-PsalmsBookof",
+   "audience": "isbe-psalms-book-of",
    "timelineImmediate": "bsb-psalms-66",
    "timelineBible": "bsbm-ac15d08d5a",
    "setting": "bsb-psalms-65",

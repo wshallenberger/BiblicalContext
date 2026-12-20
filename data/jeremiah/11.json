@@ -177,7 +177,7 @@
     {
      "h": "The Book of the Law",
      "t": "Found in the temple in 622 BC (2 Kings 22).",
-     "src": "tobd-Book"
+     "src": "tobd-ZephaniahBookof"
     },
     {
      "h": "Local shrines closed",
@@ -290,7 +290,7 @@
   },
   "src": {
    "author": "tobd-JeremiahBookof",
-   "audience": "tobd-JeremiahBookof",
+   "audience": "bsb-jeremiah-11",
    "timelineImmediate": "bsb-jeremiah-12",
    "timelineBible": "bsbm-b47c3a8603",
    "custom": "tobd-IsraelHistoryof",

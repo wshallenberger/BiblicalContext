@@ -159,7 +159,7 @@
     {
      "h": "Saul’s jealousy",
      "t": "He tried to kill David many times.",
-     "src": "tobd-Saul"
+     "src": "bsbm-43ad8c713a"
     }
    ],
    "customs": [
@@ -178,12 +178,12 @@
     {
      "h": "Tell el-Ful",
      "t": "Gibeah of Saul, with a fortress from Iron Age Israel.",
-     "src": "tobd-Tell"
+     "src": "tobd-Gibeah"
     },
     {
      "h": "Teraphim",
      "t": "Household idols like the one Michal used have been found in many sites.",
-     "src": "tobd-Teraphim"
+     "src": "tobd-IdolsIdolatry"
     }
    ],
    "discussion": "“I will keep watch for You” (v.9). When danger watches me, what does it mean for me to watch for God?",
@@ -249,7 +249,7 @@
   },
   "src": {
    "author": "tobd-PsalmsBookof",
-   "audience": "tobd-PsalmsBookof",
+   "audience": "isbe-psalms-book-of",
    "timelineImmediate": "bsb-psalms-60",
    "timelineBible": "bsbm-2b29e7fcb3",
    "custom": "bsb-1-kings-14",
