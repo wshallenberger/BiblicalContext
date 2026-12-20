@@ -173,7 +173,8 @@
     },
     {
      "h": "Night visions",
-     "t": "Ancient sages claimed authority from dreams."
+     "t": "Ancient sages claimed authority from dreams.",
+     "src": "tobd-VisionVisions"
     }
    ],
    "customs": [
@@ -274,7 +275,8 @@
    "audience": "tobd-JobBookof",
    "timelineImmediate": "bsb-job-5",
    "timelineBible": "bsbm-083019d27c",
-   "setting": "bsb-job-4"
+   "setting": "bsb-job-4",
+   "custom": "bsb-jeremiah-49"
   }
  }
 }

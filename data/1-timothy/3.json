@@ -150,7 +150,8 @@
     },
     {
      "h": "Household Management",
-     "t": "Paul says a man who cannot manage his own household well cannot care for God's church (3:4-5). Churches met in homes (Romans 16:5; 1 Corinthians 16:19), and 3:15 calls the church the household of God."
+     "t": "Paul says a man who cannot manage his own household well cannot care for God's church (3:4-5). Churches met in homes (Romans 16:5; 1 Corinthians 16:19), and 3:15 calls the church the household of God.",
+     "src": "tobd-CaesarsHousehold"
     }
    ],
    "archaeology": [
@@ -234,7 +235,8 @@
    "audience": "tobd-TimothyFirstLetterto",
    "timelineImmediate": "bsb-1-timothy-4",
    "timelineBible": "bsb-1-timothy-3",
-   "setting": "bsb-1-timothy-3"
+   "setting": "bsb-1-timothy-3",
+   "custom": "tobd-Overseer"
   }
  }
 }

@@ -212,7 +212,8 @@
    "history": [
     {
      "h": "375 sayings",
-     "t": "The collection runs to 22:16."
+     "t": "The collection runs to 22:16.",
+     "src": "tobd-IAmSayings"
     },
     {
      "h": "Solomon’s fame",
@@ -313,7 +314,8 @@
    "audience": "tobd-ProverbsBookof",
    "timelineImmediate": "bsb-proverbs-11",
    "timelineBible": "bsbm-800a9b41e6",
-   "custom": "bsb-proverbs-10"
+   "custom": "bsb-proverbs-10",
+   "setting": "tobd-Jerusalem"
   }
  }
 }

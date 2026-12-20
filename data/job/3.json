@@ -199,7 +199,8 @@
    "customs": [
     {
      "h": "Cursing a day",
-     "t": "A way to say ‘I wish I had never been.’"
+     "t": "A way to say ‘I wish I had never been.’",
+     "src": "tobd-CurseCursed"
     },
     {
      "h": "Sheol",
@@ -285,7 +286,8 @@
    "audience": "tobd-JobBookof",
    "timelineImmediate": "bsb-job-4",
    "timelineBible": "bsbm-7aef7a72d1",
-   "setting": "bsbm-111d1513b5"
+   "setting": "bsbm-111d1513b5",
+   "custom": "bsb-jeremiah-20"
   }
  }
 }

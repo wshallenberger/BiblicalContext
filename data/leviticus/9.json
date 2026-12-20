@@ -180,7 +180,8 @@
    "history": [
     {
      "h": "The first service",
-     "t": "Israel’s regular worship begins here."
+     "t": "Israel’s regular worship begins here.",
+     "src": "isbe-service"
     },
     {
      "h": "One year after Egypt",
@@ -281,7 +282,8 @@
    "audience": "tobd-LeviticusBookof",
    "timelineImmediate": "bsb-leviticus-10",
    "timelineBible": "bsbm-4db27d3179",
-   "setting": "bsb-leviticus-9"
+   "setting": "bsb-leviticus-9",
+   "custom": "bsb-numbers-6"
   }
  }
 }

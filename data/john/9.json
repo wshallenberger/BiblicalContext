@@ -259,7 +259,8 @@
       "history": [
         {
           "h": "Sin and Suffering",
-          "t": "Many assumed illness was punishment for sin, and Jesus rejected that."
+          "t": "Many assumed illness was punishment for sin, and Jesus rejected that.",
+          "src": "tobd-Suffering"
         },
         {
           "h": "Synagogue Ban",
@@ -360,7 +361,8 @@
       "custom": "tobd-Sabbath",
       "author": "tobd-JohnGospelof",
       "timelineBible": "bsbm-4e375c7013",
-      "setting": "tobd-SiloamPoolof"
+      "setting": "tobd-SiloamPoolof",
+      "timelineImmediate": "bsb-john-9"
     }
   }
 }

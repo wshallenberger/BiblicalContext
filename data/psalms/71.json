@@ -185,7 +185,8 @@
     },
     {
      "h": "Untitled psalm",
-     "t": "Continues Psalm 70."
+     "t": "Continues Psalm 70.",
+     "src": "bsb-psalms-70"
     }
    ],
    "customs": [
@@ -278,7 +279,8 @@
    "timelineImmediate": "mix-8dad5fdb63",
    "timelineBible": "bsbm-d993380e4a",
    "setting": "bsb-psalms-71",
-   "custom": "bsb-leviticus-19"
+   "custom": "bsb-leviticus-19",
+   "author": "tobd-PsalmsBookof"
   }
  }
 }

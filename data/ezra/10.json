@@ -260,7 +260,8 @@
    "history": [
     {
      "h": "The assembly",
-     "t": "The twentieth day of the ninth month, December 458 BC."
+     "t": "The twentieth day of the ninth month, December 458 BC.",
+     "src": "tobd-MountofAssembly"
     },
     {
      "h": "The hearings",
@@ -293,7 +294,8 @@
     },
     {
      "h": "The temple square",
-     "t": "An open place for assemblies."
+     "t": "An open place for assemblies.",
+     "src": "tobd-Temple"
     }
    ],
    "discussion": "“Be strong and take action!” (v.4). What step of repentance have I been putting off?",
@@ -380,7 +382,8 @@
    "audience": "bsb-ezra-7",
    "timelineImmediate": "bsbm-153f7c1c32",
    "timelineBible": "bsbm-cbf8ac4123",
-   "setting": "bsb-ezra-10"
+   "setting": "bsb-ezra-10",
+   "custom": "bsb-malachi-2"
   }
  }
 }

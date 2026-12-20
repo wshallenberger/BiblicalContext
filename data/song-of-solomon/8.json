@@ -157,7 +157,8 @@
     },
     {
      "h": "Brothers as guardians",
-     "t": "They shared in arranging a sister’s marriage."
+     "t": "They shared in arranging a sister’s marriage.",
+     "src": "tobd-Brother"
     },
     {
      "h": "Tenant vineyards",
@@ -256,7 +257,8 @@
    "timelineImmediate": "bsb-revelation-22",
    "timelineBible": "bsbm-5510ca55ec",
    "audience": "bsb-song-of-solomon-8",
-   "setting": "bsb-song-of-solomon-8"
+   "setting": "bsb-song-of-solomon-8",
+   "custom": "bsb-genesis-24"
   }
  }
 }

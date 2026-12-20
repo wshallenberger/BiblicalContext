@@ -121,11 +121,13 @@
       "history": [
         {
           "h": "Guild Meals",
-          "t": "Trade guilds held banquets at temples in honor of patron gods, and members were expected to attend."
+          "t": "Trade guilds held banquets at temples in honor of patron gods, and members were expected to attend.",
+          "src": "tobd-MealsSignificanceof"
         },
         {
           "h": "Market Meat",
-          "t": "Meat came mostly from sacrifices, so even a normal meal could raise the question."
+          "t": "Meat came mostly from sacrifices, so even a normal meal could raise the question.",
+          "src": "tobd-OfferingsandSacrifices"
         }
       ],
       "customs": [
@@ -222,7 +224,8 @@
       "audience": "tobd-CorinthiansFirstLettertothe",
       "timelineImmediate": "bsbm-18144d43f9",
       "timelineBible": "bsbm-f2c6830735",
-      "setting": "tobd-IdolsIdolatry"
+      "setting": "tobd-IdolsIdolatry",
+      "custom": "tobd-MealsSignificanceof"
     }
   }
 }

@@ -410,7 +410,8 @@
         },
         {
           "h": "Breaking Bread",
-          "t": "The host broke and blessed bread to start a meal, when they recognized Him."
+          "t": "The host broke and blessed bread to start a meal, when they recognized Him.",
+          "src": "tobd-BreakingofBread"
         }
       ],
       "archaeology": [
@@ -520,7 +521,8 @@
       "author": "tobd-LukeGospelof",
       "timelineImmediate": "bsbm-a956665edc",
       "timelineBible": "bsbm-13938298b8",
-      "audience": "bsb-luke-24"
+      "audience": "bsb-luke-24",
+      "setting": "tobd-Jerusalem"
     }
   }
 }

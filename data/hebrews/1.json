@@ -141,7 +141,8 @@
     },
     {
      "h": "Imprint",
-     "t": "The Greek word charaktēr comes from the engraver's tool and the mark it leaves, as on a coin or seal. The Son is the exact representation of God's being (1:3)."
+     "t": "The Greek word charaktēr comes from the engraver's tool and the mark it leaves, as on a coin or seal. The Son is the exact representation of God's being (1:3).",
+     "src": "tobd-Seal"
     }
    ],
    "archaeology": [
@@ -220,7 +221,8 @@
    "author": "tobd-HebrewsLettertothe",
    "audience": "tobd-HebrewsLettertothe",
    "timelineImmediate": "bsb-hebrews-2",
-   "timelineBible": "bsbm-c1d5484a7d"
+   "timelineBible": "bsbm-c1d5484a7d",
+   "setting": "tobd-Jerusalem"
   }
  }
 }

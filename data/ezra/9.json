@@ -178,7 +178,8 @@
     },
     {
      "h": "The second temple court",
-     "t": "Where Ezra prayed in public."
+     "t": "Where Ezra prayed in public.",
+     "src": "tobd-Temple"
     }
    ],
    "discussion": "Ezra said “our iniquities” (v.6), not ‘their iniquities.’ How do I pray for the sins of my church, family or nation?",
@@ -260,7 +261,8 @@
    "audience": "bsb-ezra-7",
    "timelineImmediate": "bsb-ezra-10",
    "timelineBible": "bsbm-90250be52f",
-   "setting": "bsb-ezra-9"
+   "setting": "bsb-ezra-9",
+   "custom": "bsb-deuteronomy-7"
   }
  }
 }

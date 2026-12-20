@@ -145,7 +145,8 @@
         },
         {
           "h": "Temple Dinners",
-          "t": "Pagan temples hosted banquets that business associates attended."
+          "t": "Pagan temples hosted banquets that business associates attended.",
+          "src": "tobd-MealsSignificanceof"
         }
       ],
       "customs": [
@@ -244,7 +245,8 @@
       "audience": "tobd-CorinthiansSecondLettertothe",
       "timelineImmediate": "bsb-2-corinthians-7",
       "timelineBible": "bsbm-e6ae3568e8",
-      "setting": "bsb-2-corinthians-6"
+      "setting": "bsb-2-corinthians-6",
+      "custom": "tobd-Yoke"
     }
   }
 }

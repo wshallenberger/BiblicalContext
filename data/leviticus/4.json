@@ -229,7 +229,8 @@
     },
     {
      "h": "Purification",
-     "t": "Sin was seen as defiling God’s house, which needed cleansing."
+     "t": "Sin was seen as defiling God’s house, which needed cleansing.",
+     "src": "tobd-Purification"
     }
    ],
    "customs": [
@@ -324,7 +325,8 @@
    "audience": "tobd-LeviticusBookof",
    "timelineImmediate": "bsb-leviticus-5",
    "timelineBible": "bsbm-aa9a6befb5",
-   "setting": "bsb-leviticus-4"
+   "setting": "bsb-leviticus-4",
+   "custom": "bsb-numbers-15"
   }
  }
 }

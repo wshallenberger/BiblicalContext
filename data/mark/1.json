@@ -332,7 +332,8 @@
         },
         {
           "h": "Fishermen",
-          "t": "Galilean fishermen often worked in family crews and owned boats."
+          "t": "Galilean fishermen often worked in family crews and owned boats.",
+          "src": "tobd-Fishermen"
         }
       ],
       "customs": [
@@ -343,7 +344,8 @@
         },
         {
           "h": "Synagogue Teaching",
-          "t": "Teachers usually quoted earlier rabbis, but Jesus spoke on His own authority."
+          "t": "Teachers usually quoted earlier rabbis, but Jesus spoke on His own authority.",
+          "src": "tobd-Synagogue"
         }
       ],
       "archaeology": [
@@ -447,7 +449,8 @@
       "audience": "tobd-MarkGospelof",
       "timelineImmediate": "bsb-mark-1",
       "timelineBible": "bsbm-a42029631b",
-      "setting": "tobd-Capernaum"
+      "setting": "tobd-Capernaum",
+      "custom": "tobd-Rabbi"
     }
   }
 }

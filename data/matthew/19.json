@@ -243,7 +243,8 @@
       "history": [
         {
           "h": "Divorce Debates",
-          "t": "Rabbis argued over grounds for divorce, from only adultery to almost any reason."
+          "t": "Rabbis argued over grounds for divorce, from only adultery to almost any reason.",
+          "src": "tobd-Divorce"
         },
         {
           "h": "Wealth as Blessing",
@@ -344,7 +345,8 @@
       "audience": "tobd-MatthewGospelof",
       "timelineImmediate": "bsb-matthew-20",
       "timelineBible": "bsbm-3d61b58e53",
-      "setting": "tobd-Perea"
+      "setting": "tobd-Perea",
+      "custom": "tobd-Divorce"
     }
   }
 }
