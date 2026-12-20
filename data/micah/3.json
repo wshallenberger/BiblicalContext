@@ -132,7 +132,8 @@
    "history": [
     {
      "h": "Hezekiah",
-     "t": "Repented after Micah’s warning, and Jerusalem was spared in 701 BC."
+     "t": "Repented after Micah’s warning, and Jerusalem was spared in 701 BC.",
+     "src": "bsb-jeremiah-26"
     },
     {
      "h": "586 BC",
@@ -238,7 +239,8 @@
    "audience": "tobd-MicahBookof",
    "timelineImmediate": "bsb-micah-4",
    "timelineBible": "bsbm-ac7d2e4d46",
-   "custom": "bsb-1-samuel-9"
+   "custom": "bsb-1-samuel-9",
+   "setting": "bsb-micah-3"
   }
  }
 }

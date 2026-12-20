@@ -237,7 +237,8 @@
     },
     {
      "h": "Border forts",
-     "t": "Ramah, Geba and Mizpah guarded the roads."
+     "t": "Ramah, Geba and Mizpah guarded the roads.",
+     "src": "bsb-1-kings-15"
     },
     {
      "h": "Regnal formulas",
@@ -385,7 +386,8 @@
    "audience": "tobd-KingsBooksofFirstandSecond",
    "timelineImmediate": "bsb-1-kings-16",
    "timelineBible": "bsbm-eda86564a3",
-   "custom": "isbe-queen-mother"
+   "custom": "isbe-queen-mother",
+   "setting": "bsb-1-kings-15"
   }
  }
 }

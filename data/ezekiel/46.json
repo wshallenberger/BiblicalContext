@@ -197,7 +197,8 @@
     },
     {
      "h": "Sacrificial meals",
-     "t": "Offerings cooked and eaten in the temple."
+     "t": "Offerings cooked and eaten in the temple.",
+     "src": "bsb-ezekiel-46"
     },
     {
      "h": "The Jubilee",
@@ -291,7 +292,8 @@
    "timelineImmediate": "bsb-ezekiel-47",
    "timelineBible": "bsbm-af29594c1a",
    "setting": "bsb-ezekiel-46",
-   "custom": "bsb-leviticus-25"
+   "custom": "bsb-leviticus-25",
+   "audience": "bsb-ezekiel-40"
   }
  }
 }

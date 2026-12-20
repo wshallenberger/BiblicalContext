@@ -169,11 +169,13 @@
    "history": [
     {
      "h": "David’s praise",
-     "t": "The last psalm with his name."
+     "t": "The last psalm with his name.",
+     "src": "bsbm-408d7e6e75"
     },
     {
      "h": "Synagogue prayer",
-     "t": "Said three times a day."
+     "t": "Said three times a day.",
+     "src": "isbe-hours-of-prayer"
     }
    ],
    "customs": [
@@ -264,7 +266,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-146",
    "timelineBible": "bsbm-184c5a3341",
-   "custom": "bsb-psalms-145"
+   "custom": "bsb-psalms-145",
+   "setting": "bsbm-1359036909"
   }
  }
 }

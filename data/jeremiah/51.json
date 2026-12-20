@@ -352,11 +352,13 @@
    "customs": [
     {
      "h": "Sign-acts",
-     "t": "Jeremiah’s last, carried out by another on his behalf."
+     "t": "Jeremiah’s last, carried out by another on his behalf.",
+     "src": "bsb-jeremiah-51"
     },
     {
      "h": "Royal feasts",
-     "t": "Babylon fell during a festival."
+     "t": "Babylon fell during a festival.",
+     "src": "isbe-cyrus"
     },
     {
      "h": "Threshing floors",
@@ -463,7 +465,9 @@
    "author": "tobd-JeremiahBookof",
    "timelineImmediate": "bsb-jeremiah-52",
    "timelineBible": "bsbm-88a219d5f1",
-   "custom": "tobd-Baruch"
+   "custom": "tobd-Baruch",
+   "audience": "bsbm-8e9a16d730",
+   "setting": "bsbm-ea6c24c4c5"
   }
  }
 }

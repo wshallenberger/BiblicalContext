@@ -196,7 +196,8 @@
       "archaeology": [
         {
           "h": "Herod's Praetorium",
-          "t": "The palace on Caesarea's shore later became the Roman governor's residence."
+          "t": "The palace on Caesarea's shore later became the Roman governor's residence.",
+          "src": "tobd-PraetoriumPraetorianGuard"
         },
         {
           "h": "Caesarea Hippodrome",
@@ -290,7 +291,8 @@
       "author": "tobd-ActsoftheApostlesBookofthe",
       "audience": "tobd-ActsoftheApostlesBookofthe",
       "timelineImmediate": "bsb-acts-25",
-      "timelineBible": "bsbm-26cbdc25be"
+      "timelineBible": "bsbm-26cbdc25be",
+      "setting": "bsbm-49e3d421a0"
     }
   }
 }

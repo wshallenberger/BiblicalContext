@@ -148,7 +148,8 @@
    "customs": [
     {
      "h": "City walls",
-     "t": "The main defence of ancient towns."
+     "t": "The main defence of ancient towns.",
+     "src": "tobd-FortFortification"
     },
     {
      "h": "Measuring line",
@@ -253,7 +254,8 @@
    "audience": "tobd-ZechariahBookof",
    "timelineImmediate": "bsb-zechariah-3",
    "timelineBible": "bsbm-986d6d00c3",
-   "custom": "bsb-zechariah-2"
+   "custom": "bsb-zechariah-2",
+   "setting": "bsb-zechariah-2"
   }
  }
 }

@@ -145,7 +145,8 @@
     },
     {
      "h": "Pulling the beard",
-     "t": "A grave insult to a man’s honor."
+     "t": "A grave insult to a man’s honor.",
+     "src": "isbe-beard"
     }
    ],
    "archaeology": [
@@ -226,7 +227,8 @@
    "audience": "tobd-IsaiahBookof",
    "timelineImmediate": "bsb-isaiah-51",
    "timelineBible": "bsbm-0a6357e2a4",
-   "custom": "bsb-deuteronomy-24"
+   "custom": "bsb-deuteronomy-24",
+   "setting": "bsb-isaiah-50"
   }
  }
 }

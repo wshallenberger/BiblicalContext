@@ -181,7 +181,8 @@
    "history": [
     {
      "h": "The siege",
-     "t": "Nebuchadnezzar’s army surrounded Jerusalem from 588 to 586 BC, until famine gripped the city (2 Kings 25:1-3)."
+     "t": "Nebuchadnezzar’s army surrounded Jerusalem from 588 to 586 BC, until famine gripped the city (2 Kings 25:1-3).",
+     "src": "tobd-KingsBooksofFirstandSecond"
     },
     {
      "h": "Egypt’s army",
@@ -342,7 +343,8 @@
    "audience": "tobd-LamentationsBookof",
    "timelineImmediate": "bsb-lamentations-5",
    "timelineBible": "bsbm-60d58a2e70",
-   "custom": "bsb-job-39"
+   "custom": "bsb-job-39",
+   "setting": "bsb-lamentations-4"
   }
  }
 }

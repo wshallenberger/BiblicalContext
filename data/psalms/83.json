@@ -174,7 +174,8 @@
     },
     {
      "h": "Naming the enemy",
-     "t": "Laments listed the foes before God."
+     "t": "Laments listed the foes before God.",
+     "src": "bsb-psalms-83"
     }
    ],
    "archaeology": [
@@ -283,7 +284,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-84",
    "timelineBible": "bsbm-bba2e4ca15",
-   "custom": "bsb-2-chronicles-20"
+   "custom": "bsb-2-chronicles-20",
+   "setting": "bsbm-412ce76a58"
   }
  }
 }

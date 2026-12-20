@@ -120,7 +120,8 @@
    "customs": [
     {
      "h": "Called by your name",
-     "t": "A woman belonged to the household of the man whose name she bore."
+     "t": "A woman belonged to the household of the man whose name she bore.",
+     "src": "bsb-isaiah-4"
     },
     {
      "h": "Registers",
@@ -209,7 +210,8 @@
    "audience": "isbe-isaiah-1-7",
    "timelineImmediate": "bsb-isaiah-5",
    "timelineBible": "bsbm-c9c2463a68",
-   "custom": "bsb-jeremiah-23"
+   "custom": "bsb-jeremiah-23",
+   "setting": "bsbm-b177c6e64f"
   }
  }
 }

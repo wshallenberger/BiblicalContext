@@ -145,7 +145,8 @@
    "history": [
     {
      "h": "Temple Sabbath worship",
-     "t": "Levites sang a psalm for each day."
+     "t": "Levites sang a psalm for each day.",
+     "src": "tobd-Music"
     },
     {
      "h": "The Sabbath",
@@ -243,7 +244,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-93",
    "timelineBible": "bsbm-106261d4e4",
-   "custom": "bsb-psalms-52"
+   "custom": "bsb-psalms-52",
+   "setting": "bsb-psalms-92"
   }
  }
 }

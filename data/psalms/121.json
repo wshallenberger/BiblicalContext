@@ -122,7 +122,8 @@
     },
     {
      "h": "Elijah and Baal",
-     "t": "A god who might be asleep."
+     "t": "A god who might be asleep.",
+     "src": "bsb-1-kings-18"
     }
    ],
    "customs": [
@@ -211,7 +212,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-122",
    "timelineBible": "bsbm-2fffe2ce40",
-   "custom": "bsb-luke-10"
+   "custom": "bsb-luke-10",
+   "setting": "bsb-psalms-121"
   }
  }
 }

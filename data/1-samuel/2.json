@@ -233,7 +233,8 @@
     },
     {
      "h": "The fall of Eli’s line",
-     "t": "Completed under Solomon (1 Kings 2:27)."
+     "t": "Completed under Solomon (1 Kings 2:27).",
+     "src": "bsb-1-kings-2"
     }
    ],
    "customs": [
@@ -249,7 +250,8 @@
     },
     {
      "h": "Meat forks",
-     "t": "Three-pronged forks for boiling meat."
+     "t": "Three-pronged forks for boiling meat.",
+     "src": "bsb-1-samuel-2"
     }
    ],
    "archaeology": [
@@ -348,7 +350,8 @@
    "audience": "tobd-SamuelBooksofFirstandSecond",
    "timelineImmediate": "bsb-1-samuel-3",
    "timelineBible": "bsbm-bf2f3076aa",
-   "custom": "bsb-leviticus-3"
+   "custom": "bsb-leviticus-3",
+   "setting": "bsb-1-samuel-2"
   }
  }
 }

@@ -120,7 +120,8 @@
    "history": [
     {
      "h": "Gethsemane",
-     "t": "Jesus quoted verse 7 on the night of His arrest."
+     "t": "Jesus quoted verse 7 on the night of His arrest.",
+     "src": "bsb-matthew-26"
     },
     {
      "h": "The disciples",
@@ -131,11 +132,13 @@
    "customs": [
     {
      "h": "Ritual washing",
-     "t": "Water to cleanse impurity."
+     "t": "Water to cleanse impurity.",
+     "src": "bsb-numbers-19"
     },
     {
      "h": "Prophet’s cloak",
-     "t": "A hairy mantle like Elijah’s."
+     "t": "A hairy mantle like Elijah’s.",
+     "src": "isbe-camels-hair"
     },
     {
      "h": "Refining",
@@ -223,7 +226,8 @@
    "audience": "tobd-ZechariahBookof",
    "timelineImmediate": "bsb-zechariah-14",
    "timelineBible": "bsbm-575e10065e",
-   "custom": "bsb-numbers-19"
+   "custom": "bsb-numbers-19",
+   "setting": "bsb-zechariah-13"
   }
  }
 }

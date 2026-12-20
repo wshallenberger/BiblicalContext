@@ -156,7 +156,8 @@
    "customs": [
     {
      "h": "Boundary stones",
-     "t": "Moving them stole a neighbour’s land."
+     "t": "Moving them stole a neighbour’s land.",
+     "src": "isbe-landmark"
     },
     {
      "h": "Seeking God with flocks",
@@ -165,7 +166,8 @@
     },
     {
      "h": "Alarm signals",
-     "t": "Trumpets blown from hill towns."
+     "t": "Trumpets blown from hill towns.",
+     "src": "tobd-HoseaBookof"
     }
    ],
    "archaeology": [
@@ -284,7 +286,8 @@
    "audience": "tobd-HoseaBookof",
    "timelineImmediate": "bsb-hosea-6",
    "timelineBible": "bsbm-88ca5083fb",
-   "custom": "bsb-deuteronomy-27"
+   "custom": "bsb-deuteronomy-27",
+   "setting": "bsb-hosea-5"
   }
  }
 }

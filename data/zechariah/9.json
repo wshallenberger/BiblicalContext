@@ -164,7 +164,8 @@
    "customs": [
     {
      "h": "Donkey",
-     "t": "The mount of a king in peace."
+     "t": "The mount of a king in peace.",
+     "src": "isbe-ass"
     },
     {
      "h": "Cisterns",
@@ -332,7 +333,8 @@
    "audience": "isbe-zechariah-book-of",
    "timelineImmediate": "bsb-zechariah-10",
    "timelineBible": "bsbm-4c14094754",
-   "custom": "bsb-1-kings-1"
+   "custom": "bsb-1-kings-1",
+   "setting": "bsb-zechariah-9"
   }
  }
 }

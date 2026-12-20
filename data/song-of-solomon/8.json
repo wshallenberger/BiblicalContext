@@ -145,7 +145,8 @@
     },
     {
      "h": "The Song at Passover",
-     "t": "In Jewish tradition the Song is read at Passover as the story of God’s love for Israel."
+     "t": "In Jewish tradition the Song is read at Passover as the story of God’s love for Israel.",
+     "src": "isbe-song-of-songs"
     }
    ],
    "customs": [
@@ -256,7 +257,9 @@
    "author": "tobd-SongofSolomon",
    "timelineImmediate": "bsb-revelation-22",
    "timelineBible": "bsbm-5510ca55ec",
-   "custom": "bsb-genesis-24"
+   "custom": "bsb-genesis-24",
+   "audience": "bsb-song-of-solomon-8",
+   "setting": "bsb-song-of-solomon-8"
   }
  }
 }

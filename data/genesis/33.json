@@ -193,7 +193,8 @@
     },
     {
      "h": "Tell Balata",
-     "t": "The ruins of Shechem, with its great gate and temple."
+     "t": "The ruins of Shechem, with its great gate and temple.",
+     "src": "tobd-ShechemPlace"
     }
    ],
    "discussion": "Jacob expected an army and was met with an embrace (v.4). Is there someone I have been dreading meeting who might be readier to forgive than I think?",
@@ -291,7 +292,8 @@
    "audience": "tobd-GenesisBookof",
    "timelineImmediate": "bsb-genesis-34",
    "timelineBible": "bsbm-001ae69538",
-   "custom": "bsb-genesis-33"
+   "custom": "bsb-genesis-33",
+   "setting": "bsb-genesis-33"
   }
  }
 }

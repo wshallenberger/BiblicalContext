@@ -169,7 +169,8 @@
    "archaeology": [
     {
      "h": "Mizpah",
-     "t": "Tell en-Nasbeh, with a massive wall."
+     "t": "Tell en-Nasbeh, with a massive wall.",
+     "src": "isbe-mizpah-mizpeh"
     },
     {
      "h": "Damascus",
@@ -287,7 +288,8 @@
    "audience": "tobd-ChroniclesBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-chronicles-17",
    "timelineBible": "bsbm-655ec919ba",
-   "custom": "bsb-2-chronicles-16"
+   "custom": "bsb-2-chronicles-16",
+   "setting": "bsb-2-chronicles-16"
   }
  }
 }

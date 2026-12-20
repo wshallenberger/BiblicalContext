@@ -188,7 +188,8 @@
    "customs": [
     {
      "h": "Dreams",
-     "t": "Egyptians kept books for interpreting dreams."
+     "t": "Egyptians kept books for interpreting dreams.",
+     "src": "tobd-Dreams"
     },
     {
      "h": "Shaving",
@@ -277,7 +278,8 @@
    "timelineImmediate": "bsb-genesis-41",
    "timelineBible": "bsbm-25d83577bc",
    "setting": "bsb-genesis-40",
-   "custom": "bsb-nehemiah-1"
+   "custom": "bsb-nehemiah-1",
+   "audience": "bsb-genesis-50"
   }
  }
 }

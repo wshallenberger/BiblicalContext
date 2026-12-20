@@ -137,11 +137,13 @@
    "history": [
     {
      "h": "David’s enemies",
-     "t": "Plotting and slandering."
+     "t": "Plotting and slandering.",
+     "src": "bsbm-715f95a4ed"
     },
     {
      "h": "Paul’s use",
-     "t": "Romans 3:13."
+     "t": "Romans 3:13.",
+     "src": "bsb-romans-3"
     }
    ],
    "customs": [
@@ -234,7 +236,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-141",
    "timelineBible": "bsbm-cdfd9a6e48",
-   "custom": "bsb-psalms-140"
+   "custom": "bsb-psalms-140",
+   "setting": "bsb-psalms-140"
   }
  }
 }

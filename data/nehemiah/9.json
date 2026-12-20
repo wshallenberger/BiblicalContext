@@ -250,7 +250,8 @@
     },
     {
      "h": "Slaves in the land",
-     "t": "Judah’s harvest taxed by Persia."
+     "t": "Judah’s harvest taxed by Persia.",
+     "src": "isbe-tax-taxing"
     }
    ],
    "customs": [
@@ -363,7 +364,8 @@
    "audience": "tobd-NehemiahBookof",
    "timelineImmediate": "bsb-nehemiah-10",
    "timelineBible": "bsbm-0aa7965461",
-   "custom": "tobd-ClothandClothManufacturing"
+   "custom": "tobd-ClothandClothManufacturing",
+   "setting": "bsb-nehemiah-9"
   }
  }
 }

@@ -241,13 +241,15 @@
     },
     {
      "h": "Six kings in thirty years",
-     "t": "Israel’s last decades of turmoil."
+     "t": "Israel’s last decades of turmoil.",
+     "src": "tobd-Menahem"
     }
    ],
    "customs": [
     {
      "h": "A separate house",
-     "t": "For the leprous king."
+     "t": "For the leprous king.",
+     "src": "bsb-2-kings-15"
     },
     {
      "h": "Tribute",
@@ -256,7 +258,8 @@
     },
     {
      "h": "Deportation",
-     "t": "Assyria’s way of breaking a nation."
+     "t": "Assyria’s way of breaking a nation.",
+     "src": "tobd-Ashurbanipal"
     }
    ],
    "archaeology": [
@@ -384,7 +387,8 @@
    "audience": "tobd-KingsBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-kings-16",
    "timelineBible": "bsbm-1f1076f53e",
-   "custom": "isbe-menahem"
+   "custom": "isbe-menahem",
+   "setting": "bsbm-c8763ffdc0"
   }
  }
 }

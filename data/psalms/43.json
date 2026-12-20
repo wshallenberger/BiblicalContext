@@ -104,7 +104,8 @@
    "history": [
     {
      "h": "Psalms 42-43",
-     "t": "One poem, three refrains."
+     "t": "One poem, three refrains.",
+     "src": "isbe-psalms-book-of"
     },
     {
      "h": "Exile",
@@ -115,7 +116,8 @@
    "customs": [
     {
      "h": "Guides",
-     "t": "Light and truth lead the way home."
+     "t": "Light and truth lead the way home.",
+     "src": "bsb-psalms-43"
     },
     {
      "h": "Harp at the altar",
@@ -201,7 +203,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-44",
    "timelineBible": "bsbm-715833a91e",
-   "custom": "tobd-PillarofFireandCloud"
+   "custom": "tobd-PillarofFireandCloud",
+   "setting": "bsbm-3e19b87356"
   }
  }
 }

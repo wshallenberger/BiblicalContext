@@ -233,7 +233,8 @@
     },
     {
      "h": "Treaty terms",
-     "t": "Covenants set out what each side owed."
+     "t": "Covenants set out what each side owed.",
+     "src": "tobd-DeuteronomyBookof"
     }
    ],
    "archaeology": [
@@ -330,7 +331,8 @@
    "audience": "tobd-DeuteronomyBookof",
    "timelineImmediate": "bsb-deuteronomy-6",
    "timelineBible": "bsbm-461afc492a",
-   "custom": "tobd-CommandmentstheTen"
+   "custom": "tobd-CommandmentstheTen",
+   "setting": "bsbm-98bc38442d"
   }
  }
 }

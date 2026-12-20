@@ -176,7 +176,8 @@
    "history": [
     {
      "h": "One year later",
-     "t": "The first anniversary of the exodus."
+     "t": "The first anniversary of the exodus.",
+     "src": "bsbm-49841e7775"
     },
     {
      "h": "Hezekiah",
@@ -277,7 +278,8 @@
    "audience": "tobd-NumbersBookof",
    "timelineImmediate": "bsb-numbers-10",
    "timelineBible": "bsbm-3bb56c004c",
-   "custom": "isbe-passover"
+   "custom": "isbe-passover",
+   "setting": "bsb-numbers-9"
   }
  }
 }

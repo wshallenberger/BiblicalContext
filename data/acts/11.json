@@ -133,7 +133,7 @@
     "setting": "Peter returns to Jerusalem and defends his visit to a Gentile home. Meanwhile believers who fled after Stephen's death reach Antioch in Syria and speak to Greeks as well as Jews. Barnabas goes there from Jerusalem, fetches Saul from Tarsus, and teaches the new church for a year. At Antioch the disciples are first called Christians.",
     "custom": "\"Christians\" (v.26) is probably a name given by outsiders, a Greek word with a Latin-style ending meaning \"followers of Christ.\" Antioch was the third largest city of the Roman world, a major crossroads with a mixed population. A famine during the reign of Claudius, around AD 46-48, is also mentioned by ancient historians.",
     "timelineImmediate": "The Antioch church sends relief to Judea and then, in chapter 13, sends out Barnabas and Saul. Antioch becomes the base for missionary work to the Gentile world.",
-    "timelineBible": "When Peter reports that the Spirit fell on the Gentiles, the church recalls Jesus' words, \"John baptized with water, but you will be baptized with the Holy Spirit\" (v.16, from 1:5). The Gentile conversions fulfill Joel 2:28 and Isaiah 49:6, where salvation reaches the ends of the earth.",
+    "timelineBible": "When Peter reports that the Spirit fell on the Gentiles, Peter recalls Jesus' words, \"John baptized with water, but you will be baptized with the Holy Spirit\" (v.16, from 1:5). The Gentile conversions echo Joel 2:28 and Isaiah 49:6, where salvation reaches the ends of the earth.",
     "sparkNotes": "Peter explains why he ate with Gentiles, and the Jerusalem church praises God. The gospel spreads to Antioch, where Barnabas and Saul teach a growing, mixed church. The disciples are first called Christians, and they send help to believers in Judea during a famine.",
     "translation": [
       {
@@ -197,7 +197,8 @@
         },
         {
           "h": "The Famine",
-          "t": "A food shortage under Emperor Claudius hit Judea hard."
+          "t": "A food shortage under Emperor Claudius hit Judea hard.",
+          "src": "tobd-ActsoftheApostlesBookofthe"
         }
       ],
       "customs": [
@@ -208,7 +209,8 @@
         },
         {
           "h": "Famine Relief",
-          "t": "Each disciple gave according to his ability, a model for later churches."
+          "t": "Each disciple gave according to his ability, a model for later churches.",
+          "src": "bsb-acts-11"
         }
       ],
       "archaeology": [
@@ -329,7 +331,8 @@
       "author": "tobd-ActsoftheApostlesBookofthe",
       "audience": "tobd-ActsoftheApostlesBookofthe",
       "timelineImmediate": "bsb-acts-13",
-      "timelineBible": "bsbm-4deadc9ed6"
+      "timelineBible": "bsbm-4deadc9ed6",
+      "setting": "bsb-acts-11"
     }
   }
 }

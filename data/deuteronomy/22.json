@@ -209,7 +209,8 @@
     },
     {
      "h": "Marriage laws",
-     "t": "Protection for a slandered wife."
+     "t": "Protection for a slandered wife.",
+     "src": "bsb-deuteronomy-22"
     }
    ],
    "customs": [
@@ -227,7 +228,8 @@
    "archaeology": [
     {
      "h": "Four-room houses",
-     "t": "Typical Israelite houses had flat roofs reached by stairs."
+     "t": "Typical Israelite houses had flat roofs reached by stairs.",
+     "src": "tobd-HomesandDwellings"
     },
     {
      "h": "Textiles",
@@ -308,7 +310,8 @@
    "timelineImmediate": "bsb-deuteronomy-23",
    "timelineBible": "bsbm-9364d6f32d",
    "setting": "bsb-deuteronomy-22",
-   "custom": "bsb-deuteronomy-22"
+   "custom": "bsb-deuteronomy-22",
+   "audience": "tobd-DeuteronomyBookof"
   }
  }
 }

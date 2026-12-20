@@ -232,7 +232,8 @@
    "customs": [
     {
      "h": "Vineyard walls",
-     "t": "Stone walls kept out animals."
+     "t": "Stone walls kept out animals.",
+     "src": "bsbm-da26408a37"
     },
     {
      "h": "Gates and courts",
@@ -322,7 +323,8 @@
    "timelineImmediate": "bsb-proverbs-25",
    "timelineBible": "bsbm-02fd269d91",
    "setting": "bsb-proverbs-24",
-   "custom": "bsb-romans-13"
+   "custom": "bsb-romans-13",
+   "audience": "bsbm-ebbdfb067b"
   }
  }
 }

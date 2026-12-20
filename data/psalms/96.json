@@ -136,7 +136,8 @@
    "history": [
     {
      "h": "The ark comes to Jerusalem",
-     "t": "Asaph’s song (1 Chronicles 16)."
+     "t": "Asaph’s song (1 Chronicles 16).",
+     "src": "bsb-1-chronicles-16"
     },
     {
      "h": "Idols of the nations",
@@ -234,7 +235,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-97",
    "timelineBible": "bsbm-a76bbb50eb",
-   "custom": "tobd-Asaph"
+   "custom": "tobd-Asaph",
+   "setting": "bsbm-2533502eb2"
   }
  }
 }

@@ -225,13 +225,15 @@
     },
     {
      "h": "Jehoiachin released",
-     "t": "561 BC, in the first year of Amel-Marduk."
+     "t": "561 BC, in the first year of Amel-Marduk.",
+     "src": "tobd-EvilMerodach"
     }
    ],
    "customs": [
     {
      "h": "Siege walls",
-     "t": "An earth rampart built round a city to cut it off."
+     "t": "An earth rampart built round a city to cut it off.",
+     "src": "isbe-siege"
     },
     {
      "h": "Temple bronze",
@@ -357,7 +359,8 @@
    "audience": "tobd-JeremiahBookof",
    "timelineImmediate": "bsb-jeremiah-52",
    "timelineBible": "bsbm-b67be60e68",
-   "custom": "tobd-KingsBooksofFirstandSecond"
+   "custom": "tobd-KingsBooksofFirstandSecond",
+   "setting": "bsb-jeremiah-52"
   }
  }
 }

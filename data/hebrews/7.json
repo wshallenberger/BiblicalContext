@@ -198,7 +198,8 @@
     },
     {
      "h": "Oath",
-     "t": "The priesthood of Jesus was established with an oath."
+     "t": "The priesthood of Jesus was established with an oath.",
+     "src": "bsb-hebrews-7"
     }
    ],
    "archaeology": [
@@ -288,7 +289,8 @@
    "author": "tobd-HebrewsLettertothe",
    "audience": "tobd-HebrewsLettertothe",
    "timelineImmediate": "bsb-hebrews-8",
-   "timelineBible": "bsbm-1fd40cc740"
+   "timelineBible": "bsbm-1fd40cc740",
+   "setting": "bsbm-e3b9fe6395"
   }
  }
 }

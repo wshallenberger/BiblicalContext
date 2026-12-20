@@ -124,11 +124,13 @@
    "history": [
     {
      "h": "A divided people",
-     "t": "Some exiles expected a quick return home, encouraged by false prophets (Jeremiah 29:8-9)."
+     "t": "Some exiles expected a quick return home, encouraged by false prophets (Jeremiah 29:8-9).",
+     "src": "tobd-EzekielBookof"
     },
     {
      "h": "Letters from Jerusalem",
-     "t": "Jeremiah wrote to the exiles to settle in Babylon for seventy years (Jeremiah 29:4-10)."
+     "t": "Jeremiah wrote to the exiles to settle in Babylon for seventy years (Jeremiah 29:4-10).",
+     "src": "bsb-jeremiah-29"
     }
    ],
    "customs": [
@@ -228,7 +230,8 @@
    "audience": "tobd-EzekielBookof",
    "timelineImmediate": "bsb-ezekiel-3",
    "timelineBible": "bsbm-2cb29515f5",
-   "custom": "bsb-ezekiel-2"
+   "custom": "bsb-ezekiel-2",
+   "setting": "bsbm-9b9d7409ad"
   }
  }
 }

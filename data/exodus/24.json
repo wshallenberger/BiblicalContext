@@ -161,13 +161,15 @@
     },
     {
      "h": "Forty days",
-     "t": "Moses’ time on the mountain, repeated in chapter 34."
+     "t": "Moses’ time on the mountain, repeated in chapter 34.",
+     "src": "bsbm-137ca03014"
     }
    ],
    "customs": [
     {
      "h": "Pillars",
-     "t": "Standing stones marked a covenant or a place of meeting with God."
+     "t": "Standing stones marked a covenant or a place of meeting with God.",
+     "src": "isbe-pillar"
     },
     {
      "h": "A covenant meal",
@@ -257,7 +259,8 @@
    "audience": "tobd-ExodusBookof",
    "timelineImmediate": "bsb-exodus-25",
    "timelineBible": "bsbm-9f8b25a4ea",
-   "custom": "bsb-leviticus-10"
+   "custom": "bsb-leviticus-10",
+   "setting": "bsbm-9bbe87a926"
   }
  }
 }

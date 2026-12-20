@@ -225,7 +225,8 @@
     },
     {
      "h": "End of the book",
-     "t": "The last verse echoes 7:38, 25:1 and 26:46."
+     "t": "The last verse echoes 7:38, 25:1 and 26:46.",
+     "src": "bsbm-c51372a3b1"
     }
    ],
    "customs": [
@@ -236,13 +237,15 @@
     },
     {
      "h": "Sanctuary shekel",
-     "t": "Silver weighed by the standard kept at the sanctuary."
+     "t": "Silver weighed by the standard kept at the sanctuary.",
+     "src": "isbe-shekel-of-the-sanctuary-sacred-shekel"
     }
    ],
    "archaeology": [
     {
      "h": "Shekel weights",
-     "t": "Stone weights marked for one, two and four shekels are common."
+     "t": "Stone weights marked for one, two and four shekels are common.",
+     "src": "tobd-WeightsandMeasures"
     },
     {
      "h": "Votive offerings",

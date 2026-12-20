@@ -261,7 +261,8 @@
     },
     {
      "h": "Livestock raids",
-     "t": "A cause of feuds."
+     "t": "A cause of feuds.",
+     "src": "bsb-1-chronicles-7"
     },
     {
      "h": "Naming a child",
@@ -388,7 +389,8 @@
    "audience": "tobd-ChroniclesBooksofFirstandSecond",
    "timelineImmediate": "bsb-1-chronicles-8",
    "timelineBible": "bsbm-720953bae3",
-   "custom": "bsb-1-chronicles-7"
+   "custom": "bsb-1-chronicles-7",
+   "setting": "bsb-1-chronicles-7"
   }
  }
 }

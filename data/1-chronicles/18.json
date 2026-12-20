@@ -152,11 +152,13 @@
    "history": [
     {
      "h": "Israel at its widest",
-     "t": "David’s control reached toward the Euphrates (v.3)."
+     "t": "David’s control reached toward the Euphrates (v.3).",
+     "src": "tobd-SamuelBooksofFirstandSecond"
     },
     {
      "h": "Bronze for the temple",
-     "t": "Taken from Tibhath and Cun (v.8)."
+     "t": "Taken from Tibhath and Cun (v.8).",
+     "src": "isbe-sea-the-molten-sea-the-brazen"
     }
    ],
    "customs": [
@@ -312,7 +314,8 @@
    "audience": "tobd-ChroniclesBooksofFirstandSecond",
    "timelineImmediate": "bsb-1-chronicles-19",
    "timelineBible": "bsbm-cc91e337a8",
-   "custom": "bsb-deuteronomy-17"
+   "custom": "bsb-deuteronomy-17",
+   "setting": "bsbm-c509b5f8fb"
   }
  }
 }

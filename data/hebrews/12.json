@@ -185,17 +185,20 @@
    "history": [
     {
      "h": "Esau",
-     "t": "Esau sold his birthright for a meal (Genesis 25:29-34) and later found no way to change what he had done, though he sought the blessing with tears (12:16-17)."
+     "t": "Esau sold his birthright for a meal (Genesis 25:29-34) and later found no way to change what he had done, though he sought the blessing with tears (12:16-17).",
+     "src": "bsbm-6c725a27d0"
     },
     {
      "h": "Sinai Terror",
-     "t": "At Sinai the people begged that no further word be spoken to them (Exodus 20:19; Deuteronomy 5:25), which Hebrews 12:19 recalls."
+     "t": "At Sinai the people begged that no further word be spoken to them (Exodus 20:19; Deuteronomy 5:25), which Hebrews 12:19 recalls.",
+     "src": "bsbm-5a055f0fd1"
     }
    ],
    "customs": [
     {
      "h": "Races",
-     "t": "Greek foot races were run in a stadium before crowds. The writer pictures a runner who lays aside every weight, with a \"great cloud of witnesses\" around him."
+     "t": "Greek foot races were run in a stadium before crowds. The writer pictures a runner who lays aside every weight, with a \"great cloud of witnesses\" around him.",
+     "src": "isbe-games"
     },
     {
      "h": "Discipline",
@@ -300,7 +303,8 @@
    "author": "tobd-HebrewsLettertothe",
    "audience": "tobd-HebrewsLettertothe",
    "timelineImmediate": "bsb-hebrews-13",
-   "timelineBible": "bsbm-e873773d24"
+   "timelineBible": "bsbm-e873773d24",
+   "setting": "bsbm-ee8f15539d"
   }
  }
 }

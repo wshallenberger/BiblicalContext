@@ -164,7 +164,8 @@
    "customs": [
     {
      "h": "Gifts of cedar",
-     "t": "A royal compliment from Tyre."
+     "t": "A royal compliment from Tyre.",
+     "src": "bsb-1-chronicles-14"
     },
     {
      "h": "Gods carried to war",
@@ -173,13 +174,15 @@
     },
     {
      "h": "Burning idols",
-     "t": "As the law commanded."
+     "t": "As the law commanded.",
+     "src": "bsbm-47465d86ba"
     }
    ],
    "archaeology": [
     {
      "h": "Valley of Rephaim",
-     "t": "South-west of Jerusalem, now built over."
+     "t": "South-west of Jerusalem, now built over.",
+     "src": "tobd-RephaimValleyof"
     },
     {
      "h": "Gezer",
@@ -286,7 +289,8 @@
    "audience": "tobd-ChroniclesBooksofFirstandSecond",
    "timelineImmediate": "bsb-1-chronicles-15",
    "timelineBible": "bsbm-b09e7c558f",
-   "custom": "tobd-Lebanon"
+   "custom": "tobd-Lebanon",
+   "setting": "bsb-1-chronicles-14"
   }
  }
 }

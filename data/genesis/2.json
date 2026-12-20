@@ -189,7 +189,8 @@
     },
     {
      "h": "The LORD God",
-     "t": "The personal name YHWH appears here for the first time."
+     "t": "The personal name YHWH appears here for the first time.",
+     "src": "tobd-GodNamesof"
     }
    ],
    "customs": [
@@ -286,7 +287,8 @@
    "audience": "tobd-GenesisBookof",
    "timelineImmediate": "bsb-genesis-3",
    "timelineBible": "bsbm-48fe6d0d18",
-   "custom": "bsb-numbers-3"
+   "custom": "bsb-numbers-3",
+   "setting": "bsb-genesis-2"
   }
  }
 }

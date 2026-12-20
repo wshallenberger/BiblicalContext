@@ -208,11 +208,13 @@
    "customs": [
     {
      "h": "Mercenaries",
-     "t": "Egypt’s army included hired troops from Cush, Libya and Lydia (v.9)."
+     "t": "Egypt’s army included hired troops from Cush, Libya and Lydia (v.9).",
+     "src": "tobd-PutPlace"
     },
     {
      "h": "The Nile flood",
-     "t": "The yearly rise of the river, a picture of an advancing army."
+     "t": "The yearly rise of the river, a picture of an advancing army.",
+     "src": "tobd-NileRiver"
     },
     {
      "h": "Balm",
@@ -228,7 +230,8 @@
     },
     {
      "h": "The Babylonian Chronicle",
-     "t": "Describes the victory: the Egyptians were beaten ‘to non-existence.’"
+     "t": "Describes the victory: the Egyptians were beaten ‘to non-existence.’",
+     "src": "tobd-JeremiahPerson"
     }
    ],
    "discussion": "Judah kept trusting Egypt, and Egypt fell. What do I lean on that God has shown to be unreliable?",
@@ -319,7 +322,8 @@
    "timelineImmediate": "bsb-jeremiah-47",
    "timelineBible": "bsbm-caba82b6b6",
    "setting": "bsb-jeremiah-46",
-   "custom": "bsb-2-kings-23"
+   "custom": "bsb-2-kings-23",
+   "audience": "bsbm-8e9a16d730"
   }
  }
 }

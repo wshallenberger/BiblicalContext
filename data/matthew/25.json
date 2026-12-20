@@ -318,7 +318,8 @@
       "customs": [
         {
           "h": "Oil Lamps",
-          "t": "Small clay lamps burned only a short while, so spare oil was needed."
+          "t": "Small clay lamps burned only a short while, so spare oil was needed.",
+          "src": "tobd-LampLampstand"
         },
         {
           "h": "A Talent",
@@ -395,7 +396,8 @@
       "author": "tobd-MatthewGospelof",
       "timelineImmediate": "bsb-matthew-24",
       "timelineBible": "bsb-daniel-7",
-      "setting": "tobd-OlivesMountof"
+      "setting": "tobd-OlivesMountof",
+      "audience": "bsbm-664b67b9c1"
     }
   }
 }

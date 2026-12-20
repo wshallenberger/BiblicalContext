@@ -144,7 +144,8 @@
    "history": [
     {
      "h": "The temple vessels",
-     "t": "Returned by Cyrus (Ezra 1:7-11)."
+     "t": "Returned by Cyrus (Ezra 1:7-11).",
+     "src": "bsb-ezra-1"
     },
     {
      "h": "Runners",
@@ -264,7 +265,8 @@
    "audience": "tobd-IsaiahBookof",
    "timelineImmediate": "bsb-isaiah-53",
    "timelineBible": "bsbm-bfdb1a4461",
-   "custom": "bsb-ezra-1"
+   "custom": "bsb-ezra-1",
+   "setting": "bsb-isaiah-52"
   }
  }
 }

@@ -193,7 +193,8 @@
     },
     {
      "h": "Gates Open",
-     "t": "Ancient cities shut gates at night. This one never does."
+     "t": "Ancient cities shut gates at night. This one never does.",
+     "src": "isbe-fortification-fort-fortified-cities-fortress"
     }
    ],
    "archaeology": [
@@ -204,7 +205,8 @@
     },
     {
      "h": "Precious Stones",
-     "t": "Jasper, sapphire, emerald, and others."
+     "t": "Jasper, sapphire, emerald, and others.",
+     "src": "bsb-revelation-21"
     },
     {
      "h": "Ancient City Walls and Gates",
@@ -289,7 +291,8 @@
    "audience": "tobd-RevelationBookof",
    "timelineImmediate": "bsb-revelation-22",
    "timelineBible": "bsbm-48ef03663c",
-   "setting": "bsb-revelation-21"
+   "setting": "bsb-revelation-21",
+   "custom": "tobd-JerusalemNew"
   }
  }
 }

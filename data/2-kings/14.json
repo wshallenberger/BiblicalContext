@@ -212,7 +212,8 @@
    "customs": [
     {
      "h": "Mercy to children",
-     "t": "Following Deuteronomy 24:16."
+     "t": "Following Deuteronomy 24:16.",
+     "src": "bsb-2-kings-14"
     },
     {
      "h": "Royal fables",
@@ -366,7 +367,8 @@
    "audience": "tobd-KingsBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-kings-15",
    "timelineBible": "bsbm-d5f398e16d",
-   "custom": "bsb-deuteronomy-24"
+   "custom": "bsb-deuteronomy-24",
+   "setting": "bsb-2-kings-14"
   }
  }
 }

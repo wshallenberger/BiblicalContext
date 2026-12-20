@@ -149,7 +149,8 @@
    "history": [
     {
      "h": "Paul’s Imprisonment",
-     "t": "He was held in Rome for two years (Acts 28:30)."
+     "t": "He was held in Rome for two years (Acts 28:30).",
+     "src": "bsb-acts-28"
     },
     {
      "h": "The Powers",
@@ -255,7 +256,8 @@
    "author": "tobd-EphesiansLettertothe",
    "audience": "tobd-EphesiansLettertothe",
    "timelineImmediate": "bsb-ephesians-4",
-   "timelineBible": "bsbm-2dd466e9de"
+   "timelineBible": "bsbm-2dd466e9de",
+   "setting": "tobd-EphesiansLettertothe"
   }
  }
 }

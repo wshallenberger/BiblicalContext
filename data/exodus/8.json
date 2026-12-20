@@ -236,7 +236,8 @@
    "archaeology": [
     {
      "h": "Frog amulets",
-     "t": "Small frog charms were worn for fertility and new life."
+     "t": "Small frog charms were worn for fertility and new life.",
+     "src": "tobd-Animals"
     },
     {
      "h": "Animal cemeteries",
@@ -321,7 +322,8 @@
    "audience": "tobd-ExodusBookof",
    "timelineImmediate": "bsb-exodus-9",
    "timelineBible": "bsbm-cf6053453d",
-   "custom": "bsb-exodus-8"
+   "custom": "bsb-exodus-8",
+   "setting": "bsb-exodus-8"
   }
  }
 }

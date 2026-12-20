@@ -153,7 +153,8 @@
    "history": [
     {
      "h": "The twelfth year of Xerxes",
-     "t": "Nisan (April) 474 BC."
+     "t": "Nisan (April) 474 BC.",
+     "src": "isbe-nisan"
     },
     {
      "h": "Eleven months’ delay",
@@ -272,7 +273,8 @@
    "timelineImmediate": "bsb-esther-4",
    "timelineBible": "bsbm-49789f369b",
    "setting": "bsb-esther-3",
-   "custom": "bsb-1-samuel-15"
+   "custom": "bsb-1-samuel-15",
+   "audience": "bsbm-f76807a1bb"
   }
  }
 }

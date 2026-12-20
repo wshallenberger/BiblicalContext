@@ -167,7 +167,8 @@
    "customs": [
     {
      "h": "Holy food",
-     "t": "Priests ate their share of offerings in a holy place."
+     "t": "Priests ate their share of offerings in a holy place.",
+     "src": "bsb-leviticus-6"
     },
     {
      "h": "Changing garments",
@@ -254,7 +255,8 @@
    "timelineImmediate": "bsb-ezekiel-43",
    "timelineBible": "bsbm-ee17e9868e",
    "setting": "bsb-ezekiel-42",
-   "custom": "tobd-OfferingsandSacrifices"
+   "custom": "tobd-OfferingsandSacrifices",
+   "audience": "bsb-ezekiel-40"
   }
  }
 }

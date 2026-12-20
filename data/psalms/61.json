@@ -122,7 +122,8 @@
     },
     {
      "h": "Royal prayers",
-     "t": "Long life for the king."
+     "t": "Long life for the king.",
+     "src": "bsbm-0226516436"
     }
    ],
    "customs": [
@@ -215,7 +216,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-62",
    "timelineBible": "bsbm-abf78dbf31",
-   "custom": "bsb-psalms-66"
+   "custom": "bsb-psalms-66",
+   "setting": "bsb-psalms-61"
   }
  }
 }

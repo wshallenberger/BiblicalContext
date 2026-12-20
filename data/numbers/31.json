@@ -300,7 +300,8 @@
    "history": [
     {
      "h": "Moses’ last battle",
-     "t": "His death would follow (v.2)."
+     "t": "His death would follow (v.2).",
+     "src": "bsb-numbers-31"
     },
     {
      "h": "Balaam’s counsel",
@@ -414,7 +415,8 @@
    "audience": "tobd-NumbersBookof",
    "timelineImmediate": "bsb-numbers-32",
    "timelineBible": "bsbm-4a362c9bd3",
-   "custom": "bsb-1-samuel-30"
+   "custom": "bsb-1-samuel-30",
+   "setting": "bsb-numbers-31"
   }
  }
 }

@@ -186,7 +186,8 @@
     },
     {
      "h": "Singing",
-     "t": "Believers taught each other with psalms, hymns, and spiritual songs."
+     "t": "Believers taught each other with psalms, hymns, and spiritual songs.",
+     "src": "bsb-colossians-3"
     }
    ],
    "archaeology": [
@@ -273,7 +274,8 @@
    "author": "tobd-ColossiansLettertothe",
    "audience": "tobd-ColossiansLettertothe",
    "timelineImmediate": "bsb-colossians-4",
-   "timelineBible": "bsbm-b381008b4b"
+   "timelineBible": "bsbm-b381008b4b",
+   "setting": "bsbm-c20e84c0a8"
   }
  }
 }

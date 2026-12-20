@@ -217,11 +217,13 @@
    "history": [
     {
      "h": "The thirty-second year of Artaxerxes",
-     "t": "433 BC, when Nehemiah went back to the king."
+     "t": "433 BC, when Nehemiah went back to the king.",
+     "src": "isbe-chronology-of-the-old-testament"
     },
     {
      "h": "A second term",
-     "t": "Before 424 BC."
+     "t": "Before 424 BC.",
+     "src": "tobd-NehemiahPerson"
     }
    ],
    "customs": [
@@ -237,7 +239,8 @@
     },
     {
      "h": "The language of Judah",
-     "t": "Hebrew, being lost in mixed homes."
+     "t": "Hebrew, being lost in mixed homes.",
+     "src": "tobd-Aramaic"
     }
    ],
    "archaeology": [

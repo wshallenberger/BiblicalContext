@@ -176,7 +176,8 @@
    "customs": [
     {
      "h": "Sadness before the king",
-     "t": "A risk for any servant."
+     "t": "A risk for any servant.",
+     "src": "bsbm-093ea4e24e"
     },
     {
      "h": "Royal letters",
@@ -297,7 +298,8 @@
    "audience": "tobd-NehemiahBookof",
    "timelineImmediate": "bsb-nehemiah-3",
    "timelineBible": "bsbm-44ece36b27",
-   "custom": "bsb-ezra-4"
+   "custom": "bsb-ezra-4",
+   "setting": "bsbm-ab7ebcbff9"
   }
  }
 }

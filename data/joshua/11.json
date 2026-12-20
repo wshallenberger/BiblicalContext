@@ -176,7 +176,8 @@
    "history": [
     {
      "h": "Jabin",
-     "t": "Perhaps a royal name of Hazor’s kings."
+     "t": "Perhaps a royal name of Hazor’s kings.",
+     "src": "isbe-jabin"
     },
     {
      "h": "A long war",
@@ -315,7 +316,8 @@
    "audience": "tobd-JoshuaBookof",
    "timelineImmediate": "bsb-joshua-12",
    "timelineBible": "bsbm-b27949b9c7",
-   "custom": "bsb-judges-4"
+   "custom": "bsb-judges-4",
+   "setting": "bsb-joshua-11"
   }
  }
 }

@@ -120,7 +120,8 @@
    "customs": [
     {
      "h": "Stall-fed calves",
-     "t": "Kept indoors in winter, released in spring."
+     "t": "Kept indoors in winter, released in spring.",
+     "src": "tobd-MalachiBookof"
     },
     {
      "h": "Elijah’s cup",
@@ -221,7 +222,8 @@
    "audience": "tobd-MalachiBookof",
    "timelineImmediate": "bsb-matthew-1",
    "timelineBible": "bsbm-840c085c69",
-   "custom": "bsb-malachi-4"
+   "custom": "bsb-malachi-4",
+   "setting": "bsb-malachi-4"
   }
  }
 }

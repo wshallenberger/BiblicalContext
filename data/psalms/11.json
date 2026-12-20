@@ -113,7 +113,8 @@
    "history": [
     {
      "h": "David hunted",
-     "t": "Saul pursued David for years."
+     "t": "Saul pursued David for years.",
+     "src": "tobd-IsraelHistoryof"
     },
     {
      "h": "Shaken foundations",
@@ -211,7 +212,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-12",
    "timelineBible": "bsbm-c05c0bfc29",
-   "custom": "isbe-partridge"
+   "custom": "isbe-partridge",
+   "setting": "bsb-psalms-11"
   }
  }
 }

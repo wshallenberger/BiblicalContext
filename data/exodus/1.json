@@ -184,7 +184,8 @@
    "customs": [
     {
      "h": "Labor gangs",
-     "t": "Workers met daily quotas under overseers."
+     "t": "Workers met daily quotas under overseers.",
+     "src": "bsbm-468799cc7f"
     },
     {
      "h": "Midwives",
@@ -195,7 +196,8 @@
    "archaeology": [
     {
      "h": "Qantir",
-     "t": "Palaces, workshops and stables of Pi-Ramesses lie under the fields."
+     "t": "Palaces, workshops and stables of Pi-Ramesses lie under the fields.",
+     "src": "tobd-RamesesPlace"
     },
     {
      "h": "Tell el-Retaba",
@@ -298,7 +300,8 @@
    "audience": "tobd-ExodusBookof",
    "timelineImmediate": "bsb-exodus-2",
    "timelineBible": "bsbm-66d1760139",
-   "custom": "bsb-exodus-1"
+   "custom": "bsb-exodus-1",
+   "setting": "bsb-exodus-1"
   }
  }
 }

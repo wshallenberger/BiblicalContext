@@ -197,7 +197,7 @@
   "setting": "At last comes “the word that the LORD spoke through Jeremiah the prophet concerning Babylon” (v.1). “Babylon is captured; Bel is put to shame; Marduk is shattered” (v.2). “For a nation from the north will come against her” (v.3). The fall of Babylon means the freedom of God’s people: “the children of Israel and the children of Judah will come together, weeping as they come, and will seek the LORD their God” (v.4). “They will ask the way to Zion” (v.5) and “join themselves to the LORD in an everlasting covenant” (v.5). “Israel is a scattered flock, chased away by lions. The first to devour him was the king of Assyria; the last to crush his bones was Nebuchadnezzar king of Babylon” (v.17). “I will punish the king of Babylon and his land as I punished the king of Assyria” (v.18). “A search will be made for Israel’s guilt, but there will be none” (v.20), “for I will forgive the remnant I preserve” (v.20). Their captors refuse to let them go (v.33), but “Their Redeemer is strong; the LORD of Hosts is His name” (v.34).",
   "custom": "Babylon under Nebuchadnezzar was the greatest city in the world, with double walls, the Ishtar Gate and the temple tower of its god Marduk, whose title was Bel, ‘lord.’ Jeremiah had told Judah to submit to Babylon as God’s instrument; he never said Babylon was good. Once before, the foe came ‘from the north’ against Judah; now one comes from the north against Babylon. The city fell to Cyrus of Persia in October 539 BC, about twenty years after Jeremiah’s death.",
   "timelineImmediate": "Chapter 51 continues: “Flee from Babylon! Escape with your lives!” (Jeremiah 51:6).",
-  "timelineBible": "The hammer God used is itself broken (v.23). The instrument of judgment is still answerable for its own cruelty and pride. A redeemer was the kinsman who bought back a relative from slavery; God takes that part for His people (v.34). The promise that Israel’s sin will be looked for and not found (v.20) is the new covenant’s forgiveness (31:34). In the New Testament ‘Babylon’ becomes a name for every proud power opposed to God, and its fall is announced in Jeremiah’s words: “Fallen, fallen is Babylon the great” (Revelation 14:8).",
+  "timelineBible": "The hammer God used is itself broken (v.23). The instrument of judgment is still answerable for its own cruelty and pride. A redeemer was the kinsman who bought back a relative from slavery; God takes that part for His people (v.34). The promise that Israel’s sin will be looked for and not found (v.20) is the new covenant’s forgiveness (31:34). In the New Testament ‘Babylon’ becomes a name for every proud power opposed to God, and its fall is announced in words echoing Isaiah 21:9 and Jeremiah 51:8: “Fallen, fallen is Babylon the great” (Revelation 14:8).",
   "translation": [
    {
     "english": "Redeemer",
@@ -268,7 +268,8 @@
    "history": [
     {
      "h": "Nebuchadnezzar’s Babylon",
-     "t": "He rebuilt the city on a vast scale, 605-562 BC."
+     "t": "He rebuilt the city on a vast scale, 605-562 BC.",
+     "src": "tobd-NebuchadnezzarNebuchadrezzar"
     },
     {
      "h": "Cyrus",
@@ -289,7 +290,8 @@
     },
     {
      "h": "Pasture",
-     "t": "Carmel, Bashan, Ephraim and Gilead were Israel’s best grazing."
+     "t": "Carmel, Bashan, Ephraim and Gilead were Israel’s best grazing.",
+     "src": "bsb-jeremiah-50"
     }
    ],
    "archaeology": [
@@ -381,7 +383,8 @@
    "timelineImmediate": "bsb-jeremiah-51",
    "timelineBible": "bsbm-b21cdc66f2",
    "setting": "bsb-jeremiah-50",
-   "custom": "bsb-jeremiah-50"
+   "custom": "bsb-jeremiah-50",
+   "audience": "bsbm-8e9a16d730"
   }
  }
 }

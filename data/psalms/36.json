@@ -138,7 +138,8 @@
     },
     {
      "h": "Temple feasts",
-     "t": "Meals from the peace offerings."
+     "t": "Meals from the peace offerings.",
+     "src": "tobd-OfferingsandSacrifices"
     }
    ],
    "customs": [
@@ -149,7 +150,8 @@
     },
     {
      "h": "Feasting",
-     "t": "Eating before the LORD."
+     "t": "Eating before the LORD.",
+     "src": "bsb-deuteronomy-14"
     }
    ],
    "archaeology": [
@@ -230,7 +232,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-37",
    "timelineBible": "bsbm-196325e9fd",
-   "custom": "bsb-leviticus-7"
+   "custom": "bsb-leviticus-7",
+   "setting": "bsb-psalms-36"
   }
  }
 }

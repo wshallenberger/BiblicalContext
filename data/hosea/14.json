@@ -141,7 +141,8 @@
     },
     {
      "h": "Cedars of Lebanon",
-     "t": "Deep-rooted, fragrant, long-lived trees."
+     "t": "Deep-rooted, fragrant, long-lived trees.",
+     "src": "tobd-Plants"
     }
    ],
    "archaeology": [
@@ -234,7 +235,9 @@
    "audience": "tobd-HoseaBookof",
    "timelineImmediate": "bsb-joel-1",
    "timelineBible": "bsbm-22cd2c84f3",
-   "custom": "bsb-hosea-14"
+   "custom": "bsb-hosea-14",
+   "author": "tobd-HoseaBookof",
+   "setting": "bsb-hosea-14"
   }
  }
 }

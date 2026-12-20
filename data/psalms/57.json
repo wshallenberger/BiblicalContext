@@ -146,7 +146,8 @@
     },
     {
      "h": "Morning praise",
-     "t": "Music at dawn."
+     "t": "Music at dawn.",
+     "src": "bsb-psalms-57"
     }
    ],
    "archaeology": [
@@ -234,7 +235,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-58",
    "timelineBible": "bsbm-c40d5bfc95",
-   "custom": "bsb-psalms-57"
+   "custom": "bsb-psalms-57",
+   "setting": "bsbm-ce77f39af3"
   }
  }
 }

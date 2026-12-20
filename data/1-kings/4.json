@@ -225,7 +225,8 @@
     },
     {
      "h": "Peace on every side",
-     "t": "No major wars recorded in Solomon’s early reign."
+     "t": "No major wars recorded in Solomon’s early reign.",
+     "src": "bsbm-fd0b82e066"
     }
    ],
    "customs": [
@@ -241,7 +242,8 @@
     },
     {
      "h": "Royal wisdom",
-     "t": "Proverbs, songs and lists of nature."
+     "t": "Proverbs, songs and lists of nature.",
+     "src": "bsb-1-kings-4"
     }
    ],
    "archaeology": [
@@ -367,7 +369,8 @@
    "audience": "tobd-KingsBooksofFirstandSecond",
    "timelineImmediate": "bsb-1-kings-5",
    "timelineBible": "bsbm-af59479593",
-   "custom": "bsb-micah-4"
+   "custom": "bsb-micah-4",
+   "setting": "bsb-1-kings-4"
   }
  }
 }

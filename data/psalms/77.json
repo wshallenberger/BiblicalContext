@@ -177,7 +177,8 @@
    "customs": [
     {
      "h": "Night prayer",
-     "t": "Hands stretched out."
+     "t": "Hands stretched out.",
+     "src": "bsb-psalms-77"
     },
     {
      "h": "Remembering",
@@ -263,7 +264,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-78",
    "timelineBible": "bsbm-f02924c339",
-   "custom": "bsb-lamentations-2"
+   "custom": "bsb-lamentations-2",
+   "setting": "bsb-psalms-77"
   }
  }
 }

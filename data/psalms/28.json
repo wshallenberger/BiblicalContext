@@ -121,7 +121,8 @@
    "history": [
     {
      "h": "The king and the people",
-     "t": "David prays for both."
+     "t": "David prays for both.",
+     "src": "bsb-psalms-28"
     },
     {
      "h": "The Most Holy Place",
@@ -219,7 +220,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-29",
    "timelineBible": "bsbm-94020a514a",
-   "custom": "bsb-1-kings-8"
+   "custom": "bsb-1-kings-8",
+   "setting": "bsb-psalms-28"
   }
  }
 }

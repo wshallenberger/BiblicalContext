@@ -170,17 +170,20 @@
         },
         {
           "h": "Down Payment",
-          "t": "The Spirit is the pledge of the full inheritance."
+          "t": "The Spirit is the pledge of the full inheritance.",
+          "src": "isbe-earnest"
         }
       ],
       "archaeology": [
         {
           "h": "The Bema in Corinth",
-          "t": "The platform in Corinth’s forum, where Paul faced Gallio."
+          "t": "The platform in Corinth’s forum, where Paul faced Gallio.",
+          "src": "tobd-Bema"
         },
         {
           "h": "Tents",
-          "t": "Goat-hair tents are still used by Bedouin today."
+          "t": "Goat-hair tents are still used by Bedouin today.",
+          "src": "isbe-tent"
         }
       ],
       "discussion": "Paul says the love of Christ compels him. What is the motive that most often drives my choices, and how does Christ’s love compare?",
@@ -256,7 +259,8 @@
       "author": "tobd-CorinthiansSecondLettertothe",
       "audience": "tobd-CorinthiansSecondLettertothe",
       "timelineImmediate": "bsb-2-corinthians-6",
-      "timelineBible": "bsbm-57e6d57ba9"
+      "timelineBible": "bsbm-57e6d57ba9",
+      "setting": "bsb-2-corinthians-5"
     }
   }
 }

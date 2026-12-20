@@ -142,7 +142,8 @@
     },
     {
      "h": "Davidic kings",
-     "t": "The king ruled as God’s servant."
+     "t": "The king ruled as God’s servant.",
+     "src": "isbe-israel-history-of"
     }
    ],
    "customs": [
@@ -153,7 +154,8 @@
     },
     {
      "h": "Long life",
-     "t": "The standard blessing on a king."
+     "t": "The standard blessing on a king.",
+     "src": "isbe-greeting"
     }
    ],
    "archaeology": [
@@ -233,7 +235,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-22",
    "timelineBible": "bsbm-4e9d57f83b",
-   "custom": "bsb-2-kings-11"
+   "custom": "bsb-2-kings-11",
+   "setting": "bsbm-fa4a1334d5"
   }
  }
 }

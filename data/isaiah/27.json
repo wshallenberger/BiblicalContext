@@ -148,11 +148,13 @@
    "customs": [
     {
      "h": "The ram’s horn",
-     "t": "Blown to gather people and to begin holy days."
+     "t": "Blown to gather people and to begin holy days.",
+     "src": "tobd-MusicalInstruments"
     },
     {
      "h": "Threshing",
-     "t": "Beating out grain one stalk at a time."
+     "t": "Beating out grain one stalk at a time.",
+     "src": "tobd-Agriculture"
     }
    ],
    "archaeology": [

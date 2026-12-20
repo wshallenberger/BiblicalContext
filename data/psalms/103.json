@@ -173,7 +173,8 @@
    "history": [
     {
      "h": "Sinai",
-     "t": "God proclaims His name to Moses."
+     "t": "God proclaims His name to Moses.",
+     "src": "bsb-exodus-34"
     },
     {
      "h": "David’s forgiveness",
@@ -275,7 +276,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-104",
    "timelineBible": "bsbm-e952e50403",
-   "custom": "bsb-exodus-34"
+   "custom": "bsb-exodus-34",
+   "setting": "bsbm-1cb1c49b3a"
   }
  }
 }

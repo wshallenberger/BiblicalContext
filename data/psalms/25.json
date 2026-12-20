@@ -178,7 +178,8 @@
     },
     {
      "h": "Sins of youth",
-     "t": "Remembered in later years."
+     "t": "Remembered in later years.",
+     "src": "bsbm-9c777e12c5"
     }
    ],
    "customs": [
@@ -271,7 +272,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-26",
    "timelineBible": "bsbm-9f054bb3e3",
-   "custom": "isbe-acrostic"
+   "custom": "isbe-acrostic",
+   "setting": "bsb-psalms-25"
   }
  }
 }

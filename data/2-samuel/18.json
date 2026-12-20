@@ -221,7 +221,8 @@
     },
     {
      "h": "Absalom’s pillar",
-     "t": "In the King’s Valley near Jerusalem."
+     "t": "In the King’s Valley near Jerusalem.",
+     "src": "isbe-dale-kings"
     }
    ],
    "customs": [
@@ -338,7 +339,8 @@
    "audience": "tobd-SamuelBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-samuel-19",
    "timelineBible": "bsbm-f822390cd4",
-   "custom": "bsb-1-kings-1"
+   "custom": "bsb-1-kings-1",
+   "setting": "bsbm-de3a2743b0"
   }
  }
 }

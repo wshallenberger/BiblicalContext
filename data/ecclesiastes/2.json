@@ -193,7 +193,8 @@
     },
     {
      "h": "Solomon’s riches",
-     "t": "Gold, horses, wives (1 Kings 10-11)."
+     "t": "Gold, horses, wives (1 Kings 10-11).",
+     "src": "bsbm-a82aa88f4b"
     }
    ],
    "customs": [
@@ -286,7 +287,8 @@
    "audience": "tobd-EcclesiastesBookof",
    "timelineImmediate": "bsb-ecclesiastes-3",
    "timelineBible": "bsbm-ea100b1e6b",
-   "custom": "bsb-nehemiah-3"
+   "custom": "bsb-nehemiah-3",
+   "setting": "bsb-ecclesiastes-2"
   }
  }
 }

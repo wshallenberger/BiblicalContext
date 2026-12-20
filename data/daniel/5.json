@@ -225,7 +225,8 @@
     },
     {
      "h": "Temple vessels",
-     "t": "Treasures taken as trophies of a god’s defeat."
+     "t": "Treasures taken as trophies of a god’s defeat.",
+     "src": "bsb-daniel-1"
     },
     {
      "h": "Weights",
@@ -331,7 +332,8 @@
    "audience": "tobd-DanielBookof",
    "timelineImmediate": "bsb-daniel-6",
    "timelineBible": "bsbm-6ef1916838",
-   "custom": "tobd-WeightsandMeasures"
+   "custom": "tobd-WeightsandMeasures",
+   "setting": "bsb-daniel-5"
   }
  }
 }

@@ -209,7 +209,8 @@
    "customs": [
     {
      "h": "Triumph and Spoil",
-     "t": "A victorious king gave gifts to his followers."
+     "t": "A victorious king gave gifts to his followers.",
+     "src": "isbe-deborah"
     },
     {
      "h": "Anger",
@@ -220,7 +221,8 @@
    "archaeology": [
     {
      "h": "Ephesus Agora",
-     "t": "Marketplace ruins show the daily life of the city."
+     "t": "Marketplace ruins show the daily life of the city.",
+     "src": "tobd-Ephesus"
     },
     {
      "h": "Baptistery Remains",
@@ -300,7 +302,9 @@
    "author": "tobd-EphesiansLettertothe",
    "audience": "tobd-EphesiansLettertothe",
    "timelineImmediate": "bsb-ephesians-5",
-   "timelineBible": "bsbm-db34048574"
+   "timelineBible": "bsbm-db34048574",
+   "custom": "tobd-ExaltationofChrist",
+   "setting": "bsb-ephesians-4"
   }
  }
 }

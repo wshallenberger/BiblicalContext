@@ -205,7 +205,7 @@
     "setting": "The chapter begins in Jericho, a major tax and trade center on the road between the Jordan and Jerusalem, and ends in Jerusalem itself. The final climb (about 17 miles, rising nearly 3,500 feet) leads past Bethphage and Bethany to the Mount of Olives, from which the temple and the whole city are visible. That is where Jesus weeps (v.41).",
     "custom": "A chief tax collector bought the right to collect taxes for Rome and kept what he collected above the quota, so Zacchaeus was both rich and despised. Wealthy men did not run or climb trees, so his sprint shows how badly he wanted to see Jesus. Fourfold restitution was the penalty the Law required for stolen sheep (Exodus 22:1), and Zacchaeus applies it voluntarily to himself. In the parable, a nobleman traveling to Rome to be confirmed as king was a familiar story, since Herod the Great and his son Archelaus had both done it.",
     "timelineImmediate": "Chapter 18 ended with the blind man healed outside Jericho. Chapter 19 stays in Jericho for Zacchaeus, then moves to the Mount of Olives and Jerusalem. From verse 45 on, Jesus is in the temple, and the events of the final week begin, which fill the rest of Luke.",
-    "timelineBible": "The colt, the cloaks, and the cry \"Blessed is the King who comes in the name of the Lord\" fulfil Zechariah 9:9 and Psalm 118:26. The prediction of Jerusalem's fall in verses 43-44 matches earlier warnings in Luke 13:34-35 and 21:20-24. The quote in verse 46 joins Isaiah 56:7 (\"my house shall be called a house of prayer\") and Jeremiah 7:11 (\"a den of robbers\").",
+    "timelineBible": "The colt, the cloaks, and the cry \"Blessed is the King who comes in the name of the Lord\" echo Zechariah 9:9 and Psalm 118:26. The prediction of Jerusalem's fall in verses 43-44 matches warnings in Luke 13:34-35 and 21:20-24. The quote in verse 46 joins Isaiah 56:7 (\"My house will be called a house of prayer\") and Jeremiah 7:11 (\"a den of robbers\").",
     "sparkNotes": "In Jericho, the chief tax collector Zacchaeus climbs a sycamore tree to see Jesus, and Jesus invites Himself to his house, which causes the crowd to grumble. Zacchaeus gives half his goods to the poor and repays fourfold, and Jesus says salvation has come to the house because the Son of Man came to seek and to save the lost. Because people think the kingdom is about to appear, Jesus tells a parable of a nobleman who goes away to be made king, leaves servants with ten minas to trade, and returns to reward the faithful and judge the rest. Then He rides a colt into Jerusalem to the praise of the crowds, weeps over the city, and drives the sellers out of the temple.",
     "translation": [
       {
@@ -388,7 +388,8 @@
         },
         {
           "h": "Cloaks on the Road",
-          "t": "Spreading cloaks on the road honored a king, as when Jehu was crowned."
+          "t": "Spreading cloaks on the road honored a king, as when Jehu was crowned.",
+          "src": "bsbm-35d82572d0"
         }
       ],
       "archaeology": [
@@ -511,7 +512,8 @@
       "author": "tobd-LukeGospelof",
       "timelineImmediate": "bsbm-55924c2b48",
       "timelineBible": "bsbm-7fc6cd03a8",
-      "setting": "isbe-olives-mount-of"
+      "setting": "isbe-olives-mount-of",
+      "audience": "bsb-luke-19"
     }
   }
 }

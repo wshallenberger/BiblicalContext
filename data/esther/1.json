@@ -172,7 +172,8 @@
    "history": [
     {
      "h": "Xerxes I",
-     "t": "King of Persia 486-465 BC."
+     "t": "King of Persia 486-465 BC.",
+     "src": "tobd-Ahasuerus"
     },
     {
      "h": "The third year",
@@ -183,7 +184,8 @@
    "customs": [
     {
      "h": "Royal banquets",
-     "t": "Displays of wealth and power."
+     "t": "Displays of wealth and power.",
+     "src": "bsb-esther-1"
     },
     {
      "h": "Laws that cannot be repealed",
@@ -309,7 +311,8 @@
    "timelineImmediate": "bsb-esther-2",
    "timelineBible": "bsbm-a4903fb62d",
    "setting": "bsb-esther-1",
-   "custom": "tobd-Ahasuerus"
+   "custom": "tobd-Ahasuerus",
+   "audience": "bsbm-f76807a1bb"
   }
  }
 }

@@ -217,7 +217,8 @@
     },
     {
      "h": "No land",
-     "t": "Levi would live in towns among the tribes."
+     "t": "Levi would live in towns among the tribes.",
+     "src": "bsbm-d8f6cfc003"
     }
    ],
    "customs": [
@@ -310,7 +311,8 @@
    "audience": "tobd-NumbersBookof",
    "timelineImmediate": "bsb-numbers-19",
    "timelineBible": "bsbm-970d5b0161",
-   "custom": "bsb-nehemiah-13"
+   "custom": "bsb-nehemiah-13",
+   "setting": "bsbm-b9299dafd6"
   }
  }
 }

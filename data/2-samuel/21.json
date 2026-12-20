@@ -199,7 +199,8 @@
     },
     {
      "h": "Burial in the family tomb",
-     "t": "An honor restored to Saul’s house."
+     "t": "An honor restored to Saul’s house.",
+     "src": "isbe-rizpah"
     }
    ],
    "archaeology": [
@@ -334,7 +335,8 @@
    "audience": "tobd-SamuelBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-samuel-22",
    "timelineBible": "bsbm-45c79d18d6",
-   "custom": "bsb-joshua-9"
+   "custom": "bsb-joshua-9",
+   "setting": "bsbm-0ed934037e"
   }
  }
 }

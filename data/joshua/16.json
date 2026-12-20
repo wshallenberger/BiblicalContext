@@ -129,7 +129,8 @@
     },
     {
      "h": "Gezer",
-     "t": "Stayed Canaanite until Solomon."
+     "t": "Stayed Canaanite until Solomon.",
+     "src": "bsbm-648e3a8efd"
     }
    ],
    "customs": [
@@ -250,7 +251,8 @@
    "audience": "tobd-JoshuaBookof",
    "timelineImmediate": "bsb-joshua-17",
    "timelineBible": "bsbm-6cda9e4c53",
-   "custom": "isbe-manasseh-(2)"
+   "custom": "isbe-manasseh-(2)",
+   "setting": "bsb-joshua-16"
   }
  }
 }

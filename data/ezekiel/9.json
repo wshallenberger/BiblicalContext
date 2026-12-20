@@ -128,11 +128,13 @@
    "history": [
     {
      "h": "The fall of Jerusalem",
-     "t": "Six years after this vision the Babylonians broke into the city (2 Kings 25:1-10)."
+     "t": "Six years after this vision the Babylonians broke into the city (2 Kings 25:1-10).",
+     "src": "bsbm-b7d1ccb5a1"
     },
     {
      "h": "Those spared",
-     "t": "Jeremiah, Baruch and Ebed-melech were among those kept alive (Jeremiah 39:11-18)."
+     "t": "Jeremiah, Baruch and Ebed-melech were among those kept alive (Jeremiah 39:11-18).",
+     "src": "bsbm-a41d217b22"
     }
    ],
    "customs": [
@@ -148,7 +150,8 @@
     },
     {
      "h": "Signs on the forehead",
-     "t": "Marks of ownership or protection."
+     "t": "Marks of ownership or protection.",
+     "src": "bsbm-9673679fb5"
     }
    ],
    "archaeology": [
@@ -247,7 +250,8 @@
    "audience": "tobd-EzekielBookof",
    "timelineImmediate": "bsb-ezekiel-10",
    "timelineBible": "bsbm-7130ac417a",
-   "custom": "bsb-leviticus-16"
+   "custom": "bsb-leviticus-16",
+   "setting": "bsbm-9bf7050ffa"
   }
  }
 }

@@ -204,7 +204,8 @@
    "customs": [
     {
      "h": "Horns for kings",
-     "t": "The longer horn was Persia, rising after Media."
+     "t": "The longer horn was Persia, rising after Media.",
+     "src": "bsb-daniel-8"
     },
     {
      "h": "Daily sacrifice",
@@ -225,7 +226,8 @@
     },
     {
      "h": "Coins of Antiochus IV",
-     "t": "His coins call him Theos Epiphanes, ‘God manifest.’"
+     "t": "His coins call him Theos Epiphanes, ‘God manifest.’",
+     "src": "wiki-Antiochus_IV_Epiphanes"
     }
    ],
    "discussion": "The vision says the proud king “will be broken off, but not by human hands” (v.25). What does it mean for me that evil has a limit God has set?",
@@ -310,7 +312,8 @@
    "audience": "tobd-DanielBookof",
    "timelineImmediate": "bsb-daniel-9",
    "timelineBible": "bsbm-ffe5f14742",
-   "custom": "bsb-daniel-8"
+   "custom": "bsb-daniel-8",
+   "setting": "bsbm-7bd39905be"
   }
  }
 }

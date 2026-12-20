@@ -152,7 +152,8 @@
    "history": [
     {
      "h": "Exile",
-     "t": "Assyria deported the people of Galilee and Gilead in 733 BC and of Samaria in 722 BC."
+     "t": "Assyria deported the people of Galilee and Gilead in 733 BC and of Samaria in 722 BC.",
+     "src": "bsbm-a03550d334"
     },
     {
      "h": "Gilgal",
@@ -168,7 +169,8 @@
     },
     {
      "h": "Bread of mourners",
-     "t": "Food made unclean by contact with death."
+     "t": "Food made unclean by contact with death.",
+     "src": "tobd-Mourning"
     },
     {
      "h": "Early figs",
@@ -293,7 +295,8 @@
    "audience": "tobd-HoseaBookof",
    "timelineImmediate": "bsb-hosea-10",
    "timelineBible": "bsbm-f5251492e7",
-   "custom": "bsb-judges-19"
+   "custom": "bsb-judges-19",
+   "setting": "bsb-hosea-9"
   }
  }
 }

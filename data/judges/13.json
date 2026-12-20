@@ -184,11 +184,13 @@
    "history": [
     {
      "h": "Forty years of Philistine rule",
-     "t": "The longest oppression in the book."
+     "t": "The longest oppression in the book.",
+     "src": "bsbm-b8359b3778"
     },
     {
      "h": "The tribe of Dan",
-     "t": "Pressed between the hills and the plain."
+     "t": "Pressed between the hills and the plain.",
+     "src": "bsb-judges-1"
     }
    ],
    "customs": [
@@ -288,7 +290,8 @@
    "audience": "tobd-JudgesBookof",
    "timelineImmediate": "bsb-judges-14",
    "timelineBible": "bsbm-886e0c7023",
-   "custom": "isbe-nazirite"
+   "custom": "isbe-nazirite",
+   "setting": "bsbm-71ac680626"
   }
  }
 }

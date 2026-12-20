@@ -189,7 +189,8 @@
     },
     {
      "h": "Marriage covenant",
-     "t": "Made before God, not only between two people."
+     "t": "Made before God, not only between two people.",
+     "src": "bsbm-30225aad1c"
     }
    ],
    "archaeology": [
@@ -278,7 +279,8 @@
    "timelineImmediate": "bsb-proverbs-3",
    "timelineBible": "bsbm-40bc0ae5ac",
    "setting": "bsb-proverbs-2",
-   "custom": "isbe-treasure-treasurer-treasury"
+   "custom": "isbe-treasure-treasurer-treasury",
+   "audience": "bsbm-0b2b797950"
   }
  }
 }

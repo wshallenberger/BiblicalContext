@@ -169,7 +169,8 @@
       "history": [
         {
           "h": "Circumcision Debate",
-          "t": "It was the main question in Acts 15."
+          "t": "It was the main question in Acts 15.",
+          "src": "bsb-acts-15"
         },
         {
           "h": "Lists of Vices",
@@ -185,7 +186,8 @@
         },
         {
           "h": "Fruit",
-          "t": "The fruit was thought of as the natural result of a tree’s life."
+          "t": "The fruit was thought of as the natural result of a tree’s life.",
+          "src": "tobd-FruitoftheSpirit"
         }
       ],
       "archaeology": [
@@ -272,7 +274,8 @@
       "audience": "tobd-GalatiansLettertothe",
       "timelineImmediate": "bsb-galatians-6",
       "timelineBible": "bsbm-b08a685f8a",
-      "setting": "bsb-galatians-5"
+      "setting": "bsb-galatians-5",
+      "custom": "tobd-FruitoftheSpirit"
     }
   }
 }

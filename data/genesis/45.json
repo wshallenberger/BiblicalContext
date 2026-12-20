@@ -208,7 +208,8 @@
    "customs": [
     {
      "h": "Weeping",
-     "t": "Joseph weeps openly before his brothers; before, he hid his tears."
+     "t": "Joseph weeps openly before his brothers; before, he hid his tears.",
+     "src": "bsbm-77c583277d"
     },
     {
      "h": "Gifts of clothing",
@@ -305,7 +306,8 @@
    "audience": "tobd-GenesisBookof",
    "timelineImmediate": "bsb-genesis-46",
    "timelineBible": "bsbm-7009b8ab72",
-   "custom": "isbe-cart"
+   "custom": "isbe-cart",
+   "setting": "bsbm-ee859107da"
   }
  }
 }

@@ -200,17 +200,20 @@
    "history": [
     {
      "h": "The fortieth year",
-     "t": "Aaron died in the fortieth year (33:38)."
+     "t": "Aaron died in the fortieth year (33:38).",
+     "src": "bsb-numbers-33"
     },
     {
      "h": "Two deaths",
-     "t": "Miriam and Aaron die within months."
+     "t": "Miriam and Aaron die within months.",
+     "src": "tobd-NumbersBookof"
     }
    ],
    "customs": [
     {
      "h": "Thirty days’ mourning",
-     "t": "Israel mourned Aaron as they would Moses."
+     "t": "Israel mourned Aaron as they would Moses.",
+     "src": "bsbm-846acd10ee"
     },
     {
      "h": "The King’s Highway",
@@ -337,7 +340,8 @@
    "audience": "tobd-NumbersBookof",
    "timelineImmediate": "bsb-numbers-21",
    "timelineBible": "bsbm-039cbc7cc3",
-   "custom": "bsb-exodus-17"
+   "custom": "bsb-exodus-17",
+   "setting": "bsbm-dba31c16e8"
   }
  }
 }

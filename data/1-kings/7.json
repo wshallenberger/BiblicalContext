@@ -300,7 +300,8 @@
    "customs": [
     {
      "h": "Hall of judgment",
-     "t": "The king judged from his throne."
+     "t": "The king judged from his throne.",
+     "src": "bsb-1-kings-7"
     },
     {
      "h": "Free-standing pillars",
@@ -412,7 +413,8 @@
    "audience": "tobd-KingsBooksofFirstandSecond",
    "timelineImmediate": "bsb-1-kings-8",
    "timelineBible": "bsbm-c74df754cc",
-   "custom": "bsb-2-chronicles-4"
+   "custom": "bsb-2-chronicles-4",
+   "setting": "bsb-1-kings-7"
   }
  }
 }

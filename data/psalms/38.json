@@ -185,7 +185,8 @@
    "customs": [
     {
      "h": "Skin disease",
-     "t": "Could mean living apart."
+     "t": "Could mean living apart.",
+     "src": "bsb-leviticus-13"
     },
     {
      "h": "Silence before enemies",
@@ -271,7 +272,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-39",
    "timelineBible": "bsbm-aea6ec9edf",
-   "custom": "bsb-leviticus-13"
+   "custom": "bsb-leviticus-13",
+   "setting": "bsbm-79303b324d"
   }
  }
 }

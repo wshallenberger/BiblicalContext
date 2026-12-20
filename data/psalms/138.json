@@ -117,7 +117,8 @@
    "history": [
     {
      "h": "David’s reign",
-     "t": "Victories over surrounding kings."
+     "t": "Victories over surrounding kings.",
+     "src": "bsb-2-samuel-8"
     },
     {
      "h": "Exile prayers",
@@ -128,7 +129,8 @@
    "customs": [
     {
      "h": "Bowing toward the Temple",
-     "t": "Prayer directed to Zion."
+     "t": "Prayer directed to Zion.",
+     "src": "bsbm-f0e16f3ca8"
     },
     {
      "h": "Praise before kings",
@@ -214,7 +216,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-139",
    "timelineBible": "bsbm-2f75448ecc",
-   "custom": "bsb-1-kings-8"
+   "custom": "bsb-1-kings-8",
+   "setting": "bsb-psalms-138"
   }
  }
 }

@@ -209,7 +209,8 @@
    "customs": [
     {
      "h": "Necklaces and fine robes",
-     "t": "Signs of wealth."
+     "t": "Signs of wealth.",
+     "src": "tobd-Glorification"
     },
     {
      "h": "Portion",
@@ -295,7 +296,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-74",
    "timelineBible": "bsbm-9259da85cd",
-   "custom": "bsb-numbers-18"
+   "custom": "bsb-numbers-18",
+   "setting": "bsb-psalms-73"
   }
  }
 }

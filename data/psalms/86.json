@@ -153,11 +153,13 @@
    "history": [
     {
      "h": "David’s prayers",
-     "t": "The only Davidic psalm in Book Three."
+     "t": "The only Davidic psalm in Book Three.",
+     "src": "bsbm-83c4faee44"
     },
     {
      "h": "Sinai",
-     "t": "God proclaims His name to Moses."
+     "t": "God proclaims His name to Moses.",
+     "src": "bsb-exodus-34"
     }
    ],
    "customs": [
@@ -254,7 +256,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-87",
    "timelineBible": "bsbm-5f8e904e31",
-   "custom": "isbe-name"
+   "custom": "isbe-name",
+   "setting": "bsb-psalms-86"
   }
  }
 }

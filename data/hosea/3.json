@@ -104,11 +104,13 @@
    "history": [
     {
      "h": "Without king",
-     "t": "Israel’s last king, Hoshea, was imprisoned by Assyria about 724 BC."
+     "t": "Israel’s last king, Hoshea, was imprisoned by Assyria about 724 BC.",
+     "src": "tobd-Hoshea"
     },
     {
      "h": "The divided kingdom",
-     "t": "The northern tribes rejected David’s line at Shechem about 930 BC (1 Kings 12:16)."
+     "t": "The northern tribes rejected David’s line at Shechem about 930 BC (1 Kings 12:16).",
+     "src": "tobd-Rehoboam"
     }
    ],
    "customs": [
@@ -203,7 +205,9 @@
    "audience": "tobd-HoseaBookof",
    "timelineImmediate": "bsb-hosea-4",
    "timelineBible": "bsbm-4f9ebbfaa1",
-   "custom": "bsb-exodus-21"
+   "custom": "bsb-exodus-21",
+   "author": "tobd-HoseaBookof",
+   "setting": "bsb-hosea-3"
   }
  }
 }

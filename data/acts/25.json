@@ -121,7 +121,7 @@
     "setting": "Festus arrives as the new governor and goes up to Jerusalem, where the leaders ask for Paul to be brought there, planning an ambush. Festus returns to Caesarea and hears the case. When he asks Paul if he will go to Jerusalem for trial, Paul exercises his right as a Roman citizen and appeals to Caesar. A few days later King Agrippa II and his sister Bernice arrive, and Festus asks for their help in writing a report to the emperor.",
     "custom": "A Roman citizen who appealed to the emperor stopped the local trial and went to Rome (v.12). At the time the emperor was Nero. Festus did not know what to write to the emperor, since he found no charge worthy of death, so he welcomed Agrippa's Jewish expertise.",
     "timelineImmediate": "Paul speaks before Agrippa in chapter 26, then sails for Rome in chapter 27. The appeal sets him on the road to the capital, just as the Lord had told him in 23:11.",
-    "timelineBible": "Festus is stunned that the dispute turns on \"a certain Jesus, who had died, but whom Paul claimed to be alive\" (v.19), which the Roman governor sums up in a single sentence. Paul's insistence on facing his accusers follows the law's demand for proper witnesses (Deuteronomy 19:15-18).",
+    "timelineBible": "Festus is stunned that the dispute turns on \"a certain Jesus who had died, but whom Paul affirmed to be alive\" (v.19), which the Roman governor sums up in a single sentence. Paul's insistence on facing his accusers follows the law's demand for proper witnesses (Deuteronomy 19:15-18).",
     "sparkNotes": "Festus takes office and Paul's enemies ask for him to be moved to Jerusalem, intending to kill him. Paul refuses a trial there and appeals to Caesar. King Agrippa and Bernice visit, and Festus tells them about the strange case of a dead man Paul says is alive.",
     "translation": [
       {
@@ -193,7 +193,8 @@
         },
         {
           "h": "Royal Visit",
-          "t": "Local rulers paid formal visits to new Roman governors."
+          "t": "Local rulers paid formal visits to new Roman governors.",
+          "src": "tobd-ActsoftheApostlesBookofthe"
         }
       ],
       "archaeology": [
@@ -293,7 +294,8 @@
       "author": "tobd-ActsoftheApostlesBookofthe",
       "audience": "tobd-ActsoftheApostlesBookofthe",
       "timelineImmediate": "bsbm-0ee509e5a2",
-      "timelineBible": "bsbm-93c7317da0"
+      "timelineBible": "bsbm-93c7317da0",
+      "setting": "bsbm-da10552936"
     }
   }
 }

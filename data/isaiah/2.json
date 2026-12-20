@@ -172,7 +172,8 @@
    "history": [
     {
      "h": "Judah’s wealth",
-     "t": "Uzziah built towers, armies and trade (2 Chronicles 26)."
+     "t": "Uzziah built towers, armies and trade (2 Chronicles 26).",
+     "src": "isbe-isaiah"
     },
     {
      "h": "Ships of Tarshish",
@@ -188,7 +189,8 @@
     },
     {
      "h": "Idols of silver and gold",
-     "t": "Household images were common despite the law."
+     "t": "Household images were common despite the law.",
+     "src": "isbe-god"
     }
    ],
    "archaeology": [
@@ -281,7 +283,8 @@
    "audience": "isbe-isaiah-1-7",
    "timelineImmediate": "bsb-isaiah-3",
    "timelineBible": "bsbm-b4f46a35f9",
-   "custom": "bsb-micah-4"
+   "custom": "bsb-micah-4",
+   "setting": "bsbm-f869776ff0"
   }
  }
 }

@@ -160,11 +160,13 @@
    "archaeology": [
     {
      "h": "Palm Coins",
-     "t": "Coins from the Jewish revolt with palm branches."
+     "t": "Coins from the Jewish revolt with palm branches.",
+     "src": "isbe-money"
     },
     {
      "h": "Seals",
-     "t": "Stamp seals from Israel."
+     "t": "Stamp seals from Israel.",
+     "src": "tobd-Seal"
     },
     {
      "h": "Seal Impressions",
@@ -242,7 +244,8 @@
    "author": "tobd-RevelationBookof",
    "audience": "tobd-RevelationBookof",
    "timelineImmediate": "bsb-revelation-8",
-   "timelineBible": "bsbm-09c443205e"
+   "timelineBible": "bsbm-09c443205e",
+   "setting": "bsbm-a6d667e29d"
   }
  }
 }

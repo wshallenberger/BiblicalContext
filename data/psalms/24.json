@@ -125,11 +125,13 @@
    "history": [
     {
      "h": "The ark to Zion",
-     "t": "David brought it up with dancing."
+     "t": "David brought it up with dancing.",
+     "src": "bsbm-384571105c"
     },
     {
      "h": "Temple Sunday psalm",
-     "t": "Sung by the Levites on the first day."
+     "t": "Sung by the Levites on the first day.",
+     "src": "tobd-Music"
     }
    ],
    "customs": [
@@ -222,7 +224,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-25",
    "timelineBible": "bsbm-2cac1c019b",
-   "custom": "bsb-2-samuel-6"
+   "custom": "bsb-2-samuel-6",
+   "setting": "bsbm-aa1d8ad791"
   }
  }
 }

@@ -329,7 +329,8 @@
       "history": [
         {
           "h": "Lost Sheep",
-          "t": "The mission began with Israel's own towns before reaching beyond them."
+          "t": "The mission began with Israel's own towns before reaching beyond them.",
+          "src": "bsbm-3e285f158e"
         },
         {
           "h": "Persecution",
@@ -418,7 +419,8 @@
       "author": "tobd-MatthewGospelof",
       "timelineImmediate": "bsb-matthew-10",
       "timelineBible": "bsbm-f6a0d79522",
-      "setting": "tobd-Galilee"
+      "setting": "tobd-Galilee",
+      "audience": "bsb-matthew-10"
     }
   }
 }

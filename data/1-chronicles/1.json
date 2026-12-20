@@ -300,7 +300,8 @@
    "history": [
     {
      "h": "A book for returned exiles",
-     "t": "Chronicles was probably written in the 400s or 300s BC, after the return from Babylon."
+     "t": "Chronicles was probably written in the 400s or 300s BC, after the return from Babylon.",
+     "src": "tobd-ChroniclesBooksofFirstandSecond"
     },
     {
      "h": "Built from Genesis",
@@ -311,7 +312,8 @@
    "customs": [
     {
      "h": "Genealogy as history",
-     "t": "Family lists kept a people’s memory and rights."
+     "t": "Family lists kept a people’s memory and rights.",
+     "src": "tobd-Genealogy"
     },
     {
      "h": "Side branches first",
@@ -428,7 +430,8 @@
    "audience": "tobd-ChroniclesBooksofFirstandSecond",
    "timelineImmediate": "bsb-1-chronicles-2",
    "timelineBible": "bsbm-28430ba183",
-   "custom": "bsb-genesis-5"
+   "custom": "bsb-genesis-5",
+   "setting": "bsbm-9a56a7b76b"
   }
  }
 }

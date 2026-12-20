@@ -176,11 +176,13 @@
       "history": [
         {
           "h": "Resurrection Appearances",
-          "t": "Luke says Jesus showed himself alive over forty days."
+          "t": "Luke says Jesus showed himself alive over forty days.",
+          "src": "isbe-jesus-christ"
         },
         {
           "h": "Judas's End",
-          "t": "Acts 1 gives a second account of his death, alongside Matthew 27."
+          "t": "Acts 1 gives a second account of his death, alongside Matthew 27.",
+          "src": "tobd-Judas"
         }
       ],
       "customs": [
@@ -303,7 +305,8 @@
       "author": "tobd-ActsoftheApostlesBookofthe",
       "audience": "tobd-ActsoftheApostlesBookofthe",
       "timelineImmediate": "bsbm-2983c60bd8",
-      "timelineBible": "bsbm-42da97b1a4"
+      "timelineBible": "bsbm-42da97b1a4",
+      "setting": "bsbm-53c5d73a42"
     }
   }
 }

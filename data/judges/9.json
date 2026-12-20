@@ -336,7 +336,8 @@
    "archaeology": [
     {
      "h": "Tell Balata",
-     "t": "A fortress-temple has been found at ancient Shechem."
+     "t": "A fortress-temple has been found at ancient Shechem.",
+     "src": "tobd-ShechemTowerof"
     },
     {
      "h": "Millstones",
@@ -437,7 +438,8 @@
    "audience": "tobd-JudgesBookof",
    "timelineImmediate": "bsb-judges-10",
    "timelineBible": "bsbm-4f8d2f404f",
-   "custom": "bsb-2-kings-14"
+   "custom": "bsb-2-kings-14",
+   "setting": "bsbm-496dbeaafd"
   }
  }
 }

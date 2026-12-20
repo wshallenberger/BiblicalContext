@@ -140,7 +140,8 @@
    "history": [
     {
      "h": "The third day",
-     "t": "The end of the three-day fast."
+     "t": "The end of the three-day fast.",
+     "src": "bsbm-f461b207a9"
     },
     {
      "h": "Two banquets",
@@ -156,7 +157,8 @@
     },
     {
      "h": "“Half the kingdom”",
-     "t": "A formula of royal generosity."
+     "t": "A formula of royal generosity.",
+     "src": "bsbm-e1e25955e9"
     },
     {
      "h": "Public hanging",
@@ -172,7 +174,8 @@
     },
     {
      "h": "Persian impalement",
-     "t": "Attested in the Behistun inscription of Darius."
+     "t": "Attested in the Behistun inscription of Darius.",
+     "src": "tobd-Impalement"
     }
    ],
    "discussion": "Haman had wealth, family and honour, and said none of it satisfied him (v.13). What ‘one thing’ am I letting spoil everything else?",
@@ -261,7 +264,8 @@
    "timelineImmediate": "bsb-esther-6",
    "timelineBible": "bsbm-828bbce72d",
    "setting": "bsb-esther-5",
-   "custom": "bsb-mark-6"
+   "custom": "bsb-mark-6",
+   "audience": "bsbm-f76807a1bb"
   }
  }
 }

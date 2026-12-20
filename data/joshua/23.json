@@ -153,7 +153,8 @@
     },
     {
      "h": "Elders, judges and officers",
-     "t": "Israel’s leaders after Joshua."
+     "t": "Israel’s leaders after Joshua.",
+     "src": "bsbm-fe0a00e1d1"
     }
    ],
    "customs": [
@@ -257,7 +258,8 @@
    "audience": "tobd-JoshuaBookof",
    "timelineImmediate": "bsb-joshua-24",
    "timelineBible": "bsbm-ba105c003e",
-   "custom": "bsb-genesis-49"
+   "custom": "bsb-genesis-49",
+   "setting": "bsbm-9fbea62b88"
   }
  }
 }

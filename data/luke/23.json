@@ -470,7 +470,8 @@
         },
         {
           "h": "Quick Burial",
-          "t": "Burial had to happen before the Sabbath began, so the women prepared spices later."
+          "t": "Burial had to happen before the Sabbath began, so the women prepared spices later.",
+          "src": "bsbm-040a771b75"
         }
       ],
       "archaeology": [
@@ -575,7 +576,8 @@
       "author": "tobd-LukeGospelof",
       "timelineImmediate": "bsbm-77e86c06eb",
       "timelineBible": "bsbm-d86b99e517",
-      "setting": "tobd-Jerusalem"
+      "setting": "tobd-Jerusalem",
+      "audience": "bsb-luke-23"
     }
   }
 }

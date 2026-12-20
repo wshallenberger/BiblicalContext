@@ -182,7 +182,8 @@
         },
         {
           "h": "Pharisee Zeal",
-          "t": "Pharisees took pride in observing ancestral traditions."
+          "t": "Pharisees took pride in observing ancestral traditions.",
+          "src": "tobd-Judaism"
         }
       ],
       "archaeology": [
@@ -290,7 +291,8 @@
       "author": "tobd-GalatiansLettertothe",
       "audience": "tobd-GalatiansLettertothe",
       "timelineImmediate": "bsb-galatians-2",
-      "timelineBible": "bsbm-4295f8bff9"
+      "timelineBible": "bsbm-4295f8bff9",
+      "setting": "tobd-GalatiansLettertothe"
     }
   }
 }

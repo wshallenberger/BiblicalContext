@@ -205,7 +205,8 @@
     },
     {
      "h": "Food laws",
-     "t": "Repeated from Leviticus 11."
+     "t": "Repeated from Leviticus 11.",
+     "src": "tobd-DietaryLaws"
     }
    ],
    "customs": [
@@ -302,7 +303,8 @@
    "audience": "bsb-deuteronomy-12",
    "timelineImmediate": "bsb-deuteronomy-15",
    "timelineBible": "bsbm-ca03f11842",
-   "custom": "tobd-Mourning"
+   "custom": "tobd-Mourning",
+   "setting": "bsbm-f685343e9a"
   }
  }
 }

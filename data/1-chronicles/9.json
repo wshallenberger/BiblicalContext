@@ -272,7 +272,8 @@
    "customs": [
     {
      "h": "Proving one’s family",
-     "t": "Needed for temple service after the exile."
+     "t": "Needed for temple service after the exile.",
+     "src": "bsb-ezra-2"
     },
     {
      "h": "Gatekeepers",
@@ -293,7 +294,8 @@
     },
     {
      "h": "Gibeon",
-     "t": "Home of Saul’s ancestors (v.35)."
+     "t": "Home of Saul’s ancestors (v.35).",
+     "src": "bsb-1-chronicles-9"
     }
    ],
    "discussion": "The gatekeepers opened God’s house every morning. What small, faithful task could be my way of serving God today?",
@@ -392,7 +394,8 @@
    "audience": "tobd-ChroniclesBooksofFirstandSecond",
    "timelineImmediate": "bsb-1-chronicles-10",
    "timelineBible": "bsbm-b3162ad5bb",
-   "custom": "bsb-ezra-2"
+   "custom": "bsb-ezra-2",
+   "setting": "bsbm-aa7ec67ccb"
   }
  }
 }

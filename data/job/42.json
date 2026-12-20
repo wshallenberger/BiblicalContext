@@ -157,7 +157,8 @@
     },
     {
      "h": "A long life",
-     "t": "140 years, like the patriarchs."
+     "t": "140 years, like the patriarchs.",
+     "src": "bsbm-2726dab7fa"
     }
    ],
    "customs": [
@@ -250,7 +251,8 @@
    "audience": "tobd-JobBookof",
    "timelineImmediate": "bsb-job-42",
    "timelineBible": "bsbm-d7c666902e",
-   "custom": "bsb-numbers-27"
+   "custom": "bsb-numbers-27",
+   "setting": "bsb-job-42"
   }
  }
 }

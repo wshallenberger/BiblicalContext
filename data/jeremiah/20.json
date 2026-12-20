@@ -161,7 +161,8 @@
     },
     {
      "h": "Temple police",
-     "t": "Priests kept order and could punish offenders."
+     "t": "Priests kept order and could punish offenders.",
+     "src": "bsbm-8273aa4886"
     }
    ],
    "customs": [
@@ -275,7 +276,8 @@
    "audience": "tobd-JeremiahBookof",
    "timelineImmediate": "bsb-jeremiah-21",
    "timelineBible": "bsbm-27ead7900b",
-   "custom": "tobd-MagorMissabib"
+   "custom": "tobd-MagorMissabib",
+   "setting": "bsb-jeremiah-20"
   }
  }
 }

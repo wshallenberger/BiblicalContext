@@ -205,7 +205,8 @@
     },
     {
      "h": "Caleb first",
-     "t": "Named first of the tribal leaders."
+     "t": "Named first of the tribal leaders.",
+     "src": "bsb-numbers-34"
     }
    ],
    "customs": [
@@ -328,7 +329,8 @@
    "audience": "tobd-NumbersBookof",
    "timelineImmediate": "bsb-numbers-35",
    "timelineBible": "bsbm-d7bb00daad",
-   "custom": "bsb-1-kings-8"
+   "custom": "bsb-1-kings-8",
+   "setting": "bsb-numbers-34"
   }
  }
 }

@@ -316,7 +316,8 @@
    "customs": [
     {
      "h": "“Father” of a town",
-     "t": "A clan leader or founder of a settlement."
+     "t": "A clan leader or founder of a settlement.",
+     "src": "tobd-MaonPersonMaonite"
     },
     {
      "h": "Foreigners in the family",
@@ -325,7 +326,8 @@
     },
     {
      "h": "Names and puns",
-     "t": "Achar sounds like “trouble.”"
+     "t": "Achar sounds like “trouble.”",
+     "src": "isbe-achan"
     }
    ],
    "archaeology": [
@@ -446,7 +448,8 @@
    "audience": "tobd-ChroniclesBooksofFirstandSecond",
    "timelineImmediate": "bsb-1-chronicles-3",
    "timelineBible": "bsbm-4bf6e6897a",
-   "custom": "bsb-1-chronicles-2"
+   "custom": "bsb-1-chronicles-2",
+   "setting": "bsbm-ff9f4b3888"
   }
  }
 }

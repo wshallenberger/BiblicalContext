@@ -201,7 +201,8 @@
     },
     {
      "h": "Leaders at the gate",
-     "t": "City councils met in the gateway."
+     "t": "City councils met in the gateway.",
+     "src": "tobd-Elder"
     },
     {
      "h": "Inheritance of land",
@@ -307,7 +308,8 @@
    "audience": "tobd-EzekielBookof",
    "timelineImmediate": "bsb-ezekiel-12",
    "timelineBible": "bsbm-8905fe24a1",
-   "custom": "bsb-ezekiel-11"
+   "custom": "bsb-ezekiel-11",
+   "setting": "bsb-ezekiel-11"
   }
  }
 }

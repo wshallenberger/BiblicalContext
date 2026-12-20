@@ -186,13 +186,15 @@
     },
     {
      "h": "Shepherd’s staff",
-     "t": "Used to guide and protect the flock."
+     "t": "Used to guide and protect the flock.",
+     "src": "isbe-armor-arms"
     }
    ],
    "archaeology": [
     {
      "h": "Ostraca",
-     "t": "Letters from Lachish and Arad show officials writing in times of crisis."
+     "t": "Letters from Lachish and Arad show officials writing in times of crisis.",
+     "src": "tobd-LachishLetters"
     },
     {
      "h": "Shepherds’ staffs",
@@ -304,7 +306,9 @@
    "author": "tobd-MicahBookof",
    "timelineImmediate": "bsb-nahum-1",
    "timelineBible": "bsbm-8aed1e53be",
-   "custom": "bsb-micah-7"
+   "custom": "bsb-micah-7",
+   "audience": "bsb-micah-6",
+   "setting": "bsb-micah-7"
   }
  }
 }

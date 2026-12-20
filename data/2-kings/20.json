@@ -190,13 +190,15 @@
     },
     {
      "h": "Showing treasure",
-     "t": "Impressing an ally."
+     "t": "Impressing an ally.",
+     "src": "tobd-BabylonBabylonia"
     }
    ],
    "archaeology": [
     {
      "h": "Hezekiah’s Tunnel",
-     "t": "A 533 m tunnel from the Gihon spring to the Siloam pool."
+     "t": "A 533 m tunnel from the Gihon spring to the Siloam pool.",
+     "src": "tobd-Jerusalem"
     },
     {
      "h": "Siloam Inscription",
@@ -295,7 +297,8 @@
    "audience": "tobd-KingsBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-kings-21",
    "timelineBible": "bsbm-42aa8300f5",
-   "custom": "bsb-2-kings-20"
+   "custom": "bsb-2-kings-20",
+   "setting": "bsbm-ab2b935a6d"
   }
  }
 }

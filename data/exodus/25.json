@@ -261,7 +261,8 @@
     },
     {
      "h": "Carrying poles",
-     "t": "Holy objects were carried on poles, never touched by hand."
+     "t": "Holy objects were carried on poles, never touched by hand.",
+     "src": "bsbm-2b99222d38"
     }
    ],
    "archaeology": [
@@ -345,7 +346,8 @@
    "audience": "tobd-ExodusBookof",
    "timelineImmediate": "bsb-exodus-26",
    "timelineBible": "bsbm-d341cf019d",
-   "custom": "tobd-WeightsandMeasures"
+   "custom": "tobd-WeightsandMeasures",
+   "setting": "bsbm-34ce743ba6"
   }
  }
 }

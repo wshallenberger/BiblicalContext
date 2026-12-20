@@ -162,7 +162,8 @@
     },
     {
      "h": "Mourning an only son",
-     "t": "The deepest grief."
+     "t": "The deepest grief.",
+     "src": "bsbm-9bf79e077e"
     }
    ],
    "archaeology": [
@@ -272,7 +273,8 @@
    "audience": "tobd-AmosBookof",
    "timelineImmediate": "bsb-amos-9",
    "timelineBible": "bsbm-4420e1add4",
-   "custom": "bsb-amos-8"
+   "custom": "bsb-amos-8",
+   "setting": "bsbm-f08549f556"
   }
  }
 }

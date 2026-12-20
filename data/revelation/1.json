@@ -165,7 +165,8 @@
     },
     {
      "h": "First and Last",
-     "t": "A title of God in Isaiah."
+     "t": "A title of God in Isaiah.",
+     "src": "bsbm-eaf2862ac6"
     }
    ],
    "archaeology": [
@@ -324,7 +325,8 @@
    "author": "tobd-RevelationBookof",
    "audience": "tobd-RevelationBookof",
    "timelineImmediate": "bsb-revelation-2",
-   "timelineBible": "bsbm-4772c0e38e"
+   "timelineBible": "bsbm-4772c0e38e",
+   "setting": "bsb-revelation-1"
   }
  }
 }

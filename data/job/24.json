@@ -201,13 +201,15 @@
     },
     {
      "h": "Mud-brick walls",
-     "t": "Thieves dug through them at night."
+     "t": "Thieves dug through them at night.",
+     "src": "isbe-dig"
     }
    ],
    "archaeology": [
     {
      "h": "Boundary stones",
-     "t": "Babylonian kudurru stones marked land grants and cursed anyone who moved them."
+     "t": "Babylonian kudurru stones marked land grants and cursed anyone who moved them.",
+     "src": "isbe-palestine"
     },
     {
      "h": "Winepresses",
@@ -281,7 +283,8 @@
    "audience": "tobd-JobBookof",
    "timelineImmediate": "bsb-job-25",
    "timelineBible": "bsbm-1fd05daba0",
-   "custom": "bsb-deuteronomy-27"
+   "custom": "bsb-deuteronomy-27",
+   "setting": "bsb-job-24"
   }
  }
 }

@@ -137,7 +137,8 @@
     },
     {
      "h": "Shepherds and lions",
-     "t": "Shepherds shouted and banged to drive lions off the flock."
+     "t": "Shepherds shouted and banged to drive lions off the flock.",
+     "src": "bsb-isaiah-31"
     }
    ],
    "archaeology": [
@@ -231,7 +232,8 @@
    "audience": "tobd-IsaiahBookof",
    "timelineImmediate": "bsb-isaiah-32",
    "timelineBible": "bsbm-b426512847",
-   "custom": "isbe-chariot"
+   "custom": "isbe-chariot",
+   "setting": "bsbm-e009db6566"
   }
  }
 }

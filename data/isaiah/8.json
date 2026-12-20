@@ -184,11 +184,13 @@
    "customs": [
     {
      "h": "Witnessed documents",
-     "t": "Writing before witnesses made a record binding."
+     "t": "Writing before witnesses made a record binding.",
+     "src": "tobd-Witness"
     },
     {
      "h": "Necromancy",
-     "t": "Mediums claimed to raise the dead, who “whisper and mutter.”"
+     "t": "Mediums claimed to raise the dead, who “whisper and mutter.”",
+     "src": "isbe-astrology"
     }
    ],
    "archaeology": [

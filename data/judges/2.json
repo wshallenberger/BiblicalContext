@@ -200,7 +200,8 @@
    "archaeology": [
     {
      "h": "Ugarit texts",
-     "t": "Tablets from Ugarit describe Baal as storm god."
+     "t": "Tablets from Ugarit describe Baal as storm god.",
+     "src": "tobd-CanaaniteDeitiesandReligion"
     },
     {
      "h": "Cult figurines",
@@ -295,7 +296,8 @@
    "audience": "tobd-JudgesBookof",
    "timelineImmediate": "bsb-judges-3",
    "timelineBible": "bsbm-e55162c0f0",
-   "custom": "tobd-Bochim"
+   "custom": "tobd-Bochim",
+   "setting": "bsb-judges-2"
   }
  }
 }

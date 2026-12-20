@@ -177,7 +177,8 @@
     },
     {
      "h": "Bronze from David’s wars",
-     "t": "Compare 1 Chronicles 18:8."
+     "t": "Compare 1 Chronicles 18:8.",
+     "src": "bsb-1-chronicles-18"
     }
    ],
    "customs": [
@@ -282,7 +283,8 @@
    "audience": "tobd-ChroniclesBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-chronicles-5",
    "timelineBible": "bsbm-6dff9ebfbd",
-   "custom": "isbe-sea-the-molten-sea-the-brazen"
+   "custom": "isbe-sea-the-molten-sea-the-brazen",
+   "setting": "bsbm-e622253c52"
   }
  }
 }

@@ -132,7 +132,8 @@
    "history": [
     {
      "h": "Long life and children",
-     "t": "The great blessings of the ancient world."
+     "t": "The great blessings of the ancient world.",
+     "src": "bsbm-6db4bd0380"
     },
     {
      "h": "Burial",
@@ -230,7 +231,8 @@
    "audience": "tobd-EcclesiastesBookof",
    "timelineImmediate": "bsb-ecclesiastes-7",
    "timelineBible": "bsbm-1a7071334f",
-   "custom": "isbe-burial"
+   "custom": "isbe-burial",
+   "setting": "bsbm-ef2b9e2f9b"
   }
  }
 }

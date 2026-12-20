@@ -148,11 +148,13 @@
    "history": [
     {
      "h": "Four kings murdered",
-     "t": "Zechariah, Shallum, Pekahiah and Pekah were all assassinated (2 Kings 15)."
+     "t": "Zechariah, Shallum, Pekahiah and Pekah were all assassinated (2 Kings 15).",
+     "src": "bsb-2-kings-15"
     },
     {
      "h": "Between Egypt and Assyria",
-     "t": "Israel’s last kings sought help from both powers."
+     "t": "Israel’s last kings sought help from both powers.",
+     "src": "isbe-hosea"
     }
    ],
    "customs": [
@@ -163,7 +165,8 @@
     },
     {
      "h": "Flat cakes",
-     "t": "Turned to bake evenly."
+     "t": "Turned to bake evenly.",
+     "src": "isbe-bread"
     },
     {
      "h": "Wailing on beds",
@@ -269,7 +272,9 @@
    "audience": "tobd-HoseaBookof",
    "timelineImmediate": "bsb-hosea-8",
    "timelineBible": "bsbm-3e3401e0b3",
-   "custom": "bsb-2-kings-17"
+   "custom": "bsb-2-kings-17",
+   "author": "tobd-HoseaBookof",
+   "setting": "bsb-hosea-7"
   }
  }
 }

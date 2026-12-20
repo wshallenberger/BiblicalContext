@@ -180,11 +180,13 @@
    "customs": [
     {
      "h": "Intercession",
-     "t": "Prophets prayed for the people as well as speaking to them."
+     "t": "Prophets prayed for the people as well as speaking to them.",
+     "src": "isbe-mediation-mediator"
     },
     {
      "h": "Lending",
-     "t": "Debts were a common cause of quarrels."
+     "t": "Debts were a common cause of quarrels.",
+     "src": "isbe-debt-debtor"
     },
     {
      "h": "Winter streams",
@@ -277,7 +279,8 @@
    "audience": "tobd-JeremiahBookof",
    "timelineImmediate": "bsb-jeremiah-16",
    "timelineBible": "bsbm-22af6bf558",
-   "custom": "tobd-IsraelHistoryof"
+   "custom": "tobd-IsraelHistoryof",
+   "setting": "bsbm-61175503e6"
   }
  }
 }

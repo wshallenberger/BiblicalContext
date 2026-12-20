@@ -208,7 +208,8 @@
    "archaeology": [
     {
      "h": "Gilgal",
-     "t": "Its site near Jericho is not certain."
+     "t": "Its site near Jericho is not certain.",
+     "src": "tobd-Gilgal"
     },
     {
      "h": "Threshing season",
@@ -282,7 +283,8 @@
    "audience": "tobd-SamuelBooksofFirstandSecond",
    "timelineImmediate": "bsb-1-samuel-13",
    "timelineBible": "bsbm-b50d5d115b",
-   "custom": "bsb-joshua-4"
+   "custom": "bsb-joshua-4",
+   "setting": "bsbm-290ca2b848"
   }
  }
 }

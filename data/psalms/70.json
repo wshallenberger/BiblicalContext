@@ -105,7 +105,8 @@
    "history": [
     {
      "h": "Psalm 40",
-     "t": "The source of these verses."
+     "t": "The source of these verses.",
+     "src": "tobd-PsalmsBookof"
     },
     {
      "h": "The church’s prayer",
@@ -116,7 +117,8 @@
    "customs": [
     {
      "h": "“For remembrance”",
-     "t": "Perhaps with a memorial offering."
+     "t": "Perhaps with a memorial offering.",
+     "src": "tobd-Music"
     },
     {
      "h": "Short prayers",
@@ -202,7 +204,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-71",
    "timelineBible": "bsbm-70f7fda5de",
-   "custom": "isbe-memorial-memory"
+   "custom": "isbe-memorial-memory",
+   "setting": "bsbm-1bb0b0b2ce"
   }
  }
 }

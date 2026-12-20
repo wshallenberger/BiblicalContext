@@ -85,7 +85,7 @@
   "setting": "After Ahab’s death Moab rebels against Israel (v.1). King Ahaziah, Ahab’s son, falls through the lattice of his upper room in Samaria and sends messengers to ask “Baal-zebub, the god of Ekron” whether he will recover (v.2). The angel of the LORD sends Elijah to meet them: “Is it because there is no God in Israel that you are on your way to inquire of Baal-zebub, the god of Ekron?” (v.3). The king will not get up from his bed; he will die. The messengers describe the man who met them: “He was a hairy man … with a leather belt around his waist,” and the king knows at once: “It was Elijah the Tishbite” (v.8). He sends a captain with fifty soldiers to arrest the prophet, who is sitting on a hilltop; fire comes down from heaven and consumes them, and the same happens to a second fifty (vv.9-12). The third captain falls on his knees and begs for his life, and the angel tells Elijah to go down with him (vv.13-15). Elijah tells the king to his face what he had said, and Ahaziah dies; his brother Joram reigns in his place (vv.16-17).",
   "custom": "Ekron was one of the five Philistine cities, about 50 km south-west of Samaria. Baal-zebub means ‘lord of the fly,’ perhaps a mocking twist of Baal-zebul, ‘Baal the prince’; the god may have been consulted about sickness. Rooftop rooms had lattice screens for air and privacy, and falling through one could be fatal. Elijah’s rough clothing, a garment of hair and a leather belt, became the mark of a prophet; John the Baptist wore the same (Matthew 3:4).",
   "timelineImmediate": "Chapter 2 says that “Shortly before the LORD took Elijah up to heaven in a whirlwind, Elijah and Elisha were on their way from Gilgal” (2 Kings 2:1).",
-  "timelineBible": "“Is it because there is no God in Israel?” is the question behind the whole book: why turn to anyone else? In the Gospels Jesus’ enemies call Him Beelzebul (Matthew 12:24), the name of this Philistine god, used for the prince of demons. When James and John wanted to call down fire from heaven on a Samaritan village like Elijah, Jesus rebuked them (Luke 9:54-55): He came to save lives, not to destroy them.",
+  "timelineBible": "“Is it because there is no God in Israel?” is the question behind the whole book: why turn to anyone else? In the Gospels Jesus’ enemies call Him Beelzebul (Matthew 12:24), the name of this Philistine god, used for the prince of demons. When James and John wanted to call down fire from heaven on a Samaritan village like Elijah, Jesus rebuked them (Luke 9:54-55).",
   "translation": [
    {
     "english": "inquire",
@@ -168,7 +168,8 @@
    "customs": [
     {
      "h": "Consulting gods about sickness",
-     "t": "Healing shrines were common."
+     "t": "Healing shrines were common.",
+     "src": "isbe-baalzebub"
     },
     {
      "h": "Baal-zebub",
@@ -286,7 +287,8 @@
    "audience": "tobd-KingsBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-kings-2",
    "timelineBible": "bsbm-d05c47df88",
-   "custom": "bsb-matthew-3"
+   "custom": "bsb-matthew-3",
+   "setting": "bsbm-3aaba6482a"
   }
  }
 }

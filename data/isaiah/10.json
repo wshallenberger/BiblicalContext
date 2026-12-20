@@ -232,7 +232,8 @@
    "customs": [
     {
      "h": "Royal boasting",
-     "t": "Assyrian annals list conquered cities and credit the king’s might."
+     "t": "Assyrian annals list conquered cities and credit the king’s might.",
+     "src": "isbe-fortification-fort-fortified-cities-fortress"
     },
     {
      "h": "An axe and a saw",
@@ -385,7 +386,8 @@
    "audience": "isbe-isaiah-1-7",
    "timelineImmediate": "bsb-isaiah-11",
    "timelineBible": "bsbm-5bbed6ac81",
-   "custom": "bsb-habakkuk-1"
+   "custom": "bsb-habakkuk-1",
+   "setting": "bsb-isaiah-10"
   }
  }
 }

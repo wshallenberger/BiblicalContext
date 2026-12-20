@@ -176,7 +176,8 @@
    "history": [
     {
      "h": "The tent outside the camp",
-     "t": "A meeting place before the tabernacle was built."
+     "t": "A meeting place before the tabernacle was built.",
+     "src": "bsbm-bc71212dae"
     },
     {
      "h": "Joshua",
@@ -187,7 +188,8 @@
    "customs": [
     {
      "h": "Mourning",
-     "t": "Jewelry and fine clothes were put away in grief."
+     "t": "Jewelry and fine clothes were put away in grief.",
+     "src": "bsb-exodus-33"
     },
     {
      "h": "Seeing a king’s face",
@@ -286,7 +288,8 @@
    "timelineImmediate": "bsb-exodus-34",
    "timelineBible": "bsbm-514e3c3e46",
    "setting": "bsb-exodus-33",
-   "custom": "bsb-1-kings-19"
+   "custom": "bsb-1-kings-19",
+   "audience": "bsbm-f671aba0c9"
   }
  }
 }

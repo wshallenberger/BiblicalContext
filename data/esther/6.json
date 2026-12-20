@@ -140,7 +140,8 @@
    "history": [
     {
      "h": "The night between the banquets",
-     "t": "474 BC."
+     "t": "474 BC.",
+     "src": "bsb-esther-6"
     },
     {
      "h": "A five-year-old record",
@@ -156,11 +157,13 @@
     },
     {
      "h": "Rewarding benefactors",
-     "t": "A point of honour for Persian kings."
+     "t": "A point of honour for Persian kings.",
+     "src": "isbe-persians"
     },
     {
      "h": "The king’s robe and horse",
-     "t": "The highest public honour."
+     "t": "The highest public honour.",
+     "src": "bsb-esther-6"
     }
    ],
    "archaeology": [
@@ -268,7 +271,8 @@
    "timelineImmediate": "bsb-esther-7",
    "timelineBible": "bsbm-28b60e4d40",
    "setting": "bsb-esther-6",
-   "custom": "bsb-esther-6"
+   "custom": "bsb-esther-6",
+   "audience": "bsbm-f76807a1bb"
   }
  }
 }

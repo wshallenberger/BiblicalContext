@@ -157,7 +157,8 @@
     },
     {
      "h": "Seven years of work",
-     "t": "Completed about 959 BC (1 Kings 6:38)."
+     "t": "Completed about 959 BC (1 Kings 6:38).",
+     "src": "tobd-Jerusalem"
     }
    ],
    "customs": [
@@ -266,7 +267,8 @@
    "audience": "tobd-ChroniclesBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-chronicles-4",
    "timelineBible": "bsbm-6c318ee054",
-   "custom": "bsb-genesis-22"
+   "custom": "bsb-genesis-22",
+   "setting": "bsbm-815bcff85c"
   }
  }
 }

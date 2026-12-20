@@ -153,7 +153,7 @@
     "setting": "The commander brings Paul before the Sanhedrin. Paul says he has lived with a clear conscience and is rebuked by the high priest. He then divides the council by saying he is on trial for the resurrection. That night the Lord tells him to take courage. More than forty men swear an oath not to eat until they have killed Paul, but Paul's nephew warns the commander, who sends Paul under heavy guard to Felix, the governor in Caesarea.",
     "custom": "The Sadducees denied the resurrection, angels, and spirits, and the Pharisees affirmed them, so Paul's remark started a fight in the council. The oath of the forty men called a curse on themselves if they ate before Paul was dead. The escort of 470 soldiers (200 soldiers, 70 horsemen, 200 spearmen) left at nine at night and traveled about 35 miles to Antipatris before turning back.",
     "timelineImmediate": "Paul is held in Herod's praetorium at Caesarea until his accusers arrive (chapter 24). Jerusalem will not see him again in Acts.",
-    "timelineBible": "When Paul learns he has insulted the high priest, he quotes Exodus 22:28, \"You shall not speak evil of a ruler of your people.\" The high priest Ananias is called a \"whitewashed wall,\" an image taken from Ezekiel 13:10-15 about hollow leadership.",
+    "timelineBible": "When Paul learns he has insulted the high priest, he quotes Exodus 22:28, \"Do not speak evil about the ruler of your people.\" The high priest Ananias is called a \"whitewashed wall,\" an image that recalls Ezekiel 13:10-15 about hollow leadership.",
     "sparkNotes": "Paul splits the Sanhedrin by raising the question of the resurrection. That night the Lord stands by him and says, \"Take courage!\" More than forty men plot to kill him. Paul's nephew exposes the plot, and the Roman commander sends Paul by night to the governor in Caesarea.",
     "translation": [
       {
@@ -213,17 +213,20 @@
         },
         {
           "h": "Ananias",
-          "t": "The high priest from AD 47 to 59 was known for greed and violence."
+          "t": "The high priest from AD 47 to 59 was known for greed and violence.",
+          "src": "tobd-Ananias"
         }
       ],
       "customs": [
         {
           "h": "Oath of the Forty",
-          "t": "They bound themselves by a curse to fast until Paul was dead."
+          "t": "They bound themselves by a curse to fast until Paul was dead.",
+          "src": "tobd-CurseCursed"
         },
         {
           "h": "Night March",
-          "t": "The escort left at the third hour of the night, about nine."
+          "t": "The escort left at the third hour of the night, about nine.",
+          "src": "isbe-day"
         }
       ],
       "archaeology": [

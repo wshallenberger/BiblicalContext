@@ -188,7 +188,8 @@
    "history": [
     {
      "h": "Solomon’s temple",
-     "t": "Its inner sanctuary was twenty cubits in length, width and height, overlaid with gold (1 Kings 6:20)."
+     "t": "Its inner sanctuary was twenty cubits in length, width and height, overlaid with gold (1 Kings 6:20).",
+     "src": "bsb-1-kings-6"
     },
     {
      "h": "The missing ark",
@@ -286,7 +287,9 @@
    "author": "tobd-EzekielBookof",
    "timelineImmediate": "bsb-ezekiel-42",
    "timelineBible": "bsbm-dfa6cc9415",
-   "custom": "bsb-exodus-25"
+   "custom": "bsb-exodus-25",
+   "audience": "bsb-ezekiel-40",
+   "setting": "bsb-ezekiel-41"
   }
  }
 }

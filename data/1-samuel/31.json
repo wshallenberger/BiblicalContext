@@ -157,7 +157,8 @@
    "customs": [
     {
      "h": "Mocking a fallen king",
-     "t": "News sent to their temples; armor put in the temple of the Ashtoreths."
+     "t": "News sent to their temples; armor put in the temple of the Ashtoreths.",
+     "src": "bsb-1-samuel-31"
     },
     {
      "h": "Fasting seven days",
@@ -276,7 +277,8 @@
    "audience": "tobd-SamuelBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-samuel-1",
    "timelineBible": "bsbm-8caae3e4bf",
-   "custom": "tobd-GilboaMount"
+   "custom": "tobd-GilboaMount",
+   "setting": "bsb-1-samuel-31"
   }
  }
 }

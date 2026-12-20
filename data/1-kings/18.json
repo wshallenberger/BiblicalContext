@@ -280,15 +280,18 @@
    "customs": [
     {
      "h": "Gashing the body",
-     "t": "A pagan rite of prayer and mourning."
+     "t": "A pagan rite of prayer and mourning.",
+     "src": "isbe-cut-cutting"
     },
     {
      "h": "Twelve stones",
-     "t": "One for each tribe."
+     "t": "One for each tribe.",
+     "src": "bsb-1-kings-18"
     },
     {
      "h": "The royal herald",
-     "t": "Running before the king’s chariot."
+     "t": "Running before the king’s chariot.",
+     "src": "bsbm-c75bf99c93"
     }
    ],
    "archaeology": [
@@ -413,7 +416,8 @@
    "audience": "tobd-KingsBooksofFirstandSecond",
    "timelineImmediate": "bsb-1-kings-19",
    "timelineBible": "bsbm-5a8dc40269",
-   "custom": "bsb-deuteronomy-14"
+   "custom": "bsb-deuteronomy-14",
+   "setting": "bsb-1-kings-18"
   }
  }
 }

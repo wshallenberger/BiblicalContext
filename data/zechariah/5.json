@@ -133,7 +133,8 @@
     },
     {
      "h": "Dishonesty",
-     "t": "Nehemiah later fought fraud and oppression in Judah (Nehemiah 5)."
+     "t": "Nehemiah later fought fraud and oppression in Judah (Nehemiah 5).",
+     "src": "bsb-nehemiah-5"
     }
    ],
    "customs": [
@@ -144,11 +145,13 @@
     },
     {
      "h": "Ephah measure",
-     "t": "A standard measure for grain trading."
+     "t": "A standard measure for grain trading.",
+     "src": "tobd-WeightsandMeasures"
     },
     {
      "h": "Lead weights",
-     "t": "Lead was heavy and used for weights and seals."
+     "t": "Lead was heavy and used for weights and seals.",
+     "src": "isbe-lead"
     }
    ],
    "archaeology": [
@@ -240,7 +243,8 @@
    "audience": "tobd-ZechariahBookof",
    "timelineImmediate": "bsb-zechariah-6",
    "timelineBible": "bsbm-b7fe36d15f",
-   "custom": "bsb-1-kings-6"
+   "custom": "bsb-1-kings-6",
+   "setting": "bsbm-5dc048233a"
   }
  }
 }

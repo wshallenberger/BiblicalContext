@@ -344,7 +344,8 @@
    "history": [
     {
      "h": "Forty years on",
-     "t": "A whole generation had died."
+     "t": "A whole generation had died.",
+     "src": "bsbm-a392c0576f"
     },
     {
      "h": "Korah’s sons",
@@ -360,7 +361,8 @@
     },
     {
      "h": "Land by size",
-     "t": "Large tribes got more land."
+     "t": "Large tribes got more land.",
+     "src": "tobd-Inheritance"
     }
    ],
    "archaeology": [
@@ -458,7 +460,8 @@
    "audience": "tobd-NumbersBookof",
    "timelineImmediate": "bsb-numbers-27",
    "timelineBible": "bsbm-beb4385ed0",
-   "custom": "bsb-joshua-18"
+   "custom": "bsb-joshua-18",
+   "setting": "bsbm-7f26a420d9"
   }
  }
 }

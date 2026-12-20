@@ -308,7 +308,8 @@
     },
     {
      "h": "Aram",
-     "t": "Laban is an Aramean; the heap is named in Aramaic and Hebrew."
+     "t": "Laban is an Aramean; the heap is named in Aramaic and Hebrew.",
+     "src": "isbe-laban"
     }
    ],
    "customs": [
@@ -415,7 +416,8 @@
    "audience": "tobd-GenesisBookof",
    "timelineImmediate": "bsb-genesis-32",
    "timelineBible": "bsbm-9d061ec889",
-   "custom": "tobd-Teraphim"
+   "custom": "tobd-Teraphim",
+   "setting": "bsb-genesis-31"
   }
  }
 }

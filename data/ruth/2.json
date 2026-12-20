@@ -216,7 +216,8 @@
     },
     {
      "h": "An ephah",
-     "t": "About 22 liters of grain."
+     "t": "About 22 liters of grain.",
+     "src": "tobd-EphahMeasurement"
     }
    ],
    "archaeology": [
@@ -313,7 +314,8 @@
    "audience": "tobd-RuthBookof",
    "timelineImmediate": "bsb-ruth-3",
    "timelineBible": "bsbm-e327b83602",
-   "custom": "bsb-leviticus-19"
+   "custom": "bsb-leviticus-19",
+   "setting": "bsbm-cbf689e06a"
   }
  }
 }

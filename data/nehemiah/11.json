@@ -250,7 +250,8 @@
     },
     {
      "h": "Royal support for singers",
-     "t": "A daily provision by the king’s order."
+     "t": "A daily provision by the king’s order.",
+     "src": "bsb-nehemiah-11"
     }
    ],
    "archaeology": [
@@ -349,7 +350,8 @@
    "audience": "tobd-NehemiahBookof",
    "timelineImmediate": "bsb-nehemiah-12",
    "timelineBible": "bsbm-ea20397fc7",
-   "custom": "bsb-nehemiah-11"
+   "custom": "bsb-nehemiah-11",
+   "setting": "bsb-nehemiah-11"
   }
  }
 }

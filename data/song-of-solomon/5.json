@@ -153,17 +153,20 @@
     },
     {
      "h": "Luxury goods",
-     "t": "Gold, ivory and precious stones came to Solomon’s court by sea trade (1 Kings 10:22)."
+     "t": "Gold, ivory and precious stones came to Solomon’s court by sea trade (1 Kings 10:22).",
+     "src": "bsb-1-kings-10"
     }
    ],
    "customs": [
     {
      "h": "Doors and bolts",
-     "t": "Barred from inside; a hand could reach through a hole to the latch."
+     "t": "Barred from inside; a hand could reach through a hole to the latch.",
+     "src": "isbe-bolt"
     },
     {
      "h": "Washing feet",
-     "t": "Done before sleep."
+     "t": "Done before sleep.",
+     "src": "bsb-song-of-solomon-5"
     },
     {
      "h": "Perfumed oil",
@@ -269,7 +272,9 @@
    "author": "tobd-SongofSolomon",
    "timelineImmediate": "bsb-song-of-solomon-6",
    "timelineBible": "bsbm-63e7fc3ac3",
-   "custom": "bsb-song-of-solomon-5"
+   "custom": "bsb-song-of-solomon-5",
+   "audience": "bsb-song-of-solomon-5",
+   "setting": "bsbm-bc9b328a86"
   }
  }
 }

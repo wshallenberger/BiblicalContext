@@ -188,7 +188,8 @@
    "archaeology": [
     {
      "h": "Temple Mount",
-     "t": "The hill where the house of God stood in Jerusalem."
+     "t": "The hill where the house of God stood in Jerusalem.",
+     "src": "bsb-2-chronicles-3"
     },
     {
      "h": "Persian provinces",
@@ -266,7 +267,8 @@
    "audience": "tobd-EcclesiastesBookof",
    "timelineImmediate": "bsb-ecclesiastes-6",
    "timelineBible": "bsbm-eebbe00596",
-   "custom": "tobd-VowVows"
+   "custom": "tobd-VowVows",
+   "setting": "bsb-ecclesiastes-5"
   }
  }
 }

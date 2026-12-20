@@ -188,11 +188,13 @@
    "customs": [
     {
      "h": "Covenant curses",
-     "t": "Read aloud with the people answering Amen."
+     "t": "Read aloud with the people answering Amen.",
+     "src": "bsb-deuteronomy-27"
     },
     {
      "h": "Olive trees",
-     "t": "A picture of Israel, green and fruitful."
+     "t": "A picture of Israel, green and fruitful.",
+     "src": "bsb-jeremiah-11"
     },
     {
      "h": "Family honour",
@@ -291,7 +293,8 @@
    "audience": "tobd-JeremiahBookof",
    "timelineImmediate": "bsb-jeremiah-12",
    "timelineBible": "bsbm-b47c3a8603",
-   "custom": "tobd-IsraelHistoryof"
+   "custom": "tobd-IsraelHistoryof",
+   "setting": "bsbm-e31b57596a"
   }
  }
 }

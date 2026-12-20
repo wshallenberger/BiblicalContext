@@ -157,11 +157,13 @@
     },
     {
      "h": "Incense altars",
-     "t": "Small stone altars for burning incense."
+     "t": "Small stone altars for burning incense.",
+     "src": "tobd-CanaaniteDeitiesandReligion"
     },
     {
      "h": "Clapping and stamping",
-     "t": "Gestures of grief or scorn."
+     "t": "Gestures of grief or scorn.",
+     "src": "bsbm-c075b04a81"
     }
    ],
    "archaeology": [
@@ -251,7 +253,8 @@
    "audience": "tobd-EzekielBookof",
    "timelineImmediate": "bsb-ezekiel-7",
    "timelineBible": "bsbm-b8c7a4ea7f",
-   "custom": "bsb-deuteronomy-12"
+   "custom": "bsb-deuteronomy-12",
+   "setting": "bsbm-4ea5624398"
   }
  }
 }

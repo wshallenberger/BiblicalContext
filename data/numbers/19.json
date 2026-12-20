@@ -177,7 +177,8 @@
     },
     {
      "h": "Eleazar",
-     "t": "Aaron’s son oversees the rite."
+     "t": "Aaron’s son oversees the rite.",
+     "src": "bsbm-c15c675838"
     }
    ],
    "customs": [
@@ -270,7 +271,8 @@
    "audience": "tobd-NumbersBookof",
    "timelineImmediate": "bsb-numbers-20",
    "timelineBible": "bsbm-38b2c4a573",
-   "custom": "isbe-uncleanness"
+   "custom": "isbe-uncleanness",
+   "setting": "bsb-numbers-19"
   }
  }
 }

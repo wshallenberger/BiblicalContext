@@ -181,7 +181,8 @@
    "history": [
     {
      "h": "David hunted",
-     "t": "He was betrayed and trapped more than once (1 Samuel 23:7-12)."
+     "t": "He was betrayed and trapped more than once (1 Samuel 23:7-12).",
+     "src": "bsbm-e76e6018db"
     },
     {
      "h": "Jewish night prayer",
@@ -197,7 +198,8 @@
     },
     {
      "h": "Broken pots",
-     "t": "Thrown on the rubbish heap."
+     "t": "Thrown on the rubbish heap.",
+     "src": "tobd-Topheth"
     }
    ],
    "archaeology": [
@@ -278,7 +280,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-32",
    "timelineBible": "bsbm-fcf5644354",
-   "custom": "bsb-leviticus-6"
+   "custom": "bsb-leviticus-6",
+   "setting": "bsb-psalms-31"
   }
  }
 }

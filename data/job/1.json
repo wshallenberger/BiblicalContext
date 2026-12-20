@@ -177,7 +177,8 @@
     },
     {
      "h": "Raiders",
-     "t": "Sabeans and Chaldeans strike from the desert."
+     "t": "Sabeans and Chaldeans strike from the desert.",
+     "src": "isbe-uz-(1)"
     }
    ],
    "customs": [
@@ -297,7 +298,8 @@
    "audience": "tobd-JobBookof",
    "timelineImmediate": "bsb-job-2",
    "timelineBible": "bsbm-6ed56e2abf",
-   "custom": "bsb-job-1"
+   "custom": "bsb-job-1",
+   "setting": "bsb-job-1"
   }
  }
 }

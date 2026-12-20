@@ -192,7 +192,8 @@
    "history": [
     {
      "h": "Gibeon",
-     "t": "A great city, larger than Ai, on the central ridge."
+     "t": "A great city, larger than Ai, on the central ridge.",
+     "src": "bsb-joshua-10"
     },
     {
      "h": "The Hivite league",
@@ -208,7 +209,8 @@
     },
     {
      "h": "Wineskins",
-     "t": "Goatskins that cracked with age and were patched."
+     "t": "Goatskins that cracked with age and were patched.",
+     "src": "isbe-bottle"
     }
    ],
    "archaeology": [
@@ -301,7 +303,8 @@
    "audience": "tobd-JoshuaBookof",
    "timelineImmediate": "bsb-joshua-10",
    "timelineBible": "bsbm-c2a3e1c364",
-   "custom": "bsb-exodus-23"
+   "custom": "bsb-exodus-23",
+   "setting": "bsb-joshua-9"
   }
  }
 }

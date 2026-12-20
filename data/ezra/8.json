@@ -233,7 +233,8 @@
     },
     {
      "h": "Arrival",
-     "t": "The first day of the fifth month (7:9)."
+     "t": "The first day of the fifth month (7:9).",
+     "src": "bsb-ezra-7"
     }
    ],
    "customs": [
@@ -249,7 +250,8 @@
     },
     {
      "h": "Armed escorts",
-     "t": "Usual for caravans carrying valuables."
+     "t": "Usual for caravans carrying valuables.",
+     "src": "bsbm-31d772766c"
     }
    ],
    "archaeology": [
@@ -358,7 +360,8 @@
    "timelineImmediate": "bsb-ezra-9",
    "timelineBible": "bsbm-ce57ccaf6b",
    "setting": "bsb-ezra-8",
-   "custom": "bsb-nehemiah-2"
+   "custom": "bsb-nehemiah-2",
+   "audience": "bsb-ezra-7"
   }
  }
 }

@@ -216,7 +216,8 @@
    "customs": [
     {
      "h": "Forced labour",
-     "t": "Kings could conscript workers; the Law required wages (Leviticus 19:13)."
+     "t": "Kings could conscript workers; the Law required wages (Leviticus 19:13).",
+     "src": "bsbm-3f49a1da44"
     },
     {
      "h": "Royal laments",
@@ -347,7 +348,8 @@
    "audience": "tobd-JeremiahBookof",
    "timelineImmediate": "bsb-jeremiah-23",
    "timelineBible": "bsbm-5768748ae6",
-   "custom": "tobd-Jehoiakim"
+   "custom": "tobd-Jehoiakim",
+   "setting": "bsb-jeremiah-22"
   }
  }
 }

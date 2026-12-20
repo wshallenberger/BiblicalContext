@@ -152,7 +152,8 @@
    "history": [
     {
      "h": "Amaziah",
-     "t": "Chief priest of the royal sanctuary at Bethel."
+     "t": "Chief priest of the royal sanctuary at Bethel.",
+     "src": "bsb-amos-7"
     },
     {
      "h": "Jeroboam’s house",
@@ -173,7 +174,8 @@
     },
     {
      "h": "Sycamore figs",
-     "t": "Cheap fruit, nicked to ripen."
+     "t": "Cheap fruit, nicked to ripen.",
+     "src": "tobd-FoodandFoodPreparation"
     }
    ],
    "archaeology": [
@@ -275,7 +277,8 @@
    "audience": "tobd-AmosBookof",
    "timelineImmediate": "bsb-amos-8",
    "timelineBible": "bsbm-21488b78cf",
-   "custom": "tobd-PlumbLinePlummet"
+   "custom": "tobd-PlumbLinePlummet",
+   "setting": "bsbm-817c743a09"
   }
  }
 }

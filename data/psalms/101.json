@@ -117,7 +117,8 @@
    "history": [
     {
      "h": "David’s reign",
-     "t": "He did justice for all his people (2 Samuel 8:15)."
+     "t": "He did justice for all his people (2 Samuel 8:15).",
+     "src": "bsb-2-samuel-8"
     },
     {
      "h": "David’s failure",
@@ -211,7 +212,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-102",
    "timelineBible": "bsbm-76933d0bc3",
-   "custom": "bsb-2-samuel-15"
+   "custom": "bsb-2-samuel-15",
+   "setting": "bsb-psalms-101"
   }
  }
 }

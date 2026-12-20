@@ -153,7 +153,8 @@
     },
     {
      "h": "Blended wine",
-     "t": "Wine could be blended with spices (8:2) and served from a bowl."
+     "t": "Wine could be blended with spices (8:2) and served from a bowl.",
+     "src": "isbe-wine-wine-press"
     },
     {
      "h": "Stored fruit",
@@ -268,7 +269,8 @@
    "timelineImmediate": "bsb-song-of-solomon-8",
    "timelineBible": "bsbm-3646990eef",
    "setting": "bsb-song-of-solomon-7",
-   "custom": "bsb-genesis-30"
+   "custom": "bsb-genesis-30",
+   "audience": "bsbm-399b1a0392"
   }
  }
 }

@@ -216,7 +216,8 @@
    "customs": [
     {
      "h": "A robe and weapons given",
-     "t": "A sign of honor and succession."
+     "t": "A sign of honor and succession.",
+     "src": "bsb-1-samuel-18"
     },
     {
      "h": "Victory songs",
@@ -318,7 +319,8 @@
    "audience": "tobd-SamuelBooksofFirstandSecond",
    "timelineImmediate": "bsb-1-samuel-19",
    "timelineBible": "bsbm-f21b5fab37",
-   "custom": "bsb-2-samuel-9"
+   "custom": "bsb-2-samuel-9",
+   "setting": "bsb-1-samuel-18"
   }
  }
 }

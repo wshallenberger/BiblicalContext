@@ -152,7 +152,8 @@
    "customs": [
     {
      "h": "Inquiring of the LORD",
-     "t": "Kings sent to a prophet before battle."
+     "t": "Kings sent to a prophet before battle.",
+     "src": "bsbm-ee7f69577f"
     },
     {
      "h": "Morning courts",
@@ -264,7 +265,8 @@
    "audience": "tobd-JeremiahBookof",
    "timelineImmediate": "bsb-jeremiah-22",
    "timelineBible": "bsbm-1e8220b07f",
-   "custom": "bsb-2-kings-19"
+   "custom": "bsb-2-kings-19",
+   "setting": "bsb-jeremiah-21"
   }
  }
 }

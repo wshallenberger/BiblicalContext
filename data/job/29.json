@@ -184,7 +184,8 @@
    "history": [
     {
      "h": "The city gate",
-     "t": "Court, council and market in one."
+     "t": "Court, council and market in one.",
+     "src": "isbe-gate"
     },
     {
      "h": "Elders",
@@ -282,7 +283,8 @@
    "audience": "tobd-JobBookof",
    "timelineImmediate": "bsb-job-30",
    "timelineBible": "bsbm-0cb3e9fcbc",
-   "custom": "bsb-ruth-4"
+   "custom": "bsb-ruth-4",
+   "setting": "bsbm-54630e2717"
   }
  }
 }

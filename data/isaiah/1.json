@@ -208,7 +208,8 @@
    "history": [
     {
      "h": "Four kings",
-     "t": "Uzziah, Jotham, Ahaz and Hezekiah reigned from about 790 to 686 BC."
+     "t": "Uzziah, Jotham, Ahaz and Hezekiah reigned from about 790 to 686 BC.",
+     "src": "tobd-IsraelHistoryof"
     },
     {
      "h": "Assyria",
@@ -319,7 +320,8 @@
    "audience": "isbe-isaiah-1-7",
    "timelineImmediate": "bsb-isaiah-2",
    "timelineBible": "bsbm-4b8fc73459",
-   "custom": "bsb-deuteronomy-30"
+   "custom": "bsb-deuteronomy-30",
+   "setting": "bsb-isaiah-1"
   }
  }
 }

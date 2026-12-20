@@ -174,13 +174,15 @@
     },
     {
      "h": "Siege ramps",
-     "t": "Earth ramps built against city walls."
+     "t": "Earth ramps built against city walls.",
+     "src": "tobd-Warfare"
     }
    ],
    "archaeology": [
     {
      "h": "Babylonian Chronicle",
-     "t": "Records Nebuchadnezzar’s victory at Carchemish and his campaigns in the west."
+     "t": "Records Nebuchadnezzar’s victory at Carchemish and his campaigns in the west.",
+     "src": "tobd-ChronologyoftheBibleOldTestament"
     },
     {
      "h": "Arad and Lachish letters",
@@ -265,7 +267,8 @@
    "audience": "tobd-HabakkukBookof",
    "timelineImmediate": "bsb-habakkuk-2",
    "timelineBible": "bsbm-cb759e84ec",
-   "custom": "tobd-HabakkukBookof"
+   "custom": "tobd-HabakkukBookof",
+   "setting": "bsb-habakkuk-1"
   }
  }
 }

@@ -170,7 +170,8 @@
     },
     {
      "h": "End of Book Two",
-     "t": "The prayers of David concluded."
+     "t": "The prayers of David concluded.",
+     "src": "isbe-psalms-book-of"
     }
    ],
    "customs": [
@@ -267,7 +268,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-73",
    "timelineBible": "bsbm-7ee7a586a5",
-   "custom": "isbe-hammurabi-code-of"
+   "custom": "isbe-hammurabi-code-of",
+   "setting": "bsb-psalms-72"
   }
  }
 }

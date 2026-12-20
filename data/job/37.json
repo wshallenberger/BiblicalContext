@@ -197,7 +197,8 @@
     },
     {
      "h": "Stopping work",
-     "t": "Storms halted all labor outdoors."
+     "t": "Storms halted all labor outdoors.",
+     "src": "bsb-job-37"
     }
    ],
    "archaeology": [
@@ -278,7 +279,8 @@
    "audience": "tobd-JobBookof",
    "timelineImmediate": "bsb-job-38",
    "timelineBible": "bsbm-b7f87f99e9",
-   "custom": "bsb-job-37"
+   "custom": "bsb-job-37",
+   "setting": "bsbm-4fc93725c3"
   }
  }
 }

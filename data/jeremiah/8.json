@@ -172,7 +172,8 @@
    "history": [
     {
      "h": "The road from Dan",
-     "t": "Israel’s northern border town, the first to hear an invader."
+     "t": "Israel’s northern border town, the first to hear an invader.",
+     "src": "tobd-DanPlace"
     },
     {
      "h": "Scribes",
@@ -183,11 +184,13 @@
    "customs": [
     {
      "h": "Burial",
-     "t": "A decent grave mattered greatly; exposure was a curse."
+     "t": "A decent grave mattered greatly; exposure was a curse.",
+     "src": "isbe-burial"
     },
     {
      "h": "Bird migration",
-     "t": "Israel lies on one of the world’s great flyways."
+     "t": "Israel lies on one of the world’s great flyways.",
+     "src": "tobd-Birds"
     },
     {
      "h": "Balm",
@@ -297,7 +300,8 @@
    "timelineImmediate": "bsb-jeremiah-9",
    "timelineBible": "bsbm-a06a7cd54a",
    "setting": "bsb-jeremiah-8",
-   "custom": "bsb-genesis-37"
+   "custom": "bsb-genesis-37",
+   "audience": "tobd-JeremiahBookof"
   }
  }
 }

@@ -126,7 +126,8 @@
     },
     {
      "h": "The ark to Zion",
-     "t": "Brought up with shouting."
+     "t": "Brought up with shouting.",
+     "src": "bsb-2-samuel-6"
     }
    ],
    "customs": [
@@ -219,7 +220,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-48",
    "timelineBible": "bsbm-a32feae871",
-   "custom": "bsb-2-kings-11"
+   "custom": "bsb-2-kings-11",
+   "setting": "bsb-psalms-47"
   }
  }
 }

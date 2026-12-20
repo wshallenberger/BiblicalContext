@@ -132,7 +132,8 @@
    "archaeology": [
     {
      "h": "The Gihon spring",
-     "t": "Jerusalem’s main spring, the city’s water source since the Bronze Age."
+     "t": "Jerusalem’s main spring, the city’s water source since the Bronze Age.",
+     "src": "tobd-SiloamPoolof"
     },
     {
      "h": "The Pool of Siloam",
@@ -216,7 +217,8 @@
    "audience": "isbe-isaiah-1-7",
    "timelineImmediate": "bsb-isaiah-13",
    "timelineBible": "bsbm-fa69145efd",
-   "custom": "bsb-exodus-15"
+   "custom": "bsb-exodus-15",
+   "setting": "bsb-isaiah-12"
   }
  }
 }

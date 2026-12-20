@@ -320,11 +320,13 @@
       "customs": [
         {
           "h": "Vineyards",
-          "t": "Landowners often leased vineyards, collecting a share of the fruit."
+          "t": "Landowners often leased vineyards, collecting a share of the fruit.",
+          "src": "bsb-mark-12"
         },
         {
           "h": "Two Lepta",
-          "t": "The smallest coins in use, worth a fraction of a day's wage."
+          "t": "The smallest coins in use, worth a fraction of a day's wage.",
+          "src": "isbe-mite"
         }
       ],
       "archaeology": [

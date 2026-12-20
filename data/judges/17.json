@@ -136,7 +136,8 @@
    "history": [
     {
      "h": "Micah",
-     "t": "‘Who is like the LORD?’"
+     "t": "‘Who is like the LORD?’",
+     "src": "isbe-micah-(1)"
     },
     {
      "h": "A wandering Levite",
@@ -245,7 +246,8 @@
    "audience": "tobd-JudgesBookof",
    "timelineImmediate": "bsb-judges-18",
    "timelineBible": "bsbm-f17b9af4ce",
-   "custom": "tobd-IdolsIdolatry"
+   "custom": "tobd-IdolsIdolatry",
+   "setting": "bsb-judges-17"
   }
  }
 }

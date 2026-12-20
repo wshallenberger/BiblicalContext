@@ -295,7 +295,8 @@
       "history": [
         {
           "h": "Growing Crowds",
-          "t": "Large crowds followed Jesus toward Jerusalem, so He warns them of the cost."
+          "t": "Large crowds followed Jesus toward Jerusalem, so He warns them of the cost.",
+          "src": "bsbm-d0ae07ebec"
         },
         {
           "h": "Herod's Building",
@@ -306,7 +307,8 @@
       "customs": [
         {
           "h": "Seating",
-          "t": "Seats nearest the host were places of honor, and guests competed for them."
+          "t": "Seats nearest the host were places of honor, and guests competed for them.",
+          "src": "isbe-banquet"
         },
         {
           "h": "Repaying Meals",
@@ -383,7 +385,8 @@
       "author": "tobd-LukeGospelof",
       "timelineImmediate": "bsbm-b8fde7997d",
       "timelineBible": "bsbm-3a7d2ae161",
-      "setting": "tobd-LukeGospelof"
+      "setting": "tobd-LukeGospelof",
+      "audience": "bsb-luke-14"
     }
   }
 }

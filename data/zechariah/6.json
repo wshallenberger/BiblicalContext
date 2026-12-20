@@ -166,7 +166,8 @@
     },
     {
      "h": "Chariot horses",
-     "t": "Colours often had meaning in visions."
+     "t": "Colours often had meaning in visions.",
+     "src": "isbe-chariot"
     }
    ],
    "archaeology": [
@@ -275,7 +276,8 @@
    "audience": "tobd-ZechariahBookof",
    "timelineImmediate": "bsb-zechariah-7",
    "timelineBible": "bsbm-055fbd9a2b",
-   "custom": "isbe-uzziah-(azariah)"
+   "custom": "isbe-uzziah-(azariah)",
+   "setting": "bsb-zechariah-6"
   }
  }
 }

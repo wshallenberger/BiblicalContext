@@ -136,7 +136,8 @@
    "history": [
     {
      "h": "Daniel’s old age",
-     "t": "Daniel was taken to Babylon as a youth in 605 BC; this vision came about 70 years later."
+     "t": "Daniel was taken to Babylon as a youth in 605 BC; this vision came about 70 years later.",
+     "src": "tobd-DanielBookof"
     },
     {
      "h": "Resurrection hope",
@@ -147,7 +148,8 @@
    "customs": [
     {
      "h": "Sealing books",
-     "t": "Closing a scroll to keep it until its time."
+     "t": "Closing a scroll to keep it until its time.",
+     "src": "isbe-seal"
     },
     {
      "h": "Swearing with raised hands",
@@ -254,7 +256,8 @@
    "audience": "tobd-DanielBookof",
    "timelineImmediate": "bsb-hosea-1",
    "timelineBible": "bsbm-6bd6ec98b1",
-   "custom": "bsb-genesis-3"
+   "custom": "bsb-genesis-3",
+   "setting": "bsb-daniel-12"
   }
  }
 }

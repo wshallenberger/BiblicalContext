@@ -161,7 +161,7 @@
   "setting": "Absalom got a chariot and horses and fifty men to run ahead of him, and stood by the city gate. To everyone with a lawsuit he said there was no one to hear it: “If only someone would appoint me judge in the land…I would give him justice” (v.4). “In this way he stole the hearts of the men of Israel” (v.6). After four years he asked to go to Hebron to fulfil a vow, and sent spies through the tribes: “When you hear the sound of the horn, you are to say, ‘Absalom reigns in Hebron!’” (v.10). Ahithophel, David’s counsellor, joined him. David said, “Arise and let us flee, or we will not escape from Absalom!” (v.14). He left ten concubines to keep the palace. Ittai the Gittite, a foreigner who had just arrived, refused to turn back: “wherever my lord the king may be, whether it means life or death, there will your servant be!” (v.21). The king crossed the Kidron. Zadok and Abiathar brought the ark, but David sent it back: “If I find favor in the eyes of the LORD, He will bring me back…But if He should say, ‘I do not delight in you,’ then here I am; let Him do to me whatever seems good to Him” (vv.25-26). “David continued up the Mount of Olives, weeping as he went up. His head was covered, and he was walking barefoot” (v.30). Told that Ahithophel was with Absalom, he prayed, “O LORD, please turn the counsel of Ahithophel into foolishness!” (v.31), and at the summit Hushai came to meet him, and David sent him back to the city as a friend in Absalom’s court.",
   "custom": "The city gate was the place where cases were judged, and the king was the court of appeal; Absalom exploited delays in justice and his own charm. Chariots and runners were a royal display (compare 1 Samuel 8:11; 1 Kings 1:5). Hebron was a clever choice for the revolt: it was Absalom’s birthplace, David’s first capital, and perhaps resentful at losing its status to Jerusalem. Ahithophel was Bathsheba’s grandfather (11:3; 23:34), which may explain his turning against David. Covering the head and walking barefoot were signs of mourning and shame. The Kidron valley runs between the City of David and the Mount of Olives; a thousand years later Jesus crossed it on the night He was betrayed (John 18:1). The priests and their sons, Ahimaaz and Jonathan, became David’s line of messengers from the city.",
   "timelineImmediate": "Chapter 16 follows David over the Mount of Olives, where Ziba brings supplies and slanders Mephibosheth, and Shimei of Saul’s family curses David and throws stones.",
-  "timelineBible": "The king of Israel crossing the Kidron and going up the Mount of Olives in tears, betrayed by his trusted counsellor, foreshadows Jesus, who “went out with His disciples across the Kidron Valley” (John 18:1) and was betrayed by a friend. Psalm 3, by its title, was written “when he fled from his son Absalom” (Psalm 3:1): “O LORD, how my foes have increased!” (Psalm 3:1). Ittai’s loyalty echoes Ruth’s (Ruth 1:16-17), and David’s “let Him do to me whatever seems good to Him” (v.26) is close to Jesus’ “not My will, but Yours be done” (Luke 22:42).",
+  "timelineBible": "The king of Israel crossing the Kidron and going up the Mount of Olives in tears, betrayed by his trusted counsellor, is often seen as foreshadowing Jesus, who “went out with His disciples across the Kidron Valley” (John 18:1) and was betrayed by a friend. Psalm 3, by its title, was written “when he fled from his son Absalom” (Psalm 3, title): “O LORD, how my foes have increased!” (Psalm 3:1). Ittai’s loyalty echoes Ruth’s (Ruth 1:16-17), and David’s “let Him do to me whatever seems good to Him” (v.26) is close to Jesus’ “not My will, but Yours be done” (Luke 22:42).",
   "translation": [
    {
     "english": "stole",
@@ -232,7 +232,8 @@
    "history": [
     {
      "h": "Ahithophel",
-     "t": "David’s counsellor, possibly Bathsheba’s grandfather."
+     "t": "David’s counsellor, possibly Bathsheba’s grandfather.",
+     "src": "tobd-Bathsheba"
     },
     {
      "h": "Ittai the Gittite",
@@ -248,11 +249,13 @@
    "customs": [
     {
      "h": "Justice at the gate",
-     "t": "Lawsuits heard by the city gate."
+     "t": "Lawsuits heard by the city gate.",
+     "src": "tobd-Elder"
     },
     {
      "h": "Runners before a chariot",
-     "t": "A display of royal power."
+     "t": "A display of royal power.",
+     "src": "bsbm-dac60af4c1"
     },
     {
      "h": "Head covered and barefoot",

@@ -221,7 +221,8 @@
     },
     {
      "h": "Joshua’s death",
-     "t": "At 110, like Joseph."
+     "t": "At 110, like Joseph.",
+     "src": "bsbm-fcc7ce7106"
     }
    ],
    "customs": [
@@ -239,7 +240,8 @@
    "archaeology": [
     {
      "h": "Tell Balata",
-     "t": "Ancient Shechem, with a large temple-fortress."
+     "t": "Ancient Shechem, with a large temple-fortress.",
+     "src": "tobd-ShechemTowerof"
     },
     {
      "h": "Joseph’s Tomb",
@@ -339,7 +341,8 @@
    "timelineImmediate": "bsb-joshua-24",
    "timelineBible": "bsbm-a00e3a04dd",
    "setting": "bsb-joshua-24",
-   "custom": "isbe-shechem"
+   "custom": "isbe-shechem",
+   "audience": "bsb-joshua-24"
   }
  }
 }

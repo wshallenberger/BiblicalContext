@@ -297,7 +297,8 @@
    "history": [
     {
      "h": "Psalm 18",
-     "t": "The same song in the Psalter."
+     "t": "The same song in the Psalter.",
+     "src": "tobd-SamuelBooksofFirstandSecond"
     },
     {
      "h": "The end of David’s wars",
@@ -406,7 +407,8 @@
    "audience": "tobd-SamuelBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-samuel-23",
    "timelineBible": "bsbm-a847d0dcd0",
-   "custom": "bsb-psalms-18"
+   "custom": "bsb-psalms-18",
+   "setting": "bsbm-45e18e0cdb"
   }
  }
 }

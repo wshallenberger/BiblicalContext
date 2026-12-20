@@ -182,13 +182,15 @@
     },
     {
      "h": "Fire and water",
-     "t": "Every danger."
+     "t": "Every danger.",
+     "src": "bsb-isaiah-43"
     }
    ],
    "archaeology": [
     {
      "h": "Horned altars",
-     "t": "Large altars for burnt offerings, as at Beersheba."
+     "t": "Large altars for burnt offerings, as at Beersheba.",
+     "src": "tobd-Beersheba"
     },
     {
      "h": "Silver hoards",
@@ -262,7 +264,8 @@
    "timelineImmediate": "bsb-psalms-67",
    "timelineBible": "bsbm-4fc10bec44",
    "setting": "bsb-psalms-66",
-   "custom": "bsb-isaiah-43"
+   "custom": "bsb-isaiah-43",
+   "author": "bsb-psalms-66"
   }
  }
 }

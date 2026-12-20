@@ -215,7 +215,8 @@
     },
     {
      "h": "A fattened calf",
-     "t": "A meal for an honored guest."
+     "t": "A meal for an honored guest.",
+     "src": "tobd-Animals"
     }
    ],
    "archaeology": [
@@ -329,7 +330,8 @@
    "audience": "tobd-SamuelBooksofFirstandSecond",
    "timelineImmediate": "bsb-1-samuel-29",
    "timelineBible": "bsbm-9655b934c6",
-   "custom": "bsb-leviticus-19"
+   "custom": "bsb-leviticus-19",
+   "setting": "bsbm-025fedc522"
   }
  }
 }

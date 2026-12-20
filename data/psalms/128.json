@@ -114,7 +114,8 @@
     },
     {
      "h": "Priestly blessings",
-     "t": "Spoken from the sanctuary."
+     "t": "Spoken from the sanctuary.",
+     "src": "bsbm-018b60cd83"
     }
    ],
    "customs": [
@@ -203,7 +204,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-129",
    "timelineBible": "bsbm-6b4936b805",
-   "custom": "isbe-olive-tree"
+   "custom": "isbe-olive-tree",
+   "setting": "bsb-psalms-128"
   }
  }
 }

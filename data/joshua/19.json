@@ -293,7 +293,8 @@
     },
     {
      "h": "Dan’s move north",
-     "t": "Told in Judges 18."
+     "t": "Told in Judges 18.",
+     "src": "bsbm-c220725bf4"
     }
    ],
    "customs": [
@@ -424,7 +425,8 @@
    "audience": "tobd-JoshuaBookof",
    "timelineImmediate": "bsb-joshua-20",
    "timelineBible": "bsbm-b28bdb7525",
-   "custom": "bsb-genesis-49"
+   "custom": "bsb-genesis-49",
+   "setting": "bsb-joshua-19"
   }
  }
 }

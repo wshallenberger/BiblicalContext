@@ -248,7 +248,8 @@
    "customs": [
     {
      "h": "The cup",
-     "t": "A host handed each guest his cup; so God assigns each nation its portion."
+     "t": "A host handed each guest his cup; so God assigns each nation its portion.",
+     "src": "isbe-cup"
     },
     {
      "h": "Millstones and lamps",
@@ -264,7 +265,8 @@
    "archaeology": [
     {
      "h": "The Babylonian Chronicle",
-     "t": "Describes the victory at Carchemish and Nebuchadnezzar’s hurried return to be crowned."
+     "t": "Describes the victory at Carchemish and Nebuchadnezzar’s hurried return to be crowned.",
+     "src": "tobd-JeremiahPerson"
     },
     {
      "h": "Babylon’s Processional Way",
@@ -387,7 +389,8 @@
    "audience": "tobd-JeremiahBookof",
    "timelineImmediate": "bsb-jeremiah-26",
    "timelineBible": "bsbm-df6700c32b",
-   "custom": "isbe-nebuchadnezzar-nebuchadrezzar"
+   "custom": "isbe-nebuchadnezzar-nebuchadrezzar",
+   "setting": "bsbm-b897d083a4"
   }
  }
 }

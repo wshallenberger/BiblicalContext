@@ -197,7 +197,8 @@
         },
         {
           "h": "Tearing Clothes",
-          "t": "A sign of grief and horror at blasphemy, as in verse 14."
+          "t": "A sign of grief and horror at blasphemy, as in verse 14.",
+          "src": "isbe-gesture"
         }
       ],
       "archaeology": [
@@ -342,7 +343,8 @@
       "author": "tobd-ActsoftheApostlesBookofthe",
       "audience": "tobd-ActsoftheApostlesBookofthe",
       "timelineImmediate": "bsbm-6e205dbe55",
-      "timelineBible": "bsbm-90c50a3f9e"
+      "timelineBible": "bsbm-90c50a3f9e",
+      "setting": "bsb-acts-14"
     }
   }
 }

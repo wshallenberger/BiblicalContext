@@ -185,7 +185,8 @@
     },
     {
      "h": "Milk cows",
-     "t": "Who would never leave their calves."
+     "t": "Who would never leave their calves.",
+     "src": "tobd-SamuelBooksofFirstandSecond"
     },
     {
      "h": "Burnt offering",
@@ -293,7 +294,8 @@
    "audience": "tobd-SamuelBooksofFirstandSecond",
    "timelineImmediate": "bsb-1-samuel-7",
    "timelineBible": "bsbm-e48d1632a0",
-   "custom": "isbe-samuel-books-of"
+   "custom": "isbe-samuel-books-of",
+   "setting": "bsb-1-samuel-6"
   }
  }
 }

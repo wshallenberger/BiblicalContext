@@ -229,7 +229,8 @@
     },
     {
      "h": "Famine",
-     "t": "Drought sent herders toward Egypt; God tells Isaac to stay."
+     "t": "Drought sent herders toward Egypt; God tells Isaac to stay.",
+     "src": "bsbm-f5fbd64dce"
     }
    ],
    "customs": [
@@ -336,7 +337,8 @@
    "audience": "tobd-GenesisBookof",
    "timelineImmediate": "bsb-genesis-27",
    "timelineBible": "bsbm-e860e6da0a",
-   "custom": "bsb-genesis-26"
+   "custom": "bsb-genesis-26",
+   "setting": "bsbm-6eaa91b622"
   }
  }
 }

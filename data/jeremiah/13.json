@@ -226,7 +226,8 @@
     },
     {
      "h": "The Babylonian Chronicle",
-     "t": "Records the capture of Jerusalem and its king in 597 BC."
+     "t": "Records the capture of Jerusalem and its king in 597 BC.",
+     "src": "tobd-JeremiahPerson"
     }
    ],
    "discussion": "God made His people to “cling to Me” (v.11). What helps me stay close to Him, and what pulls me away?",
@@ -311,7 +312,8 @@
    "audience": "tobd-JeremiahBookof",
    "timelineImmediate": "bsb-jeremiah-14",
    "timelineBible": "bsbm-47ee3baf5d",
-   "custom": "bsb-joshua-18"
+   "custom": "bsb-joshua-18",
+   "setting": "bsb-jeremiah-13"
   }
  }
 }

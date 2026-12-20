@@ -136,7 +136,8 @@
    "archaeology": [
     {
      "h": "Scroll Fragments",
-     "t": "Papyrus scrolls from the Roman world."
+     "t": "Papyrus scrolls from the Roman world.",
+     "src": "tobd-Writing"
     },
     {
      "h": "Honey Jars",
@@ -215,7 +216,8 @@
    "audience": "tobd-RevelationBookof",
    "timelineImmediate": "bsb-revelation-11",
    "timelineBible": "bsbm-8d9490b73c",
-   "setting": "bsb-revelation-10"
+   "setting": "bsb-revelation-10",
+   "custom": "tobd-ProphetProphetess"
   }
  }
 }

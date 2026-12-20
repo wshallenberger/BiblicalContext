@@ -178,7 +178,8 @@
     },
     {
      "h": "Joseph’s tribes",
-     "t": "Camped together."
+     "t": "Camped together.",
+     "src": "bsb-numbers-2"
     }
    ],
    "archaeology": [
@@ -269,7 +270,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-81",
    "timelineBible": "bsbm-27f042cbad",
-   "custom": "bsb-numbers-2"
+   "custom": "bsb-numbers-2",
+   "setting": "bsbm-9ff01d2972"
   }
  }
 }

@@ -114,7 +114,8 @@
     },
     {
      "h": "Hard years after",
-     "t": "Poor harvests (Haggai 1:6)."
+     "t": "Poor harvests (Haggai 1:6).",
+     "src": "bsb-haggai-1"
     }
    ],
    "customs": [
@@ -218,7 +219,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-127",
    "timelineBible": "bsbm-a345221225",
-   "custom": "bsb-psalms-126"
+   "custom": "bsb-psalms-126",
+   "setting": "bsb-psalms-126"
   }
  }
 }

@@ -177,7 +177,8 @@
     },
     {
      "h": "The rebuilt temple",
-     "t": "Small and plain compared with Solomon’s (Haggai 2:3)."
+     "t": "Small and plain compared with Solomon’s (Haggai 2:3).",
+     "src": "bsb-haggai-2"
     }
    ],
    "customs": [
@@ -298,7 +299,8 @@
    "author": "tobd-IsaiahBookof",
    "timelineImmediate": "bsb-isaiah-61",
    "timelineBible": "bsbm-52e1bbeb01",
-   "custom": "isbe-arabia"
+   "custom": "isbe-arabia",
+   "setting": "bsb-isaiah-60"
   }
  }
 }

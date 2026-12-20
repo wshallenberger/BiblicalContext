@@ -144,7 +144,8 @@
    "customs": [
     {
      "h": "Thirty days’ mourning",
-     "t": "As for Aaron."
+     "t": "As for Aaron.",
+     "src": "bsbm-b539acbbe5"
     },
     {
      "h": "An unknown grave",
@@ -261,7 +262,8 @@
    "audience": "tobd-DeuteronomyBookof",
    "timelineImmediate": "bsb-deuteronomy-34",
    "timelineBible": "bsbm-b572906ccb",
-   "custom": "isbe-nebo-mount"
+   "custom": "isbe-nebo-mount",
+   "setting": "bsb-deuteronomy-34"
   }
  }
 }

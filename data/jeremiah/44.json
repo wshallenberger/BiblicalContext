@@ -226,7 +226,8 @@
     },
     {
      "h": "Drink offerings",
-     "t": "Wine poured out before an image."
+     "t": "Wine poured out before an image.",
+     "src": "isbe-idolatry"
     }
    ],
    "archaeology": [
@@ -341,7 +342,8 @@
    "timelineImmediate": "bsb-jeremiah-45",
    "timelineBible": "bsbm-6a15ea45b9",
    "setting": "bsb-jeremiah-44",
-   "custom": "bsb-jeremiah-44"
+   "custom": "bsb-jeremiah-44",
+   "audience": "bsbm-85ff057283"
   }
  }
 }

@@ -256,11 +256,13 @@
    "history": [
     {
      "h": "Two places of worship",
-     "t": "The ark in Jerusalem, the tabernacle at Gibeon."
+     "t": "The ark in Jerusalem, the tabernacle at Gibeon.",
+     "src": "isbe-tabernacle"
     },
     {
      "h": "The beginning of temple song",
-     "t": "Asaph’s family led it for centuries (Ezra 2:41)."
+     "t": "Asaph’s family led it for centuries (Ezra 2:41).",
+     "src": "isbe-asaph"
     }
    ],
    "customs": [
@@ -271,7 +273,8 @@
     },
     {
      "h": "Gifts of food",
-     "t": "Bread, dates and raisins for all."
+     "t": "Bread, dates and raisins for all.",
+     "src": "bsb-1-chronicles-16"
     },
     {
      "h": "A refrain",
@@ -376,7 +379,8 @@
    "audience": "tobd-ChroniclesBooksofFirstandSecond",
    "timelineImmediate": "bsb-1-chronicles-17",
    "timelineBible": "bsbm-6371946364",
-   "custom": "bsb-psalms-105"
+   "custom": "bsb-psalms-105",
+   "setting": "bsbm-9c1d112e38"
   }
  }
 }

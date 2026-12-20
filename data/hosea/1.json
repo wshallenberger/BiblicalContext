@@ -145,7 +145,8 @@
     },
     {
      "h": "Marriage covenant",
-     "t": "Faithfulness pledged before God."
+     "t": "Faithfulness pledged before God.",
+     "src": "tobd-MalachiBookof"
     },
     {
      "h": "Weaning",
@@ -251,7 +252,9 @@
    "audience": "tobd-HoseaBookof",
    "timelineImmediate": "bsb-hosea-2",
    "timelineBible": "bsbm-05daacd90c",
-   "custom": "bsb-isaiah-8"
+   "custom": "bsb-isaiah-8",
+   "author": "tobd-HoseaBookof",
+   "setting": "bsb-hosea-1"
   }
  }
 }

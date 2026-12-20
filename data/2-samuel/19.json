@@ -273,7 +273,8 @@
     },
     {
      "h": "Signs of mourning",
-     "t": "Unwashed feet, untrimmed beard."
+     "t": "Unwashed feet, untrimmed beard.",
+     "src": "isbe-beard"
     },
     {
      "h": "Escorting the king over the Jordan",
@@ -405,7 +406,8 @@
    "audience": "tobd-SamuelBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-samuel-20",
    "timelineBible": "bsbm-9449714c09",
-   "custom": "bsb-jeremiah-41"
+   "custom": "bsb-jeremiah-41",
+   "setting": "bsbm-bf69c49e46"
   }
  }
 }

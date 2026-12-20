@@ -253,7 +253,8 @@
     },
     {
      "h": "Plowshares",
-     "t": "Iron plow points from the 10th century BC show the spread of iron tools."
+     "t": "Iron plow points from the 10th century BC show the spread of iron tools.",
+     "src": "tobd-Agriculture"
     }
    ],
    "discussion": "“There is a way that seems right to a man, but its end is the way of death” (v.12). How can I tell the difference between what seems right and what is right?",
@@ -326,7 +327,8 @@
    "audience": "tobd-ProverbsBookof",
    "timelineImmediate": "bsb-proverbs-15",
    "timelineBible": "bsbm-90b0c020cc",
-   "custom": "bsb-leviticus-19"
+   "custom": "bsb-leviticus-19",
+   "setting": "bsbm-3cbb81956b"
   }
  }
 }

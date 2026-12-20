@@ -158,7 +158,8 @@
     },
     {
      "h": "Captives on hooks",
-     "t": "Led away by ropes and rings."
+     "t": "Led away by ropes and rings.",
+     "src": "isbe-hook"
     }
    ],
    "archaeology": [
@@ -281,7 +282,8 @@
    "audience": "tobd-AmosBookof",
    "timelineImmediate": "bsb-amos-5",
    "timelineBible": "bsbm-31f11279ed",
-   "custom": "bsb-deuteronomy-32"
+   "custom": "bsb-deuteronomy-32",
+   "setting": "bsb-amos-4"
   }
  }
 }

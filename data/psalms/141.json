@@ -125,7 +125,8 @@
    "history": [
     {
      "h": "Temple incense",
-     "t": "Offered twice daily."
+     "t": "Offered twice daily.",
+     "src": "bsb-exodus-30"
     },
     {
      "h": "Orthodox vespers",
@@ -223,7 +224,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-142",
    "timelineBible": "bsbm-e528e5453c",
-   "custom": "tobd-Incense"
+   "custom": "tobd-Incense",
+   "setting": "bsb-psalms-141"
   }
  }
 }

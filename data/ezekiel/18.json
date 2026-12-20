@@ -217,7 +217,8 @@
     },
     {
      "h": "The exiles’ despair",
-     "t": "Many believed the guilt of Manasseh’s generation doomed them (2 Kings 24:3-4)."
+     "t": "Many believed the guilt of Manasseh’s generation doomed them (2 Kings 24:3-4).",
+     "src": "bsbm-da1fdae64c"
     }
    ],
    "customs": [
@@ -336,7 +337,8 @@
    "audience": "tobd-EzekielBookof",
    "timelineImmediate": "bsb-ezekiel-19",
    "timelineBible": "bsbm-c9eeaedb62",
-   "custom": "bsb-exodus-22"
+   "custom": "bsb-exodus-22",
+   "setting": "bsb-ezekiel-18"
   }
  }
 }

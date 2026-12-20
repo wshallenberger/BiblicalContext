@@ -153,7 +153,8 @@
    "history": [
     {
      "h": "Forty years in the wilderness",
-     "t": "A whole generation died."
+     "t": "A whole generation died.",
+     "src": "tobd-Moses"
     },
     {
      "h": "Moses at 120",
@@ -251,7 +252,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-91",
    "timelineBible": "bsbm-8c28b80826",
-   "custom": "bsb-judges-7"
+   "custom": "bsb-judges-7",
+   "setting": "bsb-psalms-90"
   }
  }
 }

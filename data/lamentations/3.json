@@ -362,7 +362,8 @@
     },
     {
      "h": "The exile",
-     "t": "The prophets promised that it would end after seventy years (Jeremiah 29:10)."
+     "t": "The prophets promised that it would end after seventy years (Jeremiah 29:10).",
+     "src": "bsb-jeremiah-29"
     }
    ],
    "customs": [
@@ -373,11 +374,13 @@
     },
     {
      "h": "Cisterns",
-     "t": "Pits cut in rock to store rainwater, also used as prisons."
+     "t": "Pits cut in rock to store rainwater, also used as prisons.",
+     "src": "tobd-Cistern"
     },
     {
      "h": "Sitting in silence",
-     "t": "Mourners sat on the ground and did not speak (Job 2:13)."
+     "t": "Mourners sat on the ground and did not speak (Job 2:13).",
+     "src": "bsbm-62ea5e11a9"
     }
    ],
    "archaeology": [
@@ -464,7 +467,8 @@
    "audience": "tobd-LamentationsBookof",
    "timelineImmediate": "bsb-lamentations-4",
    "timelineBible": "bsbm-fdf0ca906a",
-   "custom": "bsb-jeremiah-38"
+   "custom": "bsb-jeremiah-38",
+   "setting": "bsb-lamentations-3"
   }
  }
 }

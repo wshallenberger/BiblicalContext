@@ -229,7 +229,8 @@
     },
     {
      "h": "Boundary stones",
-     "t": "Inscribed boundary stones from Babylon call down curses on anyone who moves them."
+     "t": "Inscribed boundary stones from Babylon call down curses on anyone who moves them.",
+     "src": "wiki-Kudurru"
     }
    ],
    "discussion": "“Train up a child in the way he should go” (v.6) is a proverb, a general truth, not a promise that never fails. What does it ask of parents, and what does it not promise?",
@@ -301,7 +302,9 @@
    "author": "tobd-ProverbsBookof",
    "timelineImmediate": "bsb-proverbs-23",
    "timelineBible": "bsb-proverbs-22",
-   "custom": "bsb-deuteronomy-19"
+   "custom": "bsb-deuteronomy-19",
+   "audience": "bsbm-ebbdfb067b",
+   "setting": "bsbm-eb463647ca"
   }
  }
 }

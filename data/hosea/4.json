@@ -165,7 +165,8 @@
     },
     {
      "h": "A corrupt priesthood",
-     "t": "Amos also confronted the priest of Bethel, Amaziah (Amos 7:10-13)."
+     "t": "Amos also confronted the priest of Bethel, Amaziah (Amos 7:10-13).",
+     "src": "bsb-amos-7"
     }
    ],
    "customs": [
@@ -274,7 +275,8 @@
    "audience": "tobd-HoseaBookof",
    "timelineImmediate": "bsb-hosea-5",
    "timelineBible": "bsbm-1b784be3d2",
-   "custom": "tobd-CalfGolden"
+   "custom": "tobd-CalfGolden",
+   "setting": "bsb-hosea-4"
   }
  }
 }

@@ -176,7 +176,8 @@
    "history": [
     {
      "h": "Small Jerusalem",
-     "t": "The city had few inhabitants; Nehemiah later moved people in (Nehemiah 11:1-2)."
+     "t": "The city had few inhabitants; Nehemiah later moved people in (Nehemiah 11:1-2).",
+     "src": "bsbm-89960b9f71"
     },
     {
      "h": "Diaspora",
@@ -285,7 +286,8 @@
    "audience": "tobd-ZechariahBookof",
    "timelineImmediate": "bsb-zechariah-9",
    "timelineBible": "bsbm-37012300cb",
-   "custom": "bsb-numbers-15"
+   "custom": "bsb-numbers-15",
+   "setting": "bsbm-e13585807b"
   }
  }
 }

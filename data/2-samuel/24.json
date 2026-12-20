@@ -215,7 +215,8 @@
     },
     {
      "h": "The threshing floor",
-     "t": "High, windy ground for winnowing."
+     "t": "High, windy ground for winnowing.",
+     "src": "tobd-Agriculture"
     },
     {
      "h": "Buying a holy place",
@@ -226,7 +227,8 @@
    "archaeology": [
     {
      "h": "The Temple Mount",
-     "t": "The platform above the City of David."
+     "t": "The platform above the City of David.",
+     "src": "tobd-DavidCityof"
     },
     {
      "h": "Threshing floors",

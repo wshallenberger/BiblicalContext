@@ -145,7 +145,8 @@
    "customs": [
     {
      "h": "Pilgrimage",
-     "t": "Families traveled together to Jerusalem."
+     "t": "Families traveled together to Jerusalem.",
+     "src": "bsb-luke-2"
     },
     {
      "h": "Birds at the Temple",
@@ -231,7 +232,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-85",
    "timelineBible": "bsbm-b64598df8e",
-   "custom": "bsb-deuteronomy-16"
+   "custom": "bsb-deuteronomy-16",
+   "setting": "bsb-psalms-84"
   }
  }
 }

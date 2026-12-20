@@ -225,7 +225,8 @@
     },
     {
      "h": "City squares",
-     "t": "Open places at the gates for trade and justice."
+     "t": "Open places at the gates for trade and justice.",
+     "src": "isbe-gate"
     },
     {
      "h": "Bird traps",
@@ -312,7 +313,8 @@
    "timelineImmediate": "bsb-jeremiah-6",
    "timelineBible": "bsbm-a4a951bb6c",
    "setting": "bsb-jeremiah-5",
-   "custom": "bsb-genesis-18"
+   "custom": "bsb-genesis-18",
+   "audience": "tobd-JeremiahPerson"
   }
  }
 }

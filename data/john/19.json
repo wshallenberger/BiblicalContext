@@ -321,7 +321,8 @@
       "archaeology": [
         {
           "h": "Stone Pavement",
-          "t": "Large Roman paving stones near the Antonia site are linked to Gabbatha."
+          "t": "Large Roman paving stones near the Antonia site are linked to Gabbatha.",
+          "src": "tobd-Pavement"
         },
         {
           "h": "Holy Sepulchre",
@@ -426,7 +427,8 @@
       "author": "tobd-JohnGospelof",
       "audience": "tobd-JohnGospelof",
       "timelineImmediate": "bsb-john-19",
-      "timelineBible": "bsbm-d3d8682dad"
+      "timelineBible": "bsbm-d3d8682dad",
+      "setting": "bsbm-35652f3f4c"
     }
   }
 }

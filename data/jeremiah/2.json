@@ -237,13 +237,15 @@
     },
     {
      "h": "Manasseh’s legacy",
-     "t": "Fifty-five years of idol worship (2 Kings 21) had shaped the nation Josiah inherited."
+     "t": "Fifty-five years of idol worship (2 Kings 21) had shaped the nation Josiah inherited.",
+     "src": "bsbm-442277e6d8"
     }
    ],
    "customs": [
     {
      "h": "Cisterns",
-     "t": "Rock-cut tanks for winter rain, used through the dry summer."
+     "t": "Rock-cut tanks for winter rain, used through the dry summer.",
+     "src": "isbe-cistern-well-pool-aqueduct"
     },
     {
      "h": "Covenant lawsuit",
@@ -252,7 +254,8 @@
     },
     {
      "h": "High places",
-     "t": "Hilltop shrines with altars, poles and stones."
+     "t": "Hilltop shrines with altars, poles and stones.",
+     "src": "tobd-HighPlace"
     }
    ],
    "archaeology": [
@@ -352,7 +355,9 @@
    "author": "tobd-JeremiahBookof",
    "timelineImmediate": "bsb-jeremiah-3",
    "timelineBible": "bsbm-de9b51077a",
-   "custom": "bsb-jeremiah-2"
+   "custom": "bsb-jeremiah-2",
+   "audience": "tobd-JeremiahPerson",
+   "setting": "bsb-jeremiah-2"
   }
  }
 }

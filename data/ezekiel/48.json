@@ -224,7 +224,8 @@
    "history": [
     {
      "h": "The tribes after the exile",
-     "t": "Most returning exiles came from Judah, Benjamin and Levi (Ezra 1:5)."
+     "t": "Most returning exiles came from Judah, Benjamin and Levi (Ezra 1:5).",
+     "src": "bsb-ezra-1"
     },
     {
      "h": "Jerusalem rebuilt",
@@ -240,11 +241,13 @@
     },
     {
      "h": "City gates",
-     "t": "Gates named for places or groups."
+     "t": "Gates named for places or groups.",
+     "src": "bsb-ezekiel-48"
     },
     {
      "h": "New names",
-     "t": "A new name marks a new identity."
+     "t": "A new name marks a new identity.",
+     "src": "tobd-GodNamesof"
     }
    ],
    "archaeology": [
@@ -363,7 +366,8 @@
    "timelineImmediate": "bsb-daniel-1",
    "timelineBible": "bsbm-1857f5d691",
    "setting": "bsb-ezekiel-48",
-   "custom": "bsb-ezekiel-48"
+   "custom": "bsb-ezekiel-48",
+   "audience": "bsb-ezekiel-40"
   }
  }
 }

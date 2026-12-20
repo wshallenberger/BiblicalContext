@@ -148,11 +148,13 @@
    "customs": [
     {
      "h": "Processions of gods",
-     "t": "Statues carried on shoulders or carts."
+     "t": "Statues carried on shoulders or carts.",
+     "src": "isbe-bear-borne"
     },
     {
      "h": "Pack animals",
-     "t": "Donkeys carried baggage on the road."
+     "t": "Donkeys carried baggage on the road.",
+     "src": "tobd-Travel"
     }
    ],
    "archaeology": [
@@ -236,7 +238,8 @@
    "audience": "tobd-IsaiahBookof",
    "timelineImmediate": "bsb-isaiah-47",
    "timelineBible": "bsbm-6f5aecd676",
-   "custom": "bsb-isaiah-46"
+   "custom": "bsb-isaiah-46",
+   "setting": "bsb-isaiah-46"
   }
  }
 }

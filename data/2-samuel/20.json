@@ -193,7 +193,8 @@
     },
     {
      "h": "David’s second list of officials",
-     "t": "Including Adoniram over forced labor."
+     "t": "Including Adoniram over forced labor.",
+     "src": "bsbm-d1c39601a4"
     }
    ],
    "customs": [
@@ -209,7 +210,8 @@
     },
     {
      "h": "Siege ramps",
-     "t": "Earth piled against a city wall."
+     "t": "Earth piled against a city wall.",
+     "src": "isbe-siege"
     }
    ],
    "archaeology": [
@@ -335,7 +337,8 @@
    "audience": "tobd-SamuelBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-samuel-21",
    "timelineBible": "bsbm-fb2c9aa4d9",
-   "custom": "bsb-1-kings-12"
+   "custom": "bsb-1-kings-12",
+   "setting": "bsbm-95015bf562"
   }
  }
 }

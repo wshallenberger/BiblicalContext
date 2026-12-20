@@ -217,7 +217,8 @@
     },
     {
      "h": "Ur and Haran",
-     "t": "Both cities honored the moon god."
+     "t": "Both cities honored the moon god.",
+     "src": "tobd-GenesisBookof"
     }
    ],
    "customs": [
@@ -228,7 +229,8 @@
     },
     {
      "h": "A name",
-     "t": "Lasting fame was the hope of kings."
+     "t": "Lasting fame was the hope of kings.",
+     "src": "tobd-BurialBurialCustoms"
     }
    ],
    "archaeology": [
@@ -331,7 +333,8 @@
    "audience": "tobd-GenesisBookof",
    "timelineImmediate": "bsb-genesis-12",
    "timelineBible": "bsbm-c616924916",
-   "custom": "bsb-genesis-11"
+   "custom": "bsb-genesis-11",
+   "setting": "bsb-genesis-11"
   }
  }
 }

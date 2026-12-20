@@ -189,7 +189,8 @@
     },
     {
      "h": "The olive leaf",
-     "t": "A sign that trees were growing again."
+     "t": "A sign that trees were growing again.",
+     "src": "bsb-genesis-8"
     }
    ],
    "archaeology": [
@@ -272,7 +273,8 @@
    "audience": "tobd-GenesisBookof",
    "timelineImmediate": "bsb-genesis-9",
    "timelineBible": "bsbm-8395231cf2",
-   "custom": "bsb-genesis-8"
+   "custom": "bsb-genesis-8",
+   "setting": "bsbm-17681d4226"
   }
  }
 }

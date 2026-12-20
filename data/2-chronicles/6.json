@@ -252,11 +252,13 @@
    "history": [
     {
      "h": "The bronze platform",
-     "t": "Only Chronicles mentions it (v.13)."
+     "t": "Only Chronicles mentions it (v.13).",
+     "src": "isbe-scaffold"
     },
     {
      "h": "A prayer for exiles",
-     "t": "Fulfilled when Judah went to Babylon."
+     "t": "Fulfilled when Judah went to Babylon.",
+     "src": "bsbm-790da44bef"
     }
    ],
    "customs": [
@@ -272,7 +274,8 @@
     },
     {
      "h": "Oaths at the altar",
-     "t": "Taken before God (v.22)."
+     "t": "Taken before God (v.22).",
+     "src": "bsb-2-chronicles-6"
     }
    ],
    "archaeology": [

@@ -181,11 +181,13 @@
     },
     {
      "h": "Vassal language",
-     "t": "“Your servant and your son.”"
+     "t": "“Your servant and your son.”",
+     "src": "tobd-Ahaz"
     },
     {
      "h": "An overlord’s altar",
-     "t": "Honoring the great king’s customs."
+     "t": "Honoring the great king’s customs.",
+     "src": "tobd-Ahaz"
     }
    ],
    "archaeology": [
@@ -296,7 +298,8 @@
    "audience": "tobd-KingsBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-kings-17",
    "timelineBible": "bsbm-6392288778",
-   "custom": "bsb-leviticus-18"
+   "custom": "bsb-leviticus-18",
+   "setting": "bsb-2-kings-16"
   }
  }
 }

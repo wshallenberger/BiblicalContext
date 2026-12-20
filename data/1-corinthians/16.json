@@ -173,7 +173,8 @@
       "customs": [
         {
           "h": "Weekly Offering",
-          "t": "Giving on “the first day of the week” (v.2) suggests that early Christians met on that day."
+          "t": "Giving on “the first day of the week” (v.2) suggests that early Christians met on that day.",
+          "src": "isbe-lords-day"
         },
         {
           "h": "Holy Kiss",
@@ -286,7 +287,8 @@
       "author": "tobd-CorinthiansFirstLettertothe",
       "audience": "tobd-CorinthiansFirstLettertothe",
       "timelineImmediate": "bsb-1-corinthians-16",
-      "timelineBible": "bsbm-11fbefd70a"
+      "timelineBible": "bsbm-11fbefd70a",
+      "setting": "bsbm-e8a3470872"
     }
   }
 }

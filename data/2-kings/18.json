@@ -249,7 +249,8 @@
     },
     {
      "h": "Aramaic and Hebrew",
-     "t": "Diplomats’ language versus the people’s."
+     "t": "Diplomats’ language versus the people’s.",
+     "src": "tobd-Aramaic"
     },
     {
      "h": "Captured gods",
@@ -378,7 +379,8 @@
    "audience": "tobd-KingsBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-kings-19",
    "timelineBible": "bsbm-925c6eb25b",
-   "custom": "tobd-Rabshakeh"
+   "custom": "tobd-Rabshakeh",
+   "setting": "bsb-2-kings-18"
   }
  }
 }

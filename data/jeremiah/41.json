@@ -156,11 +156,13 @@
    "history": [
     {
      "h": "Seven months",
-     "t": "Gedaliah governed only from the fall of the city to the seventh month."
+     "t": "Gedaliah governed only from the fall of the city to the seventh month.",
+     "src": "bsb-2-kings-25"
     },
     {
      "h": "Northern pilgrims",
-     "t": "Worshippers from the former northern kingdom still came to Jerusalem."
+     "t": "Worshippers from the former northern kingdom still came to Jerusalem.",
+     "src": "tobd-Temple"
     }
    ],
    "customs": [
@@ -295,7 +297,8 @@
    "author": "tobd-JeremiahBookof",
    "timelineImmediate": "bsb-jeremiah-42",
    "setting": "bsb-jeremiah-41",
-   "custom": "bsb-zechariah-7"
+   "custom": "bsb-zechariah-7",
+   "audience": "bsbm-05e32300a3"
   }
  }
 }

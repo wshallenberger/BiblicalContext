@@ -213,7 +213,8 @@
     },
     {
      "h": "Seats of honor",
-     "t": "Guests were placed by rank."
+     "t": "Guests were placed by rank.",
+     "src": "tobd-MealsSignificanceof"
     }
    ],
    "archaeology": [
@@ -302,7 +303,8 @@
    "timelineImmediate": "bsb-proverbs-26",
    "timelineBible": "bsbm-266026bdc4",
    "setting": "bsb-proverbs-25",
-   "custom": "tobd-Shemaiah"
+   "custom": "tobd-Shemaiah",
+   "audience": "bsb-proverbs-25"
   }
  }
 }

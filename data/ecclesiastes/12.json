@@ -145,7 +145,8 @@
     },
     {
      "h": "Many books",
-     "t": "Even then, writing never ended."
+     "t": "Even then, writing never ended.",
+     "src": "bsb-ecclesiastes-12"
     }
    ],
    "customs": [
@@ -245,7 +246,9 @@
    "audience": "tobd-EcclesiastesBookof",
    "timelineImmediate": "bsb-ecclesiastes-12",
    "timelineBible": "bsbm-e21133b6e7",
-   "custom": "bsb-ecclesiastes-12"
+   "custom": "bsb-ecclesiastes-12",
+   "author": "bsb-ecclesiastes-12",
+   "setting": "bsbm-96dd41aa03"
   }
  }
 }

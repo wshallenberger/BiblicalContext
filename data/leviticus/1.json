@@ -152,7 +152,8 @@
    "history": [
     {
      "h": "A new beginning",
-     "t": "The tabernacle had just been set up (Exodus 40:17)."
+     "t": "The tabernacle had just been set up (Exodus 40:17).",
+     "src": "bsbm-d7b08b6b90"
     },
     {
      "h": "Leviticus in Hebrew",
@@ -168,7 +169,8 @@
     },
     {
      "h": "Offerings by income",
-     "t": "Bulls for the rich, birds for the poor."
+     "t": "Bulls for the rich, birds for the poor.",
+     "src": "tobd-LeviticusBookof"
     }
    ],
    "archaeology": [
@@ -250,7 +252,8 @@
    "audience": "tobd-LeviticusBookof",
    "timelineImmediate": "bsb-leviticus-2",
    "timelineBible": "bsbm-a7f927ab6c",
-   "custom": "isbe-sacrifice"
+   "custom": "isbe-sacrifice",
+   "setting": "bsbm-5a3b23b971"
   }
  }
 }

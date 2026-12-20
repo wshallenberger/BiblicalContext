@@ -193,7 +193,8 @@
     },
     {
      "h": "Fishing nets",
-     "t": "Nets spread to dry on the shore."
+     "t": "Nets spread to dry on the shore.",
+     "src": "bsb-ezekiel-47"
     },
     {
      "h": "Inheritance for foreigners",
@@ -309,7 +310,9 @@
    "author": "tobd-EzekielBookof",
    "timelineImmediate": "bsb-ezekiel-48",
    "timelineBible": "bsbm-a72e370faa",
-   "custom": "bsb-ezekiel-47"
+   "custom": "bsb-ezekiel-47",
+   "audience": "bsb-ezekiel-40",
+   "setting": "bsb-ezekiel-47"
   }
  }
 }

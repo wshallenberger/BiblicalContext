@@ -153,7 +153,8 @@
       "history": [
         {
           "h": "Gifts in the Church",
-          "t": "Early house churches needed teachers, givers, and helpers. Paul shows the variety."
+          "t": "Early house churches needed teachers, givers, and helpers. Paul shows the variety.",
+          "src": "bsb-romans-12"
         },
         {
           "h": "Persecution",
@@ -250,7 +251,8 @@
       "author": "tobd-RomansLettertothe",
       "audience": "tobd-RomansLettertothe",
       "timelineImmediate": "bsbm-74551c5267",
-      "timelineBible": "bsbm-ef182f8274"
+      "timelineBible": "bsbm-ef182f8274",
+      "setting": "bsb-romans-12"
     }
   }
 }

@@ -209,7 +209,8 @@
    "history": [
     {
      "h": "Judas",
-     "t": "Acts 1:20 applies v.8 to him."
+     "t": "Acts 1:20 applies v.8 to him.",
+     "src": "bsb-acts-1"
     },
     {
      "h": "David’s enemies",
@@ -307,7 +308,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-110",
    "timelineBible": "bsbm-e3642b9330",
-   "custom": "isbe-judge"
+   "custom": "isbe-judge",
+   "setting": "bsb-psalms-109"
   }
  }
 }

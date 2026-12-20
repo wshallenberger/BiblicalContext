@@ -138,7 +138,8 @@
     },
     {
      "h": "The tabernacle",
-     "t": "God’s house in David’s day."
+     "t": "God’s house in David’s day.",
+     "src": "bsbm-82ec3afa3c"
     }
    ],
    "customs": [
@@ -231,7 +232,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-27",
    "timelineBible": "bsbm-777c41bf3c",
-   "custom": "bsb-deuteronomy-21"
+   "custom": "bsb-deuteronomy-21",
+   "setting": "bsb-psalms-26"
   }
  }
 }

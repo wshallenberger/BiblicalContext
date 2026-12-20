@@ -101,7 +101,8 @@
     },
     {
      "h": "Royal annals",
-     "t": "The chronicles of Media and Persia, now lost."
+     "t": "The chronicles of Media and Persia, now lost.",
+     "src": "bsb-esther-10"
     }
    ],
    "customs": [
@@ -117,7 +118,8 @@
     },
     {
      "h": "Second to the king",
-     "t": "The office of chief minister."
+     "t": "The office of chief minister.",
+     "src": "isbe-mordecai"
     }
    ],
    "archaeology": [
@@ -205,7 +207,8 @@
    "audience": "tobd-EstherBookof",
    "timelineImmediate": "bsb-job-1",
    "timelineBible": "bsbm-1e46f7bd80",
-   "custom": "bsb-esther-10"
+   "custom": "bsb-esther-10",
+   "setting": "bsb-esther-10"
   }
  }
 }

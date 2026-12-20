@@ -118,7 +118,8 @@
    "history": [
     {
      "h": "David the shepherd",
-     "t": "He kept his father’s sheep at Bethlehem."
+     "t": "He kept his father’s sheep at Bethlehem.",
+     "src": "bsb-1-samuel-17"
     },
     {
      "h": "Kings as shepherds",
@@ -129,7 +130,8 @@
    "customs": [
     {
      "h": "Rod and staff",
-     "t": "Protection and guidance."
+     "t": "Protection and guidance.",
+     "src": "isbe-rod"
     },
     {
      "h": "Anointing guests",
@@ -222,7 +224,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-24",
    "timelineBible": "bsbm-f2754e250e",
-   "custom": "tobd-Shepherd"
+   "custom": "tobd-Shepherd",
+   "setting": "bsbm-411606af20"
   }
  }
 }

@@ -130,7 +130,8 @@
     },
     {
      "h": "Sickness and sin",
-     "t": "Often prayed about together."
+     "t": "Often prayed about together.",
+     "src": "bsbm-e46fefb14e"
     }
    ],
    "customs": [
@@ -223,7 +224,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-7",
    "timelineBible": "bsbm-6fd781edec",
-   "custom": "bsb-psalms-38"
+   "custom": "bsb-psalms-38",
+   "setting": "bsb-psalms-6"
   }
  }
 }

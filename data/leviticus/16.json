@@ -232,11 +232,13 @@
    "customs": [
     {
      "h": "Linen garments",
-     "t": "The high priest wore simple white linen."
+     "t": "The high priest wore simple white linen.",
+     "src": "tobd-AtonementDayof"
     },
     {
      "h": "Fasting",
-     "t": "“Humble yourselves” was kept as a day of fasting."
+     "t": "“Humble yourselves” was kept as a day of fasting.",
+     "src": "tobd-AtonementDayof"
     }
    ],
    "archaeology": [
@@ -246,7 +248,8 @@
     },
     {
      "h": "The Temple Mount",
-     "t": "The Most Holy Place stood on Jerusalem’s temple mount."
+     "t": "The Most Holy Place stood on Jerusalem’s temple mount.",
+     "src": "wiki-Temple_Mount"
     }
    ],
    "discussion": "The goat carried “all their iniquities into a solitary place” (v.22). What would it mean for me to believe my sins have been carried away?",
@@ -328,7 +331,8 @@
    "audience": "tobd-LeviticusBookof",
    "timelineImmediate": "bsb-leviticus-17",
    "timelineBible": "bsbm-1daab67b3b",
-   "custom": "isbe-priest-high"
+   "custom": "isbe-priest-high",
+   "setting": "bsbm-8726e8b4c2"
   }
  }
 }

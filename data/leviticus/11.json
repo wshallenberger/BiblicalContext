@@ -289,7 +289,8 @@
     },
     {
      "h": "Clay pots",
-     "t": "Porous clay that touched a carcass had to be broken."
+     "t": "Porous clay that touched a carcass had to be broken.",
+     "src": "tobd-CleannessandUncleannessRegulationsconcerning"
     }
    ],
    "archaeology": [
@@ -372,7 +373,8 @@
    "audience": "tobd-LeviticusBookof",
    "timelineImmediate": "bsb-leviticus-12",
    "timelineBible": "bsbm-aa9a67ee2a",
-   "custom": "bsb-leviticus-11"
+   "custom": "bsb-leviticus-11",
+   "setting": "bsb-leviticus-11"
   }
  }
 }

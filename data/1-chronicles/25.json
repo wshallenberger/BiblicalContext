@@ -220,11 +220,13 @@
    "customs": [
     {
      "h": "Prophesying in song",
-     "t": "Declaring God’s word with music."
+     "t": "Declaring God’s word with music.",
+     "src": "bsb-1-chronicles-25"
     },
     {
      "h": "Twenty-four groups",
-     "t": "Matching the priests’ divisions."
+     "t": "Matching the priests’ divisions.",
+     "src": "bsbm-76f96d017c"
     },
     {
      "h": "Teacher and pupil",
@@ -316,7 +318,8 @@
    "audience": "tobd-ChroniclesBooksofFirstandSecond",
    "timelineImmediate": "bsb-1-chronicles-26",
    "timelineBible": "bsbm-1b510b0c19",
-   "custom": "bsb-psalms-50"
+   "custom": "bsb-psalms-50",
+   "setting": "bsbm-37b25e956a"
   }
  }
 }

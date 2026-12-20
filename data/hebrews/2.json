@@ -157,7 +157,8 @@
     },
     {
      "h": "Pioneer",
-     "t": "The word in 2:10 (archēgos) can mean founder, leader or pioneer: someone who goes ahead and opens the way for others. It returns in 12:2."
+     "t": "The word in 2:10 (archēgos) can mean founder, leader or pioneer: someone who goes ahead and opens the way for others. It returns in 12:2.",
+     "src": "isbe-author"
     }
    ],
    "archaeology": [
@@ -245,7 +246,8 @@
    "audience": "tobd-HebrewsLettertothe",
    "timelineImmediate": "bsb-hebrews-3",
    "timelineBible": "bsbm-35a289bba2",
-   "setting": "bsb-hebrews-2"
+   "setting": "bsb-hebrews-2",
+   "custom": "tobd-ConformConformation"
   }
  }
 }

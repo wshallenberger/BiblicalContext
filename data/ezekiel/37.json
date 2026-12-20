@@ -201,7 +201,8 @@
     },
     {
      "h": "Return and reunion",
-     "t": "The returning exiles saw themselves as all Israel, offering twelve sacrifices for the twelve tribes (Ezra 6:17)."
+     "t": "The returning exiles saw themselves as all Israel, offering twelve sacrifices for the twelve tribes (Ezra 6:17).",
+     "src": "bsb-ezra-6"
     }
    ],
    "customs": [
@@ -318,7 +319,8 @@
    "audience": "tobd-EzekielBookof",
    "timelineImmediate": "bsb-ezekiel-38",
    "timelineBible": "bsbm-74757018bc",
-   "custom": "tobd-SpiritofGod"
+   "custom": "tobd-SpiritofGod",
+   "setting": "bsb-ezekiel-37"
   }
  }
 }

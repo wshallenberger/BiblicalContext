@@ -229,7 +229,8 @@
     },
     {
      "h": "Land and language",
-     "t": "The four marks of a nation (v.31)."
+     "t": "The four marks of a nation (v.31).",
+     "src": "bsb-genesis-10"
     }
    ],
    "archaeology": [
@@ -328,7 +329,8 @@
    "audience": "tobd-GenesisBookof",
    "timelineImmediate": "bsb-genesis-11",
    "timelineBible": "bsbm-1d2fc98c52",
-   "custom": "isbe-antediluvian-patriarchs"
+   "custom": "isbe-antediluvian-patriarchs",
+   "setting": "bsb-genesis-10"
   }
  }
 }

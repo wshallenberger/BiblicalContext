@@ -221,7 +221,8 @@
     },
     {
      "h": "Pilgrim feasts",
-     "t": "Later kept at the temple in Jerusalem."
+     "t": "Later kept at the temple in Jerusalem.",
+     "src": "tobd-Judaism"
     }
    ],
    "customs": [
@@ -232,7 +233,8 @@
     },
     {
      "h": "Meat and milk",
-     "t": "Jewish dietary law grew from verse 19."
+     "t": "Jewish dietary law grew from verse 19.",
+     "src": "isbe-milk"
     }
    ],
    "archaeology": [
@@ -333,7 +335,8 @@
    "audience": "tobd-ExodusBookof",
    "timelineImmediate": "bsb-exodus-24",
    "timelineBible": "bsbm-62ad519e7e",
-   "custom": "bsb-exodus-23"
+   "custom": "bsb-exodus-23",
+   "setting": "bsb-exodus-23"
   }
  }
 }

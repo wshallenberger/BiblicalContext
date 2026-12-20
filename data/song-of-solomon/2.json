@@ -157,7 +157,8 @@
     },
     {
      "h": "Solomon’s Israel",
-     "t": "A settled land of vineyards, orchards and flocks."
+     "t": "A settled land of vineyards, orchards and flocks.",
+     "src": "bsbm-5099487612"
     }
    ],
    "customs": [
@@ -270,7 +271,8 @@
    "timelineImmediate": "bsb-song-of-solomon-3",
    "timelineBible": "bsbm-c868c39905",
    "setting": "bsb-song-of-solomon-2",
-   "custom": "bsb-song-of-solomon-2"
+   "custom": "bsb-song-of-solomon-2",
+   "audience": "bsb-song-of-solomon-2"
   }
  }
 }

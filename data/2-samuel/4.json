@@ -137,13 +137,15 @@
     },
     {
      "h": "The end of Saul’s line as kings",
-     "t": "Only lame Mephibosheth is left."
+     "t": "Only lame Mephibosheth is left.",
+     "src": "tobd-Mephibosheth"
     }
    ],
    "customs": [
     {
      "h": "The midday rest",
-     "t": "Houses were quiet in the afternoon heat."
+     "t": "Houses were quiet in the afternoon heat.",
+     "src": "isbe-heat"
     },
     {
      "h": "A head as proof",
@@ -152,7 +154,8 @@
     },
     {
      "h": "Public punishment",
-     "t": "Bodies hung to warn others."
+     "t": "Bodies hung to warn others.",
+     "src": "tobd-Impalement"
     }
    ],
    "archaeology": [
@@ -250,7 +253,8 @@
    "audience": "tobd-SamuelBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-samuel-5",
    "timelineBible": "bsbm-1eb2dbdafe",
-   "custom": "bsb-joshua-9"
+   "custom": "bsb-joshua-9",
+   "setting": "bsbm-6ba717f268"
   }
  }
 }

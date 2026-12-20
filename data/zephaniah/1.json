@@ -161,7 +161,8 @@
     },
     {
      "h": "Manasseh",
-     "t": "Josiah’s grandfather, who reigned 55 years and promoted idolatry."
+     "t": "Josiah’s grandfather, who reigned 55 years and promoted idolatry.",
+     "src": "bsb-2-kings-21"
     }
    ],
    "customs": [
@@ -172,7 +173,8 @@
     },
     {
      "h": "Foreign clothes",
-     "t": "A sign of adopting foreign gods and ways."
+     "t": "A sign of adopting foreign gods and ways.",
+     "src": "tobd-ZephaniahBookof"
     },
     {
      "h": "City quarters",
@@ -262,7 +264,8 @@
    "audience": "tobd-ZephaniahBookof",
    "timelineImmediate": "bsb-zephaniah-2",
    "timelineBible": "bsbm-3c38ea28f4",
-   "custom": "tobd-ManassehPerson"
+   "custom": "tobd-ManassehPerson",
+   "setting": "bsb-zephaniah-1"
   }
  }
 }

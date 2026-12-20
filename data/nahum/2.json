@@ -158,7 +158,8 @@
     },
     {
      "h": "Plunder",
-     "t": "Conquerors stripped palaces and temples."
+     "t": "Conquerors stripped palaces and temples.",
+     "src": "tobd-Jehoiachin"
     }
    ],
    "archaeology": [
@@ -241,7 +242,8 @@
    "audience": "tobd-NahumBookof",
    "timelineImmediate": "bsb-nahum-3",
    "timelineBible": "bsbm-68ce051fb4",
-   "custom": "tobd-TigrisRiver"
+   "custom": "tobd-TigrisRiver",
+   "setting": "bsb-nahum-2"
   }
  }
 }

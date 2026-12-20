@@ -188,7 +188,8 @@
     },
     {
      "h": "A new song",
-     "t": "For a new act of God."
+     "t": "For a new act of God.",
+     "src": "bsb-psalms-40"
     }
    ],
    "archaeology": [
@@ -269,7 +270,8 @@
    "timelineImmediate": "bsb-psalms-34",
    "timelineBible": "bsbm-d2c90846f7",
    "setting": "bsb-psalms-33",
-   "custom": "tobd-MusicalInstruments"
+   "custom": "tobd-MusicalInstruments",
+   "author": "tobd-PsalmsBookof"
   }
  }
 }

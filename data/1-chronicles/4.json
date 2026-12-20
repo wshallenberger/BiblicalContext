@@ -261,13 +261,15 @@
     },
     {
      "h": "In Hezekiah’s days",
-     "t": "About 715-686 BC, the Simeonites moved to new pasture."
+     "t": "About 715-686 BC, the Simeonites moved to new pasture.",
+     "src": "tobd-Hezekiah"
     }
    ],
    "customs": [
     {
      "h": "A name and a prayer",
-     "t": "Jabez sounds like “pain.”"
+     "t": "Jabez sounds like “pain.”",
+     "src": "isbe-jabez"
     },
     {
      "h": "Clans by trade",
@@ -373,7 +375,8 @@
    "audience": "tobd-ChroniclesBooksofFirstandSecond",
    "timelineImmediate": "bsb-1-chronicles-5",
    "timelineBible": "bsbm-2adf542cc3",
-   "custom": "bsb-genesis-49"
+   "custom": "bsb-genesis-49",
+   "setting": "bsbm-cbebc966ce"
   }
  }
 }

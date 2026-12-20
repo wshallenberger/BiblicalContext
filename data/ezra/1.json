@@ -133,13 +133,15 @@
     },
     {
      "h": "The first year of Cyrus",
-     "t": "538 BC, counted from his rule over Babylon."
+     "t": "538 BC, counted from his rule over Babylon.",
+     "src": "tobd-PersiaPersians"
     }
    ],
    "customs": [
     {
      "h": "Royal proclamations",
-     "t": "Announced by heralds and put in writing."
+     "t": "Announced by heralds and put in writing.",
+     "src": "tobd-Kerygma"
     },
     {
      "h": "Returning sacred objects",
@@ -148,7 +150,8 @@
     },
     {
      "h": "Freewill offerings",
-     "t": "Gifts for the house of God."
+     "t": "Gifts for the house of God.",
+     "src": "bsb-ezra-1"
     }
    ],
    "archaeology": [

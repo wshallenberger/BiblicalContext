@@ -213,7 +213,8 @@
     },
     {
      "h": "Names",
-     "t": "To name someone was to claim and care for them."
+     "t": "To name someone was to claim and care for them.",
+     "src": "tobd-NamesSignificanceof"
     }
    ],
    "archaeology": [
@@ -314,7 +315,8 @@
    "audience": "tobd-IsaiahBookof",
    "timelineImmediate": "bsb-isaiah-44",
    "timelineBible": "bsbm-8aa4341166",
-   "custom": "tobd-RedSea"
+   "custom": "tobd-RedSea",
+   "setting": "bsbm-b6541cae88"
   }
  }
 }

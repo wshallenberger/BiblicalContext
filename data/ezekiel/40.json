@@ -280,17 +280,20 @@
    "history": [
     {
      "h": "Fourteen years after the fall",
-     "t": "The vision came in 573 BC, when the temple had been in ruins for fourteen years."
+     "t": "The vision came in 573 BC, when the temple had been in ruins for fourteen years.",
+     "src": "bsb-ezekiel-40"
     },
     {
      "h": "The second temple",
-     "t": "The returned exiles rebuilt a simpler temple, finished in 516 BC (Ezra 6:15)."
+     "t": "The returned exiles rebuilt a simpler temple, finished in 516 BC (Ezra 6:15).",
+     "src": "tobd-Darius"
     }
    ],
    "customs": [
     {
      "h": "Six-chambered gates",
-     "t": "City gates with three guardrooms on each side."
+     "t": "City gates with three guardrooms on each side.",
+     "src": "bsb-ezekiel-40"
     },
     {
      "h": "The long cubit",
@@ -385,7 +388,8 @@
    "timelineImmediate": "bsb-ezekiel-41",
    "timelineBible": "bsbm-bfab99c8b4",
    "setting": "isbe-ezekiel",
-   "custom": "tobd-WeightsandMeasures"
+   "custom": "tobd-WeightsandMeasures",
+   "audience": "bsb-ezekiel-40"
   }
  }
 }

@@ -158,7 +158,8 @@
     },
     {
      "h": "Saul’s tribe",
-     "t": "Benjamites resented David."
+     "t": "Benjamites resented David.",
+     "src": "isbe-benjamin"
     }
    ],
    "customs": [
@@ -251,7 +252,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-8",
    "timelineBible": "bsbm-5d8cc44539",
-   "custom": "bsb-numbers-5"
+   "custom": "bsb-numbers-5",
+   "setting": "bsb-psalms-7"
   }
  }
 }

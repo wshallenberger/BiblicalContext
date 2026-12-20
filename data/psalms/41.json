@@ -137,7 +137,8 @@
    "history": [
     {
      "h": "End of Book One",
-     "t": "Psalms 1-41 close with a blessing."
+     "t": "Psalms 1-41 close with a blessing.",
+     "src": "tobd-PsalmsBookof"
     },
     {
      "h": "Ahithophel",
@@ -235,7 +236,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-42",
    "timelineBible": "bsbm-a8e81cc4a1",
-   "custom": "bsb-psalms-41"
+   "custom": "bsb-psalms-41",
+   "setting": "bsbm-ac8ab32783"
   }
  }
 }

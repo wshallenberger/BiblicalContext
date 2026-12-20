@@ -204,7 +204,8 @@
    "customs": [
     {
      "h": "Royal gifts for the feast",
-     "t": "Lambs from the king’s flocks."
+     "t": "Lambs from the king’s flocks.",
+     "src": "bsb-2-chronicles-35"
     },
     {
      "h": "Disguise in battle",
@@ -320,7 +321,8 @@
    "audience": "tobd-ChroniclesBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-chronicles-36",
    "timelineBible": "bsbm-03ff3a5de5",
-   "custom": "tobd-MegiddoMegiddon"
+   "custom": "tobd-MegiddoMegiddon",
+   "setting": "bsb-2-chronicles-35"
   }
  }
 }

@@ -161,7 +161,8 @@
     },
     {
      "h": "Tithes",
-     "t": "Nehemiah restored tithes for the Levites (Nehemiah 13)."
+     "t": "Nehemiah restored tithes for the Levites (Nehemiah 13).",
+     "src": "bsb-nehemiah-13"
     }
    ],
    "customs": [
@@ -271,7 +272,8 @@
    "audience": "tobd-MalachiBookof",
    "timelineImmediate": "bsb-malachi-4",
    "timelineBible": "bsbm-9f423c9bbe",
-   "custom": "bsb-nehemiah-13"
+   "custom": "bsb-nehemiah-13",
+   "setting": "bsbm-afa614262a"
   }
  }
 }

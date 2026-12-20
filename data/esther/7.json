@@ -124,7 +124,8 @@
    "history": [
     {
      "h": "The second banquet",
-     "t": "The day after the first."
+     "t": "The day after the first.",
+     "src": "bsbm-19fd8329f3"
     },
     {
      "h": "Esther’s secret told",
@@ -140,7 +141,8 @@
     },
     {
      "h": "Covering the face",
-     "t": "The mark of a condemned man."
+     "t": "The mark of a condemned man.",
+     "src": "isbe-persians"
     },
     {
      "h": "Court eunuchs",
@@ -234,7 +236,8 @@
    "timelineImmediate": "bsb-esther-8",
    "timelineBible": "bsbm-924d5d9c12",
    "setting": "bsb-esther-7",
-   "custom": "bsb-esther-7"
+   "custom": "bsb-esther-7",
+   "audience": "bsbm-f76807a1bb"
   }
  }
 }

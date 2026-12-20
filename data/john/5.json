@@ -294,11 +294,13 @@
       "history": [
         {
           "h": "Pilgrim Feast",
-          "t": "An unnamed feast brought crowds to Jerusalem."
+          "t": "An unnamed feast brought crowds to Jerusalem.",
+          "src": "bsb-john-5"
         },
         {
           "h": "Sheep Gate",
-          "t": "The pool lay near the Sheep Gate, a busy entry where temple animals were brought."
+          "t": "The pool lay near the Sheep Gate, a busy entry where temple animals were brought.",
+          "src": "tobd-SheepGate"
         }
       ],
       "customs": [
@@ -309,7 +311,8 @@
         },
         {
           "h": "Stirring Water",
-          "t": "Some believed an angel stirred the water to heal."
+          "t": "Some believed an angel stirred the water to heal.",
+          "src": "isbe-bethesda"
         }
       ],
       "archaeology": [

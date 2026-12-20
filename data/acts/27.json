@@ -189,7 +189,7 @@
     "setting": "Paul and other prisoners are put in the care of a centurion named Julius and sail from Caesarea in the autumn. After stops at Sidon and Myra they board an Alexandrian grain ship, struggle past Cnidus, and anchor at Fair Havens on Crete. Against Paul's warning, the ship tries to reach a better harbor and is caught by a northeaster. After fourteen days of storm the ship runs aground off Malta and breaks apart.",
     "custom": "Sailing was dangerous after mid-September and nearly impossible from November to March. \"The Fast\" (v.9) is the Day of Atonement, around late September or early October. The crew passed ropes under the hull to hold it together (v.17), threw cargo and tackle overboard, and finally took soundings and dropped anchors off the stern.",
     "timelineImmediate": "All 276 people reach land safely (27:44), as Paul said they would. The next chapter picks up on Malta and ends in Rome.",
-    "timelineBible": "Paul's promise that \"not one of you will be lost\" (v.22) recalls the Lord's word to him in 23:11. Psalm 107:23-30 describes sailors who cry out to the Lord in the storm and are brought to their desired haven, while Jonah 1 tells of a prophet on a sea voyage whose cargo is thrown overboard.",
+    "timelineBible": "Paul's promise that \"you will not experience any loss of life\" (v.22) recalls the Lord's word to him in 23:11. Psalm 107:23-30 describes sailors who cry out to the Lord in the storm and are brought to their desired haven, while Jonah 1 tells of a prophet on a sea voyage whose cargo is thrown overboard.",
     "sparkNotes": "Paul warns that the voyage will end in disaster, but the owner and pilot choose to sail. A violent wind drives them for two weeks. An angel tells Paul that God has granted the lives of all on board. When sailors try to flee, Paul stops them, and he breaks bread before them all. The ship runs aground and everyone gets ashore.",
     "translation": [
       {
@@ -261,7 +261,8 @@
         },
         {
           "h": "Taking Soundings",
-          "t": "Sailors dropped a weighted line to measure the depth near shore."
+          "t": "Sailors dropped a weighted line to measure the depth near shore.",
+          "src": "bsb-acts-27"
         }
       ],
       "archaeology": [
@@ -386,7 +387,8 @@
       "author": "tobd-ActsoftheApostlesBookofthe",
       "audience": "tobd-ActsoftheApostlesBookofthe",
       "timelineImmediate": "bsb-acts-27",
-      "timelineBible": "bsbm-db20550361"
+      "timelineBible": "bsbm-db20550361",
+      "setting": "bsbm-aaafadc06b"
     }
   }
 }

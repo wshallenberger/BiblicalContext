@@ -97,7 +97,8 @@
    "history": [
     {
      "h": "Levite watches",
-     "t": "Day and night service."
+     "t": "Day and night service.",
+     "src": "bsb-1-chronicles-9"
     },
     {
      "h": "End of the pilgrimage",
@@ -113,7 +114,8 @@
     },
     {
      "h": "Night service",
-     "t": "Lamps kept burning (Leviticus 24:3)."
+     "t": "Lamps kept burning (Leviticus 24:3).",
+     "src": "bsb-leviticus-24"
     }
    ],
    "archaeology": [
@@ -190,7 +192,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-135",
    "timelineBible": "bsbm-7b89eaeeae",
-   "custom": "bsb-1-chronicles-9"
+   "custom": "bsb-1-chronicles-9",
+   "setting": "bsb-psalms-134"
   }
  }
 }

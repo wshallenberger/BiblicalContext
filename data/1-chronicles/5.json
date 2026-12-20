@@ -193,7 +193,8 @@
     },
     {
      "h": "Exile about 733 BC",
-     "t": "Tiglath-pileser III, also called Pul, took the eastern tribes."
+     "t": "Tiglath-pileser III, also called Pul, took the eastern tribes.",
+     "src": "tobd-GadTribeof"
     }
    ],
    "customs": [
@@ -204,7 +205,8 @@
     },
     {
      "h": "Herding country",
-     "t": "Gilead and Bashan were famous for cattle."
+     "t": "Gilead and Bashan were famous for cattle.",
+     "src": "tobd-Bashan"
     },
     {
      "h": "Deportation",
@@ -316,7 +318,8 @@
    "audience": "tobd-ChroniclesBooksofFirstandSecond",
    "timelineImmediate": "bsb-1-chronicles-6",
    "timelineBible": "bsbm-e8346378d2",
-   "custom": "tobd-Birthright"
+   "custom": "tobd-Birthright",
+   "setting": "bsb-1-chronicles-5"
   }
  }
 }

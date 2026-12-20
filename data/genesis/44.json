@@ -232,7 +232,8 @@
    "customs": [
     {
      "h": "Torn clothes",
-     "t": "A sign of grief and dismay."
+     "t": "A sign of grief and dismay.",
+     "src": "isbe-clothes-rending-of"
     },
     {
      "h": "Pleading",
@@ -321,7 +322,8 @@
    "audience": "tobd-GenesisBookof",
    "timelineImmediate": "bsb-genesis-45",
    "timelineBible": "bsbm-c962076836",
-   "custom": "bsb-genesis-44"
+   "custom": "bsb-genesis-44",
+   "setting": "bsb-genesis-44"
   }
  }
 }

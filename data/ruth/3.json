@@ -170,7 +170,8 @@
     },
     {
      "h": "Ruth’s good name",
-     "t": "Known in the whole town (v.11)."
+     "t": "Known in the whole town (v.11).",
+     "src": "bsb-ruth-3"
     }
    ],
    "customs": [
@@ -186,7 +187,8 @@
     },
     {
      "h": "Spreading the garment",
-     "t": "A sign of marriage and protection."
+     "t": "A sign of marriage and protection.",
+     "src": "bsbm-d5d0f77b9e"
     }
    ],
    "archaeology": [
@@ -285,7 +287,8 @@
    "audience": "tobd-RuthBookof",
    "timelineImmediate": "bsb-ruth-4",
    "timelineBible": "bsbm-587a66d66d",
-   "custom": "bsb-ezekiel-16"
+   "custom": "bsb-ezekiel-16",
+   "setting": "bsbm-06230688b5"
   }
  }
 }

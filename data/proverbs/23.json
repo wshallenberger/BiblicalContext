@@ -236,7 +236,8 @@
    "customs": [
     {
      "h": "Royal meals",
-     "t": "An honor and a test."
+     "t": "An honor and a test.",
+     "src": "isbe-table"
     },
     {
      "h": "Mixed wine",
@@ -325,7 +326,8 @@
    "timelineImmediate": "bsb-proverbs-24",
    "timelineBible": "bsb-ruth-3",
    "setting": "bsb-proverbs-23",
-   "custom": "bsb-leviticus-25"
+   "custom": "bsb-leviticus-25",
+   "audience": "bsbm-ebbdfb067b"
   }
  }
 }

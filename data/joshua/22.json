@@ -232,11 +232,13 @@
    "customs": [
     {
      "h": "One altar",
-     "t": "Sacrifice only where God chose."
+     "t": "Sacrifice only where God chose.",
+     "src": "bsb-deuteronomy-12"
     },
     {
      "h": "Memorial altars",
-     "t": "An altar could stand as a sign, not for offerings."
+     "t": "An altar could stand as a sign, not for offerings.",
+     "src": "bsb-joshua-22"
     }
    ],
    "archaeology": [
@@ -247,7 +249,8 @@
     },
     {
      "h": "Altars of stone",
-     "t": "Large altars are known from Arad and elsewhere."
+     "t": "Large altars are known from Arad and elsewhere.",
+     "src": "tobd-Beersheba"
     }
    ],
    "discussion": "Israel nearly went to war over a misunderstanding. When do I need to ask questions before I react?",

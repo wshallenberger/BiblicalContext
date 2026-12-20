@@ -150,7 +150,8 @@
     },
     {
      "h": "Wedding crowns",
-     "t": "Garlands or crowns were worn by the couple."
+     "t": "Garlands or crowns were worn by the couple.",
+     "src": "tobd-MarriageMarriageCustoms"
     }
    ],
    "archaeology": [
@@ -248,7 +249,8 @@
    "timelineImmediate": "bsb-song-of-solomon-4",
    "timelineBible": "bsbm-2d41848dc5",
    "setting": "bsb-song-of-solomon-3",
-   "custom": "bsb-song-of-solomon-3"
+   "custom": "bsb-song-of-solomon-3",
+   "audience": "bsb-song-of-solomon-3"
   }
  }
 }
