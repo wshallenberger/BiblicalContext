@@ -262,8 +262,7 @@
       "customs": [
         {
           "h": "Night Visit",
-          "t": "Teachers often studied by night, away from crowds and scrutiny.",
-          "src": "tobd-Nicodemus"
+          "t": "Teachers often studied by night, away from crowds and scrutiny."
         },
         {
           "h": "Wind and Spirit",
@@ -369,7 +368,6 @@
     "src": {
       "custom": "tobd-Nicodemus",
       "author": "tobd-JohnGospelof",
-      "audience": "tobd-JohnGospelof",
       "timelineImmediate": "bsb-john-3",
       "timelineBible": "bsb-numbers-21",
       "setting": "tobd-Salim"

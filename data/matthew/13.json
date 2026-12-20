@@ -388,8 +388,7 @@
       "history": [
         {
           "h": "Farming Life",
-          "t": "Most hearers were farmers or fishermen, so seeds and nets were familiar pictures.",
-          "src": "tobd-Agriculture"
+          "t": "Most hearers were farmers or fishermen, so seeds and nets were familiar pictures."
         },
         {
           "h": "Hometown",
@@ -486,12 +485,10 @@
     ],
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
     "src": {
-      "custom": "tobd-Weeds",
       "author": "tobd-MatthewGospelof",
       "audience": "bsb-matthew-13",
       "timelineImmediate": "bsbm-c0d3c63025",
-      "timelineBible": "bsbm-f8a15bf8ff",
-      "setting": "tobd-SeaofGalilee"
+      "timelineBible": "bsbm-f8a15bf8ff"
     }
   }
 }

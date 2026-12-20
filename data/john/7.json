@@ -330,8 +330,7 @@
         },
         {
           "h": "Water Pouring",
-          "t": "Priests poured water at the altar each morning of the feast.",
-          "src": "tobd-TabernaclesFeastof"
+          "t": "Priests poured water at the altar each morning of the feast."
         }
       ],
       "archaeology": [
@@ -422,7 +421,6 @@
     "src": {
       "custom": "tobd-FeastsandFestivalsofIsrael",
       "author": "tobd-JohnGospelof",
-      "audience": "tobd-JohnGospelof",
       "timelineImmediate": "bsb-john-7",
       "timelineBible": "bsbm-608ca9c71f",
       "setting": "tobd-FeastsandFestivalsofIsrael"

@@ -232,8 +232,7 @@
       "customs": [
         {
           "h": "Wedding Wine",
-          "t": "Weddings lasted days, and running out of wine shamed the host.",
-          "src": "tobd-Banquet"
+          "t": "Weddings lasted days, and running out of wine shamed the host."
         },
         {
           "h": "Stone Jars",
@@ -329,12 +328,9 @@
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
     "biblePlacesRadius": 0.4,
     "src": {
-      "custom": "tobd-Pottery",
       "author": "tobd-JohnGospelof",
-      "audience": "tobd-JohnGospelof",
       "timelineImmediate": "bsb-john-2",
-      "timelineBible": "bsb-john-2",
-      "setting": "tobd-Galilee"
+      "timelineBible": "bsb-john-2"
     }
   }
 }

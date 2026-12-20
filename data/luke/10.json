@@ -321,13 +321,11 @@
       "customs": [
         {
           "h": "Passing By",
-          "t": "A priest or Levite touching a corpse became unclean, which may explain why they avoided him.",
-          "src": "tobd-PriestsandLevites"
+          "t": "A priest or Levite touching a corpse became unclean, which may explain why they avoided him."
         },
         {
           "h": "At His Feet",
-          "t": "Sitting at a teacher's feet was the place of a disciple, usually a man's role.",
-          "src": "tobd-Disciple"
+          "t": "Sitting at a teacher's feet was the place of a disciple, usually a man's role."
         }
       ],
       "archaeology": [
@@ -445,12 +443,10 @@
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
     "biblePlacesRadius": 0.5,
     "src": {
-      "custom": "tobd-PriestsandLevites",
       "author": "tobd-ActsoftheApostlesBookofthe",
       "audience": "tobd-LukeGospelof",
       "timelineImmediate": "bsb-luke-10",
-      "timelineBible": "bsbm-c498be51d2",
-      "setting": "tobd-Jerusalem"
+      "timelineBible": "bsbm-c498be51d2"
     }
   }
 }

@@ -216,8 +216,7 @@
       "customs": [
         {
           "h": "Anointing",
-          "t": "Spices honored the dead and eased the smell, they did not preserve the body.",
-          "src": "tobd-Anoint"
+          "t": "Spices honored the dead and eased the smell, they did not preserve the body."
         },
         {
           "h": "Sabbath Rest",
@@ -312,12 +311,10 @@
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
     "biblePlacesRadius": 1.3,
     "src": {
-      "custom": "tobd-BurialBurialCustoms",
       "author": "tobd-MarkGospelof",
       "audience": "tobd-MarkGospelof",
       "timelineImmediate": "bsb-mark-16",
-      "timelineBible": "bsbm-1dd3c50510",
-      "setting": "tobd-Jerusalem"
+      "timelineBible": "bsbm-1dd3c50510"
     }
   }
 }

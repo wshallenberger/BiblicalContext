@@ -430,12 +430,10 @@
     "biblePlacesCredit": "Places: OpenBible.info (CC BY 4.0)",
     "biblePlacesRadius": 0.5,
     "src": {
-      "custom": "tobd-PilatePontius",
       "author": "tobd-MarkGospelof",
       "audience": "tobd-MarkGospelof",
       "timelineImmediate": "bsb-mark-15",
-      "timelineBible": "bsbm-9b984c5f86",
-      "setting": "tobd-Jerusalem"
+      "timelineBible": "bsbm-9b984c5f86"
     }
   }
 }

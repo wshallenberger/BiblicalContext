@@ -273,8 +273,7 @@
         },
         {
           "h": "Dipped Bread",
-          "t": "Giving a morsel to a guest honored him, which made the betrayal sharper.",
-          "src": "tobd-Sop"
+          "t": "Giving a morsel to a guest honored him, which made the betrayal sharper."
         }
       ],
       "archaeology": [
@@ -344,10 +343,8 @@
     "src": {
       "custom": "isbe-washing-of-feet",
       "author": "tobd-JohnGospelof",
-      "audience": "tobd-JohnGospelof",
       "timelineImmediate": "bsb-john-14",
-      "timelineBible": "bsb-psalms-41",
-      "setting": "tobd-JohnGospelof"
+      "timelineBible": "bsb-psalms-41"
     }
   }
 }
