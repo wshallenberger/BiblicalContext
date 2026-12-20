@@ -145,8 +145,7 @@
     },
     {
      "h": "Silence",
-     "t": "Within 40 years the northern kingdom had fallen and its prophets were gone.",
-     "src": "bsb-amos-8"
+     "t": "Within 40 years the northern kingdom had fallen and its prophets were gone."
     }
    ],
    "customs": [
@@ -270,9 +269,9 @@
   },
   "src": {
    "author": "tobd-AmosBookof",
-   "audience": "tobd-AmosBookof",
+   "audience": "bsb-amos-7",
    "timelineImmediate": "bsb-amos-9",
-   "timelineBible": "bsbm-4420e1add4",
+   "timelineBible": "mix-f6b0cba779",
    "custom": "bsb-amos-8",
    "setting": "bsbm-f08549f556"
   }

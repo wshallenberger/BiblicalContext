@@ -180,8 +180,7 @@
    "customs": [
     {
      "h": "Island cities",
-     "t": "Phoenician ports used offshore islands for defence.",
-     "src": "bsb-ezekiel-26"
+     "t": "Phoenician ports used offshore islands for defence."
     },
     {
      "h": "Drying nets",
@@ -286,9 +285,9 @@
   },
   "src": {
    "author": "tobd-EzekielBookof",
-   "audience": "tobd-EzekielBookof",
+   "audience": "bsbm-5550f3de02",
    "timelineImmediate": "bsb-ezekiel-27",
-   "timelineBible": "bsbm-7d7e0e0337",
+   "timelineBible": "bsbm-fc0649c9cd",
    "setting": "tobd-Tyre",
    "custom": "tobd-Tyre"
   }

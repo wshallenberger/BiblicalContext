@@ -158,8 +158,7 @@
     },
     {
      "h": "Pilgrimage",
-     "t": "Going up to the house of the LORD.",
-     "src": "isbe-pilgrim-pilgrimage"
+     "t": "Going up to the house of the LORD."
     }
    ],
    "archaeology": [
@@ -250,10 +249,9 @@
   },
   "src": {
    "author": "tobd-MicahBookof",
-   "audience": "tobd-MicahBookof",
+   "audience": "bsbm-e02f8751bb",
    "timelineImmediate": "bsb-micah-5",
-   "timelineBible": "bsbm-bd20c368a7",
-   "custom": "bsb-isaiah-2",
+   "timelineBible": "mix-4e4f83397e",
    "setting": "bsbm-db4ef109e9"
   }
  }

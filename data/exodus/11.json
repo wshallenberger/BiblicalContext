@@ -124,13 +124,11 @@
    "history": [
     {
      "h": "Heir to a god",
-     "t": "Pharaoh’s firstborn was the next king, honored as divine.",
-     "src": "tobd-Heir"
+     "t": "Pharaoh’s firstborn was the next king, honored as divine."
     },
     {
      "h": "Spoils of Egypt",
-     "t": "The gold and silver will later be given for the tabernacle (35:22).",
-     "src": "tobd-EgyptEgyptian"
+     "t": "The gold and silver will later be given for the tabernacle (35:22)."
     }
    ],
    "customs": [
@@ -232,7 +230,7 @@
   },
   "src": {
    "author": "tobd-ExodusBookof",
-   "audience": "tobd-ExodusBookof",
+   "audience": "bsb-exodus-13",
    "timelineImmediate": "bsb-exodus-12",
    "timelineBible": "bsbm-61a9eef6b0",
    "setting": "bsb-exodus-11",

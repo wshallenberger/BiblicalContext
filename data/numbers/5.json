@@ -237,8 +237,7 @@
     },
     {
      "h": "Clay vessels",
-     "t": "The priest used holy water in a clay jar.",
-     "src": "tobd-Pottery"
+     "t": "The priest used holy water in a clay jar."
     }
    ],
    "discussion": "God’s presence in the camp called for clean hands and repaired wrongs. Is there someone I need to confess to and make things right with?",
@@ -308,7 +307,7 @@
   },
   "src": {
    "author": "tobd-NumbersBookof",
-   "audience": "tobd-NumbersBookof",
+   "audience": "bsb-numbers-2",
    "timelineImmediate": "bsb-numbers-6",
    "timelineBible": "bsbm-f52884c3d9",
    "setting": "bsb-numbers-5",

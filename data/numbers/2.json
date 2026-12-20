@@ -221,7 +221,7 @@
     {
      "h": "Judah first",
      "t": "Judah leads on the east side and on the march.",
-     "src": "tobd-JudahTribeof"
+     "src": "bsb-numbers-2"
     },
     {
      "h": "Same order to march",
@@ -232,8 +232,7 @@
    "customs": [
     {
      "h": "Army camps",
-     "t": "Royal camps were square, with the king’s tent at the center.",
-     "src": "bsb-numbers-2"
+     "t": "Royal camps were square, with the king’s tent at the center."
     },
     {
      "h": "Banners",
@@ -244,13 +243,11 @@
    "archaeology": [
     {
      "h": "Qadesh reliefs",
-     "t": "Ramesses II’s battle camp is carved as a square around his tent.",
-     "src": "tobd-AssyriaAssyrians"
+     "t": "Ramesses II’s battle camp is carved as a square around his tent."
     },
     {
      "h": "Tribal emblems",
-     "t": "Later Jewish tradition gave each tribe a color and emblem.",
-     "src": "tobd-Genealogy"
+     "t": "Later Jewish tradition gave each tribe a color and emblem."
     }
    ],
    "discussion": "God put His dwelling at the center of the camp, with every tribe facing it. What would it look like for God’s presence to be at the center of my life?",
@@ -322,7 +319,7 @@
   },
   "src": {
    "author": "tobd-NumbersBookof",
-   "audience": "tobd-NumbersBookof",
+   "audience": "bsb-numbers-2",
    "timelineImmediate": "bsb-numbers-3",
    "timelineBible": "bsbm-55bb78345d",
    "setting": "bsb-numbers-2",

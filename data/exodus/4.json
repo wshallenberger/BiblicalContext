@@ -220,8 +220,7 @@
    "customs": [
     {
      "h": "Shepherd’s staff",
-     "t": "A tool, a weapon and a mark of authority.",
-     "src": "isbe-staff"
+     "t": "A tool, a weapon and a mark of authority."
     },
     {
      "h": "Circumcision",
@@ -232,8 +231,7 @@
    "archaeology": [
     {
      "h": "Snake charming",
-     "t": "Egyptian texts and magical rods show serpents controlled by spells.",
-     "src": "tobd-Animals"
+     "t": "Egyptian texts and magical rods show serpents controlled by spells."
     },
     {
      "h": "Flint knives",
@@ -325,9 +323,9 @@
   },
   "src": {
    "author": "tobd-ExodusBookof",
-   "audience": "tobd-ExodusBookof",
+   "audience": "bsb-exodus-13",
    "timelineImmediate": "bsb-exodus-5",
-   "timelineBible": "bsbm-ad0c0180e0",
+   "timelineBible": "bsbm-421dd52094",
    "setting": "bsb-exodus-4",
    "custom": "bsb-leviticus-13"
   }

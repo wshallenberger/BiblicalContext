@@ -220,8 +220,7 @@
    "archaeology": [
     {
      "h": "City gates",
-     "t": "Gate complexes with benches for elders have been found at Dan and Beersheba.",
-     "src": "tobd-Architecture"
+     "t": "Gate complexes with benches for elders have been found at Dan and Beersheba."
     },
     {
      "h": "Beersheba altar",
@@ -329,7 +328,6 @@
    "audience": "tobd-AmosBookof",
    "timelineImmediate": "bsb-amos-6",
    "timelineBible": "bsbm-0c53e98b2b",
-   "custom": "bsb-amos-5",
    "setting": "bsb-amos-5"
   }
  }

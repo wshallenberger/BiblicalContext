@@ -153,8 +153,7 @@
     },
     {
      "h": "Bread of the poor",
-     "t": "Grain was the cheapest offering a person could bring.",
-     "src": "tobd-Bread"
+     "t": "Grain was the cheapest offering a person could bring."
     }
    ],
    "customs": [
@@ -172,8 +171,7 @@
    "archaeology": [
     {
      "h": "Incense altars",
-     "t": "Small stone incense altars are common at Iron Age sites.",
-     "src": "tobd-Altar"
+     "t": "Small stone incense altars are common at Iron Age sites."
     },
     {
      "h": "Grinding stones",
@@ -247,10 +245,9 @@
   "src": {
    "author": "tobd-LeviticusBookof",
    "audience": "tobd-LeviticusBookof",
-   "timelineImmediate": "bsb-leviticus-3",
+   "timelineImmediate": "bsbm-d3ddada5bd",
    "timelineBible": "bsbm-9d19db7e6c",
-   "setting": "bsb-leviticus-2",
-   "custom": "bsb-numbers-18"
+   "setting": "bsb-leviticus-2"
   }
  }
 }

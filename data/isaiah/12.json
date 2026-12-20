@@ -113,8 +113,7 @@
     },
     {
      "h": "Water-drawing at Booths",
-     "t": "A temple festival described in the Mishnah (Sukkah 4-5).",
-     "src": "tobd-BoothsFeastof"
+     "t": "A temple festival described in the Mishnah (Sukkah 4-5)."
     }
    ],
    "customs": [
@@ -126,7 +125,7 @@
     {
      "h": "Songs of victory",
      "t": "Sung after deliverance, like the songs of Moses and Miriam.",
-     "src": "isbe-moses-song-of"
+     "src": "bsb-exodus-15"
     }
    ],
    "archaeology": [
@@ -216,7 +215,7 @@
    "author": "tobd-IsaiahBookof",
    "audience": "isbe-isaiah-1-7",
    "timelineImmediate": "bsb-isaiah-13",
-   "timelineBible": "bsbm-fa69145efd",
+   "timelineBible": "mix-eaa238df39",
    "custom": "bsb-exodus-15",
    "setting": "bsb-isaiah-12"
   }

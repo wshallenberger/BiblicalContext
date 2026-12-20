@@ -201,12 +201,12 @@
     {
      "h": "The fall of Samaria",
      "t": "722 BC, after a three-year siege.",
-     "src": "tobd-Samaria"
+     "src": "tobd-Hoshea"
     },
     {
      "h": "Judah and Egypt",
      "t": "Hezekiah’s court sought Egypt’s help against Assyria.",
-     "src": "tobd-EgyptEgyptian"
+     "src": "bsbm-6d45fa341e"
     }
    ],
    "customs": [
@@ -317,10 +317,9 @@
   },
   "src": {
    "author": "tobd-IsaiahBookof",
-   "audience": "tobd-IsaiahBookof",
+   "audience": "bsbm-6d45fa341e",
    "timelineImmediate": "bsb-isaiah-29",
    "timelineBible": "bsbm-e76735e80f",
-   "custom": "bsb-2-samuel-5",
    "setting": "bsb-isaiah-28"
   }
  }

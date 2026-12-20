@@ -126,8 +126,7 @@
     },
     {
      "h": "Creation",
-     "t": "Genesis 1 lies behind the psalm.",
-     "src": "tobd-CreationMyths"
+     "t": "Genesis 1 lies behind the psalm."
     }
    ],
    "customs": [
@@ -138,15 +137,13 @@
     },
     {
      "h": "Night sky",
-     "t": "Stars bright in a land without lights.",
-     "src": "tobd-Night"
+     "t": "Stars bright in a land without lights."
     }
    ],
    "archaeology": [
     {
      "h": "Royal statues",
-     "t": "Assyrian kings set up their images in conquered lands.",
-     "src": "tobd-AssyriaAssyrians"
+     "t": "Assyrian kings set up their images in conquered lands."
     },
     {
      "h": "Ancient astronomy",
@@ -222,7 +219,7 @@
   "src": {
    "author": "tobd-PsalmsBookof",
    "audience": "isbe-psalms-book-of",
-   "timelineImmediate": "bsbm-b695bf49ab",
+   "timelineImmediate": "mix-6b743f545d",
    "timelineBible": "bsbm-d84fef9282",
    "setting": "bsb-psalms-8",
    "custom": "bsb-genesis-1"

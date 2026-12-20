@@ -191,7 +191,7 @@
     {
      "h": "Gold from Uphaz",
      "t": "Fine gold from an unknown place.",
-     "src": "tobd-Uphaz"
+     "src": "isbe-uphaz"
     }
    ],
    "archaeology": [
@@ -202,8 +202,7 @@
     },
     {
      "h": "Bamberg Daniel commentary",
-     "t": "An illustrated commentary on Daniel made at Reichenau about 1000 is kept in Bamberg.",
-     "src": "tobd-Writing"
+     "t": "An illustrated commentary on Daniel made at Reichenau about 1000 is kept in Bamberg."
     }
    ],
    "discussion": "Daniel was told, “from the first day … your words were heard” (v.12), though the answer took three weeks. How does this shape the way I wait for answers to prayer?",
@@ -282,8 +281,7 @@
    "audience": "tobd-DanielBookof",
    "timelineImmediate": "bsb-daniel-11",
    "timelineBible": "bsbm-265c1c3170",
-   "setting": "tobd-Darius",
-   "custom": "bsb-deuteronomy-32"
+   "setting": "tobd-Darius"
   }
  }
 }

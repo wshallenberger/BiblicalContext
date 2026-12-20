@@ -324,8 +324,7 @@
    "archaeology": [
     {
      "h": "Military lists",
-     "t": "Lists of soldiers by unit survive from Mari and Ugarit.",
-     "src": "tobd-ArmorandWeapons"
+     "t": "Lists of soldiers by unit survive from Mari and Ugarit."
     },
     {
      "h": "Eleph",
@@ -399,7 +398,7 @@
   },
   "src": {
    "author": "tobd-NumbersBookof",
-   "audience": "tobd-NumbersBookof",
+   "audience": "bsb-numbers-2",
    "timelineImmediate": "bsb-numbers-2",
    "timelineBible": "bsbm-7c549be507",
    "setting": "bsb-numbers-1",

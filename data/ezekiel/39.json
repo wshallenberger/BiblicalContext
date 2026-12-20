@@ -206,7 +206,7 @@
     {
      "h": "Pentecost",
      "t": "The Spirit was poured out in Jerusalem about AD 30 (Acts 2).",
-     "src": "tobd-Pentecost"
+     "src": "tobd-PaultheApostle"
     }
    ],
    "customs": [
@@ -229,8 +229,7 @@
    "archaeology": [
     {
      "h": "Iron Age weapons",
-     "t": "Bronze and iron arrowheads and spear points are common in destruction layers of the period.",
-     "src": "tobd-ArmorandWeapons"
+     "t": "Bronze and iron arrowheads and spear points are common in destruction layers of the period."
     },
     {
      "h": "Griffon vultures",
@@ -325,7 +324,6 @@
    "audience": "tobd-EzekielBookof",
    "timelineImmediate": "bsb-ezekiel-40",
    "timelineBible": "bsbm-3c90f84240",
-   "custom": "bsb-numbers-19",
    "setting": "bsb-ezekiel-39"
   }
  }

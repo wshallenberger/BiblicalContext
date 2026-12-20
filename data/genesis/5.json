@@ -217,8 +217,7 @@
     },
     {
      "h": "Ten generations",
-     "t": "A common way of shaping a family line.",
-     "src": "tobd-CommandmentstheTen"
+     "t": "A common way of shaping a family line."
     }
    ],
    "customs": [
@@ -241,8 +240,7 @@
     },
     {
      "h": "Qumran Enoch scrolls",
-     "t": "Aramaic copies of the Book of Enoch were found among the Dead Sea Scrolls.",
-     "src": "tobd-DeadSeaScrolls"
+     "t": "Aramaic copies of the Book of Enoch were found among the Dead Sea Scrolls."
     }
    ],
    "discussion": "In a list where everyone dies, one line stands out: “Enoch walked with God” (v.24). What would it look like for my ordinary days to be described that way?",
@@ -310,9 +308,8 @@
    "author": "tobd-GenesisBookof",
    "audience": "tobd-GenesisBookof",
    "timelineImmediate": "bsb-genesis-6",
-   "timelineBible": "bsbm-31b0965088",
-   "setting": "bsb-genesis-5",
-   "custom": "bsb-genesis-5"
+   "timelineBible": "mix-4764bbfecc",
+   "setting": "bsb-genesis-5"
   }
  }
 }

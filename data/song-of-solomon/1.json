@@ -158,7 +158,7 @@
     {
      "h": "Solomon’s songs",
      "t": "1 Kings 4:32 says he composed 1,005.",
-     "src": "isbe-song-of-songs"
+     "src": "bsb-1-kings-4"
     }
    ],
    "customs": [
@@ -181,8 +181,7 @@
    "archaeology": [
     {
      "h": "En-gedi",
-     "t": "Excavations at the oasis found a settlement from the 7th century BC with workshops thought to be for perfume.",
-     "src": "tobd-EnGedi"
+     "t": "Excavations at the oasis found a settlement from the 7th century BC with workshops thought to be for perfume."
     },
     {
      "h": "Egyptian chariots",
@@ -288,7 +287,6 @@
    "timelineImmediate": "bsb-song-of-solomon-2",
    "timelineBible": "bsbm-8823b56019",
    "setting": "bsb-song-of-solomon-1",
-   "custom": "bsb-1-kings-10",
    "audience": "bsb-song-of-solomon-1"
   }
  }

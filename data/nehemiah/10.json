@@ -263,7 +263,7 @@
     {
      "h": "Tithes and firstfruits",
      "t": "Support for priests and Levites.",
-     "src": "tobd-TitheTithing"
+     "src": "bsb-nehemiah-10"
     }
    ],
    "archaeology": [
@@ -360,8 +360,7 @@
    "audience": "tobd-NehemiahBookof",
    "timelineImmediate": "bsb-nehemiah-11",
    "timelineBible": "bsbm-575014fef5",
-   "setting": "bsb-nehemiah-10",
-   "custom": "bsb-matthew-17"
+   "setting": "bsb-nehemiah-10"
   }
  }
 }

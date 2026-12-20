@@ -241,8 +241,7 @@
     },
     {
      "h": "Harvest work",
-     "t": "Grain was gathered in early summer.",
-     "src": "tobd-Work"
+     "t": "Grain was gathered in early summer."
     }
    ],
    "archaeology": [
@@ -330,7 +329,6 @@
    "author": "tobd-ProverbsBookof",
    "timelineImmediate": "bsb-proverbs-7",
    "timelineBible": "bsbm-84613c6f56",
-   "custom": "bsb-exodus-22",
    "audience": "bsbm-97cc02250f",
    "setting": "bsb-proverbs-6"
   }

@@ -175,14 +175,13 @@
     {
      "h": "Vows",
      "t": "Promises made to a god in danger.",
-     "src": "tobd-VowVows"
+     "src": "bsb-jonah-2"
     }
    ],
    "archaeology": [
     {
      "h": "Joppa",
-     "t": "Excavations at Jaffa found a city gate and remains from the Late Bronze Age onward.",
-     "src": "tobd-Joppa"
+     "t": "Excavations at Jaffa found a city gate and remains from the Late Bronze Age onward."
     },
     {
      "h": "Phoenician ships",
@@ -290,7 +289,6 @@
    "audience": "tobd-JonahBookof",
    "timelineImmediate": "bsb-jonah-2",
    "timelineBible": "bsbm-a2feb329c9",
-   "setting": "tobd-Joppa",
    "custom": "tobd-JonahBookof"
   }
  }

@@ -173,8 +173,7 @@
    "archaeology": [
     {
      "h": "Bethlehem bulla",
-     "t": "A seal impression found in Jerusalem (8th-7th century BC) names ‘Bethlehem,’ the earliest mention of the town outside the Bible.",
-     "src": "tobd-Seal"
+     "t": "A seal impression found in Jerusalem (8th-7th century BC) names ‘Bethlehem,’ the earliest mention of the town outside the Bible."
     },
     {
      "h": "Church of the Nativity",
@@ -270,10 +269,9 @@
   },
   "src": {
    "author": "tobd-MicahBookof",
-   "audience": "tobd-MicahBookof",
+   "audience": "bsbm-e02f8751bb",
    "timelineImmediate": "bsb-micah-6",
    "timelineBible": "bsbm-229b73794d",
-   "custom": "bsb-ruth-4",
    "setting": "bsbm-86a7a0adbd"
   }
  }

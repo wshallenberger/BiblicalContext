@@ -260,8 +260,7 @@
    "history": [
     {
      "h": "The assembly",
-     "t": "The twentieth day of the ninth month, December 458 BC.",
-     "src": "tobd-MountofAssembly"
+     "t": "The twentieth day of the ninth month, December 458 BC."
     },
     {
      "h": "The hearings",
@@ -290,12 +289,11 @@
     {
      "h": "Winter rain in Jerusalem",
      "t": "Most of the year’s rain falls from December to February.",
-     "src": "tobd-Jerusalem"
+     "src": "isbe-rainfall-in-jerusalem-in-inches"
     },
     {
      "h": "The temple square",
-     "t": "An open place for assemblies.",
-     "src": "tobd-Temple"
+     "t": "An open place for assemblies."
     }
    ],
    "discussion": "“Be strong and take action!” (v.4). What step of repentance have I been putting off?",
@@ -380,10 +378,9 @@
   "src": {
    "author": "tobd-EzraBookof",
    "audience": "bsb-ezra-7",
-   "timelineImmediate": "bsbm-813265fcc2",
+   "timelineImmediate": "bsbm-153f7c1c32",
    "timelineBible": "bsbm-cbf8ac4123",
-   "setting": "bsb-ezra-10",
-   "custom": "bsb-malachi-2"
+   "setting": "bsb-ezra-10"
   }
  }
 }

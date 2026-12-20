@@ -216,13 +216,12 @@
    "history": [
     {
      "h": "The embassy to Egypt",
-     "t": "Sent by Hezekiah’s court about 703-701 BC.",
-     "src": "tobd-EgyptEgyptian"
+     "t": "Sent by Hezekiah’s court about 703-701 BC."
     },
     {
      "h": "Eltekeh",
      "t": "Where Sennacherib says he defeated the Egyptian army in 701 BC.",
-     "src": "tobd-Eltekeh"
+     "src": "isbe-tirhakah"
     }
    ],
    "customs": [
@@ -332,11 +331,10 @@
   },
   "src": {
    "author": "tobd-IsaiahBookof",
-   "audience": "tobd-IsaiahBookof",
+   "audience": "bsbm-6d45fa341e",
    "timelineImmediate": "bsb-isaiah-31",
    "timelineBible": "bsbm-dc77c78bd7",
-   "setting": "bsb-isaiah-30",
-   "custom": "bsb-psalms-87"
+   "setting": "bsb-isaiah-30"
   }
  }
 }

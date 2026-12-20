@@ -181,8 +181,7 @@
     },
     {
      "h": "Public shame",
-     "t": "Sin was judged before the assembly.",
-     "src": "isbe-shame"
+     "t": "Sin was judged before the assembly."
     }
    ],
    "customs": [
@@ -194,7 +193,7 @@
     {
      "h": "Marriage",
      "t": "A covenant and a joy.",
-     "src": "tobd-MarriageMarriageCustoms"
+     "src": "bsbm-bbca4ca18e"
     }
    ],
    "archaeology": [
@@ -283,7 +282,6 @@
    "timelineImmediate": "bsb-proverbs-6",
    "timelineBible": "bsbm-d5772a5d77",
    "setting": "bsb-proverbs-5",
-   "custom": "bsb-2-kings-18",
    "audience": "bsbm-e65f77737c"
   }
  }

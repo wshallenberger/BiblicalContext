@@ -180,8 +180,7 @@
    "history": [
     {
      "h": "The daily offering",
-     "t": "The tamid continued in the second temple until AD 70.",
-     "src": "tobd-OfferingsandSacrifices"
+     "t": "The tamid continued in the second temple until AD 70."
     },
     {
      "h": "Festival crowds",
@@ -193,7 +192,7 @@
     {
      "h": "Sabbath and New Moon",
      "t": "Weekly and monthly days of worship.",
-     "src": "tobd-Moon"
+     "src": "bsb-numbers-28"
     },
     {
      "h": "Sacrificial meals",
@@ -203,14 +202,13 @@
     {
      "h": "The Jubilee",
      "t": "Land returned to its family.",
-     "src": "tobd-JubileeYear"
+     "src": "bsb-leviticus-25"
     }
    ],
    "archaeology": [
     {
      "h": "Temple kitchens",
-     "t": "Cooking areas with ovens have been found in temple courts at Arad and elsewhere.",
-     "src": "tobd-Temple"
+     "t": "Cooking areas with ovens have been found in temple courts at Arad and elsewhere."
     },
     {
      "h": "The Mount of Olives view",
@@ -292,7 +290,6 @@
    "timelineImmediate": "bsb-ezekiel-47",
    "timelineBible": "bsbm-af29594c1a",
    "setting": "bsb-ezekiel-46",
-   "custom": "bsb-leviticus-25",
    "audience": "bsb-ezekiel-40"
   }
  }

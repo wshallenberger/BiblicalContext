@@ -240,8 +240,7 @@
    "archaeology": [
     {
      "h": "Animal bones",
-     "t": "Bones from temple areas show selected young, healthy animals.",
-     "src": "tobd-Animals"
+     "t": "Bones from temple areas show selected young, healthy animals."
     },
     {
      "h": "Seals of priests",
@@ -316,8 +315,7 @@
    "audience": "tobd-LeviticusBookof",
    "timelineImmediate": "bsb-leviticus-23",
    "timelineBible": "bsbm-0a6c900d13",
-   "setting": "bsb-leviticus-22",
-   "custom": "bsb-exodus-23"
+   "setting": "bsb-leviticus-22"
   }
  }
 }

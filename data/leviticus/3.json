@@ -176,13 +176,11 @@
    "archaeology": [
     {
      "h": "Ritual dining rooms",
-     "t": "Rooms with benches near shrines suggest sacrificial meals.",
-     "src": "tobd-FoodandFoodPreparation"
+     "t": "Rooms with benches near shrines suggest sacrificial meals."
     },
     {
      "h": "Bone deposits",
-     "t": "Right forelegs found at some shrines echo the priest’s portion.",
-     "src": "tobd-BurialBurialCustoms"
+     "t": "Right forelegs found at some shrines echo the priest’s portion."
     }
    ],
    "discussion": "The peace offering ended in a family meal before God. How does knowing I have peace with God change the way I share a table with others?",
@@ -253,7 +251,6 @@
    "audience": "tobd-LeviticusBookof",
    "timelineImmediate": "bsb-leviticus-4",
    "timelineBible": "bsbm-e19f80218f",
-   "custom": "bsb-deuteronomy-12",
    "setting": "bsbm-1d179d083d"
   }
  }
