@@ -208,8 +208,7 @@
    "customs": [
     {
      "h": "Miners’ lamps",
-     "t": "Oil lamps lit the shafts.",
-     "src": "tobd-LampLampstand"
+     "t": "Oil lamps lit the shafts."
     },
     {
      "h": "Ropes and shafts",
@@ -313,7 +312,6 @@
    "audience": "tobd-JobBookof",
    "timelineImmediate": "bsb-job-28",
    "timelineBible": "bsb-job-28",
-   "setting": "bsb-job-28",
    "custom": "bsb-job-28"
   }
  }

@@ -230,7 +230,7 @@
   "genre": "Family narrative: the story of Isaac’s sons, Jacob and Esau (Genesis 25:19 to 36:43)",
   "audience": "Israel, named for Jacob, learning how God kept His promise through a flawed and struggling family",
   "mapLabel": "CANAAN AND HARAN",
-  "setting": "Laban’s sons grumble and Laban’s face has changed toward Jacob (vv.1-2), and the LORD says, “Go back to the land of your fathers and to your kindred, and I will be with you” (v.3). Jacob calls Rachel and Leah to the field and tells them how Laban “changed my wages ten times” but God took his father’s flocks and gave them to him; the God of Bethel has told him to go home (vv.4-13). The sisters agree: their father “sold us” and spent what was paid for them (vv.14-16). While Laban is shearing sheep, Rachel steals his household idols, and Jacob leaves without a word, crossing the Euphrates toward Gilead (vv.17-21). Laban pursues for seven days, but God warns him in a dream not to say anything to Jacob, “either good or bad” (vv.22-24). Laban asks why Jacob ran and why he stole his gods; he searches the tents, but Rachel is sitting on the idols in her camel’s saddlebag (vv.26-35). Jacob, furious, lists his twenty years of hard service (vv.36-42). The two men make a covenant, set up a pillar and a heap of stones, and name it Galeed and Mizpah: “May the LORD keep watch between you and me when we are absent from each other” (vv.44-49).",
+  "setting": "Laban’s sons grumble and Laban’s face has changed toward Jacob (vv.1-2), and the LORD says, “Go back to the land of your fathers and to your kindred, and I will be with you” (v.3). Jacob calls Rachel and Leah to the field and tells them how Laban “changed my wages ten times” but God took their father’s flocks and gave them to him; the God of Bethel has told him to go home (vv.4-13). The sisters agree: their father “sold us” and spent what was paid for them (vv.14-16). While Laban is shearing sheep, Rachel steals his household idols, and Jacob leaves without a word, crossing the Euphrates toward Gilead (vv.17-21). Laban pursues for seven days, but God warns him in a dream not to say anything to Jacob, “either good or bad” (vv.22-24). Laban asks why Jacob ran and why he stole his gods; he searches the tents, but Rachel is sitting on the idols in her camel’s saddlebag (vv.26-35). Jacob, furious, lists his twenty years of hard service (vv.36-42). The two men make a covenant, set up a pillar and a heap of stones, and name it Galeed and Mizpah: “May the LORD keep watch between you and me when we are absent from each other” (vv.44-49).",
   "custom": "The teraphim were household gods, small figures kept in the home. Some scholars point to Nuzi tablets where household gods went with the inheritance, so that Rachel may have been taking a claim to her father’s estate; others think she simply wanted their protection. Laban and Jacob name the heap in two languages: Jegar-sahadutha in Aramaic and Galeed in Hebrew, both meaning heap of witness (v.47). Shepherds were responsible for lost animals; the laws of Hammurabi say a shepherd need not pay for one killed by a lion, and Jacob says he bore even those losses himself (v.39).",
   "timelineImmediate": "Chapter 32 brings Jacob to the border, afraid of meeting Esau. He wrestles through the night at the Jabbok and is given a new name.",
   "timelineBible": "The covenant at Mizpah is a boundary treaty between two families who do not trust each other: the LORD is to watch so that neither crosses the heap to harm the other (vv.49-52). Many later turned the words into a farewell blessing, though here they are a warning. Rachel’s theft shows the hold of other gods on Jacob’s household, which he puts away only at Bethel (Genesis 35:2-4).",
@@ -304,13 +304,11 @@
    "history": [
     {
      "h": "Gilead",
-     "t": "The hill country east of the Jordan, later a border between Israel and Aram.",
-     "src": "tobd-JabeshJabeshGileadPlace"
+     "t": "The hill country east of the Jordan, later a border between Israel and Aram."
     },
     {
      "h": "Aram",
-     "t": "Laban is an Aramean; the heap is named in Aramaic and Hebrew.",
-     "src": "bsb-genesis-31"
+     "t": "Laban is an Aramean; the heap is named in Aramaic and Hebrew."
     }
    ],
    "customs": [
@@ -417,7 +415,6 @@
    "audience": "tobd-GenesisBookof",
    "timelineImmediate": "bsb-genesis-31",
    "timelineBible": "bsb-genesis-31",
-   "setting": "bsb-genesis-31",
    "custom": "tobd-Teraphim"
   }
  }

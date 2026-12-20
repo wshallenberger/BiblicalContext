@@ -90,7 +90,7 @@
   "genre": "Narrative: Jehu to the fall of Samaria (2 Kings 9-17)",
   "audience": "The exiles, learning why the northern kingdom was carried away",
   "mapLabel": "ISRAEL AND JUDAH UNDER ASSYRIA",
-  "setting": "Ahaz becomes king of Judah at twenty and reigns sixteen years, and he does not do what is right as David did (v.2). He walks in the ways of Israel’s kings and even “sacrificed his son in the fire, according to the abominations of the nations” (v.3), and offers sacrifices on the high places, the hills and under every green tree (v.4). Rezin king of Aram and Pekah king of Israel besiege Jerusalem but cannot take it; Edom recovers Elath (vv.5-6). Ahaz sends the temple and palace silver and gold to Tiglath-pileser, saying, “I am your servant and your son. Come up and save me” (v.7). Assyria captures Damascus, deports its people and kills Rezin (v.9). Ahaz goes to Damascus to meet Tiglath-pileser, sees an altar there, and sends its pattern to Uriah the priest, who builds a copy (vv.10-11). Ahaz moves the LORD’s bronze altar aside and offers the regular sacrifices on the new one, and strips the temple’s bronze stands and the Sea of their oxen, “on account of the king of Assyria” (v.18).",
+  "setting": "Ahaz becomes king of Judah at twenty and reigns sixteen years, and he does not do what is right as David did (v.2). He walks in the ways of Israel’s kings and even “sacrificed his son in the fire, according to the abominations of the nations” (v.3), and offers sacrifices on the high places, the hills and under every green tree (v.4). Rezin king of Aram and Pekah king of Israel besiege Jerusalem but cannot take it; Rezin of Aram recovers Elath (vv.5-6). Ahaz sends the temple and palace silver and gold to Tiglath-pileser, saying, “I am your servant and your son. Come up and save me” (v.7). Assyria captures Damascus, deports its people and kills Rezin (v.9). Ahaz goes to Damascus to meet Tiglath-pileser, sees an altar there, and sends its pattern to Uriah the priest, who builds a copy (vv.10-11). Ahaz moves the LORD’s bronze altar aside and offers the regular sacrifices on the new one, and strips the temple’s bronze stands and the Sea of their oxen, “on account of the king of Assyria” (v.18).",
   "custom": "Making a son ‘pass through the fire’ was child sacrifice, associated with Molech and practiced in desperate times; the law condemned it absolutely (Leviticus 18:21). Calling oneself ‘servant and son’ of a great king was the language of a vassal accepting a overlord. A vassal was expected to honor his overlord’s gods and customs, which may explain the Damascus altar. Stripping bronze from the temple furnishings raised metal for tribute.",
   "timelineImmediate": "Chapter 17 says, “In the twelfth year of the reign of Ahaz over Judah, Hoshea son of Elah became king of Israel” (2 Kings 17:1).",
   "timelineBible": "During this crisis Isaiah urged Ahaz to trust the LORD, not Assyria, and gave him the sign: “Behold, the virgin will be with child and will give birth to a son, and will call Him Immanuel” (Isaiah 7:14), fulfilled in Jesus (Matthew 1:23). Ahaz refused, preferring Assyria’s protection to God’s. Hezekiah’s faith in the next chapters stands in sharp contrast. Jesus asks the same question: “what will it profit a man if he gains the whole world, yet forfeits his soul?” (Matthew 16:26).",
@@ -181,13 +181,11 @@
     },
     {
      "h": "Vassal language",
-     "t": "“Your servant and your son.”",
-     "src": "bsb-2-kings-16"
+     "t": "“Your servant and your son.”"
     },
     {
      "h": "An overlord’s altar",
-     "t": "Honoring the great king’s customs.",
-     "src": "bsb-2-kings-16"
+     "t": "Honoring the great king’s customs."
     }
    ],
    "archaeology": [
@@ -299,7 +297,6 @@
    "audience": "tobd-KingsBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-kings-16",
    "timelineBible": "bsb-2-kings-16",
-   "setting": "bsb-2-kings-16",
    "custom": "bsb-leviticus-18"
   }
  }

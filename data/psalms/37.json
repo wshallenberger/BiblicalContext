@@ -262,15 +262,13 @@
     },
     {
      "h": "Grass in summer",
-     "t": "Green one week, dry the next.",
-     "src": "isbe-grass"
+     "t": "Green one week, dry the next."
     }
    ],
    "archaeology": [
     {
      "h": "Boundary stones",
-     "t": "Moving them was forbidden (Deuteronomy 19:14).",
-     "src": "wiki-Boundary_Stones"
+     "t": "Moving them was forbidden (Deuteronomy 19:14)."
     },
     {
      "h": "Samaria ostraca",
@@ -344,7 +342,6 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-37",
    "timelineBible": "bsb-psalms-37",
-   "setting": "bsb-psalms-37",
    "custom": "bsb-numbers-26"
   }
  }

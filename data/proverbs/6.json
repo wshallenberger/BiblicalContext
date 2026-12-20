@@ -150,7 +150,7 @@
   "genre": "Wisdom poetry: a father’s teaching and Lady Wisdom’s speeches",
   "audience": "A young man (“my son”) being trained for adult life in Israel, and with him “the simple” and the wise (1:4-5)",
   "mapLabel": "JERUSALEM, THE ROYAL COURT OF SOLOMON",
-  "setting": "Four short warnings come first. Do not put up security for a neighbor’s debt; if you have, go and plead to be released (vv.1-5). Look at the ant, which gathers food in summer with no one to command it, and stop sleeping your life away (vv.6-11). Watch out for the troublemaker who winks and signals and stirs up conflict (vv.12-15). Then a numbered list: “There are six things that the LORD hates, seven that are detestable to Him” (v.16). The father ends with his longest warning about adultery, asking, “Can a man embrace fire and his clothes not be burned?” (vv.20-35).",
+  "setting": "Three short warnings come first. Do not put up security for a neighbor’s debt; if you have, go and plead to be released (vv.1-5). Look at the ant, which gathers food in summer with no one to command it, and stop sleeping your life away (vv.6-11). Watch out for the troublemaker who winks and signals and stirs up conflict (vv.12-15). Then a numbered list: “There are six things that the LORD hates, seven that are detestable to Him” (v.16). The father ends with his longest warning about adultery, asking, “Can a man embrace fire and his clothes not be burned?” (vv.20-35).",
   "custom": "To have “struck hands in pledge” (v.1) was to seal a deal by shaking or clasping hands, and putting up security meant promising to pay another person’s debt if he could not. The law protected the poor from harsh lenders (Exodus 22:25-27), but a man who had pledged himself could lose his goods. A wronged husband in Israel could demand the law’s full penalty (v.34; Leviticus 20:10), and no payment would calm him (v.35).",
   "timelineImmediate": "Chapter 7 tells the story of a young man who walks past the adulteress’s house at dusk and follows her in.",
   "timelineBible": "The numbered pattern of six things and then seven (v.16) appears again in Proverbs 30 and in Amos 1-2 and Job 5:19. The ant comes back in 30:25, and the lazy man’s field in 24:30-34, which repeats vv.10-11 almost word for word.",
@@ -328,10 +328,8 @@
   },
   "src": {
    "author": "tobd-ProverbsBookof",
-   "audience": "bsb-proverbs-1",
    "timelineImmediate": "bsb-proverbs-6",
    "timelineBible": "bsb-proverbs-6",
-   "setting": "bsb-proverbs-6",
    "custom": "bsb-exodus-22"
   }
  }

@@ -244,8 +244,7 @@
    "customs": [
     {
      "h": "Paying for water",
-     "t": "Wells belonged to those who dug them.",
-     "src": "bsb-deuteronomy-2"
+     "t": "Wells belonged to those who dug them."
     },
     {
      "h": "Lands from the gods",
@@ -256,8 +255,7 @@
    "archaeology": [
     {
      "h": "Mesha Stele",
-     "t": "Moab’s king speaks of his land and of Israel.",
-     "src": "tobd-MeshaPerson"
+     "t": "Moab’s king speaks of his land and of Israel."
     },
     {
      "h": "Tell Hesban",
@@ -364,7 +362,6 @@
    "audience": "tobd-DeuteronomyBookof",
    "timelineImmediate": "bsb-deuteronomy-2",
    "timelineBible": "bsb-deuteronomy-2",
-   "setting": "bsb-deuteronomy-2",
    "custom": "bsb-genesis-19"
   }
  }

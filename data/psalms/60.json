@@ -133,8 +133,7 @@
    "history": [
     {
      "h": "Aram-zobah",
-     "t": "An Aramean kingdom north of Damascus.",
-     "src": "tobd-AramNaharaim"
+     "t": "An Aramean kingdom north of Damascus."
     },
     {
      "h": "The Valley of Salt",
@@ -150,8 +149,7 @@
     },
     {
      "h": "Washbasins",
-     "t": "Lowly household pots.",
-     "src": "bsb-psalms-60"
+     "t": "Lowly household pots."
     }
    ],
    "archaeology": [
@@ -244,7 +242,6 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-60",
    "timelineBible": "bsb-psalms-60",
-   "setting": "bsb-psalms-60",
    "custom": "bsb-ruth-4"
   }
  }

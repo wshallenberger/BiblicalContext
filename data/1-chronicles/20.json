@@ -128,13 +128,11 @@
    "customs": [
     {
      "h": "The season for war",
-     "t": "Spring, after the rains.",
-     "src": "isbe-seasons"
+     "t": "Spring, after the rains."
     },
     {
      "h": "A king’s crown",
-     "t": "Worn by the conqueror.",
-     "src": "tobd-Crown"
+     "t": "Worn by the conqueror."
     },
     {
      "h": "Forced labour",
@@ -259,7 +257,6 @@
    "audience": "tobd-ChroniclesBooksofFirstandSecond",
    "timelineImmediate": "bsb-1-chronicles-20",
    "timelineBible": "bsb-1-chronicles-20",
-   "setting": "bsb-1-chronicles-20",
    "custom": "bsb-1-chronicles-20"
   }
  }

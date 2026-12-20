@@ -253,8 +253,7 @@
     },
     {
      "h": "Silent building",
-     "t": "Stones dressed at the quarry.",
-     "src": "isbe-build-building"
+     "t": "Stones dressed at the quarry."
     },
     {
      "h": "Cherubim",
@@ -346,7 +345,6 @@
    "audience": "tobd-KingsBooksofFirstandSecond",
    "timelineImmediate": "bsb-1-kings-6",
    "timelineBible": "bsb-1-kings-6",
-   "setting": "bsb-1-kings-6",
    "custom": "bsb-exodus-25"
   }
  }

@@ -149,8 +149,7 @@
     },
     {
      "h": "Vassal towns",
-     "t": "Given in return for service.",
-     "src": "bsb-1-samuel-27"
+     "t": "Given in return for service."
     }
    ],
    "archaeology": [
@@ -247,7 +246,6 @@
    "audience": "tobd-SamuelBooksofFirstandSecond",
    "timelineImmediate": "bsb-1-samuel-27",
    "timelineBible": "bsb-1-samuel-27",
-   "setting": "bsb-1-samuel-27",
    "custom": "tobd-Achish"
   }
  }

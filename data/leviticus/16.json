@@ -232,25 +232,21 @@
    "customs": [
     {
      "h": "Linen garments",
-     "t": "The high priest wore simple white linen.",
-     "src": "tobd-EphodGarment"
+     "t": "The high priest wore simple white linen."
     },
     {
      "h": "Fasting",
-     "t": "“Humble yourselves” was kept as a day of fasting.",
-     "src": "bsb-leviticus-16"
+     "t": "“Humble yourselves” was kept as a day of fasting."
     }
    ],
    "archaeology": [
     {
      "h": "The holy of holies",
-     "t": "At Arad a small raised room held standing stones.",
-     "src": "wiki-Holy_of_Holies"
+     "t": "At Arad a small raised room held standing stones."
     },
     {
      "h": "The Temple Mount",
-     "t": "The Most Holy Place stood on Jerusalem’s temple mount.",
-     "src": "tobd-OlivesMountof"
+     "t": "The Most Holy Place stood on Jerusalem’s temple mount."
     }
    ],
    "discussion": "The goat carried “all their iniquities into a solitary place” (v.22). What would it mean for me to believe my sins have been carried away?",
@@ -332,7 +328,6 @@
    "audience": "tobd-LeviticusBookof",
    "timelineImmediate": "bsb-leviticus-16",
    "timelineBible": "bsb-leviticus-16",
-   "setting": "bsb-leviticus-16",
    "custom": "isbe-priest-high"
   }
  }

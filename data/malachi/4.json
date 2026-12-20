@@ -120,13 +120,11 @@
    "customs": [
     {
      "h": "Stall-fed calves",
-     "t": "Kept indoors in winter, released in spring.",
-     "src": "bsb-malachi-4"
+     "t": "Kept indoors in winter, released in spring."
     },
     {
      "h": "Elijah’s cup",
-     "t": "A cup of wine left for Elijah at Passover.",
-     "src": "tobd-CupofBlessing"
+     "t": "A cup of wine left for Elijah at Passover."
     },
     {
      "h": "Winged sun",
@@ -223,7 +221,6 @@
    "audience": "tobd-MalachiBookof",
    "timelineImmediate": "bsb-malachi-4",
    "timelineBible": "bsb-malachi-4",
-   "setting": "bsb-malachi-4",
    "custom": "bsb-malachi-4"
   }
  }

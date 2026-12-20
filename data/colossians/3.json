@@ -110,7 +110,7 @@
   "genre": "Letter, with a hymn about Christ",
   "audience": "The church in Colossae, a small town in the Lycus Valley",
   "mapLabel": "COLOSSAE, LIFE RAISED WITH CHRIST",
-  "setting": "Paul tells the Colossians to seek the things above, where Christ is, because they have died and their life is hidden with Christ. He lists vices to put to death and virtues to put on. He then gives household instructions for wives, husbands, children, parents, slaves, and masters.",
+  "setting": "Paul tells the Colossians to seek the things above, where Christ is, because they have died and their life is hidden with Christ. He lists vices to put to death and virtues to put on. He then gives household instructions for wives, husbands, children, parents, and slaves (instructions to masters follow in 4:1).",
   "custom": "Roman households included slaves. Paul’s “Whatever you do, work at it with your whole being” (v.23) reframes daily work as worship. In the new community, ethnic, religious, and social distinctions no longer divide (v.11).",
   "timelineImmediate": "Chapter 4 continues with prayer, wisdom toward outsiders, and greetings.",
   "timelineBible": "“you have taken off the old self” and “put on the new” follows the creation story: renewed in the image of its Creator (v.10, echoing Genesis 1:26-27).",
@@ -193,8 +193,7 @@
    "archaeology": [
     {
      "h": "Hierapolis Tombs and Guilds",
-     "t": "Tomb inscriptions from Hierapolis, mostly of the 2nd and 3rd centuries AD, name guilds of dyers and weavers. They show how large the cloth trade of the valley was.",
-     "src": "wiki-Hierapolis"
+     "t": "Tomb inscriptions from Hierapolis, mostly of the 2nd and 3rd centuries AD, name guilds of dyers and weavers. They show how large the cloth trade of the valley was."
     },
     {
      "h": "Roman Houses",
@@ -275,8 +274,7 @@
    "author": "tobd-ColossiansLettertothe",
    "audience": "tobd-ColossiansLettertothe",
    "timelineImmediate": "bsb-colossians-3",
-   "timelineBible": "bsb-colossians-3",
-   "setting": "bsb-colossians-3"
+   "timelineBible": "bsb-colossians-3"
   }
  }
 }

@@ -174,15 +174,13 @@
     },
     {
      "h": "Synagogue prayer",
-     "t": "Said three times a day.",
-     "src": "tobd-RuleroftheSynagogue"
+     "t": "Said three times a day."
     }
    ],
    "customs": [
     {
      "h": "Grace at meals",
-     "t": "v.16 before eating.",
-     "src": "tobd-MealsSignificanceof"
+     "t": "v.16 before eating."
     },
     {
      "h": "Teaching the next generation",
@@ -193,8 +191,7 @@
    "archaeology": [
     {
      "h": "The Great Psalms Scroll",
-     "t": "11Q5 preserves the missing nun line and adds a refrain after every verse.",
-     "src": "wiki-Great_Psalms_Scroll"
+     "t": "11Q5 preserves the missing nun line and adds a refrain after every verse."
     },
     {
      "h": "Synagogue liturgy",
@@ -268,7 +265,6 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-145",
    "timelineBible": "bsb-psalms-145",
-   "setting": "bsb-psalms-145",
    "custom": "bsb-psalms-145"
   }
  }

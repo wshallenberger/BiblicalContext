@@ -22,7 +22,7 @@
   "genre": "Narrative: deliverance and the feast of Purim (Esther 8-10)",
   "audience": "Jews in every generation who keep the days of Purim",
   "mapLabel": "DELIVERANCE AND PURIM",
-  "setting": "The book ends with three verses. “Now King Xerxes imposed tribute throughout the land, even to its farthest shores” (v.1). The king’s acts and “the full account of the greatness to which the king had raised him,” that is, Mordecai, are written “in the Book of the Chronicles of the Kings of Media and Persia” (v.2). “For Mordecai the Jew was second only to King Xerxes, preeminent among the Jews and highly favored by his many kinsmen, seeking the good of his people and speaking peace to all his countrymen” (v.3).",
+  "setting": "The book ends with three verses. “Now King Xerxes imposed tribute throughout the land, even to its farthest shores” (v.1). Mordecai’s accomplishments and “the full account of the greatness to which the king had raised him,” that is, Mordecai, are written “in the Book of the Chronicles of the Kings of Media and Persia” (v.2). “For Mordecai the Jew was second only to King Xerxes, preeminent among the Jews and highly favored by his many kinsmen, seeking the good of his people and speaking peace to all his countrymen” (v.3).",
   "custom": "The ending is like the closing notices of the kings in Samuel and Kings, with a reference to official annals. The empire goes on as before, tribute and all; the Jews are still a scattered minority under a foreign king, but one of them now stands beside the throne. A Jew rising to second place in a foreign kingdom repeats the stories of Joseph in Egypt and Daniel in Babylon. Esther is the only book of the Bible, with the Song of Songs, that never mentions God by name, and no copy of it has been found among the Dead Sea Scrolls.",
   "timelineImmediate": "In the Bible’s order the book of Job follows: “There was a man in the land of Uz whose name was Job” (Job 1:1).",
   "timelineBible": "The last picture is of power used for others: Mordecai is remembered for “seeking the good of his people and speaking peace” (v.3). Jeremiah had told the exiles, “Seek the prosperity of the city to which I have sent you as exiles” (Jeremiah 29:7). The unnamed God of Esther kept His promise to Abraham’s family in a place where no temple stood and no prophet spoke. Jesus, raised to the highest place, uses all authority for His people’s good (Ephesians 1:20-22).",
@@ -101,8 +101,7 @@
     },
     {
      "h": "Royal annals",
-     "t": "The chronicles of Media and Persia, now lost.",
-     "src": "bsb-esther-10"
+     "t": "The chronicles of Media and Persia, now lost."
     }
    ],
    "customs": [
@@ -118,8 +117,7 @@
     },
     {
      "h": "Second to the king",
-     "t": "The office of chief minister.",
-     "src": "bsb-esther-10"
+     "t": "The office of chief minister."
     }
    ],
    "archaeology": [
@@ -207,7 +205,6 @@
    "audience": "tobd-EstherBookof",
    "timelineImmediate": "bsb-esther-10",
    "timelineBible": "bsb-esther-10",
-   "setting": "bsb-esther-10",
    "custom": "bsb-esther-10"
   }
  }

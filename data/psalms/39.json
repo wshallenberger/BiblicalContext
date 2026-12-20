@@ -149,8 +149,7 @@
    "customs": [
     {
      "h": "Handbreadth",
-     "t": "The smallest measure.",
-     "src": "tobd-Handbreadth"
+     "t": "A small measure, four fingers wide."
     },
     {
      "h": "Sojourners",
@@ -236,7 +235,6 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "bsb-psalms-39",
    "timelineBible": "bsb-psalms-39",
-   "setting": "bsb-psalms-39",
    "custom": "tobd-Handbreadth"
   }
  }

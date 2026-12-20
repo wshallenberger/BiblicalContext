@@ -157,13 +157,11 @@
     },
     {
      "h": "Incense altars",
-     "t": "Small stone altars for burning incense.",
-     "src": "tobd-Altar"
+     "t": "Small stone altars for burning incense."
     },
     {
      "h": "Clapping and stamping",
-     "t": "Gestures of grief or scorn.",
-     "src": "bsb-ezekiel-6"
+     "t": "Gestures of grief or scorn."
     }
    ],
    "archaeology": [
@@ -253,7 +251,6 @@
    "audience": "tobd-EzekielBookof",
    "timelineImmediate": "bsb-ezekiel-6",
    "timelineBible": "bsb-ezekiel-6",
-   "setting": "bsb-ezekiel-6",
    "custom": "bsb-deuteronomy-12"
   }
  }

@@ -62,7 +62,7 @@
   "genre": "Narrative: David anointed, and Saul’s pursuit of him (1 Samuel 16-31)",
   "audience": "Israel under David’s line, learning how the LORD chose David and kept him",
   "mapLabel": "GILBOA AND BETH-SHAN",
-  "setting": "“Now the Philistines fought against Israel, and the men of Israel fled before them, and many fell slain on Mount Gilboa” (v.1). They killed Saul’s sons Jonathan, Abinadab and Malchishua (v.2), and the archers wounded Saul badly (v.3). He said to his armor-bearer, “Draw your sword and run it through me, or these uncircumcised men will come and run me through and torture me!” (v.4). When the armor-bearer was too terrified, “Saul took his own sword and fell on it” (v.4), and the armor-bearer did the same. “So Saul, his three sons, his armor-bearer, and all his men died together that same day” (v.6). Israelites in the valley and beyond the Jordan abandoned their towns to the Philistines (v.7). The next day the Philistines found the bodies, cut off Saul’s head, sent his armor around their temples, put it “in the temple of the Ashtoreths and hung his body on the wall of Beth-shan” (v.10). But when the people of Jabesh-gilead heard, “all their men of valor set out, journeyed all night, and retrieved the bodies of Saul and his sons from the wall of Beth-shan” (v.12). They burned them, buried the bones under the tamarisk tree at Jabesh, and fasted seven days (v.13).",
+  "setting": "“Now the Philistines fought against Israel, and the men of Israel fled before them, and many fell slain on Mount Gilboa” (v.1). They killed Saul’s sons Jonathan, Abinadab and Malchishua (v.2), and the archers wounded Saul badly (v.3). He said to his armor-bearer, “Draw your sword and run it through me, or these uncircumcised men will come and run me through and torture me!” (v.4). When the armor-bearer was too terrified, “Saul took his own sword and fell on it” (v.4), and the armor-bearer did the same. “So Saul, his three sons, his armor-bearer, and all his men died together that same day” (v.6). Israelites in the valley and beyond the Jordan abandoned their towns to the Philistines (v.7). The next day the Philistines found the bodies, cut off Saul’s head, sent word to their temples, put his armor “in the temple of the Ashtoreths and hung his body on the wall of Beth-shan” (v.10). But when the people of Jabesh-gilead heard, “all their men of valor set out, journeyed all night, and retrieved the bodies of Saul and his sons from the wall of Beth-shan” (v.12). They burned them, buried the bones under the tamarisk tree at Jabesh, and fasted seven days (v.13).",
   "custom": "Mount Gilboa is a ridge on the southeast side of the Jezreel valley; Philistine chariots could move freely on the plain, and Israel was driven up the slopes. Defeated kings were often mocked and mutilated, and Saul wanted to die rather than be tortured, as Samson had been by the Philistines. Beth-shan, at the junction of the Jezreel and Jordan valleys, had long been an Egyptian garrison town; its excavations found temples and Egyptian-style monuments, and Philistine-style coffins. The men of Jabesh-gilead remembered how Saul saved them at the beginning of his reign (chapter 11), and walked about 20 km through the night and across the Jordan to recover the bodies. Burning bodies was not usual in Israel; it may have been done because they had been mutilated. Fasting seven days was deep mourning. 2 Samuel 1 tells how the news reached David, and gives his lament, ‘How the mighty have fallen!’",
   "timelineImmediate": "The story continues in 2 Samuel 1, where an Amalekite brings David the news, and David laments for Saul and Jonathan: “How the mighty have fallen!” (2 Samuel 1:19).",
   "timelineBible": "The Chronicler concludes, “So the LORD put him to death and turned the kingdom over to David son of Jesse” (1 Chronicles 10:14). Saul, chosen and gifted, ended in failure; Paul warns, “the one who thinks he is standing firm should be careful not to fall” (1 Corinthians 10:12). Hebrews says that God disciplines those He loves (Hebrews 12:6), and the story of Saul and David points to the true King who would not fail, “the Root and the Offspring of David” (Revelation 22:16).",
@@ -157,8 +157,7 @@
    "customs": [
     {
      "h": "Mocking a fallen king",
-     "t": "Head and armor sent around the temples.",
-     "src": "bsb-1-samuel-31"
+     "t": "News sent to their temples; armor put in the temple of the Ashtoreths."
     },
     {
      "h": "Fasting seven days",
@@ -277,7 +276,6 @@
    "audience": "tobd-SamuelBooksofFirstandSecond",
    "timelineImmediate": "bsb-1-samuel-31",
    "timelineBible": "bsb-1-samuel-31",
-   "setting": "bsb-1-samuel-31",
    "custom": "tobd-GilboaMount"
   }
  }

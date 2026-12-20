@@ -205,15 +205,13 @@
     },
     {
      "h": "Jonathan’s last visit",
-     "t": "You will be king over Israel.",
-     "src": "isbe-jonathan-(2)"
+     "t": "You will be king over Israel."
     }
    ],
    "customs": [
     {
      "h": "Threshing floors outside the walls",
-     "t": "Easy targets for raiders.",
-     "src": "bsb-1-samuel-23"
+     "t": "Easy targets for raiders."
     },
     {
      "h": "Walled towns",
@@ -345,7 +343,6 @@
    "audience": "tobd-SamuelBooksofFirstandSecond",
    "timelineImmediate": "bsb-1-samuel-23",
    "timelineBible": "bsb-1-samuel-23",
-   "setting": "bsb-1-samuel-23",
    "custom": "bsb-psalms-54"
   }
  }

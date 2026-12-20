@@ -215,8 +215,7 @@
    "archaeology": [
     {
      "h": "The Mesha Stele",
-     "t": "A Moabite king’s inscription, about 840 BC.",
-     "src": "tobd-MeshaPerson"
+     "t": "A Moabite king’s inscription, about 840 BC."
     },
     {
      "h": "Rachel’s Tomb",
@@ -324,7 +323,6 @@
    "audience": "tobd-RuthBookof",
    "timelineImmediate": "bsb-ruth-1",
    "timelineBible": "bsb-ruth-1",
-   "setting": "bsb-ruth-1",
    "custom": "bsb-genesis-19"
   }
  }
