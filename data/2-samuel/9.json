@@ -148,7 +148,8 @@
    "customs": [
     {
      "h": "Purging the old dynasty",
-     "t": "New kings often killed rival families."
+     "t": "New kings often killed rival families.",
+     "src": "bsb-2-samuel-9"
     },
     {
      "h": "The king’s table",
@@ -254,7 +255,8 @@
    "audience": "tobd-SamuelBooksofFirstandSecond",
    "timelineImmediate": "bsb-2-samuel-10",
    "timelineBible": "bsbm-7fec08cb47",
-   "setting": "bsb-2-samuel-9"
+   "setting": "bsb-2-samuel-9",
+   "custom": "bsb-1-samuel-20"
   }
  }
 }
