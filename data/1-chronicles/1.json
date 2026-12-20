@@ -305,7 +305,8 @@
     },
     {
      "h": "Built from Genesis",
-     "t": "Every name in this chapter is drawn from the genealogies of Genesis."
+     "t": "Every name in this chapter is drawn from the genealogies of Genesis.",
+     "src": "tobd-GenesisBookof"
     }
    ],
    "customs": [
@@ -316,7 +317,8 @@
     },
     {
      "h": "Side branches first",
-     "t": "Each list ends with the chosen line."
+     "t": "Each list ends with the chosen line.",
+     "src": "tobd-Branch"
     },
     {
      "h": "Edom’s early kings",

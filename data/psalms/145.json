@@ -181,7 +181,8 @@
    "customs": [
     {
      "h": "Grace at meals",
-     "t": "v.16 before eating."
+     "t": "v.16 before eating.",
+     "src": "wiki-Grace_(prayer)"
     },
     {
      "h": "Teaching the next generation",
@@ -192,11 +193,13 @@
    "archaeology": [
     {
      "h": "The Great Psalms Scroll",
-     "t": "11Q5 preserves the missing nun line and adds a refrain after every verse."
+     "t": "11Q5 preserves the missing nun line and adds a refrain after every verse.",
+     "src": "wiki-Psalm_145"
     },
     {
      "h": "Synagogue liturgy",
-     "t": "Medieval prayer books with Ashrei, Psalm 145."
+     "t": "Medieval prayer books with Ashrei, Psalm 145.",
+     "src": "tobd-Music"
     }
    ],
    "discussion": "“You open Your hand and satisfy the desire of every living thing” (v.16). What has God’s open hand given me today?",
@@ -265,7 +268,8 @@
    "audience": "tobd-PsalmsBookof",
    "timelineImmediate": "mix-35f31bf2e6",
    "timelineBible": "bsbm-184c5a3341",
-   "setting": "bsbm-1359036909"
+   "setting": "bsbm-1359036909",
+   "custom": "bsb-psalms-145"
   }
  }
 }
