@@ -225,7 +225,8 @@
     },
     {
      "h": "A mother at the window",
-     "t": "A common picture in ancient art."
+     "t": "A common picture in ancient art.",
+     "src": "web-9c1d52f300"
     }
    ],
    "archaeology": [
@@ -331,7 +332,8 @@
    "audience": "tobd-JudgesBookof",
    "timelineImmediate": "bsb-judges-6",
    "timelineBible": "bsbm-24d35b59c1",
-   "setting": "bsb-judges-5"
+   "setting": "bsb-judges-5",
+   "custom": "bsb-exodus-15"
   }
  }
 }

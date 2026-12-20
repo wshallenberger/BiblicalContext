@@ -313,7 +313,8 @@
       "archaeology": [
         {
           "h": "Olive Presses",
-          "t": "Stone olive presses across Galilee show how important oil was for trade."
+          "t": "Stone olive presses across Galilee show how important oil was for trade.",
+          "src": "web-52a50a0ce3"
         },
         {
           "h": "Rock Tombs",
@@ -378,7 +379,8 @@
       "author": "tobd-LukeGospelof",
       "audience": "bsb-luke-16",
       "timelineImmediate": "bsbm-36bdb1a340",
-      "timelineBible": "bsbm-f5dcb2ee75"
+      "timelineBible": "bsbm-f5dcb2ee75",
+      "setting": "tobd-LukeGospelof"
     }
   }
 }

@@ -164,7 +164,8 @@
    "history": [
     {
      "h": "Luxury Trade",
-     "t": "Rome’s demand for luxury goods shaped trade routes."
+     "t": "Rome’s demand for luxury goods shaped trade routes.",
+     "src": "tobd-Travel"
     },
     {
      "h": "Slaves",
@@ -275,7 +276,8 @@
    "audience": "tobd-RevelationBookof",
    "timelineImmediate": "bsb-revelation-19",
    "timelineBible": "bsbm-ab9a0efcce",
-   "setting": "bsb-revelation-18"
+   "setting": "bsb-revelation-18",
+   "custom": "tobd-RomeCityof"
   }
  }
 }

@@ -290,7 +290,8 @@
       "customs": [
         {
           "h": "Narrow Gates",
-          "t": "Walled towns had narrow gates, so the road through one was tight and easy to miss."
+          "t": "Walled towns had narrow gates, so the road through one was tight and easy to miss.",
+          "src": "tobd-Architecture"
         },
         {
           "h": "Winter Floods",
@@ -366,7 +367,8 @@
       "author": "tobd-MatthewGospelof",
       "audience": "tobd-MatthewGospelof",
       "timelineImmediate": "bsbm-b6d6cf77c7",
-      "timelineBible": "bsbm-1305e895ba"
+      "timelineBible": "bsbm-1305e895ba",
+      "setting": "tobd-SeaofGalilee"
     }
   }
 }

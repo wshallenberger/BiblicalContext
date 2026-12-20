@@ -301,7 +301,8 @@
       "archaeology": [
         {
           "h": "Caiaphas' House",
-          "t": "Excavations on Mount Zion reveal large first-century homes of the priestly aristocracy."
+          "t": "Excavations on Mount Zion reveal large first-century homes of the priestly aristocracy.",
+          "src": "web-f5ae199dc1"
         },
         {
           "h": "Antonia Fortress",
@@ -378,7 +379,8 @@
       "author": "tobd-JohnGospelof",
       "timelineImmediate": "bsb-john-18",
       "timelineBible": "bsb-john-18",
-      "setting": "isbe-kidron-the-brook"
+      "setting": "isbe-kidron-the-brook",
+      "audience": "tobd-JohnGospelof"
     }
   }
 }

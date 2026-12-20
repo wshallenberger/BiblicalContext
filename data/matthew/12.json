@@ -389,7 +389,8 @@
         },
         {
           "h": "Galilee Synagogues",
-          "t": "Early synagogues have been found across Galilee, at places like Gamla and Magdala."
+          "t": "Early synagogues have been found across Galilee, at places like Gamla and Magdala.",
+          "src": "wiki-Ancient_synagogues_in_Palestine"
         }
       ],
       "discussion": "Jesus said some words against the Spirit won't be forgiven. Why do you think He drew that line?",
@@ -449,7 +450,8 @@
       "author": "tobd-MatthewGospelof",
       "audience": "tobd-MatthewGospelof",
       "timelineImmediate": "bsb-matthew-12",
-      "timelineBible": "bsbm-9a7a4a32be"
+      "timelineBible": "bsbm-9a7a4a32be",
+      "setting": "tobd-Galilee"
     }
   }
 }

@@ -240,7 +240,8 @@
         },
         {
           "h": "Asking in a Name",
-          "t": "To ask in someone's name meant coming with their authority."
+          "t": "To ask in someone's name meant coming with their authority.",
+          "src": "tobd-NamesSignificanceof"
         }
       ],
       "archaeology": [
@@ -312,7 +313,8 @@
       "author": "tobd-JohnGospelof",
       "timelineImmediate": "bsb-john-13",
       "timelineBible": "bsb-isaiah-66",
-      "setting": "tobd-Jerusalem"
+      "setting": "tobd-Jerusalem",
+      "audience": "tobd-JohnGospelof"
     }
   }
 }

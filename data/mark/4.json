@@ -297,7 +297,8 @@
       "history": [
         {
           "h": "Galilean Farmers",
-          "t": "Most listeners lived by farming and fishing, so seeds and nets were everyday pictures."
+          "t": "Most listeners lived by farming and fishing, so seeds and nets were everyday pictures.",
+          "src": "tobd-Agriculture"
         },
         {
           "h": "Storms",
@@ -386,7 +387,8 @@
       "author": "tobd-MarkGospelof",
       "audience": "tobd-MarkGospelof",
       "timelineImmediate": "bsb-mark-4",
-      "timelineBible": "bsbm-48df7460da"
+      "timelineBible": "bsbm-48df7460da",
+      "setting": "tobd-SeaofGalilee"
     }
   }
 }

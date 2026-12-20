@@ -124,7 +124,8 @@
    "history": [
     {
      "h": "Roman Wills",
-     "t": "Wills were sealed by seven witnesses."
+     "t": "Wills were sealed by seven witnesses.",
+     "src": "tobd-RevelationBookof"
     },
     {
      "h": "Lion and Lamb",
@@ -231,7 +232,8 @@
    "audience": "tobd-RevelationBookof",
    "timelineImmediate": "bsb-revelation-6",
    "timelineBible": "bsbm-88703b43ce",
-   "setting": "bsb-revelation-5"
+   "setting": "bsb-revelation-5",
+   "custom": "tobd-Seal"
   }
  }
 }
