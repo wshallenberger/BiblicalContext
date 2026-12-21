@@ -293,7 +293,8 @@
    "archaeology": [
     {
      "h": "Coins of the Seleucids",
-     "t": "Coins of Antiochus IV show his portrait and the title ‘God manifest.’"
+     "t": "Coins of Antiochus IV show his portrait and the title ‘God manifest.’",
+     "src": "tobd-Coins"
     },
     {
      "h": "The Day of Eleusis",
@@ -398,7 +399,8 @@
    "audience": "tobd-DanielBookof",
    "timelineImmediate": "bsb-daniel-12",
    "timelineBible": "bsbm-b1281b0842",
-   "setting": "bsb-daniel-11"
+   "setting": "bsb-daniel-11",
+   "custom": "bsb-daniel-11"
   }
  }
 }

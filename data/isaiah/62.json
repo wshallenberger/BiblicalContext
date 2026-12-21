@@ -156,7 +156,8 @@
    "archaeology": [
     {
      "h": "Nehemiah’s wall",
-     "t": "Remains of a Persian-period wall in the City of David are debated."
+     "t": "Remains of a Persian-period wall in the City of David are debated.",
+     "src": "web-184694c894"
     },
     {
      "h": "Jerusalem’s gates",
@@ -234,7 +235,8 @@
    "timelineImmediate": "bsb-isaiah-63",
    "timelineBible": "bsbm-200f0bf5f6",
    "setting": "bsb-isaiah-62",
-   "custom": "bsb-2-kings-21"
+   "custom": "bsb-2-kings-21",
+   "audience": "web-87b1792733"
   }
  }
 }

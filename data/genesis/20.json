@@ -168,7 +168,8 @@
    "customs": [
     {
      "h": "The great sin",
-     "t": "Adultery, as ancient texts call it."
+     "t": "Adultery, as ancient texts call it.",
+     "src": "tobd-Sin"
     },
     {
      "h": "Silver for honor",
@@ -184,7 +185,8 @@
     },
     {
      "h": "Ugaritic texts",
-     "t": "Legal texts from Ugarit in Syria call adultery ‘the great sin.’"
+     "t": "Legal texts from Ugarit in Syria call adultery ‘the great sin.’",
+     "src": "web-4cd740dcd0"
     }
    ],
    "discussion": "Abraham feared there was “no fear of God in this place” (v.11), but he was wrong. Where have I assumed the worst about people and acted out of fear?",
@@ -274,7 +276,8 @@
    "audience": "tobd-GenesisBookof",
    "timelineImmediate": "bsb-genesis-21",
    "timelineBible": "bsbm-80da7df80c",
-   "setting": "bsb-genesis-20"
+   "setting": "bsb-genesis-20",
+   "custom": "bsb-leviticus-18"
   }
  }
 }
