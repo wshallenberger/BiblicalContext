@@ -196,7 +196,8 @@
    "archaeology": [
     {
      "h": "Ancient sundials",
-     "t": "Egyptian shadow clocks and step dials measured the hours."
+     "t": "Egyptian shadow clocks and step dials measured the hours.",
+     "src": "wiki-Sundial"
     },
     {
      "h": "Hezekiah’s seal",
@@ -272,7 +273,8 @@
    "audience": "tobd-IsaiahBookof",
    "timelineImmediate": "bsb-isaiah-39",
    "timelineBible": "bsbm-d57b94654c",
-   "setting": "bsbm-3bb292f234"
+   "setting": "bsbm-3bb292f234",
+   "custom": "bsb-2-kings-18"
   }
  }
 }

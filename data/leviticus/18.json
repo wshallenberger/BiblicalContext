@@ -204,7 +204,8 @@
    "history": [
     {
      "h": "Royal marriages",
-     "t": "Egyptian kings sometimes married sisters."
+     "t": "Egyptian kings sometimes married sisters.",
+     "src": "bsb-leviticus-18"
     },
     {
      "h": "Child sacrifice",
@@ -220,7 +221,8 @@
     },
     {
      "h": "I am the LORD",
-     "t": "The phrase ends many laws in these chapters."
+     "t": "The phrase ends many laws in these chapters.",
+     "src": "tobd-LordsPrayerthe"
     }
    ],
    "archaeology": [
@@ -313,7 +315,8 @@
    "audience": "tobd-LeviticusBookof",
    "timelineImmediate": "bsb-leviticus-19",
    "timelineBible": "bsbm-604bcb8d19",
-   "setting": "bsb-leviticus-18"
+   "setting": "bsb-leviticus-18",
+   "custom": "bsb-2-kings-16"
   }
  }
 }

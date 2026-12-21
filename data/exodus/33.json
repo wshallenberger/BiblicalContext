@@ -205,7 +205,8 @@
     },
     {
      "h": "Elijah’s cave",
-     "t": "A small chapel near the summit marks the traditional cave."
+     "t": "A small chapel near the summit marks the traditional cave.",
+     "src": "tobd-Elijah"
     }
    ],
    "discussion": "Moses would not go on without God’s Presence (v.15), even with the land promised. What good things would I accept without God, and what does it mean to want Him more?",
@@ -287,7 +288,8 @@
    "timelineImmediate": "bsb-exodus-34",
    "timelineBible": "bsbm-514e3c3e46",
    "setting": "bsb-exodus-33",
-   "audience": "bsbm-f671aba0c9"
+   "audience": "bsbm-f671aba0c9",
+   "custom": "bsb-1-kings-19"
   }
  }
 }

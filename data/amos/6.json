@@ -145,7 +145,8 @@
     },
     {
      "h": "Lo-debar and Karnaim",
-     "t": "Towns in Gilead and Bashan won by Jeroboam II."
+     "t": "Towns in Gilead and Bashan won by Jeroboam II.",
+     "src": "tobd-AshterothKarnaim"
     }
    ],
    "customs": [
@@ -273,7 +274,8 @@
    "audience": "tobd-AmosBookof",
    "timelineImmediate": "bsb-amos-7",
    "timelineBible": "bsbm-c465b2ca73",
-   "setting": "bsb-amos-6"
+   "setting": "bsb-amos-6",
+   "custom": "bsb-amos-6"
   }
  }
 }
