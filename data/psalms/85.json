@@ -143,14 +143,14 @@
     {
      "h": "Hard years after",
      "t": "Poor harvests and slow rebuilding.",
-     "src": "bsb-psalms-85"
+     "src": "bsbm-44dda8585b"
     }
    ],
    "customs": [
     {
      "h": "The kiss",
      "t": "A sign of welcome and reconciliation.",
-     "src": "tobd-KissKissofPeace"
+     "src": "bsb-luke-15"
     },
     {
      "h": "Harvest and blessing",
@@ -233,7 +233,7 @@
   },
   "src": {
    "author": "tobd-Korah",
-   "audience": "tobd-PsalmsBookof",
+   "audience": "bsb-psalms-85",
    "timelineImmediate": "bsb-psalms-86",
    "timelineBible": "bsbm-df54caa280",
    "setting": "bsb-psalms-85",
