@@ -205,12 +205,12 @@
     {
      "h": "Siege warfare",
      "t": "Babylon, like Assyria, took cities with ramps, rams and starvation.",
-     "src": "tobd-Warfare"
+     "src": "isbe-siege"
     },
     {
      "h": "The incense trade",
      "t": "Caravans from south Arabia supplied temple incense.",
-     "src": "tobd-Incense"
+     "src": "tobd-Frankincense"
     }
    ],
    "customs": [
@@ -329,7 +329,7 @@
    "credit": "Photo: Agus Santoso, CC BY-SA 3.0 / Wikimedia Commons"
   },
   "src": {
-   "author": "tobd-JeremiahBookof",
+   "author": "mix-922469cb25",
    "audience": "bsb-jeremiah-1",
    "timelineImmediate": "bsb-jeremiah-7",
    "timelineBible": "bsbm-9073e0ef31",
