@@ -207,14 +207,14 @@
     {
      "h": "Drinking Parties",
      "t": "Pagan feasts and festivals often involved drunkenness. Paul tells them to be filled with the Spirit instead.",
-     "src": "tobd-EphesiansLettertothe"
+     "src": "isbe-peter-the-first-epistle-of"
     }
    ],
    "customs": [
     {
      "h": "Head of the Household",
      "t": "The male head had legal authority over the family. Paul modifies it with love.",
-     "src": "tobd-Household"
+     "src": "isbe-husband"
     },
     {
      "h": "Singing",
@@ -303,8 +303,8 @@
    "audience": "tobd-EphesiansLettertothe",
    "timelineImmediate": "bsb-ephesians-6",
    "timelineBible": "bsbm-0d663d1525",
-   "setting": "tobd-Ephesus",
-   "custom": "tobd-Household"
+   "setting": "bsb-ephesians-5",
+   "custom": "wiki-Pater_familias"
   }
  }
 }

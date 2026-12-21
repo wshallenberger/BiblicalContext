@@ -131,7 +131,7 @@
     {
      "h": "Greek-reading Jews",
      "t": "The letter quotes the Old Testament in its Greek form (the Septuagint) almost every time. Some quotations, such as the one in 1:6, follow the Greek wording and not the Hebrew. This fits readers who read Greek, in a city where Jews used the Greek Bible.",
-     "src": "tobd-GreekLanguage"
+     "src": "isbe-hebrews-epistle-to-the"
     }
    ],
    "customs": [
@@ -143,7 +143,7 @@
     {
      "h": "Imprint",
      "t": "The Greek word charaktēr comes from the engraver's tool and the mark it leaves, as on a coin or seal. The Son is the exact representation of God's being (1:3).",
-     "src": "tobd-Seal"
+     "src": "isbe-express"
     }
    ],
    "archaeology": [
@@ -224,7 +224,7 @@
    "audience": "tobd-HebrewsLettertothe",
    "timelineImmediate": "bsb-hebrews-2",
    "timelineBible": "bsbm-c1d5484a7d",
-   "setting": "tobd-Jerusalem"
+   "setting": "bsb-hebrews-1"
   }
  }
 }

@@ -217,7 +217,7 @@
     {
      "h": "The fall of Jerusalem",
      "t": "The city wall was breached in July 586 BC, and the temple was burned in August.",
-     "src": "tobd-Jerusalem"
+     "src": "tobd-JeremiahPerson"
     },
     {
      "h": "Those left behind",
@@ -239,7 +239,7 @@
     {
      "h": "Gathering to hear a prophet",
      "t": "Exiles met in Ezekiel’s house and at their doors.",
-     "src": "tobd-ProphetsFalse"
+     "src": "bsbm-60b7005db3"
     }
    ],
    "archaeology": [
@@ -354,7 +354,7 @@
    "timelineImmediate": "bsb-ezekiel-34",
    "timelineBible": "bsbm-91b7e60c01",
    "setting": "bsb-ezekiel-33",
-   "custom": "bsb-ezra-7"
+   "custom": "bsbm-8b3d9ece36"
   }
  }
 }

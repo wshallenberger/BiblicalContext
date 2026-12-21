@@ -174,7 +174,7 @@
     {
      "h": "Night visions",
      "t": "Ancient sages claimed authority from dreams.",
-     "src": "tobd-VisionVisions"
+     "src": "bsb-job-4"
     }
    ],
    "customs": [
@@ -198,7 +198,7 @@
     {
      "h": "Wisdom texts",
      "t": "Edom and Arabia were known for wise sayings, as was Egypt.",
-     "src": "tobd-WisdomLiterature"
+     "src": "web-16363fa038"
     }
    ],
    "discussion": "Eliphaz is right that God is just, but wrong that Job’s suffering proves sin (v.7). When have I explained someone’s pain in a way that blamed them?",
@@ -276,8 +276,7 @@
    "audience": "tobd-JobBookof",
    "timelineImmediate": "bsb-job-5",
    "timelineBible": "bsbm-083019d27c",
-   "setting": "bsb-job-4",
-   "custom": "bsb-jeremiah-49"
+   "setting": "bsb-job-4"
   }
  }
 }

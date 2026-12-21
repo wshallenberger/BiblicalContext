@@ -283,7 +283,7 @@
         {
           "h": "The Door",
           "t": "A shepherd could lie across the pen's opening to guard it.",
-          "src": "tobd-Shepherd"
+          "src": "web-dc8887487f"
         }
       ],
       "archaeology": [
@@ -375,8 +375,8 @@
       "author": "tobd-JohnGospelof",
       "timelineImmediate": "bsb-john-9",
       "timelineBible": "bsb-ezekiel-34",
-      "setting": "tobd-JohnGospelof",
-      "custom": "tobd-Shepherd"
+      "setting": "bsb-john-10",
+      "custom": "web-dc8887487f"
     }
   }
 }

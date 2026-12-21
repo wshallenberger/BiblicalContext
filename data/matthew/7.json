@@ -279,7 +279,7 @@
         {
           "h": "Wandering Prophets",
           "t": "Preachers and would-be messiahs drew crowds in this era, so a test for false prophets mattered.",
-          "src": "tobd-ProphetsFalse"
+          "src": "tobd-Theudas"
         },
         {
           "h": "Teachers of the Law",
@@ -291,7 +291,7 @@
         {
           "h": "Narrow Gates",
           "t": "Walled towns had narrow gates, so the road through one was tight and easy to miss.",
-          "src": "tobd-Architecture"
+          "src": "web-23abe306ed"
         },
         {
           "h": "Winter Floods",
@@ -368,7 +368,7 @@
       "audience": "tobd-MatthewGospelof",
       "timelineImmediate": "bsbm-b6d6cf77c7",
       "timelineBible": "bsbm-1305e895ba",
-      "setting": "tobd-SeaofGalilee"
+      "setting": "isbe-sermon-on-the-mount"
     }
   }
 }

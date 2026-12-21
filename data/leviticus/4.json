@@ -230,7 +230,7 @@
     {
      "h": "Purification",
      "t": "Sin was seen as defiling God’s house, which needed cleansing.",
-     "src": "tobd-Purification"
+     "src": "tobd-LeviticusBookof"
     }
    ],
    "customs": [
@@ -254,7 +254,7 @@
     {
      "h": "Ash heaps",
      "t": "Ash layers mark sacrificial sites such as Mount Ebal.",
-     "src": "tobd-Agriculture"
+     "src": "wiki-Mount_Ebal_site"
     }
    ],
    "discussion": "Each sin offering ends, “and he will be forgiven.” Which of my sins do I find hardest to believe God has forgiven?",
@@ -327,7 +327,7 @@
    "timelineImmediate": "bsb-leviticus-5",
    "timelineBible": "bsbm-aa9a6befb5",
    "setting": "bsb-leviticus-4",
-   "custom": "bsb-numbers-15"
+   "custom": "tobd-LeviticusBookof"
   }
  }
 }

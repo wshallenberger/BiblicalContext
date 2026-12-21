@@ -118,7 +118,7 @@
         {
           "h": "Corinth’s Bronze",
           "t": "Corinthian bronze was a luxury product, and the city produced mirrors.",
-          "src": "tobd-Corinth"
+          "src": "isbe-gate-the-beautiful"
         },
         {
           "h": "The Poem’s Setting",
@@ -222,8 +222,8 @@
       "audience": "isbe-corinthians-first-epistle-to-the",
       "timelineImmediate": "bsb-1-corinthians-14",
       "timelineBible": "bsbm-18f821f2a1",
-      "custom": "tobd-Corinth",
-      "setting": "tobd-Corinth"
+      "custom": "tobd-Glass",
+      "setting": "bsbm-982cd8a8ba"
     }
   }
 }
