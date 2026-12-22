@@ -5,7 +5,9 @@
  * journey, pins the kings, prophets and people, and shows five things beside the map:
  * the status of Israel, the world power, kings, prophets and places (plus what was being written).
  *
- * data/map-periods.json (built by tools/build_map_periods.py, outside the repo). Borders are rough estimates.
+ * data/map-periods.json (built by tools/build_map_periods.py, outside the repo). Borders come from Cliopatria
+ * (Seshat Global History Databank) for one sample year per period; places from OpenBible.info and Pleiades.
+ * Each period also says how sure its route is (rq), notes debated dates (dn), and gives its border year (bn).
  * Uses the main map (mapMain) from app.js; adds its own sources and layers (mtt-*) and hides the photo pins while on.
  */
 (function () {
@@ -57,17 +59,23 @@
     var pn = $('mttPanel'), p = data.periods[cur]; if (!pn || !p) return;
     var rows = ROWS.map(function (r) {
       var v = p[r[0]]; if (!v) return '';
-      return '<div class="mtt-row" style="--c:' + r[2] + '"><p class="mtt-rl">' + r[1] + '</p><p class="mtt-rh">' + esc(v[0]) + '</p><p class="mtt-rd">' + esc(v[1]) + '</p></div>';
+      var extra = (r[0] === 'journey' && p.rq) ? '<p class="mtt-rq">' + esc(p.rq) + '</p>' : '';
+      return '<div class="mtt-row" style="--c:' + r[2] + '"><p class="mtt-rl">' + r[1] + '</p><p class="mtt-rh">' + esc(v[0]) + '</p><p class="mtt-rd">' + esc(v[1]) + '</p>' + extra + '</div>';
     }).join('');
+    var notes = (p.dn ? '<p class="mtt-dn">' + esc(p.dn) + '</p>' : '') +
+      '<p class="mtt-note">' + esc(p.bn || 'Borders are estimates.') + (data.credit ? ' <span class="mtt-cr">' + esc(data.credit) + '</span>' : '') + '</p>';
     pn.innerHTML = '<div class="mtt-ph"><div><p class="mtt-pd">' + yr(p.a) + ' to ' + yr(p.b) + '</p><h3>' + esc(p.n) + '</h3></div>' +
       '<button type="button" class="mtt-more" id="mttMore" aria-expanded="' + open + '">' + (open ? 'Less' : 'More') + '</button></div>' +
-      '<div class="mtt-rows">' + rows + '</div><p class="mtt-note">Borders are rough estimates.</p>';
+      '<div class="mtt-rows">' + rows + '</div>' + notes;
     pn.classList.toggle('open', open);
   }
 
   // ----- the map layers for one period -----
   function geo(p) {
-    var ter = { type: 'FeatureCollection', features: p.ter.map(function (t) { var ring = t.poly.slice(); ring.push(ring[0]); return { type: 'Feature', properties: { c: t.c }, geometry: { type: 'Polygon', coordinates: [ring] } }; }) };
+    var ter = { type: 'FeatureCollection', features: p.ter.map(function (t) {
+      if (t.g) return { type: 'Feature', properties: { c: t.c }, geometry: { type: 'MultiPolygon', coordinates: t.g } };
+      var ring = t.poly.slice(); ring.push(ring[0]); return { type: 'Feature', properties: { c: t.c }, geometry: { type: 'Polygon', coordinates: [ring] } };
+    }) };
     var rt = { type: 'FeatureCollection', features: p.routes.map(function (r) {
       var pts = r.pts, line = [pts[0]];
       for (var i = 1; i < pts.length; i++) {
@@ -89,6 +97,7 @@
     if (!m.hasImage('story-arrow') && typeof mapArrowImage === 'function') { try { m.addImage('story-arrow', mapArrowImage()); } catch (e) {} }
     m.addLayer({ id: 'mtt-rt-casing', type: 'line', source: 'mtt-rt', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#fffaf0', 'line-width': 6, 'line-opacity': 0.8 } }, firstSym);
     m.addLayer({ id: 'mtt-rt-line', type: 'line', source: 'mtt-rt', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': ['get', 'c'], 'line-width': 3, 'line-dasharray': [2, 1.4] } }, firstSym);
+    m.on('moveend', declutter);
     m.addLayer({ id: 'mtt-rt-arrows', type: 'symbol', source: 'mtt-rt', layout: { 'symbol-placement': 'line', 'symbol-spacing': 90, 'icon-image': 'story-arrow', 'icon-size': 0.6, 'icon-allow-overlap': true, 'icon-ignore-placement': true } }, firstSym);
   }
   function setVis(show) {
@@ -102,7 +111,32 @@
     if (!show) hidden = {};
   }
   function clearMarks() { marks.forEach(function (mk) { mk.remove(); }); marks = []; }
-  function addMark(el, ll, anchor) { var mk = new maplibregl.Marker({ element: el, anchor: anchor || 'center' }).setLngLat(ll).addTo(mapMain); marks.push(mk); }
+  function addMark(el, ll, anchor) { var mk = new maplibregl.Marker({ element: el, anchor: anchor || 'center' }).setLngLat(ll).addTo(mapMain); marks.push(mk); return mk; }
+  // r314: keep pin names from sitting on top of each other. Names sit to the right of their dots; going down the map,
+  // any name that would overlap one above it is nudged down just below it. The dots stay where the places are.
+  function declutter() {
+    if (!on || !mapMain) return;
+    var items = marks.filter(function (mk) { return mk._pin; }).map(function (mk) {
+      var sp = mk.getElement().querySelector('span'), pt = mapMain.project(mk.getLngLat());
+      sp.style.transform = '';
+      return { sp: sp, x: pt.x + 8, y: pt.y - sp.offsetHeight / 2, w: sp.offsetWidth, h: sp.offsetHeight, dy: 0 };
+    });
+    items.sort(function (a, b) { return a.y - b.y || a.x - b.x; });
+    var done = [];
+    items.forEach(function (it) {
+      for (var pass = 0; pass < 8; pass++) {
+        var hit = null;
+        for (var k = 0; k < done.length; k++) {
+          var o = done[k], top = it.y + it.dy;
+          if (it.x < o.x + o.w + 6 && it.x + it.w + 6 > o.x && top < o.y + o.dy + o.h && top + it.h > o.y + o.dy) { hit = o; break; }
+        }
+        if (!hit) break;
+        it.dy = hit.y + hit.dy + hit.h + 2 - it.y;
+      }
+      if (it.dy) it.sp.style.transform = 'translateY(' + Math.round(it.dy) + 'px)';
+      done.push(it);
+    });
+  }
   function show(i, fly) {
     if (!data || !mapMain) return;
     cur = Math.max(0, Math.min(data.periods.length - 1, i)); save(KEY_P, String(cur));
@@ -112,17 +146,20 @@
     mapMain.getSource('mtt-rt').setData(g.rt);
     clearMarks();
     p.ter.forEach(function (t) {
+      if (t.nolab || !t.lab || t.lab.length < 2) return;
       var el = document.createElement('div'); el.className = 'mtt-mk mtt-tl'; el.style.setProperty('--c', t.c);
       el.innerHTML = '<b>' + esc(t.n) + '</b>' + (t.s ? '<small>' + esc(t.s) + '</small>' : '');
-      addMark(el, t.lab);
+      if (t.al === 'right') el.classList.add('mtt-tr');
+      addMark(el, t.lab, t.al === 'right' ? 'right' : 'center');
     });
     p.pins.forEach(function (q) {
       var el = document.createElement('div'); el.className = 'mtt-mk mtt-pin k-' + q.k;
       el.innerHTML = '<i></i><span><b>' + esc(q.n) + '</b>' + (q.s ? '<small>' + esc(q.s) + '</small>' : '') + '</span>';
-      addMark(el, q.ll, 'left');
+      addMark(el, q.ll, 'left')._pin = true;
     });
     drawChips(); drawPanel();
     if (fly !== false) frame(p);
+    requestAnimationFrame(declutter);
   }
   function frame(p) {
     var v = p.view, wrap = document.querySelector('#screen-map .map-wrap'), dock = $('mapDock'), pn = $('mttPanel');

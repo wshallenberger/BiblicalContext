@@ -5060,9 +5060,16 @@
   .mtt-rh{ margin:1px 0 0; font:600 15px/1.3 'Literata',serif; }
   .mtt-rd{ margin:2px 0 0; font-size:12.5px; line-height:1.45; color:#5f5a4d; }
   .mtt-note{ margin:6px 0 0; font-size:11px; color:#8b8473; }
+  /* r314: how sure the route is, debated dates, and where the borders come from */
+  .mtt-rq{ margin:4px 0 0; font:italic 11.5px/1.4 'IBM Plex Sans',sans-serif; color:#7a6a4a; }
+  .mtt-dn{ margin:8px 0 0; padding:7px 9px; border-radius:8px; background:rgba(138,109,11,.08); font-size:11.5px; line-height:1.45; color:#5f5a4d; }
+  .mtt-cr{ display:block; margin-top:3px; font-size:10px; line-height:1.4; color:#9a9381; }
+  html[data-theme="dark"] .mtt-rq, html[data-theme="dark"] .mtt-dn, html[data-theme="dark"] .mtt-note, html[data-theme="dark"] .mtt-cr{ color:var(--parchment-dim); }
+  html[data-theme="dark"] .mtt-dn{ background:rgba(255,255,255,.06); }
   .mtt-tl{ pointer-events:none; text-align:center; color:var(--c); text-shadow:0 0 3px #f7f0de, 0 0 6px #f7f0de; }
   .mtt-tl b{ display:block; font:600 15px 'Literata',serif; letter-spacing:.14em; }
   .mtt-tl small{ display:block; font:500 11px 'IBM Plex Sans',sans-serif; letter-spacing:0; }
+  .mtt-tl.mtt-tr{ text-align:right; }
   .mtt-pin{ display:flex; align-items:center; gap:6px; pointer-events:none; }
   .mtt-pin i{ flex:none; width:11px; height:11px; border-radius:50%; border:2.5px solid #fffaf0; box-shadow:0 1px 3px rgba(0,0,0,.3); background:#2b2a26; margin-left:-7px; }
   .mtt-pin.k-king i{ background:#8a6d0b; } .mtt-pin.k-prophet i{ background:#6a4a7a; } .mtt-pin.k-person i{ background:#3f7a5a; } .mtt-pin.k-place i{ background:#4d4739; }
@@ -5081,10 +5088,10 @@
     .mtt-rows{ display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); column-gap:10px; }
     .mtt-row{ padding:6px 0 6px 9px; }
     .mtt-rh{ font-size:13.5px; }
-    .mtt-rd, .mtt-note{ display:none; }
+    .mtt-rd, .mtt-note, .mtt-rq, .mtt-dn{ display:none; }
     .mtt-row[style*="9b4a3c"], .mtt-row[style*="4a5a8a"]{ display:none; }
     .mtt-panel.open .mtt-rows{ display:block; }
-    .mtt-panel.open .mtt-rd, .mtt-panel.open .mtt-note, .mtt-panel.open .mtt-row{ display:block; }
+    .mtt-panel.open .mtt-rd, .mtt-panel.open .mtt-note, .mtt-panel.open .mtt-row, .mtt-panel.open .mtt-rq, .mtt-panel.open .mtt-dn{ display:block; }
     .mtt-chip{ min-width:76px; }
     .mtt-mode .mtt-lg{ display:none; } .mtt-mode .mtt-sm{ display:inline; }
     .mtt-pin small{ display:none; }
