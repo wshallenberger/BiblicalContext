@@ -5031,6 +5031,21 @@
   .phone.wide #screen-genealogy .st-wrap{ padding-top:8px; }
   #screen-timeline #tlHead .tl-ttl, #screen-genealogy .ge-head .tl-ttl{ align-self:start; min-height:31px; display:flex; flex-direction:column; justify-content:center; }
   #screen-timeline #tlHead .tl-views, #screen-timeline #tlHead .tl-zoomwrap, #screen-genealogy .ge-head .tl-views, #screen-genealogy .ge-head .tl-zoomwrap{ align-self:start; }
+  /* r307: Glossary books as small tiles: each book faces you, a little tilted, with its full name on the cover */
+  .gl-tiles{ display:grid; grid-template-columns:repeat(auto-fill, minmax(104px, 1fr)); gap:12px; padding:2px 0 6px; }
+  .gl-tile{ display:flex; flex-direction:column; align-items:center; gap:10px; min-width:0; padding:18px 6px 12px; border:1px solid var(--line); border-radius:14px; background:var(--ink-raised); cursor:pointer; color:var(--parchment-dim); box-shadow:0 3px 10px rgba(var(--shadow-rgb, 80,62,25), .07); transition:transform .18s var(--m-ease, ease), box-shadow .18s; perspective:320px; }
+  .gl-tile:hover{ transform:translateY(-2px); box-shadow:0 7px 16px rgba(var(--shadow-rgb, 80,62,25), .13); }
+  .gl-tile:focus-visible{ outline:2px solid var(--gold); outline-offset:2px; }
+  .gl-cov{ position:relative; display:flex; align-items:center; justify-content:center; width:86px; height:110px; box-sizing:border-box; padding:8px 4px 8px 11px; border-radius:3px 7px 7px 3px; background:linear-gradient(150deg, rgba(255,255,255,.15), rgba(0,0,0,.16)), var(--bk); box-shadow:4px 6px 10px rgba(50,38,18,.28); transform:rotateY(-16deg) rotateZ(-3deg); transition:transform .2s var(--m-ease, ease); }
+  .gl-tile:hover .gl-cov{ transform:rotateY(-8deg) rotateZ(-1.5deg); }
+  .gl-cov::before{ content:''; position:absolute; left:0; top:0; bottom:0; width:7px; border-radius:3px 0 0 3px; background:rgba(0,0,0,.26); }
+  .gl-cov::after{ content:''; position:absolute; right:-4px; top:3px; bottom:3px; width:4px; border-radius:0 2px 2px 0; background:repeating-linear-gradient(180deg, #f3ead2 0 2px, #d8cba9 2px 3px); }
+  .gl-cvt{ position:relative; z-index:1; display:block; width:100%; text-align:center; font:600 12.5px/1.2 'Literata',serif; color:#fff3d6; text-shadow:0 1px 1px rgba(0,0,0,.3); overflow-wrap:normal; word-break:keep-all; hyphens:none; }
+  .gl-cov.s .gl-cvt{ font-size:11.5px; letter-spacing:-.01em; }
+  .gl-cov.xs .gl-cvt{ font-size:10px; letter-spacing:-.02em; line-height:1.15; }
+  html[data-theme="dark"] .gl-cov::after{ background:repeating-linear-gradient(180deg, #b9ae93 0 2px, #8f8670 2px 3px); }
+  .gl-tn{ font:500 11.5px 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); }
+  @media (min-width:600px){ .gl-tiles{ grid-template-columns:repeat(auto-fill, minmax(118px, 1fr)); gap:14px; } }
   /* r306: glossary book titles keep the tails of g, y and p (the line was cut at the font's own height) */
   #screen-glossary .gl-bt{ line-height:1.3 !important; overflow:visible; }
   /* r306: the section label (Read, Study, Visualize) is gone, so the top bars no longer keep room for it */

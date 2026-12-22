@@ -95,23 +95,21 @@
   // ---------- landing: the bookshelf ----------
   var OFFS = [[0, 6], [5, 0], [2, 3], [6, 1], [0, 5], [4, 2], [1, 6], [5, 0], [0, 4]];     // small left/right nudges so each pile looks hand-stacked
   function stackCount() { return 2; }     // always two piles, however wide the window is
+  // r307: the shelf is a grid of small book tiles: each book faces you, slightly tilted, with its full name on the cover
   function shelfHtml() {
-    var cols = stackCount(), list = DATA.s, per = Math.ceil(list.length / cols), out = '<div class="gl-stacks" data-cols="' + cols + '">';
-    for (var c = 0; c < cols; c++) {
-      var books = list.slice(c * per, (c + 1) * per); if (!books.length) continue;
-      out += '<div class="gl-stack">';
-      books.forEach(function (s, i) {
-        var lab = SPINE[s.k] || s.n, o = OFFS[(i + c * 3) % OFFS.length];
-        out += '<button type="button" class="gl-book' + (lab.length > 10 ? ' long' : '') + '" data-gl="shelf" data-k="' + s.k + '" style="--bk:' + s.c + ';--ml:' + o[0] + 'px;--mr:' + o[1] + 'px" aria-label="' + esc(s.n) + ', ' + LIST[s.k].length + ' entries"><span class="gl-bt">' + esc(lab) + '</span><span class="gl-bn">' + LIST[s.k].length + '</span></button>';
-      });
-      out += '<div class="gl-plank"></div></div>';
-    }
+    var out = '<div class="gl-tiles">';
+    DATA.s.forEach(function (s) {
+      var n = s.n, wl = Math.max.apply(null, n.split(/\s+/).map(function (w) { return w.length; })), sz = wl >= 10 ? 'xs' : wl >= 8 || n.length > 16 ? 's' : '';   // size by the longest word, so no word is ever split
+      out += '<button type="button" class="gl-tile" role="listitem" data-gl="shelf" data-k="' + s.k + '" style="--bk:' + s.c + '" aria-label="' + esc(n) + ', ' + LIST[s.k].length + ' entries">' +
+        '<span class="gl-cov' + (sz ? ' ' + sz : '') + '" aria-hidden="true"><span class="gl-cvt">' + esc(n) + '</span></span>' +
+        '<span class="gl-tn">' + LIST[s.k].length.toLocaleString() + (LIST[s.k].length === 1 ? ' entry' : ' entries') + '</span></button>';
+    });
     return out + '</div>';
   }
   var TRY = ['sin', 'passover', 'pharisees', 'the-sower', 'agape', 'love'];
   function renderHome() {
     var total = DATA.e.length;
-    var h = '<p class="cmx-kick">Study</p><h2 class="cmx-h lead">Glossary</h2><p class="gl-sub">' + total.toLocaleString() + ' entries about the people, places, teachings and words of ' + esc(typeof booksHeld === 'function' ? booksHeld() : 'the New Testament') + '. Pick a book from the shelf, search, or browse A–Z.</p>' +
+    var h = '<p class="cmx-kick">Study</p><h2 class="cmx-h lead">Glossary</h2><p class="gl-sub">' + total.toLocaleString() + ' entries about the people, places, teachings and words of ' + esc(typeof booksHeld === 'function' ? booksHeld() : 'the New Testament') + '. Pick a book, search, or browse A–Z.</p>' +
       '<div class="gl-bar"><label class="gl-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><input id="glQ" type="search" placeholder="Search the glossary" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Search the glossary" value="' + esc(st.q) + '"></label>' +
       '<button type="button" class="gl-az" data-gl="az">A–Z</button></div><div id="glBody"></div>';
     $('glMain').innerHTML = h;
