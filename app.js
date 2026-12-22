@@ -1664,11 +1664,13 @@ function tlThreadsFit() {
 
 // ----- Year by Year: lanes of time, scrubbed with one gold line in the middle -----
 const tlFmtYear = y => (y < 0 ? (-y) + ' BC' : 'AD ' + Math.max(1, y));
-const YB_FROM = -2400, YB_TO = 220, YB_ROW = 26, YB_RULER = 26, YB_GAP = 7;
+const YB_FROM = -2400, YB_TO = 220, YB_RULER = 26, YB_GAP = 7;
+let YB_ROW = 26, YB_FS = 11;   // r311: on a wide screen the five lanes get taller rows and bigger names (set in ybDraw)
 const YB_DRAG = 2; // the lanes slide this many pixels for each pixel the gold line is dragged
-const YB_NAMES = { israel: 'Israel', kings: 'Kings', powers: 'World powers', prophets: 'Prophets', figures: 'People', place: 'Places', theme: 'Themes', style: 'Writing', authors: 'Authors', church: 'The church' };
-const YB_DEF = ['israel', 'kings', 'powers', 'prophets', 'figures'];
-const YB_MAXR = 3; // never more than three bars stacked in one lane; a fourth is folded into its neighbour
+const YB_NAMES = { israel: 'Status of Israel', kings: 'Kings', powers: 'World power', prophets: 'Prophets', figures: 'People', place: 'Places', theme: 'Themes', style: 'Writing', authors: 'Authors', church: 'The church' };
+const YB_DEF = ['israel', 'powers', 'kings', 'prophets', 'place'];   // r311: the five that matter most, in this order (William)
+const YB_ORDER = ['israel', 'powers', 'kings', 'prophets', 'place', 'figures', 'authors', 'style', 'theme', 'church'];
+const YB_MAXR = 2; // r311: never more than two lines in one lane; a third is folded into its neighbour
 const YB_KROW = { '#8c4646': 0, '#4d5f8f': 1 }; // Kings: north on the top row, south on the bottom row, the united kingdom across both
 // each era gets a fair share of the little "you are here" bar, like the Overview
 const YB_ERAS = [['begin', -2400, -2100, .04], ['patriarchs', -2100, -1526, .09], ['exodus', -1526, -1406, .08], ['land', -1406, -1050, .10], ['kings', -1050, -605, .20], ['exile', -605, -430, .10], ['between', -430, -5, .09], ['jesus', -5, 30, .13], ['church', 30, 120, .13], ['future', 120, 220, .04]];
@@ -1676,7 +1678,7 @@ const YB_JUMPS = [['Abraham', -1950], ['Exodus', -1446], ['David', -1000], ['Exi
 let ybOn = YB_DEF.slice(), ybNowOpen = null, ybM = null, ybEls = [], ybLanesNow = [], ybLN = [], ybAuto = true;
 tlZ.lanes = 1; tlYear = 27;
 try {
-  const a = JSON.parse(localStorage.getItem('vi_yb_lanes') || 'null'); if (Array.isArray(a) && a.length) ybOn = a;
+  const a = JSON.parse(localStorage.getItem('vi_yb_lanes2') || 'null'); if (Array.isArray(a) && a.length) ybOn = a;   // r311: new key, so everyone starts on the new five
   const z = Number(localStorage.getItem('vi_yb_z')); if (z > 0.05 && z < 40) tlZ.lanes = z;
   const yy = localStorage.getItem('vi_yb_year'); if (yy !== null && isFinite(Number(yy))) tlYear = Number(yy);
   const nw = localStorage.getItem('vi_yb_now2'); if (nw === '0' || nw === '1') ybNowOpen = nw === '1';
@@ -1703,17 +1705,17 @@ function ybGo(y, smooth) {
 const ybMeasure = (() => { let c = null; const cache = {}; return t => { if (cache[t] != null) return cache[t]; try { c = c || document.createElement('canvas').getContext('2d'); c.font = "600 11px 'IBM Plex Sans', sans-serif"; cache[t] = c.measureText(t).width * 1.04; } catch (e) { cache[t] = t.length * 6.4; } return cache[t]; }; })();
 // text goes in the bar nearly always: full size if it fits, a smaller size if it must, a clipped start when very narrow
 function ybFit(label, w, badge) {
-  const avail = w - 10 - (badge ? 16 : 0), m = ybMeasure(label);
+  const avail = w - 10 - (badge ? 16 : 0), m = ybMeasure(label) * YB_FS / 11;
   if (avail <= 0) return null;
-  if (m <= avail) return { fs: 11, m };
-  const fs = Math.floor(11 * avail / m * 2) / 2;
-  if (fs >= 8) return { fs, m: m * fs / 11 };
+  if (m <= avail) return { fs: YB_FS, m };
+  const fs = Math.floor(YB_FS * avail / m * 2) / 2;
+  if (fs >= 8) return { fs, m: m * fs / YB_FS };
   return avail >= 34 ? { fs: 8, m: avail, cut: true } : null;
 }
 function ybSubDraw() {
   const box = tlEl('tlYSub'); if (!box || !TL || !TL.lanes) return;
   const was = tlEl('ybPop'), wasOpen = !!(was && !was.hidden);
-  const chips = TL.lanes.lanes.map(l => `<button type="button" class="th-chip${ybOn.includes(l.id) ? ' on' : ''}" data-yl="${l.id}" data-yid="${l.id}" style="--c:${l.color}"><i></i>${escHtml(YB_NAMES[l.id] || l.short)}</button>`).join('');
+  const chips = TL.lanes.lanes.slice().sort((p, q) => YB_ORDER.indexOf(p.id) - YB_ORDER.indexOf(q.id)).map(l => `<button type="button" class="th-chip${ybOn.includes(l.id) ? ' on' : ''}" data-yl="${l.id}" data-yid="${l.id}" style="--c:${l.color}"><i></i>${escHtml(YB_NAMES[l.id] || l.short)}</button>`).join('');
   box.innerHTML = `<div class="ys-chips" role="group" aria-label="Lanes to show">${chips}</div>` +
     `<button type="button" class="th-chip ys-lbtn" id="ybLbtn" aria-expanded="${wasOpen}" aria-haspopup="true">Lanes <u>${ybOn.length}</u> <em>&#9662;</em></button>` +
     `<button type="button" class="ys-more" id="ybLanesBtn" aria-expanded="${wasOpen}" aria-label="More lane options">&#8943;</button>` +
@@ -1724,6 +1726,7 @@ function ybDraw(cy) {
   const sc = tlEl('ybScroll'), inner = tlEl('ybInner');
   if (!sc || !inner || !TL || !TL.lanes) return;
   const M = ybMet(); if (M.vw < 80) return;
+  YB_ROW = M.vw >= 760 ? 36 : 26; YB_FS = M.vw >= 760 ? 12.5 : 11; inner.classList.toggle('yb-big', M.vw >= 760);
   tlZ.lanes = Math.max(M.lo, Math.min(M.hi, tlZ.lanes));
   const ppy = M.def * tlZ.lanes, { G, P } = M;
   ybM = { ppy, G, P, vw: M.vw, def: M.def, phX: G + P };
@@ -1732,9 +1735,9 @@ function ybDraw(cy) {
   const sl0 = Math.round((Math.max(YB_FROM, Math.min(YB_TO, cy)) - YB_FROM) * ppy);
   ybLN = []; ybLanesNow = [];
   // 1. work out each lane: which blocks show at this zoom, which row each one sits on
-  D.lanes.filter(l => ybOn.includes(l.id)).forEach(ln => {
+  D.lanes.filter(l => ybOn.includes(l.id)).sort((p, q) => YB_ORDER.indexOf(p.id) - YB_ORDER.indexOf(q.id)).forEach(ln => {
     const kings = ln.id === 'kings', maxR = kings ? 2 : YB_MAXR, rowEnd = new Array(maxR).fill(-1e9), lastOf = new Array(maxR).fill(null), placed = [];
-    const vis = ln.items.filter(it => (it.z == null || ppy >= it.z) && (it.zx == null || ppy < it.zx)).sort((p, q) => p.a - q.a || q.b - p.b);
+    const vis = ln.items.filter(it => (it.z == null || ppy >= it.z) && (it.zx == null || ppy < it.zx) && !it.reg).sort((p, q) => p.a - q.a || q.b - p.b);   // r311: regional powers (reg) stay out of the World power lane
     vis.forEach(it => {
       const x0 = X(it.a), w = Math.max(5, (it.b - it.a) * ppy);
       let r, span = 1;
@@ -1770,7 +1773,7 @@ function ybDraw(cy) {
     });
     bands += `<div class="yb-band${on ? '' : ' idle'}" data-ln="${L.id}" style="top:${y}px;height:${h}px;width:${W}px;--c:${ln.color}">${bars}</div>`;
     names += `<div class="yb-nm${on ? '' : ' idle'}" data-ln="${L.id}" style="top:${y}px;height:${h}px;--c:${ln.color}"><b>${escHtml(YB_NAMES[ln.id] || ln.short)}</b>${ln.id === 'kings' ? '<em><span><s style="background:#8c4646"></s>North</span> <span><s style="background:#4d5f8f"></s>South</span></em>' : ''}</div>`;
-    ybLanesNow.push({ id: ln.id, name: YB_NAMES[ln.id] || ln.short, color: ln.color, items: ln.items });
+    ybLanesNow.push({ id: ln.id, name: YB_NAMES[ln.id] || ln.short, color: ln.color, items: ln.items.filter(it => !it.reg) });
     y += h + YB_GAP;
   });
   const total = y + 4, step = ppy >= 8 ? 10 : ppy >= 3.4 ? 25 : ppy >= 1.6 ? 50 : ppy >= 0.7 ? 100 : 200;
@@ -1875,7 +1878,7 @@ function ybToggleLane(id) {
   if (id === '*reset') ybOn = YB_DEF.slice();
   else { const i = ybOn.indexOf(id); if (i >= 0) { if (ybOn.length > 1) ybOn.splice(i, 1); } else ybOn.push(id); }
   ybOn = TL.lanes.lanes.map(l => l.id).filter(x => ybOn.includes(x));
-  tlSave('vi_yb_lanes', JSON.stringify(ybOn));
+  tlSave('vi_yb_lanes2', JSON.stringify(ybOn));
   document.querySelectorAll('#tlYSub [data-yid]').forEach(b => b.classList.toggle('on', ybOn.includes(b.dataset.yid)));
   ybDraw(ybYear());
 }
