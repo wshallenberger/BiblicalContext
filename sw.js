@@ -5,7 +5,7 @@
  *   - Data (chapters, commentary, timeline, ...) is served from the phone's saved copy first and refreshed in the background.
  *   - ESV and NLT text (/api/...) is NEVER saved: the publishers do not allow it, so those versions need a connection.
  */
-const VER = 'r317';
+const VER = 'r318';
 const SHELL = 'vi-shell-' + VER;
 const DATA = 'vi-data';                     // chapters and pictures; survives updates; this is what "Download for offline use" fills
 const CDN = ['fonts.googleapis.com', 'fonts.gstatic.com', 'unpkg.com'];
@@ -87,6 +87,16 @@ async function staleWhileRevalidate(req) {
   return res || Response.error();
 }
 
+// r318: painted map tiles never change (a new painting gets a new folder), so a saved tile is used as it is
+const TILES = 'vi-tiles-1';
+async function tileFirst(req) {
+  const c = await caches.open(TILES);
+  const hit = await c.match(req);
+  if (hit) return hit;
+  const res = await fetch(req);
+  if (res && res.ok) c.put(req, res.clone());
+  return res;
+}
 self.addEventListener('fetch', e => {
   if (MOVED) return;
   const req = e.request;
@@ -100,6 +110,7 @@ self.addEventListener('fetch', e => {
       if (/\.(json|jpg|jpeg|png|webp|svg)$/.test(p) && p.indexOf('registry.json') < 0 && p.indexOf('offline-files.json') < 0) { e.respondWith(freshAndStore(req)); }
       return;
     }
+    if (p.indexOf('/tiles/') >= 0) { e.respondWith(tileFirst(req)); return; }
     if (/registry\.json$/.test(p) || /offline-files\.json$/.test(p)) { e.respondWith(networkFirst(req, 4000)); return; }   // lists that must be current
     const shell = req.mode === 'navigate' || /\.(html|js|webmanifest)$/.test(p) || /\/$/.test(p);
     e.respondWith(shell ? shellFirst(req) : staleWhileRevalidate(req));

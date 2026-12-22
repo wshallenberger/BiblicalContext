@@ -5316,6 +5316,11 @@ function mapWireFilters() {
     el.addEventListener('input', () => { if (mapWireFilters.raf) return; mapWireFilters.raf = requestAnimationFrame(() => { mapWireFilters.raf = 0; mapApplyRange(false); }); });
     el.addEventListener('change', () => mapApplyRange(true));
   });
+  mapEl('mapLook').addEventListener('click', ev => {
+    const b = ev.target.closest('button[data-l]'); if (!b) return;
+    setMapLook(b.dataset.l);
+  });
+  setMapLook(mapLook);
   mapEl('mapPins').addEventListener('click', ev => {
     const b = ev.target.closest('[data-p]'); if (!b) return;
     mapPins = b.dataset.p === 'dots' ? 'dots' : 'photos';
@@ -5658,7 +5663,7 @@ function natureStyle(st) {
       l.paint = Object.assign({}, l.paint, { 'fill-color': colorFor(id) }); delete l.paint['fill-pattern']; delete l.paint['fill-outline-color'];
     }
     if (sl === 'water' && l.type === 'fill') { l.paint = Object.assign({}, l.paint, { 'fill-color': '#a9cad8' }); delete l.paint['fill-pattern']; }
-    if (sl === 'waterway' && l.type === 'line') { l.paint = Object.assign({}, l.paint, { 'line-color': '#93b9c9' }); }
+    if (sl === 'waterway' && l.type === 'line') { l.paint = Object.assign({}, l.paint, { 'line-color': '#93b9c9' }); l.layout = Object.assign({}, l.layout, { visibility: mapLook === 'painted' ? 'none' : 'visible' }); }
     if (l.type === 'symbol') {
       l.paint = Object.assign({}, l.paint, sl === 'water_name' ? { 'text-color': '#4c7b8f', 'text-halo-color': 'rgba(239,232,212,.85)' } : { 'text-color': '#5c5036', 'text-halo-color': 'rgba(239,232,212,.9)' });
     }
@@ -5667,9 +5672,45 @@ function natureStyle(st) {
   // hillshade goes right after the last fill (land and water) and before any lines or labels
   let at = -1; out.forEach((l, i) => { if (l.type === 'fill' || l.type === 'background' || l.type === 'raster') at = i; });
   st.sources = Object.assign({}, st.sources, { 'nature-dem': { type: 'raster-dem', tiles: [MAP_DEM_TILES], encoding: 'terrarium', tileSize: 256, maxzoom: 14, attribution: 'Terrain: AWS/Mapzen' } });
-  out.splice(at + 1, 0, { id: 'nature-hillshade', type: 'hillshade', source: 'nature-dem', paint: { 'hillshade-exaggeration': 0.7, 'hillshade-shadow-color': '#6a5a3a', 'hillshade-highlight-color': '#fff8e4', 'hillshade-accent-color': '#8a7650', 'hillshade-illumination-direction': 335 } });
+  // r318: our own painted map, one source per detail level, each only where it was painted; it sits under the hillshade,
+  // which is switched off while it shows (the tiles have their own shading), so every overlay stays on top of it
+  const pt = paintedLayers(st);
+  out.splice(at + 1, 0, ...pt);
+  at += pt.length;
+  out.splice(at + 1, 0, { id: 'nature-hillshade', type: 'hillshade', source: 'nature-dem', layout: { visibility: mapLook === 'painted' ? 'none' : 'visible' }, paint: { 'hillshade-exaggeration': 0.7, 'hillshade-shadow-color': '#6a5a3a', 'hillshade-highlight-color': '#fff8e4', 'hillshade-accent-color': '#8a7650', 'hillshade-illumination-direction': 335 } });
   st.layers = out;
   return st;
+}
+// ---------- r318: the painted map (tiles/painted, made by /home/claude/painted/paint.py outside the repo) ----------
+// [first zoom, last zoom, [west, south, east, north]]: each level was painted only over its own area
+const PAINT_LEVELS = [[3, 6, [-12, 4, 72, 50]], [7, 7, [6, 10, 64, 46]], [8, 8, [8, 12, 62, 44]], [9, 9, [19, 23, 51, 42.5]], [10, 10, [30.5, 27.3, 39.2, 35.2]], [11, 11, [33.9, 29.3, 36.9, 33.6]], [12, 12, [34.75, 31.35, 35.65, 32.95]]];
+let mapLook = 'painted';
+try { if (localStorage.getItem('vi_map_look') === 'classic') mapLook = 'classic'; } catch (e) { /* ignore */ }
+function paintedLayers(st) {
+  const base = location.href.replace(/[?#].*$/, '').replace(/[^/]*$/, '');
+  const vis = mapLook === 'painted' ? 'visible' : 'none';
+  return PAINT_LEVELS.map(([a, b, bb]) => {
+    st.sources['pt' + a] = { type: 'raster', tiles: [base + 'tiles/painted/{z}/{x}/{y}.webp'], tileSize: 256, minzoom: a, maxzoom: b, bounds: bb };
+    if (a === 3) st.sources.pt3.attribution = 'Painted map: Daily Butter · AWS Terrain Tiles · Natural Earth';
+    return { id: 'pt-' + a, type: 'raster', source: 'pt' + a, minzoom: a === 3 ? 0 : a, layout: { visibility: vis }, paint: { 'raster-fade-duration': 120, 'raster-resampling': 'linear' } };
+  });
+}
+// switch every map that uses the base style between the painted map and the classic one
+function setMapLook(look) {
+  mapLook = look === 'classic' ? 'classic' : 'painted';
+  try { localStorage.setItem('vi_map_look', mapLook); } catch (e) { /* ignore */ }
+  const on = mapLook === 'painted';
+  [typeof mapMain !== 'undefined' ? mapMain : null, typeof liveMap !== 'undefined' ? liveMap : null].forEach(m => {
+    if (!m || !m.getStyle || !m.getStyle()) return;
+    (m.getStyle().layers || []).forEach(l => {
+      let v = null;
+      if (/^pt-\d+$/.test(l.id)) v = on;
+      else if (l.id === 'nature-hillshade') v = !on;
+      else if (l['source-layer'] === 'waterway') v = !on;   // the painted map has its own rivers
+      if (v !== null) { try { m.setLayoutProperty(l.id, 'visibility', v ? 'visible' : 'none'); } catch (e) { /* ignore */ } }
+    });
+  });
+  document.querySelectorAll('#mapLook button').forEach(b => b.classList.toggle('on', b.dataset.l === mapLook));
 }
 let natureRawP = null;
 function loadNatureStyle() {
