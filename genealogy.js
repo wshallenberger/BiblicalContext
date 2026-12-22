@@ -1,7 +1,8 @@
 /* genealogy.js — The family tree of Jesus (Timeline > Family tree, and More > Family tree).
  *
  * data/genealogy.json (built by tools/build_genealogy.py from the BSB text of Matthew 1:2–16 and Luke 3:23–38):
- *   nodes   every person: name, alias, note, women mentioned with him, and the verse he is named in (r.m = Matthew 1, r.l = Luke 3)
+ *   nodes   every person: name, alias, note, women mentioned with him, and the verse he is named in (r.m = Matthew 1, r.l = Luke 3);
+ *           ot = where the Old Testament names him: [book, chapter, verse, book name, what the verse is] (added by tools/build_genealogy_ot.py)
  *   m / l   each Gospel's list in order, oldest first (used for "son of" and "father of")
  *   segs    how the tree is drawn: single columns where the lists agree, two columns where they differ
  * Tap a name to see who he is, how each Gospel places him, and where to read it. On a wide screen the details stay open at the side.
@@ -73,6 +74,11 @@
     if (rl) rows += relLine('l', rl);
     if (rows) h += '<div class="ge-rel">' + rows + '</div>';
     (n.w || []).forEach(function (x) { h += '<div class="ge-wc"><b>♀ ' + esc(x.n) + '</b><p>' + esc(x.note) + '</p></div>'; });
+    // r310: where the Old Testament names this person (its own family lists, his birth, and for kings the verse his reign begins)
+    if (n.ot && n.ot.length) h += '<div class="ge-ot"><h4>In the Old Testament</h4><div class="ge-otl">' + n.ot.map(function (o) {
+      return '<button type="button" class="ge-ref ge-otr" data-b="' + o[0] + '" data-c="' + o[1] + '" data-v="' + o[2] + '"><b>' + esc(o[3]) + ' ' + o[1] + ':' + o[2] + ' ›</b><i>' + esc(o[4]) + '</i></button>';
+    }).join('') + '</div></div>';
+    else if (id !== 'god') h += '<p class="ge-otn">Not named in the Old Testament.</p>';
     // the wider family in Genesis: wives, brothers, the other sons. Each name opens the verse it comes from.
     if (n.fam) h += '<div class="ge-fam"><h4>Family in Genesis</h4>' + n.fam.map(function (g) {
       return '<div class="ge-fg"><span class="ge-fl">' + esc(g[0]) + '</span><div>' + g[1].map(function (p) {
