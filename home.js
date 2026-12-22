@@ -493,7 +493,7 @@
     var f = $('hmFeed'); if (!f) return;
     sizeFeed();
     if (feed.html && Date.now() - feedAt >= FEED_MS) { shuffleN++; feedReset(); f = $('hmFeed'); }     // it has been 15 minutes: fresh cards
-    if (feed.html) { f.innerHTML = feed.html; f.scrollLeft = feed.top; return; }
+    if (feed.html) { f.classList.add('hm-still'); f.innerHTML = feed.html; f.scrollLeft = feed.top; requestAnimationFrame(function () { requestAnimationFrame(function () { f.classList.remove('hm-still'); }); }); return; }   // r306: cards coming back don't slide in again
     feedAt = Date.now();
     addBatch(true);
   }

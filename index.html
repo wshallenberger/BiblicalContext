@@ -30,6 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=Noto+Serif+Hebrew:wght@400;500&family=Patrick+Hand&family=Kalam:wght@400&family=Caveat:wght@500&display=swap" rel="stylesheet">
 <link rel="preconnect" href="https://unpkg.com">
+<link rel="preconnect" href="https://upload.wikimedia.org">
 <meta name="color-scheme" content="light dark">
 <script>/* r195: tablet view (iPad and other touch tablets): html.tab, and html.tab-side when it is wide enough for the study panel beside the text */
 (function(){var d=document.documentElement;function f(){var w=window.innerWidth,h=window.innerHeight,touch=(window.matchMedia&&matchMedia("(pointer:coarse)").matches)||navigator.maxTouchPoints>1,ipad=/iPad/.test(navigator.userAgent)||(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1);var desk=!touch&&!ipad&&w>=1000&&h>=600;var tab=((touch||ipad)&&Math.min(w,h)>=600&&w>=700)||desk;d.classList.toggle("tab",tab);d.classList.toggle("desk",desk);d.classList.toggle("tab-side",tab&&w>=900&&w>h);}f();window.addEventListener("resize",f);window.addEventListener("orientationchange",function(){setTimeout(f,120);});})();</script>
@@ -2218,18 +2219,18 @@
     .quick-nav-select{ padding:5px 24px 5px 10px; font-size:12px; }
     .reader{ padding-top:10px; }
 
-    #screen-timeline .tl-head{ display:grid; grid-template-columns:auto minmax(0,1fr) auto auto; grid-template-areas:"ttl lvl views zoom"; align-items:center; column-gap:10px; row-gap:2px; padding:4px 12px 3px; }
-    #screen-timeline .tl-head .panel-eyebrow{ display:none; }
-    #screen-timeline .tl-head .tl-ttl{ grid-area:ttl; align-self:center; padding:0; }
-    #screen-timeline .tl-head .timeline-heading{ font-size:15px; white-space:nowrap; margin:0; }
-    #screen-timeline .tl-head .tl-views{ grid-area:views; justify-self:end; align-self:center; }
-    #screen-timeline .tl-head .tl-zoomwrap{ grid-area:zoom; align-self:center; justify-self:end; }
-    #screen-timeline .tl-head .tl-ctrls{ display:contents; }
-    #screen-timeline .tl-head .tl-levels{ grid-area:lvl; justify-self:start; align-self:center; }
-    #screen-timeline .tl-head .tl-views button{ padding:5px 10px; font-size:11px; }
-    #screen-timeline .tl-head .tl-levels button{ padding:4px 9px; font-size:11px; }
-    #screen-timeline .tl-head .tl-zoom button{ padding:3px 9px; }
-    #screen-timeline .tl-head .tl-zoom{ padding:0; }
+    #screen-timeline .tl-head, #screen-genealogy .ge-head{ display:grid; grid-template-columns:auto minmax(0,1fr) auto auto; grid-template-areas:"ttl lvl views zoom"; align-items:center; column-gap:10px; row-gap:2px; padding:4px 12px 3px; }
+    #screen-timeline .tl-head .panel-eyebrow, #screen-genealogy .ge-head .panel-eyebrow{ display:none; }
+    #screen-timeline .tl-head .tl-ttl, #screen-genealogy .ge-head .tl-ttl{ grid-area:ttl; align-self:center; padding:0; }
+    #screen-timeline .tl-head .timeline-heading, #screen-genealogy .ge-head .timeline-heading{ font-size:15px; white-space:nowrap; margin:0; }
+    #screen-timeline .tl-head .tl-views, #screen-genealogy .ge-head .tl-views{ grid-area:views; justify-self:end; align-self:center; }
+    #screen-timeline .tl-head .tl-zoomwrap, #screen-genealogy .ge-head .tl-zoomwrap{ grid-area:zoom; align-self:center; justify-self:end; }
+    #screen-timeline .tl-head .tl-ctrls, #screen-genealogy .ge-head .tl-ctrls{ display:contents; }
+    #screen-timeline .tl-head .tl-levels, #screen-genealogy .ge-head .tl-levels{ grid-area:lvl; justify-self:start; align-self:center; }
+    #screen-timeline .tl-head .tl-views button, #screen-genealogy .ge-head .tl-views button{ padding:5px 10px; font-size:11px; }
+    #screen-timeline .tl-head .tl-levels button, #screen-genealogy .ge-head .tl-levels button{ padding:4px 9px; font-size:11px; }
+    #screen-timeline .tl-head .tl-zoom button, #screen-genealogy .ge-head .tl-zoom button{ padding:3px 9px; }
+    #screen-timeline .tl-head .tl-zoom, #screen-genealogy .ge-head .tl-zoom{ padding:0; }
     #screen-timeline .tl-head.th{ grid-template-columns:auto minmax(0,1fr) auto auto; grid-template-areas:"ttl . views zoom" "top tabs tabs tabs"; }
     #screen-timeline .tl-head.th .tl-ctrls{ display:none; }
     #screen-timeline .tl-head.th .tl-ttop{ display:contents; }
@@ -2263,17 +2264,17 @@
   .tl-views .tv-seg, .tl-views .tv-solo{ border:1px solid var(--line); border-radius:999px; background:var(--ink-raised); overflow:hidden; display:flex; align-items:center; }
   .tl-views .tv-seg button{ flex:1 1 auto; }
   .tl-views button{ white-space:nowrap; }
-  #screen-timeline #tlHead{ display:grid; flex:none; position:relative; z-index:20; grid-template-columns:minmax(0,1fr) auto; grid-template-areas:"ttl zoom" "views views" "sub sub"; gap:8px 10px; align-items:center; padding:10px 14px 6px; }
-  #screen-timeline #tlHead .tl-ttl{ grid-area:ttl; min-width:0; padding:0; align-self:center; }
-  #screen-timeline #tlHead .tl-zoomwrap{ grid-area:zoom; justify-self:end; align-self:center; margin:0; }
-  #screen-timeline #tlHead .tl-views{ grid-area:views; justify-self:stretch; }
-  #screen-timeline #tlHead .tl-views .tv-seg{ flex:1 1 auto; }
-  #screen-timeline #tlHead .tl-ctrls{ display:contents; }
-  #screen-timeline #tlHead .tl-levels{ grid-area:sub; justify-self:start; align-self:center; }
-  #screen-timeline #tlHead .tl-ttop, #screen-timeline #tlHead .tl-ysub{ grid-area:sub; display:flex; align-items:center; min-width:0; position:relative; }
-  #screen-timeline #tlHead .tl-ttop[hidden], #screen-timeline #tlHead .tl-ysub[hidden], #screen-timeline #tlHead .tl-levels[hidden]{ display:none !important; }
-  #screen-timeline #tlHead .th-gtabs{ display:flex; flex-wrap:wrap; align-items:center; justify-content:flex-start; gap:7px 6px; padding:7px 0 0; flex:1; min-width:0; }
-  #screen-timeline #tlHead .th-gt{ padding:4px 9px; font-size:10.5px; }
+  #screen-timeline #tlHead, #screen-genealogy .ge-head{ display:grid; flex:none; position:relative; z-index:20; grid-template-columns:minmax(0,1fr) auto; grid-template-areas:"ttl zoom" "views views" "sub sub"; gap:8px 10px; align-items:center; padding:10px 14px 6px; }
+  #screen-timeline #tlHead .tl-ttl, #screen-genealogy .ge-head .tl-ttl{ grid-area:ttl; min-width:0; padding:0; align-self:center; }
+  #screen-timeline #tlHead .tl-zoomwrap, #screen-genealogy .ge-head .tl-zoomwrap{ grid-area:zoom; justify-self:end; align-self:center; margin:0; }
+  #screen-timeline #tlHead .tl-views, #screen-genealogy .ge-head .tl-views{ grid-area:views; justify-self:stretch; }
+  #screen-timeline #tlHead .tl-views .tv-seg, #screen-genealogy .ge-head .tl-views .tv-seg{ flex:1 1 auto; }
+  #screen-timeline #tlHead .tl-ctrls, #screen-genealogy .ge-head .tl-ctrls{ display:contents; }
+  #screen-timeline #tlHead .tl-levels, #screen-genealogy .ge-head .tl-levels{ grid-area:sub; justify-self:start; align-self:center; }
+  #screen-timeline #tlHead .tl-ttop, #screen-timeline #tlHead .tl-ysub, #screen-genealogy .ge-head .tl-ttop, #screen-genealogy .ge-head .tl-ysub{ grid-area:sub; display:flex; align-items:center; min-width:0; position:relative; }
+  #screen-timeline #tlHead .tl-ttop[hidden], #screen-timeline #tlHead .tl-ysub[hidden], #screen-timeline #tlHead .tl-levels[hidden], #screen-genealogy .ge-head .tl-ttop[hidden], #screen-genealogy .ge-head .tl-ysub[hidden], #screen-genealogy .ge-head .tl-levels[hidden]{ display:none !important; }
+  #screen-timeline #tlHead .th-gtabs, #screen-genealogy .ge-head .th-gtabs{ display:flex; flex-wrap:wrap; align-items:center; justify-content:flex-start; gap:7px 6px; padding:7px 0 0; flex:1; min-width:0; }
+  #screen-timeline #tlHead .th-gt, #screen-genealogy .ge-head .th-gt{ padding:4px 9px; font-size:10.5px; }
   .th-clear{ flex:none; font:600 11px 'IBM Plex Sans',sans-serif; color:var(--gold); background:none; border:0; padding:5px 8px; cursor:pointer; white-space:nowrap; }
   .th-clear[disabled]{ opacity:.35; cursor:default; }
   .yb-pop{ position:absolute; left:0; top:calc(100% + 6px); z-index:60; width:min(380px, calc(100vw - 28px)); background:var(--ink-raised); border:1px solid var(--line); border-radius:12px; box-shadow:0 14px 34px rgba(60,50,20,.24); padding:10px 12px 8px; }
@@ -2289,15 +2290,15 @@
   .ys-reset{ margin-top:8px; background:none; border:0; padding:4px 0; font:600 11px 'IBM Plex Sans',sans-serif; color:var(--gold); cursor:pointer; }
   .tl-view[hidden]{ display:none !important; }
   @container tls (min-width:700px){
-    #screen-timeline #tlHead{ grid-template-columns:auto minmax(0,1fr) auto auto; grid-template-areas:"ttl . views zoom" "sub sub sub sub"; padding:12px 16px 6px; }
-    #screen-timeline #tlHead .tl-views{ justify-self:end; }
-    #screen-timeline #tlHead .tl-views .tv-seg{ flex:none; }
-    #screen-timeline #tlHead .th-gtabs{ justify-content:center; }
-    #screen-timeline #tlHead .tl-ysub{ justify-content:center; }
-    #screen-timeline #tlHead .tl-levels{ justify-self:center; }
+    #screen-timeline #tlHead, #screen-genealogy .ge-head{ grid-template-columns:auto minmax(0,1fr) auto auto; grid-template-areas:"ttl . views zoom" "sub sub sub sub"; padding:12px 16px 6px; }
+    #screen-timeline #tlHead .tl-views, #screen-genealogy .ge-head .tl-views{ justify-self:end; }
+    #screen-timeline #tlHead .tl-views .tv-seg, #screen-genealogy .ge-head .tl-views .tv-seg{ flex:none; }
+    #screen-timeline #tlHead .th-gtabs, #screen-genealogy .ge-head .th-gtabs{ justify-content:center; }
+    #screen-timeline #tlHead .tl-ysub, #screen-genealogy .ge-head .tl-ysub{ justify-content:center; }
+    #screen-timeline #tlHead .tl-levels, #screen-genealogy .ge-head .tl-levels{ justify-self:center; }
   }
   @container tls (min-width:900px){
-    #screen-timeline #tlHead:not(.th):not(.yb){ grid-template-areas:"ttl sub views zoom"; }
+    #screen-timeline #tlHead:not(.th):not(.yb), #screen-genealogy .ge-head:not(.th):not(.yb){ grid-template-areas:"ttl sub views zoom"; }
   }
   /* ----- the Year by Year view ----- */
   .yb{ flex:1; min-height:0; display:flex; flex-direction:column; }
@@ -2365,19 +2366,19 @@
   }
   /* a phone turned sideways: everything shrinks so the lanes get the room */
   @media (orientation:landscape) and (max-height:520px){
-    #screen-timeline #tlHead{ grid-template-columns:auto minmax(0,1fr) auto auto; grid-template-areas:"ttl sub views zoom"; gap:2px 10px; padding:4px 12px 3px; align-items:center; }
+    #screen-timeline #tlHead, #screen-genealogy .ge-head{ grid-template-columns:auto minmax(0,1fr) auto auto; grid-template-areas:"ttl sub views zoom"; gap:2px 10px; padding:4px 12px 3px; align-items:center; }
     #screen-timeline #tlHead.th, #screen-timeline #tlHead.yb{ grid-template-areas:"ttl . views zoom" "sub sub sub sub"; }
-    #screen-timeline #tlHead .panel-eyebrow{ display:none; }
-    #screen-timeline #tlHead .timeline-heading{ font-size:15px; white-space:nowrap; margin:0; }
-    #screen-timeline #tlHead .tl-views{ justify-self:end; }
-    #screen-timeline #tlHead .tl-views .tv-seg{ flex:none; }
-    #screen-timeline #tlHead .tl-views button{ padding:5px 10px; font-size:11px; }
-    #screen-timeline #tlHead .tl-levels{ justify-self:start; }
-    #screen-timeline #tlHead .tl-levels button{ padding:4px 9px; font-size:11px; }
-    #screen-timeline #tlHead .tl-zoom button{ padding:3px 9px; }
-    #screen-timeline #tlHead .tl-zoom{ padding:0; }
-    #screen-timeline #tlHead .th-gtabs{ flex-wrap:nowrap; justify-content:flex-start; gap:5px; padding:6px 0 0; }
-    #screen-timeline #tlHead .tl-ysub{ justify-content:flex-start; padding-top:3px; }
+    #screen-timeline #tlHead .panel-eyebrow, #screen-genealogy .ge-head .panel-eyebrow{ display:none; }
+    #screen-timeline #tlHead .timeline-heading, #screen-genealogy .ge-head .timeline-heading{ font-size:15px; white-space:nowrap; margin:0; }
+    #screen-timeline #tlHead .tl-views, #screen-genealogy .ge-head .tl-views{ justify-self:end; }
+    #screen-timeline #tlHead .tl-views .tv-seg, #screen-genealogy .ge-head .tl-views .tv-seg{ flex:none; }
+    #screen-timeline #tlHead .tl-views button, #screen-genealogy .ge-head .tl-views button{ padding:5px 10px; font-size:11px; }
+    #screen-timeline #tlHead .tl-levels, #screen-genealogy .ge-head .tl-levels{ justify-self:start; }
+    #screen-timeline #tlHead .tl-levels button, #screen-genealogy .ge-head .tl-levels button{ padding:4px 9px; font-size:11px; }
+    #screen-timeline #tlHead .tl-zoom button, #screen-genealogy .ge-head .tl-zoom button{ padding:3px 9px; }
+    #screen-timeline #tlHead .tl-zoom, #screen-genealogy .ge-head .tl-zoom{ padding:0; }
+    #screen-timeline #tlHead .th-gtabs, #screen-genealogy .ge-head .th-gtabs{ flex-wrap:nowrap; justify-content:flex-start; gap:5px; padding:6px 0 0; }
+    #screen-timeline #tlHead .tl-ysub, #screen-genealogy .ge-head .tl-ysub{ justify-content:flex-start; padding-top:3px; }
     .yb-mini{ flex-direction:row; align-items:center; gap:10px; margin:0 12px 4px; padding:3px 8px; }
     .yb-mini .ml{ display:none; }
     .yb-mt{ flex:0 1 38%; }
@@ -2393,29 +2394,29 @@
   }
 
   /* Overview / Detail sits in the true middle at the top of the Timeline */
-  #screen-timeline #tlHead .tl-levels{ justify-self:center; }
+  #screen-timeline #tlHead .tl-levels, #screen-genealogy .ge-head .tl-levels{ justify-self:center; }
   @container tls (min-width:700px){
-    #screen-timeline #tlHead .tl-levels{ position:absolute; grid-area:1 / 1 / 2 / -1; left:50%; top:auto; transform:translateX(-50%); justify-self:auto; align-self:center; z-index:2; }
+    #screen-timeline #tlHead .tl-levels, #screen-genealogy .ge-head .tl-levels{ position:absolute; grid-area:1 / 1 / 2 / -1; left:50%; top:auto; transform:translateX(-50%); justify-self:auto; align-self:center; z-index:2; }
   }
   @media (orientation:landscape) and (max-height:520px){
-    #screen-timeline #tlHead .tl-levels{ position:absolute; grid-area:1 / 1 / 2 / -1; left:50%; top:auto; transform:translateX(-50%); z-index:2; justify-self:auto; align-self:center; }
+    #screen-timeline #tlHead .tl-levels, #screen-genealogy .ge-head .tl-levels{ position:absolute; grid-area:1 / 1 / 2 / -1; left:50%; top:auto; transform:translateX(-50%); z-index:2; justify-self:auto; align-self:center; }
   }
 
   /* ---------- Round 27: one slim top bar. Lanes (Year by Year) and the filters (Connections) sit in the top middle; the content gets the rest ---------- */
-  #screen-timeline #tlHead .panel-eyebrow{ display:none; }
-  #screen-timeline #tlHead .timeline-heading{ font-size:17px; white-space:nowrap; margin:0; }
-  #screen-timeline #tlHead{ padding-top:8px; padding-bottom:4px; row-gap:6px; }
+  #screen-timeline #tlHead .panel-eyebrow, #screen-genealogy .ge-head .panel-eyebrow{ display:none; }
+  #screen-timeline #tlHead .timeline-heading, #screen-genealogy .ge-head .timeline-heading{ font-size:17px; white-space:nowrap; margin:0; }
+  #screen-timeline #tlHead, #screen-genealogy .ge-head{ padding-top:8px; padding-bottom:4px; row-gap:6px; }
   .th-chip.idle{ opacity:.55; border-style:dashed; }
   .ys-chips{ display:flex; flex:1 1 auto; min-width:0; align-items:center; gap:5px; overflow-x:auto; scrollbar-width:none; padding:2px 1px; }
   .ys-chips::-webkit-scrollbar{ display:none; }
   .ys-chips .th-chip{ padding:4px 9px; font-size:10.5px; white-space:nowrap; }
   .ys-more{ flex:none; width:28px; height:28px; border-radius:50%; border:1px solid var(--line); background:var(--ink-raised); color:var(--parchment); font:700 16px/1 'IBM Plex Sans',sans-serif; cursor:pointer; padding:0; }
   .ys-more[aria-expanded="true"]{ border-color:var(--gold); box-shadow:inset 0 0 0 1px var(--gold); }
-  #screen-timeline #tlHead .tl-ysub{ gap:6px; padding:0; }
-  #screen-timeline #tlHead .yb-pop{ left:auto; right:0; width:min(320px, calc(100vw - 28px)); }
-  #screen-timeline #tlHead .tl-ttop .th-gtabs{ flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; padding:2px 0; }
-  #screen-timeline #tlHead .tl-ttop .th-gtabs::-webkit-scrollbar{ display:none; }
-  #screen-timeline #tlHead .tl-ttop, #screen-timeline #tlHead .tl-ysub{ flex-direction:row; flex-wrap:nowrap; gap:8px; }
+  #screen-timeline #tlHead .tl-ysub, #screen-genealogy .ge-head .tl-ysub{ gap:6px; padding:0; }
+  #screen-timeline #tlHead .yb-pop, #screen-genealogy .ge-head .yb-pop{ left:auto; right:0; width:min(320px, calc(100vw - 28px)); }
+  #screen-timeline #tlHead .tl-ttop .th-gtabs, #screen-genealogy .ge-head .tl-ttop .th-gtabs{ flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; padding:2px 0; }
+  #screen-timeline #tlHead .tl-ttop .th-gtabs::-webkit-scrollbar, #screen-genealogy .ge-head .tl-ttop .th-gtabs::-webkit-scrollbar{ display:none; }
+  #screen-timeline #tlHead .tl-ttop, #screen-timeline #tlHead .tl-ysub, #screen-genealogy .ge-head .tl-ttop, #screen-genealogy .ge-head .tl-ysub{ flex-direction:row; flex-wrap:nowrap; gap:8px; }
   .yb-ph{ cursor:grab; } .yb-ph.drag{ cursor:grabbing; }
   .yb-band.idle, .yb-nm.idle{ opacity:.6; }
   .yb-nm.idle b{ font-size:10px; }
@@ -2433,16 +2434,16 @@
   .yb-ne{ font-size:12.5px; max-width:42%; }
   .yb-nh i{ position:static; margin-left:auto; }
   @container tls (min-width:700px){
-    #screen-timeline #tlHead, #screen-timeline #tlHead.th, #screen-timeline #tlHead.yb, #screen-timeline #tlHead:not(.th):not(.yb){ grid-template-columns:auto minmax(0,1fr) auto auto; grid-template-areas:"ttl mid views zoom"; padding:8px 16px 4px; }
-    #screen-timeline #tlHead .tl-ttop, #screen-timeline #tlHead .tl-ysub{ grid-area:mid; justify-content:center; align-self:center; }
-    #screen-timeline #tlHead .ys-chips{ flex:0 1 auto; flex-wrap:wrap; justify-content:center; overflow:visible; }
-    #screen-timeline #tlHead .tl-ttop .th-gtabs{ flex:0 1 auto; flex-wrap:wrap; justify-content:center; overflow:visible; }
+    #screen-timeline #tlHead, #screen-timeline #tlHead.th, #screen-timeline #tlHead.yb, #screen-timeline #tlHead:not(.th):not(.yb), #screen-genealogy .ge-head, #screen-genealogy .ge-head:not(.th):not(.yb){ grid-template-columns:auto minmax(0,1fr) auto auto; grid-template-areas:"ttl mid views zoom"; padding:8px 16px 4px; }
+    #screen-timeline #tlHead .tl-ttop, #screen-timeline #tlHead .tl-ysub, #screen-genealogy .ge-head .tl-ttop, #screen-genealogy .ge-head .tl-ysub{ grid-area:mid; justify-content:center; align-self:center; }
+    #screen-timeline #tlHead .ys-chips, #screen-genealogy .ge-head .ys-chips{ flex:0 1 auto; flex-wrap:wrap; justify-content:center; overflow:visible; }
+    #screen-timeline #tlHead .tl-ttop .th-gtabs, #screen-genealogy .ge-head .tl-ttop .th-gtabs{ flex:0 1 auto; flex-wrap:wrap; justify-content:center; overflow:visible; }
   }
   @media (orientation:landscape) and (max-height:520px){
-    #screen-timeline #tlHead, #screen-timeline #tlHead.th, #screen-timeline #tlHead.yb, #screen-timeline #tlHead:not(.th):not(.yb){ grid-template-columns:auto minmax(0,1fr) auto auto; grid-template-areas:"ttl mid views zoom"; padding:3px 12px 2px; row-gap:0; }
-    #screen-timeline #tlHead .tl-ttop, #screen-timeline #tlHead .tl-ysub{ grid-area:mid; align-self:center; justify-content:flex-start; }
-    #screen-timeline #tlHead .timeline-heading{ font-size:15px; }
-    #screen-timeline #tlHead .ys-chips .th-chip, #screen-timeline #tlHead .th-gt{ padding:3px 8px; }
+    #screen-timeline #tlHead, #screen-timeline #tlHead.th, #screen-timeline #tlHead.yb, #screen-timeline #tlHead:not(.th):not(.yb), #screen-genealogy .ge-head, #screen-genealogy .ge-head:not(.th):not(.yb){ grid-template-columns:auto minmax(0,1fr) auto auto; grid-template-areas:"ttl mid views zoom"; padding:3px 12px 2px; row-gap:0; }
+    #screen-timeline #tlHead .tl-ttop, #screen-timeline #tlHead .tl-ysub, #screen-genealogy .ge-head .tl-ttop, #screen-genealogy .ge-head .tl-ysub{ grid-area:mid; align-self:center; justify-content:flex-start; }
+    #screen-timeline #tlHead .timeline-heading, #screen-genealogy .ge-head .timeline-heading{ font-size:15px; }
+    #screen-timeline #tlHead .ys-chips .th-chip, #screen-timeline #tlHead .th-gt, #screen-genealogy .ge-head .ys-chips .th-chip, #screen-genealogy .ge-head .th-gt{ padding:3px 8px; }
   }
 
   /* ---------- Round 30: filter drop-downs float over the graph (nothing moves), phone landscape header ---------- */
@@ -2451,25 +2452,25 @@
   .ys-lbtn em{ font-style:normal; font-size:10px; opacity:.7; }
   .ys-lbtn[aria-expanded="true"]{ border-color:var(--gold); box-shadow:inset 0 0 0 1px var(--gold); }
   .ys-pchips{ display:none; }
-  #screen-timeline #tlHead .th-gt{ white-space:nowrap; flex:none; }
+  #screen-timeline #tlHead .th-gt, #screen-genealogy .ge-head .th-gt{ white-space:nowrap; flex:none; }
   /* phone-size screens: one "Lanes" button, the lane chips live in a see-through panel over the lanes */
-  #screen-timeline #tlHead .ys-chips, #screen-timeline #tlHead .ys-more{ display:none; }
-  #screen-timeline #tlHead .ys-lbtn{ display:inline-flex; }
-  #screen-timeline #tlHead .ys-pchips{ display:flex; margin:0 0 8px; }
-  #screen-timeline #tlHead .tl-ysub{ justify-content:flex-start; }
-  #screen-timeline #tlHead .yb-pop{ left:0; right:auto; width:min(340px, calc(100vw - 28px)); background:color-mix(in srgb, var(--ink-raised) 86%, transparent); -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px); }
+  #screen-timeline #tlHead .ys-chips, #screen-timeline #tlHead .ys-more, #screen-genealogy .ge-head .ys-chips, #screen-genealogy .ge-head .ys-more{ display:none; }
+  #screen-timeline #tlHead .ys-lbtn, #screen-genealogy .ge-head .ys-lbtn{ display:inline-flex; }
+  #screen-timeline #tlHead .ys-pchips, #screen-genealogy .ge-head .ys-pchips{ display:flex; margin:0 0 8px; }
+  #screen-timeline #tlHead .tl-ysub, #screen-genealogy .ge-head .tl-ysub{ justify-content:flex-start; }
+  #screen-timeline #tlHead .yb-pop, #screen-genealogy .ge-head .yb-pop{ left:0; right:auto; width:min(340px, calc(100vw - 28px)); background:color-mix(in srgb, var(--ink-raised) 86%, transparent); -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px); }
   @container tls (min-width:700px){
-    #screen-timeline #tlHead .ys-chips{ display:flex; }
-    #screen-timeline #tlHead .ys-more{ display:inline-block; }
-    #screen-timeline #tlHead .ys-lbtn, #screen-timeline #tlHead .ys-pchips{ display:none; }
-    #screen-timeline #tlHead .yb-pop{ left:auto; right:0; width:min(320px, calc(100vw - 28px)); }
+    #screen-timeline #tlHead .ys-chips, #screen-genealogy .ge-head .ys-chips{ display:flex; }
+    #screen-timeline #tlHead .ys-more, #screen-genealogy .ge-head .ys-more{ display:inline-block; }
+    #screen-timeline #tlHead .ys-lbtn, #screen-timeline #tlHead .ys-pchips, #screen-genealogy .ge-head .ys-lbtn, #screen-genealogy .ge-head .ys-pchips{ display:none; }
+    #screen-timeline #tlHead .yb-pop, #screen-genealogy .ge-head .yb-pop{ left:auto; right:0; width:min(320px, calc(100vw - 28px)); }
   }
   @media (orientation:landscape) and (max-height:520px){
-    #screen-timeline #tlHead .ys-chips, #screen-timeline #tlHead .ys-more{ display:none; }
-    #screen-timeline #tlHead .ys-lbtn{ display:inline-flex; }
-    #screen-timeline #tlHead .ys-pchips{ display:flex; }
-    #screen-timeline #tlHead .yb-pop{ left:0; right:auto; width:min(340px, 60vw); }
-    #screen-timeline #tlHead .tl-levels{ position:static; transform:none; grid-area:mid; justify-self:center; align-self:center; }
+    #screen-timeline #tlHead .ys-chips, #screen-timeline #tlHead .ys-more, #screen-genealogy .ge-head .ys-chips, #screen-genealogy .ge-head .ys-more{ display:none; }
+    #screen-timeline #tlHead .ys-lbtn, #screen-genealogy .ge-head .ys-lbtn{ display:inline-flex; }
+    #screen-timeline #tlHead .ys-pchips, #screen-genealogy .ge-head .ys-pchips{ display:flex; }
+    #screen-timeline #tlHead .yb-pop, #screen-genealogy .ge-head .yb-pop{ left:0; right:auto; width:min(340px, 60vw); }
+    #screen-timeline #tlHead .tl-levels, #screen-genealogy .ge-head .tl-levels{ position:static; transform:none; grid-area:mid; justify-self:center; align-self:center; }
   }
   /* Connections: an open filter group floats over the graph instead of pushing it down */
   .tl-threadbar{ position:static; }
@@ -3870,8 +3871,8 @@
   .cmx-rh .cmx-h.sm{ font-size:21px; text-align:center; flex:1; }
   /* Year by Year: ten lane chips, five on top and five below */
   @container tls (min-width:700px){
-    #screen-timeline #tlHead .ys-chips{ display:grid; grid-template-columns:repeat(5,auto); justify-content:center; justify-items:stretch; gap:5px 6px; flex:0 1 auto; overflow:visible; }
-    #screen-timeline #tlHead .ys-chips .th-chip{ justify-content:center; text-align:center; }
+    #screen-timeline #tlHead .ys-chips, #screen-genealogy .ge-head .ys-chips{ display:grid; grid-template-columns:repeat(5,auto); justify-content:center; justify-items:stretch; gap:5px 6px; flex:0 1 auto; overflow:visible; }
+    #screen-timeline #tlHead .ys-chips .th-chip, #screen-genealogy .ge-head .ys-chips .th-chip{ justify-content:center; text-align:center; }
   }
 
   /* Round 61: Deep Dive "Glossary" tab */
@@ -4598,6 +4599,7 @@
   /* things that arrive on their own: Home feed cards as each one is ready, the Compare pop-up */
   #hmFeed > .lc, .cmx-pop{ transition:opacity .26s var(--m-ease), translate .26s var(--m-ease); }
   @starting-style{ #hmFeed > .lc{ opacity:0; translate:10px 0; } .cmx-pop{ opacity:0; translate:0 -4px; } }
+  #hmFeed.hm-still > .lc{ transition:none; }
 
   /* every "details" section (What to notice, notes, accordions) opens and closes smoothly */
   details{ interpolate-size:allow-keywords; }
@@ -5021,10 +5023,17 @@
   html.tab-side .phone:not(.split):not(.nd-side) .sheet.sx{ padding-left:max(22px, calc((var(--tside) - 520px) / 2)); padding-right:max(22px, calc((var(--tside) - 520px) / 2)); }
   html.tab-side .phone:not(.split):not(.nd-side) .sheet.sx::before, html.tab-side .phone:not(.split):not(.nd-side) .sheet.sx::after{ content:''; flex:1 1 0; min-height:0; }
   html.tab-side .phone:not(.split):not(.nd-side) .sheet.sx::after{ flex-grow:1.35; }
-  /* r228: room on the left of the top bars for the section label, so it sits in the same spot on Read, Study and Visualize */
-  html.tab:not(.vwide) .hubseg{ padding-left:max(104px, calc((100% - var(--tcol)) / 2)); padding-right:max(104px, calc((100% - var(--tcol)) / 2)); }
-  html.tab #screen-read .quick-nav{ padding-left:max(104px, calc((100% - 760px) / 2)); }
-  html.tab-side .phone.side-open:not(.split):not(.nd-side):not(.vi-glide) #screen-read .quick-nav{ padding-left:max(104px, calc((100% - var(--tside) - 640px) / 2 - 10px)); }
+  /* r306: Family Tree uses the Timeline's own header, so Timeline / Year by Year / Family Tree sit in the same spot on all three */
+  #screen-genealogy{ container-type:inline-size; container-name:tls; background:var(--ink); }
+  #screen-genealogy .ge-head{ flex:none; }
+  #screen-genealogy .ge-zsp{ visibility:hidden; pointer-events:none; }
+  #screen-genealogy .st-wrap{ padding-top:4px; }
+  .phone.wide #screen-genealogy .st-wrap{ padding-top:8px; }
+  #screen-timeline #tlHead .tl-ttl, #screen-genealogy .ge-head .tl-ttl{ align-self:start; min-height:31px; display:flex; flex-direction:column; justify-content:center; }
+  #screen-timeline #tlHead .tl-views, #screen-timeline #tlHead .tl-zoomwrap, #screen-genealogy .ge-head .tl-views, #screen-genealogy .ge-head .tl-zoomwrap{ align-self:start; }
+  /* r306: glossary book titles keep the tails of g, y and p (the line was cut at the font's own height) */
+  #screen-glossary .gl-bt{ line-height:1.3 !important; overflow:visible; }
+  /* r306: the section label (Read, Study, Visualize) is gone, so the top bars no longer keep room for it */
   html.tab-side .phone:not(.split):not(.nd-side) .sheet.sx #sxMain{ flex:0 1 auto; height:min(54vh, 580px); min-height:220px; }
   html.tab-side .sheet.sx .sx-top .sx-close{ top:50%; right:0; transform:translateY(-50%); }
   /* ---------- r202/r205: on a computer the app is a centred column, the middle 80% of the screen ---------- */
@@ -5953,9 +5962,18 @@
     </div>
 
     <div class="screen" id="screen-genealogy">
+      <div class="tl-head ge-head">
+        <div class="tl-ttl">
+          <p class="panel-eyebrow">THE STORY OF THE BIBLE</p>
+          <h2 class="timeline-heading">Timeline</h2>
+        </div>
+        <div class="tl-views" role="group" aria-label="Timeline view">
+          <div class="tv-seg ge-views"><button type="button" data-gv="line">Timeline</button><button type="button" data-gv="lanes">Year by Year</button><button type="button" class="on" data-gv="tree">Family Tree</button></div>
+        </div>
+        <div class="tl-zoomwrap ge-zsp" aria-hidden="true"><div class="tl-zoom"><button type="button" tabindex="-1">&minus;</button><span>100%</span><button type="button" tabindex="-1">+</button></div></div>
+      </div>
       <div class="st-wrap" id="geWrap">
         <button type="button" class="mu-back" id="geBack">&lsaquo; Timeline</button>
-        <div class="tl-views ge-viewwrap"><div class="tv-seg ge-views" role="group" aria-label="Timeline view"><button type="button" data-gv="line">Timeline</button><button type="button" data-gv="lanes">Year by Year</button><button type="button" class="on" data-gv="tree">Family Tree</button></div></div>
         <h2 class="st-title">The family tree of Jesus</h2>
         <p class="st-hint">Matthew and Luke each list Jesus’ ancestors. Here they are in one tree: where the two lists agree, and where they go their own way. Tap a name for details; names marked <span class="ge-fk">+ family</span> also show their wider family in Genesis.</p>
         <div class="ge-main">

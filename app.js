@@ -341,12 +341,53 @@ function renderCarousel() {
 // exhaust memory on phones and make the browser reload the page. Ask for a ~1000px version.
 // Wikimedia only serves thumbnails at its standard widths; any other width (100, 600, 700, 900, 1000...) is refused,
 // so every width we ask for is rounded up to the next standard one.
+// r306: pictures load straight from Wikimedia's picture server. A "Special:FilePath" address first sends the browser to
+// commons.wikimedia.org, which then redirects it to upload.wikimedia.org: a second trip to a second server for every picture.
+// The picture server's address can be worked out in advance (its folder is the MD5 of the file name), so we go there directly.
+// If that ever fails (a picture smaller than the size asked for), imgRetry falls back to the FilePath address at once.
+const md5hex = (() => {
+  const K = [], S = [7,12,17,22,7,12,17,22,7,12,17,22,7,12,17,22,5,9,14,20,5,9,14,20,5,9,14,20,5,9,14,20,4,11,16,23,4,11,16,23,4,11,16,23,4,11,16,23,6,10,15,21,6,10,15,21,6,10,15,21,6,10,15,21];
+  for (let i = 0; i < 64; i++) K[i] = Math.floor(Math.abs(Math.sin(i + 1)) * 4294967296) >>> 0;
+  return str => {
+    const b = new TextEncoder().encode(str), n = b.length, L = (((n + 8) >> 6) + 1) * 16, w = new Uint32Array(L);
+    for (let i = 0; i < n; i++) w[i >> 2] |= b[i] << ((i % 4) * 8);
+    w[n >> 2] |= 0x80 << ((n % 4) * 8); w[L - 2] = (n * 8) >>> 0; w[L - 1] = Math.floor(n / 536870912);
+    let a0 = 0x67452301, b0 = 0xefcdab89, c0 = 0x98badcfe, d0 = 0x10325476;
+    for (let o = 0; o < L; o += 16) {
+      let A = a0, B = b0, C = c0, D = d0;
+      for (let i = 0; i < 64; i++) {
+        let F, g;
+        if (i < 16) { F = (B & C) | (~B & D); g = i; } else if (i < 32) { F = (D & B) | (~D & C); g = (5 * i + 1) % 16; }
+        else if (i < 48) { F = B ^ C ^ D; g = (3 * i + 5) % 16; } else { F = C ^ (B | ~D); g = (7 * i) % 16; }
+        F = (F + A + K[i] + w[o + g]) >>> 0; A = D; D = C; C = B; B = (B + ((F << S[i]) | (F >>> (32 - S[i])))) >>> 0;
+      }
+      a0 = (a0 + A) >>> 0; b0 = (b0 + B) >>> 0; c0 = (c0 + C) >>> 0; d0 = (d0 + D) >>> 0;
+    }
+    return [a0, b0, c0, d0].map(x => [0, 8, 16, 24].map(s => ((x >>> s) & 255).toString(16).padStart(2, '0')).join('')).join('');
+  };
+})();
+function wmFast(u) {
+  if (typeof u !== 'string') return u;
+  const m = u.match(/^https?:\/\/commons\.wikimedia\.org\/wiki\/Special:FilePath\/([^?#]+)\?(?:.*&)?width=(\d+)/);
+  if (!m) return u;
+  let name; try { name = decodeURIComponent(m[1]); } catch (e) { return u; }
+  name = name.replace(/ /g, '_'); name = name.charAt(0).toUpperCase() + name.slice(1);
+  if (!/\.(jpe?g|png|gif|webp)$/i.test(name)) return u;
+  const h = md5hex(name), e = encodeURIComponent(name);
+  return 'https://upload.wikimedia.org/wikipedia/commons/thumb/' + h[0] + '/' + h.slice(0, 2) + '/' + e + '/' + m[2] + 'px-' + e;
+}
+// the FilePath address for a direct picture-server thumbnail (the fallback)
+function wmSlow(u) {
+  const m = typeof u === 'string' && u.match(/^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/thumb\/[0-9a-f]\/[0-9a-f]{2}\/([^/]+)\/(\d+)px-[^/]+$/);
+  return m ? 'https://commons.wikimedia.org/wiki/Special:FilePath/' + m[1] + '?width=' + m[2] : '';
+}
 const WM_WIDTHS = [20, 40, 60, 120, 250, 330, 500, 960, 1280, 1920];
 function wmW(w) { w = Number(w) || 500; for (const s of WM_WIDTHS) if (s >= w) return s; return 1920; }
-function wmSnap(u) { return typeof u === 'string' ? u.replace(/([?&]width=)(\d+)/, (m, a, n) => a + wmW(n)) : u; }
+function wmSnap(u) { return typeof u === 'string' ? wmFast(u.replace(/([?&]width=)(\d+)/, (m, a, n) => a + wmW(n))) : u; }
 // r182: a picture that fails is tried again (Wikimedia sometimes turns a request away for a moment) before it is given up on.
 // Try 1: the same address after a pause. Try 2: another size. Then the picture is removed and its card shows text only.
 function imgRetry(el) {
+  const slow = wmSlow(el.getAttribute('src') || ''); if (slow && !el.dataset.fp) { el.dataset.fp = 1; el.setAttribute('src', slow); return; }   // r306: direct address failed: the FilePath one, at once
   const n = Number(el.dataset.try || 0), src = el.getAttribute('src') || '';
   if (n >= 2 || !src) { const lc = el.closest('.lc'); if (lc) lc.classList.add('bad'); el.remove(); return; }
   el.dataset.try = n + 1;
@@ -362,6 +403,7 @@ window.imgRetry = imgRetry;
 document.addEventListener('error', ev => {
   const el = ev.target;
   if (!el || el.tagName !== 'IMG' || el.hasAttribute('onerror') || !/wikimedia\.org/.test(el.getAttribute('src') || '')) return;
+  { const slow = wmSlow(el.getAttribute('src') || ''); if (slow && !el.dataset.fp) { el.dataset.fp = 1; el.setAttribute('src', slow); return; } }
   const n = Number(el.dataset.try || 0); if (n >= 2) return;
   el.dataset.try = n + 1;
   setTimeout(() => {
@@ -373,7 +415,7 @@ document.addEventListener('error', ev => {
 }, true);
 function displayImageUrl(url) {
   if (url && url.includes('commons.wikimedia.org/wiki/Special:FilePath/') && !url.includes('?')) {
-    return url + '?width=960';
+    return wmFast(url + '?width=960');
   }
   return wmSnap(url);
 }
@@ -2004,9 +2046,9 @@ const isWideNow = () => { const ph = document.querySelector('.phone'); return !!
 let morphReady = false, morphN = 0;
 function tlApplyWide() {
   const ph = document.querySelector('.phone'); if (!ph) return;
-  const on = isWideEnv() && (currentScreen === 'timeline' || currentScreen === 'map' || currentScreen === 'parallels' || currentScreen === 'genealogy' || currentScreen === 'heatmap' || currentScreen === 'poetry');
+  const on = isWideEnv() && (currentScreen === 'timeline' || currentScreen === 'map' || currentScreen === 'parallels' || currentScreen === 'genealogy' || currentScreen === 'heatmap' || currentScreen === 'poetry' || (currentScreen === 'search' && isWideNow()));
   // r220: on a computer or iPad the app is a narrower column; Visualize screens get the wide frame
-  const root = document.documentElement, vw = on || currentScreen === 'vizmore' || currentScreen === 'sizeup';
+  const root = document.documentElement, vw = on || currentScreen === 'vizmore' || currentScreen === 'sizeup' || (currentScreen === 'search' && root.classList.contains('vwide'));   // r306: search keeps the frame it was opened from, so no fade going in or out
   const setV = () => root.classList.toggle('vwide', vw);
   let started = false;
   if (isWideNow() !== on) {
@@ -5055,9 +5097,9 @@ function loadEvents() {
 // Event photos: each event has an `im` list of keys into MAPIMG (or inline {k,u,c,a} objects for fallback pins).
 function mapImgs(e) { return (e.im || []).map(x => (typeof x === 'string' ? MAPIMG[x] : x)).filter(Boolean); }
 function mapImgUrl(img, w) {
-  if (img.u) return /commons\.wikimedia\.org\/wiki\/Special:FilePath\/[^?]+$/.test(img.u) ? img.u + '?width=' + wmW(w || 960) : wmSnap(img.u);   // never the full-size original
+  if (img.u) return /commons\.wikimedia\.org\/wiki\/Special:FilePath\/[^?]+$/.test(img.u) ? wmFast(img.u + '?width=' + wmW(w || 960)) : wmSnap(img.u);   // never the full-size original
   if (/^https?:/.test(img.f)) return wmSnap(img.f);
-  return 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(img.f) + '?width=' + wmW(w);
+  return wmFast('https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(img.f) + '?width=' + wmW(w));
 }
 function mapImgPage(img) {
   if (img.u) return img.s || '';
@@ -5416,7 +5458,8 @@ function renderPlaceLabels() {
 
 // ----- Photo markers: our own light clustering (110 points), DOM markers with round photos -----
 function mkThumb(img, w) {
-  return mapImgUrl(img, w).replace(/width=\d+/, 'width=' + wmW(w));
+  const W = wmW(w);   // r306: the size asked for, on either kind of address (FilePath ?width= or a direct /NNNpx- thumbnail)
+  return wmFast(mapImgUrl(img, w).replace(/width=\d+/, 'width=' + W).replace(/^(https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/thumb\/.+\/)\d+px-([^/]+)$/, '$1' + W + 'px-$2'));
 }
 // Picture cache for the map pins: photos known to load, and photos that never did
 const mapImgOk = new Set(), mapImgBad = new Set();
@@ -5432,7 +5475,7 @@ function mapImgPump() {
   clearTimeout(mapImgT); mapImgT = 0;
   const wait = mapImgPause - Date.now();
   if (wait > 0) { mapImgT = setTimeout(mapImgPump, wait); return; }
-  while (mapImgBusy < 3 && mapImgQ.length) {
+  while (mapImgBusy < 6 && mapImgQ.length) {   // r306: 6 at a time (was 3); the picture server's thumbnails are cached, so this is safe
     const job = mapImgQ.shift(), im = job.im;
     if (!im.isConnected || im.dataset.state === 'ok') continue;            // its pin has gone, or it already loaded
     if (job.at > Date.now()) { mapImgQ.push(job); if (!mapImgT) mapImgT = setTimeout(mapImgPump, 400); if (mapImgQ.every(j => j.at > Date.now())) break; continue; }
@@ -5441,6 +5484,7 @@ function mapImgPump() {
     const end = ok => {
       if (fin) return; fin = true; mapImgBusy--;
       if (ok) { mapImgOk.add(u); im.dataset.state = 'ok'; im.classList.add('ok'); }
+      else if (!job.fp && wmSlow(u)) { job.fp = 1; wmSlowUse.set(u, wmSlow(u)); im.dataset.src = wmSlow(u); im.removeAttribute('src'); mapImgQ.unshift(job); }   // r306: direct address failed: the FilePath one, at once
       else if (job.n < 3) { job.n++; job.at = Date.now() + 1500 * job.n; mapImgQ.push(job); mapImgPause = Date.now() + 1200; im.removeAttribute('src'); }
       else { mapImgBad.add(u); im.remove(); }
       mapImgPump();
@@ -5450,8 +5494,10 @@ function mapImgPump() {
     im.src = u;
   }
 }
+const wmSlowUse = new Map();   // direct thumbnails that failed, and the FilePath address used instead
 function mapImgRetry(root) {
   root.querySelectorAll('img[data-src]').forEach(im => {
+    if (wmSlowUse.has(im.dataset.src)) im.dataset.src = wmSlowUse.get(im.dataset.src);
     const u = im.dataset.src;
     if (mapImgBad.has(u)) { im.remove(); return; }
     if (mapImgOk.has(u)) { im.src = u; im.dataset.state = 'ok'; im.classList.add('ok'); return; }   // already in the browser's cache
@@ -6451,7 +6497,7 @@ init();
   function place() {
     const d = document.documentElement; let g = null;
     try { g = window.Home ? Home.group(currentScreen) : null; } catch (e) {}
-    const txt = d.classList.contains('tab') && currentScreen !== 'home' ? NAMES[g] : '';
+    const txt = '';   // r306: section label taken away (William)
     if (!txt) { mark.hidden = true; return; }
     mark.textContent = txt; mark.hidden = false; mark.style.visibility = 'hidden';
     const ph = document.querySelector('.phone'), scr = document.getElementById('screen-' + currentScreen);
