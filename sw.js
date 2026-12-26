@@ -5,7 +5,7 @@
  *   - Data (chapters, commentary, timeline, ...) is served from the phone's saved copy first and refreshed in the background.
  *   - ESV and NLT text (/api/...) is NEVER saved: the publishers do not allow it, so those versions need a connection.
  */
-const VER = 'r321';
+const VER = 'r322';
 const SHELL = 'vi-shell-' + VER;
 const DATA = 'vi-data';                     // chapters and pictures; survives updates; this is what "Download for offline use" fills
 const CDN = ['fonts.googleapis.com', 'fonts.gstatic.com', 'unpkg.com'];
@@ -87,7 +87,7 @@ async function staleWhileRevalidate(req) {
   return res || Response.error();
 }
 
-// r321: painted map tiles never change (a new painting gets a new folder), so a saved tile is used as it is
+// r322: painted map tiles never change (a new painting gets a new folder), so a saved tile is used as it is
 const TILES = 'vi-tiles-1';
 async function tileFirst(req) {
   const c = await caches.open(TILES);
