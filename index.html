@@ -347,6 +347,9 @@
   }
   .sheet::-webkit-scrollbar{ display:none; }
   .sheet.open{ transform: translateY(0); }
+  /* Dec 25: the verse inspector closes a little slower and softer than it opens */
+  .sheet:not(.open){ transition: transform .46s cubic-bezier(.33,.1,.25,1); }
+  .sheet-backdrop:not(.open){ transition: opacity .38s ease; }
 
   .wbw{ margin:0 0 14px; }
   .wbw-legend{ display:flex; flex-wrap:wrap; gap:4px 12px; margin:0 0 8px; font-family:'IBM Plex Sans',sans-serif; font-size:10px; color:var(--parchment-dim); }
@@ -4355,7 +4358,7 @@
   .phone.nav-dock .bottom-nav > :nth-child(5){ transform:translate(calc(var(--st) * -2), var(--dy)) scale(.69); }
   .phone.nav-dock .bottom-nav .nav-btn svg, .phone.nav-dock .bottom-nav .nav-center-circle svg{ transform:translateY(6px) scale(1.3); }
   /* r209: Notetaker on a narrow screen: no add line under each verse; a pencil in the top bar writes a note (it stays when the bar shrinks) */
-  .rd-pen{ flex:none; width:32px; height:30px; display:grid; place-items:center; margin-left:6px; padding:0; background:rgba(var(--gold-rgb),.14); border:1px solid rgba(var(--gold-rgb),.55); border-radius:7px; color:var(--gold); cursor:pointer; transition:transform .3s cubic-bezier(.2,.7,.2,1), opacity .22s ease; }
+  .rd-pen{ flex:none; width:32px; height:30px; display:grid; place-items:center; margin-left:6px; padding:0; background:rgba(var(--gold-rgb),.14); border:1px solid rgba(var(--gold-rgb),.55); border-radius:7px; color:var(--gold); cursor:pointer; transition:transform .42s cubic-bezier(.2,.7,.2,1), opacity .3s ease; }
   .rd-pen svg{ width:17px; height:17px; }
   .rd-pen[hidden]{ display:none; }
   #screen-read.rd-compact .rd-top .rd-pen{ transform:translateY(-1px) scale(.8); opacity:.55; }
@@ -4849,13 +4852,13 @@
   .rd-passw .rd-pass:active{ background:rgba(var(--gold-rgb),.16); }
   #screen-read .rd-top .vt-menuwrap{ margin-left:0; margin-right:auto; }
   /* r181: scrolled down, the top bar shrinks: the passage and version move up and fade a little, the reading-view and search buttons fade away upward */
-  #screen-read .rd-top{ position:relative; transition:padding .32s cubic-bezier(.2,.7,.2,1), background-color .32s ease, border-color .32s ease; }
-  #screen-read .rd-top .rd-passw, #screen-read .rd-top .vt-menuwrap{ transform-origin:left center; transition:transform .32s cubic-bezier(.2,.7,.2,1), opacity .32s ease, box-shadow .32s ease, border-color .32s ease; }
-  #screen-read .rd-top .rv-wrap, #screen-read .rd-top .rd-search{ transition:transform .3s cubic-bezier(.2,.7,.2,1), opacity .22s ease, visibility 0s linear 0s; }
+  #screen-read .rd-top{ position:relative; transition:padding .44s cubic-bezier(.2,.7,.2,1), background-color .44s ease, border-color .44s ease; }
+  #screen-read .rd-top .rd-passw, #screen-read .rd-top .vt-menuwrap{ transform-origin:left center; transition:transform .44s cubic-bezier(.2,.7,.2,1), opacity .44s ease, box-shadow .44s ease, border-color .44s ease; }
+  #screen-read .rd-top .rv-wrap, #screen-read .rd-top .rd-search{ transition:transform .42s cubic-bezier(.2,.7,.2,1), opacity .3s ease, visibility 0s linear 0s; }
   #screen-read.rd-compact .rd-top{ padding-top:3px; padding-bottom:3px; border-bottom-color:transparent; background-color:color-mix(in srgb, var(--ink) 88%, transparent); }
   #screen-read.rd-compact .rd-top .rd-passw{ transform:translate(-4px,-1px) scale(.86); opacity:.78; box-shadow:none; border-color:transparent; background:transparent; }
   #screen-read.rd-compact .rd-top .vt-menuwrap{ transform:translate(-14px,-1px) scale(.86); opacity:.7; }
-  #screen-read.rd-compact .rd-top .rv-wrap, #screen-read.rd-compact .rd-top .rd-search{ opacity:0; transform:translateY(-14px) scale(.85); pointer-events:none; visibility:hidden; transition:transform .3s cubic-bezier(.2,.7,.2,1), opacity .22s ease, visibility 0s linear .3s; }
+  #screen-read.rd-compact .rd-top .rv-wrap, #screen-read.rd-compact .rd-top .rd-search{ opacity:0; transform:translateY(-14px) scale(.85); pointer-events:none; visibility:hidden; transition:transform .42s cubic-bezier(.2,.7,.2,1), opacity .3s ease, visibility 0s linear .42s; }
   @media (prefers-reduced-motion: reduce){ #screen-read .rd-top, #screen-read .rd-top > *{ transition:none !important; } }
   /* r208: the top bar floats over the text. Scrolled, it turns see-through and frosted, and the passage and version stay fully readable */
   #screen-read{ position:relative; }
@@ -4865,12 +4868,12 @@
   #screen-read.rd-compact .rd-top{ background-color:transparent; border-bottom-color:transparent; box-shadow:none; }   /* r223: no dividing line while scrolling */
   /* r226: the frosted layer is its own layer that fades in and out (no flash when the bar changes), nearly solid at the very
      top and a little clearer toward the text, and it drains the color out of what passes under it instead of boosting it */
-  #screen-read .rd-top::before{ content:''; position:absolute; inset:0; z-index:-1; pointer-events:none; opacity:0; transition:opacity .32s ease;
+  #screen-read .rd-top::before{ content:''; position:absolute; inset:0; z-index:-1; pointer-events:none; opacity:0; transition:opacity .44s ease;
     background:linear-gradient(to bottom, color-mix(in srgb, var(--ink) 97%, transparent) 0%, color-mix(in srgb, var(--ink) 92%, transparent) 45%, color-mix(in srgb, var(--ink) 82%, transparent) 100%);
     -webkit-backdrop-filter:blur(22px) saturate(.45); backdrop-filter:blur(22px) saturate(.45); }
   #screen-read.rd-compact .rd-top::before{ opacity:1; }
   /* …and the text fades out gradually as it rises toward the bar, instead of meeting a hard edge */
-  #screen-read .rd-top::after{ content:''; position:absolute; left:0; right:0; top:100%; height:30px; pointer-events:none; opacity:0; transition:opacity .32s ease;
+  #screen-read .rd-top::after{ content:''; position:absolute; left:0; right:0; top:100%; height:30px; pointer-events:none; opacity:0; transition:opacity .44s ease;
     background:linear-gradient(to bottom, color-mix(in srgb, var(--ink) 82%, transparent), color-mix(in srgb, var(--ink) 45%, transparent) 45%, transparent); }
   #screen-read.rd-compact .rd-top::after{ opacity:1; }
   #screen-read.rd-compact .rd-top .rd-passw, #screen-read.rd-compact .rd-top .vt-menuwrap{ opacity:1; }
@@ -4929,6 +4932,16 @@
   .sx-top .sx-dots, .sx-dots{ width:70px; padding:2px 0; gap:7px; scroll-snap-type:none; cursor:grab; }
   .sx-dots.drag{ cursor:grabbing; }
   .sx-dots .sv-dot, .sx-top .sx-dots .sv-dot{ width:20px; height:20px; }
+  /* Dec 25: highlight colour = one dot + a small arrow; the arrow opens the other four colours */
+  .sx-top .sx-dotsw, .sx-dotsw{ flex:0 0 auto; justify-content:flex-start; overflow:visible; }
+  .sx-top .sx-dots, .sx-dots{ width:auto; overflow:visible; gap:2px; align-items:center; -webkit-mask-image:none !important; mask-image:none !important; cursor:default; scroll-snap-type:none; }
+  .sv-main{ display:flex; }
+  .sv-more{ width:20px; height:24px; display:grid; place-items:center; padding:0; border:0; background:none; color:var(--parchment-dim); cursor:pointer; border-radius:6px; transition:transform .2s ease, color .2s ease; }
+  .sx-dotsw.pop .sv-more{ color:var(--gold); transform:rotate(180deg); }
+  .sv-pop{ position:absolute; top:calc(100% + 6px); left:-6px; z-index:5; display:flex; gap:8px; padding:7px 9px; border-radius:14px; background:var(--ink-raised); border:1px solid var(--line); box-shadow:0 8px 22px rgba(var(--shadow-rgb),.28);
+    opacity:0; transform:translateY(-4px) scale(.96); transform-origin:top left; pointer-events:none; transition:opacity .18s ease, transform .2s cubic-bezier(.2,.8,.25,1); }
+  .sx-dotsw.pop .sv-pop{ opacity:1; transform:none; pointer-events:auto; }
+  .sv-pop .sv-dot{ width:22px; height:22px; }
   .sx-dotsw.can-r .sx-dots{ -webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 22px),rgba(0,0,0,.45) calc(100% - 11px),transparent 100%); mask-image:linear-gradient(90deg,#000 calc(100% - 22px),rgba(0,0,0,.45) calc(100% - 11px),transparent 100%); }
   .sx-dotsw.can-l .sx-dots{ -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22px); mask-image:linear-gradient(90deg,transparent 0,#000 22px); }
   .sx-dotsw.can-l.can-r .sx-dots{ -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22px,#000 calc(100% - 22px),rgba(0,0,0,.45) calc(100% - 11px),transparent 100%); mask-image:linear-gradient(90deg,transparent 0,#000 22px,#000 calc(100% - 22px),rgba(0,0,0,.45) calc(100% - 11px),transparent 100%); }
@@ -5019,6 +5032,7 @@
   html.tab-side .phone.vi-glide{ overflow:visible; clip-path:inset(0 calc(-1 * var(--vi-out, 0px) - 40px) 0 -40px); }
   html.tab-side .phone.vi-glide.side-open{ transform:translateX(calc(-1 * var(--vi-shift, 0px))); }
   html.tab-side .phone.vi-glide .sheet.sx{ --tside:var(--vi-w); right:calc(-1 * var(--vi-out, 0px)); width:var(--vi-w); transition:transform .42s cubic-bezier(.2,.8,.25,1); }
+  html.tab-side .phone.vi-glide .sheet.sx:not(.open){ transition:transform .54s cubic-bezier(.33,.1,.25,1); }
   html.tab-side .phone.vi-glide.side-open #screen-read .quick-nav{ padding-right:max(14px, calc((100% - 760px) / 2), calc(var(--vi-cover, 0px) + 14px)); }
   html.tab-side .phone:not(.split):not(.nd-side) .sheet.sx{ padding-left:max(22px, calc((var(--tside) - 520px) / 2)); padding-right:max(22px, calc((var(--tside) - 520px) / 2)); }
   html.tab-side .phone:not(.split):not(.nd-side) .sheet.sx::before, html.tab-side .phone:not(.split):not(.nd-side) .sheet.sx::after{ content:''; flex:1 1 0; min-height:0; }
@@ -5389,7 +5403,7 @@
   /* ---------- r215: the notes panel (notedock.js) ---------- */
   :root{ --ntc-blue:#2f4a8a; --ntc-red:#8f3030; --ntc-green:#356645; --ntc-gold:var(--gold); }
   html[data-theme="dark"]{ --ntc-blue:#9db2e6; --ntc-red:#e59a9a; --ntc-green:#97cfa5; }
-  .rd-notes{ flex:none; width:32px; height:30px; display:grid; place-items:center; margin-left:6px; padding:0; background:none; border:1px solid var(--line); border-radius:7px; color:var(--gold); cursor:pointer; transition:transform .3s cubic-bezier(.2,.7,.2,1), opacity .22s ease, background .2s; }
+  .rd-notes{ flex:none; width:32px; height:30px; display:grid; place-items:center; margin-left:6px; padding:0; background:none; border:1px solid var(--line); border-radius:7px; color:var(--gold); cursor:pointer; transition:transform .42s cubic-bezier(.2,.7,.2,1), opacity .3s ease, background .2s; }
   .rd-notes svg{ width:17px; height:17px; }
   .rd-notes.on{ background:var(--gold); border-color:var(--gold); color:var(--on-gold, #fffaf0); }
   #screen-read.rd-compact .rd-top .rd-notes{ transform:translateY(-1px) scale(.8); opacity:.7; }
@@ -6243,7 +6257,7 @@
         <div class="sx-vmenu" id="sxVerMenu" role="listbox" hidden></div>
       </div>
       <div class="sx-dotsw" id="sxDotsW">
-        <div class="sx-dots" id="svDots" role="group" aria-label="Highlight colour (swipe for more)"></div>
+        <div class="sx-dots" id="svDots" role="group" aria-label="Highlight colour"></div>
       </div>
       <div class="sx-btns" id="svBtns">
         <button type="button" class="sx-ib" data-w="f" aria-pressed="false" aria-label="Favorite" title="Favorite"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg></button>

@@ -85,34 +85,27 @@
 
   // ---------- the verse sheet (controls line: colours you can swipe, favorite, bookmark) ----------
   var built = false;
+  // Dec 25: one colour shows, with a small arrow that opens the other four. The colour shown is the verse's own,
+  // or the last one used. Tap it to highlight (tap again to clear); pick another from the arrow to switch.
+  function lastC() { try { var n = Number(localStorage.getItem('vi_hl_last')); return n >= 1 && n <= COLORS.length ? n : 1; } catch (e) { return 1; } }
+  function setLast(n) { try { localStorage.setItem('vi_hl_last', String(n)); } catch (e) { /* ignore */ } }
+  function dotBtn(n, cls) { return '<button type="button" class="sv-dot hl-d' + n + (cls ? ' ' + cls : '') + '" data-c="' + n + '" aria-label="Highlight ' + COLORS[n - 1][1].toLowerCase() + '" aria-pressed="false"></button>'; }
+  function closePop() { var w = $('sxDotsW'); if (w) w.classList.remove('pop'); var m = $('svMore'); if (m) m.setAttribute('aria-expanded', 'false'); }
   function buildRow() {
     var ctl = $('sxCtl'), dots = $('svDots'); if (!ctl || !dots) return null;
     if (built) return ctl; built = true;
-    dots.innerHTML = COLORS.map(function (c, i) {
-      return '<button type="button" class="sv-dot hl-d' + (i + 1) + '" data-c="' + (i + 1) + '" aria-label="Highlight ' + c[1].toLowerCase() + '" aria-pressed="false"></button>';
-    }).join('');
-    var w = $('sxDotsW');
-    var cues = function () { w.classList.toggle('can-l', dots.scrollLeft > 4); w.classList.toggle('can-r', dots.scrollLeft < dots.scrollWidth - dots.clientWidth - 4); };
-    dots.addEventListener('scroll', cues, { passive: true });
-    // r187: no arrows. On a computer the colours scroll with the mouse wheel, or by dragging them sideways
-    dots.addEventListener('wheel', function (ev) {
-      if (dots.scrollWidth <= dots.clientWidth) return;
-      var d = Math.abs(ev.deltaX) > Math.abs(ev.deltaY) ? ev.deltaX : ev.deltaY;
-      if (!d) return; ev.preventDefault(); dots.scrollLeft += d;
-    }, { passive: false });
-    var drag = null;
-    dots.addEventListener('pointerdown', function (ev) { if (ev.pointerType !== 'mouse' || ev.button !== 0) return; drag = { x: ev.clientX, s: dots.scrollLeft, moved: false }; });
-    window.addEventListener('pointermove', function (ev) {
-      if (!drag) return; var dx = ev.clientX - drag.x;
-      if (!drag.moved && Math.abs(dx) > 4) { drag.moved = true; dots.classList.add('drag'); }
-      if (drag.moved) dots.scrollLeft = drag.s - dx;
-    });
-    window.addEventListener('pointerup', function () { if (drag && drag.moved) { dots._noClick = true; setTimeout(function () { dots._noClick = false; }, 0); } drag = null; dots.classList.remove('drag'); });
-    dots._cues = cues;
+    dots.innerHTML = '<span class="sv-main"></span><button type="button" class="sv-more" id="svMore" data-more="1" aria-haspopup="true" aria-expanded="false" aria-label="More highlight colours"><svg viewBox="0 0 10 6" width="9" height="6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' +
+      '<div class="sv-pop" id="svPop" role="group" aria-label="Highlight colours"></div>';
+    document.addEventListener('click', function (ev) { if (!ev.target.closest('#sxDotsW')) closePop(); });
     ctl.addEventListener('click', function (ev) {
-      var t = ev.target.closest('button'); if (!t || !sheetCtx || $('svDots')._noClick) return;
+      var t = ev.target.closest('button'); if (!t || !sheetCtx) return;
       var s = sheetCtx, r = rec(keyOf(s.b, s.c, s.v));
-      if (t.dataset.c) setFlag(s.b, s.c, s.v, s.t, 'c', r && r.c === Number(t.dataset.c) ? 0 : Number(t.dataset.c));
+      if (t.dataset.more) { var w = $('sxDotsW'), on = !w.classList.contains('pop'); w.classList.toggle('pop', on); t.setAttribute('aria-expanded', String(on)); return; }
+      if (t.dataset.c) {
+        var n = Number(t.dataset.c), fromPop = !!t.closest('.sv-pop');
+        setLast(n); closePop();
+        setFlag(s.b, s.c, s.v, s.t, 'c', (!fromPop && r && r.c === n) ? 0 : n);
+      }
       else if (t.dataset.w) setFlag(s.b, s.c, s.v, s.t, t.dataset.w, r && r[t.dataset.w] ? 0 : 1);
     });
     return ctl;
@@ -123,7 +116,10 @@
     var r = rec(keyOf(sheetCtx.b, sheetCtx.c, sheetCtx.v)) || { c: 0, b: 0, f: 0 };
     var vt = $('sheetVerseText');       // the verse in the inspector takes the colour too
     if (vt) { for (var i = 1; i <= COLORS.length; i++) vt.classList.remove('hl-' + i); if (r.c) vt.classList.add('hl-' + r.c); }
-    row.querySelectorAll('.sv-dot').forEach(function (d) { var on = Number(d.dataset.c) === r.c; d.classList.toggle('on', on); d.setAttribute('aria-pressed', String(on)); });
+    var main = r.c || lastC(), mw = row.querySelector('.sv-main'), pop = $('svPop');
+    if (mw) mw.innerHTML = dotBtn(main, r.c ? 'on' : '');
+    if (pop) pop.innerHTML = COLORS.map(function (c, i) { return i + 1 === main ? '' : dotBtn(i + 1); }).join('');
+    row.querySelectorAll('.sv-main .sv-dot').forEach(function (d) { d.setAttribute('aria-pressed', String(!!r.c)); });
     ['f', 'b'].forEach(function (k) { var b = row.querySelector('[data-w="' + k + '"]'); if (b) { b.classList.toggle('on', !!r[k]); b.setAttribute('aria-pressed', String(!!r[k])); } });
     var w = row.querySelector('.sx-warn'), sh = $('sheet');
     var warn = $('svWarn');
@@ -133,18 +129,7 @@
   function onSheet(book, ch, v, text) {
     sheetCtx = { b: book, c: Number(ch), v: Number(v), t: text };
     buildRow(); refreshRow();
-    var dots = $('svDots');
-    if (dots) {
-      dots.scrollLeft = 0;       // a colour picked earlier may be off to the right; show it
-      var r = rec(keyOf(book, ch, v));
-      if (r && r.c > 3) setTimeout(function () { var d = dots.querySelector('[data-c="' + r.c + '"]'); if (d) dots.scrollTo({ left: d.offsetLeft - 2 }); }, 60);
-      setTimeout(function () {
-        if (dots._cues) dots._cues();
-        if (!nudged && dots.scrollWidth > dots.clientWidth && dots.scrollLeft === 0) {      // one small hint per visit that the colours slide
-          nudged = true; setTimeout(function () { dots.scrollTo({ left: 34, behavior: 'smooth' }); setTimeout(function () { dots.scrollTo({ left: 0, behavior: 'smooth' }); }, 520); }, 450);
-        }
-      }, 120);
-    }
+    closePop();
   }
 
   // ---------- the Saved screen ----------
