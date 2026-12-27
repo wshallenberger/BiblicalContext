@@ -311,8 +311,16 @@
       '<div class="lc-in"><h4>' + esc(title) + '</h4>' + (body ? '<p>' + esc(body) + '</p>' : '') +
       '<div class="lc-a">' + (actions || '') + more + '</div></div></article>';
   }
+  // r328: each kind of text card sits on one of four painted paper backgrounds; some are mirrored on alternate cards for variety
+  var PAPER = { poetry: 'watercolor', moment: 'watercolor', story: 'watercolor', word: 'manuscript', voice: 'manuscript', ot: 'manuscript', scripture: 'manuscript',
+    history: 'map', dig: 'map', place: 'map', custom: 'botanical', person: 'botanical' };
+  var PAPER_FLIP = { watercolor: 1, map: 1, botanical: 1 };
+  function paper(kind, n) {
+    var p = PAPER[kind] || 'botanical';
+    return '<img class="lc-paper' + (PAPER_FLIP[p] && n % 2 ? ' flip' : '') + '" src="images/learn/learn-' + p + '.webp" alt="" aria-hidden="true" decoding="async">';
+  }
   function textCard(kind, kicker, title, body, actions, extra) {
-    return '<article class="lc lc-text lc-' + kind + '">' + motif(feed.cnt++) + '<span class="lc-ic">' + (KICON[kind] || KICON.scripture) + '</span><div class="lc-in"><span class="lc-k">' + esc(kicker) + '</span><h4>' + (extra && extra.rawTitle ? title : esc(title)) + '</h4>' +
+    return '<article class="lc lc-text has-paper lc-' + kind + '">' + paper(kind, feed.cnt++) + '<span class="lc-ic">' + (KICON[kind] || KICON.scripture) + '</span><div class="lc-in"><span class="lc-k">' + esc(kicker) + '</span><h4>' + (extra && extra.rawTitle ? title : esc(title)) + '</h4>' +
       (body ? '<p>' + esc(body) + '</p>' : '') + (actions ? '<div class="lc-a">' + actions + '</div>' : '') + '</div></article>';
   }
   var learnP = null;

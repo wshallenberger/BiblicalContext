@@ -3325,6 +3325,22 @@
   .lc-moment{ --k:var(--blue); } .lc-story{ --k:var(--verdigris); } .lc-word{ --k:#7a5fa8; } .lc-dig{ --k:#9a6a2a; }
   html[data-theme="dark"] .lc-history, html[data-theme="dark"] .lc-dig{ --k:#d6a45a; } html[data-theme="dark"] .lc-word{ --k:#b59ae0; }
   .lc-word h4{ margin-top:10px; }
+  /* r328 Learn Something New: painted paper backgrounds (William's art) behind the text cards */
+  .lc-text.has-paper{ background:#efe4cb; color:#2f2208; }
+  .lc-paper{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:0; pointer-events:none; }
+  .lc-paper.flip{ transform:scaleX(-1); }
+  .lc-text.has-paper h4{ color:#2a1d07; }
+  .lc-text.has-paper p{ color:#5a4526; }
+  .lc-text.has-paper .lc-tr{ color:#6b5534; }
+  .lc-text.has-paper .lc-ic{ background:rgba(255,250,238,.55); }
+  .lc-text.has-paper .lc-go{ background:rgba(255,250,238,.5); }
+  .lc-text.has-paper{ --k:#7a5a1e; } .lc-text.has-paper.lc-poetry{ --k:#5e4c96; } .lc-text.has-paper.lc-word{ --k:#6a4f99; } .lc-text.has-paper.lc-history, .lc-text.has-paper.lc-dig{ --k:#8a5718; } .lc-text.has-paper.lc-moment, .lc-text.has-paper.lc-ot{ --k:#2f5f8a; } .lc-text.has-paper.lc-story, .lc-text.has-paper.lc-custom{ --k:#3f6a4c; } .lc-text.has-paper.lc-voice{ --k:#8a2f2f; }
+  html[data-theme="dark"] .lc-text.has-paper{ background:#1c1813; color:#f1e7cd; }
+  html[data-theme="dark"] .lc-paper{ filter:brightness(.34) saturate(.85) contrast(1.05); }
+  html[data-theme="dark"] .lc-text.has-paper h4{ color:#f4ead2; }
+  html[data-theme="dark"] .lc-text.has-paper p, html[data-theme="dark"] .lc-text.has-paper .lc-tr{ color:#d9ccae; }
+  html[data-theme="dark"] .lc-text.has-paper .lc-ic, html[data-theme="dark"] .lc-text.has-paper .lc-go{ background:rgba(20,16,10,.45); }
+  html[data-theme="dark"] .lc-text.has-paper{ --k:#d9b84a; } html[data-theme="dark"] .lc-text.has-paper.lc-poetry, html[data-theme="dark"] .lc-text.has-paper.lc-word{ --k:#c3b3ee; } html[data-theme="dark"] .lc-text.has-paper.lc-moment, html[data-theme="dark"] .lc-text.has-paper.lc-ot{ --k:#9cc4ea; } html[data-theme="dark"] .lc-text.has-paper.lc-story, html[data-theme="dark"] .lc-text.has-paper.lc-custom{ --k:#9fd0ae; } html[data-theme="dark"] .lc-text.has-paper.lc-voice{ --k:#eaa0a0; } html[data-theme="dark"] .lc-text.has-paper.lc-history, html[data-theme="dark"] .lc-text.has-paper.lc-dig{ --k:#e0b26a; }
   .lc-gr{ display:block; font:500 48px/1.15 'Literata',serif; color:var(--k); }
   .lc-tr{ display:block; margin-top:6px; font:italic 14px 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); }
 
