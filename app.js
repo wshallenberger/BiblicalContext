@@ -420,6 +420,35 @@ function displayImageUrl(url) {
   return wmSnap(url);
 }
 
+// r327 picture framing. A picture marked data-fit="art" or data-fit="photo" is fitted to its frame when it loads and
+// whenever the frame changes size. If filling the frame would cut off too much of it (paintings are allowed to lose
+// less than photos), the whole picture is shown over a soft blurred copy of itself instead. A tall picture that is cropped
+// keeps its upper part, where faces and the subject usually are.
+const PF_KEEP = { art: 0.72, photo: 0.55 };
+let pfRO = null;
+function picFit(img) {
+  if (!img || !img.isConnected) return;
+  const box = img.parentNode, W = box.clientWidth, H = box.clientHeight || 0, nw = img.naturalWidth, nh = img.naturalHeight;
+  if (!W || !nw || !nh) return;
+  const cap = img.dataset.maxh ? (parseFloat(getComputedStyle(img).maxHeight) || parseFloat(img.dataset.maxh)) : 0;   // frames whose height follows the picture, up to a limit
+  const fh = cap ? Math.min(cap, W * nh / nw) : H;
+  if (!fh) return;
+  const ai = nw / nh, af = W / fh, keep = Math.min(ai / af, af / ai);
+  const contain = keep < (PF_KEEP[img.dataset.fit] || 0.6);
+  box.classList.toggle('pf-contain', contain);
+  img.style.setProperty('--fp', !contain && ai < af ? '50% 30%' : '50% 50%');
+  let bg = box.querySelector(':scope > i.pf-bg');
+  if (contain && !bg) { bg = document.createElement('i'); bg.className = 'pf-bg'; box.insertBefore(bg, box.firstChild); }
+  if (bg) { bg.hidden = !contain; if (contain) bg.style.backgroundImage = 'url("' + (img.currentSrc || img.src).replace(/"/g, '%22') + '")'; if (cap) bg.style.height = contain ? (cap + 32) + 'px' : ''; }
+  if (cap) img.style.height = contain ? cap + 'px' : '';
+  if (typeof ResizeObserver !== 'undefined') {
+    if (!pfRO) pfRO = new ResizeObserver(es => es.forEach(e => { const i = e.target.querySelector(':scope > img[data-fit]'); if (i && i.complete) picFit(i); }));
+    if (!box.dataset.pfo) { box.dataset.pfo = 1; pfRO.observe(box); }
+  }
+}
+document.addEventListener('load', e => { const t = e.target; if (t && t.tagName === 'IMG' && t.hasAttribute('data-fit')) picFit(t); }, true);
+function picFitAll(root) { (root || document).querySelectorAll('img[data-fit]').forEach(i => { if (i.complete && i.naturalWidth) picFit(i); }); }
+
 function renderImageSlide(slideId, imageData, placeholderText) {
   const slide = document.getElementById(slideId);
   if (imageData && imageData.url) {
@@ -3944,7 +3973,7 @@ function parseRefs(r) {
 function libPhoto(keys) {
   const im = (keys || []).map(k => MAPIMG[k]).filter(Boolean)[0];
   if (!im) return '';
-  return `<figure class="lib-photo"><img src="${escHtml(mapImgUrl(im, 700))}" alt="${escHtml(im.n || im.c || '')}" loading="lazy" decoding="async" onerror="this.parentNode.remove()"><figcaption>${escHtml(im.c || '')} ${digCredit(im)}</figcaption></figure>`;
+  return `<figure class="lib-photo"><img data-fit="photo" data-maxh="150" src="${escHtml(mapImgUrl(im, 700))}" alt="${escHtml(im.n || im.c || '')}" loading="lazy" decoding="async" onerror="this.parentNode.remove()"><figcaption>${escHtml(im.c || '')} ${digCredit(im)}</figcaption></figure>`;
 }
 function libRefChips(r, limit) {
   const refs = parseRefs(r); const key = currentBook;
@@ -4017,7 +4046,7 @@ function renderArchTab(ov) {
   if (!mine.length) {
     const main = archPrimary(ov);
     return '<p class="panel-eyebrow">ARCHAEOLOGY</p>' +
-      (main ? `<figure class="arch-fig"><div class="arch-photo"><img src="${displayImageUrl(main.url)}" alt="${escHtml(main.name)}" loading="lazy" decoding="async" onerror="this.parentNode.remove()"><span>${escHtml(main.name)}</span></div>${main.img ? `<figcaption>${escHtml(main.img.c || '')} ${digCredit(main.img)}</figcaption>` : ''}</figure>` : '') +
+      (main ? `<figure class="arch-fig"><div class="arch-photo"><img data-fit="photo" data-maxh="340" src="${displayImageUrl(main.url)}" alt="${escHtml(main.name)}" loading="lazy" decoding="async" onerror="this.parentNode.remove()"><span>${escHtml(main.name)}</span></div>${main.img ? `<figcaption>${escHtml(main.img.c || '')} ${digCredit(main.img)}</figcaption>` : ''}</figure>` : '') +
       (items.length ? items.map(x => `<div class="au-row"><p class="ctx-subhead">${escHtml(x.h)}</p><p class="panel-text">${escHtml(x.t)}</p>${srcL(x.src)}</div>`).join('')
         : '<div class="tpl-card"><p class="panel-text dim" style="margin:0;">Sites, digs and artifacts tied to this chapter. Coming soon.</p></div>');
   }
@@ -4026,7 +4055,7 @@ function renderArchTab(ov) {
     `<p class="lib-intro">${mine.length} ${mine.length === 1 ? 'find or site' : 'finds and sites'} tied to this chapter.</p><details class="acc acc-sm"><summary>WHAT THE TAGS MEAN</summary><div class="acc-body"><div class="lib-legend">${legend}</div></div></details>` +
     libSection('FINDS &amp; SITES', mine.map(x => siteCardHTML(x)), 5) +
     (items.length ? '<p class="ctx-subhead lib-sec">NOTES ON THIS CHAPTER</p>' + items.map(x => `<div class="au-row"><p class="ctx-subhead">${escHtml(x.h)}</p><p class="panel-text">${escHtml(x.t)}</p>${srcL(x.src)}</div>`).join('') : '') +
-    (extras.length ? bkSection('MORE PHOTOS FROM THE DIGS (' + Math.min(extras.length, 4) + ')', extras.slice(0, 4).map(d => `<figure class="arch-fig arch-card"><div class="arch-photo"><img src="${escHtml(mapImgUrl(d, 700))}" alt="${escHtml(d.n || '')}" loading="lazy" decoding="async" onerror="this.parentNode.remove()"><span>${escHtml(d.n || '')}</span></div><figcaption>${escHtml(d.c || '')} ${digCredit(d)}</figcaption></figure>`).join('')) : '');
+    (extras.length ? bkSection('MORE PHOTOS FROM THE DIGS (' + Math.min(extras.length, 4) + ')', extras.slice(0, 4).map(d => `<figure class="arch-fig arch-card"><div class="arch-photo"><img data-fit="photo" data-maxh="340" src="${escHtml(mapImgUrl(d, 700))}" alt="${escHtml(d.n || '')}" loading="lazy" decoding="async" onerror="this.parentNode.remove()"><span>${escHtml(d.n || '')}</span></div><figcaption>${escHtml(d.c || '')} ${digCredit(d)}</figcaption></figure>`).join('')) : '');
 }
 function renderPeopleTab(ov) {
   const mine = PEOPLE.filter(inThisChapter);
@@ -4484,16 +4513,16 @@ function renderOverview(ctx) {
     <div class="ov-grid">
       ${block('ov-full ov-sum', 'SUMMARY', 'var(--verdigris)', 'context', `<span class="ov-title">${escHtml(currentChapterData.title)}</span><span class="ov-sumtext">${escHtml(ov.summary || ctx.sparkNotes)}</span>`, 'setting')}
       ${ctx.currentImage && ctx.currentImage.url
-        ? `<button class="ov-blk ov-setblk" data-go="gallery" data-section="setting"><span class="ov-setphoto"><img src="${displayImageUrl(ctx.currentImage.url)}" alt="" loading="lazy" decoding="async" onerror="imgRetry(this)"><span class="ov-artlabel" style="color:#fff">SETTING<i>›</i></span><span class="ov-placename">${escHtml(place)}</span></span><span class="ov-setdesc">${escHtml(ovShortCap(ov.settingLine || '', 44))}</span></button>`
+        ? `<button class="ov-blk ov-setblk" data-go="gallery" data-section="setting"><span class="ov-setphoto"><img data-fit="photo" src="${displayImageUrl(ctx.currentImage.url)}" alt="" loading="lazy" decoding="async" onerror="imgRetry(this)"><span class="ov-artlabel" style="color:#fff">SETTING<i>›</i></span><span class="ov-placename">${escHtml(place)}</span></span><span class="ov-setdesc">${escHtml(ovShortCap(ov.settingLine || '', 44))}</span></button>`
         : block('', 'SETTING', 'var(--verdigris)', 'gallery', `<span class="ov-sn ov-sn3">${escHtml(place)}. ${escHtml(ov.settingLine || '')}</span>`, 'setting')}
       ${block('', 'HISTORY', 'var(--blue)', 'context', seg(ov.history, 'var(--verdigris)'), 'setting')}
       ${block('', 'CUSTOMS', 'var(--burgundy)', 'context', seg(ov.customs, 'var(--blue)'), 'setting')}
       ${block('', 'TRANSLATIONS', 'var(--gold)', 'translation', words)}
-      ${img ? `<button class="ov-blk ov-full ov-artblk" data-go="gallery"><img src="${displayImageUrl(img.url)}" alt="${escHtml(img.caption)}" loading="lazy" decoding="async" onerror="imgRetry(this)"><span class="ov-artlabel">ART<i>›</i></span><span class="ov-artcap">${escHtml(ovShortCap(img.caption))}</span></button>` : block('ov-full', 'ART', 'var(--gold)', 'gallery', '<span class="ov-sn">Artwork coming soon.</span>')}
+      ${img ? `<button class="ov-blk ov-full ov-artblk" data-go="gallery"><img data-fit="art" src="${displayImageUrl(img.url)}" alt="${escHtml(img.caption)}" loading="lazy" decoding="async" onerror="imgRetry(this)"><span class="ov-artlabel">ART<i>›</i></span><span class="ov-artcap">${escHtml(ovShortCap(img.caption))}</span></button>` : block('ov-full', 'ART', 'var(--gold)', 'gallery', '<span class="ov-sn">Artwork coming soon.</span>')}
       ${block('ov-refblk', 'REFERENCES', 'var(--gold)', 'xref', refs)}
       ${block('ov-cmblk', 'COMMENTARY', 'var(--burgundy)', 'commentary', voices)}
       ${arch
-        ? `<button class="ov-blk ov-setblk${arch.img ? ' ov-setfit' : ''}" data-go="archaeology"><span class="ov-setphoto"><img src="${escHtml(displayImageUrl(arch.url))}" alt="" loading="lazy" decoding="async" onerror="imgRetry(this)"><span class="ov-artlabel" style="color:#fff">ARCHAEOLOGY<i>›</i></span><span class="ov-placename">${escHtml(arch.name)}</span></span><span class="ov-setdesc">${escHtml(ovShortCap(arch.desc, 44))}</span></button>`
+        ? `<button class="ov-blk ov-setblk${arch.img ? ' ov-setfit' : ''}" data-go="archaeology"><span class="ov-setphoto"><img data-fit="photo" src="${escHtml(displayImageUrl(arch.url))}" alt="" loading="lazy" decoding="async" onerror="imgRetry(this)"><span class="ov-artlabel" style="color:#fff">ARCHAEOLOGY<i>›</i></span><span class="ov-placename">${escHtml(arch.name)}</span></span><span class="ov-setdesc">${escHtml(ovShortCap(arch.desc, 44))}</span></button>`
         : block('', 'ARCHAEOLOGY', 'var(--blue)', 'archaeology', ov.archaeology ? seg(ov.archaeology, 'var(--gold)') : '<span class="ov-sn ov-sn3">Sites, digs and artifacts tied to this chapter. Coming soon.</span>')}
       ${block('ov-top', 'ORIGINAL WRITING', 'var(--verdigris)', 'author', `<span class="ov-kv"><span><em>AUTHOR</em>${escHtml(ov.author || clip(ctx.author, 70))}</span><span><em>GENRE</em>${escHtml(ov.genre || String(ctx.genre).split(/[,—.]/)[0])}</span><span><em>AUDIENCE</em>${escHtml(ov.audience || clip(ctx.audience, 60))}</span>${GOSPEL_FACTS[currentBook] ? `<span><em>FOCUS</em>${escHtml(GOSPEL_FACTS[currentBook].focus)}</span>` : ''}</span>`, 'writing')}
       ${block('ov-full ov-tlblk', 'TIMELINE', 'var(--blue)', 'context', `<span class="ov-tl3" id="ovTl3">${tl3Html()}</span><span class="ov-tlcap">IN THIS CHAPTER</span><span class="ov-rail">${tl}</span>`, 'timeline')}
