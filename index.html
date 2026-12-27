@@ -28,7 +28,7 @@
 <meta name="twitter:description" content="Read the Bible and dive into the setting, history, original words and commentary behind every verse.">
 <meta name="twitter:image" content="https://dailybutter.app/icons/og-logo.png?v=4">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=Noto+Serif+Hebrew:wght@400;500&family=Patrick+Hand&family=Kalam:wght@400&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=Noto+Serif+Hebrew:wght@400;500&family=Patrick+Hand&family=Kalam:wght@400&family=Caveat:wght@500&family=Cardo:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="preconnect" href="https://unpkg.com">
 <link rel="preconnect" href="https://upload.wikimedia.org">
 <meta name="color-scheme" content="light dark">
@@ -1553,10 +1553,14 @@
   .pd.hub{ min-width:34px; height:34px; border-radius:17px; font-size:12px; line-height:30px; box-shadow:0 0 0 2px var(--bc), 0 2px 8px rgba(40,28,10,.4); }
   .pm-wrap.dots.sel .pd{ box-shadow:0 0 0 3px #C9A227, 0 0 0 7px rgba(201,162,39,.3); transform:scale(1.2); }
   .pm-wrap.dots .pm-lab.hub{ top:100%; margin-top:5px; }
-  .mp-place{ pointer-events:none; z-index:30; white-space:nowrap; font:600 10.5px/14px 'IBM Plex Sans',sans-serif; color:#3a2d12; text-shadow:0 0 3px #f6efdc,0 0 3px #f6efdc,0 0 2px #f6efdc,0 0 2px #f6efdc; }
-  .mp-place.c i{ display:inline-block; width:6px; height:6px; margin:0 4px 1px 0; border-radius:50%; background:#fffaf0; border:1.5px solid #3a2d12; vertical-align:middle; }
-  .mp-place.r{ font-weight:700; font-size:10px; letter-spacing:.16em; color:rgba(92,70,28,.78); }
-  .mp-place.w{ font-style:italic; font-weight:500; font-size:11px; color:#3d6b80; text-shadow:0 0 3px #e9f1f3,0 0 3px #e9f1f3,0 0 2px #e9f1f3; }
+  /* r336: old-atlas lettering. Towns in small caps; regions in spaced capitals on a gentle curve; water in blue italics */
+  .mp-place{ pointer-events:none; z-index:30; white-space:nowrap; font:700 13px/16px 'Cardo',Georgia,serif; font-variant:small-caps; letter-spacing:.03em; color:#2f2a22; text-shadow:0 0 3px #f6efdc,0 0 3px #f6efdc,0 0 2px #f6efdc,0 0 2px #f6efdc,0 0 5px #f6efdc; }
+  .mp-place.c i{ display:inline-block; width:6px; height:6px; margin:0 5px 2px 0; border-radius:50%; background:#fffaf0; border:1.5px solid #2f2a22; vertical-align:middle; }
+  .mp-place.r, .mp-place.w{ text-shadow:none; line-height:0; }
+  .mp-place svg{ display:block; overflow:visible; }
+  .mp-place svg text{ paint-order:stroke; stroke-linejoin:round; }
+  .mp-place.r svg text{ font:400 14px 'Cardo',Georgia,serif; letter-spacing:.34em; fill:#8a3b2c; fill-opacity:.85; stroke:#f6efdc; stroke-width:3px; stroke-opacity:.9; }
+  .mp-place.w svg text{ font:italic 400 14.5px 'Cardo',Georgia,serif; letter-spacing:.06em; fill:#2f5a86; stroke:#dcebf0; stroke-width:2.6px; stroke-opacity:.85; }
   .pm{ position:relative; width:54px; height:54px; border-radius:50%; background:var(--kc); border:3px solid var(--kc); box-shadow:0 0 0 2px #fffaf0, 0 4px 12px rgba(40,28,10,.42); animation:pmIn .35s cubic-bezier(.2,.9,.3,1.3) both; transition:transform .18s ease, box-shadow .18s ease; }
   .pm img{ width:100%; height:100%; border-radius:50%; object-fit:cover; display:block; background:#d9cfb8; -webkit-user-drag:none; user-select:none; }
   .pm:hover{ transform:scale(1.08); }

@@ -5456,9 +5456,9 @@ const MAP_PLACES = [
   ['32.79,35.53', 'Tiberias', 'c', 9, 99], ['32.754,35.28', 'Sepphoris', 'c', 9.5, 99], ['32.50,34.89', 'Caesarea', 'c', 7.5, 99], ['33.27,35.20', 'Tyre', 'c', 7, 99],
   ['33.56,35.37', 'Sidon', 'c', 7, 99], ['33.25,35.69', 'Caesarea Philippi', 'c', 8.5, 99], ['32.275,35.19', 'Sebaste', 'c', 9.5, 99], ['31.53,35.10', 'Hebron', 'c', 8.5, 99], ['30.3285,35.4444', 'Petra', 'c', 6.5, 99],
   ['31.50,34.47', 'Gaza', 'c', 7, 99], ['32.05,34.75', 'Joppa', 'c', 8, 99], ['33.51,36.29', 'Damascus', 'c', 6, 99], ['32.28,35.89', 'Gerasa', 'c', 8.5, 99], ['32.50,35.50', 'Scythopolis', 'c', 9, 99],
-  ['32.82,35.59', 'Sea of Galilee', 'w', 8.2, 13.5], ['31.50,35.47', 'Dead Sea', 'w', 7.5, 13], ['32.18,35.55', 'Jordan River', 'w', 9.5, 13], ['33.0,34.3', 'Mediterranean Sea', 'w', 3.5, 9.5],
+  ['32.82,35.59', 'Sea of Galilee', 'w', 8.2, 13.5], ['31.50,35.47', 'Dead Sea', 'w', 7.5, 13, null, { a: -90 }], ['32.18,35.555', 'Jordan River', 'w', 9.5, 13, null, { a: -88 }], ['33.0,34.3', 'Mediterranean Sea', 'w', 3.5, 9.5, null, { b: -5 }],
   ['31.62,35.0', 'JUDEA', 'r', 6.3, 9.3], ['32.30,35.22', 'SAMARIA', 'r', 6.3, 9.3], ['32.90,35.30', 'GALILEE', 'r', 6.3, 9.3], ['32.0,35.74', 'PEREA', 'r', 6.3, 9.3],
-  ['32.60,35.95', 'DECAPOLIS', 'r', 6.3, 9.3], ['31.30,35.0', 'IDUMEA', 'r', 6.3, 9.3], ['33.45,35.45', 'PHOENICIA', 'r', 6.3, 9.3], ['30.5,31.0', 'EGYPT', 'r', 4, 9.3], ['33.9,36.3', 'SYRIA', 'r', 5, 9.3], ['27.8,34.4', 'Red Sea', 'w', 4.5, 7.5],
+  ['32.60,35.95', 'DECAPOLIS', 'r', 6.3, 9.3], ['31.30,35.0', 'IDUMEA', 'r', 6.3, 9.3], ['33.45,35.45', 'PHOENICIA', 'r', 6.3, 9.3], ['30.5,31.0', 'EGYPT', 'r', 4, 9.3], ['33.9,36.3', 'SYRIA', 'r', 5, 9.3], ['27.8,34.4', 'Red Sea', 'w', 4.5, 7.5, null, { a: 58 }],
   ['36.202,36.16', 'Antioch', 'c', 4.5, 99, 'antioch'], ['36.918,34.893', 'Tarsus', 'c', 5, 99, 'tarsus'], ['37.94,27.342', 'Ephesus', 'c', 4.5, 99, 'ephesus'],
   ['37.906,22.88', 'Corinth', 'c', 4.5, 99, 'corinth'], ['37.8833,22.9833', 'Cenchreae', 'c', 8, 99], ['37.9085,23.005', 'Isthmia', 'c', 8, 99], ['43.5397,16.4833', 'Salona', 'c', 5, 99], ['41.1189,1.2445', 'Tarraco', 'c', 5, 99], ['40.0,-3.5', 'Spain', 'r', 3, 6], ['44.0,17.0', 'Illyricum', 'r', 4, 6], ['37.984,23.727', 'Athens', 'c', 4.5, 99], ['41.013,24.287', 'Philippi', 'c', 5, 99, 'philippi'], ['40.64,22.944', 'Thessalonica', 'c', 5, 99],
   ['41.903,12.496', 'Rome', 'c', 3.5, 99, 'rome'], ['39.755,26.156', 'Troas', 'c', 5.5, 99, 'troas'], ['38.305,31.189', 'Pisidian Antioch', 'c', 6, 99], ['37.871,32.485', 'Iconium', 'c', 6, 99],
@@ -5466,30 +5466,57 @@ const MAP_PLACES = [
   ['40.823,14.119', 'Puteoli', 'c', 5.5, 99], ['35.95,14.41', 'Malta', 'c', 5, 99], ['36.26,29.985', 'Myra', 'c', 6, 99], ['35.0,33.2', 'CYPRUS', 'r', 4.5, 7], ['35.25,24.9', 'CRETE', 'r', 4.5, 7],
   ['39.6,32.5', 'GALATIA', 'r', 4.2, 7], ['38.4,28.3', 'ASIA', 'r', 4.2, 7], ['40.6,22.0', 'MACEDONIA', 'r', 4.2, 7], ['38.0,22.2', 'ACHAIA', 'r', 4.2, 7], ['42.8,12.5', 'ITALY', 'r', 4.2, 7],
   ['40.6401,22.9444', 'Thessalonica', 'c', 4.5, 99, 'thessalonica'], ['37.9715,23.7257', 'Athens', 'c', 4.5, 99, 'athens'], ['37.836,29.1075', 'Laodicea', 'c', 6.5, 99], ['37.925,29.126', 'Hierapolis', 'c', 6.5, 99], ['37.787,29.265', 'Colossae', 'c', 8, 99], ['38.6,25.0', 'Aegean Sea', 'w', 4.5, 8]
-].map(p => { const [la, ln] = p[0].split(',').map(Number); return { la, ln, name: p[1], kind: p[2], z0: p[3], z1: p[4], hub: p[5] || null, rec: null }; });
+].map(p => { const [la, ln] = p[0].split(',').map(Number); return { la, ln, name: p[1], kind: p[2], z0: p[3], z1: p[4], hub: p[5] || null, st: p[6] || {}, rec: null }; });
+// r336: a region or water name drawn as old-atlas lettering on a gentle curve (st.b bend in px, st.a turn in degrees)
+let mapLabCv = null;
+function mapLabWidth(t, kind) {
+  mapLabCv = mapLabCv || document.createElement('canvas').getContext('2d');
+  mapLabCv.font = kind === 'r' ? "400 14px Cardo, Georgia, serif" : "italic 400 14.5px Cardo, Georgia, serif";
+  return mapLabCv.measureText(t).width + t.length * (kind === 'r' ? 14 * 0.34 : 14.5 * 0.06);
+}
+function mapCurvedLabel(pl) {
+  const w = Math.ceil(mapLabWidth(pl.name, pl.kind)) + 8, b = pl.st.b != null ? pl.st.b : (pl.kind === 'r' ? 7 : 4);
+  const H = 34, x0 = 6, y0 = H / 2 + 5 + (b > 0 ? b / 2 : b / 2);
+  const svg = '<svg width="' + (w + 12) + '" height="' + H + '" viewBox="0 0 ' + (w + 12) + ' ' + H + '"' + (pl.st.a ? ' style="transform:rotate(' + pl.st.a + 'deg)"' : '') + '>' +
+    '<path id="mpl' + pl.lid + '" d="M' + x0 + ',' + y0 + ' Q' + (x0 + w / 2) + ',' + (y0 - 2 * b) + ' ' + (x0 + w) + ',' + y0 + '" fill="none"/>' +
+    '<text><textPath href="#mpl' + pl.lid + '" startOffset="50%" text-anchor="middle">' + escHtml(pl.name) + '</textPath></text></svg>';
+  return svg;
+}
+MAP_PLACES.forEach((pl, i) => { pl.lid = i; });
+// once the lettering font has arrived, redraw the curved names at their true width
+try { document.fonts.load("400 14px Cardo").then(() => { MAP_PLACES.forEach(pl => { if (pl.rec && pl.kind !== 'c') { pl.rec.remove(); pl.rec = null; } }); renderPlaceLabels(); }).catch(() => {}); } catch (e) { /* ignore */ }
 function renderPlaceLabels() {
   if (!mapMain || !mapMainReady) return;
   const z = mapMain.getZoom(), taken = [], hubsUp = new Set();
   mapMarkers.forEach(rec => {
+    const q = mapMain.project(rec.m.getLngLat());
+    taken.push([q.x - 31, q.y - 31, q.x + 31, q.y + 31]);   // r336: keep names off the photo pins too
     if (!rec.hub) return;
     hubsUp.add(rec.hub);
-    const q = mapMain.project(rec.m.getLngLat()); taken.push([q.x - 62, q.y + 18, q.x + 62, q.y + 46]); // keep names clear of the place pills
+    taken.push([q.x - 62, q.y + 18, q.x + 62, q.y + 46]); // keep names clear of the place pills
   });
   MAP_PLACES.forEach(pl => {
     let show = z >= pl.z0 && z <= pl.z1 && !(pl.hub && hubsUp.has(pl.hub));
     if (show) {
-      const p = mapMain.project([pl.ln, pl.la]), w = pl.name.length * (pl.kind === 'r' ? 8.2 : 6) + 12, h = 14;
-      const box = pl.kind === 'c' ? [p.x - 3, p.y - h / 2, p.x + w, p.y + h / 2] : [p.x - w / 2, p.y - h / 2, p.x + w / 2, p.y + h / 2];
+      const p = mapMain.project([pl.ln, pl.la]), turned = pl.st.a && Math.abs(pl.st.a) > 45;
+      let w = pl.kind === 'c' ? pl.name.length * 7.6 + 14 : mapLabWidth(pl.name, pl.kind) + 10, h = pl.kind === 'c' ? 16 : 22;
+      if (turned) { const t = w; w = h; h = t; }
       const cv = mapMain.getContainer();
-      if (box[2] < -20 || box[0] > cv.clientWidth + 20 || box[3] < -20 || box[1] > cv.clientHeight + 20) show = false;
-      else if (taken.some(t => box[0] < t[2] + 3 && box[2] > t[0] - 3 && box[1] < t[3] + 2 && box[3] > t[1] - 2)) show = false;
-      else taken.push(box);
+      // r336: if a name would sit on a pin, try it a little above or below (regions, water) or to the left (towns)
+      const tries = pl.kind === 'c' ? [[0, 0]] : (pl.st.a ? [[0, 0], [-26, 0], [26, 0]] : [[0, 0], [0, -30], [0, 30], [0, -56], [0, 56]]);
+      show = false;
+      for (const [dx, dy] of tries) {
+        const box = pl.kind === 'c' ? [p.x - 3 + dx, p.y - h / 2 + dy, p.x + w + dx, p.y + h / 2 + dy] : [p.x - w / 2 + dx, p.y - h / 2 + dy, p.x + w / 2 + dx, p.y + h / 2 + dy];
+        if (box[2] < -20 || box[0] > cv.clientWidth + 20 || box[3] < -20 || box[1] > cv.clientHeight + 20) break;
+        if (taken.some(t => box[0] < t[2] + 3 && box[2] > t[0] - 3 && box[1] < t[3] + 2 && box[3] > t[1] - 2)) continue;
+        taken.push(box); show = true; pl.off = [dx, dy]; break;
+      }
     }
     if (show && !pl.rec) {
-      const el = document.createElement('div'); el.className = 'mp-place ' + pl.kind; el.innerHTML = (pl.kind === 'c' ? '<i></i>' : '') + escHtml(pl.name);
+      const el = document.createElement('div'); el.className = 'mp-place ' + pl.kind; el.innerHTML = pl.kind === 'c' ? '<i></i>' + escHtml(pl.name) : mapCurvedLabel(pl);
       pl.rec = new maplibregl.Marker({ element: el, anchor: pl.kind === 'c' ? 'left' : 'center' }).setLngLat([pl.ln, pl.la]).addTo(mapMain);
     }
-    if (pl.rec) pl.rec.getElement().style.display = show ? '' : 'none';
+    if (pl.rec) { pl.rec.getElement().style.display = show ? '' : 'none'; if (show && pl.off) pl.rec.setOffset(pl.off); }
   });
 }
 
@@ -5714,8 +5741,8 @@ function natureStyle(st) {
 // [first zoom, last zoom, [west, south, east, north]]: each level was painted only over its own area
 // [first zoom, last zoom, bounds, folder]. 'painted2' tiles are 512 px (sharp on phone and laptop screens).
 // Each level shows from one zoom early: MapLibre wants the next zoom's tiles at any map zoom, so this keeps them crisp.
-const PAINT_LEVELS = [[3, 6, [-12, 4, 72, 50], 'painted'], [7, 7, [6, 10, 64, 46], 'painted'], [8, 8, [8, 12, 62, 44], 'painted'], [9, 9, [19, 23, 51, 42.5], 'painted'],
-  [10, 10, [30.5, 27.3, 39.2, 35.2], 'painted2'], [11, 11, [31.0, 27.8, 37.0, 34.0], 'painted2'], [12, 12, [34.2, 29.45, 36.6, 33.6], 'painted2'], [13, 13, [34.25, 30.9, 36.0, 33.35], 'painted2']];
+const PAINT_LEVELS = [[3, 6, [-12, 4, 72, 50], 'painted'], [7, 7, [6, 10, 64, 46], 'painted'], [8, 8, [8, 12, 62, 44], 'painted'], [9, 9, [19, 23, 51, 42.5], 'painted2'],
+  [10, 10, [30.5, 27.3, 39.2, 35.2], 'painted2'], [11, 11, [31.0, 27.8, 37.0, 34.0], 'painted2'], [12, 12, [34.2, 29.45, 36.6, 33.6], 'painted2'], [13, 13, [34.25, 30.9, 36.0, 33.35], 'painted2'], [14, 14, [35.16, 31.69, 35.30, 31.83], 'painted2']];
 let mapLook = 'painted';
 try { if (localStorage.getItem('vi_map_look') === 'classic') mapLook = 'classic'; } catch (e) { /* ignore */ }
 function paintedLayers(st) {
