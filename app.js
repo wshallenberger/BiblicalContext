@@ -5278,7 +5278,7 @@ function renderMapFilterUI() {
   secSum('mfTime', full ? 'Whole story' : `${mapF.from}–${Math.min(mapF.to, mapMaxI)}`);
   secSum('mfBible', mapF.book === 'all' ? (mapF.tst === 'all' ? 'All' : mapF.tst) : mapBookName(mapF.book) + (mapF.chapter !== 'all' ? ' ' + mapF.chapter : ''));
   secSum('mfPhotos', (mapPins === 'dots' ? 'Dots' : 'Photos') + (mapKind !== 'all' ? ' · ' + MAP_KINDS[mapKind].label : ''));
-  secSum('mfBorders', mapEra === 'off' ? 'Off' : mapEra === 'herod' ? '4 BC' : 'AD 30');
+  secSum('mfBorders', (MAP_ERAS[mapEra] || MAP_ERAS.off).chip);
   document.querySelectorAll('#mapPins button').forEach(b => b.classList.toggle('on', b.dataset.p === mapPins));
   const n = mapFiltCount(), nb = mapEl('mapFiltN'); nb.hidden = !n; nb.textContent = n;
   const pill = mapEl('mapStoryPill'); pill.hidden = !cur; if (cur) { pill.textContent = (mapWalk ? 'Walking · ' : '') + cur.name + ' ✕'; pill.style.background = cur.color; pill.title = mapWalk ? 'End the walk-through' : 'Turn off the story path'; }
@@ -5496,7 +5496,7 @@ function renderPlaceLabels() {
     taken.push([q.x - 62, q.y + 18, q.x + 62, q.y + 46]); // keep names clear of the place pills
   });
   MAP_PLACES.forEach(pl => {
-    let show = z >= pl.z0 && z <= pl.z1 && !(pl.hub && hubsUp.has(pl.hub));
+    let show = z >= pl.z0 && z <= pl.z1 && !(pl.hub && hubsUp.has(pl.hub)) && !(pl.kind === 'r' && typeof mapEra !== 'undefined' && mapEra === 'tribes');
     if (show) {
       const p = mapMain.project([pl.ln, pl.la]), turned = pl.st.a && Math.abs(pl.st.a) > 45;
       let w = pl.kind === 'c' ? pl.name.length * 7.6 + 14 : mapLabWidth(pl.name, pl.kind) + 10, h = pl.kind === 'c' ? 16 : 22;
@@ -5780,11 +5780,12 @@ function loadNatureStyle() {
 
 // ---------- Historical borders (approximate), from data/regions.json ----------
 const MAP_ERAS = {
+  tribes: { chip: '12 tribes', note: 'approximate, from the towns listed in Joshua 13–19 · Levi received towns, not land (Joshua 13:14; 21)' },
   ministry: { chip: 'AD 30', note: 'approximate, AD 26–36' },
   herod: { chip: '4 BC', note: 'approximate, c. 4 BC' },
   off: { chip: 'Off', note: '' }
 };
-let mapEra = 'off', mapRegionsOk = false; // the map starts with no filters and no Political Overlay
+let mapEra = 'off', mapRegionsOk = false, mapRegionsData = null; // the map starts with no filters and no Political Overlay
 try { const s = localStorage.getItem('foreverMapEra2'); if (s && MAP_ERAS[s]) mapEra = s; } catch (e) { /* ignore */ }
 const REG_LAYERS = ['reg-fill', 'reg-line', 'reg-label', 'reg-label-s', 'reg-city', 'reg-citylab'];
 function regFilter(id) {
@@ -5803,8 +5804,9 @@ function addRegionLayers(data) {
   const fontL = ls.filter(l => l.layout && l.layout['text-font']).map(l => l.layout['text-font']);
   const font = fontL.find(f => /bold/i.test(f.join(' '))) || fontL[0] || ['Noto Sans Bold'];
   const fontReg = fontL.find(f => !/bold|italic/i.test(f.join(' '))) || font;
+  mapRegionsData = data;
   m.addSource('regions', { type: 'geojson', data });
-  m.addLayer({ id: 'reg-fill', type: 'fill', source: 'regions', paint: { 'fill-color': ['get', 'color'], 'fill-opacity': 0.12 } }, before);
+  m.addLayer({ id: 'reg-fill', type: 'fill', source: 'regions', paint: { 'fill-color': ['get', 'color'], 'fill-opacity': ['case', ['==', ['get', 'era'], 'tribes'], 0.26, 0.12] } }, before);
   m.addLayer({ id: 'reg-line', type: 'line', source: 'regions', layout: { 'line-join': 'round' }, paint: { 'line-color': ['get', 'line'], 'line-width': ['*', ['get', 'w'], 1], 'line-opacity': 0.55, 'line-dasharray': [3, 2] } }, before);
   const lab = (id, sizes) => m.addLayer({ id, type: 'symbol', source: 'regions', minzoom: 5, maxzoom: 10.6, layout: {
     'text-field': ['format', ['get', 'name'], {}, '\n', {}, ['get', 'ruler'], { 'font-scale': 0.78 }],
@@ -5827,6 +5829,45 @@ function applyEra() {
     mapMain.setLayoutProperty(id, 'visibility', (mapEra === 'off' || id === 'reg-label' || id === 'reg-label-s') ? 'none' : 'visible'); // area names now float above the photos (renderPlaceLabels)
     if (mapEra !== 'off') mapMain.setFilter(id, regFilter(id));
   });
+  tribeLabels();
+  try { renderPlaceLabels(); } catch (e) { /* ignore */ }
+}
+// r338: the 12 tribes: names in old-map lettering, and a short card when an area is tapped
+let tribeMarks = [], tribeWired = false;
+function tribeLabels() {
+  tribeMarks.forEach(mk => mk.remove()); tribeMarks = [];
+  const card = document.getElementById('trCard'); if (card && mapEra !== 'tribes') card.hidden = true;
+  if (!mapMain || mapEra !== 'tribes') return;
+  const data = mapRegionsData;
+  const feats = (data && data.features || []).filter(f => f.properties.era === 'tribes');
+  feats.forEach((f, i) => {
+    const p = f.properties, el = document.createElement('div');
+    el.className = 'mp-place r tr-lab';
+    el.innerHTML = mapCurvedLabel({ name: p.name.replace(' (east)', '').replace(' (west)', '').toUpperCase(), kind: 'r', st: { b: 5 }, lid: 'tr' + i });
+    el.style.setProperty('--tc', p.line);
+    tribeMarks.push(new maplibregl.Marker({ element: el }).setLngLat(p.lab).addTo(mapMain));
+  });
+  if (!tribeWired) {
+    tribeWired = true;
+    mapMain.on('click', 'reg-fill', ev => {
+      if (mapEra !== 'tribes' || !ev.features || !ev.features.length) return;
+      const p = ev.features[0].properties; let refs = []; try { refs = JSON.parse(p.refs); } catch (e) { refs = p.refs || []; }
+      let c = document.getElementById('trCard');
+      if (!c) {
+        c = document.createElement('div'); c.id = 'trCard'; c.className = 'jp-card';
+        document.querySelector('#screen-map .map-wrap').appendChild(c);
+        c.addEventListener('click', e2 => {
+          if (e2.target.closest('.jp-x')) { c.hidden = true; return; }
+          const r = e2.target.closest('[data-ref]'); if (r) { const s = r.dataset.ref.split('/'); openPassage(s[0], +s[1], parseInt(s[2], 10)); }
+        });
+      }
+      const lab = r => { const s = r.split('/'); return (Bk.name(s[0]) || s[0]) + ' ' + s[1] + ':' + s[2]; };
+      c.innerHTML = '<button type="button" class="jp-x" aria-label="Close">&times;</button><div class="jp-cb"><div class="jp-ct">Tribe of ' + escHtml(p.name) + '</div>' +
+        '<div class="jp-ce">The land given in Joshua\'s day · borders approximate</div><p>' + escHtml(p.note) + '</p>' +
+        '<div class="jp-refs">' + refs.map(r => '<button type="button" data-ref="' + escHtml(r) + '">' + escHtml(lab(r)) + '</button>').join('') + '</div></div>';
+      c.hidden = false;
+    });
+  }
 }
 document.querySelectorAll('#mapEra button').forEach(b => b.addEventListener('click', () => {
   mapEra = b.dataset.e;

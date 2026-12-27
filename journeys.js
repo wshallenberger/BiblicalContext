@@ -129,6 +129,29 @@
     var s = cur.stops[k];
     ready(function () { try { mapMain.easeTo({ center: [s.ln, s.la], zoom: Math.max(mapMain.getZoom(), 6.4), duration: 650 }); } catch (e) {} });
   }
+  // r338: the land under the journey: straight-line distances, days on foot, and a side view of the heights
+  function mi(km) { return Math.round(km * 0.6214); }
+  function fmt(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+  function daysTxt(km) { var m = km * 0.6214, lo = Math.max(1, Math.round(m / 20)), hi = Math.max(lo, Math.round(m / 15)); return lo === hi ? 'about ' + lo + ' day' + (lo > 1 ? 's' : '') : 'about ' + lo + '–' + hi + ' days'; }
+  function hTxt(m) { var ft = Math.round(m * 3.281 / 10) * 10; return ft < 0 ? fmt(-ft) + ' ft below sea level' : fmt(ft) + ' ft above sea level'; }
+  function profile(j, kk) {
+    var P = j.prof; if (!P || P.length < 2) return '';
+    var W = 300, H = 56, maxd = P[P.length - 1][0] || 1, hi = -1e9, lo = 1e9;
+    P.forEach(function (q) { hi = Math.max(hi, q[1]); lo = Math.min(lo, q[1]); }); lo = Math.min(lo, 0); hi = Math.max(hi, lo + 200);
+    var X = function (d) { return 4 + d / maxd * (W - 8); }, Y = function (e) { return 6 + (hi - e) / (hi - lo) * (H - 14); };
+    var d = P.map(function (q, i) { return (i ? 'L' : 'M') + X(q[0]).toFixed(1) + ',' + Y(q[1]).toFixed(1); }).join('');
+    var dots = (j.stopkm || []).map(function (sk, i) { var s = j.stops[i]; return '<circle cx="' + X(sk).toFixed(1) + '" cy="' + Y(s.el).toFixed(1) + '" r="' + (i === kk ? 3.6 : 2) + '"' + (i === kk ? ' class="on"' : '') + '/>'; }).join('');
+    var sea = lo < 0 ? '<path d="M4,' + Y(0).toFixed(1) + 'H' + (W - 4) + '" class="sea"/>' : '';
+    return '<div class="jr-prof"><svg viewBox="0 0 ' + W + ' ' + H + '" preserveAspectRatio="none" aria-hidden="true"><path d="' + d + 'L' + X(maxd) + ',' + (H - 6) + 'L4,' + (H - 6) + 'Z" class="fill"/><path d="' + d + '" class="line"/>' + sea + dots + '</svg>' +
+      '<span class="jr-ph">' + fmt(Math.round(hi * 3.281 / 10) * 10) + ' ft</span>' + (lo < 0 ? '<span class="jr-pl">' + fmt(Math.round(lo * 3.281 / 10) * 10) + ' ft</span>' : '') + '</div>';
+  }
+  function legTxt(j, kk) {
+    var s = j.stops[kk]; if (!s) return '';
+    var t = '';
+    if (kk > 0 && s.leg) t = 'About ' + fmt(mi(s.leg.km)) + ' mi (' + fmt(s.leg.km) + ' km) from ' + esc(j.stops[kk - 1].n) + ' in a straight line' + (j.walk ? ', ' + daysTxt(s.leg.km) + ' on foot' : '') + '. ';
+    if (typeof s.el === 'number') t += 'About ' + hTxt(s.el) + '.';
+    return t ? '<span class="jr-land">' + t + '</span>' : '';
+  }
   function renderBar() {
     var bar = $('mapJBar'); if (!bar || !cur) return;
     var b = $('mapJBtn'); if (b) b.classList.add('on');
@@ -137,10 +160,10 @@
     bar.innerHTML = '<div class="jr-top"><i></i><b>' + esc(cur.name) + '</b><button type="button" class="jr-all" data-jr="all">Whole route</button><button type="button" class="jr-x" data-jr="x" aria-label="Close journey">&times;</button></div>' +
       (s ? '<div class="jr-stop"><button type="button" class="jr-step" data-jr="prev"' + (k <= 0 ? ' disabled' : '') + ' aria-label="Previous stop">&lsaquo;</button>' +
         '<div class="jr-mid"><span class="jr-k">' + (k + 1) + ' of ' + n + '</span><b>' + esc(s.n) + '</b><span class="jr-t">' + esc(s.t) + '</span>' +
-        (s.note ? '<span class="jr-note">' + esc(s.note) + '</span>' : '') +
+        (s.note ? '<span class="jr-note">' + esc(s.note) + '</span>' : '') + legTxt(cur, k) +
         (s.r ? '<button type="button" class="jr-ref" data-jr="ref">' + esc(refText(s.r)) + ' &rsaquo;</button>' : '') + '</div>' +
-        '<button type="button" class="jr-step" data-jr="next"' + (k >= n - 1 ? ' disabled' : '') + ' aria-label="Next stop">&rsaquo;</button></div>'
-        : '<p class="jr-blurb">' + esc(cur.blurb) + '</p><button type="button" class="jr-begin" data-jr="begin">Start at stop 1 &rsaquo;</button>');
+        '<button type="button" class="jr-step" data-jr="next"' + (k >= n - 1 ? ' disabled' : '') + ' aria-label="Next stop">&rsaquo;</button></div>' + profile(cur, k)
+        : '<p class="jr-blurb">' + esc(cur.blurb) + '</p>' + (cur.km ? '<p class="jr-tot">About ' + fmt(mi(cur.km)) + ' miles (' + fmt(cur.km) + ' km) in all, measured in straight lines between the stops' + (cur.walk ? ': ' + daysTxt(cur.km) + ' on foot at 15–20 miles a day' : '') + '.</p>' + profile(cur, -1) : '') + '<button type="button" class="jr-begin" data-jr="begin">Start at stop 1 &rsaquo;</button>');
     bar.hidden = false;
   }
   function onBar(ev) {
