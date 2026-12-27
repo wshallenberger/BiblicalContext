@@ -4491,7 +4491,7 @@ function renderOverview(ctx) {
   const refs = (gps.length ? '<span class="ov-subh" style="color:var(--burgundy)">' + (otBk ? 'NEW TESTAMENT' : 'GOSPEL PARALLELS') + '</span>' + gps.map(refLine).join('') : '') +
     '<span class="ov-subh"' + (gps.length ? ' style="margin-top:4px;color:var(--burgundy)"' : ' style="color:var(--burgundy)"') + '>' + (otBk ? 'ELSEWHERE IN THE OT' : 'OLD TESTAMENT') + '</span>' + ots.map(refLine).join('');
   const voices = ovVoicesHtml(ctx);
-  const tl = (ov.timeline || []).map(t => `<div><b>${escHtml(t.when)}</b>${escHtml(t.label)}</div>`).join('');
+  const tl = (ov.timeline || []).map((t, i) => `<div><i>${i + 1}</i><b>${escHtml(t.when)}</b>${escHtml(t.label)}</div>`).join('');
 
   const tl3Html = () => {
     const slug = currentBook, n = currentChapterNum;
@@ -4500,9 +4500,11 @@ function renderOverview(ctx) {
     const total = bk ? bk.totalChapters : 0;
     const ttl = k => (chapterIndex && chapterIndex[slug] && chapterIndex[slug][String(k)]) || '';
     const bc = (typeof MAP_BOOK_COLORS !== 'undefined' && MAP_BOOK_COLORS[slug]) || '#8a6d0b';
-    const prev = n > 1 ? `<span class="tl-seg tl-side" style="--c:${bc}"><em>BEFORE · ${escHtml(nm)} ${n - 1}</em><span>${escHtml(ttl(n - 1))}</span></span>` : `<span class="tl-seg tl-side tl-edge"><em>BEFORE</em><span>The start of ${escHtml(bk ? bk.name : '')}${Bk.group(slug) === 'Gospels' ? '’s Gospel' : ''}</span></span>`;
-    const next = n < total ? `<span class="tl-seg tl-side" style="--c:${bc}"><em>AFTER · ${escHtml(nm)} ${n + 1}</em><span>${escHtml(ttl(n + 1))}</span></span>` : `<span class="tl-seg tl-side tl-edge"><em>AFTER</em><span>The end of ${escHtml(bk ? bk.name : '')}${Bk.group(slug) === 'Gospels' ? '’s Gospel' : ''}</span></span>`;
-    return prev + `<span class="tl-seg tl-mid" style="--c:${bc}"><em>NOW · ${escHtml(nm)} ${n}</em><span>${escHtml(currentChapterData.title)}</span></span>` + next;
+    // r340: one line: the chapters before and after, small and faded, either side of this one
+    const gos = Bk.group(slug) === 'Gospels' ? '’s Gospel' : '';
+    const prev = n > 1 ? `<span class="tla-side" style="--c:${bc}"><em>‹ ${escHtml(nm)} ${n - 1}</em><span>${escHtml(ttl(n - 1))}</span></span>` : `<span class="tla-side"><em>BEFORE</em><span>The start of ${escHtml(bk ? bk.name : '')}${gos}</span></span>`;
+    const next = n < total ? `<span class="tla-side r" style="--c:${bc}"><em>${escHtml(nm)} ${n + 1} ›</em><span>${escHtml(ttl(n + 1))}</span></span>` : `<span class="tla-side r"><em>AFTER</em><span>The end of ${escHtml(bk ? bk.name : '')}${gos}</span></span>`;
+    return prev + `<span class="tla-now"><em>${escHtml(nm)} ${n}</em><span>${escHtml(currentChapterData.title)}</span></span>` + next;
   };
   const block = (cls, label, color, go, inner, section) =>
     `<button class="ov-blk ${cls}" data-go="${go}" ${section ? `data-section="${section}"` : ''}>
@@ -4525,7 +4527,7 @@ function renderOverview(ctx) {
         ? `<button class="ov-blk ov-setblk${arch.img ? ' ov-setfit' : ''}" data-go="archaeology"><span class="ov-setphoto"><img data-fit="photo" src="${escHtml(displayImageUrl(arch.url))}" alt="" loading="lazy" decoding="async" onerror="imgRetry(this)"><span class="ov-artlabel" style="color:#fff">ARCHAEOLOGY<i>›</i></span><span class="ov-placename">${escHtml(arch.name)}</span></span><span class="ov-setdesc">${escHtml(ovShortCap(arch.desc, 44))}</span></button>`
         : block('', 'ARCHAEOLOGY', 'var(--blue)', 'archaeology', ov.archaeology ? seg(ov.archaeology, 'var(--gold)') : '<span class="ov-sn ov-sn3">Sites, digs and artifacts tied to this chapter. Coming soon.</span>')}
       ${block('ov-top', 'ORIGINAL WRITING', 'var(--verdigris)', 'author', `<span class="ov-kv"><span><em>AUTHOR</em>${escHtml(ov.author || clip(ctx.author, 70))}</span><span><em>GENRE</em>${escHtml(ov.genre || String(ctx.genre).split(/[,—.]/)[0])}</span><span><em>AUDIENCE</em>${escHtml(ov.audience || clip(ctx.audience, 60))}</span>${GOSPEL_FACTS[currentBook] ? `<span><em>FOCUS</em>${escHtml(GOSPEL_FACTS[currentBook].focus)}</span>` : ''}</span>`, 'writing')}
-      ${block('ov-full ov-tlblk', 'TIMELINE', 'var(--blue)', 'context', `<span class="ov-tl3" id="ovTl3">${tl3Html()}</span><span class="ov-tlcap">IN THIS CHAPTER</span><span class="ov-rail">${tl}</span>`, 'timeline')}
+      ${block('ov-full ov-tlblk', 'TIMELINE', 'var(--blue)', 'context', `<span class="ov-tla" id="ovTl3">${tl3Html()}</span>${tl ? `<span class="tla-steps">${tl}</span>` : ''}`, 'timeline')}
       <button class="ov-blk ov-soon" data-go="discussion"><span class="ov-h" style="color:var(--verdigris)">DISCUSSION<i>›</i></span><span class="ov-sn ov-sn5">${escHtml(ov.discussionShort || ov.discussion || 'Theology and discussion questions. Coming soon.')}</span></button>
       ${block('', 'GLOSSARY', 'var(--burgundy)', 'people', `<ul class="ov-bul">${(ov.peoplePlaces || (ov.people || []).concat(ov.places || []).map(n => ({ n, d: '' }))).map(x => `<li><b>${escHtml(x.n)}</b>${x.d ? ' · ' + escHtml(x.d) : ''}</li>`).join('')}</ul>`)}
       <button class="ov-blk ov-soon" data-go="notes"><span class="ov-h" style="color:var(--gold)">NOTES<i>›</i></span><span class="ov-sn ov-sn5">${escHtml(notesTileText())}</span></button>
