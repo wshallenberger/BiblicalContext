@@ -1,0 +1,784 @@
+{
+ "note": "Jerusalem city plan for the Map's closest zoom. Wall lines are drawn from the places they are known to pass (the Temple Mount, the City of David ridge, the Siloam pool, the Citadel, the Broad Wall) and are approximate; parts of every course are debated. The Temple Mount outline follows today's platform, which keeps Herod's enlargement. Coordinates: OpenStreetMap places plus published coordinates (Gihon Spring).",
+ "platform": [
+  [
+   35.23463,
+   31.77569
+  ],
+  [
+   35.237553,
+   31.776082
+  ],
+  [
+   35.237061,
+   31.780287
+  ],
+  [
+   35.2339,
+   31.7801
+  ]
+ ],
+ "rock": [
+  35.235303,
+  31.778044
+ ],
+ "common": [
+  {
+   "n": "Kidron Valley",
+   "k": "valley",
+   "at": [
+    35.2391,
+    31.7752
+   ],
+   "a": -78
+  },
+  {
+   "n": "Hinnom Valley",
+   "k": "valley",
+   "at": [
+    35.2298,
+    31.7692
+   ],
+   "a": -14
+  },
+  {
+   "n": "MOUNT OF OLIVES",
+   "k": "hill",
+   "at": [
+    35.2445,
+    31.779
+   ]
+  }
+ ],
+ "eras": [
+  {
+   "id": "david",
+   "name": "David",
+   "yr": "about 1000 BC",
+   "intro": "David took the Jebusite stronghold and named it the City of David (2 Samuel 5:6-9). It was a small walled town on a narrow ridge above the Gihon Spring. The hill to the north, where the temple would stand, was still outside the walls.",
+   "walls": [
+    {
+     "p": [
+      [
+       35.2349,
+       31.775
+      ],
+      [
+       35.2361,
+       31.7752
+      ],
+      [
+       35.2364,
+       31.774
+      ],
+      [
+       35.2362,
+       31.7726
+      ],
+      [
+       35.2359,
+       31.7712
+      ],
+      [
+       35.2355,
+       31.7703
+      ],
+      [
+       35.2349,
+       31.7704
+      ],
+      [
+       35.2346,
+       31.7716
+      ],
+      [
+       35.2345,
+       31.7732
+      ],
+      [
+       35.2346,
+       31.7745
+      ]
+     ],
+     "close": 1
+    }
+   ],
+   "labels": [
+    {
+     "n": "CITY OF DAVID",
+     "k": "area",
+     "at": [
+      35.2354,
+      31.7727
+     ],
+     "a": -76
+    }
+   ],
+   "sites": [
+    {
+     "n": "Stronghold of Zion",
+     "at": [
+      35.2357,
+      31.7739
+     ],
+     "t": "David captured the stronghold of Zion and lived in it, calling it the City of David.",
+     "r": [
+      "2-samuel/5/7"
+     ]
+    },
+    {
+     "n": "Gihon Spring",
+     "at": [
+      35.2364,
+      31.7731
+     ],
+     "t": "The city's spring, in the Kidron Valley below the walls. Solomon was anointed king here.",
+     "r": [
+      "1-kings/1/38-39",
+      "1-kings/1/45"
+     ]
+    },
+    {
+     "n": "Threshing floor of Araunah",
+     "at": [
+      35.2353,
+      31.778
+     ],
+     "t": "David bought this threshing floor and built an altar on it. Solomon later built the temple on the same spot.",
+     "r": [
+      "2-samuel/24/24-25",
+      "2-chronicles/3/1"
+     ],
+     "s": "Araunah's threshing floor"
+    },
+    {
+     "n": "Ascent of the Mount of Olives",
+     "at": [
+      35.242,
+      31.7776
+     ],
+     "t": "David went up the Mount of Olives weeping as he fled from Absalom.",
+     "r": [
+      "2-samuel/15/30"
+     ],
+     "s": "Mount of Olives"
+    }
+   ]
+  },
+  {
+   "id": "hezekiah",
+   "name": "Hezekiah",
+   "yr": "about 700 BC",
+   "intro": "By Hezekiah's day the city had spread west across the Tyropoeon Valley onto the western hill. Facing the Assyrians, he strengthened the walls and cut a tunnel to bring the Gihon's water inside the city (2 Chronicles 32:2-5, 30).",
+   "walls": [
+    {
+     "p": [
+      [
+       35.2285,
+       31.776
+      ],
+      [
+       35.23,
+       31.7759
+      ],
+      [
+       35.2316,
+       31.7757
+      ],
+      [
+       35.233,
+       31.776
+      ],
+      [
+       35.2343,
+       31.7765
+      ],
+      [
+       35.2344,
+       31.779
+      ],
+      [
+       35.2366,
+       31.7792
+      ],
+      [
+       35.2369,
+       31.7765
+      ],
+      [
+       35.2368,
+       31.7752
+      ],
+      [
+       35.2363,
+       31.7738
+      ],
+      [
+       35.2361,
+       31.7725
+      ],
+      [
+       35.2359,
+       31.7712
+      ],
+      [
+       35.2356,
+       31.7702
+      ],
+      [
+       35.235,
+       31.7698
+      ],
+      [
+       35.2335,
+       31.7697
+      ],
+      [
+       35.2318,
+       31.77
+      ],
+      [
+       35.2302,
+       31.7706
+      ],
+      [
+       35.229,
+       31.7714
+      ],
+      [
+       35.2283,
+       31.773
+      ],
+      [
+       35.2282,
+       31.7748
+      ]
+     ],
+     "close": 1
+    }
+   ],
+   "tunnel": [
+    [
+     35.2364,
+     31.7731
+    ],
+    [
+     35.2358,
+     31.7734
+    ],
+    [
+     35.2352,
+     31.7729
+    ],
+    [
+     35.2356,
+     31.7722
+    ],
+    [
+     35.2351,
+     31.7716
+    ],
+    [
+     35.2353,
+     31.771
+    ],
+    [
+     35.2349,
+     31.7706
+    ]
+   ],
+   "temple": {
+    "n": "Solomon's Temple",
+    "at": [
+     35.2353,
+     31.778
+    ],
+    "img": "Model_of_Jerusalem_during_the_First_Temple_period_-_Temple_Mount.jpg",
+    "credit": "Model of Jerusalem in the First Temple period · Photo: Tombah, CC BY-SA 4.0 / Wikimedia Commons",
+    "t": "The temple Solomon built, still standing in Hezekiah's day. Hezekiah reopened its doors and restored its worship.",
+    "r": [
+     "1-kings/6/1",
+     "2-chronicles/29/3"
+    ]
+   },
+   "labels": [
+    {
+     "n": "CITY OF DAVID",
+     "k": "area",
+     "at": [
+      35.2354,
+      31.7727
+     ],
+     "a": -76
+    }
+   ],
+   "sites": [
+    {
+     "n": "Broad Wall",
+     "at": [
+      35.2316,
+      31.7756
+     ],
+     "t": "A section of city wall about 7 meters (23 feet) thick, found in today's Jewish Quarter and dated to Hezekiah's time. Isaiah mentions houses torn down to strengthen the wall, and Nehemiah names a 'Broad Wall'.",
+     "r": [
+      "isaiah/22/10",
+      "nehemiah/3/8"
+     ]
+    },
+    {
+     "n": "Hezekiah's Tunnel",
+     "at": [
+      35.2356,
+      31.7722
+     ],
+     "t": "A tunnel about 533 meters (1,750 feet) long, cut through the rock to carry the Gihon's water to the west side of the City of David.",
+     "r": [
+      "2-kings/20/20",
+      "2-chronicles/32/30"
+     ]
+    },
+    {
+     "n": "Gihon Spring",
+     "at": [
+      35.2364,
+      31.7731
+     ],
+     "t": "The spring Hezekiah stopped up outside and channeled inside the city.",
+     "r": [
+      "2-chronicles/32/30"
+     ]
+    },
+    {
+     "n": "Siloam",
+     "at": [
+      35.2349,
+      31.7706
+     ],
+     "t": "Where the tunnel's water came out, at the south end of the city. Isaiah speaks of a reservoir made 'between the two walls', which many scholars link to this area.",
+     "r": [
+      "isaiah/22/11"
+     ]
+    },
+    {
+     "n": "Second Quarter",
+     "at": [
+      35.2306,
+      31.7745
+     ],
+     "t": "Probably the newer part of the city on the western hill. The prophetess Huldah lived in the Second Quarter.",
+     "r": [
+      "2-kings/22/14",
+      "zephaniah/1/10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nehemiah",
+   "name": "Nehemiah",
+   "yr": "about 445 BC",
+   "intro": "After the exile Nehemiah rebuilt the walls in 52 days (Nehemiah 6:15). Most scholars think the city had shrunk back to the eastern ridge, the City of David and the temple, so the western hill is left outside here. Gate positions are approximate.",
+   "walls": [
+    {
+     "p": [
+      [
+       35.2344,
+       31.7792
+      ],
+      [
+       35.2366,
+       31.7793
+      ],
+      [
+       35.2369,
+       31.7765
+      ],
+      [
+       35.2368,
+       31.7752
+      ],
+      [
+       35.2363,
+       31.7738
+      ],
+      [
+       35.2361,
+       31.7725
+      ],
+      [
+       35.2359,
+       31.7712
+      ],
+      [
+       35.2355,
+       31.7702
+      ],
+      [
+       35.2349,
+       31.7704
+      ],
+      [
+       35.2346,
+       31.7716
+      ],
+      [
+       35.2345,
+       31.7732
+      ],
+      [
+       35.2344,
+       31.7755
+      ],
+      [
+       35.2343,
+       31.777
+      ]
+     ],
+     "close": 1
+    }
+   ],
+   "temple": {
+    "n": "The second temple",
+    "at": [
+     35.2353,
+     31.778
+    ],
+    "t": "The temple rebuilt after the return from exile, finished in the sixth year of Darius.",
+    "r": [
+     "ezra/6/15"
+    ]
+   },
+   "labels": [
+    {
+     "n": "CITY OF DAVID",
+     "k": "area",
+     "at": [
+      35.2354,
+      31.7727
+     ],
+     "a": -76
+    }
+   ],
+   "sites": [
+    {
+     "n": "Sheep Gate",
+     "at": [
+      35.236,
+      31.7791
+     ],
+     "t": "Rebuilt by Eliashib the high priest and the priests. It stood on the north side, near the temple (approximate place).",
+     "r": [
+      "nehemiah/3/1"
+     ]
+    },
+    {
+     "n": "Water Gate",
+     "at": [
+      35.2364,
+      31.7745
+     ],
+     "t": "On the east side above the spring (approximate place). Ezra read the Law to the people in the square before it.",
+     "r": [
+      "nehemiah/8/1-3",
+      "nehemiah/3/26"
+     ]
+    },
+    {
+     "n": "Valley Gate",
+     "at": [
+      35.2345,
+      31.7724
+     ],
+     "t": "Nehemiah set out from here by night to inspect the broken walls. It faced the valley on the west side of the City of David.",
+     "r": [
+      "nehemiah/2/13",
+      "nehemiah/3/13"
+     ]
+    },
+    {
+     "n": "Fountain Gate",
+     "at": [
+      35.2354,
+      31.7707
+     ],
+     "t": "Near the pool by the king's garden at the south end of the city.",
+     "r": [
+      "nehemiah/3/15"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jesus",
+   "name": "Jesus",
+   "yr": "about AD 30",
+   "intro": "Herod the Great had roughly doubled the Temple Mount and filled the city with grand buildings. The first wall circled the upper and lower city; a second wall, whose course is debated, enclosed a newer quarter to the north.",
+   "walls": [
+    {
+     "p": [
+      [
+       35.2283,
+       31.7763
+      ],
+      [
+       35.23,
+       31.7767
+      ],
+      [
+       35.2322,
+       31.7768
+      ],
+      [
+       35.23445,
+       31.7767
+      ],
+      [
+       35.23463,
+       31.77569
+      ],
+      [
+       35.237553,
+       31.776082
+      ],
+      [
+       35.2368,
+       31.7752
+      ],
+      [
+       35.2363,
+       31.7738
+      ],
+      [
+       35.2361,
+       31.7725
+      ],
+      [
+       35.2359,
+       31.7712
+      ],
+      [
+       35.2356,
+       31.7702
+      ],
+      [
+       35.235,
+       31.7698
+      ],
+      [
+       35.2335,
+       31.7697
+      ],
+      [
+       35.2318,
+       31.77
+      ],
+      [
+       35.2302,
+       31.7706
+      ],
+      [
+       35.229,
+       31.7714
+      ],
+      [
+       35.2283,
+       31.773
+      ],
+      [
+       35.2281,
+       31.7748
+      ]
+     ],
+     "close": 1
+    },
+    {
+     "p": [
+      [
+       35.23,
+       31.7767
+      ],
+      [
+       35.2303,
+       31.7778
+      ],
+      [
+       35.2307,
+       31.779
+      ],
+      [
+       35.2318,
+       31.7798
+      ],
+      [
+       35.2333,
+       31.7803
+      ],
+      [
+       35.2339,
+       31.7801
+      ]
+     ],
+     "deb": 1
+    }
+   ],
+   "herod": 1,
+   "temple": {
+    "n": "Herod's Temple",
+    "at": [
+     35.2353,
+     31.778
+    ],
+    "img": "Model_of_Jerusalem_in_the_Late_Second_Temple_Period_(5540487348).jpg",
+    "credit": "Model of Jerusalem in the Second Temple period, Israel Museum · Photo: Dan Lundberg, CC BY-SA 2.0 / Wikimedia Commons",
+    "t": "Herod began rebuilding the temple about 20 BC; in Jesus' day it had been under construction for 46 years. Jesus taught in its courts, and Solomon's Porch ran along the east side. The plan drawn here follows the most common reconstruction, with the Holy of Holies over the rock under today's Dome of the Rock.",
+    "r": [
+     "john/2/20",
+     "john/10/23"
+    ],
+    "pin": [
+     35.23455,
+     31.77815
+    ]
+   },
+   "labels": [
+    {
+     "n": "UPPER CITY",
+     "k": "area",
+     "at": [
+      35.231,
+      31.7742
+     ]
+    },
+    {
+     "n": "LOWER CITY",
+     "k": "area",
+     "at": [
+      35.2352,
+      31.7722
+     ],
+     "a": -76
+    }
+   ],
+   "sites": [
+    {
+     "n": "Antonia Fortress",
+     "at": [
+      35.23395,
+      31.78075
+     ],
+     "t": "Herod's fortress at the temple's northwest corner, named for Mark Antony. Roman soldiers rushed down from its barracks to rescue Paul.",
+     "r": [
+      "acts/21/32",
+      "acts/21/34"
+     ]
+    },
+    {
+     "n": "Pool of Bethesda",
+     "at": [
+      35.236,
+      31.7815
+     ],
+     "t": "A pool with five porches near the Sheep Gate, where Jesus healed a man who had been ill for 38 years.",
+     "r": [
+      "john/5/2",
+      "john/5/5"
+     ]
+    },
+    {
+     "n": "Pool of Siloam",
+     "at": [
+      35.2351,
+      31.7704
+     ],
+     "t": "Jesus sent a man born blind to wash here, and he came back seeing. Steps of the pool from this time were found in 2004.",
+     "r": [
+      "john/9/7"
+     ]
+    },
+    {
+     "n": "Gethsemane",
+     "at": [
+      35.2396,
+      31.7795
+     ],
+     "t": "A garden across the Kidron Valley at the foot of the Mount of Olives, where Jesus prayed and was arrested.",
+     "r": [
+      "john/18/1",
+      "matthew/26/36"
+     ]
+    },
+    {
+     "n": "Golgotha (traditional site)",
+     "at": [
+      35.2296,
+      31.7785
+     ],
+     "t": "The Church of the Holy Sepulchre marks the traditional place of the crucifixion and the tomb. John says it was near the city, with a garden and a new tomb close by.",
+     "r": [
+      "john/19/20",
+      "john/19/41"
+     ],
+     "s": "Golgotha (trad.)",
+     "side": "l"
+    },
+    {
+     "n": "Herod's palace",
+     "at": [
+      35.2286,
+      31.7762
+     ],
+     "t": "Herod's great palace on the west side of the upper city. Pilate may have judged Jesus here or at the Antonia; scholars differ.",
+     "r": [
+      "mark/15/16"
+     ]
+    },
+    {
+     "n": "Upper Room (traditional site)",
+     "at": [
+      35.2291,
+      31.7717
+     ],
+     "t": "The traditional place of the Last Supper, on today's Mount Zion.",
+     "r": [
+      "mark/14/15"
+     ],
+     "s": "Upper Room (trad.)"
+    },
+    {
+     "n": "Royal Stoa",
+     "at": [
+      35.2361,
+      31.7761
+     ],
+     "t": "A long hall of columns along the south side of the Temple Mount, built by Herod.",
+     "r": []
+    },
+    {
+     "n": "Solomon's Porch",
+     "at": [
+      35.2373,
+      31.779
+     ],
+     "t": "The colonnade along the east side of the temple courts. Jesus walked here at the Feast of Dedication, and the first believers gathered here.",
+     "r": [
+      "john/10/23",
+      "acts/3/11",
+      "acts/5/12"
+     ]
+    },
+    {
+     "n": "Mount of Olives",
+     "at": [
+      35.244,
+      31.78
+     ],
+     "t": "Jesus often went here with his disciples, and from here he was taken up into heaven.",
+     "r": [
+      "luke/22/39",
+      "acts/1/12"
+     ]
+    }
+   ]
+  }
+ ]
+}

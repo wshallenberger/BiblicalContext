@@ -1553,6 +1553,42 @@
   .pd.hub{ min-width:34px; height:34px; border-radius:17px; font-size:12px; line-height:30px; box-shadow:0 0 0 2px var(--bc), 0 2px 8px rgba(40,28,10,.4); }
   .pm-wrap.dots.sel .pd{ box-shadow:0 0 0 3px #C9A227, 0 0 0 7px rgba(201,162,39,.3); transform:scale(1.2); }
   .pm-wrap.dots .pm-lab.hub{ top:100%; margin-top:5px; }
+  /* r337: Jerusalem city plan (jplan.js) */
+  .jp-bar{ position:absolute; left:50%; transform:translateX(-50%); top:10px; z-index:40; width:min(420px, calc(100% - 84px)); background:rgba(251,246,233,.96); border:1px solid #cdbb92; border-radius:12px; padding:7px 10px 8px; box-shadow:0 3px 12px rgba(40,30,10,.18); color:#2f2a22; }
+  .jp-bt{ font:700 13.5px 'Cardo',Georgia,serif; width:100%; }
+  .jp-chips{ display:flex; gap:5px; flex-wrap:wrap; align-items:center; }
+  .jp-chips button{ font:500 12px 'IBM Plex Sans',sans-serif; color:#2f2a22; background:#fffaf0; border:1px solid #cdbb92; border-radius:999px; padding:2px 9px; cursor:pointer; }
+  .jp-chips button.on{ background:#2f2a22; color:#fbf6e9; border-color:#2f2a22; }
+  .jp-chips button.ph{ margin-left:auto; font-size:11px; padding:2px 8px; }
+  .jp-chips button.ph.on{ background:#5a4628; border-color:#5a4628; }
+  .jp-intro{ font:12px/1.4 'IBM Plex Sans',sans-serif; color:#5a4a30; margin-top:5px; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; cursor:pointer; }
+  .jp-intro.open{ display:block; }
+  .jp-labw{ pointer-events:none; }
+  .jp-lab{ white-space:nowrap; font:400 13px 'Cardo',Georgia,serif; color:#8a3b2c; letter-spacing:.3em; text-shadow:0 0 3px #f6efdc,0 0 3px #f6efdc,0 0 5px #f6efdc; }
+  .jp-lab.valley{ font-style:italic; letter-spacing:.05em; color:#5a4628; font-size:13.5px; }
+  .jp-lab.hill{ font-size:12px; }
+  .jp-site{ display:flex; align-items:center; gap:5px; background:none; border:0; padding:2px 2px; cursor:pointer; font:700 12.5px 'Cardo',Georgia,serif; font-variant:small-caps; letter-spacing:.03em; color:#2f2a22; text-shadow:0 0 3px #f6efdc,0 0 3px #f6efdc,0 0 4px #f6efdc,0 0 6px #f6efdc; white-space:nowrap; }
+  .jp-site i{ width:8px; height:8px; border-radius:50%; background:#a63d32; border:1.5px solid #fffaf0; box-shadow:0 0 0 1px #6e1f17; flex:none; }
+  .jp-temple{ display:flex; flex-direction:column; align-items:center; gap:3px; background:none; border:0; padding:0; cursor:pointer; }
+  .jp-tph{ width:58px; height:58px; border-radius:50%; overflow:hidden; border:2.5px solid #fbf6e9; box-shadow:0 0 0 1.5px #2f2a22, 0 3px 8px rgba(40,30,10,.35); background:#e9dcbc; }
+  .jp-tph img{ width:100%; height:100%; object-fit:cover; display:block; }
+  .jp-tsq{ width:16px; height:16px; background:#f3e9cf; border:2px solid #2f2a22; transform:rotate(45deg); margin-bottom:3px; }
+  .jp-temple b{ font:700 13px 'Cardo',Georgia,serif; font-variant:small-caps; color:#2f2a22; text-shadow:0 0 3px #f6efdc,0 0 3px #f6efdc,0 0 5px #f6efdc; white-space:nowrap; }
+  .pm-wrap.jp-hid{ display:none !important; }
+  .jp-card{ position:absolute; left:12px; right:12px; bottom:14px; z-index:45; max-width:440px; margin:0 auto; background:#fbf6e9; border:1px solid #cdbb92; border-radius:14px; overflow:hidden; box-shadow:0 6px 18px rgba(40,30,10,.25); color:#2f2a22; }
+  .jp-card .jp-x{ position:absolute; top:6px; right:8px; z-index:2; width:30px; height:30px; border-radius:50%; border:0; background:rgba(251,246,233,.9); font-size:20px; line-height:28px; cursor:pointer; color:#2f2a22; }
+  .jp-cimg{ display:block; width:100%; height:170px; object-fit:cover; }
+  .jp-cb{ padding:10px 14px 12px; }
+  .jp-ct{ font:700 17px 'Cardo',Georgia,serif; }
+  .jp-ce{ font:11.5px 'IBM Plex Sans',sans-serif; color:#8a6d4a; margin-top:1px; }
+  .jp-cb p{ font:13px/1.45 'IBM Plex Sans',sans-serif; margin:6px 0 0; }
+  .jp-refs{ display:flex; gap:6px; flex-wrap:wrap; margin-top:8px; }
+  .jp-refs button{ font:600 12px 'IBM Plex Sans',sans-serif; color:#5a3d12; background:#f1e4c3; border:1px solid #d8c391; border-radius:8px; padding:3px 8px; cursor:pointer; }
+  .jp-cr{ font:10.5px 'IBM Plex Sans',sans-serif; color:#8a7a5a; margin-top:8px; }
+  html[data-theme="dark"] .jp-bar, html[data-theme="dark"] .jp-card{ background:#2a241b; color:#efe4cb; border-color:#5a4a30; }
+  html[data-theme="dark"] .jp-chips button{ background:#352d22; color:#efe4cb; border-color:#5a4a30; }
+  html[data-theme="dark"] .jp-chips button.on{ background:#efe4cb; color:#2a241b; }
+  html[data-theme="dark"] .jp-intro, html[data-theme="dark"] .jp-cb p{ color:#d9cdb2; }
   /* r336: old-atlas lettering. Towns in small caps; regions in spaced capitals on a gentle curve; water in blue italics */
   .mp-place{ pointer-events:none; z-index:30; white-space:nowrap; font:700 13px/16px 'Cardo',Georgia,serif; font-variant:small-caps; letter-spacing:.03em; color:#2f2a22; text-shadow:0 0 3px #f6efdc,0 0 3px #f6efdc,0 0 2px #f6efdc,0 0 2px #f6efdc,0 0 5px #f6efdc; }
   .mp-place.c i{ display:inline-block; width:6px; height:6px; margin:0 5px 2px 0; border-radius:50%; background:#fffaf0; border:1.5px solid #2f2a22; vertical-align:middle; }
@@ -6375,6 +6411,7 @@
 <script src="pwa.js"></script>
 <script src="app.js"></script>
 <script src="maptime.js"></script>
+<script src="jplan.js"></script>
 <script src="split.js"></script>
 <script src="notedock.js"></script>
 <script src="study.js"></script>
