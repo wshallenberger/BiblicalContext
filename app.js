@@ -5712,16 +5712,19 @@ function natureStyle(st) {
 }
 // ---------- r318: the painted map (tiles/painted, made by /home/claude/painted/paint.py outside the repo) ----------
 // [first zoom, last zoom, [west, south, east, north]]: each level was painted only over its own area
-const PAINT_LEVELS = [[3, 6, [-12, 4, 72, 50]], [7, 7, [6, 10, 64, 46]], [8, 8, [8, 12, 62, 44]], [9, 9, [19, 23, 51, 42.5]], [10, 10, [30.5, 27.3, 39.2, 35.2]], [11, 11, [33.9, 29.3, 36.9, 33.6]], [12, 12, [34.75, 31.35, 35.65, 32.95]]];
+// [first zoom, last zoom, bounds, folder]. 'painted2' tiles are 512 px (sharp on phone and laptop screens).
+// Each level shows from one zoom early: MapLibre wants the next zoom's tiles at any map zoom, so this keeps them crisp.
+const PAINT_LEVELS = [[3, 6, [-12, 4, 72, 50], 'painted'], [7, 7, [6, 10, 64, 46], 'painted'], [8, 8, [8, 12, 62, 44], 'painted'], [9, 9, [19, 23, 51, 42.5], 'painted'],
+  [10, 10, [30.5, 27.3, 39.2, 35.2], 'painted2'], [11, 11, [31.0, 27.8, 37.0, 34.0], 'painted2'], [12, 12, [34.2, 29.45, 36.6, 33.6], 'painted2'], [13, 13, [34.25, 30.9, 36.0, 33.35], 'painted2']];
 let mapLook = 'painted';
 try { if (localStorage.getItem('vi_map_look') === 'classic') mapLook = 'classic'; } catch (e) { /* ignore */ }
 function paintedLayers(st) {
   const base = location.href.replace(/[?#].*$/, '').replace(/[^/]*$/, '');
   const vis = mapLook === 'painted' ? 'visible' : 'none';
-  return PAINT_LEVELS.map(([a, b, bb]) => {
-    st.sources['pt' + a] = { type: 'raster', tiles: [base + 'tiles/painted/{z}/{x}/{y}.webp'], tileSize: 256, minzoom: a, maxzoom: b, bounds: bb };
+  return PAINT_LEVELS.map(([a, b, bb, dir]) => {
+    st.sources['pt' + a] = { type: 'raster', tiles: [base + 'tiles/' + dir + '/{z}/{x}/{y}.webp'], tileSize: 256, minzoom: a, maxzoom: b, bounds: bb };
     if (a === 3) st.sources.pt3.attribution = 'Painted map: Daily Butter · AWS Terrain Tiles · Natural Earth';
-    return { id: 'pt-' + a, type: 'raster', source: 'pt' + a, minzoom: a === 3 ? 0 : a, layout: { visibility: vis }, paint: { 'raster-fade-duration': 120, 'raster-resampling': 'linear' } };
+    return { id: 'pt-' + a, type: 'raster', source: 'pt' + a, minzoom: a === 3 ? 0 : a - 1, layout: { visibility: vis }, paint: { 'raster-fade-duration': 120, 'raster-resampling': 'linear' } };
   });
 }
 // switch every map that uses the base style between the painted map and the classic one
