@@ -59,6 +59,7 @@
     vnotes: mapStore('vi_notes_v1', function () { try { notesReload(); } catch (e) {} }),
     saved: mapStore('vi_saved_v1', function () { try { Saved.reload(); } catch (e) {} }),
     plans: mapStore('vi_plans_v1', function () { try { Plans.reload(); } catch (e) {} }),
+    reads: mapStore('vi_reads_v1', function () { /* r352: chapter visits, read when Your Profile opens */ }),
     ink: {                               // drawings live in IndexedDB (ink.js)
       read: function () { try { return Ink.dump(); } catch (e) { return {}; } },
       write: function (ch) { Object.keys(ch).forEach(function (k) { try { Ink.apply(k, ch[k] || null); } catch (e) {} }); },

@@ -2602,6 +2602,7 @@ async function loadChapter() {
   try { document.dispatchEvent(new CustomEvent('vi-chapter')); } catch (e) { /* ignore */ }
   try {
     localStorage.setItem('foreverBiblePos', JSON.stringify({ book: currentBook, chapter: currentChapterNum }));
+    countRead(currentBook, currentChapterNum);
   } catch (e) { /* ignore */ }
 }
 
@@ -3518,7 +3519,36 @@ sheet.addEventListener('click', ev => {
 })();
 
 // r236: the end of every chapter (any layout) has a button to the next one, so the chapter break is not a wall
+// r352: which chapters have been opened, how often and when (for Your Profile: most viewed, books finished). Synced like saved verses.
+const READS_KEY = 'vi_reads_v1';
+let readsLastKey = '';
+function countRead(b, c) {
+  const k = b + ':' + c; if (k === readsLastKey) return; readsLastKey = k;     // a re-render of the same chapter is not another visit
+  try {
+    const o = JSON.parse(localStorage.getItem(READS_KEY) || '{}') || {}, now = Date.now(), r = o[k] || { n: 0, f: now };
+    r.n++; r.t = now; r.ts = now; o[k] = r;
+    localStorage.setItem(READS_KEY, JSON.stringify(o));
+  } catch (e) { /* storage full or blocked */ }
+}
+// r352: at the end of Acts and Revelation, a door into what happened next (early church history from outside the Bible)
+const WHAT_NEXT = {
+  'acts:28': { h: 'What happened next?', p: 'Acts ends with Paul waiting in Rome. See the years that followed: Nero, the fall of Jerusalem and the last New Testament writings.', era: 'last', tl: null },
+  'revelation:22': { h: 'What happened next?', p: 'The Bible ends here. Early Christian and Roman writers tell what happened to the church after the apostles. This is history from outside the Bible, not Scripture.', era: 'fathers', tl: 'after' }
+};
+function addWhatNext() {
+  const w = WHAT_NEXT[currentBook + ':' + currentChapterNum]; if (!w) return;
+  const box = document.createElement('div'); box.className = 'rd-wn';
+  box.innerHTML = '<span class="rd-wn-k">After the Bible</span><b>' + escHtml(w.h) + '</b><p>' + escHtml(w.p) + '</p><div class="rd-wn-a">' +
+    '<button type="button" data-wn="map">See it on the map ›</button>' + (w.tl ? '<button type="button" data-wn="tl">Open the timeline ›</button>' : '') + '</div>';
+  box.addEventListener('click', e => {
+    const b = e.target.closest('[data-wn]'); if (!b) return; e.stopPropagation();
+    if (b.dataset.wn === 'map') { goToScreen('map'); try { MapTime.openId(w.era); } catch (x) {} }
+    else loadTL().then(() => { const ev = (TL && TL.events || []).find(x => x.s === w.tl); tlFocusPending = ev ? ev.id : null; goToScreen('timeline'); });
+  });
+  verseListEl.appendChild(box);
+}
 function addNextChapterBtn() {
+  addWhatNext();
   const nx = adjacentChapter(1); if (!nx) return;
   let nm = nx.book; try { const mb = manifest.books.find(x => x.slug === nx.book); if (mb) nm = mb.name; } catch (e) {}
   const k = document.createElement('button'); k.type = 'button'; k.className = 'rd-next';

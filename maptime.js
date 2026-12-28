@@ -30,8 +30,9 @@
   // ----- the switch, the era scrubber and the panel, added once into the Map screen -----
   // r346: the eras sit in one strip right across the bottom of the map (like the Timeline's "You are here" bar):
   // the current era is lit and boxed, the others are faded. Tap or drag along it to move through time.
-  var SHORT = { patriarchs: 'Patr.', egypt: 'Egypt', exodus: 'Exod.', judges: 'Judg.', united: 'United', twokingdoms: 'Two', judah: 'Judah', exile: 'Exile', 'return': 'Return', greeks: 'Greek', maccabees: 'Macc.', rome: 'Rome', fathers: 'After' };
+  var SHORT = { patriarchs: 'Patr.', egypt: 'Egypt', exodus: 'Exod.', judges: 'Judg.', united: 'United', twokingdoms: 'Two', judah: 'Judah', exile: 'Exile', 'return': 'Return', greeks: 'Greek', maccabees: 'Macc.', rome: 'Rome', jesus: 'Jesus', acts: 'Acts', last: 'AD 70', fathers: 'After' };
   var ERA_C = ['#8a6d0b', '#b8913f', '#9b6a3c', '#6a8a4a', '#3f5f9a', '#5a6fa0', '#9b4a3c', '#8c3f5a', '#3f6f8f', '#3f7f6a', '#5a7f3f', '#7d3a3a', '#5a6a7a'];
+  var ERA_ID_C = { jesus: '#a0522d', acts: '#8a5a7a', last: '#6b4a3a', fathers: '#5a6a7a' };   // r352: the New Testament eras
   var sel = null;   // the thing picked: { t: 'ter' | 'rt' | 'pin', i: index }
   function build() {
     if (built) return true;
@@ -63,7 +64,7 @@
     var N = data.periods.length;
     if (sb.childElementCount !== N) {
       sb.innerHTML = data.periods.map(function (p, i) {
-        return '<button type="button" role="tab" class="mtt-seg" data-p="' + i + '" style="--c:' + ERA_C[i % ERA_C.length] + '" title="' + esc(p.n + ', ' + yr(p.a)) + '"><em></em></button>';
+        return '<button type="button" role="tab" class="mtt-seg" data-p="' + i + '" style="--c:' + (ERA_ID_C[p.id] || ERA_C[i % ERA_C.length]) + '" title="' + esc(p.n + ', ' + yr(p.a)) + '"><em></em></button>';
       }).join('');
       requestAnimationFrame(segLabels);
     }
@@ -86,7 +87,7 @@
   var KIND = { person: 'Person', king: 'King', prophet: 'Prophet', place: 'Place', battle: 'Battle' };
   function title(n) {
     if (n !== n.toUpperCase()) return n;
-    return n.toLowerCase().split(' ').map(function (w, k) { return (k && /^(of|the|and)$/.test(w)) ? w : w.charAt(0).toUpperCase() + w.slice(1); }).join(' ');
+    return n.toLowerCase().split(' ').map(function (w, k) { return (k && /^(of|the|and)$/.test(w)) ? w : /^(i|ii|iii|iv)$/.test(w) ? w.toUpperCase() : w.charAt(0).toUpperCase() + w.slice(1); }).join(' ');
   }
   function refBtn(r) {
     if (!r) return '';
@@ -320,7 +321,7 @@
     // the far-off few (Rome, Media...) are left just off screen so the heart of the story fills the map; they are in the list
     // the era's main journey is always shown whole; other journeys and pins count unless they are far off
     var pts = p.pins.map(function (q) { return q.ll; });
-    p.routes.forEach(function (r, k) { if (k) r.pts.forEach(function (q) { pts.push(q); }); });
+    p.routes.forEach(function (r, k) { if (k && !r.nf) r.pts.forEach(function (q) { pts.push(q); }); });
     var b = [180, 90, -180, -90];
     if (p.routes[0]) p.routes[0].pts.forEach(function (q) { b[0] = Math.min(b[0], q[0]); b[1] = Math.min(b[1], q[1]); b[2] = Math.max(b[2], q[0]); b[3] = Math.max(b[3], q[1]); });
     if (pts.length) {
@@ -378,5 +379,16 @@
   var tries = 0;
   (function wait() { if (build()) return; if (++tries < 300) setTimeout(wait, 200); })();
   window.addEventListener('resize', function () { if (on) requestAnimationFrame(segLabels); });
-  window.MapTime = { on: function () { return on; }, set: set, show: show, pick: pick };
+  // r352: open Through Time at an era by id (used by "What happened next" at the end of Acts and Revelation)
+  function openId(id, tries) {
+    tries = tries || 0;
+    if (!build()) { if (tries < 40) setTimeout(function () { openId(id, tries + 1); }, 100); return; }
+    load().then(function (d) {
+      if (!d) return;
+      var i = d.periods.findIndex(function (p) { return p.id === id; });
+      if (i >= 0) { cur = i; sel = null; save(KEY_P, String(i)); }
+      if (on) whenMap(function () { show(cur); requestAnimationFrame(segLabels); }); else set(true);
+    });
+  }
+  window.MapTime = { on: function () { return on; }, set: set, show: show, pick: pick, openId: openId };
 })();
