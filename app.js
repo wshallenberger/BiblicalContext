@@ -4681,6 +4681,7 @@ let EVENTS = null, EV_BY_ID = {};
 let mapMain = null, mapMainReady = false, mapStyleFailed = false;
 let mapF = { tst: 'all', book: 'all', chapter: 'all', from: 1, to: 9999 };
 let mapMaxI = 1247;       // number of the last event (set when events load)
+let mapChip = 'all';     // r347: the story chips across the top of the map: all | jesus | paul | ot | dig
 let mapStory = '';       // '' or a story id (see MAP_STORIES): draws the path and numbers the stops
 // a story is never carried over from an earlier visit: the map always opens with no filters
 // Stories follow one life through the events, in order. More can be added (Life of Paul comes with Acts).
@@ -5157,6 +5158,8 @@ function evMatches(e) {
   const rs = e.r || [];
   if (typeof e.i === 'number' && (e.i < mapF.from || e.i > Math.min(mapF.to, mapMaxI))) return false;
   if (mapF.tst !== 'all' && !rs.some(r => MAP_TST[r[0]] === mapF.tst)) return false;
+  if (mapChip === 'dig' && !mapImgs(e).some(x => mkK(x.k) === 'dig')) return false;
+  if (mapChip === 'story') { const st = mapActiveStory(); if (st && !st.match(e)) return false; }
   if (mapF.book !== 'all') {
     if (!rs.some(r => r[0] === mapF.book)) return false;
     if (mapF.chapter !== 'all') { const c = Number(mapF.chapter); if (!rs.some(r => r[0] === mapF.book && r[1] <= c && c <= r[3])) return false; }
@@ -5210,7 +5213,8 @@ async function applyMapFilters(fit) {
       }
     } catch (e) { /* leave empty */ }
   }
-  renderMapControls();
+  renderMapControls(); mapChipsDraw();
+  if (mapStrip) { document.getElementById('mapStrip').hidden = true; mapStrip = null; }
   const cnt = document.getElementById('mapCount');
   const msg = document.getElementById('mapMsg');
   if (!mapShown.length) { cnt.textContent = '0 events'; msg.textContent = 'No events are pinned here yet.'; msg.hidden = false; }
@@ -5295,12 +5299,13 @@ function mapFiltOpen(on) {
   if (!on && was && mapWalk) walkRender(false); // coming back from Filters: the walk picks up where it was
 }
 async function mapSetStory(id, ask) {
-  mapStory = id || '';
+  mapStory = id || ''; if (mapChip === 'story') mapChip = 'all';
   try { localStorage.setItem('foreverMapStory', mapStory); } catch (e) { /* ignore */ }
   await applyMapFilters(true);
   if (ask && mapActiveStory() && !mapExtra && mapStoryAll().length > 1) walkAsk();
 }
 function mapResetFilters() {
+  mapChip = 'all';
   mapF = { tst: 'all', book: 'all', chapter: 'all', from: 1, to: mapMaxI };
   mapKind = 'all'; mapPins = 'photos'; try { localStorage.setItem('foreverMapPins', 'photos'); } catch (e) { /* ignore */ }
   document.querySelectorAll('#mapLegend button').forEach(x => x.classList.remove('on'));
@@ -5600,6 +5605,7 @@ function markerHTML(g, hero, hub) {
 function renderMarkers() {
   if (!mapMain || !mapMainReady) return;
   if (mapWalk) { renderWalkMarkers(); return; }
+  if (mapPins !== 'dots') { renderPhotoPins(); return; }
   const z = mapMain.getZoom(), small = false;
   const R = 96; // px (r223: was 72): how close two pins may be before they merge (the same at every zoom, so photos stay up when you zoom out)
   // r184: only events on screen, or just off it, get pins (the map used to keep hundreds of photo pins, most of them out of sight)
@@ -5654,6 +5660,137 @@ function renderMarkers() {
   bigMap.classList.toggle('z-sm', small);
   renderPlaceLabels();
 }
+// ----- r347: the main map shows at most 7 photo pins at a time; every other place with moments is a small dot.
+// The places with the most moments on screen get the photos (kept apart so they never stack); dots right beside a
+// photo fold into it. Tapping a place lists its moments in a strip along the bottom that scrolls sideways.
+const MAP_MAXP = 7;
+function renderPhotoPins() {
+  const cv = mapMain.getContainer(), W = cv.clientWidth, H = cv.clientHeight, M = 60;
+  const evs = mapShown.map(e => ({ e, p: mapMain.project([e.ln, e.la]) })).filter(a => a.p.x > -M && a.p.x < W + M && a.p.y > -M && a.p.y < H + M).sort((a, b) => a.e.i - b.e.i);
+  const dockH = (document.getElementById('mapDock') || {}).offsetHeight || 60;
+  const stEl = document.getElementById('mapStrip'), stH = stEl && !stEl.hidden ? stEl.offsetHeight + 10 : 0;
+  const onScr = q => q.x > 40 && q.x < W - 40 && q.y > 64 && q.y < H - dockH - stH - 50;   // clear of the chips on top and the bar (and strip) below
+  // places: a hub keeps all its moments together; other moments within a few pixels of each other share a dot
+  const byHub = {}, places = [];
+  evs.forEach(a => { const h = mapHubOf(a.e); if (h) (byHub[h.id] = byHub[h.id] || []).push(a); });
+  const inHub = new Set();
+  MAP_HUBS.forEach(h => { const g = byHub[h.id]; if (!g) return; g.forEach(a => inHub.add(a)); places.push({ hub: h, pts: g, c: [h.ln, h.la], p: mapMain.project([h.ln, h.la]) }); });
+  const rest = evs.filter(a => !inHub.has(a)), used = new Set();
+  rest.forEach(a => {
+    if (used.has(a)) return; used.add(a); const g = [a];
+    rest.forEach(b => { if (!used.has(b) && Math.hypot(a.p.x - b.p.x, a.p.y - b.p.y) < 26) { used.add(b); g.push(b); } });
+    places.push({ hub: null, pts: g, c: [a.e.ln, a.e.la], p: a.p });
+  });
+  const selIn = pl => mapStrip && pl.pts.some(a => mapStrip.ids.includes(a.e.i)) || pl.pts.some(a => a.e.i === mapSelId);
+  // the best-known places (the hubs) win the photos first, then the places with the most moments
+  places.sort((a, b) => (selIn(b) - selIn(a)) || ((b.hub ? 1 : 0) - (a.hub ? 1 : 0)) || (b.pts.length - a.pts.length) || (a.pts[0].e.i - b.pts[0].e.i));
+  const photos = [], dots = [];
+  places.forEach(pl => {
+    const hero = mapPickHero(pl.pts.map(a => a.e));
+    if (hero && onScr(pl.p) && photos.length < MAP_MAXP && photos.every(q => Math.hypot(q.p.x - pl.p.x, q.p.y - pl.p.y) >= 96)) { pl.hero = hero; photos.push(pl); }
+    else dots.push(pl);
+  });
+  // a dot right beside a photo joins it
+  const lone = [];
+  dots.forEach(d => { const q = photos.find(ph => Math.hypot(ph.p.x - d.p.x, ph.p.y - d.p.y) < 40); if (q) q.pts = q.pts.concat(d.pts); else lone.push(d); });
+  const keep = new Set(), story = !!mapActiveStory();
+  const add = (pl, photo) => {
+    const flat = pl.pts.slice().sort((p, q) => p.e.i - q.e.i), ids = flat.map(a => a.e.i), lead = flat[0].e;
+    const pname = x => String(x || '').split(/,| in the | near | \(/)[0].trim();
+    const name = pl.hub ? pl.hub.name : (pname(lead.p) || (flat.length === 1 ? lead.t : flat.length + ' moments'));
+    const key = (photo ? 'P' : 'D') + ids.join(',') + '|' + (photo && pl.hero ? pl.hero.f || pl.hero.u : '') + '|' + (story ? 's' : '');
+    keep.add(key);
+    let rec = mapMarkers.get(key);
+    if (!rec) {
+      const wrap = document.createElement('div');
+      const no = (story && flat.length === 1 && typeof lead.i === 'number') ? String(mapNo(lead)) : '';
+      if (photo) {
+        const kcol = MAP_KINDS[mkK(pl.hero.k)].color, bcol = MAP_BOOK_COLORS[evPrimaryBook(lead)] || '#8a6d0b';
+        wrap.className = 'pm-wrap pp-wrap';
+        wrap.innerHTML = `<div class="pm pp" style="--kc:${kcol};--bc:${bcol}" title="${escHtml(name + ' · ' + flat.length + (flat.length === 1 ? ' moment' : ' moments'))}">
+          <img data-src="${escHtml(mkThumb(pl.hero, 120))}" alt="" decoding="async" draggable="false"><span class="pm-k">${KIND_SVG[mkK(pl.hero.k)]}</span>
+          ${no ? `<span class="pm-no">${no}</span>` : ''}<span class="pm-lab hub">${escHtml(name)}</span></div>`;
+        mapImgRetry(wrap);
+      } else {
+        const n = flat.length, sz = n >= 20 ? 13 : n >= 6 ? 11 : n >= 2 ? 9.5 : 8;
+        wrap.className = 'pm-wrap pdx-wrap';
+        wrap.innerHTML = `<div class="pdx${no ? ' no' : ''}" style="--s:${sz}px" title="${escHtml(name + ' · ' + n + (n === 1 ? ' moment' : ' moments'))}">${no ? escHtml(no) : ''}</div>`;
+      }
+      wrap.addEventListener('click', ev => { ev.stopPropagation(); onPlaceTap(ids, name, [pl.c[0], pl.c[1]]); });
+      const m = new maplibregl.Marker({ element: wrap, anchor: 'center' }).setLngLat(pl.c).addTo(mapMain);
+      rec = { m, el: wrap, ids, hub: pl.hub ? pl.hub.id : null };
+      mapMarkers.set(key, rec);
+    }
+    rec.el.classList.toggle('sel', rec.ids.includes(mapSelId) || !!(mapStrip && mapStrip.ids.join() === rec.ids.join()));
+  };
+  lone.forEach(pl => add(pl, false));
+  photos.forEach(pl => add(pl, true));
+  mapMarkers.forEach((rec, key) => { if (!keep.has(key)) { rec.m.remove(); mapMarkers.delete(key); } });
+  const bigMap = document.getElementById('bigMap');
+  bigMap.classList.toggle('z-lab', mapMain.getZoom() >= 12.5);
+  bigMap.classList.remove('z-sm');
+  renderPlaceLabels();
+}
+// ----- the moments strip: a place's moments, one card each, scrolling left to right -----
+let mapStrip = null;   // { ids, name, c }
+function onPlaceTap(ids, name, c) {
+  const evs = ids.map(i => EV_BY_ID[i]).filter(Boolean);
+  if (evs.length === 1) { mapStripClose(); selectEvent(evs[0], false); return; }
+  showPlaceStrip(evs, name, c);
+}
+function showPlaceStrip(evs, name, c) {
+  const box = document.getElementById('mapStrip'); if (!box) return;
+  evs.sort((a, b) => mapOrderKey(a) - mapOrderKey(b));
+  mapStrip = { ids: evs.map(e => e.i), name, c };
+  const card = document.getElementById('mapCard'); card.hidden = true; setMapSel(null);
+  const story = mapActiveStory();
+  box.innerHTML = `<div class="ms-h"><div><b>${escHtml(name)}</b><span>${evs.length} moments · scroll for more</span></div><button type="button" class="ms-x" aria-label="Close">&times;</button></div>
+    <div class="ms-row">${evs.map(e => `<button type="button" class="ms-c" data-i="${e.i}" style="--bc:${MAP_BOOK_COLORS[evPrimaryBook(e)] || '#8a6d0b'}">
+      <span class="ms-im">${evThumb(e, 240) || '<i></i>'}${story && typeof e.i === 'number' ? `<em>${mapNo(e)}</em>` : ''}</span>
+      <b>${escHtml(e.t)}</b><small>${escHtml(evRefs(e).split(' · ')[0] || '')}</small></button>`).join('')}</div>`;
+  box.hidden = false;
+  box.querySelector('.ms-row').scrollLeft = 0;
+  box.querySelector('.ms-x').addEventListener('click', () => mapStripClose());
+  box.querySelectorAll('.ms-c').forEach(b => b.addEventListener('click', () => { const e = EV_BY_ID[b.dataset.i]; if (e) { box.hidden = true; selectEvent(e, true); } }));
+  mapStripRow(box.querySelector('.ms-row'));
+  try {
+    const dock = document.getElementById('mapDock');
+    mapMain.easeTo({ center: c, padding: { top: 60, left: 30, right: 30, bottom: box.offsetHeight + (dock ? dock.offsetHeight : 60) + 40 }, duration: 500 });
+  } catch (e) { /* ignore */ }
+  renderMarkers();
+}
+// a mouse wheel scrolls the strip sideways on a computer
+function mapStripRow(row) { if (row && !row._w) { row._w = 1; row.addEventListener('wheel', ev => { if (Math.abs(ev.deltaY) > Math.abs(ev.deltaX)) { row.scrollLeft += ev.deltaY; ev.preventDefault(); } }, { passive: false }); } }
+function mapStripClose() { const box = document.getElementById('mapStrip'); if (box) box.hidden = true; const had = !!mapStrip; mapStrip = null; if (had) renderMarkers(); }
+// when a moment's card closes, the strip it came from comes back
+function mapStripBack() { const box = document.getElementById('mapStrip'); if (mapStrip && box && box.innerHTML) { box.hidden = false; renderMarkers(); } }
+// ----- the story chips across the top of the map -----
+const MAP_CHIPS = [['all', 'Highlights'], ['jesus', 'Life of Jesus'], ['paul', 'Paul'], ['ot', 'Old Testament'], ['dig', 'Archaeology']];
+function mapChipsDraw() {
+  const box = document.getElementById('mapChips'); if (!box) return;
+  const act = mapStory === 'jesus' ? 'jesus' : mapStory === 'paul' ? 'paul' : mapChip === 'dig' ? 'dig' : (mapF.tst === 'OT' && !mapStory) ? 'ot' : (!mapStory && mapF.tst === 'all' && mapF.book === 'all') ? 'all' : '';
+  if (!box.childElementCount) box.innerHTML = MAP_CHIPS.map(c => `<button type="button" data-c="${c[0]}">${c[1]}</button>`).join('');
+  box.querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.c === act));
+}
+async function mapSetChip(c) {
+  mapChip = c === 'dig' ? 'dig' : (c === 'jesus' || c === 'paul') ? 'story' : 'all';
+  mapStory = (c === 'jesus' || c === 'paul') ? c : '';
+  mapF = { tst: c === 'ot' ? 'OT' : 'all', book: 'all', chapter: 'all', from: 1, to: mapMaxI };
+  if (c === 'dig') mapKind = 'dig'; else if (mapKind === 'dig') mapKind = 'all';
+  try { localStorage.setItem('foreverMapStory', mapStory); } catch (e) { /* ignore */ }
+  mapStripClose();
+  await applyMapFilters(true);
+  mapChipsDraw();
+}
+function mapChipsInit() {
+  const wrap = document.querySelector('#screen-map .map-wrap'); if (!wrap || document.getElementById('mapChips')) return;
+  const box = document.createElement('div'); box.className = 'map-chips'; box.id = 'mapChips'; box.setAttribute('role', 'group'); box.setAttribute('aria-label', 'Show on the map');
+  wrap.appendChild(box);
+  box.addEventListener('click', ev => { const b = ev.target.closest('button[data-c]'); if (b) mapSetChip(b.dataset.c); });
+  const st = document.createElement('div'); st.className = 'map-strip'; st.id = 'mapStrip'; st.hidden = true;
+  wrap.appendChild(st);
+  mapChipsDraw();
+}
 function clearMarkers() { mapMarkers.forEach(rec => rec.m.remove()); mapMarkers.clear(); }
 function pushMapData() { clearMarkers(); renderMarkers(); }
 function onMarkerTap(ids, centers, pure, hubName) {
@@ -5671,7 +5808,7 @@ function fitMapToShown(extraBottom) {
   if (!extraBottom && !mapExtra && !mapActiveStory() && mapF.tst === 'all' && mapF.book === 'all' && mapF.chapter === 'all' && mapF.from <= 1 && mapF.to >= mapMaxI) {
     // no filters: the starting view is centered on Aqraba and zoomed out so a good chunk of the land shows
     const wide = isWideNow();
-    mapMain.flyTo({ center: [35.34, 32.15], zoom: mapMain.getContainer().clientHeight < 480 ? 6.1 : wide ? 7.0 : 6.5, padding: { top: 0, bottom: 50, left: 0, right: 0 }, duration: 600 });
+    mapMain.flyTo({ center: [35.34, 32.15], zoom: mapMain.getContainer().clientHeight < 480 ? 6.1 : wide ? 6.85 : 6.5, padding: { top: 40, bottom: 50, left: 0, right: 0 }, duration: 600 });
     return;
   }
   let pts = mapShown.map(e => [e.ln, e.la]);
@@ -5958,6 +6095,7 @@ function galleryHTML(e) {
 }
 function selectEvent(e, fly) {
   setMapSel(e.i);
+  { const st = document.getElementById('mapStrip'); if (st) st.hidden = true; }
   const card = document.getElementById('mapCard');
   const col = MAP_BOOK_COLORS[evPrimaryBook(e)] || '#8a6d0b';
   card.style.borderLeftColor = col;
@@ -5992,7 +6130,7 @@ function selectEvent(e, fly) {
   }
   else if (fly) mapMain.flyTo({ center: [e.ln, e.la], zoom: Math.max(mapMain.getZoom(), 11.5), padding: padCard, duration: 600 });
   else mapMain.easeTo({ center: [e.ln, e.la], padding: padCard, duration: 450 });
-  card.querySelector('.mc-x').addEventListener('click', () => { card.hidden = true; setMapSel(null); });
+  card.querySelector('.mc-x').addEventListener('click', () => { card.hidden = true; setMapSel(null); mapStripBack(); });
   if (mapWalk) walkWire(card);
   card.querySelectorAll('[data-step]').forEach(b => b.addEventListener('click', () => {
     const seq = mapStoryEvents(), k = seq.findIndex(x => x.i === e.i), nx = seq[k + Number(b.dataset.step)];
@@ -6189,7 +6327,7 @@ async function openPassage(book, ch, v, deep) {
 // Every time the Map is opened from another tab or page it starts fresh: no filters, no story, no overlay, no open
 // card or list, and the default view (a map opened to show one place keeps that place, because it flies there afterwards).
 function showMapScreen(fresh) {
-  mapWireFilters(); mapInset();
+  mapWireFilters(); mapChipsInit(); mapInset();
   if (fresh) {
     mapEra = 'off'; try { localStorage.setItem('foreverMapEra2', 'off'); } catch (e) { /* ignore */ }
     try { applyEra(); } catch (e) { /* map not built yet */ }
