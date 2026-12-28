@@ -27,7 +27,12 @@
   }
   function wide() { var w = document.querySelector('#screen-map .map-wrap'); return !!w && w.clientWidth >= 760; }
 
-  // ----- the switch, the period bar and the panel, added once into the Map screen -----
+  // ----- the switch, the era scrubber and the panel, added once into the Map screen -----
+  // r346: the eras sit in one strip right across the bottom of the map (like the Timeline's "You are here" bar):
+  // the current era is lit and boxed, the others are faded. Tap or drag along it to move through time.
+  var SHORT = { patriarchs: 'Patr.', egypt: 'Egypt', exodus: 'Exod.', judges: 'Judg.', united: 'United', twokingdoms: 'Two', judah: 'Judah', exile: 'Exile', 'return': 'Return', greeks: 'Greek', maccabees: 'Macc.', rome: 'Rome' };
+  var ERA_C = ['#8a6d0b', '#b8913f', '#9b6a3c', '#6a8a4a', '#3f5f9a', '#5a6fa0', '#9b4a3c', '#8c3f5a', '#3f6f8f', '#3f7f6a', '#5a7f3f', '#7d3a3a'];
+  var sel = null;   // the thing picked: { t: 'ter' | 'rt' | 'pin', i: index }
   function build() {
     if (built) return true;
     var bar = document.querySelector('#screen-map .map-bar'), dock = $('mapDock'), wrap = document.querySelector('#screen-map .map-wrap');
@@ -36,73 +41,198 @@
     sw.className = 'map-seg mtt-mode'; sw.id = 'mttMode'; sw.setAttribute('role', 'group'); sw.setAttribute('aria-label', 'Map view');
     sw.innerHTML = '<button type="button" data-mm="places" class="on">Places</button><button type="button" data-mm="time"><span class="mtt-lg">Through time</span><span class="mtt-sm">Time</span></button>';
     bar.insertBefore(sw, bar.firstChild);
-    var pb = document.createElement('div');
-    pb.className = 'mtt-bar'; pb.id = 'mttBar'; pb.hidden = true;
-    pb.innerHTML = '<button type="button" class="mtt-step" data-step="-1" aria-label="Earlier period">‹</button><div class="mtt-chips" id="mttChips" role="tablist" aria-label="Periods"></div><button type="button" class="mtt-step" data-step="1" aria-label="Later period">›</button>';
-    dock.insertBefore(pb, dock.firstChild);
+    var sc = document.createElement('div');
+    sc.className = 'mtt-scrub'; sc.id = 'mttBar'; sc.hidden = true;
+    sc.innerHTML = '<div class="mtt-st"><span class="mtt-sl">You are here</span><b id="mttAt"></b><span id="mttAtD"></span></div><div class="mtt-sbar" id="mttSBar" role="tablist" aria-label="Eras: tap or drag to move through time"></div>';
+    wrap.appendChild(sc);
     var pn = document.createElement('div');
     pn.className = 'mtt-panel'; pn.id = 'mttPanel'; pn.hidden = true;
     wrap.appendChild(pn);
+    var sb = sc.querySelector('#mttSBar'), drag = false;
+    var at = function (ev) { var r = sb.getBoundingClientRect(); return Math.max(0, Math.min(data.periods.length - 1, Math.floor((ev.clientX - r.left) / r.width * data.periods.length))); };
+    sb.addEventListener('pointerdown', function (ev) { if (!data) return; drag = true; try { sb.setPointerCapture(ev.pointerId); } catch (e) {} var i = at(ev); if (i !== cur) show(i); ev.preventDefault(); });
+    sb.addEventListener('pointermove', function (ev) { if (!drag || !data) return; var i = at(ev); if (i !== cur) show(i); });
+    ['pointerup', 'pointercancel'].forEach(function (t) { sb.addEventListener(t, function () { drag = false; }); });
     built = true;
     try { if (localStorage.getItem(KEY_MODE) === 'time') setTimeout(function () { set(true); }, 0); } catch (e) {}
     try { var p = Number(localStorage.getItem(KEY_P)); if (p >= 0) cur = p; } catch (e) {}
     return true;
   }
   function drawChips() {
-    var box = $('mttChips'); if (!box || !data) return;
-    box.innerHTML = data.periods.map(function (p, i) {
-      return '<button type="button" role="tab" class="mtt-chip' + (i === cur ? ' on' : '') + '" data-p="' + i + '" aria-selected="' + (i === cur) + '"><b>' + esc(p.n) + '</b><i>' + yr(p.a) + '</i></button>';
-    }).join('');
-    var on1 = box.querySelector('.on'); if (on1 && on1.scrollIntoView) { try { on1.scrollIntoView({ block: 'nearest', inline: 'center' }); } catch (e) {} }
+    var sb = $('mttSBar'); if (!sb || !data) return;
+    var N = data.periods.length;
+    if (sb.childElementCount !== N) {
+      sb.innerHTML = data.periods.map(function (p, i) {
+        return '<button type="button" role="tab" class="mtt-seg" data-p="' + i + '" style="--c:' + ERA_C[i % ERA_C.length] + '" title="' + esc(p.n + ', ' + yr(p.a)) + '"><em></em></button>';
+      }).join('');
+      requestAnimationFrame(segLabels);
+    }
+    Array.prototype.forEach.call(sb.children, function (b, i) { b.classList.toggle('on', i === cur); b.setAttribute('aria-selected', String(i === cur)); });
+    requestAnimationFrame(segLabels);
+    var p = data.periods[cur];
+    $('mttAt').textContent = p.n; $('mttAtD').textContent = yr(p.a) + ' to ' + yr(p.b);
+  }
+  // each era's name sits on its piece of the strip: the full name if it fits, a short one if not
+  function segLabels() {
+    var sb = $('mttSBar'); if (!sb || !data) return;
+    Array.prototype.forEach.call(sb.children, function (b, i) {
+      var em = b.querySelector('em'), p = data.periods[i], room = b.clientWidth - 6;
+      var sh = SHORT[p.id] || p.n, opts = [[p.n, ''], [sh, ''], [sh, '8px'], [sh, '7px']];
+      em.style.visibility = 'hidden';
+      for (var k = 0; k < opts.length; k++) { em.textContent = opts[k][0]; em.style.fontSize = opts[k][1]; if (em.scrollWidth <= room + (b.classList.contains('on') ? 4 : 0)) { em.style.visibility = ''; return; } }
+      em.textContent = '';
+    });
+  }
+  var KIND = { person: 'Person', king: 'King', prophet: 'Prophet', place: 'Place', battle: 'Battle' };
+  function title(n) {
+    if (n !== n.toUpperCase()) return n;
+    return n.toLowerCase().split(' ').map(function (w, k) { return (k && /^(of|the|and)$/.test(w)) ? w : w.charAt(0).toUpperCase() + w.slice(1); }).join(' ');
+  }
+  function refBtn(r) {
+    if (!r) return '';
+    return '<span class="mtt-ref">' + esc(r) + '</span>';
+  }
+  function item(t, i, o) {
+    var on = sel && sel.t === t && sel.i === i;
+    var sw = t === 'ter' ? '<i class="mtt-sw" style="background:' + o.c + '"></i>' : t === 'rt' ? '<i class="mtt-sw mtt-swl" style="--c:' + o.c + '"></i>' : '<i class="mtt-sw mtt-swd k-' + esc(o.k) + '"></i>';
+    var nm = t === 'ter' ? title(o.n) : o.n;
+    return '<button type="button" class="mtt-it' + (on ? ' on' : '') + '" data-t="' + t + '" data-i="' + i + '">' + sw + '<span><b>' + esc(nm) + '</b>' + (o.s ? '<small>' + esc(o.s) + '</small>' : '') + '</span></button>';
+  }
+  function selText() {
+    var p = data.periods[cur]; if (!sel) return '';
+    var o = sel.t === 'ter' ? p.ter[sel.i] : sel.t === 'rt' ? p.routes[sel.i] : p.pins[sel.i]; if (!o) return '';
+    var lab = sel.t === 'ter' ? 'World power' : sel.t === 'rt' ? 'Journey' : (KIND[o.k] || 'Place');
+    var nm = sel.t === 'ter' ? title(o.n) : o.n;
+    return '<div class="mtt-sel" style="--c:' + (o.c || '#6b5a3c') + '"><div class="mtt-selh"><p class="mtt-rl">' + lab + '</p><button type="button" class="mtt-x" id="mttX" aria-label="Clear">&times;</button></div>' +
+      '<p class="mtt-rh">' + esc(nm) + '</p>' + (o.s && sel.t !== 'pin' ? '<p class="mtt-rs">' + esc(o.s) + '</p>' : '') +
+      (o.d ? '<p class="mtt-rd">' + esc(o.d) + '</p>' : (sel.t === 'pin' && o.s ? '<p class="mtt-rd">' + esc(o.s) + '</p>' : '')) +
+      (o.rq ? '<p class="mtt-rq">' + esc(o.rq) + '</p>' : '') + (o.r ? refBtn(o.r) : '') + '</div>';
   }
   function drawPanel() {
     var pn = $('mttPanel'), p = data.periods[cur]; if (!pn || !p) return;
-    var rows = ROWS.map(function (r) {
-      var v = p[r[0]]; if (!v) return '';
-      var extra = (r[0] === 'journey' && p.rq) ? '<p class="mtt-rq">' + esc(p.rq) + '</p>' : '';
-      return '<div class="mtt-row" style="--c:' + r[2] + '"><p class="mtt-rl">' + r[1] + '</p><p class="mtt-rh">' + esc(v[0]) + '</p><p class="mtt-rd">' + esc(v[1]) + '</p>' + extra + '</div>';
-    }).join('');
+    var g = function (lab, html) { return html ? '<div class="mtt-g"><p class="mtt-gl">' + lab + '</p><div class="mtt-its">' + html + '</div></div>' : ''; };
+    var ters = p.ter.map(function (t, i) { return t.nolab && !t.d ? '' : item('ter', i, t); }).join('');
+    var rts = p.routes.map(function (r, i) { return item('rt', i, r); }).join('');
+    var pins = p.pins.map(function (q, i) { return item('pin', i, q); }).join('');
+    var isr = p.israel ? '<p class="mtt-is"><b>' + esc(p.israel[0]) + '</b> ' + esc(p.israel[1]) + '</p>' : '';
+    var wr = p.writing ? '<div class="mtt-g mtt-wr"><p class="mtt-gl">Being written</p><p class="mtt-rd"><b>' + esc(p.writing[0]) + '</b>. ' + esc(p.writing[1]) + '</p></div>' : '';
     var notes = (p.dn ? '<p class="mtt-dn">' + esc(p.dn) + '</p>' : '') +
       '<p class="mtt-note">' + esc(p.bn || 'Borders are estimates.') + (data.credit ? ' <span class="mtt-cr">' + esc(data.credit) + '</span>' : '') + '</p>';
     pn.innerHTML = '<div class="mtt-ph"><div><p class="mtt-pd">' + yr(p.a) + ' to ' + yr(p.b) + '</p><h3>' + esc(p.n) + '</h3></div>' +
-      '<button type="button" class="mtt-more" id="mttMore" aria-expanded="' + open + '">' + (open ? 'Less' : 'More') + '</button></div>' +
-      '<div class="mtt-rows">' + rows + '</div>' + notes;
+      '<button type="button" class="mtt-more" id="mttMore" aria-expanded="' + open + '">' + (open ? 'Less' : 'More') + '</button></div>' + isr +
+      '<div id="mttSelBox">' + (sel ? selText() : '<p class="mtt-hint">Tap a power, a journey or a pin to read about it.</p>') + '</div>' +
+      '<div class="mtt-gs">' + g('World powers', ters) + g(p.routes.length > 1 ? 'Journeys' : 'Journey', rts) + g('People and places', pins) + '</div>' + wr + notes;
     pn.classList.toggle('open', open);
+    var on1 = pn.querySelector('.mtt-it.on'), row = pn.querySelector('.mtt-gs');
+    if (on1 && row && !wide() && !open) row.scrollLeft = Math.max(0, on1.offsetLeft - row.offsetLeft - (row.clientWidth - on1.offsetWidth) / 2);
   }
 
   // ----- the map layers for one period -----
   function geo(p) {
-    var ter = { type: 'FeatureCollection', features: p.ter.map(function (t) {
-      if (t.g) return { type: 'Feature', properties: { c: t.c }, geometry: { type: 'MultiPolygon', coordinates: t.g } };
-      var ring = t.poly.slice(); ring.push(ring[0]); return { type: 'Feature', properties: { c: t.c }, geometry: { type: 'Polygon', coordinates: [ring] } };
+    var ter = { type: 'FeatureCollection', features: p.ter.map(function (t, i) {
+      if (t.g) return { type: 'Feature', properties: { c: t.c, i: i }, geometry: { type: 'MultiPolygon', coordinates: t.g } };
+      var ring = t.poly.slice(); ring.push(ring[0]); return { type: 'Feature', properties: { c: t.c, i: i }, geometry: { type: 'Polygon', coordinates: [ring] } };
     }) };
-    var rt = { type: 'FeatureCollection', features: p.routes.map(function (r) {
+    var rt = { type: 'FeatureCollection', features: p.routes.map(function (r, i) {
       var pts = r.pts, line = [pts[0]];
-      for (var i = 1; i < pts.length; i++) {
-        var seg = (typeof mapCurve === 'function') ? mapCurve(pts[i - 1], pts[i]) : [pts[i - 1], pts[i]];
+      for (var k = 1; k < pts.length; k++) {
+        var seg = (typeof mapCurve === 'function') ? mapCurve(pts[k - 1], pts[k]) : [pts[k - 1], pts[k]];
         seg.shift(); seg.forEach(function (q) { line.push(q); });
       }
-      return { type: 'Feature', properties: { c: r.c }, geometry: { type: 'LineString', coordinates: line } };
+      return { type: 'Feature', properties: { c: r.c, i: i }, geometry: { type: 'LineString', coordinates: line } };
     }) };
     return { ter: ter, rt: rt };
   }
+  var LAYERS = ['mtt-fill', 'mtt-edge', 'mtt-rt-casing', 'mtt-rt-line', 'mtt-rt-arrows', 'mtt-rt-hit'];
   function ensureLayers() {
     var m = mapMain; if (!m || m.getSource('mtt-ter')) return;
     var ls = m.getStyle().layers || [], firstSym = (ls.find(function (l) { return l.type === 'symbol' && !/^reg-/.test(l.id); }) || {}).id;
     var empty = { type: 'FeatureCollection', features: [] };
     m.addSource('mtt-ter', { type: 'geojson', data: empty });
     m.addSource('mtt-rt', { type: 'geojson', data: empty });
-    m.addLayer({ id: 'mtt-fill', type: 'fill', source: 'mtt-ter', paint: { 'fill-color': ['get', 'c'], 'fill-opacity': 0.2, 'fill-opacity-transition': { duration: 400 } } }, firstSym);
-    m.addLayer({ id: 'mtt-edge', type: 'line', source: 'mtt-ter', layout: { 'line-join': 'round' }, paint: { 'line-color': ['get', 'c'], 'line-width': 2, 'line-opacity': 0.75, 'line-dasharray': [3, 2] } }, firstSym);
+    m.addLayer({ id: 'mtt-fill', type: 'fill', source: 'mtt-ter', paint: { 'fill-color': ['get', 'c'], 'fill-opacity': 0.2, 'fill-opacity-transition': { duration: 300 } } }, firstSym);
+    m.addLayer({ id: 'mtt-edge', type: 'line', source: 'mtt-ter', layout: { 'line-join': 'round' }, paint: { 'line-color': ['get', 'c'], 'line-width': 2, 'line-opacity': 0.75, 'line-dasharray': [3, 2], 'line-opacity-transition': { duration: 300 } } }, firstSym);
     if (!m.hasImage('story-arrow') && typeof mapArrowImage === 'function') { try { m.addImage('story-arrow', mapArrowImage()); } catch (e) {} }
     m.addLayer({ id: 'mtt-rt-casing', type: 'line', source: 'mtt-rt', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#fffaf0', 'line-width': 6, 'line-opacity': 0.8 } }, firstSym);
     m.addLayer({ id: 'mtt-rt-line', type: 'line', source: 'mtt-rt', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': ['get', 'c'], 'line-width': 3, 'line-dasharray': [2, 1.4] } }, firstSym);
-    m.on('moveend', declutter);
     m.addLayer({ id: 'mtt-rt-arrows', type: 'symbol', source: 'mtt-rt', layout: { 'symbol-placement': 'line', 'symbol-spacing': 90, 'icon-image': 'story-arrow', 'icon-size': 0.6, 'icon-allow-overlap': true, 'icon-ignore-placement': true } }, firstSym);
+    m.addLayer({ id: 'mtt-rt-hit', type: 'line', source: 'mtt-rt', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#000', 'line-width': 18, 'line-opacity': 0 } }, firstSym);
+    m.on('moveend', declutter);
+    m.on('click', mapClick);
+    m.on('mouseenter', 'mtt-rt-hit', function () { if (on) m.getCanvas().style.cursor = 'pointer'; });
+    m.on('mouseleave', 'mtt-rt-hit', function () { m.getCanvas().style.cursor = ''; });
+  }
+  // a tap on the map: a journey line first, then the smallest power under the finger; empty ground clears the pick
+  function mapClick(e) {
+    if (!on || !mapMain) return;
+    var pt = e.point, box = [[pt.x - 6, pt.y - 6], [pt.x + 6, pt.y + 6]];
+    var r = mapMain.queryRenderedFeatures(box, { layers: ['mtt-rt-hit'] });
+    if (r.length) { pick('rt', r[0].properties.i, false); return; }
+    var t = mapMain.queryRenderedFeatures(pt, { layers: ['mtt-fill'] });
+    if (t.length) {
+      var p = data.periods[cur], best = null, area = 1e9;
+      t.forEach(function (f) { var o = p.ter[f.properties.i]; if (!o) return; var b = bbox(o.g || [[o.poly]]); var a = (b[2] - b[0]) * (b[3] - b[1]); if (a < area) { area = a; best = f.properties.i; } });
+      if (best != null) { pick('ter', best, false); return; }
+    }
+    if (sel) pick(null);
+  }
+  function bbox(g) {
+    var b = [180, 90, -180, -90];
+    g.forEach(function (poly) { (poly[0] || []).forEach(function (q) { if (q[0] < b[0]) b[0] = q[0]; if (q[1] < b[1]) b[1] = q[1]; if (q[0] > b[2]) b[2] = q[0]; if (q[1] > b[3]) b[3] = q[1]; }); });
+    return b;
+  }
+  // light the picked thing on the map and fade the rest
+  function paintSel() {
+    var m = mapMain; if (!m || !m.getLayer('mtt-fill')) return;
+    var st = sel && sel.t === 'ter' ? sel.i : -1, sr = sel && sel.t === 'rt' ? sel.i : -1, any = !!sel;
+    m.setPaintProperty('mtt-fill', 'fill-opacity', st >= 0 ? ['case', ['==', ['get', 'i'], st], 0.4, 0.06] : (any ? 0.1 : 0.2));
+    m.setPaintProperty('mtt-edge', 'line-opacity', st >= 0 ? ['case', ['==', ['get', 'i'], st], 1, 0.25] : (any ? 0.4 : 0.75));
+    m.setPaintProperty('mtt-edge', 'line-width', st >= 0 ? ['case', ['==', ['get', 'i'], st], 3, 1.5] : 2);
+    m.setPaintProperty('mtt-rt-line', 'line-width', sr >= 0 ? ['case', ['==', ['get', 'i'], sr], 5, 2.5] : 3);
+    m.setPaintProperty('mtt-rt-line', 'line-opacity', sr >= 0 ? ['case', ['==', ['get', 'i'], sr], 1, 0.3] : (any ? 0.45 : 1));
+    m.setPaintProperty('mtt-rt-casing', 'line-opacity', sr >= 0 ? ['case', ['==', ['get', 'i'], sr], 0.95, 0.25] : (any ? 0.4 : 0.8));
+    m.setPaintProperty('mtt-rt-casing', 'line-width', sr >= 0 ? ['case', ['==', ['get', 'i'], sr], 9, 5] : 6);
+    m.setPaintProperty('mtt-rt-arrows', 'icon-opacity', sr >= 0 ? ['case', ['==', ['get', 'i'], sr], 1, 0.25] : (any ? 0.45 : 1));
+    var p = data.periods[cur], rtStops = sr >= 0 ? p.routes[sr].pts : null;
+    marks.forEach(function (mk) {
+      var el = mk.getElement();
+      if (mk._pin != null) {
+        var isSel = sel && sel.t === 'pin' && sel.i === mk._pin;
+        var near = rtStops && rtStops.some(function (q) { var ll = p.pins[mk._pin].ll; return Math.abs(q[0] - ll[0]) < 0.05 && Math.abs(q[1] - ll[1]) < 0.05; });
+        el.classList.toggle('sel', !!isSel);
+        el.classList.toggle('dim', any && !isSel && !near);
+      } else if (mk._ter != null) {
+        el.classList.toggle('sel', st === mk._ter);
+        el.classList.toggle('dim', any && st !== mk._ter);
+      }
+    });
+  }
+  function pick(t, i, fromPanel) {
+    if (t == null || (sel && sel.t === t && sel.i === i && fromPanel)) sel = null;
+    else sel = { t: t, i: Number(i) };
+    paintSel();
+    var pn = $('mttPanel'), keep = pn ? pn.scrollTop : 0;
+    drawPanel();
+    if (pn) pn.scrollTop = fromPanel ? keep : 0;
+    if (!sel) return;
+    var p = data.periods[cur], m = mapMain, pad = pads();
+    try {
+      if (sel.t === 'pin') {
+        var ll = p.pins[sel.i].ll, q = m.project(ll), cv = m.getCanvas(), W = cv.clientWidth, H = cv.clientHeight;
+        if (q.x < pad.left || q.x > W - pad.right || q.y < pad.top || q.y > H - pad.bottom) m.easeTo({ center: ll, padding: pad, duration: 600 });
+      } else if (sel.t === 'rt') {
+        var b = [180, 90, -180, -90]; p.routes[sel.i].pts.forEach(function (q) { b[0] = Math.min(b[0], q[0]); b[1] = Math.min(b[1], q[1]); b[2] = Math.max(b[2], q[0]); b[3] = Math.max(b[3], q[1]); });
+        fitBox(b, pad, 7.5);
+      }
+    } catch (e) {}
+  }
+  function fitBox(b, pad, mz) {
+    var cx = (b[0] + b[2]) / 2, cy = (b[1] + b[3]) / 2, hw = Math.max(1.2, (b[2] - b[0]) / 2 * 1.12), hh = Math.max(1.0, (b[3] - b[1]) / 2 * 1.12);
+    mapMain.fitBounds([[cx - hw, cy - hh], [cx + hw, cy + hh]], { padding: pad, duration: 800, maxZoom: mz || 8 });
   }
   function setVis(show) {
     var m = mapMain; if (!m) return;
-    ['mtt-fill', 'mtt-edge', 'mtt-rt-casing', 'mtt-rt-line', 'mtt-rt-arrows'].forEach(function (id) { if (m.getLayer(id)) m.setLayoutProperty(id, 'visibility', show ? 'visible' : 'none'); });
+    LAYERS.forEach(function (id) { if (m.getLayer(id)) m.setLayoutProperty(id, 'visibility', show ? 'visible' : 'none'); });
     HIDE.forEach(function (id) {
       if (!m.getLayer(id)) return;
       if (show) { hidden[id] = m.getLayoutProperty(id, 'visibility') || 'visible'; m.setLayoutProperty(id, 'visibility', 'none'); }
@@ -114,15 +244,22 @@
   function addMark(el, ll, anchor) { var mk = new maplibregl.Marker({ element: el, anchor: anchor || 'center' }).setLngLat(ll).addTo(mapMain); marks.push(mk); return mk; }
   // r314: keep pin names from sitting on top of each other. Names sit to the right of their dots; going down the map,
   // any name that would overlap one above it is nudged down just below it. The dots stay where the places are.
+  // r346: with more pins, a name that would still collide (or run off the map) is hidden until there is room; the dot stays.
   function declutter() {
     if (!on || !mapMain) return;
-    var items = marks.filter(function (mk) { return mk._pin; }).map(function (mk) {
+    var cv = mapMain.getCanvas(), W = cv.clientWidth;
+    var items = marks.filter(function (mk) { return mk._pin != null; }).map(function (mk) {
       var sp = mk.getElement().querySelector('span'), pt = mapMain.project(mk.getLngLat());
-      sp.style.transform = '';
-      return { sp: sp, x: pt.x + 8, y: pt.y - sp.offsetHeight / 2, w: sp.offsetWidth, h: sp.offsetHeight, dy: 0 };
+      sp.style.transform = ''; sp.style.visibility = '';
+      var el = mk.getElement(), pri = el.classList.contains('sel') ? 0 : (el.classList.contains('dim') ? 2 : 1);
+      return { sp: sp, x: pt.x + 8, y: pt.y - sp.offsetHeight / 2, w: sp.offsetWidth, h: sp.offsetHeight, dy: 0, pri: pri, hide: false };
     });
-    items.sort(function (a, b) { return a.y - b.y || a.x - b.x; });
-    var done = [];
+    items.sort(function (a, b) { return a.pri - b.pri || a.y - b.y || a.x - b.x; });
+    // the empire names are fixed obstacles: pin names keep off them
+    var done = marks.filter(function (mk) { return mk._ter != null; }).map(function (mk) {
+      var r = mk.getElement().getBoundingClientRect(), c = mapMain.getCanvas().getBoundingClientRect();
+      return { x: r.left - c.left, y: r.top - c.top, w: r.width, h: r.height, dy: 0 };
+    });
     items.forEach(function (it) {
       for (var pass = 0; pass < 8; pass++) {
         var hit = null;
@@ -133,39 +270,66 @@
         if (!hit) break;
         it.dy = hit.y + hit.dy + hit.h + 2 - it.y;
       }
+      if (it.pri > 0 && (it.dy > 18 || it.x + it.w > W + 40)) { it.hide = true; it.sp.style.visibility = 'hidden'; return; }
       if (it.dy) it.sp.style.transform = 'translateY(' + Math.round(it.dy) + 'px)';
       done.push(it);
     });
   }
   function show(i, fly) {
     if (!data || !mapMain) return;
+    var was = cur;
     cur = Math.max(0, Math.min(data.periods.length - 1, i)); save(KEY_P, String(cur));
+    if (was !== cur) sel = null;
     var p = data.periods[cur], g = geo(p);
     ensureLayers();
     mapMain.getSource('mtt-ter').setData(g.ter);
     mapMain.getSource('mtt-rt').setData(g.rt);
     clearMarks();
-    p.ter.forEach(function (t) {
+    p.ter.forEach(function (t, k) {
       if (t.nolab || !t.lab || t.lab.length < 2) return;
       var el = document.createElement('div'); el.className = 'mtt-mk mtt-tl'; el.style.setProperty('--c', t.c);
       el.innerHTML = '<b>' + esc(t.n) + '</b>' + (t.s ? '<small>' + esc(t.s) + '</small>' : '');
       if (t.al === 'right') el.classList.add('mtt-tr');
-      addMark(el, t.lab, t.al === 'right' ? 'right' : 'center');
+      addMark(el, t.lab, t.al === 'right' ? 'right' : 'center')._ter = k;
     });
-    p.pins.forEach(function (q) {
-      var el = document.createElement('div'); el.className = 'mtt-mk mtt-pin k-' + q.k;
+    p.pins.forEach(function (q, k) {
+      var el = document.createElement('button'); el.type = 'button'; el.className = 'mtt-mk mtt-pin k-' + q.k; el.dataset.pin = k;
+      el.setAttribute('aria-label', q.n + (q.s ? ', ' + q.s : ''));
       el.innerHTML = '<i></i><span><b>' + esc(q.n) + '</b>' + (q.s ? '<small>' + esc(q.s) + '</small>' : '') + '</span>';
-      addMark(el, q.ll, 'left')._pin = true;
+      el.addEventListener('click', function (ev) { ev.stopPropagation(); pick('pin', k, false); });
+      addMark(el, q.ll, 'left')._pin = k;
     });
-    drawChips(); drawPanel();
+    drawChips(); drawPanel(); paintSel();
+    if (was !== cur && $('mttPanel')) $('mttPanel').scrollTop = 0;
     if (fly !== false) frame(p);
     requestAnimationFrame(declutter);
   }
+  // room around the map that the panel, the era strip and the switch cover
+  function pads() {
+    var wrap = document.querySelector('#screen-map .map-wrap'), dock = $('mapDock'), pn = $('mttPanel'), sc = $('mttBar');
+    var W = wide(), H = wrap ? wrap.clientHeight : 600;
+    var below = (sc && !sc.hidden ? sc.offsetHeight : 52) + (dock ? dock.offsetHeight + 10 : 50) + 16;
+    if (W) return { top: 28, left: 28, bottom: Math.min(below, H * 0.4), right: (pn && !pn.hidden ? pn.offsetWidth + 24 : 0) + 50 };
+    var ph = pn && !pn.hidden ? pn.offsetHeight + 10 : 0;
+    return { top: 16, left: 14, bottom: Math.min(below + ph, H * 0.66), right: 56 };
+  }
+  // r346: frame each era on what it shows (its pins and journeys), not on the whole of the empires around it
   function frame(p) {
-    var v = p.view, wrap = document.querySelector('#screen-map .map-wrap'), dock = $('mapDock'), pn = $('mttPanel');
-    var W = wide(), dh = (dock ? dock.offsetHeight : 90) + 16, ph = !W && pn && !pn.hidden ? pn.offsetHeight + 12 : 0, pw = W && pn ? pn.offsetWidth + 24 : 0;
-    var pad = { top: 24, bottom: Math.min(dh + ph, (wrap ? wrap.clientHeight : 600) * 0.62), left: 24, right: (W ? 24 : 70) + pw };   // room on the right for the names beside the pins
-    try { mapMain.fitBounds([[v[0], v[1]], [v[2], v[3]]], { padding: pad, duration: 800, maxZoom: 8 }); } catch (e) { try { mapMain.fitBounds([[v[0], v[1]], [v[2], v[3]]], { duration: 0 }); } catch (x) {} }
+    // the far-off few (Rome, Media...) are left just off screen so the heart of the story fills the map; they are in the list
+    // the era's main journey is always shown whole; other journeys and pins count unless they are far off
+    var pts = p.pins.map(function (q) { return q.ll; });
+    p.routes.forEach(function (r, k) { if (k) r.pts.forEach(function (q) { pts.push(q); }); });
+    var b = [180, 90, -180, -90];
+    if (p.routes[0]) p.routes[0].pts.forEach(function (q) { b[0] = Math.min(b[0], q[0]); b[1] = Math.min(b[1], q[1]); b[2] = Math.max(b[2], q[0]); b[3] = Math.max(b[3], q[1]); });
+    if (pts.length) {
+      var med = function (a) { var s = a.slice().sort(function (x, y) { return x - y; }); return s[Math.floor(s.length / 2)]; };
+      var mx = med(pts.map(function (q) { return q[0]; })), my = med(pts.map(function (q) { return q[1]; }));
+      var dist = pts.map(function (q) { var dx = (q[0] - mx) * Math.cos(my * Math.PI / 180), dy = q[1] - my; return Math.sqrt(dx * dx + dy * dy); });
+      var lim = Math.max(3.5, med(dist) * 3);
+      pts.forEach(function (q, k) { if (dist[k] > lim) return; b[0] = Math.min(b[0], q[0]); b[1] = Math.min(b[1], q[1]); b[2] = Math.max(b[2], q[0]); b[3] = Math.max(b[3], q[1]); });
+    }
+    if (b[0] > b[2]) { var v = p.view; b = [v[0], v[1], v[2], v[3]]; }
+    try { fitBox(b, pads(), 8); } catch (e) { try { var v2 = p.view; mapMain.fitBounds([[v2[0], v2[1]], [v2[2], v2[3]]], { duration: 0 }); } catch (x) {} }
   }
 
   // ----- turning it on and off -----
@@ -175,13 +339,13 @@
     var wrap = document.querySelector('#screen-map .map-wrap');
     wrap.classList.toggle('mtt-on', on);
     Array.prototype.forEach.call(document.querySelectorAll('#mttMode button'), function (b) { b.classList.toggle('on', (b.dataset.mm === 'time') === on); });
-    $('mttBar').hidden = !on; $('mttPanel').hidden = !on;
+    $('mttBar').hidden = !on; $('mttPanel').hidden = !on; if (!on) sel = null;
     if (on) { var c = $('mapCard'); if (c) c.hidden = true; var l = $('mapList'); if (l) l.hidden = true; try { mapFiltOpen(false); } catch (e) {} }
     try { mapInset(); } catch (e) {}
     if (!on) { clearMarks(); setVis(false); try { applyEra(); } catch (e) {} try { if (typeof updateStoryPath === 'function') updateStoryPath(); } catch (e) {} try { renderMarkers(); } catch (e) {} return; }
     load().then(function (d) {
       if (!d || !on) { if (!d) { var m = $('mapMsg'); if (m) { m.textContent = 'The periods could not load. Check your connection and try again.'; m.hidden = false; } } return; }
-      whenMap(function () { ensureLayers(); setVis(true); show(cur); });
+      whenMap(function () { ensureLayers(); setVis(true); show(cur); requestAnimationFrame(segLabels); });
     });
   }
   function whenMap(fn) {
@@ -197,8 +361,8 @@
     var t = e.target; if (!t.closest || !t.closest('#screen-map')) return;
     var b;
     if ((b = t.closest('#mttMode [data-mm]'))) { set(b.dataset.mm === 'time'); return; }
-    if ((b = t.closest('.mtt-chip'))) { show(+b.dataset.p); return; }
-    if ((b = t.closest('.mtt-step'))) { show(cur + Number(b.dataset.step)); return; }
+    if ((b = t.closest('.mtt-it'))) { pick(b.dataset.t, +b.dataset.i, true); return; }
+    if ((b = t.closest('#mttX'))) { pick(null); return; }
     if ((b = t.closest('#mttMore'))) { open = !open; drawPanel(); return; }
   });
   document.addEventListener('keydown', function (e) {
@@ -206,9 +370,11 @@
     var tg = e.target; if (tg && (tg.tagName === 'INPUT' || tg.tagName === 'TEXTAREA' || tg.isContentEditable)) return;
     if (e.key === 'ArrowRight') { show(cur + 1); e.preventDefault(); }
     else if (e.key === 'ArrowLeft') { show(cur - 1); e.preventDefault(); }
+    else if (e.key === 'Escape' && sel) { pick(null); }
   });
   // the Map screen builds its bar when first shown; add the switch as soon as it is there
   var tries = 0;
   (function wait() { if (build()) return; if (++tries < 300) setTimeout(wait, 200); })();
-  window.MapTime = { on: function () { return on; }, set: set, show: show };
+  window.addEventListener('resize', function () { if (on) requestAnimationFrame(segLabels); });
+  window.MapTime = { on: function () { return on; }, set: set, show: show, pick: pick };
 })();
