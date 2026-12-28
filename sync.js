@@ -59,7 +59,9 @@
     vnotes: mapStore('vi_notes_v1', function () { try { notesReload(); } catch (e) {} }),
     saved: mapStore('vi_saved_v1', function () { try { Saved.reload(); } catch (e) {} }),
     plans: mapStore('vi_plans_v1', function () { try { Plans.reload(); } catch (e) {} }),
-    reads: mapStore('vi_reads_v1', function () { /* r352: chapter visits, read when Your Profile opens */ }),
+    reads: mapStore('vi_reads_v1', function () { try { Profile.reload(); } catch (e) {} }),       // r352: chapter visits (Your profile)
+    days: mapStore('vi_days_v1', function () { try { Profile.reload(); } catch (e) {} }),         // r352: days read (the streak)
+    prayer: mapStore('vi_prayer_v1', function () { try { Prayer.reload(); } catch (e) {} }),      // r352: the prayer list
     ink: {                               // drawings live in IndexedDB (ink.js)
       read: function () { try { return Ink.dump(); } catch (e) { return {}; } },
       write: function (ch) { Object.keys(ch).forEach(function (k) { try { Ink.apply(k, ch[k] || null); } catch (e) {} }); },

@@ -262,7 +262,7 @@
     },
     tools: function () {
       var t = [['search', 'Search', 'data-search'], ['parallels', 'Compare', 'data-hmgo="parallels"'], ['glossary', 'Glossary', 'data-hmgo="glossary"'], ['family', 'Family tree', 'data-genea'],
-        ['map', 'Map', 'data-hmgo="map"'], ['timeline', 'Timeline', 'data-hmgo="timeline"'], ['conn', 'Connections', 'data-hmgo="connections"'], ['plans', 'Reading plans', 'data-hmgo="plans"'], ['saved', 'Saved', 'data-hmgo="saved"']];
+        ['map', 'Map', 'data-hmgo="map"'], ['timeline', 'Timeline', 'data-hmgo="timeline"'], ['conn', 'Connections', 'data-hmgo="connections"'], ['plans', 'Reading plans', 'data-hmgo="plans"'], ['saved', 'Saved', 'data-hmgo="saved"'], ['profile', 'Your profile', 'data-hmgo="profile"'], ['prayer', 'Prayer list', 'data-hmgo="prayer"']];
       return cardShell('tools', 'Quick tools', '<div class="hm-chips">' + t.map(function (x) { return '<button type="button" class="hm-chip" ' + x[2] + '>' + esc(x[1]) + '</button>'; }).join('') + '</div>');
     }
   };

@@ -836,6 +836,8 @@ function resetScreenPos(name) {
   else if (name === 'sizeup') top('vzSizeWrap');
   else if (name === 'poetry') top('pzWrap');
   else if (name === 'saved') top('svWrap');
+  else if (name === 'profile') top('pfWrap');
+  else if (name === 'prayer') top('prWrap');
   else if (name === 'plans') top('plWrap');
   else if (name === 'search') top('seWrap');
   else if (name === 'parallels') top('paWrap');
@@ -902,6 +904,8 @@ function goToScreen(name) {
   if (name === 'home') { try { Home.render(); } catch (e) { /* ignore */ } }
   if (name === 'homecust') { try { Home.renderCust(); } catch (e) { /* ignore */ } }
   if (name === 'saved') { try { Saved.render(); } catch (e) { /* ignore */ } }
+  if (name === 'profile') { try { Profile.render(); } catch (e) { /* ignore */ } }
+  if (name === 'prayer') { try { Prayer.render(); } catch (e) { /* ignore */ } }
   if (name === 'notes') { try { Notes.render(); } catch (e) { /* ignore */ } }
   if (name === 'plans') { try { Plans.render(); } catch (e) { /* ignore */ } }
   if (name === 'search') { try { Search.render(); } catch (e) { /* ignore */ } }
@@ -3528,6 +3532,10 @@ function countRead(b, c) {
     const o = JSON.parse(localStorage.getItem(READS_KEY) || '{}') || {}, now = Date.now(), r = o[k] || { n: 0, f: now };
     r.n++; r.t = now; r.ts = now; o[k] = r;
     localStorage.setItem(READS_KEY, JSON.stringify(o));
+    const d = new Date(), dk = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+    const D = JSON.parse(localStorage.getItem('vi_days_v1') || '{}') || {}; D[dk] = { n: ((D[dk] && D[dk].n) || 0) + 1, ts: now };
+    localStorage.setItem('vi_days_v1', JSON.stringify(D));   // one entry a day, for the streak on Your profile
+    try { if (window.Profile) Profile.moreRow(); } catch (x) {}
   } catch (e) { /* storage full or blocked */ }
 }
 // r352: at the end of Acts and Revelation, a door into what happened next (early church history from outside the Bible)
