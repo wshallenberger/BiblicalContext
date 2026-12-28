@@ -1145,10 +1145,14 @@ function tlDrawTrack(focusFi) {
     track.innerHTML = html;
     track.querySelectorAll('.tl-card').forEach(b => b.addEventListener('click', () => tlSelect(tlLayout[Number(b.dataset.k)].e.id, false)));
   }
-  track.style.width = total + 'px'; track.style.height = ''; track.style.minHeight = ''; track.style.zoom = z;
-  track.classList.toggle('tl-lo', z < 0.8);
-  track.dataset.level = L.id; track.style.marginLeft = '';
-  if (focusFi != null) tlCenterOnFi(focusFi);
+  // r349: Overview on a wide screen: when the whole story nearly fits, shrink it just enough to fit and center it
+  let zz = z, fit = false;
+  if (tlLv === 0 && view.clientWidth) { const zf = (view.clientWidth - 8) / total; if (zf >= 0.48 && zf < z) { zz = zf; fit = true; } else if (total * z <= view.clientWidth) fit = true; }
+  track.style.width = total + 'px'; track.style.height = ''; track.style.minHeight = ''; track.style.zoom = zz;
+  track.classList.toggle('tl-lo', zz < 0.8);
+  track.dataset.level = L.id; track.style.marginLeft = fit ? Math.max(0, (view.clientWidth - total * zz) / 2 / zz) + 'px' : '';
+  if (fit) view.scrollLeft = 0;
+  else if (focusFi != null) tlCenterOnFi(focusFi);
 }
 function tlCenterX(x) {
   const v = tlEl('tlView'); if (!v) return;

@@ -5092,7 +5092,7 @@
   html.tab #screen-deepdive .folder-tabs-wrap, html.tab #screen-deepdive .dd-head{ max-width:1000px; margin-left:auto; margin-right:auto; }
   html.tab .reader{ padding-left:max(24px, calc((100% - 700px) / 2)); padding-right:max(24px, calc((100% - 700px) / 2)); transition:padding .32s cubic-bezier(.2,.8,.25,1); }
   html.tab #screen-read .quick-nav{ padding-left:max(14px, calc((100% - 760px) / 2)); padding-right:max(14px, calc((100% - 760px) / 2)); transition:padding .32s cubic-bezier(.2,.8,.25,1); }
-  html.tab .verse{ font-size:calc(1em + 1px); }
+  html.tab .verse{ font-size:calc(15.5px * var(--read-scale, 1) + 1.5px); }   /* r349: was 1em + 1px, which ignored the Text size setting on a tablet or computer */
   /* upright tablet: the Verse Inspector still rises from the bottom, as wide as the reading column */
   html.tab:not(.tab-side) .sheet.sx{ left:max(0px, calc((100% - 760px) / 2)); right:max(0px, calc((100% - 760px) / 2)); max-height:78%; }
   /* sideways tablet: the Verse Inspector is a panel on the right; the text moves over and stays readable and tappable */
