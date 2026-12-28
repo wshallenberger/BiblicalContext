@@ -220,6 +220,7 @@
     if (e.a && e.a.length) h += '<p class="gl-al">Also: ' + e.a.map(esc).join(' · ') + '</p>';
     // the definition comes first; the small "Where it appears" block and the buttons sit under it
     var body = '<div class="gl-body">';
+    if (e.s === 'church') body += '<p class="gl-ext"><b>Outside the Bible</b>This comes from early church history written after the New Testament, not from Scripture.</p>';   // r350
     (e.t || []).forEach(function (p) { body += '<p class="gl-p">' + esc(p) + '</p>'; });
     if (e.f && e.f.length) body += '<dl class="gl-facts">' + e.f.map(function (x) { return '<div><dt>' + esc(x[0]) + '</dt><dd>' + esc(x[1]) + '</dd></div>'; }).join('') + '</dl>';
     if (e.src && window.Src) body += Src.line(e.src);

@@ -2043,7 +2043,10 @@ function tlSelect(id, center) {
   const img = evd ? mapHero(evd) : null;
   const why = '';
   const acts = [];
-  if (e.go) acts.push(`<button type="button" class="tl-btn" data-a="read">Open in the reader ›</button>`);
+  // r350: moments after the New Testament come from early Christian and Roman writers, not the Bible: say so, and link the source
+  const ext = e.ext && typeof e.ext === 'object' ? e.ext : null;
+  if (ext) { if (ext.u) acts.push(`<a class="tl-btn" href="${escHtml(ext.u)}" target="_blank" rel="noopener">Read the source ›</a>`); }
+  else if (e.go) acts.push(`<button type="button" class="tl-btn" data-a="read">Open in the reader ›</button>`);
   else acts.push(`<a class="tl-btn" href="https://www.biblegateway.com/passage/?search=${encodeURIComponent(tlRefQuery(e))}&version=BSB" target="_blank" rel="noopener">Read on BibleGateway ›</a>`);
   if (evd && evd.la != null) acts.push(`<button type="button" class="tl-btn" data-a="map">See on map ›</button>`);
   box.innerHTML = `<button type="button" class="tl-x" aria-label="Close">&times;</button>
@@ -2053,7 +2056,7 @@ function tlSelect(id, center) {
     ${why}
     ${img ? `<img class="tl-dimg" src="${escHtml(mapImgUrl(img, 600))}" alt="${escHtml(img.c || '')}" loading="lazy" decoding="async" onerror="imgRetry(this)">` : ''}
     <p class="tl-ds">${escHtml(e.sum)}</p>
-    <p class="tl-dr"><b>${escHtml(evd && evd.r ? evd.r.map(refLabel).join('; ') : e.r)}</b></p>
+    ${ext ? `<p class="tl-ext"><b>Outside the Bible</b> This comes from early church history, not Scripture.</p><p class="tl-dr"><span class="tl-srcl">Source:</span> <b>${escHtml(ext.t)}</b>${ext.p ? ` · ${escHtml(ext.p)}` : ''}</p>` : `<p class="tl-dr"><b>${escHtml(evd && evd.r ? evd.r.map(refLabel).join('; ') : e.r)}</b></p>`}
     ${e.n ? `<p class="tl-dn">${escHtml(e.n)}</p>` : ''}
     <div class="tl-acts">${acts.join('')}</div>`;
   box.hidden = false;

@@ -30,8 +30,8 @@
   // ----- the switch, the era scrubber and the panel, added once into the Map screen -----
   // r346: the eras sit in one strip right across the bottom of the map (like the Timeline's "You are here" bar):
   // the current era is lit and boxed, the others are faded. Tap or drag along it to move through time.
-  var SHORT = { patriarchs: 'Patr.', egypt: 'Egypt', exodus: 'Exod.', judges: 'Judg.', united: 'United', twokingdoms: 'Two', judah: 'Judah', exile: 'Exile', 'return': 'Return', greeks: 'Greek', maccabees: 'Macc.', rome: 'Rome' };
-  var ERA_C = ['#8a6d0b', '#b8913f', '#9b6a3c', '#6a8a4a', '#3f5f9a', '#5a6fa0', '#9b4a3c', '#8c3f5a', '#3f6f8f', '#3f7f6a', '#5a7f3f', '#7d3a3a'];
+  var SHORT = { patriarchs: 'Patr.', egypt: 'Egypt', exodus: 'Exod.', judges: 'Judg.', united: 'United', twokingdoms: 'Two', judah: 'Judah', exile: 'Exile', 'return': 'Return', greeks: 'Greek', maccabees: 'Macc.', rome: 'Rome', fathers: 'After' };
+  var ERA_C = ['#8a6d0b', '#b8913f', '#9b6a3c', '#6a8a4a', '#3f5f9a', '#5a6fa0', '#9b4a3c', '#8c3f5a', '#3f6f8f', '#3f7f6a', '#5a7f3f', '#7d3a3a', '#5a6a7a'];
   var sel = null;   // the thing picked: { t: 'ter' | 'rt' | 'pin', i: index }
   function build() {
     if (built) return true;
@@ -106,7 +106,8 @@
     return '<div class="mtt-sel" style="--c:' + (o.c || '#6b5a3c') + '"><div class="mtt-selh"><p class="mtt-rl">' + lab + '</p><button type="button" class="mtt-x" id="mttX" aria-label="Clear">&times;</button></div>' +
       '<p class="mtt-rh">' + esc(nm) + '</p>' + (o.s && sel.t !== 'pin' ? '<p class="mtt-rs">' + esc(o.s) + '</p>' : '') +
       (o.d ? '<p class="mtt-rd">' + esc(o.d) + '</p>' : (sel.t === 'pin' && o.s ? '<p class="mtt-rd">' + esc(o.s) + '</p>' : '')) +
-      (o.rq ? '<p class="mtt-rq">' + esc(o.rq) + '</p>' : '') + (o.r ? refBtn(o.r) : '') + '</div>';
+      (o.rq ? '<p class="mtt-rq">' + esc(o.rq) + '</p>' : '') + (o.r ? refBtn(o.r) : '') +
+      (o.src && o.src.t ? '<p class="mtt-src"><span>Source outside the Bible:</span> ' + esc(o.src.t) + (o.src.u ? ' <a href="' + esc(o.src.u) + '" target="_blank" rel="noopener">Read ›</a>' : '') + '</p>' : '') + '</div>';
   }
   function drawPanel() {
     var pn = $('mttPanel'), p = data.periods[cur]; if (!pn || !p) return;
@@ -115,11 +116,12 @@
     var rts = p.routes.map(function (r, i) { return item('rt', i, r); }).join('');
     var pins = p.pins.map(function (q, i) { return item('pin', i, q); }).join('');
     var isr = p.israel ? '<p class="mtt-is"><b>' + esc(p.israel[0]) + '</b> ' + esc(p.israel[1]) + '</p>' : '';
-    var wr = p.writing ? '<div class="mtt-g mtt-wr"><p class="mtt-gl">Being written</p><p class="mtt-rd"><b>' + esc(p.writing[0]) + '</b>. ' + esc(p.writing[1]) + '</p></div>' : '';
+    var wr = p.writing ? '<div class="mtt-g mtt-wr"><p class="mtt-gl">' + (p.ext ? 'Christian writings (not Scripture)' : 'Being written') + '</p><p class="mtt-rd"><b>' + esc(p.writing[0]) + '</b>. ' + esc(p.writing[1]) + '</p></div>' : '';
     var notes = (p.dn ? '<p class="mtt-dn">' + esc(p.dn) + '</p>' : '') +
       '<p class="mtt-note">' + esc(p.bn || 'Borders are estimates.') + (data.credit ? ' <span class="mtt-cr">' + esc(data.credit) + '</span>' : '') + '</p>';
     pn.innerHTML = '<div class="mtt-ph"><div><p class="mtt-pd">' + yr(p.a) + ' to ' + yr(p.b) + '</p><h3>' + esc(p.n) + '</h3></div>' +
-      '<button type="button" class="mtt-more" id="mttMore" aria-expanded="' + open + '">' + (open ? 'Less' : 'More') + '</button></div>' + isr +
+      '<button type="button" class="mtt-more" id="mttMore" aria-expanded="' + open + '">' + (open ? 'Less' : 'More') + '</button></div>' +
+      (p.ext ? '<p class="mtt-ext"><b>Outside the Bible</b>' + esc(p.ext) + '</p>' : '') + isr +
       '<div id="mttSelBox">' + (sel ? selText() : '<p class="mtt-hint">Tap a power, a journey or a pin to read about it.</p>') + '</div>' +
       '<div class="mtt-gs">' + g('World powers', ters) + g(p.routes.length > 1 ? 'Journeys' : 'Journey', rts) + g('People and places', pins) + '</div>' + wr + notes;
     pn.classList.toggle('open', open);

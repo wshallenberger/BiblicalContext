@@ -62,6 +62,11 @@
    "color": "#4d5f8f"
   },
   {
+   "id": "after",
+   "name": "After the New Testament",
+   "color": "#5a6a7a"
+  },
+  {
    "id": "future",
    "name": "Things to Come",
    "color": "#8a6d0b"
@@ -14001,6 +14006,438 @@
    ]
   },
   {
+   "id": "ec-clement",
+   "s": "after",
+   "z": 1,
+   "t": "Clement's letter to Corinth",
+   "d": "c. AD 96",
+   "c": "a",
+   "r": "",
+   "sum": "The church at Rome writes to the church at Corinth, where some faithful elders had been removed, urging peace and order. Tradition credits the letter to Clement.",
+   "n": "The letter survives but names no author; Eusebius and earlier writers credit it to Clement. Most date it after Domitian's persecution, about AD 96-97; some argue for about AD 68.",
+   "ext": {
+    "t": "First Epistle of Clement 44 (Eusebius, Church History 3.16, names Clement)",
+    "p": "Christian Classics Ethereal Library",
+    "u": "https://www.ccel.org/ccel/schaff/anf01.html",
+    "c": "Early church (outside the Bible)"
+   },
+   "bk": []
+  },
+  {
+   "id": "ec-john",
+   "s": "after",
+   "z": 1,
+   "t": "John's last years at Ephesus",
+   "d": "c. AD 98-100 (tradition)",
+   "c": "a",
+   "r": "",
+   "sum": "Church tradition says the apostle John lived on in Asia into the reign of Emperor Trajan and was buried at Ephesus.",
+   "n": "A tradition from Irenaeus and Polycrates (late 100s), quoted by Eusebius; the Bible does not record John's death.",
+   "ext": {
+    "t": "Eusebius, Church History 3.23 and 3.31",
+    "p": "Christian Classics Ethereal Library",
+    "u": "https://www.ccel.org/ccel/schaff/npnf201.html",
+    "c": "Early church (outside the Bible)"
+   },
+   "bk": []
+  },
+  {
+   "id": "ec-ignatius",
+   "s": "after",
+   "z": 0,
+   "t": "Ignatius writes on the way to Rome",
+   "d": "c. AD 107",
+   "c": "a",
+   "r": "",
+   "sum": "Ignatius, bishop of Antioch, is taken under guard to Rome to face wild beasts. On the way he writes seven letters to churches and to Polycarp.",
+   "n": "Eusebius names all seven letters, and they survive. The year 107 is from Eusebius' Chronicle; many scholars say only \"under Trajan\" (AD 98-117), and some put it later.",
+   "ext": {
+    "t": "Eusebius, Church History 3.36",
+    "p": "Christian Classics Ethereal Library",
+    "u": "https://www.ccel.org/ccel/schaff/npnf201.html",
+    "c": "Early church (outside the Bible)"
+   },
+   "bk": []
+  },
+  {
+   "id": "ec-pliny",
+   "s": "after",
+   "z": 1,
+   "t": "Pliny asks Trajan about Christians",
+   "d": "c. AD 111",
+   "c": "a",
+   "r": "",
+   "sum": "Pliny, a Roman governor in Asia Minor, asks Emperor Trajan what to do with Christians. Trajan replies: do not hunt them down, but punish those who are accused and convicted.",
+   "n": "A Roman source: Pliny's letter survives, and Eusebius tells it from Tertullian; McGiffert dates it about 111-112, Schaff a few years earlier.",
+   "ext": {
+    "t": "Eusebius, Church History 3.33",
+    "p": "Christian Classics Ethereal Library",
+    "u": "https://www.ccel.org/ccel/schaff/npnf201.html",
+    "c": "Early church (outside the Bible)"
+   },
+   "bk": []
+  },
+  {
+   "id": "ec-barkokhba",
+   "s": "after",
+   "z": 1,
+   "t": "Bar Kokhba revolt; Jerusalem renamed",
+   "d": "c. AD 132-135",
+   "c": "a",
+   "r": "",
+   "sum": "A Jewish revolt led by Bar Kokhba is crushed by Rome. Jews are barred from Jerusalem, which is rebuilt as a Roman city named Aelia.",
+   "n": "Eusebius cites Aristo of Pella, a second-century writer, for at least part of the account; the dates (about 132 to 135) are from McGiffert's notes.",
+   "ext": {
+    "t": "Eusebius, Church History 4.6",
+    "p": "Christian Classics Ethereal Library",
+    "u": "https://www.ccel.org/ccel/schaff/npnf201.html",
+    "c": "Early church (outside the Bible)"
+   },
+   "bk": []
+  },
+  {
+   "id": "ec-marcion",
+   "s": "after",
+   "z": 1,
+   "t": "Marcion rejects the Old Testament",
+   "d": "c. AD 140",
+   "c": "a",
+   "r": "",
+   "sum": "Marcion teaches at Rome that the God of the Old Testament is not the Father of Jesus. He keeps only a cut-down Gospel of Luke and edited letters of Paul.",
+   "n": "Known from writers who opposed him, such as Irenaeus (about AD 180) and Tertullian; Schaff dates his teaching at Rome about 140-150.",
+   "ext": {
+    "t": "Irenaeus, Against Heresies 1.27.2",
+    "p": "Christian Classics Ethereal Library",
+    "u": "https://www.ccel.org/ccel/schaff/anf01.html",
+    "c": "Early church (outside the Bible)"
+   },
+   "bk": []
+  },
+  {
+   "id": "ec-justin-apology",
+   "s": "after",
+   "z": 1,
+   "t": "Justin's defense to the emperor",
+   "d": "c. AD 150",
+   "c": "a",
+   "r": "",
+   "sum": "Justin, a philosopher who became a Christian, writes to Emperor Antoninus Pius defending Christians. He describes Sunday worship: Scripture reading, teaching, prayer, bread and wine.",
+   "n": "Justin's own words survive; he says he wrote 150 years after Christ's birth, and scholars date it between about 147 and 160.",
+   "ext": {
+    "t": "Justin Martyr, First Apology 46 and 67",
+    "p": "Christian Classics Ethereal Library",
+    "u": "https://www.ccel.org/ccel/schaff/anf01.html",
+    "c": "Early church (outside the Bible)"
+   },
+   "bk": []
+  },
+  {
+   "id": "ec-polycarp",
+   "s": "after",
+   "z": 1,
+   "t": "Polycarp is martyred at Smyrna",
+   "d": "c. AD 155",
+   "c": "a",
+   "r": "",
+   "sum": "Old Polycarp, bishop of Smyrna, refuses to curse Christ in the city stadium: \"Eighty and six years have I served Him.\" He is sentenced to burn; the account says the fire did not consume him, and he was killed with a dagger.",
+   "n": "From a letter by the church at Smyrna written soon after; Eusebius dated it later, but most scholars now say about 155.",
+   "ext": {
+    "t": "The Martyrdom of Polycarp 9-16",
+    "p": "Christian Classics Ethereal Library",
+    "u": "https://www.ccel.org/ccel/schaff/anf01.html",
+    "c": "Early church (outside the Bible)"
+   },
+   "bk": []
+  },
+  {
+   "id": "ec-justin-death",
+   "s": "after",
+   "z": 2,
+   "t": "Justin is beheaded at Rome",
+   "d": "c. AD 166",
+   "c": "a",
+   "r": "",
+   "sum": "Justin and six other Christians refuse to sacrifice to the gods before Rusticus, the prefect of Rome, and are scourged and beheaded.",
+   "n": "From an early account of his trial, judged trustworthy by its editors; Eusebius says the philosopher Crescens plotted against him.",
+   "ext": {
+    "t": "The Martyrdom of Justin and his companions 1-5",
+    "p": "Christian Classics Ethereal Library",
+    "u": "https://www.ccel.org/ccel/schaff/anf01.html",
+    "c": "Early church (outside the Bible)"
+   },
+   "bk": []
+  },
+  {
+   "id": "ec-lyons",
+   "s": "after",
+   "z": 1,
+   "t": "The martyrs of Lyons and Vienne",
+   "d": "AD 177",
+   "c": "a",
+   "r": "",
+   "sum": "A mob turns on Christians in Lyons and Vienne in Gaul. Many die, including the aged bishop Pothinus and a slave woman named Blandina.",
+   "n": "The churches' own letter, written soon after, is quoted at length by Eusebius.",
+   "ext": {
+    "t": "Eusebius, Church History 5.1",
+    "p": "Christian Classics Ethereal Library",
+    "u": "https://www.ccel.org/ccel/schaff/npnf201.html",
+    "c": "Early church (outside the Bible)"
+   },
+   "bk": []
+  },
+  {
+   "id": "ec-irenaeus",
+   "s": "after",
+   "z": 1,
+   "t": "Irenaeus writes Against Heresies",
+   "d": "c. AD 180",
+   "c": "a",
+   "r": "",
+   "sum": "Irenaeus, bishop of Lyons, who saw Polycarp in his youth, answers the Gnostic teachers and insists there are exactly four Gospels, no more and no fewer.",
+   "n": "Irenaeus' own book survives; it was written while Eleutherus led the church at Rome (about 177-190).",
+   "ext": {
+    "t": "Irenaeus, Against Heresies 3.11.8",
+    "p": "Christian Classics Ethereal Library",
+    "u": "https://www.ccel.org/ccel/schaff/anf01.html",
+    "c": "Early church (outside the Bible)"
+   },
+   "bk": []
+  },
+  {
+   "id": "ec-tertullian",
+   "s": "after",
+   "z": 2,
+   "t": "Tertullian: \"the blood of Christians is seed\"",
+   "d": "c. AD 197",
+   "c": "a",
+   "r": "",
+   "sum": "Tertullian of Carthage, called the father of Latin theology, defends Christians to the rulers of the Roman Empire: \"The oftener we are mown down by you, the more in number we grow.\"",
+   "n": "From Tertullian's own Apology; its date is disputed, most placing it about 197-200 (one older scholar said 217).",
+   "ext": {
+    "t": "Tertullian, Apology 50",
+    "p": "Christian Classics Ethereal Library",
+    "u": "https://www.ccel.org/ccel/schaff/anf03.html",
+    "c": "Early church (outside the Bible)"
+   },
+   "bk": []
+  },
+  {
+   "id": "ec-perpetua",
+   "s": "after",
+   "z": 1,
+   "t": "Perpetua and Felicitas die at Carthage",
+   "d": "c. AD 202",
+   "c": "a",
+   "r": "",
+   "sum": "Perpetua, a young mother, and Felicitas, a slave, are thrown to wild beasts in the arena and then killed by the sword. Perpetua wrote part of the account herself in prison.",
+   "n": "Part of the account is in Perpetua's own words; a writer of the time finished it. Her editors date it about 202, and most place it at Carthage.",
+   "ext": {
+    "t": "The Passion of Perpetua and Felicitas 1",
+    "p": "Christian Classics Ethereal Library",
+    "u": "https://www.ccel.org/ccel/schaff/anf03.html",
+    "c": "Early church (outside the Bible)"
+   },
+   "bk": []
+  },
+  {
+   "id": "ec-origen",
+   "s": "after",
+   "z": 2,
+   "t": "Origen moves to Caesarea",
+   "d": "AD 231",
+   "c": "a",
+   "r": "",
+   "sum": "Origen, famous for his learning, leaves Alexandria for Caesarea. His Hexapla set Hebrew and Greek Old Testament texts side by side.",
+   "n": "Known from Eusebius (Church History 6.16 and 6.26). Schaff says the bishop of Alexandria had him condemned in 231-232, and his ideas stayed disputed long after.",
+   "ext": {
+    "t": "Eusebius, Church History 6.26",
+    "p": "Christian Classics Ethereal Library",
+    "u": "https://www.ccel.org/ccel/schaff/npnf201.html",
+    "c": "Early church (outside the Bible)"
+   },
+   "bk": []
+  },
+  {
+   "id": "ec-decius",
+   "s": "after",
+   "z": 0,
+   "t": "Decius orders everyone to sacrifice",
+   "d": "AD 250",
+   "c": "a",
+   "r": "",
+   "sum": "Emperor Decius orders all to sacrifice to the Roman gods. It is the first persecution across the whole empire; some Christians sacrifice, others flee or die.",
+   "n": "Eusebius quotes letters of Dionysius, bishop of Alexandria, who lived through it; Schaff dates the edict to 250.",
+   "ext": {
+    "t": "Eusebius, Church History 6.41",
+    "p": "Christian Classics Ethereal Library",
+    "u": "https://www.ccel.org/ccel/schaff/npnf201.html",
+    "c": "Early church (outside the Bible)"
+   },
+   "bk": []
+  },
+  {
+   "id": "ec-cyprian",
+   "s": "after",
+   "z": 1,
+   "t": "Cyprian of Carthage is beheaded",
+   "d": "AD 258",
+   "c": "a",
+   "r": "",
+   "sum": "Cyprian, bishop of Carthage, is condemned under Emperor Valerian and beheaded before a large crowd of his people.",
+   "n": "From the account of his own deacon Pontius; Schaff gives the date as September 14, 258.",
+   "ext": {
+    "t": "Pontius the Deacon, Life and Passion of Cyprian 17-18",
+    "p": "Christian Classics Ethereal Library",
+    "u": "https://www.ccel.org/ccel/schaff/anf05.html",
+    "c": "Early church (outside the Bible)"
+   },
+   "bk": []
+  },
+  {
+   "id": "ec-great-persecution",
+   "s": "after",
+   "z": 0,
+   "t": "The Great Persecution begins",
+   "d": "AD 303",
+   "c": "a",
+   "r": "",
+   "sum": "Emperor Diocletian orders churches torn down and Scriptures burned. Harsher orders follow, and the persecution lasts for years in the East.",
+   "n": "Eusebius was an eyewitness: \"we saw with our own eyes the houses of prayer thrown down.\"",
+   "ext": {
+    "t": "Eusebius, Church History 8.2",
+    "p": "Christian Classics Ethereal Library",
+    "u": "https://www.ccel.org/ccel/schaff/npnf201.html",
+    "c": "Early church (outside the Bible)"
+   },
+   "bk": []
+  },
+  {
+   "id": "ec-galerius",
+   "s": "after",
+   "z": 2,
+   "t": "Galerius ends the persecution",
+   "d": "AD 311",
+   "c": "a",
+   "r": "",
+   "sum": "Emperor Galerius, gravely ill, issues an edict stopping the persecution and allowing Christians to rebuild their churches and meet for worship.",
+   "n": "Eusebius quotes the edict itself; his notes date it to April 311.",
+   "ext": {
+    "t": "Eusebius, Church History 8.17",
+    "p": "Christian Classics Ethereal Library",
+    "u": "https://www.ccel.org/ccel/schaff/npnf201.html",
+    "c": "Early church (outside the Bible)"
+   },
+   "bk": []
+  },
+  {
+   "id": "ec-constantine",
+   "s": "after",
+   "z": 1,
+   "t": "Constantine's vision before battle",
+   "d": "AD 312",
+   "c": "a",
+   "r": "",
+   "sum": "Before defeating Maxentius near Rome, Constantine says he saw a cross of light in the sky with the words \"Conquer by this.\"",
+   "n": "Eusebius says Constantine told him this under oath years later; people have debated what he saw ever since.",
+   "ext": {
+    "t": "Eusebius, Life of Constantine 1.28",
+    "p": "Christian Classics Ethereal Library",
+    "u": "https://www.ccel.org/ccel/schaff/npnf201.html",
+    "c": "Early church (outside the Bible)"
+   },
+   "bk": []
+  },
+  {
+   "id": "ec-milan",
+   "s": "after",
+   "z": 0,
+   "t": "Edict of Milan grants freedom",
+   "d": "AD 313",
+   "c": "a",
+   "r": "",
+   "sum": "Emperors Constantine and Licinius, meeting at Milan, grant Christians and all others freedom to follow the religion they choose, and order church property returned.",
+   "n": "Eusebius gives the text of the imperial decree.",
+   "ext": {
+    "t": "Eusebius, Church History 10.5",
+    "p": "Christian Classics Ethereal Library",
+    "u": "https://www.ccel.org/ccel/schaff/npnf201.html",
+    "c": "Early church (outside the Bible)"
+   },
+   "bk": []
+  },
+  {
+   "id": "ec-eusebius",
+   "s": "after",
+   "z": 2,
+   "t": "Eusebius writes the first church history",
+   "d": "c. AD 324",
+   "c": "a",
+   "r": "",
+   "sum": "Eusebius, bishop of Caesarea, finishes his Church History, calling himself \"the first to enter upon the subject.\" Much early church history is known only through him.",
+   "n": "The work survives; McGiffert dates its completion to about 324.",
+   "ext": {
+    "t": "Eusebius, Church History 1.1",
+    "p": "Christian Classics Ethereal Library",
+    "u": "https://www.ccel.org/ccel/schaff/npnf201.html",
+    "c": "Early church (outside the Bible)"
+   },
+   "bk": []
+  },
+  {
+   "id": "ec-nicaea",
+   "s": "after",
+   "z": 0,
+   "t": "Council of Nicaea",
+   "d": "AD 325",
+   "c": "a",
+   "r": "",
+   "sum": "Constantine gathers bishops from across the empire at Nicaea. Against Arius, they confess the Son as \"of the same essence\" as the Father and agree on Easter's date.",
+   "n": "Eusebius was there and describes it; Schaff gives the dates and the creed debate.",
+   "ext": {
+    "t": "Eusebius, Life of Constantine 3.6-14",
+    "p": "Christian Classics Ethereal Library",
+    "u": "https://www.ccel.org/ccel/schaff/npnf201.html",
+    "c": "Early church (outside the Bible)"
+   },
+   "bk": []
+  },
+  {
+   "id": "ec-athanasius",
+   "s": "after",
+   "z": 0,
+   "t": "Athanasius lists the 27 New Testament books",
+   "d": "AD 367",
+   "c": "a",
+   "r": "",
+   "sum": "In his Easter letter, Athanasius of Alexandria lists the 27 New Testament books we have today. He names other books to be read but not in the canon.",
+   "n": "Athanasius' own letter survives in part; Christian traditions still differ on the Old Testament books it lists.",
+   "ext": {
+    "t": "Athanasius, Festal Letter 39",
+    "p": "Christian Classics Ethereal Library",
+    "u": "https://www.ccel.org/ccel/schaff/npnf204.html",
+    "c": "Early church (outside the Bible)"
+   },
+   "bk": []
+  },
+  {
+   "id": "ec-carthage",
+   "s": "after",
+   "z": 2,
+   "t": "Council of Carthage lists the books",
+   "d": "AD 397",
+   "c": "a",
+   "r": "",
+   "sum": "A council at Carthage, with Augustine present, lists the books of Scripture, including books Protestants call the Apocrypha. Its New Testament has the same 27 books.",
+   "n": "Known from council records summarized by Schaff; Christian traditions still differ on the Old Testament list.",
+   "ext": {
+    "t": "Philip Schaff, History of the Christian Church, vol. 3, sec. 118",
+    "p": "Christian Classics Ethereal Library",
+    "u": "https://www.ccel.org/ccel/schaff/hcc3.html",
+    "c": "Early church (outside the Bible)"
+   },
+   "bk": []
+  },
+  {
    "id": "gather",
    "s": "future",
    "z": 2,
@@ -14381,6 +14818,16 @@
    "c": "#3f6b9a",
    "d": "c. AD 30-95",
    "sum": "The Spirit comes at Pentecost and the gospel spreads from Jerusalem to Rome."
+  },
+  {
+   "id": "after",
+   "name": "After the New Testament",
+   "secs": [
+    "after"
+   ],
+   "c": "#5a6a7a",
+   "d": "c. AD 96-397",
+   "sum": "The church after the apostles, from early Christian and Roman writers (outside the Bible): martyrs, writings, persecution, Nicaea and the New Testament lists."
   },
   {
    "id": "future",
