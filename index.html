@@ -4694,8 +4694,10 @@
   @starting-style{ .word-usage-panel.open{ opacity:0; translate:0 -4px; } }
 
   /* things that arrive on their own: Home feed cards as each one is ready, the Compare pop-up */
-  #hmFeed > .lc, .cmx-pop{ transition:opacity .26s var(--m-ease), translate .26s var(--m-ease); }
-  @starting-style{ #hmFeed > .lc{ opacity:0; translate:10px 0; } .cmx-pop{ opacity:0; translate:0 -4px; } }
+  /* r351: feed cards fade in without sliding: the snap scroller followed the slide, so the first picture jiggled left and right on load */
+  #hmFeed > .lc{ transition:opacity .26s var(--m-ease); }
+  .cmx-pop{ transition:opacity .26s var(--m-ease), translate .26s var(--m-ease); }
+  @starting-style{ #hmFeed > .lc{ opacity:0; } .cmx-pop{ opacity:0; translate:0 -4px; } }
   #hmFeed.hm-still > .lc{ transition:none; }
 
   /* every "details" section (What to notice, notes, accordions) opens and closes smoothly */
