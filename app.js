@@ -195,6 +195,7 @@ function buildLiveMap(style) {
     attributionControl: false
   });
   liveMap.addControl(new maplibregl.AttributionControl({ compact: true }));
+  mapAttribShut(liveMap);
   liveMap.scrollZoom.disable();
   liveMap.dragRotate.disable();
   liveMap.touchZoomRotate.disableRotation();
@@ -5853,7 +5854,7 @@ async function mapSetChip(c) {
   if (c === 'dig') mapKind = 'dig'; else if (mapKind === 'dig' && c !== 'all') mapKind = 'all';
   try { localStorage.setItem('foreverMapStory', mapStory); } catch (e) { /* ignore */ }
   mapStripClose();
-  await applyMapFilters(true);
+  await applyMapFilters(!['all', 'nt', 'ot'].includes(c));   // r366: Highlights, New Testament and Old Testament leave the camera where it is
   mapChipsDraw();
 }
 // the two drop-down panels: Stories and Map options (only one open at a time)
@@ -5962,6 +5963,11 @@ function fitMapToShown(extraBottom) {
 // ---------- Map base style: a nature / terrain look, built from OpenFreeMap "liberty" at load time ----------
 // Roads, borders, buildings, shops and most modern labels come off; water and land cover are recolored; a hillshade
 // from open elevation tiles shows the hills and valleys. If anything fails the stock style is used instead.
+// r366: MapLibre opens the compact credits box the first time a map loads; fold it back so only the (i) shows
+function mapAttribShut(m) {
+  const shut = () => { try { m.getContainer().querySelectorAll('.maplibregl-ctrl-attrib.maplibregl-compact-show').forEach(el => { el.classList.remove('maplibregl-compact-show'); el.removeAttribute('open'); }); } catch (e) { /* ignore */ } };
+  ['load', 'idle', 'styledata'].forEach(ev => m.once(ev, shut)); setTimeout(shut, 1500); setTimeout(shut, 4000);
+}
 const MAP_STYLE_URL = 'https://tiles.openfreemap.org/styles/liberty';
 const MAP_DEM_TILES = 'https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png';
 function natureStyle(st) {
@@ -6166,6 +6172,7 @@ function ensureMainMap() {
 function buildMainMap(style) {
   mapMain = new maplibregl.Map({ container: 'bigMap', style, center: [35.34, 32.15], zoom: 6.6, minZoom: 3, attributionControl: false, trackResize: false });   // resized by the observer below, once a frame
   mapMain.addControl(new maplibregl.AttributionControl({ compact: true }));
+  mapAttribShut(mapMain);   // r366: the credits start folded into the small (i) button
   mapMain.dragRotate.disable(); mapMain.touchZoomRotate.disableRotation();
   mapMain.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
   // keep the attribution just above whatever sits at the bottom (filter dock, or the event card when open)
