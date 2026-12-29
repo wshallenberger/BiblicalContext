@@ -2640,7 +2640,9 @@
   "m": "Acts 10:1 calls Cornelius a centurion of “what was called the Italian Regiment.” It shows that Luke names an actual kind of Roman unit, made of citizens, with officers like Cornelius.",
   "c": "No inscription places this cohort at Caesarea in the 40s, and some scholars say it was not in Judea until later.",
   "r": "Acts 10:1",
-  "im": [],
+  "im": [
+   "x_site_caesarea__italian_cohort"
+  ],
   "ch": [
    "acts:10"
   ],
@@ -2766,7 +2768,9 @@
   "m": "Acts 13:7 says Paul met “the proconsul, Sergius Paulus,” on Cyprus, “a man of intelligence.” The finds show that a Sergius Paullus family was prominent in Rome and at Pisidian Antioch, which is Paul's next stop.",
   "c": "No inscription proves that these are the same man. The Soloi proconsul may be someone else.",
   "r": "Acts 13:6-14",
-  "im": [],
+  "im": [
+   "x_site_antioch__sergius_paulus"
+  ],
   "ch": [
    "acts:13"
   ],
@@ -6106,7 +6110,9 @@
   "m": "1 Peter calls its readers “exiles” in 1:1 and “foreigners and exiles” in 2:11, using this word paroikos. Some scholars argue that many of the readers were literally resident aliens or newcomers on the edge of civic life, and that the letter tells them God has given them a place as his own people (2:9-10). Others think the words are only a picture of the church’s life in the world.",
   "c": "The inscriptions show how the word was used, not who the letter’s readers were. The letter’s own phrase “exiles of the Dispersion” (1:1) also echoes the Jewish scattering abroad, which suggests a picture in two senses at once.",
   "r": "1 Peter 1:1; 1 Peter 2:11; 1 Peter 2:9-10",
-  "im": [],
+  "im": [
+   "x_site_ephesus__paroikoi_inscriptions"
+  ],
   "ch": [
    "1-peter:1",
    "1-peter:2"
@@ -6875,7 +6881,9 @@
    "isaiah:36",
    "isaiah:38"
   ],
-  "im": [],
+  "im": [
+   "x_site_ophel__hezekiah_bulla"
+  ],
   "src": "wiki-King_Hezekiah_bulla"
  },
  {
@@ -7147,7 +7155,9 @@
    "matthew:27",
    "mark:15"
   ],
-  "im": [],
+  "im": [
+   "x_site_herodium__pilate_ring"
+  ],
   "src": "web-2e955a7fa7"
  },
  {
@@ -7189,7 +7199,9 @@
    "1-kings:7",
    "2-chronicles:2"
   ],
-  "im": [],
+  "im": [
+   "x_site_ophel__ophel_pendant"
+  ],
   "src": "web-7903330887"
  },
  {
@@ -7210,7 +7222,9 @@
    "1-samuel:16",
    "ruth:1"
   ],
-  "im": [],
+  "im": [
+   "x_site_cod__bethlehem_bulla"
+  ],
   "src": "web-6295d2f53f"
  },
  {
@@ -7659,7 +7673,9 @@
    "2-kings:16",
    "2-kings:18"
   ],
-  "im": [],
+  "im": [
+   "x_site_jap__assyrian_bulla_jerusalem"
+  ],
   "src": "web-3c2be604cc"
  },
  {
@@ -7733,7 +7749,9 @@
    "isaiah:1",
    "isaiah:8"
   ],
-  "im": [],
+  "im": [
+   "x_site_ophel__isaiah_bulla"
+  ],
   "src": "wiki-Isaiah_bulla"
  },
  {
@@ -8178,7 +8196,9 @@
    "deuteronomy:27",
    "joshua:8"
   ],
-  "im": [],
+  "im": [
+   "x_site_ebal2__mount_ebal_tablet"
+  ],
   "src": "wiki-Mount_Ebal_curse_tablet"
  },
  {
@@ -8271,7 +8291,9 @@
    "jeremiah:37",
    "jeremiah:38"
   ],
-  "im": [],
+  "im": [
+   "x_site_cod__jehucal_gedaliah_bullae"
+  ],
   "src": "web-052cd2a6ca"
  },
  {
