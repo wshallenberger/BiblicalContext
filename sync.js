@@ -61,6 +61,7 @@
     plans: mapStore('vi_plans_v1', function () { try { Plans.reload(); } catch (e) {} }),
     reads: mapStore('vi_reads_v1', function () { try { Profile.reload(); } catch (e) {} }),       // r352: chapter visits (Your profile)
     days: mapStore('vi_days_v1', function () { try { Profile.reload(); } catch (e) {} }),         // r352: days read (the streak)
+    study: mapStore('vi_study_v1', function () { try { Profile.reload(); } catch (e) {} }),         // r354: Deep Dives, commentators, glossary (Your profile > Study)
     prayer: mapStore('vi_prayer_v1', function () { try { Prayer.reload(); } catch (e) {} }),      // r352: the prayer list
     ink: {                               // drawings live in IndexedDB (ink.js)
       read: function () { try { return Ink.dump(); } catch (e) { return {}; } },

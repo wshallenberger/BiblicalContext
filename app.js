@@ -905,6 +905,7 @@ function goToScreen(name) {
   if (name === 'homecust') { try { Home.renderCust(); } catch (e) { /* ignore */ } }
   if (name === 'saved') { try { Saved.render(); } catch (e) { /* ignore */ } }
   if (name === 'profile') { try { Profile.render(); } catch (e) { /* ignore */ } }
+  if (name === 'deepdive' && window.Track) Track('d', currentBook + ':' + currentChapterNum);   // r354: Deep Dives, for Your profile > Study
   if (name === 'prayer') { try { Prayer.render(); } catch (e) { /* ignore */ } }
   if (name === 'notes') { try { Notes.render(); } catch (e) { /* ignore */ } }
   if (name === 'plans') { try { Plans.render(); } catch (e) { /* ignore */ } }
@@ -2607,6 +2608,7 @@ async function loadChapter() {
   try {
     localStorage.setItem('foreverBiblePos', JSON.stringify({ book: currentBook, chapter: currentChapterNum }));
     countRead(currentBook, currentChapterNum);
+    if (currentScreen === 'deepdive' && window.Track) Track('d', currentBook + ':' + currentChapterNum);   // r354: a new chapter inside the Deep Dive
   } catch (e) { /* ignore */ }
 }
 
@@ -3215,7 +3217,10 @@ function drawCommentary(box, entries, openFirst, showCredit, cap, focus) {
     fill(i);
     revealIn(detail);
   };
-  tiles.forEach((t, i) => t.addEventListener('click', () => pick(i)));
+  tiles.forEach((t, i) => t.addEventListener('click', () => {
+    if (window.Track && !t.classList.contains('on')) { const x = rawSum(list[i]); Track('c', (x && x.by) || cmShort[list[i][1]] || list[i][1]); }   // r354: voices read, for Your profile > Study
+    pick(i);
+  }));
   const moreBtn = box.querySelector('.cm-more');
   if (moreBtn) moreBtn.addEventListener('click', () => {
     const open = moreBtn.dataset.open !== '1';

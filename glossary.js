@@ -324,7 +324,7 @@
   function open(id, from) {          // from: { label, fn } when the entry is opened from another page, so Back returns there
     stack = []; home();
     var show = function () { if (BY[id]) { stack = [from && from.fn ? { v: 'origin', label: from.label, fn: from.fn } : here()]; st = { view: 'entry', shelf: '', grp: '', q: '', f: '', id: id }; } goToScreen('glossary'); };
-    load().then(show);
+    load().then(function () { try { if (window.Track && BY[id]) Track('g', id, BY[id].n); } catch (x) {} show(); });   // r354: glossary entries, for Your profile > Study
   }
 
   // ---------- the Deep Dive "Glossary" tab: everything in the glossary that belongs to this chapter ----------

@@ -4182,6 +4182,18 @@
   .pf-streak.on svg{ color:#ffd27a; fill:rgba(255,190,90,.5); }
   .pf-who i{ display:block; margin-top:3px; font:normal 12px 'IBM Plex Sans',sans-serif; opacity:.85; }
   .pf-sign{ flex:none; padding:7px 12px; border-radius:999px; border:1px solid rgba(255,250,240,.6); background:transparent; color:#fffaf0; font:500 12.5px 'IBM Plex Sans',sans-serif; cursor:pointer; }
+  .pf-mode{ display:flex; gap:4px; padding:4px; margin:0 0 10px; border-radius:999px; background:var(--ink-deep); border:1px solid var(--line); }
+  .pf-mode button{ flex:1; display:flex; align-items:center; justify-content:center; gap:6px; padding:8px 10px; border:0; border-radius:999px; background:none; color:var(--parchment-dim); font:500 14px 'IBM Plex Sans',sans-serif; cursor:pointer; transition:background .2s, color .2s; }
+  .pf-mode button svg{ width:17px; height:17px; }
+  .pf-mode button.on{ color:#fffaf0; background:linear-gradient(120deg,#8a6d0b,#b8763a); box-shadow:0 4px 10px -6px rgba(120,60,20,.8); }
+  .pf-mode button.on[data-pfm="study"]{ background:linear-gradient(120deg,#3f5f9a,#6a4a7a); }
+  .pf-vo{ cursor:default; }
+  .pf-vo b{ display:flex; align-items:center; gap:8px; }
+  .pf-vi{ flex:none; width:26px; height:26px; border-radius:50%; display:inline-flex; align-items:center; justify-content:center; background:var(--c); color:#fff; font:600 10.5px 'IBM Plex Sans',sans-serif; }
+  .pf-hero.study{ background:linear-gradient(120deg,#3f5f9a 0%,#6a4a7a 55%,#a0466a 100%); box-shadow:0 10px 24px -16px rgba(60,60,120,.7); }
+  .pf-gl{ padding-top:10px; padding-bottom:10px; }
+  .pf-chips{ display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
+  .pf-chips button{ padding:5px 10px; border-radius:999px; border:1px solid var(--line); background:var(--ink); color:var(--parchment); font:13px 'IBM Plex Sans',sans-serif; cursor:pointer; }
   .pf-nums{ display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:6px; margin:0 0 12px; }
   .pf-n{ text-align:center; padding:8px 2px 7px; border-radius:12px; background:var(--ink-raised); border:1px solid var(--line); border-top:3px solid var(--nc); }
   .pf-n b{ display:block; font:600 17px 'IBM Plex Sans',sans-serif; color:var(--nc); }

@@ -284,7 +284,7 @@
     if (a === 'pbook') { popB = t.dataset.b; pop = 'chap'; renderHome(); return; }
     if (a === 'pback') { pop = 'book'; renderHome(); return; }
     if (a === 'pchap') { st.b = popB; st.c = Number(t.dataset.c) || 1; st.v = 0; st.f = 'all'; pop = ''; renderHome(); return; }
-    if (a === 'voice') { st.view = 'voice'; st.k = t.dataset.k; st.gb = ''; render(); top(); }
+    if (a === 'voice') { st.view = 'voice'; st.k = t.dataset.k; st.gb = ''; render(); top(); try { if (window.Track && VBY[st.k]) Track('c', VBY[st.k].n); } catch (x) {} }
     else if (a === 'gospel') { st.gb = t.dataset.b; render(); }
     else if (a === 'ch') {
       var key = t.dataset.k, box = $('chb-' + key.replace('|', '-')), parts = key.split('|');
