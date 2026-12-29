@@ -5350,6 +5350,39 @@
   .map-chips button.on{ background:#8a6d0b; border-color:#8a6d0b; color:#fffaf0; }
   .map-chips button:focus-visible{ outline:2px solid var(--gold); outline-offset:1px; }
   .map-wrap.mtt-on .map-chips, .map-wrap.mtt-on .map-strip{ display:none !important; }
+  /* r365: one menu bar on top (Highlights, New Testament, Old Testament, Stories, Through time, Map options) */
+  #mttMode, #mapFiltBtn, #mapJBtn{ display:none !important; }
+  .mm-bar{ align-items:center; }
+  .mm-bar .mm-sp{ flex:1 0 6px; }
+  .map-chips button{ display:inline-flex; align-items:center; gap:6px; }
+  .map-chips button svg{ width:14px; height:14px; flex:none; }
+  .mm-car{ width:0; height:0; border-left:4px solid transparent; border-right:4px solid transparent; border-top:5px solid currentColor; opacity:.7; transition:transform .15s; }
+  .map-chips button[aria-expanded="true"] .mm-car{ transform:rotate(180deg); }
+  .map-chips .mm-dd[aria-expanded="true"]:not(.on){ background:#f1e6c8; }
+  .mm-tt .tt-on{ display:none; }
+  .map-wrap.mtt-on .map-chips.mm-bar{ display:flex !important; }
+  .map-wrap.mtt-on .mm-bar > :not(.mm-tt){ display:none !important; }
+  .map-wrap.mtt-on .mm-tt{ background:#8a6d0b; border-color:#8a6d0b; color:#fffaf0; }
+  .map-wrap.mtt-on .mm-tt .tt-on{ display:inline; } .map-wrap.mtt-on .mm-tt .tt-off{ display:none; }
+  .map-fpanel.mm-panel{ top:54px; bottom:auto; left:10px; right:auto; width:min(350px, calc(100% - 20px)); max-height:calc(100% - 150px); z-index:9; pointer-events:auto; }
+  .map-fpanel.mm-opts{ left:auto; right:10px; }
+  .map-fpanel.mm-panel[hidden]{ translate:0 -8px; }
+  .mm-h{ margin:12px 0 6px; font:700 10.5px 'IBM Plex Sans',sans-serif; letter-spacing:.07em; text-transform:uppercase; color:var(--parchment); }
+  .mm-g{ margin:0 0 8px; }
+  .mm-gh{ margin:8px 0 4px; font:600 10px 'IBM Plex Mono',monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--gold); }
+  .mm-row{ display:flex; align-items:center; gap:10px; width:100%; text-align:left; padding:8px 10px; margin:0 0 5px; border:1px solid var(--line); border-radius:10px; background:none; color:var(--parchment); cursor:pointer; font-family:inherit; }
+  .mm-row i{ flex:none; width:6px; align-self:stretch; border-radius:3px; background:var(--c); }
+  .mm-row b{ display:block; font-size:13px; font-weight:600; }
+  .mm-row em{ display:block; font-style:normal; font-size:11.5px; color:var(--parchment-dim); }
+  .mm-row.whole{ background:rgba(var(--gold-rgb),.06); }
+  .mm-row.on{ border-color:var(--c); background:rgba(var(--gold-rgb),.12); }
+  .mm-row:hover{ border-color:var(--c); }
+  .mm-sub{ margin-left:12px; padding-left:8px; border-left:2px solid var(--line); }
+  .mm-sel{ display:block; width:100%; max-width:none; margin:0 0 6px; }
+  .mm-sel[hidden]{ display:none; }
+  .mm-foot{ margin:10px 0 2px; font-size:11px; color:var(--parchment-dim); }
+  .mm-bar .l-sm{ display:none; }
+  @media (max-width:620px){ .mm-opt-l{ display:none; } .mm-bar button{ padding:6px 10px; } .mm-bar .l-lg{ display:none; } .mm-bar .l-sm{ display:inline; } .mm-bar .mm-sp{ flex:1 0 2px; } .map-chips.mm-bar{ right:10px; gap:5px; } .mm-bar [data-dd="stories"] svg{ display:none; } #bigMap .maplibregl-ctrl-top-right{ top:46px; } }
   html[data-theme="dark"] .map-chips button:not(.on){ background:rgba(30,32,36,.9); color:var(--parchment); border-color:rgba(255,255,255,.14); }
   .pdx-wrap{ z-index:1; }
   .pdx{ width:var(--s, 9px); height:var(--s, 9px); border-radius:50%; background:#b8913f; border:2px solid #fffaf0; box-shadow:0 1px 3px rgba(40,28,10,.35); transition:transform .15s; }

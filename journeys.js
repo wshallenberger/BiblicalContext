@@ -109,6 +109,7 @@
       panel(false);
       try { if (typeof mapActiveStory === 'function' && mapActiveStory()) mapSetStory(null); } catch (e) {}
       renderBar();
+      try { mapChipsDraw(); } catch (e) {}   // r365: Stories lights up in the top menu
       ready(function () { drawRoute(); fitAll(); paintPins(); });
     });
   }
@@ -118,6 +119,7 @@
     try { ['jr-casing', 'jr-line'].forEach(function (id) { if (mapMain && mapMain.getLayer(id)) mapMain.setLayoutProperty(id, 'visibility', 'none'); }); } catch (e) {}
     var bar = $('mapJBar'); if (bar) bar.hidden = true;
     var b = $('mapJBtn'); if (b) b.classList.remove('on');
+    try { mapChipsDraw(); } catch (e) {}
   }
   function paintPins() {
     markers.forEach(function (m) { var el = m.getElement(), ks = el.dataset.ks.split(',').map(Number); el.classList.toggle('on', ks.indexOf(k) >= 0); el.classList.toggle('past', k >= 0 && Math.max.apply(null, ks) < k && ks.indexOf(k) < 0); });
