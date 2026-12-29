@@ -3424,7 +3424,9 @@
   "m": "Acts 24:22-27 shows Felix as well informed about “the Way,” frightened when Paul speaks of judgment, and hoping for a bribe. Drusilla sits beside him (24:24).",
   "c": "The coins show the governor and his years; they say nothing of Paul.",
   "r": "Acts 23:24-24:27",
-  "im": [],
+  "im": [
+   "x_felix_coins"
+  ],
   "ch": [
    "acts:24"
   ],
@@ -5246,7 +5248,9 @@
   "m": "First Thessalonians 1:9 says the believers “turned to God from idols to serve the living and true God.” Acts 17:7 reports that the mob accused Jason of acting against the decrees of Caesar by saying that “there is another king, named Jesus.” Choosing to follow Christ meant giving up festivals, guild meals and civic honors, which may be part of the “great suffering” in 1:6 and the persecution in 2 Thessalonians 1:4.",
   "c": "The letters do not say which cults the Thessalonians had joined. The evidence comes from the city’s long history and is not tied to the people of the church.",
   "r": "Acts 17:1-9; 1 Thessalonians 1:6-10; 2 Thessalonians 1:4-5",
-  "im": [],
+  "im": [
+   "x_thessalonica_cults"
+  ],
   "ch": [
    "1-thessalonians:1",
    "2-thessalonians:1",
@@ -5267,7 +5271,9 @@
   "m": "First Thessalonians 4:13 says that the church should not “grieve like the rest, who are without hope.” The stones show one common attitude to death. Not every Greek and Roman thought that way, since many tombs speak of a shadowy afterlife or of hope in the gods, but the formula shows how final death could look to the people around the church.",
   "c": "The inscriptions come from all over the empire and are not from Thessalonica. They give one attitude among several and do not describe every pagan view of death.",
   "r": "1 Thessalonians 4:13-18; 1 Thessalonians 5:10; 1 Corinthians 15:32",
-  "im": [],
+  "im": [
+   "x_latin_epitaph"
+  ],
   "ch": [
    "1-thessalonians:4",
    "1-corinthians:15"
@@ -5955,7 +5961,9 @@
   "m": "Sardis was in Asia, one of the provinces named in 1 Peter 1:1. Peter says tested faith is more precious than gold refined by fire (1:7), the same picture as Malachi 3:2-3, where the Lord is like a refiner’s fire purifying silver and gold. The refinery shows what that work looked like in a city that later had one of the seven churches (Revelation 3:1-6).",
   "c": "The refinery is five or six centuries older than the letter and does not belong to the early church. Peter does not mention Sardis, and the picture of the furnace was already common in the Old Testament.",
   "r": "1 Peter 1:6-7; 1 Peter 1:1; Revelation 3:1-6; Malachi 3:2-3",
-  "im": [],
+  "im": [
+   "x_sardis_refinery"
+  ],
   "ch": [
    "1-peter:1",
    "revelation:3",
@@ -7093,7 +7101,9 @@
    "amos:8",
    "genesis:14"
   ],
-  "im": [],
+  "im": [
+   "x_dan_high_place"
+  ],
   "src": "wiki-Tel_Dan"
  },
  {
@@ -7114,7 +7124,9 @@
    "jeremiah:39",
    "jeremiah:52"
   ],
-  "im": [],
+  "im": [
+   "x_israelite_tower"
+  ],
   "src": "wiki-Israelite_Tower"
  },
  {
@@ -7315,7 +7327,9 @@
    "jeremiah:6",
    "jeremiah:37"
   ],
-  "im": [],
+  "im": [
+   "x_lachish_letters"
+  ],
   "src": "web-9b200034d6"
  },
  {
@@ -7598,7 +7612,9 @@
   "ch": [
    "luke:3"
   ],
-  "im": [],
+  "im": [
+   "x_lysanias_abila"
+  ],
   "src": "web-991e19349f"
  },
  {
@@ -7835,7 +7851,9 @@
    "2-kings:22",
    "2-chronicles:34"
   ],
-  "im": [],
+  "im": [
+   "x_gemariah_bulla"
+  ],
   "src": "web-f013398c91"
  },
  {
@@ -8427,7 +8445,9 @@
    "amos:3",
    "amos:6"
   ],
-  "im": [],
+  "im": [
+   "x_samaria_ivories"
+  ],
   "src": "web-d47c9486d0"
  },
  {
@@ -8544,7 +8564,9 @@
    "1-corinthians:11",
    "acts:10"
   ],
-  "im": [],
+  "im": [
+   "x_megiddo_mosaic"
+  ],
   "src": "web-80f0c2793f"
  },
  {
