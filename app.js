@@ -5210,6 +5210,7 @@ function evMatches(e) {
   if (typeof e.i === 'number' && (e.i < mapF.from || e.i > Math.min(mapF.to, mapMaxI))) return false;
   if (mapF.tst !== 'all' && !rs.some(r => MAP_TST[r[0]] === mapF.tst)) return false;
   if (mapChip === 'dig' && !mapImgs(e).some(x => mkK(x.k) === 'dig')) return false;
+  if (mapChip === 'jesus' && !(typeof e.i === 'number' && e.i <= 110)) return false;   // r364: the Gospel moments
   if (mapChip === 'story') { const st = mapActiveStory(); if (st && !st.match(e)) return false; }
   if (mapF.book !== 'all') {
     if (!rs.some(r => r[0] === mapF.book)) return false;
@@ -5548,7 +5549,8 @@ function renderPlaceLabels() {
   const z = mapMain.getZoom(), taken = [], hubsUp = new Set();
   mapMarkers.forEach(rec => {
     const q = mapMain.project(rec.m.getLngLat());
-    taken.push([q.x - 31, q.y - 31, q.x + 31, q.y + 31]);   // r336: keep names off the photo pins too
+    const r = rec.dot ? 9 : 31;   // r364: dots keep only a small space clear
+    taken.push([q.x - r, q.y - r, q.x + r, q.y + r]);   // r336: keep names off the photo pins too
     if (!rec.hub) return;
     hubsUp.add(rec.hub);
     taken.push([q.x - 62, q.y + 18, q.x + 62, q.y + 46]); // keep names clear of the place pills
@@ -5634,7 +5636,7 @@ function markerHTML(g, hero, hub) {
   const label = hub ? hub.name + ' · ' + n : (n > 1 ? n + ' events' : lead.t);
   // one number per pin: a single stop shows its stop number (in a story); a group shows how many events it holds
   const story = !!mapActiveStory();
-  const no = (!hub && n === 1 && story && typeof lead.i === 'number') ? String(mapNo(lead)) : '';
+  const no = '';   // r364: no stop numbers on the map
   const cnt = n > 1 ? String(n) : '';
   if (mapPins === 'dots') {
     return `<div class="pd${hub ? ' hub' : ''}${n > 1 ? ' cl' : ''}" style="--bc:${bcol}" title="${escHtml(label)}">${escHtml(no || cnt)}</div>${hub ? `<span class="pm-lab hub">${escHtml(hub.name)}</span>` : ''}`;
@@ -5715,6 +5717,7 @@ function renderMarkers() {
 // The places with the most moments on screen get the photos (kept apart so they never stack); dots right beside a
 // photo fold into it. Tapping a place lists its moments in a strip along the bottom that scrolls sideways.
 const MAP_MAXP = 7;
+let mapPhotoIds = new Set();   // r364: which places had a photo pin at the last draw
 function renderPhotoPins() {
   const cv = mapMain.getContainer(), W = cv.clientWidth, H = cv.clientHeight, M = 60;
   const evs = mapShown.map(e => ({ e, p: mapMain.project([e.ln, e.la]) })).filter(a => a.p.x > -M && a.p.x < W + M && a.p.y > -M && a.p.y < H + M).sort((a, b) => a.e.i - b.e.i);
@@ -5734,13 +5737,16 @@ function renderPhotoPins() {
   });
   const selIn = pl => mapStrip && pl.pts.some(a => mapStrip.ids.includes(a.e.i)) || pl.pts.some(a => a.e.i === mapSelId);
   // the best-known places (the hubs) win the photos first, then the places with the most moments
-  places.sort((a, b) => (selIn(b) - selIn(a)) || ((b.hub ? 1 : 0) - (a.hub ? 1 : 0)) || (b.pts.length - a.pts.length) || (a.pts[0].e.i - b.pts[0].e.i));
+  // r364: a place that had a photo a moment ago keeps it (zooming in and out shouldn't shuffle which places get photos)
+  const pid = pl => pl.hub ? 'h' + pl.hub.id : 'e' + pl.pts[0].e.i, had = mapPhotoIds;
+  places.sort((a, b) => (selIn(b) - selIn(a)) || (had.has(pid(b)) - had.has(pid(a))) || ((b.hub ? 1 : 0) - (a.hub ? 1 : 0)) || (b.pts.length - a.pts.length) || (a.pts[0].e.i - b.pts[0].e.i));
   const photos = [], dots = [];
   places.forEach(pl => {
     const hero = mapPickHero(pl.pts.map(a => a.e));
     if (hero && onScr(pl.p) && photos.length < MAP_MAXP && photos.every(q => Math.hypot(q.p.x - pl.p.x, q.p.y - pl.p.y) >= 96)) { pl.hero = hero; photos.push(pl); }
     else dots.push(pl);
   });
+  mapPhotoIds = new Set(photos.map(pid));
   // a dot right beside a photo joins it
   const lone = [];
   dots.forEach(d => { const q = photos.find(ph => Math.hypot(ph.p.x - d.p.x, ph.p.y - d.p.y) < 40); if (q) q.pts = q.pts.concat(d.pts); else lone.push(d); });
@@ -5749,12 +5755,12 @@ function renderPhotoPins() {
     const flat = pl.pts.slice().sort((p, q) => p.e.i - q.e.i), ids = flat.map(a => a.e.i), lead = flat[0].e;
     const pname = x => String(x || '').split(/,| in the | near | \(/)[0].trim();
     const name = pl.hub ? pl.hub.name : (pname(lead.p) || (flat.length === 1 ? lead.t : flat.length + ' moments'));
-    const key = (photo ? 'P' : 'D') + ids.join(',') + '|' + (photo && pl.hero ? pl.hero.f || pl.hero.u : '') + '|' + (story ? 's' : '');
+    const key = photo ? 'P' + pid(pl) + '|' + (pl.hero.f || pl.hero.u) + '|' + (story ? 's' : '') : 'D' + ids.join(',') + '|' + (story ? 's' : '');   // r364: a photo pin keeps its key as dots fold in and out
     keep.add(key);
     let rec = mapMarkers.get(key);
     if (!rec) {
       const wrap = document.createElement('div');
-      const no = (story && flat.length === 1 && typeof lead.i === 'number') ? String(mapNo(lead)) : '';
+      const no = '';   // r364: no stop numbers on the map
       if (photo) {
         const kcol = MAP_KINDS[mkK(pl.hero.k)].color, bcol = MAP_BOOK_COLORS[evPrimaryBook(lead)] || '#8a6d0b';
         wrap.className = 'pm-wrap pp-wrap';
@@ -5767,11 +5773,12 @@ function renderPhotoPins() {
         wrap.className = 'pm-wrap pdx-wrap';
         wrap.innerHTML = `<div class="pdx${no ? ' no' : ''}" style="--s:${sz}px" title="${escHtml(name + ' · ' + n + (n === 1 ? ' moment' : ' moments'))}">${no ? escHtml(no) : ''}</div>`;
       }
-      wrap.addEventListener('click', ev => { ev.stopPropagation(); onPlaceTap(ids, name, [pl.c[0], pl.c[1]]); });
       const m = new maplibregl.Marker({ element: wrap, anchor: 'center' }).setLngLat(pl.c).addTo(mapMain);
-      rec = { m, el: wrap, ids, hub: pl.hub ? pl.hub.id : null };
+      rec = { m, el: wrap, ids, hub: pl.hub ? pl.hub.id : null, dot: !photo };
+      wrap.addEventListener('click', ev => { ev.stopPropagation(); onPlaceTap(rec.ids, rec.name, rec.c); });
       mapMarkers.set(key, rec);
     }
+    rec.ids = ids; rec.name = name; rec.c = [pl.c[0], pl.c[1]];
     rec.el.classList.toggle('sel', rec.ids.includes(mapSelId) || !!(mapStrip && mapStrip.ids.join() === rec.ids.join()));
   };
   lone.forEach(pl => add(pl, false));
@@ -5819,13 +5826,14 @@ function mapStripBack() { const box = document.getElementById('mapStrip'); if (m
 const MAP_CHIPS = [['all', 'Highlights'], ['jesus', 'Life of Jesus'], ['paul', 'Paul'], ['ot', 'Old Testament'], ['dig', 'Archaeology']];
 function mapChipsDraw() {
   const box = document.getElementById('mapChips'); if (!box) return;
-  const act = mapStory === 'jesus' ? 'jesus' : mapStory === 'paul' ? 'paul' : mapChip === 'dig' ? 'dig' : (mapF.tst === 'OT' && !mapStory) ? 'ot' : (!mapStory && mapF.tst === 'all' && mapF.book === 'all') ? 'all' : '';
+  const act = (mapStory === 'jesus' || mapChip === 'jesus') ? 'jesus' : mapStory === 'paul' ? 'paul' : mapChip === 'dig' ? 'dig' : (mapF.tst === 'OT' && !mapStory) ? 'ot' : (!mapStory && mapF.tst === 'all' && mapF.book === 'all') ? 'all' : '';
   if (!box.childElementCount) box.innerHTML = MAP_CHIPS.map(c => `<button type="button" data-c="${c[0]}">${c[1]}</button>`).join('');
   box.querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.c === act));
 }
 async function mapSetChip(c) {
-  mapChip = c === 'dig' ? 'dig' : (c === 'jesus' || c === 'paul') ? 'story' : 'all';
-  mapStory = (c === 'jesus' || c === 'paul') ? c : '';
+  // r364: Life of Jesus shows the Gospel moments with no route drawn (the routes made the map hard to read); Paul keeps his route
+  mapChip = c === 'dig' ? 'dig' : c === 'jesus' ? 'jesus' : c === 'paul' ? 'story' : 'all';
+  mapStory = c === 'paul' ? 'paul' : '';
   mapF = { tst: c === 'ot' ? 'OT' : 'all', book: 'all', chapter: 'all', from: 1, to: mapMaxI };
   if (c === 'dig') mapKind = 'dig'; else if (mapKind === 'dig') mapKind = 'all';
   try { localStorage.setItem('foreverMapStory', mapStory); } catch (e) { /* ignore */ }
@@ -5863,7 +5871,7 @@ function fitMapToShown(extraBottom) {
     return;
   }
   let pts = mapShown.map(e => [e.ln, e.la]);
-  if (pts.length > 4) { // ignore far outliers (the flight to Egypt) so the default view stays on Israel
+  if (pts.length > 4 && !mapActiveStory()) { // ignore far outliers (r364: but a story, like Paul's, is framed whole, Jerusalem to Rome) (the flight to Egypt) so the default view stays on Israel
     const med = a => a.slice().sort((x, y) => x - y)[Math.floor(a.length / 2)];
     const mx = med(pts.map(p => p[0])), my = med(pts.map(p => p[1]));
     const near = pts.filter(p => Math.abs(p[0] - mx) < 2 && Math.abs(p[1] - my) < 2); if (near.length) pts = near;
@@ -5931,7 +5939,8 @@ function natureStyle(st) {
 // [first zoom, last zoom, [west, south, east, north]]: each level was painted only over its own area
 // [first zoom, last zoom, bounds, folder]. 'painted2' tiles are 512 px (sharp on phone and laptop screens).
 // Each level shows from one zoom early: MapLibre wants the next zoom's tiles at any map zoom, so this keeps them crisp.
-const PAINT_LEVELS = [[3, 6, [-12, 4, 72, 50], 'painted'], [7, 7, [6, 10, 64, 46], 'painted'], [8, 8, [8, 12, 62, 44], 'painted'], [9, 9, [19, 23, 51, 42.5], 'painted2'],
+// r364: zoomed out (3-8) now uses sharp 512 px tiles too (it went soft every time you zoomed out past 9)
+const PAINT_LEVELS = [[3, 6, [-12, 4, 72, 50], 'painted2'], [7, 7, [6, 10, 64, 46], 'painted2'], [8, 8, [8, 12, 62, 44], 'painted2'], [9, 9, [19, 23, 51, 42.5], 'painted2'],
   [10, 10, [30.5, 27.3, 39.2, 35.2], 'painted2'], [11, 11, [31.0, 27.8, 37.0, 34.0], 'painted2'], [12, 12, [34.2, 29.45, 36.6, 33.6], 'painted2'], [13, 13, [34.25, 30.9, 36.0, 33.35], 'painted2'], [14, 14, [35.16, 31.69, 35.30, 31.83], 'painted2']];
 let mapLook = 'painted';
 try { if (localStorage.getItem('vi_map_look') === 'classic') mapLook = 'classic'; } catch (e) { /* ignore */ }
@@ -6309,9 +6318,9 @@ function renderWalkMarkers() {
     wrap.className = 'pm-wrap ' + (cur ? 'wcur' : 'wdot') + (mapPins === 'dots' || !cur ? ' dots' : '');
     if (cur && mapPins === 'photos' && hero) {
       const kcol = MAP_KINDS[mkK(hero.k)].color;
-      wrap.innerHTML = `<div class="pm" style="--kc:${kcol};--bc:${bcol}" title="${escHtml(e.t)}"><img data-src="${escHtml(mkThumb(hero, 120))}" alt="" decoding="async" draggable="false"><span class="pm-k">${KIND_SVG[mkK(hero.k)]}</span><span class="pm-no">${no}</span><span class="pm-lab">${escHtml(e.t)}</span></div>`;
-    } else if (cur) wrap.innerHTML = `<div class="pd" style="--bc:${bcol}" title="${escHtml(e.t)}">${no}</div><span class="pm-lab">${escHtml(e.t)}</span>`;
-    else wrap.innerHTML = `<div class="pd sm" style="--bc:${bcol}" title="${escHtml(e.t)}">${no}</div>`;
+      wrap.innerHTML = `<div class="pm" style="--kc:${kcol};--bc:${bcol}" title="${escHtml(e.t)}"><img data-src="${escHtml(mkThumb(hero, 120))}" alt="" decoding="async" draggable="false"><span class="pm-k">${KIND_SVG[mkK(hero.k)]}</span><span class="pm-lab">${escHtml(e.t)}</span></div>`;
+    } else if (cur) wrap.innerHTML = `<div class="pd" style="--bc:${bcol}" title="${escHtml(no + '. ' + e.t)}"></div><span class="pm-lab">${escHtml(e.t)}</span>`;
+    else wrap.innerHTML = `<div class="pd sm" style="--bc:${bcol}" title="${escHtml(no + '. ' + e.t)}"></div>`;
     mapImgRetry(wrap);
     wrap.addEventListener('click', ev => { ev.stopPropagation(); if (mapWalk && idx !== mapWalk.k) { mapWalk.k = idx; walkRender(true); } });
     const m = new maplibregl.Marker({ element: wrap, anchor: 'center' }).setLngLat([e.ln, e.la]).addTo(mapMain);

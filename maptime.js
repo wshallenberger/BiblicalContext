@@ -170,7 +170,7 @@
     if (!on || !mapMain) return;
     var pt = e.point, box = [[pt.x - 6, pt.y - 6], [pt.x + 6, pt.y + 6]];
     var r = mapMain.queryRenderedFeatures(box, { layers: ['mtt-rt-hit'] });
-    if (r.length) { pick('rt', r[0].properties.i, false); return; }
+    if (r.length && !((data.periods[cur] || {}).id === 'jesus' && !(sel && sel.t === 'rt'))) { pick('rt', r[0].properties.i, false); return; }   // r364: hidden journeys can't be tapped
     var t = mapMain.queryRenderedFeatures(pt, { layers: ['mtt-fill'] });
     if (t.length) {
       var p = data.periods[cur], best = null, area = 1e9;
@@ -188,14 +188,16 @@
   function paintSel() {
     var m = mapMain; if (!m || !m.getLayer('mtt-fill')) return;
     var st = sel && sel.t === 'ter' ? sel.i : -1, sr = sel && sel.t === 'rt' ? sel.i : -1, any = !!sel;
+    // r364: in the Life of Jesus the journeys stay hidden until one is picked (all at once made the map hard to read)
+    var hideR = (data.periods[cur] || {}).id === 'jesus', rOff = hideR ? 0 : null;
     m.setPaintProperty('mtt-fill', 'fill-opacity', st >= 0 ? ['case', ['==', ['get', 'i'], st], 0.4, 0.06] : (any ? 0.1 : 0.2));
     m.setPaintProperty('mtt-edge', 'line-opacity', st >= 0 ? ['case', ['==', ['get', 'i'], st], 1, 0.25] : (any ? 0.4 : 0.75));
     m.setPaintProperty('mtt-edge', 'line-width', st >= 0 ? ['case', ['==', ['get', 'i'], st], 3, 1.5] : 2);
     m.setPaintProperty('mtt-rt-line', 'line-width', sr >= 0 ? ['case', ['==', ['get', 'i'], sr], 5, 2.5] : 3);
-    m.setPaintProperty('mtt-rt-line', 'line-opacity', sr >= 0 ? ['case', ['==', ['get', 'i'], sr], 1, 0.3] : (any ? 0.45 : 1));
-    m.setPaintProperty('mtt-rt-casing', 'line-opacity', sr >= 0 ? ['case', ['==', ['get', 'i'], sr], 0.95, 0.25] : (any ? 0.4 : 0.8));
+    m.setPaintProperty('mtt-rt-line', 'line-opacity', sr >= 0 ? ['case', ['==', ['get', 'i'], sr], 1, rOff != null ? rOff : 0.3] : (rOff != null ? rOff : any ? 0.45 : 1));
+    m.setPaintProperty('mtt-rt-casing', 'line-opacity', sr >= 0 ? ['case', ['==', ['get', 'i'], sr], 0.95, rOff != null ? rOff : 0.25] : (rOff != null ? rOff : any ? 0.4 : 0.8));
     m.setPaintProperty('mtt-rt-casing', 'line-width', sr >= 0 ? ['case', ['==', ['get', 'i'], sr], 9, 5] : 6);
-    m.setPaintProperty('mtt-rt-arrows', 'icon-opacity', sr >= 0 ? ['case', ['==', ['get', 'i'], sr], 1, 0.25] : (any ? 0.45 : 1));
+    m.setPaintProperty('mtt-rt-arrows', 'icon-opacity', sr >= 0 ? ['case', ['==', ['get', 'i'], sr], 1, rOff != null ? rOff : 0.25] : (rOff != null ? rOff : any ? 0.45 : 1));
     var p = data.periods[cur], rtStops = sr >= 0 ? p.routes[sr].pts : null;
     marks.forEach(function (mk) {
       var el = mk.getElement();
@@ -328,7 +330,7 @@
       var med = function (a) { var s = a.slice().sort(function (x, y) { return x - y; }); return s[Math.floor(s.length / 2)]; };
       var mx = med(pts.map(function (q) { return q[0]; })), my = med(pts.map(function (q) { return q[1]; }));
       var dist = pts.map(function (q) { var dx = (q[0] - mx) * Math.cos(my * Math.PI / 180), dy = q[1] - my; return Math.sqrt(dx * dx + dy * dy); });
-      var lim = Math.max(3.5, med(dist) * 3);
+      var lim = p.id === 'acts' ? 1e9 : Math.max(3.5, med(dist) * 3);   // r364: Acts is framed whole, Jerusalem to Rome
       pts.forEach(function (q, k) { if (dist[k] > lim) return; b[0] = Math.min(b[0], q[0]); b[1] = Math.min(b[1], q[1]); b[2] = Math.max(b[2], q[0]); b[3] = Math.max(b[3], q[1]); });
     }
     if (b[0] > b[2]) { var v = p.view; b = [v[0], v[1], v[2], v[3]]; }

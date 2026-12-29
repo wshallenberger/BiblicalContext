@@ -1623,7 +1623,7 @@
   .mp-place svg text{ paint-order:stroke; stroke-linejoin:round; }
   .mp-place.r svg text{ font:400 14px 'Cardo',Georgia,serif; letter-spacing:.34em; fill:#8a3b2c; fill-opacity:.85; stroke:#f6efdc; stroke-width:3px; stroke-opacity:.9; }
   .mp-place.w svg text{ font:italic 400 14.5px 'Cardo',Georgia,serif; letter-spacing:.06em; fill:#2f5a86; stroke:#dcebf0; stroke-width:2.6px; stroke-opacity:.85; }
-  .pm{ position:relative; width:54px; height:54px; border-radius:50%; background:var(--kc); border:3px solid var(--kc); box-shadow:0 0 0 2px #fffaf0, 0 4px 12px rgba(40,28,10,.42); animation:pmIn .35s cubic-bezier(.2,.9,.3,1.3) both; transition:transform .18s ease, box-shadow .18s ease; }
+  .pm{ position:relative; width:54px; height:54px; border-radius:50%; background:var(--kc); border:3px solid var(--kc); box-shadow:0 0 0 2px #fffaf0, 0 4px 12px rgba(40,28,10,.42); /* r364: no pop-in, pins stay put as you zoom */ transition:transform .18s ease, box-shadow .18s ease; }
   .pm img{ width:100%; height:100%; border-radius:50%; object-fit:cover; display:block; background:#d9cfb8; -webkit-user-drag:none; user-select:none; }
   .pm:hover{ transform:scale(1.08); }
   .pm-wrap.sel{ z-index:5; }
@@ -4379,7 +4379,7 @@
   .jr-t{ color:var(--parchment); }
   .jr-note{ color:var(--parchment-dim); font-size:11.5px; }
   .jr-ref{ align-self:flex-start; margin-top:3px; background:none; border:0; padding:0; color:var(--gold); font:600 11.5px 'IBM Plex Sans',sans-serif; cursor:pointer; text-decoration:underline; text-underline-offset:3px; }
-  .jr-pin{ min-width:22px; height:22px; padding:0 5px; border-radius:11px; border:2px solid #fffaf0; background:var(--c); color:#fffaf0; font:700 10.5px/18px 'IBM Plex Sans',sans-serif; box-shadow:0 1px 5px rgba(0,0,0,.35); cursor:pointer; white-space:nowrap; }
+  .jr-pin{ width:14px; height:14px; padding:0; border-radius:50%; border:2px solid #fffaf0; background:var(--c); color:#fffaf0; font:700 10.5px/18px 'IBM Plex Sans',sans-serif; box-shadow:0 1px 5px rgba(0,0,0,.35); cursor:pointer; white-space:nowrap; }
   .jr-pin.on{ transform:scale(1.35); z-index:3; box-shadow:0 0 0 4px rgba(255,250,240,.6), 0 2px 8px rgba(0,0,0,.4); }
   .jr-pin.past{ opacity:.6; }
   .map-wrap.jr-on .maplibregl-marker:not(.jr-pin){ filter:opacity(.2) grayscale(.6); pointer-events:none; }

@@ -88,7 +88,7 @@
       var a = at[key], el = document.createElement('button');
       el.type = 'button'; el.className = 'jr-pin'; el.style.setProperty('--c', cur.color);
       el.dataset.ks = a.nums.join(',');
-      el.textContent = a.nums.map(function (n) { return n + 1; }).join(' · ');
+      el.setAttribute('aria-label', a.s.n);   // r364: a plain dot, no stop number on the map
       el.title = a.s.n;
       el.addEventListener('click', function (ev) { ev.stopPropagation(); var ks = a.nums, nx = ks.indexOf(k) >= 0 && ks.length > 1 ? ks[(ks.indexOf(k) + 1) % ks.length] : ks[0]; go(nx); });
       markers.push(new maplibregl.Marker({ element: el }).setLngLat([a.s.ln, a.s.la]).addTo(mapMain));
