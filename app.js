@@ -4089,8 +4089,9 @@ function renderArchTab(ov) {
   const key = curChKey();
   // finds with the most passages in this chapter come first; specific sites before general background
   const nHere = x => parseRefs(x.r).filter(f => (f.book + ':' + f.ch) === key).length;
-  const CF_RANK = { site: 0, direct: 1, trad: 2, recon: 3, ctx: 4 };
-  mine.sort((a, b) => (nHere(b) - nHere(a)) || ((CF_RANK[a.cf] || 9) - (CF_RANK[b.cf] || 9)));
+  // r357: rank 0 for "site" used to read as "no rank" (0 || 9), which sank named sites below background finds
+  const CF_RANK = { direct: 1, site: 2, trad: 3, recon: 4, ctx: 5 };
+  mine.sort((a, b) => ((nHere(b) > 0) - (nHere(a) > 0)) || ((CF_RANK[a.cf] || 9) - (CF_RANK[b.cf] || 9)) || (nHere(b) - nHere(a)));
   const shownImgs = new Set(); mine.forEach(x => (x.im || []).forEach(k => shownImgs.add(MAPIMG[k])));
   const extras = chapterDigs().filter(d => !shownImgs.has(d));
   if (!mine.length) {
