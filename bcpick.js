@@ -109,6 +109,7 @@ window.GoldBar = (function () {
       }
     });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && root && !root.hidden) close(); });
+    body.addEventListener('toggle', function (e) { var d = e.target; if (d && d.classList && d.classList.contains('bcp-dg')) { openG[d.dataset.g] = d.open; mark(); } }, true);
     body.addEventListener('click', function (e) {
       var go = e.target.closest('[data-go]'), bk = e.target.closest('[data-b]'), ch = e.target.closest('[data-c]');
       if (go) { var b = find(go.dataset.go); if (b) pick(b, +go.dataset.n); return; }
@@ -127,8 +128,13 @@ window.GoldBar = (function () {
     if (cb) cb(b.slug, n);
   }
 
+  // r374: the books come in their coloured groups, like Read the Word (Law, History, Wisdom & Poetry, ...): each group a
+  // tinted panel with its line and count that opens to its books; the current book's group starts open
+  function gname(b) { return window.Bk && Bk.group ? Bk.group(b.slug) : group(b); }
+  function gcol(n) { try { var g = TL_GROUPS.find(function (x) { return x.n === n; }); if (g) return g.c; } catch (e) {} return '#8a6d0b'; }
+  var openG = {};
   function row(b, cur) {
-    return '<button type="button" class="bcp-b" data-b="' + b.slug + '" role="option"><span>' + esc(b.name) + '</span><small>' + b.totalChapters + (b.totalChapters === 1 ? ' chapter' : ' chapters') + '</small></button>';
+    return '<button type="button" class="bcp-b' + (cur ? ' cur' : '') + '" data-b="' + b.slug + '" role="option" style="--c:' + gcol(gname(b)) + '"><span>' + esc(b.name) + '</span><small>' + b.totalChapters + (b.totalChapters === 1 ? ' chapter' : ' chapters') + '</small></button>';
   }
   function draw() {
     var o = st.opts || {}, cur = o.slug, h = '';
@@ -136,7 +142,8 @@ window.GoldBar = (function () {
     if (st.view === 'chapters') {
       var b = find(st.book);
       crumb.querySelector('b').textContent = b.name;
-      h = '<div class="bcp-grid">';
+      var bc = gcol(gname(b)); crumb.style.setProperty('--c', bc);
+      h = '<div class="bcp-grid" style="--c:' + bc + '">';
       for (var n = 1; n <= b.totalChapters; n++) {
         var ok = b.availableChapters.indexOf(n) >= 0;
         h += '<button type="button" class="bcp-c' + (b.slug === cur && n === o.chapter ? ' cur' : '') + '" data-c="' + n + '"' + (ok ? '' : ' disabled') + '>' + n + '</button>';
@@ -155,17 +162,23 @@ window.GoldBar = (function () {
       body.innerHTML = h; body.scrollTop = 0;
       return;
     }
-    var seen = {}, tst = '', both = books().some(function (b) { return b.testament === 'Old'; }) && books().some(function (b) { return b.testament !== 'Old'; });
+    var tst = '', both = books().some(function (b) { return b.testament === 'Old'; }) && books().some(function (b) { return b.testament !== 'Old'; });
     // r222: on a computer or iPad the two testaments sit side by side (one scroll)
     var cols = both && document.documentElement.classList.contains('tab');
-    books().forEach(function (b) {
-      var g = group(b), t = b.testament === 'Old' ? 'Old Testament' : 'New Testament';
+    var curB = find(cur), curG = curB ? gname(curB) : '';
+    if (curG && openG[curG] === undefined) openG[curG] = true;
+    var GS = (window.Bk && Bk.groups) ? Bk.groups() : [];
+    GS.forEach(function (g) {
+      var bs = books().filter(function (b) { return gname(b) === g.n; }); if (!bs.length) return;
+      var t = g.t === 'Old' ? 'Old Testament' : 'New Testament';
       if (both && t !== tst) { h += (cols ? (tst ? '</div>' : '') + '<div class="bcp-col">' : '') + '<h4 class="bcp-t">' + t + '</h4>'; tst = t; }
-      if (!seen[g]) { seen[g] = 1; h += '<h4 class="bcp-g">' + g + '</h4>'; }
-      h += row(b, b.slug === cur);
+      h += '<details class="dh-g bcp-dg" data-g="' + esc(g.n) + '" style="--c:' + gcol(g.n) + '"' + (openG[g.n] ? ' open' : '') + '><summary><b>' + esc(Bk.groupLabel(g.n)) + '</b><span>' + esc(g.b || '') + '</span><em>' + bs.length + '</em></summary>' +
+        bs.map(function (b) { return row(b, b.slug === cur); }).join('') + '</details>';
     });
     body.innerHTML = cols ? '<div class="bcp-cols">' + h + '</div></div>' : h;
     body.scrollTop = 0;
+    // the open group of the current book is scrolled into view, with its header showing
+    var cb = body.querySelector('.bcp-b.cur'); if (cb) { var d = cb.closest('details'); if (d && d.offsetTop > body.clientHeight * 0.6) body.scrollTop = d.offsetTop - 8; }
   }
 
   var drawRaw = draw; draw = function () { drawRaw(); mark(); };
