@@ -99,6 +99,9 @@
   }
   var cache = {};
   function getJSON(path) {
+    // r372: one shared copy of the events list for the home screen, the map and the rest of the app (it was downloaded twice)
+    if (!cache[path] && path === 'data/events.json' && typeof loadEvents === 'function') cache[path] = loadEvents().then(function (l) { return l; }, function () { return null; });
+    if (!cache[path] && path === 'data/map-images.json' && typeof loadMapImages === 'function') cache[path] = loadMapImages();
     if (!cache[path]) cache[path] = fetch(path).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
     return cache[path];
   }

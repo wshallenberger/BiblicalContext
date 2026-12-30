@@ -1025,10 +1025,27 @@ function tlImgErr(im) {
   const n = Number(im.dataset.n || 0) + 1; im.dataset.n = n;
   if (n <= 5) setTimeout(() => { if (im.isConnected) im.src = im.getAttribute('src'); }, 900 * n + Math.random() * 600); else im.remove();
 }
+// r372: each moment carries its own photo, place and verses (e.mv, added by build/tl_bake.py), so the Timeline no longer
+// downloads the map's events and pictures lists; the map's own data is used only if it is already loaded and e.mv is missing
+function tlMv(e) { return e.mv || (e.ev && typeof EV_BY_ID !== 'undefined' && EV_BY_ID[e.ev]) || null; }
+function tlImgOf(e) { const v = tlMv(e); return !v ? null : (v.im && !Array.isArray(v.im) ? v.im : mapHero(v)); }
 function tlThumb(e) {
-  if (!e.ev || !EV_BY_ID[e.ev]) return null;
-  const img = mapHero(EV_BY_ID[e.ev]);
+  const img = tlImgOf(e);
   return img ? mapImgUrl(img, 260) : null;
+}
+// r372: card photos load only near the screen: what is in view plus about a screen and a half either side (ahead of a swipe)
+let tlIO = null;
+function tlLazy(track, view) {
+  if (tlIO) tlIO.disconnect();
+  const ims = track.querySelectorAll('img.tl-th[data-src]');
+  if (!('IntersectionObserver' in window)) { ims.forEach(im => { im.src = im.dataset.src; im.removeAttribute('data-src'); }); return; }
+  const lead = Math.round(Math.max(600, (view.clientWidth || 400) * 1.5));
+  tlIO = new IntersectionObserver(es => es.forEach(en => {
+    if (!en.isIntersecting) return;
+    const im = en.target; tlIO.unobserve(im);
+    if (im.dataset.src) { im.src = im.dataset.src; im.removeAttribute('data-src'); }
+  }), { root: view, rootMargin: '200px ' + lead + 'px 200px ' + lead + 'px' });
+  ims.forEach(im => tlIO.observe(im));
 }
 function tlSecOf(id) { return TL.sections.find(s => s.id === id) || { name: '', color: '#8a6d0b' }; }
 const tlZoomKey = () => (tlViewMode === 'line' ? 'l' + tlLv : tlViewMode);
@@ -1144,12 +1161,13 @@ function tlDrawTrack(focusFi) {
       const on = tlSel === e.id ? ' on' : '';
       html += `<span class="tl-dot${big}${on}" data-id="${e.id}" style="left:${it.x}px;background:${sec.color}"></span>` +
         `<button type="button" class="tl-card ${it.side}${big}${on}" data-id="${e.id}" data-k="${k}" style="left:${it.x - L.w / 2}px;width:${L.w}px;--c:${sec.color}">` +
-        (th ? `<img class="tl-th" src="${escHtml(th)}" alt="" loading="lazy" decoding="async" onerror="tlImgErr(this)">` : '') +
+        (th ? `<img class="tl-th" data-src="${escHtml(th)}" alt="" decoding="async" onerror="tlImgErr(this)">` : '') +
         `<span class="tl-date">${escHtml(e.d)}</span><b class="tl-title">${escHtml(e.t)}</b>` +
         `</button>`;
     });
     track.innerHTML = html;
     track.querySelectorAll('.tl-card').forEach(b => b.addEventListener('click', () => tlSelect(tlLayout[Number(b.dataset.k)].e.id, false)));
+    requestAnimationFrame(() => tlLazy(track, view));   // after the line is drawn
   }
   // r349: Overview on a wide screen: when the whole story nearly fits, shrink it just enough to fit and center it
   let zz = z, fit = false;
@@ -2045,8 +2063,8 @@ function tlSelect(id, center) {
   if (k >= 0 && center) tlCenterX(tlLayout[k].x);
   tlLitBooks(e);
   const sec = tlSecOf(e.s), box = tlEl('tlDetail');
-  const evd = e.ev ? EV_BY_ID[e.ev] : null;
-  const img = evd ? mapHero(evd) : null;
+  const evd = tlMv(e);
+  const img = tlImgOf(e);
   const why = '';
   const acts = [];
   // r350: moments after the New Testament come from early Christian and Roman writers, not the Bible: say so, and link the source
@@ -2213,7 +2231,7 @@ async function renderTimeline() {
   if (!track) return;
   tlWire();
   if (!TL) track.innerHTML = '<p class="empty-note" style="padding:20px">Loading the timeline…</p>';
-  await Promise.all([loadTL(), loadEvents()]);
+  await loadTL();   // r372: the map's events list is no longer needed here (see tlMv)
   if (!TL) { track.innerHTML = '<p class="empty-note" style="padding:20px">Couldn’t load the timeline. Check that data/bible-timeline.json has been deployed.</p>'; return; }
   const hint = tlEl('tlHint');
   if (hint) { let seen = false; try { seen = localStorage.getItem('vi_tl_hint') === '2'; } catch (e) {} hint.hidden = seen; }
