@@ -3,7 +3,9 @@
  *   shelf   one book: filter, group chips, letter bar, the entries
  *   entry   one entry: text, facts, where it appears, related entries, map / Deep Dive / Commentary
  *   az      every entry in the glossary, alphabetical
- * Data: data/glossary.json  { s: [shelves], e: [entries] }  (built by tools/build_glossary.py)
+ * Data (r371): data/gloss/index.json (names, summaries: about 400 KB instead of the whole 2 MB glossary), the full entries in
+ *   32 pieces (data/gloss/d/NN.json, fetched when an entry opens or when a search looks inside the text), and one small file
+ *   per book for the Deep Dive tab (data/gloss/ch/BOOK.json). All made from data/glossary.json by build/gloss_split.py.
  *   Gl.render()  Gl.home()  Gl.open(id)
  */
 (function () {
@@ -21,14 +23,14 @@
   function letter(e) { var c = sortKey(e).charAt(0).toUpperCase(); return /[A-Z]/.test(c) ? c : '#'; }
   function load() {
     if (loadP) return loadP;
-    loadP = fetch('data/glossary.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }).then(function (d) {
+    loadP = fetch('data/gloss/index.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }).then(function (d) {
       if (!d) { loadP = null; return null; }
       DATA = d;
       d.s.forEach(function (s) { SH[s.k] = s; });
       d.e.forEach(function (e) { BY[e.i] = e; });
       addVoices();
       d.s.forEach(function (s) { LIST[s.k] = []; });
-      d.e.forEach(function (e) { e._k = sortKey(e); e._ix = fold(e.n + ' ' + (e.a || []).join(' ')); e._tx = fold((e.t || []).join(' ')); LIST[e.s].push(e); });
+      d.e.forEach(function (e) { e._k = sortKey(e); e._ix = fold(e.n + ' ' + (e.a || []).join(' ')); e._tx = fold((e.u || '') + ' ' + (e.x || '') + ' ' + (e.t || []).join(' ')); if (e.t) e._full = true; LIST[e.s].push(e); });
       d.s.forEach(function (s) {
         if (s.k === 'events') return;                      // the events stay in the order they happened
         LIST[s.k].sort(function (a, b) { return a._k < b._k ? -1 : a._k > b._k ? 1 : 0; });
@@ -37,6 +39,36 @@
     });
     return loadP;
   }
+  // r371: the full entry (text, facts, verses, related, sources) comes in one of 32 pieces, fetched the first time it is needed
+  var PIECE = {}, allTextP = null, allText = false;
+  function piece(k) {
+    if (!PIECE[k]) PIECE[k] = fetch('data/gloss/d/' + (k < 10 ? '0' : '') + k + '.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }).then(function (list) {
+      if (!list) { delete PIECE[k]; return false; }
+      list.forEach(function (x) { var e = BY[x.i]; if (!e) return; for (var f in x) e[f] = x[f]; e._full = true; e._tx = fold((e.u || '') + ' ' + (e.t || []).join(' ')); });
+      return true;
+    });
+    return PIECE[k];
+  }
+  function loadFull(e) { return !e || e._full || e.k == null ? Promise.resolve(true) : piece(e.k); }
+  // a search that looks inside the entries' text needs every piece: fetched four at a time, once, only when someone searches
+  function loadAllText() {
+    if (allTextP) return allTextP;
+    var ks = []; for (var k = 0; k < (DATA.n || 0); k++) ks.push(k);
+    allTextP = new Promise(function (done) {
+      var next = 0, busy = 0, ok = true;
+      function go() {
+        if (next >= ks.length && !busy) { allText = ok; if (!ok) allTextP = null; done(ok); return; }
+        while (busy < 4 && next < ks.length) { busy++; piece(ks[next++]).then(function (r) { if (!r) ok = false; busy--; go(); }); }
+      }
+      go();
+    });
+    return allTextP;
+  }
+  function textNote(again) {   // while the text is still on its way, say so, and run the search again when it arrives
+    if (allText || !DATA) return '';
+    loadAllText().then(function (ok) { if (ok) again(); });
+    return '<p class="gl-count gl-wait">Also looking inside every entry…</p>';
+  }
   // the commentary voices are taken from the Commentary library itself
   function addVoices() {
     var vs = []; try { vs = Cm.voices(); } catch (e) {}
@@ -44,7 +76,7 @@
     vs.forEach(function (v) {
       var id = 'voice-' + v.k; if (BY[id]) return;
       var rel = []; ['commentary', 'church-fathers', 'catena-aurea'].forEach(function (k) { if (BY[k] && (k === 'commentary' || v.k === 'early')) rel.push(k); });
-      var e = { i: id, s: 'commentary', n: v.n, u: v.r, t: [v.bio], g: 'Voices', l: rel, v: v.k };
+      var e = { i: id, s: 'commentary', n: v.n, u: v.r, t: [v.bio], g: 'Voices', l: rel, v: v.k, _full: true };
       DATA.e.push(e); BY[id] = e;
     });
     if (sh.g.indexOf('Voices') < 0) sh.g.unshift('Voices');
@@ -52,7 +84,7 @@
 
   // ---------- helpers ----------
   function snippet(e, n) {
-    var t = (e.t && e.t[0]) || e.u || ''; n = n || 110;
+    var t = (e.t && e.t[0]) || e.x || e.u || ''; n = n || 110;   // x: the list line from the index (r371), until the full entry arrives
     if (t.length <= n) return t;
     var cut = t.slice(0, n), i = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf(', '), cut.lastIndexOf(' '));
     return cut.slice(0, i > 40 ? i : n).replace(/[,;:\s]+$/, '') + '…';
@@ -124,9 +156,10 @@
         (tries.length ? '<p class="gl-try">Try <span>' + tries.map(function (k) { return '<button type="button" data-gl="entry" data-id="' + k + '">' + esc(BY[k].n) + '</button>'; }).join('') + '</span></p>' : '');
       return;
     }
-    var res = search(q);
-    if (!res.length) { b.innerHTML = '<p class="gl-none">Nothing found for “' + esc(q) + '”. Try a shorter word, or browse a book.</p>'; return; }
-    b.innerHTML = '<p class="gl-count">' + (res.length >= 80 ? 'Top 80 matches' : res.length + (res.length === 1 ? ' match' : ' matches')) + '</p><div class="gl-list">' + res.map(function (e) { return itemHtml(e, true); }).join('') + '</div>';
+    var res = search(q), again = function () { if (st.view === 'home' && st.q.trim() === q && $('glBody') === b) paintBody(); };
+    var wait = q.length > 2 ? textNote(again) : '';
+    if (!res.length) { b.innerHTML = wait || '<p class="gl-none">Nothing found for “' + esc(q) + '”. Try a shorter word, or browse a book.</p>'; return; }
+    b.innerHTML = wait + '<p class="gl-count">' + (res.length >= 80 ? 'Top 80 matches' : res.length + (res.length === 1 ? ' match' : ' matches')) + '</p><div class="gl-list">' + res.map(function (e) { return itemHtml(e, true); }).join('') + '</div>';
   }
   function search(q) {
     var s = fold(q).trim(), words = s.split(/\s+/).filter(Boolean), out = [];
@@ -170,8 +203,9 @@
       if (st.grp && e.g !== st.grp) return false;
       return !f || e._ix.indexOf(f) >= 0 || e._tx.indexOf(f) >= 0;
     });
-    if (!list.length) { b.innerHTML = '<p class="gl-none">Nothing matches.</p>'; return; }
-    b.innerHTML = listHtml(list, s.k !== 'events' && list.length > 24, false);
+    var f0 = st.f, wait = f.length > 2 ? textNote(function () { if (st.view === 'shelf' && st.f === f0 && $('glBody') === b) paintShelf(); }) : '';
+    if (!list.length) { b.innerHTML = wait || '<p class="gl-none">Nothing matches.</p>'; return; }
+    b.innerHTML = wait + listHtml(list, s.k !== 'events' && list.length > 24, false);
   }
   function listHtml(list, lettered, showShelf) {
     if (!lettered) return '<div class="gl-list">' + list.map(function (e) { return itemHtml(e, showShelf); }).join('') + '</div>';
@@ -214,6 +248,16 @@
   }
   function renderEntry() {
     var e = BY[st.id]; if (!e) { st.view = 'home'; return renderHome(); }
+    if (!e._full) {   // r371: the name and summary show at once; the rest of the entry follows from its piece
+      $('glMain').innerHTML = backBtn() + '<article class="gl-entry"' + kstyle(e.s) + '><h2 class="gl-h">' + esc(e.n) + '</h2>' + (e.u ? '<p class="gl-u">' + esc(e.u) + '</p>' : '') + '<p class="gl-sub gl-wait">Opening…</p></article>';
+      var id = e.i;
+      loadFull(e).then(function (ok) {
+        if (st.view !== 'entry' || st.id !== id) return;
+        if (ok && e._full) renderEntry();
+        else { var w = document.querySelector('#glMain .gl-wait'); if (w) w.textContent = 'This entry could not be loaded. Check your connection and open it again.'; }
+      });
+      return;
+    }
     var s = SH[e.s] || {}, h = backBtn();
     h += '<article class="gl-entry"' + kstyle(e.s) + '><p class="gl-kick"><button type="button" data-gl="shelf" data-k="' + e.s + '">' + esc(s.n) + '</button>' + (e.g ? ' <span>· ' + esc(e.g) + '</span>' : '') + '</p>' +
       '<h2 class="gl-h">' + esc(e.n) + '</h2>' + (e.u ? '<p class="gl-u">' + esc(e.u) + '</p>' : '');
@@ -328,38 +372,36 @@
   }
 
   // ---------- the Deep Dive "Glossary" tab: everything in the glossary that belongs to this chapter ----------
-  var CHIDX = null, dgMore = {}, DG_CAP = 6, DG_SKIP = { commentary: 1, translations: 1 };
-  function chapterIndex() {
-    if (CHIDX) return CHIDX;
-    CHIDX = {};
-    DATA.e.forEach(function (e) {
-      if (DG_SKIP[e.s]) return;
-      var seen = {};
-      (e.c || []).forEach(function (k) { seen[k] = 1; });
-      (e.r || []).forEach(function (r) { var p = Bk.parse(r); if (p) seen[p.b + ':' + p.c] = 1; });
-      Object.keys(seen).forEach(function (k) { (CHIDX[k] || (CHIDX[k] = [])).push(e); });
-    });
-    return CHIDX;
+  // r371: each book has its own small file (data/gloss/ch/BOOK.json) with the shelves and, per chapter, [id, shelf, name, list line],
+  // so this tab no longer needs the glossary itself
+  var CHB = {}, dgMore = {}, DG_CAP = 6, dgNow = null;
+  function bookIdx(b) {
+    if (!CHB[b]) CHB[b] = fetch('data/gloss/ch/' + b + '.json').then(function (r) { return r.ok ? r.json() : (r.status === 404 ? { s: [], c: {} } : null); }).catch(function () { return null; }).then(function (d) { if (!d) delete CHB[b]; return d; });
+    return CHB[b];
   }
   function chapterNow() { try { return { b: currentBook, c: currentChapterNum }; } catch (e) { return { b: '', c: 0 }; } }
-  function tabHtml() {
-    var ch = chapterNow(), mine = chapterIndex()[ch.b + ':' + ch.c] || [], by = {};
-    mine.forEach(function (e) { (by[e.s] || (by[e.s] = [])).push(e); });
-    var shelves = DATA.s.filter(function (s) { return by[s.k]; }).sort(function (a, b) { return (a.k === 'greek') - (b.k === 'greek'); });      // the many Hebrew and Greek words go last
+  function tabHtml(d, ch) {
+    var mine = (d.c && d.c[String(ch.c)]) || [], by = {};
+    mine.forEach(function (x) { (by[x[1]] || (by[x[1]] = [])).push(x); });
+    var shelves = d.s.filter(function (s) { return by[s[0]]; }).sort(function (a, b) { return (a[0] === 'greek') - (b[0] === 'greek'); });      // the many Hebrew and Greek words go last
     var h = '<p class="panel-eyebrow">GLOSSARY</p>';
     if (!shelves.length) return h + '<div class="tpl-card"><p class="panel-text dim" style="margin:0;">Nothing in the Glossary is tied to this chapter yet.</p></div><button type="button" class="dg-open" data-dg="home">Open the Glossary</button>';
-    var bits = shelves.map(function (s) { return by[s.k].length + ' ' + s.n.toLowerCase(); });
+    var bits = shelves.map(function (s) { return by[s[0]].length + ' ' + s[1].toLowerCase(); });
     h += '<p class="lib-intro">In ' + esc(Bk.name(ch.b)) + ' ' + ch.c + ': ' + bits.slice(0, 6).join(', ') + (bits.length > 6 ? ' and more' : '') + '. Tap any card to open it in the Glossary.</p>';
     shelves.forEach(function (s) {
-      var list = LIST[s.k].filter(function (e) { return by[s.k].indexOf(e) >= 0; }), all = !!dgMore[s.k] || list.length <= DG_CAP + 1, shown = all ? list : list.slice(0, DG_CAP);
-      h += '<section class="dg-sec"' + kstyle(s.k) + '><h3 class="dg-h"><i></i>' + esc(s.n) + '<span>' + list.length + '</span></h3><div class="gl-list">' + shown.map(function (e) {
-        return '<button type="button" class="gl-item" data-dg="entry" data-id="' + esc(e.i) + '"' + kstyle(e.s) + '><span class="gl-it"><b>' + esc(e.n) + '</b><span class="gl-is">' + esc(e.u ? e.u : snippet(e, 96)) + '</span></span><i aria-hidden="true">›</i></button>';
-      }).join('') + '</div>' + (all ? '' : '<button type="button" class="dg-more" data-dg="more" data-k="' + s.k + '">Show all ' + list.length + '</button>') + '</section>';
+      var list = by[s[0]], all = !!dgMore[s[0]] || list.length <= DG_CAP + 1, shown = all ? list : list.slice(0, DG_CAP), ks = ' style="--k:' + s[2] + '"';
+      h += '<section class="dg-sec"' + ks + '><h3 class="dg-h"><i></i>' + esc(s[1]) + '<span>' + list.length + '</span></h3><div class="gl-list">' + shown.map(function (x) {
+        return '<button type="button" class="gl-item" data-dg="entry" data-id="' + esc(x[0]) + '"' + ks + '><span class="gl-it"><b>' + esc(x[2]) + '</b><span class="gl-is">' + esc(x[3]) + '</span></span><i aria-hidden="true">›</i></button>';
+      }).join('') + '</div>' + (all ? '' : '<button type="button" class="dg-more" data-dg="more" data-k="' + s[0] + '">Show all ' + list.length + '</button>') + '</section>';
     });
     return h + '<button type="button" class="dg-open" data-dg="home">Open the Glossary</button>';
   }
-  function fillTab(panel) {          // returns a promise that rejects if the glossary cannot be loaded
-    return load().then(function (d) { if (!d) throw new Error('glossary'); panel.innerHTML = tabHtml(); });
+  function fillTab(panel) {          // returns a promise that rejects if the tab's file cannot be loaded
+    var ch = chapterNow();
+    return bookIdx(ch.b).then(function (d) {
+      if (!d) throw new Error('glossary');
+      dgNow = { d: d, ch: ch }; panel.innerHTML = tabHtml(d, ch);
+    });
   }
   function fromDeepDive() { var ch = chapterNow(); return { label: 'Deep Dive', fn: function () { openChapterTab(ch.b, ch.c, 'people'); } }; }
   document.addEventListener('click', function (ev) {
@@ -367,7 +409,7 @@
     var a = b.dataset.dg;
     if (a === 'entry') open(b.dataset.id, fromDeepDive());
     else if (a === 'home') { load().then(function () { stack = [{ v: 'origin', label: 'Deep Dive', fn: fromDeepDive().fn }]; st = { view: 'home', shelf: '', grp: '', q: '', f: '', id: '' }; goToScreen('glossary'); }); }
-    else if (a === 'more') { dgMore[b.dataset.k] = 1; var p = document.querySelector('[data-panel="people"]'); if (p) { var y = p.scrollTop; p.innerHTML = tabHtml(); } }
+    else if (a === 'more') { dgMore[b.dataset.k] = 1; var p = document.querySelector('[data-panel="people"]'); if (p && dgNow) { p.innerHTML = tabHtml(dgNow.d, dgNow.ch); } }
   });
 
   // ---------- events ----------
