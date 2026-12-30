@@ -213,7 +213,7 @@
     law: 'Commands and rules for worship and daily life.', prophecy: 'God’s message through a prophet: warning, judgment and hope.', wisdom: 'Sayings and reflections on how to live well.',
     song: 'Psalms, hymns and prayers addressed to God.', list: 'Family lines, census counts, borders and names.', parable: 'A short story Jesus told to make a point.',
     letter: 'A letter written to a church or a person.', apoc: 'Visions full of symbols about God’s victory and the end.' };
-  function genreOn() { return st().genre === 'on'; }
+  function genreOn() { var s = st(); return s.layout === 'study' && (s.lyr || []).indexOf('gn') >= 0; }
   function loadGenre() { return gkP || (gkP = fetch('data/genre.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { gkP = null; return {}; }).then(function (d) { GK = d || {}; return GK; })); }
   function clearGenre() {
     var box = $('verseList'); if (!box) return;
@@ -240,7 +240,7 @@
     var key = document.createElement('details'); key.className = 'gk-key';
     key.innerHTML = '<summary><span class="gk-kt">Kinds of writing</span>' + seen.map(function (k) { return '<span class="gk-tag" data-gk="' + k + '">' + esc(GKN[k] || k) + '</span>'; }).join('') + '<span class="pg-chev" aria-hidden="true"></span></summary>' +
       '<div class="gk-body">' + seen.map(function (k) { return '<p><span class="gk-dot" data-gk="' + k + '"></span><b>' + esc(GKN[k]) + '.</b> ' + esc(GKD[k] || '') + '</p>'; }).join('') +
-      '<p class="gk-note">The colors mark the main kind of each passage. Turn them off in the reading menu (the lines button at the top).</p></div>';
+      '<p class="gk-note">The colors mark the main kind of each passage. Turn them off with the Kinds of writing layer at the top of the chapter.</p></div>';
     var at = box.querySelector(':scope > .pg-card') || box.querySelector(':scope > .ps-title'); box.insertBefore(key, at ? at.nextSibling : box.firstChild);   // after the poetry guide, if there is one
   }
   function after(book, chap) {
@@ -308,6 +308,7 @@
     var s = st(), V = window.ViSettings || {};
     m.querySelectorAll('[data-rk]').forEach(function (b) { b.classList.toggle('on', String(s[b.dataset.rk]) === b.dataset.rv); });
     m.querySelectorAll('[data-rf]').forEach(function (b) { b.classList.toggle('on', s.font === b.dataset.rf); });
+    var ly = $('rvLy'); if (ly) { ly.hidden = s.layout !== 'study'; ly.querySelectorAll('[data-ly]').forEach(function (b) { b.classList.toggle('on', (s.lyr || []).indexOf(b.dataset.ly) >= 0); }); }
     var sz = V.sizes || [1], i = typeof s.size === 'number' ? s.size : 1;
     var sv = $('rvSize'); if (sv) sv.textContent = Math.round((sz[i] || 1) * 100) + '%';
     var a = m.querySelector('[data-rz="-1"]'), z = m.querySelector('[data-rz="1"]');
@@ -331,10 +332,9 @@
       try { ViSettings.loadFonts(); } catch (e) {}
       var F = (window.ViSettings && ViSettings.fonts) || [];
       m.innerHTML =
-        '<div class="rv-row rv-col"><span>Layout</span>' + seg('layout', [['verses', 'Normal'], ['reader', 'Reader’s'], ['notes', 'Notetaker']]) + '</div>' +
-        '<p class="rv-hint">Reader’s: no verse numbers, the text in paragraphs and poetry lines. Notetaker: write your notes in the margin beside each verse.</p>' +
-        '<div class="rv-row"><span>Kinds of writing</span>' + seg('genre', [['off', 'Off'], ['on', 'On']]) + '</div>' +
-        '<p class="rv-hint">Colors each passage by its kind: story, poetry, speech, law, prophecy and more.</p>' +
+        '<div class="rv-row rv-col"><span>Layout</span>' + seg('layout', [['verses', 'Normal'], ['reader', 'Reader’s'], ['study', 'Study']]) + '</div>' +
+        '<p class="rv-hint">Reader’s: no verse numbers, the text in paragraphs and poetry lines. Study: your notes in the margin, and layers you can turn on.</p>' +
+        '<div class="rv-ly" id="rvLy" hidden><div class="rv-ly-h">Layers</div><div class="rv-ly-g">' + [['q', 'Quotes', '#b8890b'], ['nm', 'Names of God', '#b0412e'], ['rp', 'Repeated words', '#8a5cb0'], ['gn', 'Kinds of writing', '#5f7f3a']].map(function (l) { return '<button type="button" data-ly="' + l[0] + '" style="--c:' + l[2] + '"><s aria-hidden="true"></s>' + l[1] + '</button>'; }).join('') + '</div></div>' +
         '<div class="rv-pg" id="rvPoetry" hidden><div class="rv-row"><span>Poetry guide</span>' + seg('poetry', [['off', 'Off'], ['on', 'On']]) + '</div>' +
           '<p class="rv-hint"><b id="rvForm"></b>. The guide colors its parts.</p>' +
           '<div class="rv-links"><button type="button" class="rv-shape">See its shape ›</button><button type="button" class="rv-how">How Hebrew poetry works</button></div></div>' +
@@ -359,6 +359,7 @@
     m.addEventListener('click', function (ev) {
       var V = window.ViSettings, b;
       if ((b = ev.target.closest('[data-rk]')) && V) { V.set(b.dataset.rk, b.dataset.rv); paintMenu(); return; }
+      if ((b = ev.target.closest('[data-ly]')) && V) { var l = (V.get().lyr || []).slice(), j = l.indexOf(b.dataset.ly); if (j >= 0) l.splice(j, 1); else l.push(b.dataset.ly); V.set('lyr', l); paintMenu(); return; }
       if ((b = ev.target.closest('[data-rf]')) && V) { V.set('font', b.dataset.rf); paintMenu(); return; }
       if ((b = ev.target.closest('[data-rz]')) && V) { var i = V.get().size + Number(b.dataset.rz); if (i >= 0 && i < V.sizes.length) V.set('size', i); paintMenu(); return; }
       if (ev.target.closest('.rv-how')) { close(); openHow(); return; }

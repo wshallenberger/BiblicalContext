@@ -4587,7 +4587,14 @@
   .rd-pen svg{ width:17px; height:17px; }
   .rd-pen[hidden]{ display:none; }
   #screen-read.rd-compact .rd-top .rd-pen{ transform:translateY(-1px) scale(.8); opacity:.55; }
-  #screen-read.mn-narrow #verseList .mn-add, #screen-read.mn-narrow #verseList .mn-empty{ display:none; }
+  #screen-read.mn-narrow #verseList .mn-add{ display:none; }
+  /* r375: Study on a narrow screen: a slim margin beside each verse for the layers' tags and your notes (tap to write or edit) */
+  #screen-read.mn-narrow #verseList.mn-on{ display:grid; grid-template-columns:minmax(0, 1fr) clamp(84px, 22%, 210px); column-gap:10px; align-items:start; }
+  #screen-read.mn-narrow #verseList .mn.mn-empty::before{ content:'+ note'; font:500 11px 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); opacity:.45; }
+  #screen-read.mn-narrow #verseList.mn-on > *{ grid-column:1 / -1; }
+  #screen-read.mn-narrow #verseList.mn-on > p.verse{ grid-column:1; }
+  #screen-read.mn-narrow #verseList.mn-on > .mn{ grid-column:2; margin:0; padding:3px 0 8px 8px; border-left:1px dashed rgba(var(--gold-rgb),.3); align-self:stretch; display:flex; flex-direction:column; align-items:flex-start; gap:4px; min-width:0; cursor:pointer; }
+  .mn-pv{ display:block; width:100%; box-sizing:border-box; padding:4px 6px; border:0; border-radius:5px; background:color-mix(in srgb, #f6d64a 28%, var(--ink-raised)); color:var(--parchment); text-align:left; font:12px/1.35 'IBM Plex Sans',sans-serif; box-shadow:0 1px 2px rgba(var(--shadow-rgb),.18); display:-webkit-box; -webkit-line-clamp:5; -webkit-box-orient:vertical; overflow:hidden; word-break:break-word; cursor:pointer; }
   .mn-pop{ position:absolute; z-index:7; top:calc(var(--rdtop, 56px) + 6px); right:12px; left:12px; max-width:460px; margin-left:auto; padding:12px 14px 14px; background:var(--ink-raised); border:1px solid rgba(var(--gold-rgb),.4); border-radius:14px; box-shadow:0 14px 34px -12px rgba(var(--shadow-rgb),.5); }
   .mn-pop[hidden]{ display:none; }
   .mn-pop-h{ display:flex; align-items:center; gap:8px; font:600 13px 'IBM Plex Sans',sans-serif; color:var(--parchment); }
@@ -5503,6 +5510,59 @@
   .bcp-grid .bcp-c:not(:disabled):hover{ background:color-mix(in srgb, var(--c) 30%, var(--ink-raised)); }
   .bcp-grid .bcp-c.cur{ border-color:var(--c); color:#fffaf0; background:var(--c); }
   .bcp-t + .bcp-dg{ margin-top:10px; }
+  /* r375: Study layout layers (layers.js): marks in the text, tags in the margin, a card on tap, switches at the top */
+  .ly-bar{ display:flex; gap:6px; flex-wrap:wrap; margin:0 0 14px; }
+  .ly-chip{ display:inline-flex; align-items:center; gap:6px; padding:5px 11px; border-radius:999px; border:1.5px solid color-mix(in srgb, var(--c) 35%, var(--line)); background:none; color:var(--parchment-dim); font:600 12.5px 'IBM Plex Sans',sans-serif; cursor:pointer; }
+  .ly-chip i{ width:8px; height:8px; border-radius:50%; background:color-mix(in srgb, var(--c) 35%, var(--line)); }
+  .ly-chip.on{ border-color:var(--c); background:color-mix(in srgb, var(--c) 13%, var(--ink-raised)); color:var(--parchment); }
+  .ly-chip.on i{ background:var(--c); }
+  .ly-chip em{ font-style:normal; font-weight:700; color:var(--c); }
+  .ly-tags{ display:flex; flex-direction:column; align-items:flex-start; gap:4px; margin-bottom:4px; max-width:100%; }
+  .ly-c{ max-width:100%; padding:2px 7px 3px; border:0; border-radius:8px; font:600 11px/1.35 'IBM Plex Sans',sans-serif; text-align:left; cursor:pointer; word-break:break-word; }
+  .ly-q{ background:#8a6d0b; color:#fff; }
+  .ly-q.ly-q-l{ background:none; color:#a07c0c; box-shadow:inset 0 0 0 1.3px #b8890b; outline:1.3px dashed #b8890b; outline-offset:-1.3px; box-shadow:none; }
+  .ly-q.ly-q-e{ background:none; color:#a07c0c; outline:1.3px dotted #b8890b; outline-offset:-1.3px; }
+  .ly-q.ly-q-later{ background:color-mix(in srgb, #b8890b 16%, var(--ink-raised)); color:#8a6d0b; }
+  .ly-g{ background:color-mix(in srgb, #b0412e 13%, var(--ink-raised)); color:#a33a2a; }
+  .ly-r{ background:color-mix(in srgb, #8a5cb0 14%, var(--ink-raised)); color:#7a4aa0; }
+  html.dark .ly-q.ly-q-l, html.dark .ly-q.ly-q-e, html.dark .ly-q.ly-q-later{ color:#e0b84a; } html.dark .ly-g{ color:#ef9a8a; } html.dark .ly-r{ color:#c9a6ea; }
+  .lym{ cursor:pointer; }
+  .lyq{ background:rgba(212,170,40,.15); border-bottom:2px solid #b8890b; }
+  .lyq.lyq-l{ border-bottom-style:dashed; } .lyq.lyq-e{ border-bottom-style:dotted; background:rgba(212,170,40,.07); }
+  .lyg{ color:#a8382a; font-weight:600; }
+  html.dark .lyg{ color:#ef9a8a; }
+  .lyr{ text-decoration:underline; text-decoration-color:#9b6bc0; text-decoration-thickness:2px; text-underline-offset:3px; }
+  .ly-dim{ position:absolute; inset:0; z-index:60; background:rgba(20,16,6,.3); opacity:0; pointer-events:none; transition:opacity .2s ease; }
+  .ly-dim.open{ opacity:1; pointer-events:auto; }
+  .ly-card{ position:absolute; left:0; right:0; bottom:0; z-index:61; max-height:78%; overflow:auto; box-sizing:border-box; max-width:620px; margin:0 auto; padding:10px 20px 28px; background:var(--ink-raised); color:var(--parchment); border-radius:18px 18px 0 0; box-shadow:0 -10px 30px rgba(var(--shadow-rgb),.25); transform:translateY(105%); transition:transform .28s cubic-bezier(.2,.8,.2,1); font-family:'IBM Plex Sans',sans-serif; }
+  .ly-card.open{ transform:none; }
+  .ly-grab{ width:40px; height:4px; border-radius:2px; background:var(--line); margin:0 auto 10px; }
+  .ly-x{ position:absolute; top:8px; right:10px; width:34px; height:34px; border:0; background:none; color:var(--parchment-dim); font-size:22px; cursor:pointer; }
+  .ly-k{ font:700 11px 'IBM Plex Sans',sans-serif; letter-spacing:.12em; color:var(--c); }
+  .ly-h{ margin:3px 40px 4px 0; font:600 23px/1.2 var(--read-font, Georgia, serif); }
+  .ly-h small{ font:400 14px 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); }
+  .ly-sub{ margin:0 0 10px; font:italic 15px var(--read-font, Georgia, serif); color:var(--parchment-dim); }
+  .ly-str{ display:inline-block; margin:4px 0 12px; padding:2px 9px; border-radius:999px; font:600 11.5px 'IBM Plex Sans',sans-serif; color:#a07c0c; border:1.5px solid #b8890b; }
+  .ly-str.ly-s-l{ border-style:dashed; } .ly-str.ly-s-e{ border-style:dotted; }
+  .ly-q[id], blockquote.ly-q{ margin:0 0 12px; padding:10px 12px; border-left:3px solid #b8890b; background:color-mix(in srgb, #b8890b 9%, var(--ink-raised)); color:var(--parchment); border-radius:0 10px 10px 0; font:15.5px/1.5 var(--read-font, Georgia, serif); }
+  blockquote.ly-q b{ font:700 12px 'IBM Plex Sans',sans-serif; color:#a07c0c; }
+  .ly-h4{ margin:12px 0 3px; font:700 11px 'IBM Plex Sans',sans-serif; letter-spacing:.12em; color:var(--parchment-dim); text-transform:uppercase; }
+  .ly-p{ margin:0; font:14.5px/1.55 'IBM Plex Sans',sans-serif; }
+  .ly-dimp{ margin-top:12px; color:var(--parchment-dim); font-size:13.5px; }
+  .ly-btns{ display:flex; gap:8px; margin-top:16px; }
+  .ly-btn{ flex:1; padding:11px 0; border:0; border-radius:10px; background:var(--gold); color:var(--on-gold, #fffaf0); font:600 14px 'IBM Plex Sans',sans-serif; cursor:pointer; }
+  .ly-li{ display:flex; gap:12px; width:100%; padding:11px 0; border:0; border-top:1px solid var(--line); background:none; color:var(--parchment); text-align:left; cursor:pointer; font-family:'IBM Plex Sans',sans-serif; }
+  .ly-li:first-of-type{ border-top:0; }
+  .ly-li b{ flex:none; min-width:104px; font:600 14.5px 'IBM Plex Sans',sans-serif; color:#a07c0c; }
+  .ly-li span{ font:14px/1.45 'IBM Plex Sans',sans-serif; }
+  .ly-li em{ display:block; font-style:normal; font-size:11.5px; color:var(--parchment-dim); margin-top:2px; }
+  .ly-rw p{ margin:0 0 6px; font:15px 'IBM Plex Sans',sans-serif; } .ly-rw b{ color:#7a4aa0; } .ly-rw span{ color:var(--parchment-dim); font-size:13px; }
+  .rv-ly{ margin:2px 0 8px; } .rv-ly[hidden]{ display:none; }
+  .rv-ly-h{ font:600 14px 'IBM Plex Sans',sans-serif; color:var(--parchment); margin:0 0 4px; }
+  .rv-ly-g{ display:grid; grid-template-columns:1fr 1fr; gap:2px 10px; }
+  .rv-ly-g button{ display:flex; align-items:center; gap:7px; padding:5px 0; border:0; background:none; color:var(--parchment); font:500 13.5px 'IBM Plex Sans',sans-serif; text-align:left; cursor:pointer; }
+  .rv-ly-g s{ flex:none; width:16px; height:16px; border-radius:4px; border:1.5px solid var(--c); text-decoration:none; }
+  .rv-ly-g button.on s{ background:var(--c); box-shadow:inset 0 0 0 2.5px var(--ink-raised); }
   /* r346: Through time, redone: the eras in one strip across the bottom, and everything on the map can be picked */
   .mtt-scrub{ position:absolute; left:0; right:0; bottom:0; z-index:7; box-sizing:border-box; background:var(--ink-raised); border-top:1px solid var(--line); padding:5px 12px 7px; }
   .mtt-scrub[hidden]{ display:none; }
@@ -6674,7 +6734,7 @@
             <div class="st-seg" data-key="lh" role="group" aria-label="Line spacing"><button type="button" data-v="tight">Tight</button><button type="button" data-v="normal">Normal</button><button type="button" data-v="roomy">Roomy</button></div>
           </div>
           <div class="st-row"><span class="st-l">Layout</span>
-            <div class="st-seg" data-key="layout" role="group" aria-label="Layout"><button type="button" data-v="verses">Normal</button><button type="button" data-v="reader">Reader&rsquo;s</button><button type="button" data-v="notes">Notetaker</button></div>
+            <div class="st-seg" data-key="layout" role="group" aria-label="Layout"><button type="button" data-v="verses">Normal</button><button type="button" data-v="reader">Reader&rsquo;s</button><button type="button" data-v="study">Study</button></div>
           </div>
           <div class="st-row"><span class="st-l">Glossary highlights</span>
             <div class="st-seg" data-key="gloss" role="group" aria-label="Glossary highlights"><button type="button" data-v="always">Always on</button><button type="button" data-v="off">Off</button></div>
@@ -6683,7 +6743,7 @@
           <div class="st-row"><span class="st-l"><span class="wj">Words of Jesus</span> in red</span>
             <div class="st-seg" data-key="redletter" role="group" aria-label="Words of Jesus in red"><button type="button" data-v="on">On</button><button type="button" data-v="off">Off</button></div>
           </div>
-          <p class="st-hint">Applies to the Bible text in Read and in the verse card. Red letters show in the BSB. Reader&rsquo;s layout drops the verse numbers and sets the text in paragraphs and poetry lines, like a book. Notetaker leaves room in the margin beside each verse for your own notes. On a poem with a guide, the view button above the chapter can color its structure.</p>
+          <p class="st-hint">Applies to the Bible text in Read and in the verse card. Red letters show in the BSB. Reader&rsquo;s layout drops the verse numbers and sets the text in paragraphs and poetry lines, like a book. Study puts your notes in the margin beside each verse, with layers you can turn on: quotes from earlier Scripture, names of God, repeated words and kinds of writing. On a poem with a guide, the view button above the chapter can color its structure.</p>
         </section>
 
         <section class="st-card st-fold">

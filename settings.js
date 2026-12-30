@@ -5,7 +5,7 @@
 (function () {
   'use strict';
   var KEY = 'vi_set';
-  var DEF = { theme: 'light', font: 'literata', size: 1, lh: 'normal', vnums: 'on', redletter: 'on', resetpos: 'on', navhide: 'on', layout: 'verses', poetry: 'on', genre: 'off', gloss: 'off', vorder: ['cm', 'gr', 'cp', 'gl'], vtabs: [], fav: [], hide: [] };
+  var DEF = { theme: 'light', font: 'literata', size: 1, lh: 'normal', vnums: 'on', redletter: 'on', resetpos: 'on', navhide: 'on', layout: 'verses', lyr: ['q', 'nm', 'rp'], poetry: 'on', genre: 'off', gloss: 'off', vorder: ['cm', 'gr', 'cp', 'gl'], vtabs: [], fav: [], hide: [] };
   var VOICES = [
     { id: 'piper', name: 'John Piper' }, { id: 'keller', name: 'Tim Keller' }, { id: 'guzik', name: 'David Guzik' },
     { id: 'henry', name: 'Matthew Henry' }, { id: 'spurgeon', name: 'Charles Spurgeon' }, { id: 'lewis', name: 'C.S. Lewis' },
@@ -47,7 +47,8 @@
       redletter: o.redletter === 'off' ? 'off' : 'on',
       resetpos: o.resetpos === 'off' ? 'off' : 'on',
       navhide: o.navhide === 'off' ? 'off' : 'on',
-      layout: o.layout === 'reader' || o.layout === 'notes' ? o.layout : 'verses',   // r208: Normal (verses), Reader's, Notetaker
+      layout: o.layout === 'reader' ? 'reader' : (o.layout === 'study' || o.layout === 'notes') ? 'study' : 'verses',   // r375: Normal (verses), Reader's, Study (was Notetaker)
+      lyr: Array.isArray(o.lyr) ? o.lyr.filter(function (x) { return ['q', 'nm', 'rp', 'gn'].indexOf(x) >= 0; }) : ['q', 'nm', 'rp'].concat(o.genre === 'on' ? ['gn'] : []),   // r375: Study layers that are on
       poetry: o.pgv !== 2 ? 'on' : (o.poetry === 'off' ? 'off' : 'on'),   // r181: the guide's colours are on for everyone once, then the reader's choice
       pgv: 2,
       genre: o.genre === 'on' ? 'on' : 'off',          // r182: colours by kind of writing, off unless chosen
@@ -78,7 +79,7 @@
     ['cm', 'gr', 'cp', 'gl'].forEach(function (t) { document.body.classList.toggle('no-sx-' + t, st.vtabs.indexOf(t) >= 0); });
     document.body.classList.toggle('no-navhide', st.navhide === 'off');
     document.body.classList.toggle('rd-mode', st.layout === 'reader');
-    document.body.classList.toggle('rd-notes', st.layout === 'notes');
+    document.body.classList.toggle('rd-notes', st.layout === 'study'); document.body.classList.toggle('rd-study', st.layout === 'study');
     document.body.classList.toggle('pg-on', st.poetry === 'on');
     if (st.navhide === 'off') { var phn = document.querySelector('.phone'); if (phn) phn.classList.remove('nav-dock'); }
   }
@@ -111,7 +112,7 @@
   }
   function set(k, v) {
     var was = st[k]; st[k] = v; save(); apply(); paint();
-    if ((k === 'layout' || k === 'poetry' || k === 'genre') && was !== v) try { document.dispatchEvent(new CustomEvent('vi-layout', { detail: { key: k } })); } catch (e) {}
+    if ((k === 'layout' || k === 'poetry' || k === 'genre' || k === 'lyr') && was !== v) try { document.dispatchEvent(new CustomEvent('vi-layout', { detail: { key: k } })); } catch (e) {}
     if (k === 'gloss' && was !== v) try { document.dispatchEvent(new CustomEvent('vi-gloss')); } catch (e) {}
     if (k === 'vtabs' || k === 'vorder') try { document.dispatchEvent(new CustomEvent('vi-vtabs')); } catch (e) {}
   }
@@ -157,7 +158,7 @@
     });
     document.getElementById('stSmaller').onclick = function () { if (st.size > 0) set('size', st.size - 1); };
     document.getElementById('stBigger').onclick = function () { if (st.size < SIZES.length - 1) set('size', st.size + 1); };
-    document.getElementById('stReset').onclick = function () { st = { theme: DEF.theme, font: DEF.font, size: 1, lh: DEF.lh, vnums: DEF.vnums, redletter: DEF.redletter, resetpos: DEF.resetpos, navhide: DEF.navhide, layout: DEF.layout, poetry: DEF.poetry, pgv: 2, genre: DEF.genre, gloss: DEF.gloss, vorder: DEF.vorder.slice(), vtabs: [], fav: [], hide: [] }; save(); apply(); paint(); try { document.dispatchEvent(new CustomEvent('vi-layout', { detail: { key: 'reset' } })); } catch (e) {} };
+    document.getElementById('stReset').onclick = function () { st = { theme: DEF.theme, font: DEF.font, size: 1, lh: DEF.lh, vnums: DEF.vnums, redletter: DEF.redletter, resetpos: DEF.resetpos, navhide: DEF.navhide, layout: DEF.layout, lyr: DEF.lyr.slice(), poetry: DEF.poetry, pgv: 2, genre: DEF.genre, gloss: DEF.gloss, vorder: DEF.vorder.slice(), vtabs: [], fav: [], hide: [] }; save(); apply(); paint(); try { document.dispatchEvent(new CustomEvent('vi-layout', { detail: { key: 'reset' } })); } catch (e) {} };
     var scr = document.getElementById('screen-settings');
     if (scr && typeof MutationObserver !== 'undefined') new MutationObserver(function () { if (scr.classList.contains('active')) loadFonts(); }).observe(scr, { attributes: true, attributeFilter: ['class'] });
     if (window.matchMedia) {

@@ -2671,7 +2671,19 @@ function renderChapter() {
   try { if (window.Plans) Plans.afterRender(currentBook, currentChapterNum); } catch (e) { /* plans are optional */ }
   try { if (window.RM) RM.after(currentBook, currentChapterNum); } catch (e) { /* the poetry guide is optional */ }
   try { if (window.GV) GV.onChapter(currentBook, currentChapterNum); } catch (e) { /* the glossary is optional */ }
-  try { if (window.MN) MN.apply(); } catch (e) { /* the Notetaker margin is optional */ }
+  try { if (window.MN) MN.apply(); } catch (e) { /* the Study margin is optional */ }
+  try { studyLayers(); } catch (e) { /* the Study layers are optional */ }
+}
+// r375: the Study layers (layers.js) load only when the layout is Study, so Normal and Reader's carry none of it
+function studyLayers() {
+  if (window.LY) { LY.apply(currentBook, currentChapterNum); return; }
+  let on = false; try { on = ViSettings.get().layout === 'study'; } catch (e) {}
+  if (!on || studyLayers.loading) return;
+  studyLayers.loading = true;
+  const s = document.createElement('script'); s.src = 'layers.js';
+  s.onload = () => { try { LY.apply(currentBook, currentChapterNum); } catch (e) {} };
+  s.onerror = () => { studyLayers.loading = false; };
+  document.body.appendChild(s);
 }
 
 // ---------- Summary sheet ----------
