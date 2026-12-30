@@ -5378,7 +5378,6 @@
   .map-wrap.mtt-on .mm-tt{ background:#8a6d0b; border-color:#8a6d0b; color:#fffaf0; }
   .map-wrap.mtt-on .mm-tt .tt-on{ display:inline; } .map-wrap.mtt-on .mm-tt .tt-off{ display:none; }
   .map-fpanel.mm-panel{ top:54px; bottom:auto; left:10px; right:auto; width:min(350px, calc(100% - 20px)); max-height:calc(100% - 150px); z-index:9; pointer-events:auto; }
-  .map-fpanel.mm-opts{ left:auto; right:10px; }
   .map-fpanel.mm-panel[hidden]{ translate:0 -8px; }
   .mm-h{ margin:12px 0 6px; font:700 10.5px 'IBM Plex Sans',sans-serif; letter-spacing:.07em; text-transform:uppercase; color:var(--parchment); }
   .mm-g{ margin:0 0 8px; }
@@ -5423,6 +5422,54 @@
   html[data-theme="dark"] .ms-h b{ color:var(--parchment); }
   html[data-theme="dark"] .ms-c small{ color:var(--parchment-dim); }
   @media (min-width:760px){ .map-strip{ right:auto; width:min(760px, calc(100% - 20px)); } .ms-c{ width:176px; } .ms-im{ width:176px; height:104px; } }
+  /* r368: Everything ▾ · Archaeology ▾ · Stories ▾ on top, a gear in the corner, atlas names, bigger pins for bigger places */
+  .mm-split{ display:inline-flex; align-items:stretch; flex:none; border-radius:999px; box-shadow:0 2px 8px rgba(40,28,10,.18); }
+  .map-chips .mm-split > button{ box-shadow:none; margin:0; }
+  .map-chips .mm-split .mm-main{ border-top-right-radius:0; border-bottom-right-radius:0; padding-right:10px; }
+  .map-chips .mm-split .mm-more{ border-top-left-radius:0; border-bottom-left-radius:0; border-left-width:0; padding:6px 11px 6px 9px; position:relative; }
+  .map-chips .mm-split .mm-more::before{ content:''; position:absolute; left:0; top:22%; bottom:22%; width:1px; background:currentColor; opacity:.25; }
+  .map-chips .mm-split.on > button{ background:#8a6d0b; border-color:#8a6d0b; color:#fffaf0; }
+  .map-chips .mm-split .mm-k{ display:inline-flex; width:18px; height:18px; border-radius:50%; align-items:center; justify-content:center; background:var(--kc,#b0702f); color:#fffaf0; margin-left:-3px; }
+  .map-chips .mm-split .mm-k svg{ width:11px; height:11px; }
+  .map-chips .mm-split.on .mm-k{ background:#fffaf0; color:var(--kc,#b0702f); }
+  .map-fpanel.mm-panel{ width:min(320px, calc(100% - 20px)); }
+  .mm-pick{ gap:12px; }
+  .mm-pick b{ font-size:13.5px; }
+  .mm-pick.on{ border-color:#8a6d0b; background:rgba(var(--gold-rgb),.14); }
+  .mm-ki{ flex:none; width:30px; height:30px; border-radius:50%; display:grid; place-items:center; background:var(--kc); color:#fffaf0; }
+  .mm-ki svg{ width:16px; height:16px; }
+  .map-fpanel.mm-gearp{ top:auto; left:auto; width:min(300px, calc(100% - 20px)); max-height:min(70vh, calc(100% - 120px)); }
+  .map-fpanel.mm-gearp[hidden]{ translate:0 8px; }
+  #mapGearSecs .map-seg, .mm-gearp .map-seg{ display:flex; }
+  .mm-gearc button#mapGear{ width:34px; height:34px; display:grid; place-items:center; color:#2b2113; }
+  .mm-gearc button#mapGear svg{ width:19px; height:19px; transition:transform .4s cubic-bezier(.2,.9,.3,1.2); }
+  .mm-gearc button#mapGear.on{ background:#8a6d0b; color:#fffaf0; }
+  .mm-gearc button#mapGear.on svg{ transform:rotate(60deg); }
+  /* the atlas names: big, faded, fixed to the map, under the pins */
+  .mp-place.atlas{ z-index:0 !important; transition:opacity .25s linear; }
+  .mp-place.atlas .ap{ display:block; transform-origin:50% 50%; will-change:transform; }
+  .mp-place.atlas.r svg text{ font:400 14px 'Cardo',Georgia,serif; letter-spacing:.46em; fill:#6e3626; fill-opacity:.55; stroke:#f6efdc; stroke-opacity:.5; stroke-width:var(--sw, 2.2px); paint-order:stroke; }
+  .mp-place.atlas.w svg text{ font:italic 400 14.5px 'Cardo',Georgia,serif; letter-spacing:.22em; fill:#2c5680; fill-opacity:.6; stroke:#e4eef0; stroke-opacity:.45; stroke-width:var(--sw, 2px); paint-order:stroke; }
+  #bigMap.no-names .mp-place.atlas{ display:none !important; }
+  html[data-theme="dark"] .mp-place.atlas.r svg text{ fill:#f0d9b5; fill-opacity:.32; }
+  /* bigger pins for places with more to see, and the pin-size setting */
+  .pm.pp{ width:calc(var(--ps, 54px) * var(--pk, 1)); height:calc(var(--ps, 54px) * var(--pk, 1)); }
+  .pp-wrap.ps-lg .pp{ --ps:64px; }
+  .pp-wrap.ps-xl .pp{ --ps:80px; border-width:3.5px; }
+  .pp-wrap.ps-xl .pm-k{ width:25px; height:25px; } .pp-wrap.ps-xl .pm-k svg{ width:14px; height:14px; }
+  .pp-wrap.ps-xl .pm-lab.hub{ font-size:12.5px; padding:3px 11px; letter-spacing:.03em; }
+  .pp-wrap.ps-lg .pm-lab.hub{ font-size:11.5px; }
+  .pp-wrap.ps-xl{ z-index:4; }
+  #bigMap[data-psize="s"]{ --pk:.82; } #bigMap[data-psize="l"]{ --pk:1.18; }
+  #bigMap.no-motion .pp-wrap.grow .pp, #bigMap.no-motion .pp-wrap.grow .pm-lab, #bigMap.no-motion .pp-wrap.shrink .pp{ animation:none; }
+  #bigMap.no-motion .mp-place.atlas{ transition:none; }
+  /* a journey asks: the full story or the short version */
+  .jr-ask{ display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-top:8px; }
+  .jr-q{ flex:1 0 100%; margin:0; font:600 12.5px 'IBM Plex Sans',sans-serif; color:inherit; }
+  .jr-ask .jr-begin{ margin:0; display:inline-flex; flex-direction:column; align-items:flex-start; line-height:1.2; }
+  .jr-ask .jr-begin small{ font-weight:400; font-size:10.5px; opacity:.85; }
+  .jr-ask .jr-begin.alt{ background:transparent; color:var(--c); box-shadow:inset 0 0 0 1.5px var(--c); }
+  @media (max-width:620px){ .map-chips.mm-bar{ gap:6px; } .map-chips .mm-split .mm-main{ padding:6px 8px 6px 11px; } .map-chips .mm-split .mm-more{ padding:6px 9px 6px 8px; } }
   /* r346: Through time, redone: the eras in one strip across the bottom, and everything on the map can be picked */
   .mtt-scrub{ position:absolute; left:0; right:0; bottom:0; z-index:7; box-sizing:border-box; background:var(--ink-raised); border-top:1px solid var(--line); padding:5px 12px 7px; }
   .mtt-scrub[hidden]{ display:none; }

@@ -5,7 +5,7 @@
  */
 (function () {
   'use strict';
-  var J = null, JP = null, cur = null, k = -1, markers = [];
+  var J = null, JP = null, cur = null, k = -1, markers = [], seq = null;   // r368: seq = the stops being walked (all, or the short version)
   function $(id) { return document.getElementById(id); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function load() {
@@ -105,7 +105,7 @@
   function start(id) {
     load().then(function () {
       var j = J && J.find(function (x) { return x.id === id; }); if (!j) return;
-      cur = j; k = -1;
+      cur = j; k = -1; seq = null;
       var w = document.querySelector('#screen-map .map-wrap'); if (w) w.classList.add('jr-on');
       panel(false);
       try { if (typeof mapActiveStory === 'function' && mapActiveStory()) mapSetStory(null); } catch (e) {}
@@ -115,7 +115,7 @@
     });
   }
   function stop() {
-    cur = null; k = -1; clearMap();
+    cur = null; k = -1; seq = null; clearMap();
     var w = document.querySelector('#screen-map .map-wrap'); if (w) w.classList.remove('jr-on');
     try { ['jr-casing', 'jr-line'].forEach(function (id) { if (mapMain && mapMain.getLayer(id)) mapMain.setLayoutProperty(id, 'visibility', 'none'); }); } catch (e) {}
     var bar = $('mapJBar'); if (bar) bar.hidden = true;
@@ -128,11 +128,37 @@
   function go(i) {
     if (!cur) return;
     k = Math.max(0, Math.min(cur.stops.length - 1, i));
+    if (seq && seq.indexOf(k) < 0) seq = null;   // a stop outside the short version: carry on with the full story
     renderBar(); paintPins();
     var s = cur.stops[k];
     ready(function () { try { mapMain.easeTo({ center: [s.ln, s.la], zoom: Math.max(mapMain.getZoom(), 6.4), duration: 900, easing: function (t) { return 1 - Math.pow(1 - t, 3); } }); } catch (e) {} });
   }
   // r338: the land under the journey: straight-line distances, days on foot, and a side view of the heights
+  // r368: the short version: at most 10 stops, always the first and the last, then the stops with the most to say, spread out
+  // picked by hand for each journey (stop numbers, counting from 0); any journey not listed is picked by the rule below
+  var SHORT = { abraham: [0, 1, 2, 4, 8, 9, 11, 12, 13], jacob: [0, 1, 2, 4, 5, 8, 11], joseph: [0, 2, 3, 4, 7], exodus: [0, 2, 4, 5, 6, 7],
+    jesus_baptism: [1, 2, 3, 4], jesus_galilee: [0, 1, 3, 5], jesus_north: [0, 2, 3, 6, 7], jesus_last: [0, 3, 4, 5, 6],
+    paul1: [0, 1, 2, 4, 6, 8], paul2: [0, 1, 2, 3, 4, 6, 7, 10], paul3: [0, 1, 3, 4, 5, 8], rome: [0, 3, 4, 5, 8, 9] };
+  function shortSeq(j) {
+    var hand = SHORT[j.id];
+    if (hand && hand.length <= 10 && hand.every(function (i) { return i < j.stops.length; })) return hand.length < j.stops.length ? hand : null;
+    var n = j.stops.length, m = Math.min(10, Math.max(4, Math.round(n * 0.6)));
+    if (m > n - 2) return null;
+    var got = [0, n - 1];
+    var score = function (i) { var s = j.stops[i]; return (s.note ? 2 : 0) + (s.e ? 1 : 0) + (s.r ? 0.5 : 0); };
+    while (got.length < m) {
+      var best = -1, bv = -1e9;
+      for (var i = 1; i < n - 1; i++) {
+        if (got.indexOf(i) >= 0) continue;
+        var d = Math.min.apply(null, got.map(function (g) { return Math.abs(g - i); }));
+        var v = score(i) * 10 + d;
+        if (v > bv) { bv = v; best = i; }
+      }
+      got.push(best);
+    }
+    return got.sort(function (a, b) { return a - b; });
+  }
+  function fullSeq(j) { return j.stops.map(function (_, i) { return i; }); }
   function mi(km) { return Math.round(km * 0.6214); }
   function fmt(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
   function daysTxt(km) { var m = km * 0.6214, lo = Math.max(1, Math.round(m / 20)), hi = Math.max(lo, Math.round(m / 15)); return lo === hi ? 'about ' + lo + ' day' + (lo > 1 ? 's' : '') : 'about ' + lo + '–' + hi + ' days'; }
@@ -158,15 +184,17 @@
   function renderBar() {
     var bar = $('mapJBar'); if (!bar || !cur) return;
     var b = $('mapJBtn'); if (b) b.classList.add('on');
-    var n = cur.stops.length, s = k >= 0 ? cur.stops[k] : null;
+    var sq = seq || fullSeq(cur), pos = sq.indexOf(k), n = sq.length, s = k >= 0 ? cur.stops[k] : null, sh = shortSeq(cur);
     bar.style.setProperty('--c', cur.color);
     bar.innerHTML = '<div class="jr-top"><i></i><b>' + esc(cur.name) + '</b><button type="button" class="jr-all" data-jr="all">Whole route</button><button type="button" class="jr-x" data-jr="x" aria-label="Close journey">&times;</button></div>' +
-      (s ? '<div class="jr-stop"><button type="button" class="jr-step" data-jr="prev"' + (k <= 0 ? ' disabled' : '') + ' aria-label="Previous stop">&lsaquo;</button>' +
-        '<div class="jr-mid"><span class="jr-k">' + (k + 1) + ' of ' + n + '</span><b>' + esc(s.n) + '</b><span class="jr-t">' + esc(s.t) + '</span>' +
+      (s ? '<div class="jr-stop"><button type="button" class="jr-step" data-jr="prev"' + (pos <= 0 ? ' disabled' : '') + ' aria-label="Previous stop">&lsaquo;</button>' +
+        '<div class="jr-mid"><span class="jr-k">' + (pos + 1) + ' of ' + n + (seq && seq.length < cur.stops.length ? ' · short version' : '') + '</span><b>' + esc(s.n) + '</b><span class="jr-t">' + esc(s.t) + '</span>' +
         (s.note ? '<span class="jr-note">' + esc(s.note) + '</span>' : '') + legTxt(cur, k) +
         (s.r ? '<button type="button" class="jr-ref" data-jr="ref">' + esc(refText(s.r)) + ' &rsaquo;</button>' : '') + '</div>' +
-        '<button type="button" class="jr-step" data-jr="next"' + (k >= n - 1 ? ' disabled' : '') + ' aria-label="Next stop">&rsaquo;</button></div>' + profile(cur, k)
-        : '<p class="jr-blurb">' + esc(cur.blurb) + '</p>' + (cur.km ? '<p class="jr-tot">About ' + fmt(mi(cur.km)) + ' miles (' + fmt(cur.km) + ' km) in all, measured in straight lines between the stops' + (cur.walk ? ': ' + daysTxt(cur.km) + ' on foot at 15–20 miles a day' : '') + '.</p>' + profile(cur, -1) : '') + '<button type="button" class="jr-begin" data-jr="begin">Start at stop 1 &rsaquo;</button>');
+        '<button type="button" class="jr-step" data-jr="next"' + (pos >= n - 1 ? ' disabled' : '') + ' aria-label="Next stop">&rsaquo;</button></div>' + profile(cur, k)
+        : '<p class="jr-blurb">' + esc(cur.blurb) + '</p>' + (cur.km ? '<p class="jr-tot">About ' + fmt(mi(cur.km)) + ' miles (' + fmt(cur.km) + ' km) in all, measured in straight lines between the stops' + (cur.walk ? ': ' + daysTxt(cur.km) + ' on foot at 15–20 miles a day' : '') + '.</p>' + profile(cur, -1) : '') + '<div class="jr-ask">' + (sh ? '<p class="jr-q">Go through it stop by stop?</p>' : '') +
+          '<button type="button" class="jr-begin" data-jr="begin">' + (sh ? 'The full story <small>' + cur.stops.length + ' stops</small>' : 'Go through it <small>' + cur.stops.length + ' stops</small>') + '</button>' +
+          (sh ? '<button type="button" class="jr-begin alt" data-jr="short">The short version <small>' + sh.length + ' key stops</small></button>' : '') + '</div>');
     bar.hidden = false;
   }
   function onBar(ev) {
@@ -174,9 +202,10 @@
     var a = b.dataset.jr;
     if (a === 'x') stop();
     else if (a === 'all') { k = -1; renderBar(); paintPins(); fitAll(); }
-    else if (a === 'begin') go(0);
-    else if (a === 'prev') go(k - 1);
-    else if (a === 'next') go(k + 1);
+    else if (a === 'begin') { seq = null; go(0); }
+    else if (a === 'short') { seq = shortSeq(cur); go(0); }
+    else if (a === 'prev') { var q = seq || fullSeq(cur), p = q.indexOf(k); if (p > 0) go(q[p - 1]); }
+    else if (a === 'next') { var q2 = seq || fullSeq(cur), p2 = q2.indexOf(k); if (p2 < q2.length - 1) go(q2[p2 + 1]); }
     else if (a === 'ref') openRef(cur.stops[k].r);
   }
 

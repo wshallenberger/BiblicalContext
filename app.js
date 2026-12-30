@@ -4741,15 +4741,15 @@ const MAP_STORIES = [
   { id: 'jesus', name: 'Life of Jesus', color: '#8C4646', ready: true, match: e => typeof e.i === 'number' && e.i <= 110,
     // the full walk is 30 key moments (the rest still show on the map)
     key: [2, 5, 7, 9, 12, 14, 15, 17, 21, 23, 24, 25, 36, 42, 48, 49, 58, 59, 72, 81, 83, 85, 92, 95, 99, 102, 104, 105, 109, 110], // the full walk: 30 stops
-    short: [2, 5, 14, 25, 36, 48, 83, 92, 102, 104, 110], // the short walk: 11 stops
+    short: [2, 5, 14, 36, 48, 83, 92, 102, 104, 110], // the short walk: 10 stops (r368: never more than 10)
     blurb: 'Every Gospel event from the angel’s visit to Mary to the Ascension, in order and joined by a path. Numbers show the order.' },
   { id: 'acts', name: 'The Book of Acts', color: '#3f6a55', ready: true, match: e => typeof e.i === 'number' && e.i > 110 && e.i <= 184 && !e.bg,
     key: [111, 113, 114, 116, 118, 120, 122, 123, 124, 127, 128, 129, 131, 136, 137, 140, 141, 142, 144, 145, 155, 158, 163, 164, 167, 173, 179, 181, 182, 184],
-    short: [111, 113, 116, 124, 129, 131, 140, 142, 155, 167, 184],
+    short: [111, 113, 124, 129, 131, 140, 142, 155, 167, 184],
     blurb: 'The church from the Ascension to Paul in Rome, in the order Luke tells it. Numbers show the order.' },
   { id: 'paul', name: 'Life of Paul', color: '#4d5f8f', ready: true, match: e => e.pa === 1,
     key: [125, 127, 131, 132, 133, 134, 135, 142, 145, 147, 149, 151, 155, 158, 159, 160, 163, 164, 167, 168, 170, 173, 175, 177, 179, 181, 182, 184],
-    short: [131, 134, 142, 145, 155, 158, 163, 167, 173, 181, 184],
+    short: [131, 142, 145, 155, 158, 163, 167, 173, 181, 184],
     blurb: 'From Tarsus and the Damascus road, through three journeys, the arrest in Jerusalem and the voyage to Rome. Numbers show the order.' },
   { id: 'romans', name: 'The Letter to the Romans', color: '#7a5a8a', ready: true, match: e => typeof e.i === 'number' && e.i > 184 && e.i <= 194 && !e.bg,
     key: [185, 186, 187, 188, 189, 190, 191, 192],
@@ -5210,7 +5210,7 @@ function evMatches(e) {
   const rs = e.r || [];
   if (typeof e.i === 'number' && (e.i < mapF.from || e.i > Math.min(mapF.to, mapMaxI))) return false;
   if (mapF.tst !== 'all' && !rs.some(r => MAP_TST[r[0]] === mapF.tst)) return false;
-  if (mapChip === 'dig' && !mapImgs(e).some(x => mkK(x.k) === 'dig')) return false;
+  if (mapChip === 'dig' && !mapImgs(e).some(x => mkK(x.k) === mapDigK)) return false;   // r368: archaeology, locations or paintings
   if (mapChip === 'jesus' && !(typeof e.i === 'number' && e.i <= 110)) return false;   // r364: the Gospel moments
   if (mapChip === 'story') { const st = mapActiveStory(); if (st && !st.match(e)) return false; }
   if (mapF.book !== 'all') {
@@ -5336,7 +5336,7 @@ function renderMapFilterUI() {
   secSum('mfStory', cur ? cur.name : 'Off');
   secSum('mfTime', full ? 'Whole story' : `${mapF.from}–${Math.min(mapF.to, mapMaxI)}`);
   secSum('mfBible', mapF.book === 'all' ? (mapF.tst === 'all' ? 'All' : mapF.tst) : mapBookName(mapF.book) + (mapF.chapter !== 'all' ? ' ' + mapF.chapter : ''));
-  secSum('mfPhotos', (mapPins === 'dots' ? 'Dots' : 'Photos') + (mapKind !== 'all' ? ' · ' + MAP_KINDS[mapKind].label : ''));
+  secSum('mfPhotos', mapPins === 'dots' ? 'Dots' : 'Photos');
   secSum('mfBorders', (MAP_ERAS[mapEra] || MAP_ERAS.off).chip);
   document.querySelectorAll('#mapPins button').forEach(b => b.classList.toggle('on', b.dataset.p === mapPins));
   const n = mapFiltCount(), nb = mapEl('mapFiltN'); nb.hidden = !n; nb.textContent = n;
@@ -5345,6 +5345,7 @@ function renderMapFilterUI() {
 }
 function mapFiltOpen(on) {
   const p = mapEl('mapFilters'); if (!p) return;
+  const g = document.getElementById('mapGear'); if (g) { g.classList.toggle('on', !!on); g.setAttribute('aria-expanded', String(!!on)); }
   const was = !p.hidden;
   p.hidden = !on; mapEl('mapFiltBtn').setAttribute('aria-expanded', String(!!on));
   if (on) { mapEl('mapCard').hidden = true; setMapSel(null); mapEl('mapList').hidden = true; }
@@ -5535,7 +5536,7 @@ const MAP_PLACES = [
   ['32.79,35.53', 'Tiberias', 'c', 9, 99], ['32.754,35.28', 'Sepphoris', 'c', 9.5, 99], ['32.50,34.89', 'Caesarea', 'c', 7.5, 99], ['33.27,35.20', 'Tyre', 'c', 7, 99],
   ['33.56,35.37', 'Sidon', 'c', 7, 99], ['33.25,35.69', 'Caesarea Philippi', 'c', 8.5, 99], ['32.275,35.19', 'Sebaste', 'c', 9.5, 99], ['31.53,35.10', 'Hebron', 'c', 8.5, 99], ['30.3285,35.4444', 'Petra', 'c', 6.5, 99],
   ['31.50,34.47', 'Gaza', 'c', 7, 99], ['32.05,34.75', 'Joppa', 'c', 8, 99], ['33.51,36.29', 'Damascus', 'c', 6, 99], ['32.28,35.89', 'Gerasa', 'c', 8.5, 99], ['32.50,35.50', 'Scythopolis', 'c', 9, 99],
-  ['32.82,35.59', 'Sea of Galilee', 'w', 8.2, 13.5], ['31.50,35.47', 'Dead Sea', 'w', 7.5, 13, null, { a: -90 }], ['32.18,35.555', 'Jordan River', 'w', 9.5, 13, null, { a: -88 }], ['33.0,34.3', 'Mediterranean Sea', 'w', 3.5, 9.5, null, { b: -5 }],
+  ['32.82,35.59', 'Sea of Galilee', 'w', 8.2, 13.5], ['31.50,35.47', 'Dead Sea', 'w', 7.5, 13, null, { a: -90 }], ['32.18,35.555', 'Jordan River', 'w', 9.5, 13, null, { a: -88 }], ['33.0,34.3', 'Mediterranean Sea', 'w', 5.6, 9.5, null, { b: -5, zr: 6.4 }], ['35.2,18.5', 'Mediterranean Sea', 'w', 3, 6, null, { b: -6, zr: 4.2 }],
   ['31.62,35.0', 'JUDEA', 'r', 6.3, 9.3], ['32.30,35.22', 'SAMARIA', 'r', 6.3, 9.3], ['32.90,35.30', 'GALILEE', 'r', 6.3, 9.3], ['32.0,35.74', 'PEREA', 'r', 6.3, 9.3],
   ['32.60,35.95', 'DECAPOLIS', 'r', 6.3, 9.3], ['31.30,35.0', 'IDUMEA', 'r', 6.3, 9.3], ['33.45,35.45', 'PHOENICIA', 'r', 6.3, 9.3], ['30.5,31.0', 'EGYPT', 'r', 4, 9.3], ['33.9,36.3', 'SYRIA', 'r', 5, 9.3], ['27.8,34.4', 'Red Sea', 'w', 4.5, 7.5, null, { a: 58 }],
   ['36.202,36.16', 'Antioch', 'c', 4.5, 99, 'antioch'], ['36.918,34.893', 'Tarsus', 'c', 5, 99, 'tarsus'], ['37.94,27.342', 'Ephesus', 'c', 4.5, 99, 'ephesus'],
@@ -5551,7 +5552,7 @@ let mapLabCv = null;
 function mapLabWidth(t, kind) {
   mapLabCv = mapLabCv || document.createElement('canvas').getContext('2d');
   mapLabCv.font = kind === 'r' ? "400 14px Cardo, Georgia, serif" : "italic 400 14.5px Cardo, Georgia, serif";
-  return mapLabCv.measureText(t).width + t.length * (kind === 'r' ? 14 * 0.34 : 14.5 * 0.06);
+  return mapLabCv.measureText(t).width + t.length * (kind === 'r' ? 14 * 0.46 : 14.5 * 0.22);   // r368: the atlas letter-spacing (see index.html)
 }
 function mapCurvedLabel(pl) {
   const w = Math.ceil(mapLabWidth(pl.name, pl.kind)) + 8, b = pl.st.b != null ? pl.st.b : (pl.kind === 'r' ? 7 : 4);
@@ -5576,6 +5577,7 @@ function renderPlaceLabels() {
     taken.push([q.x - 62, q.y + 18, q.x + 62, q.y + 46]); // keep names clear of the place pills
   });
   MAP_PLACES.forEach(pl => {
+    if (pl.kind !== 'c') { mapAtlasOne(pl, z); return; }   // r368: region and water names are fixed to the map (see mapAtlasOne)
     let show = z >= pl.z0 && z <= pl.z1 && !(pl.hub && hubsUp.has(pl.hub)) && !(pl.kind === 'r' && typeof mapEra !== 'undefined' && mapEra === 'tribes');
     if (show) {
       const p = mapMain.project([pl.ln, pl.la]), turned = pl.st.a && Math.abs(pl.st.a) > 45;
@@ -5598,6 +5600,28 @@ function renderPlaceLabels() {
     }
     if (pl.rec) { pl.rec.getElement().style.display = show ? '' : 'none'; if (show && pl.off) pl.rec.setOffset(pl.off); }
   });
+}
+
+// r368: region and water names, like an old atlas: large faded lettering fixed to the map. They grow and shrink with the
+// map (as if printed on it), never move aside for pins and never jump; they fade in when big enough to read and fade out
+// when too big. zr: the zoom at which the letters are 20px (default: half a step past where the name first shows).
+function mapAtlasOne(pl, z) {
+  const off = (typeof mapEra !== 'undefined' && mapEra === 'tribes' && pl.kind === 'r') || (typeof MAP_OPT !== 'undefined' && MAP_OPT.names === 'off');
+  const zr = pl.st.zr != null ? pl.st.zr : pl.z0 + 0.5, px = 20 * Math.pow(2, z - zr);
+  const o = off ? 0 : Math.max(0, Math.min(1, (px - 12) / 4)) * Math.max(0, Math.min(1, (66 - px) / 14));
+  if (!o) { if (pl.rec) pl.rec.getElement().style.display = 'none'; return; }
+  if (!pl.rec) {
+    const el = document.createElement('div'); el.className = 'mp-place atlas ' + pl.kind; el.innerHTML = '<span class="ap">' + mapCurvedLabel(pl) + '</span>';
+    pl.rec = new maplibregl.Marker({ element: el, anchor: 'center' }).setLngLat([pl.ln, pl.la]).addTo(mapMain);
+  }
+  const el = pl.rec.getElement(); el.style.display = ''; el.style.opacity = o.toFixed(3);
+  el.firstChild.style.transform = 'scale(' + (px / 14).toFixed(4) + ')';
+  el.style.setProperty('--sw', (30 / px).toFixed(3) + 'px');   // the soft paper edge stays about 2px on screen at any size
+}
+function mapAtlasScale() {
+  if (!mapMain || !mapMainReady) return;
+  const z = mapMain.getZoom();
+  MAP_PLACES.forEach(pl => { if (pl.kind !== 'c') mapAtlasOne(pl, z); });
 }
 
 // ----- Photo markers: our own light clustering (110 points), DOM markers with round photos -----
@@ -5745,6 +5769,10 @@ let mapPhotoIds = new Set();   // r364: which places had a photo pin at the last
 let mapLevels = new Map(), mapLevelsFor = null;
 const MAP_LEVEL_Z = [3, 4, 5, 5.5, 6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 12, 13], MAP_LEVEL_GAP = 92;
 function mapLevelOf(pid) { return mapLevels.has(pid) ? mapLevels.get(pid) : 99; }
+// r368: the pin-size setting (Smaller, Normal, Larger) also widens or narrows the space pins keep between them
+function mapPinK() { return typeof MAP_OPT === 'undefined' ? 1 : MAP_OPT.size === 's' ? 0.82 : MAP_OPT.size === 'l' ? 1.18 : 1; }
+// r368: places with more to see get bigger pins: Jerusalem the biggest, then the cities with 15 or more moments
+const mapPinTier = n => n >= 100 ? 'ps-xl' : n >= 15 ? 'ps-lg' : 'ps-n';
 function mapComputeLevels() {
   if (mapLevelsFor === mapShown) return; mapLevelsFor = mapShown;
   const hub = {}, solo = [];
@@ -5758,7 +5786,7 @@ function mapComputeLevels() {
   items.forEach(it => {
     let need = MAP_LEVEL_Z[0];
     for (const o of done) {
-      const d = Math.hypot(o.x - it.x, o.y - it.y), zj = d > 0 ? Math.log2(MAP_LEVEL_GAP / d) : 99;   // zoom at which the two are far enough apart
+      const d = Math.hypot(o.x - it.x, o.y - it.y), zj = d > 0 ? Math.log2(MAP_LEVEL_GAP * mapPinK() / d) : 99;   // zoom at which the two are far enough apart
       if (o.lv < zj && zj > need) need = zj;
     }
     const lv = MAP_LEVEL_Z.find(z => z >= need - 1e-9);
@@ -5797,7 +5825,7 @@ function renderPhotoPins() {
   places.forEach(pl => {
     // open when the zoom has reached the place's level (spacing was settled when the levels were set); a picked place always opens
     const hero = (pl.lv <= z + 0.001 || selIn(pl)) ? mapPickHero(pl.pts.map(a => a.e)) : null;
-    if (hero && onScr(pl.p) && photos.every(q => Math.hypot(q.p.x - pl.p.x, q.p.y - pl.p.y) >= 52)) { pl.hero = hero; photos.push(pl); }
+    if (hero && onScr(pl.p) && photos.every(q => Math.hypot(q.p.x - pl.p.x, q.p.y - pl.p.y) >= 52 * mapPinK())) { pl.hero = hero; photos.push(pl); }
     else dots.push(pl);
   });
   mapPhotoIds = new Set(photos.map(pid));
@@ -5834,6 +5862,7 @@ function renderPhotoPins() {
       mapMarkers.set(key, rec);
     }
     rec.ids = ids; rec.name = name; rec.c = [pl.c[0], pl.c[1]];
+    if (photo) { const t = mapPinTier(flat.length); if (!rec.el.classList.contains(t)) { rec.el.classList.remove('ps-xl', 'ps-lg', 'ps-n'); rec.el.classList.add(t); } }
     rec.el.classList.toggle('sel', rec.ids.includes(mapSelId) || !!(mapStrip && mapStrip.ids.join() === rec.ids.join()));
   };
   mapGrowN = 0;
@@ -5851,7 +5880,7 @@ function renderPhotoPins() {
   renderPlaceLabels();
 }
 let mapGrowN = 0;
-function mapReduceMotion() { return document.documentElement.hasAttribute('data-reduce-motion') || !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches); }
+function mapReduceMotion() { return (typeof MAP_OPT !== 'undefined' && MAP_OPT.motion === 'off') || document.documentElement.hasAttribute('data-reduce-motion') || !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches); }
 // ----- the moments strip: a place's moments, one card each, scrolling left to right -----
 let mapStrip = null;   // { ids, name, c }
 function onPlaceTap(ids, name, c) {
@@ -5885,48 +5914,103 @@ function mapStripRow(row) { if (row && !row._w) { row._w = 1; row.addEventListen
 function mapStripClose() { const box = document.getElementById('mapStrip'); if (box) box.hidden = true; const had = !!mapStrip; mapStrip = null; if (had) renderMarkers(); }
 // when a moment's card closes, the strip it came from comes back
 function mapStripBack() { const box = document.getElementById('mapStrip'); if (mapStrip && box && box.innerHTML) { box.hidden = false; renderMarkers(); } }
-// ----- r365: one menu bar across the top of the map -----
-// Highlights · New Testament · Old Testament · Stories (journeys, then a book) · Through time · Map options.
-// The old chips, the Filters button and the Journeys button are gone; Map options holds pins, map look and the overlay.
+// ----- r368: three buttons on top: Everything ▾ · Archaeology ▾ · Stories ▾ (and Through time); the rest sits behind a gear -----
+// Everything: the whole Bible, or one Testament, or one book (and chapter). Archaeology: only the moments with a picture of
+// that kind: archaeology, the places today (Locations) or paintings. Stories: journeys and whole lives.
 const MAP_JR_GROUPS = [
   { k: 'jesus', n: 'Jesus', st: 'jesus', whole: 'His whole life, on one map', ids: ['holyfamily', 'jesus_baptism', 'jesus_galilee', 'jesus_north', 'jesus_last'] },
   { k: 'paul', n: 'Paul', st: 'paul', whole: 'His whole life, Damascus to Rome', ids: ['paul1', 'paul2', 'paul3', 'rome'] },
   { k: 'ot', n: 'Old Testament', ids: ['abraham', 'jacob', 'joseph', 'exodus'] }
 ];
+const MAP_DIG = { dig: { n: 'Archaeology', d: 'Finds, ruins and digs' }, now: { n: 'Locations', d: 'The places as they look today' }, art: { n: 'Paintings', d: 'How artists have pictured each moment' } };
+let mapDigK = 'dig'; try { const s = localStorage.getItem('foreverMapDig'); if (MAP_DIG[s]) mapDigK = s; } catch (e) { /* ignore */ }
 let mapJrCache = null;
+const MM_CAR = '<i class="mm-car" aria-hidden="true"></i>';
+const MM_SVG_STORY = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13c2-1 2-4 5-4s3-3 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="2 1.8"/><circle cx="3" cy="13" r="1.6" fill="currentColor"/><circle cx="13" cy="4" r="1.6" fill="currentColor"/></svg>';
+function mapEvLabel() {
+  if (mapF.book !== 'all') { const n = mapBookName(mapF.book) + (mapF.chapter !== 'all' ? ' ' + mapF.chapter : ''); return [n, n]; }
+  return mapF.tst === 'OT' ? ['Old Testament', 'OT'] : mapF.tst === 'NT' ? ['New Testament', 'NT'] : ['Everything', 'All'];
+}
 function mapChipsDraw() {
   const box = document.getElementById('mapChips'); if (!box) return;
-  if (!box.childElementCount) box.innerHTML = '<button type="button" data-c="all">Highlights</button><button type="button" data-c="nt"><span class="l-lg">New Testament</span><span class="l-sm">NT</span></button><button type="button" data-c="ot"><span class="l-lg">Old Testament</span><span class="l-sm">OT</span></button>' +
-    '<button type="button" class="mm-dd" data-dd="stories" aria-expanded="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13c2-1 2-4 5-4s3-3 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="2 1.8"/><circle cx="3" cy="13" r="1.6" fill="currentColor"/><circle cx="13" cy="4" r="1.6" fill="currentColor"/></svg>Stories<i class="mm-car" aria-hidden="true"></i></button>' +
-    '<span class="mm-sp"></span><button type="button" class="mm-tt" data-tt="1"><span class="tt-off"><span class="l-lg">Through time</span><span class="l-sm">Time</span></span><span class="tt-on">&lsaquo; Places</span></button>' +
-    '<button type="button" class="mm-dd mm-opt" data-dd="opts" aria-expanded="false" aria-label="Map options"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="10.5" cy="4" r="1.7" fill="#fffaf0" stroke="currentColor" stroke-width="1.4"/><circle cx="5" cy="8" r="1.7" fill="#fffaf0" stroke="currentColor" stroke-width="1.4"/><circle cx="9" cy="12" r="1.7" fill="#fffaf0" stroke="currentColor" stroke-width="1.4"/></svg><span class="mm-opt-l">Map options</span><i class="mm-car" aria-hidden="true"></i></button>';
-  const jr = !!document.querySelector('#screen-map .map-wrap.jr-on'), story = !!mapActiveStory(), book = mapF.book !== 'all';
-  const act = (story || jr || book) ? 'stories' : mapChip === 'dig' ? '' : mapF.tst === 'NT' ? 'nt' : mapF.tst === 'OT' ? 'ot' : 'all';
-  box.querySelectorAll('button[data-c]').forEach(b => b.classList.toggle('on', b.dataset.c === act));
+  if (!box.childElementCount) box.innerHTML =
+    '<span class="mm-split" data-s="ev"><button type="button" class="mm-main" data-c="ev"><span class="l-lg"></span><span class="l-sm"></span></button><button type="button" class="mm-more" data-dd="ev" aria-expanded="false" aria-label="Change what the map shows">' + MM_CAR + '</button></span>' +
+    '<span class="mm-split" data-s="dig"><button type="button" class="mm-main" data-c="dig"><span class="mm-k">' + KIND_SVG.dig + '</span><span class="mm-dl"></span></button><button type="button" class="mm-more" data-dd="dig" aria-expanded="false" aria-label="Archaeology, locations or paintings">' + MM_CAR + '</button></span>' +
+    '<button type="button" class="mm-dd" data-dd="stories" aria-expanded="false">' + MM_SVG_STORY + 'Stories' + MM_CAR + '</button>' +
+    '<span class="mm-sp"></span><button type="button" class="mm-tt" data-tt="1"><span class="tt-off"><span class="l-lg">Through time</span><span class="l-sm">Time</span></span><span class="tt-on">&lsaquo; Places</span></button>';
+  const jr = !!document.querySelector('#screen-map .map-wrap.jr-on'), story = !!mapActiveStory();
+  const act = (story || jr) ? 'stories' : mapChip === 'dig' ? 'dig' : 'ev';
+  const ev = box.querySelector('[data-s="ev"]'), [lg, sm] = mapEvLabel();
+  ev.querySelector('.l-lg').textContent = lg; ev.querySelector('.l-sm').textContent = sm; ev.classList.toggle('on', act === 'ev');
+  const dg = box.querySelector('[data-s="dig"]');
+  dg.querySelector('.mm-dl').textContent = MAP_DIG[mapDigK].n; dg.querySelector('.mm-k').innerHTML = KIND_SVG[mapDigK]; dg.classList.toggle('on', act === 'dig');
+  dg.style.setProperty('--kc', MAP_KINDS[mapDigK].color);
   const sb = box.querySelector('[data-dd="stories"]'); if (sb) sb.classList.toggle('on', act === 'stories');
-  const ob = box.querySelector('[data-dd="opts"]'); if (ob) ob.classList.toggle('on', mapKind !== 'all' || mapPins === 'dots' || mapEra !== 'off' || mapLook !== 'painted');
 }
+// c: 'ev' (Everything as last set), 'all' | 'ot' | 'nt' (a Testament), or 'dig' (the Archaeology button as last set)
 async function mapSetChip(c) {
   mapMenuClose();
   try { if (window.Journeys) Journeys.stop(); } catch (e) { /* ignore */ }
-  // r364: Life of Jesus shows the Gospel moments with no route drawn; Paul keeps his route (both now live under Stories)
-  mapChip = c === 'dig' ? 'dig' : c === 'jesus' ? 'jesus' : c === 'paul' ? 'story' : 'all';
-  mapStory = c === 'paul' ? 'paul' : '';
-  mapF = { tst: c === 'ot' ? 'OT' : c === 'nt' ? 'NT' : 'all', book: 'all', chapter: 'all', from: 1, to: mapMaxI };
-  if (c === 'dig') mapKind = 'dig'; else if (mapKind === 'dig' && c !== 'all') mapKind = 'all';
-  try { localStorage.setItem('foreverMapStory', mapStory); } catch (e) { /* ignore */ }
+  const card = document.getElementById('mapCard'); if (card && card.dataset.ask) { card.hidden = true; card.dataset.ask = ''; }
+  if (mapWalk) { mapWalk = null; if (card) { card.hidden = true; card.classList.remove('walking'); } }
+  mapStory = ''; try { localStorage.setItem('foreverMapStory', ''); } catch (e) { /* ignore */ }
+  if (c === 'dig') { mapChip = 'dig'; mapKind = mapDigK; mapF = { tst: 'all', book: 'all', chapter: 'all', from: 1, to: mapMaxI }; }
+  else {
+    mapChip = 'all'; if (mapKind !== 'all' && MAP_DIG[mapKind]) mapKind = 'all';
+    const last = mapSetChip.last || { tst: 'all', book: 'all', chapter: 'all' };
+    const t = c === 'ot' ? { tst: 'OT', book: 'all', chapter: 'all' } : c === 'nt' ? { tst: 'NT', book: 'all', chapter: 'all' } : c === 'all' ? { tst: 'all', book: 'all', chapter: 'all' } : last;
+    mapF = { tst: t.tst, book: t.book, chapter: t.chapter, from: 1, to: mapMaxI };
+    mapSetChip.last = { tst: mapF.tst, book: mapF.book, chapter: mapF.chapter };
+  }
   mapStripClose();
-  await applyMapFilters(!['all', 'nt', 'ot'].includes(c));   // r366: Highlights, New Testament and Old Testament leave the camera where it is
+  await applyMapFilters(mapF.book !== 'all');   // the camera stays put unless a book is picked
   mapChipsDraw();
 }
-// the two drop-down panels: Stories and Map options (only one open at a time)
+async function mapSetBook(book, chapter) {
+  try { Journeys.stop(); } catch (e) { /* ignore */ }
+  mapStory = ''; mapChip = 'all'; if (mapKind !== 'all' && MAP_DIG[mapKind]) mapKind = 'all';
+  mapF = { tst: 'all', book: book || 'all', chapter: chapter || 'all', from: 1, to: mapMaxI };
+  mapSetChip.last = { tst: mapF.tst, book: mapF.book, chapter: mapF.chapter };
+  await applyMapFilters(mapF.book !== 'all'); mapChipsDraw();
+}
+// the drop-down panels (only one open at a time)
 function mapMenuClose(except) {
-  if (except !== 'stories') { const sp = document.getElementById('mapStoriesPanel'); if (sp) sp.hidden = true; }
-  if (except !== 'opts') { const fp = document.getElementById('mapFilters'); if (fp && !fp.hidden) mapFiltOpen(false); }
+  ['ev', 'dig', 'stories'].forEach(k => { if (except !== k) { const p = document.getElementById('mm-' + k); if (p) p.hidden = true; } });
+  if (except !== 'gear') mapGearOpen(false);
   document.querySelectorAll('#mapChips [data-dd]').forEach(b => b.setAttribute('aria-expanded', String(b.dataset.dd === except)));
 }
-async function mapStoriesOpen() {
-  const p = document.getElementById('mapStoriesPanel'); if (!p) return;
+function mapPanelAt(p, btn) {
+  const wrap = p.parentElement, r = btn.closest('.mm-split, .mm-dd').getBoundingClientRect(), w = wrap.getBoundingClientRect();
+  p.style.left = Math.max(10, Math.min(r.left - w.left, w.width - p.offsetWidth - 10)) + 'px';
+}
+function mapEvOpen(btn) {
+  const p = document.getElementById('mm-ev'); if (!p) return;
+  if (!p.hidden) { mapMenuClose(); return; }
+  mapMenuClose('ev');
+  const on = mapChip !== 'dig' && !mapActiveStory() && !document.querySelector('#screen-map .map-wrap.jr-on');
+  const books = (typeof manifest !== 'undefined' && manifest.books) ? manifest.books : [];
+  const bk = books.find(b => b.slug === mapF.book);
+  const opt = (c, n, d, sel) => `<button type="button" class="mm-row mm-pick${sel ? ' on' : ''}" data-c="${c}"><span><b>${n}</b><em>${d}</em></span></button>`;
+  p.innerHTML = `<div class="mf-head"><b>What the map shows</b><button type="button" class="mf-x" aria-label="Close">&times;</button></div><div class="mf-body">
+    ${opt('all', 'Everything', 'Every place in the Bible', on && mapF.book === 'all' && mapF.tst === 'all')}
+    ${opt('ot', 'Old Testament', 'Genesis to Malachi', on && mapF.book === 'all' && mapF.tst === 'OT')}
+    ${opt('nt', 'New Testament', 'Matthew to Revelation', on && mapF.book === 'all' && mapF.tst === 'NT')}
+    <p class="mm-h">Or one book</p>
+    <select class="map-sel mm-sel" id="mmBook" aria-label="Book"><option value="all">Choose a book</option>${books.map(b => `<option value="${b.slug}"${b.slug === mapF.book ? ' selected' : ''}>${escHtml(b.name)}</option>`).join('')}</select>
+    <select class="map-sel mm-sel" id="mmChap" aria-label="Chapter"${bk ? '' : ' hidden'}><option value="all">All chapters</option>${bk ? bk.availableChapters.map(n => `<option value="${n}"${String(n) === String(mapF.chapter) ? ' selected' : ''}>Chapter ${n}</option>`).join('') : ''}</select></div>`;
+  p.hidden = false; mapPanelAt(p, btn);
+}
+function mapDigOpen(btn) {
+  const p = document.getElementById('mm-dig'); if (!p) return;
+  if (!p.hidden) { mapMenuClose(); return; }
+  mapMenuClose('dig');
+  p.innerHTML = `<div class="mf-head"><b>Pictures on the map</b><button type="button" class="mf-x" aria-label="Close">&times;</button></div><div class="mf-body">` +
+    Object.keys(MAP_DIG).map(k => `<button type="button" class="mm-row mm-pick${mapChip === 'dig' && mapDigK === k ? ' on' : ''}" data-k="${k}" style="--kc:${MAP_KINDS[k].color}"><span class="mm-ki">${KIND_SVG[k]}</span><span><b>${MAP_DIG[k].n}</b><em>${MAP_DIG[k].d}</em></span></button>`).join('') +
+    `<p class="mm-foot">Only the places with that kind of picture are shown.</p></div>`;
+  p.hidden = false; mapPanelAt(p, btn);
+}
+async function mapStoriesOpen(btn) {
+  const p = document.getElementById('mm-stories'); if (!p) return;
   if (!p.hidden) { mapMenuClose(); return; }
   mapMenuClose('stories');
   if (!mapJrCache) { try { mapJrCache = await fetchJSON('data/journeys.json'); } catch (e) { mapJrCache = []; } }
@@ -5937,50 +6021,106 @@ async function mapStoriesOpen() {
   const grp = g => `<div class="mm-g"><p class="mm-gh">${escHtml(g.n)}</p>` +
     (g.st ? `<button type="button" class="mm-row whole${cur && cur.id === g.st ? ' on' : ''}" data-st="${g.st}" style="--c:${(MAP_STORIES.find(x => x.id === g.st) || {}).color || '#8a6d0b'}"><i></i><span><b>${escHtml(g.whole)}</b></span></button><div class="mm-sub">` : '<div class="mm-sub">') +
     g.ids.map(id => row(J[id])).join('') + '</div></div>';
-  const books = (typeof manifest !== 'undefined' && manifest.books) ? manifest.books : [];
-  const bk = books.find(b => b.slug === mapF.book);
   p.innerHTML = `<div class="mf-head"><b>Stories</b><button type="button" class="mf-x" aria-label="Close stories">&times;</button></div><div class="mf-body">
-    <p class="mm-h">Journeys</p>${MAP_JR_GROUPS.map(grp).join('')}
-    <p class="mm-h">By book of the Bible</p>
-    <select class="map-sel mm-sel" id="mmBook" aria-label="Book"><option value="all">Choose a book</option>${books.map(b => `<option value="${b.slug}"${b.slug === mapF.book ? ' selected' : ''}>${escHtml(b.name)}</option>`).join('')}</select>
-    <select class="map-sel mm-sel" id="mmChap" aria-label="Chapter"${bk ? '' : ' hidden'}><option value="all">All chapters</option>${bk ? bk.availableChapters.map(n => `<option value="${n}"${String(n) === String(mapF.chapter) ? ' selected' : ''}>Chapter ${n}</option>`).join('') : ''}</select>
+    ${MAP_JR_GROUPS.map(grp).join('')}
     <p class="mm-foot">Places are named in the Bible; the roads between them are drawn as simple curves, not exact routes.</p></div>`;
-  p.hidden = false;
+  p.hidden = false; mapPanelAt(p, btn);
+}
+// ----- r368: the gear (bottom right) holds the map's settings -----
+const MAP_OPT = { names: 'on', size: 'm', motion: 'on' };
+try { Object.assign(MAP_OPT, JSON.parse(localStorage.getItem('foreverMapOpt') || '{}')); } catch (e) { /* ignore */ }
+function mapOptApply() {
+  const bm = document.getElementById('bigMap'); if (!bm) return;
+  bm.classList.toggle('no-names', MAP_OPT.names === 'off');
+  bm.dataset.psize = MAP_OPT.size;
+  bm.classList.toggle('no-motion', MAP_OPT.motion === 'off');
+  document.querySelectorAll('#mapGearSecs [data-o]').forEach(b => b.classList.toggle('on', MAP_OPT[b.dataset.o] === b.dataset.v));
+}
+function mapGearOpen(on) {
+  const p = document.getElementById('mapFilters'), g = document.getElementById('mapGear'); if (!p || !g) return;
+  if (on) {
+    mapMenuClose('gear');
+    const wrap = p.parentElement.getBoundingClientRect(), r = g.getBoundingClientRect();
+    p.style.bottom = Math.max(10, wrap.bottom - r.top + 8) + 'px';
+    p.style.right = Math.max(10, wrap.right - r.right) + 'px';
+  }
+  g.classList.toggle('on', !!on); g.setAttribute('aria-expanded', String(!!on));
+  if (!!on === !p.hidden) return;
+  mapFiltOpen(!!on);
+}
+function mapGearInit(wrap) {
+  const fp = document.getElementById('mapFilters'); if (!fp) return;
+  wrap.appendChild(fp); fp.classList.add('mm-panel', 'mm-gearp'); fp.setAttribute('aria-label', 'Map settings');
+  const hb = fp.querySelector('.mf-head b'); if (hb) hb.textContent = 'Map settings';
+  ['mfStory', 'mfTime', 'mfBible'].forEach(id => { const el = document.getElementById(id); if (el) el.hidden = true; });
+  ['mfPhotos', 'mfLook', 'mfBorders'].forEach(id => { const el = document.getElementById(id); if (el) el.classList.add('open'); });
+  const er = document.getElementById('mapEraRow'); if (er) er.hidden = false;
+  const lg = document.getElementById('mapLegend'); if (lg) lg.style.display = 'none';
+  const ph = document.querySelector('#mfPhotos h4'); if (ph) ph.innerHTML = 'Pins <span>photos or plain dots</span>';
+  const seg = (o, opts) => `<div class="map-seg">${opts.map(([v, n]) => `<button type="button" data-o="${o}" data-v="${v}">${n}</button>`).join('')}</div>`;
+  const extra = document.createElement('div'); extra.id = 'mapGearSecs';
+  extra.innerHTML = `<section class="mf-sec open"><h4>Pin size</h4>${seg('size', [['s', 'Smaller'], ['m', 'Normal'], ['l', 'Larger']])}</section>
+    <section class="mf-sec open"><h4>Region names <span>the big faded names</span></h4>${seg('names', [['on', 'Show'], ['off', 'Hide']])}</section>
+    <section class="mf-sec open"><h4>Animations</h4>${seg('motion', [['on', 'On'], ['off', 'Off']])}</section>`;
+  const body = fp.querySelector('.mf-body'), look = document.getElementById('mfLook');
+  body.insertBefore(extra, look);
+  extra.addEventListener('click', ev => {
+    const b = ev.target.closest('[data-o]'); if (!b) return;
+    MAP_OPT[b.dataset.o] = b.dataset.v;
+    try { localStorage.setItem('foreverMapOpt', JSON.stringify(MAP_OPT)); } catch (e) { /* ignore */ }
+    mapOptApply();
+    if (b.dataset.o === 'size') { mapLevelsFor = null; renderMarkers(); }
+    if (b.dataset.o === 'names') renderPlaceLabels();
+  });
+  const fr = document.getElementById('mapFReset'); if (fr) fr.hidden = true;
+  const fc = document.getElementById('mapFClose'); if (fc) fc.addEventListener('click', () => mapGearOpen(false));
+  // the gear: a map control in the bottom right corner, just above the credits button
+  const ctl = { onAdd() { const d = document.createElement('div'); d.className = 'maplibregl-ctrl maplibregl-ctrl-group mm-gearc';
+    d.innerHTML = '<button type="button" id="mapGear" aria-label="Map settings" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15.2a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M19.4 13.5a7.6 7.6 0 0 0 0-3l2-1.6-2-3.4-2.4 1a7.5 7.5 0 0 0-2.6-1.5L14 2.5h-4l-.4 2.5A7.5 7.5 0 0 0 7 6.5l-2.4-1-2 3.4 2 1.6a7.6 7.6 0 0 0 0 3l-2 1.6 2 3.4 2.4-1a7.5 7.5 0 0 0 2.6 1.5l.4 2.5h4l.4-2.5a7.5 7.5 0 0 0 2.6-1.5l2.4 1 2-3.4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></button>';
+    d.querySelector('button').addEventListener('click', ev => { ev.stopPropagation(); mapGearOpen(fp.hidden); });
+    return d; }, onRemove() {} };
+  const add = () => { if (mapMain && !document.getElementById('mapGear')) mapMain.addControl(ctl, 'bottom-right'); };
+  if (mapMain) add(); else { const t = setInterval(() => { if (mapMain) { clearInterval(t); add(); } }, 200); }
+  mapOptApply();
 }
 function mapChipsInit() {
   const wrap = document.querySelector('#screen-map .map-wrap'); if (!wrap || document.getElementById('mapChips')) return;
   const box = document.createElement('div'); box.className = 'map-chips mm-bar'; box.id = 'mapChips'; box.setAttribute('role', 'toolbar'); box.setAttribute('aria-label', 'Map menu');
   wrap.appendChild(box);
-  const sp = document.createElement('div'); sp.className = 'map-fpanel mm-panel'; sp.id = 'mapStoriesPanel'; sp.hidden = true; sp.setAttribute('role', 'dialog'); sp.setAttribute('aria-label', 'Stories');
-  wrap.appendChild(sp);
-  // Map options: the old Filters panel moves up under the bar and keeps only pins, map look and the overlay
-  const fp = document.getElementById('mapFilters');
-  if (fp) {
-    wrap.appendChild(fp); fp.classList.add('mm-panel', 'mm-opts'); fp.setAttribute('aria-label', 'Map options');
-    const hb = fp.querySelector('.mf-head b'); if (hb) hb.textContent = 'Map options';
-    ['mfStory', 'mfTime', 'mfBible'].forEach(id => { const el = document.getElementById(id); if (el) el.hidden = true; });
-    ['mfPhotos', 'mfLook', 'mfBorders'].forEach(id => { const el = document.getElementById(id); if (el) el.classList.add('open'); });
-    const er = document.getElementById('mapEraRow'); if (er) er.hidden = false;
-  }
+  ['ev', 'dig', 'stories'].forEach(k => {
+    const sp = document.createElement('div'); sp.className = 'map-fpanel mm-panel'; sp.id = 'mm-' + k; sp.hidden = true; sp.setAttribute('role', 'dialog');
+    sp.setAttribute('aria-label', k === 'ev' ? 'What the map shows' : k === 'dig' ? 'Pictures on the map' : 'Stories');
+    wrap.appendChild(sp);
+    sp.addEventListener('click', ev => { if (ev.target.closest('.mf-x')) mapMenuClose(); });
+  });
+  mapGearInit(wrap);
   box.addEventListener('click', ev => {
     const b = ev.target.closest('button'); if (!b) return;
-    if (b.dataset.c) { mapSetChip(b.dataset.c); return; }
+    if (b.dataset.c) { if (b.dataset.c === 'ev' && b.parentElement.classList.contains('on')) { mapEvOpen(b); return; } if (b.dataset.c === 'dig' && b.parentElement.classList.contains('on')) { mapDigOpen(b); return; } mapSetChip(b.dataset.c); return; }
     if (b.dataset.tt) { mapMenuClose(); try { MapTime.set(!MapTime.on()); } catch (e) { /* ignore */ } return; }
-    if (b.dataset.dd === 'stories') { mapStoriesOpen(); return; }
-    if (b.dataset.dd === 'opts') { const was = fp && !fp.hidden; mapMenuClose(was ? undefined : 'opts'); if (!was) mapFiltOpen(true); return; }
+    if (b.dataset.dd === 'ev') { mapEvOpen(b); return; }
+    if (b.dataset.dd === 'dig') { mapDigOpen(b); return; }
+    if (b.dataset.dd === 'stories') { mapStoriesOpen(b); return; }
   });
-  sp.addEventListener('click', ev => {
-    if (ev.target.closest('.mf-x')) { mapMenuClose(); return; }
+  const pe = document.getElementById('mm-ev'), pd = document.getElementById('mm-dig'), ps = document.getElementById('mm-stories');
+  pe.addEventListener('click', ev => { const b = ev.target.closest('[data-c]'); if (b) mapSetChip(b.dataset.c); });
+  pe.addEventListener('change', ev => {
+    if (ev.target.id === 'mmBook') mapSetBook(ev.target.value, 'all').then(() => { const c = document.getElementById('mmChap'); const bk = manifest.books.find(b => b.slug === mapF.book); if (c) { c.hidden = !bk; c.innerHTML = '<option value="all">All chapters</option>' + (bk ? bk.availableChapters.map(n => `<option value="${n}">Chapter ${n}</option>`).join('') : ''); } });
+    else if (ev.target.id === 'mmChap') mapSetBook(mapF.book, ev.target.value);
+  });
+  pd.addEventListener('click', ev => { const b = ev.target.closest('[data-k]'); if (!b) return; mapDigK = b.dataset.k; try { localStorage.setItem('foreverMapDig', mapDigK); } catch (e) { /* ignore */ } mapSetChip('dig'); });
+  ps.addEventListener('click', ev => {
     const j = ev.target.closest('[data-j]'), st = ev.target.closest('[data-st]');
-    if (j) { mapMenuClose(); mapStory = ''; mapChip = 'all'; mapF.book = 'all'; mapF.chapter = 'all'; applyMapFilters(false).then(() => { try { Journeys.start(j.dataset.j); } catch (e) { /* ignore */ } setTimeout(mapChipsDraw, 300); }); return; }
-    if (st) { mapMenuClose(); try { Journeys.stop(); } catch (e) { /* ignore */ } mapChip = 'story'; mapStory = st.dataset.st; mapF = { tst: 'all', book: 'all', chapter: 'all', from: 1, to: mapMaxI }; try { localStorage.setItem('foreverMapStory', mapStory); } catch (e) { /* ignore */ } applyMapFilters(true).then(mapChipsDraw); }
-  });
-  sp.addEventListener('change', ev => {
-    if (ev.target.id === 'mmBook') { try { Journeys.stop(); } catch (e) { /* ignore */ } mapStory = ''; mapChip = 'all'; mapF.tst = 'all'; mapF.book = ev.target.value; mapF.chapter = 'all'; applyMapFilters(true).then(() => { mapChipsDraw(); const c = document.getElementById('mmChap'); const bk = manifest.books.find(b => b.slug === mapF.book); if (c) { c.hidden = !bk; c.innerHTML = '<option value="all">All chapters</option>' + (bk ? bk.availableChapters.map(n => `<option value="${n}">Chapter ${n}</option>`).join('') : ''); } }); }
-    else if (ev.target.id === 'mmChap') { mapF.chapter = ev.target.value; applyMapFilters(true).then(mapChipsDraw); }
+    if (j) { mapMenuClose(); mapStory = ''; mapChip = 'all'; mapKind = 'all'; mapF = { tst: 'all', book: 'all', chapter: 'all', from: 1, to: mapMaxI }; applyMapFilters(false).then(() => { try { Journeys.start(j.dataset.j); } catch (e) { /* ignore */ } setTimeout(mapChipsDraw, 300); }); return; }
+    if (st) {
+      mapMenuClose(); try { Journeys.stop(); } catch (e) { /* ignore */ }
+      mapChip = 'story'; mapStory = st.dataset.st; mapKind = 'all'; mapF = { tst: 'all', book: 'all', chapter: 'all', from: 1, to: mapMaxI };
+      try { localStorage.setItem('foreverMapStory', mapStory); } catch (e) { /* ignore */ }
+      applyMapFilters(true).then(() => { mapChipsDraw(); if (mapActiveStory() && mapStoryAll().length > 1) walkAsk(); });   // r368: full story or the short version?
+    }
   });
   // a tap on the map closes an open menu
-  document.getElementById('bigMap').addEventListener('pointerdown', () => { const o = document.getElementById('mapStoriesPanel'); if (o && !o.hidden) mapMenuClose(); }, true);
+  document.getElementById('bigMap').addEventListener('pointerdown', ev => { if (ev.target.closest('.mm-gearc')) return; if (document.querySelector('#screen-map .mm-panel:not([hidden])')) mapMenuClose(); }, true);
   const st = document.createElement('div'); st.className = 'map-strip'; st.id = 'mapStrip'; st.hidden = true;
   wrap.appendChild(st);
   mapChipsDraw();
@@ -6273,6 +6413,7 @@ function buildMainMap(style) {
     fetch('data/regions.json').then(r => (r.ok ? r.json() : null)).then(d => { if (d && mapMain) { try { addRegionLayers(d); } catch (e) { /* borders optional */ } } }).catch(() => {});
     applyMapFilters(true);
     mapMain.on('moveend', renderMarkers);
+    mapMain.on('zoom', mapAtlasScale);   // r368: the atlas names grow and shrink with the map, frame by frame
     mapMain.on('click', () => { if (mapWalk) return; const ask = document.getElementById('mapCard').dataset.ask; if (ask) { document.getElementById('mapCard').dataset.ask = ''; } document.getElementById('mapCard').hidden = true; setMapSel(null); mapFiltOpen(false); });
   };
   // style.load fires as soon as the style itself is ready, so a blocked terrain/elevation tile can never keep the map from starting
@@ -6354,8 +6495,15 @@ let mapWalk = null; // { mode: 'full' | 'short', seq: [events], k: index of the 
 function walkSeq(mode) {
   const cur = mapActiveStory(), all = mapStoryAll();
   const list = cur && (mode === 'short' ? cur.short : cur.key);
-  if (list) { const keys = new Set(list), sel = all.filter(e => keys.has(e.i)); if (sel.length >= 2) return sel; }
-  return all;
+  let seq = all;
+  if (list) { const keys = new Set(list), sel = all.filter(e => keys.has(e.i)); if (sel.length >= 2) seq = sel; }
+  return mode === 'short' ? walkThin(seq, 10) : seq;   // r368: the short version is never more than 10 stops
+}
+// keep n stops spread evenly through the story, always the first and the last
+function walkThin(list, n) {
+  if (list.length <= n) return list;
+  const out = []; for (let i = 0; i < n; i++) out.push(list[Math.round(i * (list.length - 1) / (n - 1))]);
+  return out;
 }
 // asked right after a story is picked, while every picture and the whole path are still showing
 function walkAsk() {
@@ -6632,13 +6780,13 @@ const TOUR_MAP = [
     b: 'Each pin is a place from the Bible. Tap one to see its photos and the verses set there. Drag and pinch to move around. Go ahead and try it.' },
   { m: 2, t: 'The menu', target: '#mapChips', pos: 'right', side: true, col: true, free: true, explore: true, next: 'Next', hint: 'Try a button, then tap Next',
     enter: () => { try { mapMenuClose(); } catch (e) {} },
-    b: 'One bar across the top. <b>Highlights</b> shows the best-known places; <b>New Testament</b> and <b>Old Testament</b> show only theirs. <b>Through time</b> turns the map into a walk through the eras.' },
-  { m: 3, t: 'Stories', target: '#mapStoriesPanel', pos: 'right', side: true, col: true, free: true, explore: true, next: 'Next', hint: 'Try a journey, then tap Next',
-    enter: () => { try { const p = document.getElementById('mapStoriesPanel'); if (p && p.hidden) mapStoriesOpen(); } catch (e) {} },
-    b: '<b>Stories</b> draws journeys: the whole life of Jesus or Paul, or one journey at a time. Below them, pick a book of the Bible (and a chapter) to see only its places.' },
-  { m: 4, t: 'Map options', target: '#mapFilters', pos: 'right', side: true, col: true, free: true, explore: true, next: 'Next', hint: 'Try it, then tap Next',
-    enter: () => { try { mapMenuClose('opts'); mapFiltOpen(true); } catch (e) {} },
-    b: 'Photos or plain dots for the pins (and which kind of picture comes first), the painted or classic map, and the political overlay: who ruled where.' },
+    b: 'One bar across the top. <b>Everything</b> shows every place; its little arrow switches to the Old or New Testament, or one book. <b>Archaeology</b> shows only places with that kind of picture; its arrow switches to <b>Locations</b> (the places today) or <b>Paintings</b>. <b>Through time</b> turns the map into a walk through the eras.' },
+  { m: 3, t: 'Stories', target: '#mm-stories', pos: 'right', side: true, col: true, free: true, explore: true, next: 'Next', hint: 'Try a journey, then tap Next',
+    enter: () => { try { const p = document.getElementById('mm-stories'); if (p && p.hidden) mapStoriesOpen(document.querySelector('#mapChips [data-dd="stories"]')); } catch (e) {} },
+    b: '<b>Stories</b> draws journeys: the whole life of Jesus or Paul, or one journey at a time. Pick one, then go through the full story or a short version of 10 stops or fewer.' },
+  { m: 4, t: 'Map settings', target: '#mapFilters', pos: 'right', side: true, col: true, free: true, explore: true, next: 'Next', hint: 'Try it, then tap Next',
+    enter: () => { try { mapGearOpen(true); } catch (e) {} },
+    b: 'The gear in the bottom corner holds the settings: photos or dots, pin size, the big region names, animations, the painted or classic map, and the political overlay: who ruled where.' },
   { m: 5, t: 'List', target: '#mapListBtn', pos: 'right', side: true, col: true, free: true, explore: true, next: 'Continue the tour', hint: 'Tap Continue when ready',
     enter: () => { try { mapMenuClose(); } catch (e) {} },
     leave: () => { try { mapMenuClose(); mapResetFilters(); } catch (e) {} },
