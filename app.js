@@ -5606,6 +5606,8 @@ function renderPlaceLabels() {
 // map (as if printed on it), never move aside for pins and never jump; they fade in when big enough to read and fade out
 // when too big. zr: the zoom at which the letters are 20px (default: half a step past where the name first shows).
 function mapAtlasOne(pl, z) {
+  if (pl.rec) { pl.rec.remove(); pl.rec = null; }   // r369: retired; the printed names (mapInkPlace) and the bottom bar took over
+  return;
   const off = (typeof mapEra !== 'undefined' && mapEra === 'tribes' && pl.kind === 'r') || (typeof MAP_OPT !== 'undefined' && MAP_OPT.names === 'off');
   const zr = pl.st.zr != null ? pl.st.zr : pl.z0 + 0.5, px = 20 * Math.pow(2, z - zr);
   const o = off ? 0 : Math.max(0, Math.min(1, (px - 12) / 4)) * Math.max(0, Math.min(1, (66 - px) / 14));
@@ -5622,6 +5624,148 @@ function mapAtlasScale() {
   if (!mapMain || !mapMainReady) return;
   const z = mapMain.getZoom();
   MAP_PLACES.forEach(pl => { if (pl.kind !== 'c') mapAtlasOne(pl, z); });
+}
+
+// ----- r369: where you are -----
+// 1. soft colour washes for the regions of Jesus' day (painted into the map as one blurred picture, so the edges are soft)
+// 2. the bottom bar names the region in the middle of the screen
+// 3. optional (gear): region names printed faintly into the map, inside their own region, turned to fit, never over a pin,
+//    a pin's name or another region's name; a name stays put while it still fits
+const MAP_TINT = { Judea: '#c2603f', Samaria: '#b88a3a', Idumea: '#a8745a', Galilee: '#4f9a6a', Perea: '#5f9a8c', Philip: '#8a8a3a' };
+const MAP_REG_LABEL = { Judea: 'Judea', Samaria: 'Samaria', Idumea: 'Idumea', Galilee: 'Galilee', Perea: 'Perea', Philip: 'Iturea', Syria: 'Syria', Nabataea: 'Nabataea' };
+function mapRegPolys() {
+  if (!mapRegionsData) return [];
+  const era = mapEra !== 'off' ? mapEra : 'ministry';
+  return mapRegionsData.features.filter(f => f.properties.era === era && f.properties.role === 'area' && f.geometry.type === 'Polygon' && f.properties.name !== 'Coast');
+}
+function mapRegLabel(f) { return f.properties.era === 'ministry' ? (MAP_REG_LABEL[f.properties.name] || f.properties.name) : f.properties.name; }
+function mapInPoly(p, poly) { let c = false; for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) { const a = poly[i], b = poly[j]; if ((a[1] > p[1]) !== (b[1] > p[1]) && p[0] < (b[0] - a[0]) * (p[1] - a[1]) / (b[1] - a[1]) + a[0]) c = !c; } return c; }
+// 1. tints
+function mapTintAdd() {
+  if (!mapMain || !mapRegionsData || mapMain.getSource('reg-tint')) return;
+  const polys = mapRegionsData.features.filter(f => f.properties.era === 'ministry' && MAP_TINT[f.properties.name] && f.geometry.type === 'Polygon');
+  if (!polys.length) return;
+  let lo0 = 999, lo1 = -999, la0 = 999, la1 = -999;
+  polys.forEach(f => f.geometry.coordinates[0].forEach(([x, y]) => { lo0 = Math.min(lo0, x); lo1 = Math.max(lo1, x); la0 = Math.min(la0, y); la1 = Math.max(la1, y); }));
+  lo0 -= 0.3; lo1 += 0.3; la0 -= 0.3; la1 += 0.3;
+  const my = la => Math.log(Math.tan(Math.PI / 4 + la * Math.PI / 360));
+  const W = 900, H = Math.round(W * (my(la1) - my(la0)) / ((lo1 - lo0) * Math.PI / 180));
+  const c1 = document.createElement('canvas'); c1.width = W; c1.height = H; const g = c1.getContext('2d');
+  const px = ([x, y]) => [(x - lo0) / (lo1 - lo0) * W, (my(la1) - my(y)) / (my(la1) - my(la0)) * H];
+  polys.forEach(f => { g.beginPath(); f.geometry.coordinates[0].forEach((p, k) => { const q = px(p); k ? g.lineTo(q[0], q[1]) : g.moveTo(q[0], q[1]); }); g.closePath(); g.fillStyle = MAP_TINT[f.properties.name]; g.fill(); });
+  const c2 = document.createElement('canvas'); c2.width = W; c2.height = H; const g2 = c2.getContext('2d');
+  g2.filter = 'blur(9px)'; g2.drawImage(c1, 0, 0);
+  const ls = mapMain.getStyle().layers || [], before = mapMain.getLayer('reg-fill') ? 'reg-fill' : ((ls.find(l => l.type === 'symbol') || {}).id);
+  mapMain.addSource('reg-tint', { type: 'image', url: c2.toDataURL('image/png'), coordinates: [[lo0, la1], [lo1, la1], [lo1, la0], [lo0, la0]] });
+  mapMain.addLayer({ id: 'reg-tint', type: 'raster', source: 'reg-tint', paint: { 'raster-opacity': 0.24, 'raster-fade-duration': 0, 'raster-resampling': 'linear' } }, before);
+  mapTintApply();
+}
+function mapTintApply() {
+  if (!mapMain || !mapMain.getLayer('reg-tint')) return;
+  const on = MAP_OPT.tints !== 'off' && mapEra === 'off';   // the political overlay brings its own colours
+  mapMain.setLayoutProperty('reg-tint', 'visibility', on ? 'visible' : 'none');
+}
+// 2. the region in the middle of the screen
+function mapWhereName() {
+  if (!mapMain) return '';
+  const c = mapMain.getCenter(), p = [c.lng, c.lat], z = mapMain.getZoom();
+  if (z >= 5.2) { const f = mapRegPolys().find(f => mapInPoly(p, f.geometry.coordinates[0])); if (f) return mapRegLabel(f); }
+  const cp = mapMain.project(c), cont = mapMain.getContainer(), lim = Math.hypot(cont.clientWidth, cont.clientHeight) * 0.3;
+  let best = null, bd = 1e9;
+  MAP_PLACES.forEach(pl => {
+    if (pl.kind === 'c' || z < pl.z0 - 0.5 || z > pl.z1 + 0.5) return;
+    if (mapEra === 'tribes' && pl.kind === 'r') return;
+    const q = mapMain.project([pl.ln, pl.la]), d = Math.hypot(q.x - cp.x, q.y - cp.y) * (pl.kind === 'w' ? 1.25 : 1);
+    if (d < bd) { bd = d; best = pl; }
+  });
+  return best && bd < lim ? best.name : '';
+}
+function mapWhereDraw() {
+  const el = document.getElementById('mapWhere'); if (!el) return;
+  const n = mapWhereName();
+  if (el.textContent === n) return;
+  el.classList.add('swap');
+  setTimeout(() => { el.textContent = n; el.hidden = !n; el.classList.remove('swap'); }, mapReduceMotion() ? 0 : 140);
+}
+// 3. printed names
+let mapInkSvg = null, mapInkPrev = {}, mapInkDrawn = [];
+const mapInkCv = document.createElement('canvas').getContext('2d');
+function mapInkW(t, px, sp, it) { mapInkCv.font = (it ? 'italic ' : '') + '400 ' + px + "px Cardo, Georgia, serif"; return mapInkCv.measureText(t).width + t.length * px * sp; }
+function mapInkBlocks(cr) {
+  const out = [], add = r => { if (r && r.width) out.push([r.left - cr.left - 5, r.top - cr.top - 4, r.right - cr.left + 5, r.bottom - cr.top + 4]); };
+  mapMarkers.forEach(rec => {
+    if (!rec.el.classList.contains('pp-wrap') || rec.el.classList.contains('shrink')) return;
+    const pin = rec.el.querySelector('.pp'); const q = mapMain.project(rec.c), h = (pin ? pin.offsetWidth : 54) / 2 + 5;
+    out.push([q.x - h, q.y - h, q.x + h, q.y + h]);
+    const lab = rec.el.querySelector('.pm-lab'); if (lab && getComputedStyle(lab).display !== 'none') add(lab.getBoundingClientRect());
+  });
+  document.querySelectorAll('#bigMap .mp-place.c').forEach(el => { if (el.style.display !== 'none') add(el.getBoundingClientRect()); });
+  document.querySelectorAll('#mapChips, .map-top.map-bar, #mapStrip:not([hidden]), #mapCard:not([hidden]), #mapJBar:not([hidden]), .maplibregl-ctrl-group').forEach(el => add(el.getBoundingClientRect()));
+  return out;
+}
+function mapInkPlace() {
+  if (!mapMain || !mapMainReady) return;
+  const on = MAP_OPT.pnames === 'on' && mapEra !== 'tribes';
+  if (!on) { if (mapInkSvg) mapInkSvg.innerHTML = ''; mapInkDrawn = []; return; }
+  if (!mapInkSvg) { mapInkSvg = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); mapInkSvg.setAttribute('class', 'map-ink'); mapMain.getCanvas().after(mapInkSvg); }
+  const cont = mapMain.getContainer(), cr = cont.getBoundingClientRect(), W = cont.clientWidth, H = cont.clientHeight, z = mapMain.getZoom();
+  const taken = mapInkBlocks(cr), items = [], seen = new Set();
+  if (z >= 5.6) mapRegPolys().forEach(f => {
+    const n = mapRegLabel(f), poly = f.geometry.coordinates[0].map(c => { const q = mapMain.project(c); return [q.x, q.y]; });
+    seen.add(n.toUpperCase()); items.push({ key: 'p:' + n, n: n.toUpperCase(), poly, w: 0 });
+  });
+  MAP_PLACES.forEach(pl => {
+    if (pl.kind === 'c' || z < pl.z0 || z > pl.z1 || seen.has(pl.name.toUpperCase())) return;
+    if (mapEra === 'tribes' && pl.kind === 'r') return;
+    seen.add(pl.name.toUpperCase());
+    const zr = pl.st.zr != null ? pl.st.zr : pl.z0 + 0.5, px = Math.max(14, Math.min(28, 20 * Math.pow(2, z - zr))), q = mapMain.project([pl.ln, pl.la]);
+    items.push({ key: 'n:' + pl.name, n: pl.kind === 'w' ? pl.name : pl.name.toUpperCase(), pt: [q.x, q.y], ang: pl.st.a || 0, px, w: pl.kind === 'w' });
+  });
+  const hit = p => p[0] < 4 || p[1] < 4 || p[0] > W - 4 || p[1] > H - 4 || taken.some(b => p[0] > b[0] && p[0] < b[2] && p[1] > b[1] && p[1] < b[3]);
+  const fits = (it, cx, cy, ang, px) => {
+    const sp = it.w ? 0.2 : 0.5, L = mapInkW(it.n, px, sp, it.w), Ht = px * 1.05, rr = ang * Math.PI / 180, ex = Math.cos(rr), ey = Math.sin(rr);
+    for (let s = -0.5; s <= 0.5; s += 0.0625) for (const t of [-0.5, 0, 0.5]) {
+      const p = [cx + ex * s * L - ey * t * Ht, cy + ey * s * L + ex * t * Ht];
+      if (hit(p) || (it.poly && t !== 0 && !mapInPoly(p, it.poly))) return null;
+    }
+    return { cx, cy, ang, px, L, Ht, sp };
+  };
+  const out = [];
+  items.forEach(it => {
+    let best = null; const prev = mapInkPrev[it.key];
+    if (prev) {   // first: where it was, if it still fits
+      const q = mapMain.project(prev.ll), px = Math.max(14, Math.min(it.poly ? 34 : 28, prev.px * Math.pow(2, z - prev.z)));
+      best = fits(it, q.x, q.y, prev.ang, px);
+    }
+    if (!best && it.pt) { for (const [dx, dy] of [[0, 0], [0, -14], [0, 14], [-18, 0], [18, 0]]) { best = fits(it, it.pt[0] + dx, it.pt[1] + dy, it.ang, it.px); if (best) break; } }
+    if (!best && it.poly) {
+      let mx = 0, my = 0; it.poly.forEach(p => { mx += p[0]; my += p[1]; }); mx /= it.poly.length; my /= it.poly.length;
+      let a = 0, b = 0, c = 0; it.poly.forEach(p => { const x = p[0] - mx, y = p[1] - my; a += x * x; b += x * y; c += y * y; });
+      let ang = 0.5 * Math.atan2(2 * b, a - c) * 180 / Math.PI; if (ang > 90) ang -= 180; if (ang < -90) ang += 180; ang = Math.max(-70, Math.min(70, ang));
+      const xs = it.poly.map(p => p[0]), ys = it.poly.map(p => p[1]), x0 = Math.max(0, Math.min(...xs)), x1 = Math.min(W, Math.max(...xs)), y0 = Math.max(0, Math.min(...ys)), y1 = Math.min(H, Math.max(...ys));
+      const step = Math.max(10, Math.min(x1 - x0, y1 - y0) / 9), cand = [];
+      for (let gx = x0; gx <= x1; gx += step) for (let gy = y0; gy <= y1; gy += step) if (mapInPoly([gx, gy], it.poly)) cand.push([gx, gy, Math.hypot(gx - mx, gy - my)]);
+      cand.sort((p, q) => p[2] - q[2]);
+      for (let px = 34; px >= 14 && !best; px -= 2) for (const an of [ang, ang + 12, ang - 12, ang * 0.5, 0]) { if (best) break; for (const [cx, cy] of cand) { best = fits(it, cx, cy, an, px); if (best) break; } }
+    }
+    if (!best) { delete mapInkPrev[it.key]; return; }
+    const rr = best.ang * Math.PI / 180, ex = Math.cos(rr), ey = Math.sin(rr);
+    const cs = [[-.5, -.5], [.5, -.5], [.5, .5], [-.5, .5]].map(([s, t]) => [best.cx + ex * s * best.L - ey * t * best.Ht, best.cy + ey * s * best.L + ex * t * best.Ht]);
+    taken.push([Math.min(...cs.map(p => p[0])), Math.min(...cs.map(p => p[1])), Math.max(...cs.map(p => p[0])), Math.max(...cs.map(p => p[1]))]);
+    const ll = mapMain.unproject([best.cx, best.cy]);
+    mapInkPrev[it.key] = { ll: [ll.lng, ll.lat], ang: best.ang, px: best.px, z };
+    out.push({ ...best, it, ll: [ll.lng, ll.lat], z });
+  });
+  mapInkDrawn = out;
+  mapInkSvg.innerHTML = '<defs><filter id="inkRough" x="-5%" y="-20%" width="110%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="1.5"/></filter></defs>' +
+    out.map((o, k) => `<text data-k="${k}" text-anchor="middle" dy=".34em" filter="url(#inkRough)" class="${o.it.w ? 'w' : 'r'}" style="font-size:${o.px}px;letter-spacing:${o.sp}em">${escHtml(o.it.n)}</text>`).join('');
+  mapInkMove();
+}
+// between placements the names ride along with the map, as if printed on it
+function mapInkMove() {
+  if (!mapInkSvg || !mapInkDrawn.length) return;
+  const z = mapMain.getZoom(), ts = mapInkSvg.querySelectorAll('text');
+  mapInkDrawn.forEach((o, k) => { const q = mapMain.project(o.ll), s = Math.pow(2, z - o.z); if (ts[k]) ts[k].setAttribute('transform', `translate(${q.x.toFixed(1)},${q.y.toFixed(1)}) rotate(${o.ang.toFixed(1)}) scale(${s.toFixed(4)})`); });
 }
 
 // ----- Photo markers: our own light clustering (110 points), DOM markers with round photos -----
@@ -5888,22 +6032,48 @@ function onPlaceTap(ids, name, c) {
   if (evs.length === 1) { mapStripClose(); selectEvent(evs[0], false); return; }
   showPlaceStrip(evs, name, c);
 }
-function showPlaceStrip(evs, name, c) {
+// r369: places with more than 20 moments open on their highlights. Picked by hand for the busiest places (event numbers);
+// anywhere else the moments from the app's key-moment walks come first, then the ones with the most pictures, spread in time.
+const MAP_HL = {
+  jerusalem: [693, 1226, 1286, 1329, 1519, 1426, 12, 83, 92, 102, 104, 113],
+  ephesus: [166, 167, 168, 217, 250, 252, 259, 335, 497, 531],
+  rome: [184, 189, 190, 263, 266, 267, 361, 369, 373, 393],
+  corinth: [164, 195, 196, 199, 202, 207, 208, 210, 227, 231],
+  thessalonica: [161, 304, 305, 308, 316, 317, 318, 320, 325, 331]
+};
+function mapHighlights(evs) {
+  const ids = new Set(evs.map(e => e.i)), cnt = new Map();
+  evs.forEach(e => { const h = mapHubOf(e); if (h) cnt.set(h, (cnt.get(h) || 0) + 1); });
+  let hub = null, hn = 0; cnt.forEach((n, h) => { if (n > hn) { hn = n; hub = h; } });
+  if (hub && hn >= evs.length * 0.6 && MAP_HL[hub.id]) { const got = MAP_HL[hub.id].filter(i => ids.has(i)).map(i => EV_BY_ID[i]); if (got.length >= 5) return got; }
+  const key = new Set(); MAP_STORIES.forEach(st => (st.short || []).forEach(i => key.add(i)));
+  const ranked = evs.map((e, k) => ({ e, k, sc: (key.has(e.i) ? 10 : 0) + Math.min(4, mapImgs(e).length) + ((e.r || []).length > 1 ? 1 : 0) })).sort((a, b) => b.sc - a.sc || a.k - b.k);
+  const pick = [], n = evs.length;
+  ranked.forEach(r => { if (pick.length < 10 && pick.every(p => Math.abs(p.k - r.k) > n / 40)) pick.push(r); });
+  ranked.forEach(r => { if (pick.length < 10 && !pick.includes(r)) pick.push(r); });
+  return pick.sort((a, b) => a.k - b.k).map(r => r.e);
+}
+function showPlaceStrip(evs, name, c, mode) {
   const box = document.getElementById('mapStrip'); if (!box) return;
   evs.sort((a, b) => mapOrderKey(a) - mapOrderKey(b));
-  mapStrip = { ids: evs.map(e => e.i), name, c };
+  const allEvs = evs, many = evs.length > 20;
+  if (many && mode !== 'all') evs = mapHighlights(evs);
+  mapStrip = { ids: allEvs.map(e => e.i), name, c };
   const card = document.getElementById('mapCard'); card.hidden = true; setMapSel(null);
   const story = mapActiveStory();
-  box.innerHTML = `<div class="ms-h"><div><b>${escHtml(name)}</b><span>${evs.length} moments · scroll for more</span></div><button type="button" class="ms-x" aria-label="Close">&times;</button></div>
+  const head = many ? `<span class="ms-tabs" role="tablist"><button type="button" role="tab" data-m="hl" class="${mode !== 'all' ? 'on' : ''}" aria-selected="${mode !== 'all'}">Highlights · ${mapHighlights(allEvs).length}</button><button type="button" role="tab" data-m="all" class="${mode === 'all' ? 'on' : ''}" aria-selected="${mode === 'all'}">All ${allEvs.length}</button></span>`
+    : `<span>${evs.length} moments · scroll for more</span>`;
+  box.innerHTML = `<div class="ms-h"><div><b>${escHtml(name)}</b>${head}</div><button type="button" class="ms-x" aria-label="Close">&times;</button></div>
     <div class="ms-row">${evs.map(e => `<button type="button" class="ms-c" data-i="${e.i}" style="--bc:${MAP_BOOK_COLORS[evPrimaryBook(e)] || '#8a6d0b'}">
       <span class="ms-im">${evThumb(e, 240) || '<i></i>'}${story && typeof e.i === 'number' ? `<em>${mapNo(e)}</em>` : ''}</span>
       <b>${escHtml(e.t)}</b><small>${escHtml(evRefs(e).split(' · ')[0] || '')}</small></button>`).join('')}</div>`;
   box.hidden = false;
   box.querySelector('.ms-row').scrollLeft = 0;
   box.querySelector('.ms-x').addEventListener('click', () => mapStripClose());
+  box.querySelectorAll('.ms-tabs [data-m]').forEach(b => b.addEventListener('click', () => { const m = b.dataset.m; showPlaceStrip(allEvs.slice(), name, c, m === 'all' ? 'all' : 'hl'); }));
   box.querySelectorAll('.ms-c').forEach(b => b.addEventListener('click', () => { const e = EV_BY_ID[b.dataset.i]; if (e) { box.hidden = true; selectEvent(e, true); } }));
   mapStripRow(box.querySelector('.ms-row'));
-  try {
+  if (!mode) try {   // switching Highlights / All keeps the camera where it is
     const dock = document.getElementById('mapDock');
     mapMain.easeTo({ center: c, padding: { top: 60, left: 30, right: 30, bottom: box.offsetHeight + (dock ? dock.offsetHeight : 60) + 40 }, duration: 500 });
   } catch (e) { /* ignore */ }
@@ -6027,11 +6197,10 @@ async function mapStoriesOpen(btn) {
   p.hidden = false; mapPanelAt(p, btn);
 }
 // ----- r368: the gear (bottom right) holds the map's settings -----
-const MAP_OPT = { names: 'on', size: 'm', motion: 'on' };
+const MAP_OPT = { size: 'm', motion: 'on', tints: 'on', pnames: 'off' };
 try { Object.assign(MAP_OPT, JSON.parse(localStorage.getItem('foreverMapOpt') || '{}')); } catch (e) { /* ignore */ }
 function mapOptApply() {
   const bm = document.getElementById('bigMap'); if (!bm) return;
-  bm.classList.toggle('no-names', MAP_OPT.names === 'off');
   bm.dataset.psize = MAP_OPT.size;
   bm.classList.toggle('no-motion', MAP_OPT.motion === 'off');
   document.querySelectorAll('#mapGearSecs [data-o]').forEach(b => b.classList.toggle('on', MAP_OPT[b.dataset.o] === b.dataset.v));
@@ -6060,7 +6229,8 @@ function mapGearInit(wrap) {
   const seg = (o, opts) => `<div class="map-seg">${opts.map(([v, n]) => `<button type="button" data-o="${o}" data-v="${v}">${n}</button>`).join('')}</div>`;
   const extra = document.createElement('div'); extra.id = 'mapGearSecs';
   extra.innerHTML = `<section class="mf-sec open"><h4>Pin size</h4>${seg('size', [['s', 'Smaller'], ['m', 'Normal'], ['l', 'Larger']])}</section>
-    <section class="mf-sec open"><h4>Region names <span>the big faded names</span></h4>${seg('names', [['on', 'Show'], ['off', 'Hide']])}</section>
+    <section class="mf-sec open"><h4>Region tints <span>soft colour for each region of Jesus' day</span></h4>${seg('tints', [['on', 'On'], ['off', 'Off']])}</section>
+    <section class="mf-sec open"><h4>Region names <span>printed faintly on the map</span></h4>${seg('pnames', [['off', 'Off'], ['on', 'Printed']])}</section>
     <section class="mf-sec open"><h4>Animations</h4>${seg('motion', [['on', 'On'], ['off', 'Off']])}</section>`;
   const body = fp.querySelector('.mf-body'), look = document.getElementById('mfLook');
   body.insertBefore(extra, look);
@@ -6070,7 +6240,8 @@ function mapGearInit(wrap) {
     try { localStorage.setItem('foreverMapOpt', JSON.stringify(MAP_OPT)); } catch (e) { /* ignore */ }
     mapOptApply();
     if (b.dataset.o === 'size') { mapLevelsFor = null; renderMarkers(); }
-    if (b.dataset.o === 'names') renderPlaceLabels();
+    if (b.dataset.o === 'tints') mapTintApply();
+    if (b.dataset.o === 'pnames') mapInkPlace();
   });
   const fr = document.getElementById('mapFReset'); if (fr) fr.hidden = true;
   const fc = document.getElementById('mapFClose'); if (fc) fc.addEventListener('click', () => mapGearOpen(false));
@@ -6298,6 +6469,8 @@ function addRegionLayers(data) {
   mapRegionsOk = true;
   document.getElementById('mapEraRow').hidden = false;
   applyEra();
+  try { mapTintAdd(); } catch (e) { /* tints are optional */ }
+  mapWhereDraw();
 }
 function applyEra() {
   const note = document.getElementById('mapEraNote'), E = MAP_ERAS[mapEra];
@@ -6311,6 +6484,7 @@ function applyEra() {
   });
   tribeLabels();
   try { renderPlaceLabels(); } catch (e) { /* ignore */ }
+  try { mapTintApply(); mapWhereDraw(); mapInkPlace(); } catch (e) { /* ignore */ }   // r369
 }
 // r338: the 12 tribes: names in old-map lettering, and a short card when an area is tapped
 let tribeMarks = [], tribeWired = false;
@@ -6413,7 +6587,8 @@ function buildMainMap(style) {
     fetch('data/regions.json').then(r => (r.ok ? r.json() : null)).then(d => { if (d && mapMain) { try { addRegionLayers(d); } catch (e) { /* borders optional */ } } }).catch(() => {});
     applyMapFilters(true);
     mapMain.on('moveend', renderMarkers);
-    mapMain.on('zoom', mapAtlasScale);   // r368: the atlas names grow and shrink with the map, frame by frame
+    mapMain.on('move', mapInkMove);   // r369: printed names ride along with the map
+    mapMain.on('moveend', () => { mapWhereDraw(); setTimeout(mapInkPlace, 60); });
     mapMain.on('click', () => { if (mapWalk) return; const ask = document.getElementById('mapCard').dataset.ask; if (ask) { document.getElementById('mapCard').dataset.ask = ''; } document.getElementById('mapCard').hidden = true; setMapSel(null); mapFiltOpen(false); });
   };
   // style.load fires as soon as the style itself is ready, so a blocked terrain/elevation tile can never keep the map from starting
@@ -6786,7 +6961,7 @@ const TOUR_MAP = [
     b: '<b>Stories</b> draws journeys: the whole life of Jesus or Paul, or one journey at a time. Pick one, then go through the full story or a short version of 10 stops or fewer.' },
   { m: 4, t: 'Map settings', target: '#mapFilters', pos: 'right', side: true, col: true, free: true, explore: true, next: 'Next', hint: 'Try it, then tap Next',
     enter: () => { try { mapGearOpen(true); } catch (e) {} },
-    b: 'The gear in the bottom corner holds the settings: photos or dots, pin size, the big region names, animations, the painted or classic map, and the political overlay: who ruled where.' },
+    b: 'The gear in the bottom corner holds the settings: photos or dots, pin size, region colours, region names printed on the map, animations, the painted or classic map, and the political overlay: who ruled where. The bar at the bottom always names the region you are looking at.' },
   { m: 5, t: 'List', target: '#mapListBtn', pos: 'right', side: true, col: true, free: true, explore: true, next: 'Continue the tour', hint: 'Tap Continue when ready',
     enter: () => { try { mapMenuClose(); } catch (e) {} },
     leave: () => { try { mapMenuClose(); mapResetFilters(); } catch (e) {} },
