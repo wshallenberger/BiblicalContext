@@ -5596,7 +5596,10 @@
   .map-chips .mm-un .un-onl{ display:none; }
   .map-wrap.un-on .maplibregl-marker:not(.un-mk){ display:none !important; }
   .map-wrap.un-on .map-fbtn, .map-wrap.un-on #mapJBtn, .map-wrap.un-on #mapJPanel, .map-wrap.un-on #mapJBar, .map-wrap.un-on #mapStoryPill, .map-wrap.un-on #mapCount, .map-wrap.un-on #mapListBtn, .map-wrap.un-on #mapCard, .map-wrap.un-on #mapList, .map-wrap.un-on #mapFilters, .map-wrap.un-on .map-strip{ display:none !important; }
-  .map-wrap.un-on .mm-bar > :not(.mm-un):not(.mm-sp){ display:none !important; }
+  .map-wrap.un-on .mm-bar > :not(.mm-un):not(.mm-tt){ display:none !important; }
+  /* r380: in Unseen and Through time the way back sits top left, clear of the side panel */
+  .map-wrap.un-on .mm-bar .mm-sp, .map-wrap.mtt-on .mm-bar .mm-sp{ display:none !important; }
+  .map-wrap.un-on .map-chips.mm-bar{ display:flex !important; }
   .map-wrap.un-on .map-chips .mm-un{ background:#3b3166; border-color:#3b3166; color:#fffaf0; }
   .map-wrap.un-on .mm-un .un-onl{ display:inline; } .map-wrap.un-on .mm-un .un-off{ display:none; }
   .map-wrap.mtt-on .mm-un{ display:none !important; }

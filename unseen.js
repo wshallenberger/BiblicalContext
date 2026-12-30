@@ -7,7 +7,7 @@
   'use strict';
   var data = null, ment = null, on = false, marks = [], gmarks = [], sel = null, cos = null, full = false, step = 0, raf = 0, hidden = {};
   var mode = 'gods', gstep = 0, mOpen = false, actsT0 = 0, actsShown = -1;
-  var PEEK = 4.2, FULLZ = 3.3;
+  var PEEK = 4.0, FULLZ = 3.3, padWas = null;
   var HIDE = ['reg-fill', 'reg-line', 'reg-label', 'reg-label-s', 'reg-city', 'reg-citylab', 'story-casing', 'story-line', 'story-arrows', 'jr-casing', 'jr-line'];
   function $(id) { return document.getElementById(id); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -138,7 +138,7 @@
   var open = false;
   function drawPanel() {
     var pn = $('unPanel'); if (!pn) return;
-    var seg = '<div class="un-seg" role="tablist"><button type="button" role="tab" data-unmode="gods" aria-selected="' + (mode === 'gods') + '"' + (mode === 'gods' ? ' class="on"' : '') + '>Gods</button><button type="button" role="tab" data-unmode="giants" aria-selected="' + (mode === 'giants') + '"' + (mode === 'giants' ? ' class="on"' : '') + '>' + GIANT + ' Giants</button></div>';
+    var seg = '<div class="un-seg" role="tablist"><button type="button" role="tab" data-unmode="gods" aria-selected="' + (mode === 'gods') + '"' + (mode === 'gods' ? ' class="on"' : '') + '>gods</button><button type="button" role="tab" data-unmode="giants" aria-selected="' + (mode === 'giants') + '"' + (mode === 'giants' ? ' class="on"' : '') + '>' + GIANT + ' giants</button></div>';
     var head = '<div class="mtt-ph"><div><p class="mtt-pd">The unseen realm</p><h3>' + (mode === 'gods' ? 'Gods of the nations' : 'The giants') + '</h3></div><button type="button" class="mtt-more" data-unmore="1">' + (open ? 'Less' : 'More') + '</button></div>';
     if (mode === 'giants') {
       var G = data.giants;
@@ -192,7 +192,7 @@
       if (ll.length === 1) mapMain.flyTo({ center: ll[0], zoom: st.z || 8, padding: pads(), duration: reduced() ? 0 : 1100 });
       else {
         var b = [[180, 90], [-180, -90]]; ll.forEach(function (q) { b[0][0] = Math.min(b[0][0], q[0]); b[0][1] = Math.min(b[0][1], q[1]); b[1][0] = Math.max(b[1][0], q[0]); b[1][1] = Math.max(b[1][1], q[1]); });
-        mapMain.fitBounds(b, { padding: pads(), maxZoom: 8.6, duration: reduced() ? 0 : 1100 });
+        mapMain.fitBounds(b, { padding: padAdj(), maxZoom: 8.6, duration: reduced() ? 0 : 1100 });
       }
     } catch (e) {}
   }
@@ -201,8 +201,10 @@
     if (W) return { top: 70, left: 30, bottom: 110, right: (pn ? pn.offsetWidth + 24 : 0) + 40 };
     return { top: 70, left: 30, bottom: Math.min((pn ? pn.offsetHeight : 0) + 120, H * 0.6), right: 70 };
   }
+  // fitBounds adds the map's own padding (left by earlier flyTo/easeTo calls) to the one passed, so pass only the difference
+  function padAdj() { var p = pads(), c = {}; try { c = mapMain.getPadding() || {}; } catch (e) {} var o = {}; ['top', 'right', 'bottom', 'left'].forEach(function (k) { o[k] = Math.max(0, p[k] - (c[k] || 0)); }); return o; }
   function homeView(dur) {
-    try { if (wide()) mapMain.fitBounds([[26, 25], [49, 38.5]], { padding: pads(), duration: dur, maxZoom: 5.6 }); else mapMain.flyTo({ center: [35.9, 31.9], zoom: 6.5, padding: pads(), duration: dur }); } catch (e) {}
+    try { if (wide()) { var cam = mapMain.cameraForBounds([[28, 26], [48, 38]], { padding: padAdj(), maxZoom: 5.6 }); mapMain.easeTo({ center: cam.center, zoom: Math.max(cam.zoom, PEEK + 0.4), duration: dur }); } else mapMain.flyTo({ center: [35.9, 31.9], zoom: 6.5, padding: pads(), duration: dur }); } catch (e) {}
   }
 
   // ----- the heavens: seven steps, faded in as you zoom out -----
@@ -382,7 +384,8 @@
     var pn = $('unPanel');
     if (!pn) { pn = document.createElement('div'); pn.className = 'mtt-panel un-panel'; pn.id = 'unPanel'; w.appendChild(pn); }
     pn.hidden = !on;
-    if (!on) { sel = null; mode = 'gods'; w.classList.remove('un-gi'); removeCos(); clearMarks(); vis(false); try { renderMarkers(); } catch (e) {} try { mapChipsDraw(); } catch (e) {} return; }
+    if (!on) { sel = null; mode = 'gods'; w.classList.remove('un-gi'); removeCos(); clearMarks(); vis(false); try { if (padWas) mapMain.setPadding(padWas); padWas = null; } catch (e) {} try { renderMarkers(); } catch (e) {} try { mapChipsDraw(); } catch (e) {} return; }
+    try { if (!padWas) padWas = mapMain.getPadding(); } catch (e) {}
     try { var c = $('mapCard'); if (c) c.hidden = true; var l = $('mapList'); if (l) l.hidden = true; mapMenuClose(); } catch (e) {}
     load().then(function () {
       if (!on) return;
