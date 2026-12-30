@@ -6370,6 +6370,10 @@ function natureStyle(st) {
     }
     if (sl === 'water' && l.type === 'fill') { l.paint = Object.assign({}, l.paint, { 'fill-color': '#a9cad8' }); delete l.paint['fill-pattern']; }
     if (sl === 'waterway' && l.type === 'line') { l.paint = Object.assign({}, l.paint, { 'line-color': '#93b9c9' }); l.layout = Object.assign({}, l.layout, { visibility: mapLook === 'painted' ? 'none' : 'visible' }); }
+    // r370: with the painted map on, the base map's shapes sit hidden under the painting; switched off, their tiles
+    // (several MB when you pan around zoomed out) are never downloaded. The classic look switches them back on.
+    if (l.source && st.sources[l.source] && (st.sources[l.source].type === 'vector' || st.sources[l.source].type === 'raster') && l.type !== 'symbol') {   // includes the base map's own shaded-relief picture (natural_earth)
+      l.metadata = Object.assign({}, l.metadata, { 'vi:base': 1 }); l.layout = Object.assign({}, l.layout, { visibility: mapLook === 'painted' ? 'none' : 'visible' }); }
     if (l.type === 'symbol') {
       l.paint = Object.assign({}, l.paint, sl === 'water_name' ? { 'text-color': '#4c7b8f', 'text-halo-color': 'rgba(239,232,212,.85)' } : { 'text-color': '#5c5036', 'text-halo-color': 'rgba(239,232,212,.9)' });
     }
@@ -6385,6 +6389,7 @@ function natureStyle(st) {
   at += pt.length;
   out.splice(at + 1, 0, { id: 'nature-hillshade', type: 'hillshade', source: 'nature-dem', layout: { visibility: mapLook === 'painted' ? 'none' : 'visible' }, paint: { 'hillshade-exaggeration': 0.7, 'hillshade-shadow-color': '#6a5a3a', 'hillshade-highlight-color': '#fff8e4', 'hillshade-accent-color': '#8a7650', 'hillshade-illumination-direction': 335 } });
   st.layers = out;
+  delete st.sprite;   // r370: every base-map label and icon is switched off at start, so its icon sheet (about 120 KB) is never needed
   return st;
 }
 // ---------- r318: the painted map (tiles/painted, made by /home/claude/painted/paint.py outside the repo) ----------
@@ -6392,17 +6397,20 @@ function natureStyle(st) {
 // [first zoom, last zoom, bounds, folder]. 'painted2' tiles are 512 px (sharp on phone and laptop screens).
 // Each level shows from one zoom early: MapLibre wants the next zoom's tiles at any map zoom, so this keeps them crisp.
 // r364: zoomed out (3-8) now uses sharp 512 px tiles too (it went soft every time you zoomed out past 9)
-const PAINT_LEVELS = [[3, 6, [-12, 4, 72, 50], 'painted2'], [7, 7, [6, 10, 64, 46], 'painted2'], [8, 8, [8, 12, 62, 44], 'painted2'], [9, 9, [19, 23, 51, 42.5], 'painted2'],
+// r370: Spain and Portugal painted at 7 and 8 as well (they went blurry there); a zoom can have more than one area
+const PAINT_LEVELS = [[3, 6, [-12, 4, 72, 50], 'painted2'], [7, 7, [6, 10, 64, 46], 'painted2'], [7, 7, [-10.5, 35, 6.5, 44.5], 'painted2'], [8, 8, [8, 12, 62, 44], 'painted2'], [8, 8, [-10.5, 35, 8, 44.5], 'painted2'], [9, 9, [19, 23, 51, 42.5], 'painted2'],
   [10, 10, [30.5, 27.3, 39.2, 35.2], 'painted2'], [11, 11, [31.0, 27.8, 37.0, 34.0], 'painted2'], [12, 12, [34.2, 29.45, 36.6, 33.6], 'painted2'], [13, 13, [34.25, 30.9, 36.0, 33.35], 'painted2'], [14, 14, [35.16, 31.69, 35.30, 31.83], 'painted2']];
 let mapLook = 'painted';
 try { if (localStorage.getItem('vi_map_look') === 'classic') mapLook = 'classic'; } catch (e) { /* ignore */ }
 function paintedLayers(st) {
   const base = location.href.replace(/[?#].*$/, '').replace(/[^/]*$/, '');
   const vis = mapLook === 'painted' ? 'visible' : 'none';
+  const seen = {};
   return PAINT_LEVELS.map(([a, b, bb, dir]) => {
-    st.sources['pt' + a] = { type: 'raster', tiles: [base + 'tiles/' + dir + '/{z}/{x}/{y}.webp'], tileSize: 256, minzoom: a, maxzoom: b, bounds: bb };
+    const k = seen[a] = (seen[a] || 0) + 1, id = a + (k > 1 ? '0' + k : '');   // a second area at the same zoom: 702, 802
+    st.sources['pt' + id] = { type: 'raster', tiles: [base + 'tiles/' + dir + '/{z}/{x}/{y}.webp'], tileSize: 256, minzoom: a, maxzoom: b, bounds: bb };
     if (a === 3) st.sources.pt3.attribution = 'Painted map: Daily Butter · AWS Terrain Tiles · Natural Earth';
-    return { id: 'pt-' + a, type: 'raster', source: 'pt' + a, minzoom: a === 3 ? 0 : a - 1, layout: { visibility: vis }, paint: { 'raster-fade-duration': 120, 'raster-resampling': 'linear' } };
+    return { id: 'pt-' + id, type: 'raster', source: 'pt' + id, minzoom: a === 3 ? 0 : a - 1, layout: { visibility: vis }, paint: { 'raster-fade-duration': 120, 'raster-resampling': 'linear' } };
   });
 }
 // switch every map that uses the base style between the painted map and the classic one
@@ -6416,7 +6424,7 @@ function setMapLook(look) {
       let v = null;
       if (/^pt-\d+$/.test(l.id)) v = on;
       else if (l.id === 'nature-hillshade') v = !on;
-      else if (l['source-layer'] === 'waterway') v = !on;   // the painted map has its own rivers
+      else if (l.metadata && l.metadata['vi:base']) v = !on;   // r370: base map shapes only for the classic look (includes rivers)
       if (v !== null) { try { m.setLayoutProperty(l.id, 'visibility', v ? 'visible' : 'none'); } catch (e) { /* ignore */ } }
     });
   });
