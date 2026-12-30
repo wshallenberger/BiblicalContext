@@ -1224,7 +1224,7 @@ function tlGoLevel(n, o) {
   tlNavUpdate();
 }
 function tlSetView(v) {
-  if (v !== 'threads' && v !== 'lanes') v = 'line';
+  if (v !== 'threads') v = 'line';   // r377: Year by Year is retired for now; Map > Through time covers it
   if (v === tlViewMode && tlBuilt) return;
   tlLastFocus = tlCurrentFocus();
   if (tlViewMode === 'threads' && v !== 'threads') tlThAway = true;
@@ -5819,7 +5819,7 @@ function mkThumb(img, w) {
 const mapImgOk = new Set(), mapImgBad = new Set();
 // the best photo for a group of events: one already loaded, else one not known to be broken
 function mapPickHero(evList) {
-  const hs = evList.map(e => mapHero(e)).filter(Boolean);
+  const hs = evList.map(e => mapHeroOn(e)).filter(Boolean);   // r377: only the kinds of picture switched on in Pins
   return hs.find(h => mapImgOk.has(mkThumb(h, 120))) || hs.find(h => !mapImgBad.has(mkThumb(h, 120))) || hs[0] || null;
 }
 // r184: pin photos load through one queue, three at a time, and only for pins on screen. Wikimedia turns away bursts of
@@ -5920,7 +5920,7 @@ function renderMarkers() {
     const lead = g.find(x => x.hub) || null;
     const pure = g.length === 1 && !!lead;
     const hubName = lead ? (pure || g.length === 1 ? lead.hub.name : lead.hub.name + ' area') : '';
-    const hero = (g.length === 1 && g[0].pts.length === 1) ? mapHero(g[0].pts[0].e) : mapPickHero(flat.map(x => x.e));
+    const hero = (g.length === 1 && g[0].pts.length === 1) ? mapHeroOn(g[0].pts[0].e) : mapPickHero(flat.map(x => x.e));
     const key = (lead ? 'h' + g.length + ':' : '') + flat.map(x => x.e.i).join(',') + '|' + (hero ? hero.f || hero.u : '') + '|' + mapPins + '|' + (mapActiveStory() ? 's' : '');
     keep.add(key);
     let rec = mapMarkers.get(key);
@@ -6135,6 +6135,10 @@ const MAP_JR_GROUPS = [
   { k: 'ot', n: 'Old Testament', ids: ['abraham', 'jacob', 'joseph', 'exodus'] }
 ];
 const MAP_DIG = { dig: { n: 'Archaeology', d: 'Finds, ruins and digs' }, now: { n: 'Locations', d: 'The places as they look today' }, art: { n: 'Paintings', d: 'How artists have pictured each moment' } };
+// r377: the Pins button: which kinds of picture pins show (Locations, Archaeology, Paintings); all three by default
+const MAP_PINK = ['now', 'dig', 'art'];
+let mapShowK = { now: true, dig: true, art: true }; try { Object.assign(mapShowK, JSON.parse(localStorage.getItem('foreverMapKinds') || '{}')); } catch (e) { /* ignore */ }
+function mapHeroOn(e) { return mapImgs(e).find(i => mapShowK[mkK(i.k)] !== false) || null; }
 let mapDigK = 'dig'; try { const s = localStorage.getItem('foreverMapDig'); if (MAP_DIG[s]) mapDigK = s; } catch (e) { /* ignore */ }
 let mapJrCache = null;
 const MM_CAR = '<i class="mm-car" aria-hidden="true"></i>';
@@ -6147,7 +6151,7 @@ function mapChipsDraw() {
   const box = document.getElementById('mapChips'); if (!box) return;
   if (!box.childElementCount) box.innerHTML =
     '<span class="mm-split" data-s="ev"><button type="button" class="mm-main" data-c="ev"><span class="l-lg"></span><span class="l-sm"></span></button><button type="button" class="mm-more" data-dd="ev" aria-expanded="false" aria-label="Change what the map shows">' + MM_CAR + '</button></span>' +
-    '<span class="mm-split" data-s="dig"><button type="button" class="mm-main" data-c="dig"><span class="mm-k">' + KIND_SVG.dig + '</span><span class="mm-dl"></span></button><button type="button" class="mm-more" data-dd="dig" aria-expanded="false" aria-label="Archaeology, locations or paintings">' + MM_CAR + '</button></span>' +
+    '<span class="mm-split mm-pins" data-s="dig"><button type="button" class="mm-main" data-dd="dig" aria-label="Pins: choose which picture pins show"><span class="mm-dl">Pins</span><span class="mm-ks"></span></button><button type="button" class="mm-more" data-dd="dig" aria-expanded="false" aria-label="Show the kinds of pins">' + MM_CAR + '</button></span>' +
     '<button type="button" class="mm-dd" data-dd="stories" aria-expanded="false">' + MM_SVG_STORY + 'Stories' + MM_CAR + '</button>' +
     '<span class="mm-sp"></span><button type="button" class="mm-tt" data-tt="1"><span class="tt-off"><span class="l-lg">Through time</span><span class="l-sm">Time</span></span><span class="tt-on">&lsaquo; Places</span></button>';
   const jr = !!document.querySelector('#screen-map .map-wrap.jr-on'), story = !!mapActiveStory();
@@ -6155,8 +6159,8 @@ function mapChipsDraw() {
   const ev = box.querySelector('[data-s="ev"]'), [lg, sm] = mapEvLabel();
   ev.querySelector('.l-lg').textContent = lg; ev.querySelector('.l-sm').textContent = sm; ev.classList.toggle('on', act === 'ev');
   const dg = box.querySelector('[data-s="dig"]');
-  dg.querySelector('.mm-dl').textContent = MAP_DIG[mapDigK].n; dg.querySelector('.mm-k').innerHTML = KIND_SVG[mapDigK]; dg.classList.toggle('on', act === 'dig');
-  dg.style.setProperty('--kc', MAP_KINDS[mapDigK].color);
+  dg.querySelector('.mm-ks').innerHTML = MAP_PINK.map(k => `<span class="mm-k${mapShowK[k] === false ? ' off' : ''}" style="--kc:${MAP_KINDS[k].color}">${KIND_SVG[k]}</span>`).join('');
+  dg.classList.remove('on');
   const sb = box.querySelector('[data-dd="stories"]'); if (sb) sb.classList.toggle('on', act === 'stories');
 }
 // c: 'ev' (Everything as last set), 'all' | 'ot' | 'nt' (a Testament), or 'dig' (the Archaeology button as last set)
@@ -6216,9 +6220,9 @@ function mapDigOpen(btn) {
   const p = document.getElementById('mm-dig'); if (!p) return;
   if (!p.hidden) { mapMenuClose(); return; }
   mapMenuClose('dig');
-  p.innerHTML = `<div class="mf-head"><b>Pictures on the map</b><button type="button" class="mf-x" aria-label="Close">&times;</button></div><div class="mf-body">` +
-    Object.keys(MAP_DIG).map(k => `<button type="button" class="mm-row mm-pick${mapChip === 'dig' && mapDigK === k ? ' on' : ''}" data-k="${k}" style="--kc:${MAP_KINDS[k].color}"><span class="mm-ki">${KIND_SVG[k]}</span><span><b>${MAP_DIG[k].n}</b><em>${MAP_DIG[k].d}</em></span></button>`).join('') +
-    `<p class="mm-foot">Only the places with that kind of picture are shown.</p></div>`;
+  p.innerHTML = `<div class="mf-head"><b>Pins</b><button type="button" class="mf-x" aria-label="Close">&times;</button></div><div class="mf-body">` +
+    MAP_PINK.map(k => `<button type="button" class="mm-row mm-tog${mapShowK[k] !== false ? ' on' : ''}" data-k="${k}" role="switch" aria-checked="${mapShowK[k] !== false}" style="--kc:${MAP_KINDS[k].color}"><span class="mm-ki">${KIND_SVG[k]}</span><span><b>${MAP_DIG[k].n}</b><em>${MAP_DIG[k].d}</em></span><span class="mm-sw" aria-hidden="true"></span></button>`).join('') +
+    `<p class="mm-foot">Turn a kind off to hide its picture pins. Places stay on the map as small dots.</p></div>`;
   p.hidden = false; mapPanelAt(p, btn);
 }
 async function mapStoriesOpen(btn) {
@@ -6321,7 +6325,14 @@ function mapChipsInit() {
     if (ev.target.id === 'mmBook') mapSetBook(ev.target.value, 'all').then(() => { const c = document.getElementById('mmChap'); const bk = manifest.books.find(b => b.slug === mapF.book); if (c) { c.hidden = !bk; c.innerHTML = '<option value="all">All chapters</option>' + (bk ? bk.availableChapters.map(n => `<option value="${n}">Chapter ${n}</option>`).join('') : ''); } });
     else if (ev.target.id === 'mmChap') mapSetBook(mapF.book, ev.target.value);
   });
-  pd.addEventListener('click', ev => { const b = ev.target.closest('[data-k]'); if (!b) return; mapDigK = b.dataset.k; try { localStorage.setItem('foreverMapDig', mapDigK); } catch (e) { /* ignore */ } mapSetChip('dig'); });
+  pd.addEventListener('click', ev => {
+    const b = ev.target.closest('[data-k]'); if (!b) return;
+    const k = b.dataset.k; mapShowK[k] = mapShowK[k] === false;
+    try { localStorage.setItem('foreverMapKinds', JSON.stringify(mapShowK)); } catch (e) { /* ignore */ }
+    b.classList.toggle('on', mapShowK[k]); b.setAttribute('aria-checked', String(mapShowK[k]));
+    mapLevelsFor = null; try { renderMarkers(); } catch (e) { /* ignore */ }
+    mapChipsDraw();
+  });
   ps.addEventListener('click', ev => {
     const j = ev.target.closest('[data-j]'), st = ev.target.closest('[data-st]');
     if (j) { mapMenuClose(); mapStory = ''; mapChip = 'all'; mapKind = 'all'; mapF = { tst: 'all', book: 'all', chapter: 'all', from: 1, to: mapMaxI }; applyMapFilters(false).then(() => { try { Journeys.start(j.dataset.j); } catch (e) { /* ignore */ } setTimeout(mapChipsDraw, 300); }); return; }
@@ -7005,7 +7016,7 @@ const TOUR_MAP = [
     b: 'Each pin is a place from the Bible. Tap one to see its photos and the verses set there. Drag and pinch to move around. Go ahead and try it.' },
   { m: 2, t: 'The menu', target: '#mapChips', pos: 'right', side: true, col: true, free: true, explore: true, next: 'Next', hint: 'Try a button, then tap Next',
     enter: () => { try { mapMenuClose(); } catch (e) {} },
-    b: 'One bar across the top. <b>Everything</b> shows every place; its little arrow switches to the Old or New Testament, or one book. <b>Archaeology</b> shows only places with that kind of picture; its arrow switches to <b>Locations</b> (the places today) or <b>Paintings</b>. <b>Through time</b> turns the map into a walk through the eras.' },
+    b: 'One bar across the top. <b>Everything</b> shows every place; its little arrow switches to the Old or New Testament, or one book. <b>Pins</b> shows the three kinds of picture pins, Locations, Archaeology and Paintings; its arrow lets you turn each kind off or on. <b>Through time</b> turns the map into a walk through the eras.' },
   { m: 3, t: 'Stories', target: '#mm-stories', pos: 'right', side: true, col: true, free: true, explore: true, next: 'Next', hint: 'Try a journey, then tap Next',
     enter: () => { try { const p = document.getElementById('mm-stories'); if (p && p.hidden) mapStoriesOpen(document.querySelector('#mapChips [data-dd="stories"]')); } catch (e) {} },
     b: '<b>Stories</b> draws journeys: the whole life of Jesus or Paul, or one journey at a time. Pick one, then go through the full story or a short version of 10 stops or fewer.' },
