@@ -55,7 +55,7 @@
   // ---------- the route on the map ----------
   function clearMap() {
     markers.forEach(function (m) { try { m.remove(); } catch (e) {} }); markers = [];
-    try { if (mapMain && mapMain.getSource('jr-path')) mapMain.getSource('jr-path').setData({ type: 'FeatureCollection', features: [] }); } catch (e) {}
+    try { if (typeof mapDrawAnim !== 'undefined') { cancelAnimationFrame((mapDrawAnim['jr-path'] || {}).raf); mapDrawAnim['jr-path'] = {}; } if (mapMain && mapMain.getSource('jr-path')) mapMain.getSource('jr-path').setData({ type: 'FeatureCollection', features: [] }); } catch (e) {}
   }
   function drawRoute() {
     if (!cur) return;
@@ -73,7 +73,8 @@
         mapMain.addSource('jr-path', { type: 'geojson', data: data });
         mapMain.addLayer({ id: 'jr-casing', type: 'line', source: 'jr-path', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#fffaf0', 'line-width': 7, 'line-opacity': 0.85 } });
         mapMain.addLayer({ id: 'jr-line', type: 'line', source: 'jr-path', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': cur.color, 'line-width': 3.4, 'line-dasharray': [2, 1.4] } });
-      } else mapMain.getSource('jr-path').setData(data);
+      }
+      if (typeof mapDrawOn === 'function') mapDrawOn('jr-path', coords, 1500); else mapMain.getSource('jr-path').setData(data);   // r367: the route draws itself
       mapMain.setPaintProperty('jr-line', 'line-color', cur.color);
       ['jr-casing', 'jr-line'].forEach(function (id) { mapMain.setLayoutProperty(id, 'visibility', 'visible'); });
     } catch (e) {}
@@ -99,7 +100,7 @@
     var b = new maplibregl.LngLatBounds();
     cur.stops.forEach(function (s) { b.extend([s.ln, s.la]); });
     var bar = $('mapJBar'), h = bar && !bar.hidden ? bar.offsetHeight : 0;
-    try { mapMain.fitBounds(b, { padding: { top: 50, left: 40, right: 50, bottom: 70 + h }, maxZoom: 8, duration: 700 }); } catch (e) {}
+    try { mapMain.fitBounds(b, { padding: { top: 50, left: 40, right: 50, bottom: 70 + h }, maxZoom: 8, duration: 1300, linear: false, curve: 1.3, essential: true }); } catch (e) {}
   }
   function start(id) {
     load().then(function () {
@@ -129,7 +130,7 @@
     k = Math.max(0, Math.min(cur.stops.length - 1, i));
     renderBar(); paintPins();
     var s = cur.stops[k];
-    ready(function () { try { mapMain.easeTo({ center: [s.ln, s.la], zoom: Math.max(mapMain.getZoom(), 6.4), duration: 650 }); } catch (e) {} });
+    ready(function () { try { mapMain.easeTo({ center: [s.ln, s.la], zoom: Math.max(mapMain.getZoom(), 6.4), duration: 900, easing: function (t) { return 1 - Math.pow(1 - t, 3); } }); } catch (e) {} });
   }
   // r338: the land under the journey: straight-line distances, days on foot, and a side view of the heights
   function mi(km) { return Math.round(km * 0.6214); }

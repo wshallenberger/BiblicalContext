@@ -5453,6 +5453,24 @@ function mapCurve(a, b) {
   for (let t = 0; t <= N; t++) { const u = t / N, v = 1 - u; out.push([v * v * a[0] + 2 * v * u * c[0] + u * u * b[0], v * v * a[1] + 2 * v * u * c[1] + u * u * b[1]]); }
   return out;
 }
+// r367: a new route draws itself from start to finish (about 1.4 s) instead of appearing all at once
+const mapDrawAnim = {};
+function mapDrawOn(src, coords, ms) {
+  const sig = coords.length + ':' + (coords[0] || []).join(',') + ':' + (coords[coords.length - 1] || []).join(',');
+  const a = mapDrawAnim[src] || (mapDrawAnim[src] = {});
+  const put = cs => { try { mapMain.getSource(src).setData({ type: 'FeatureCollection', features: cs.length > 1 ? [{ type: 'Feature', properties: {}, geometry: { type: 'LineString', coordinates: cs } }] : [] }); } catch (e) { /* ignore */ } };
+  if (a.sig === sig) { if (!a.raf) put(coords); return; }
+  a.sig = sig; cancelAnimationFrame(a.raf); a.raf = 0;
+  const reduce = document.documentElement.hasAttribute('data-reduce-motion') || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+  if (reduce || coords.length < 3) { put(coords); return; }
+  const t0 = performance.now(), dur = ms || 1400;
+  const step = now => {
+    const u = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - u, 2.2), n = Math.max(2, Math.round(e * coords.length));
+    put(coords.slice(0, n));
+    a.raf = u < 1 ? requestAnimationFrame(step) : 0;
+  };
+  a.raf = requestAnimationFrame(step);
+}
 function updateStoryPath() {
   if (!mapMain || !mapMainReady) return;
   const evs = mapStoryEvents(), coords = [];
@@ -5474,7 +5492,8 @@ function updateStoryPath() {
       mapMain.addLayer({ id: 'story-line', type: 'line', source: 'story-path', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-width': 3.2, 'line-gradient': ['interpolate', ['linear'], ['line-progress'], 0, '#c9a227', 0.5, '#c0763a', 1, '#8C4646'] } }, firstSym);
       mapMain.addLayer({ id: 'story-arrows', type: 'symbol', source: 'story-path', layout: { 'symbol-placement': 'line', 'symbol-spacing': 80, 'icon-image': 'story-arrow', 'icon-size': 0.6, 'icon-allow-overlap': true, 'icon-ignore-placement': true } }, firstSym);
     } catch (err) { return; }
-  } else mapMain.getSource('story-path').setData(data);
+  }
+  if (mapActiveStory()) mapDrawOn('story-path', coords, 1600); else { mapDrawAnim['story-path'] = {}; mapMain.getSource('story-path').setData(data); }
   ['story-casing', 'story-line', 'story-arrows'].forEach(id => { if (mapMain.getLayer(id)) mapMain.setLayoutProperty(id, 'visibility', coords.length > 1 && mapActiveStory() ? 'visible' : 'none'); });
 }
 
@@ -5719,6 +5738,34 @@ function renderMarkers() {
 // photo fold into it. Tapping a place lists its moments in a strip along the bottom that scrolls sideways.
 const MAP_MAXP = 7;
 let mapPhotoIds = new Set();   // r364: which places had a photo pin at the last draw
+// r367: steady levels. Every place gets one zoom at which its photo opens, worked out once per filter (not per frame):
+// places are taken most important first (busiest hubs, then the best-pictured single moments), and each opens at the first
+// zoom where it sits at least MAP_LEVEL_GAP px from every place already open. Zooming in only ever opens pins; zooming out
+// closes each one at its own fixed zoom, so nothing opens and closes "for no reason".
+let mapLevels = new Map(), mapLevelsFor = null;
+const MAP_LEVEL_Z = [3, 4, 5, 5.5, 6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 12, 13], MAP_LEVEL_GAP = 92;
+function mapLevelOf(pid) { return mapLevels.has(pid) ? mapLevels.get(pid) : 99; }
+function mapComputeLevels() {
+  if (mapLevelsFor === mapShown) return; mapLevelsFor = mapShown;
+  const hub = {}, solo = [];
+  mapShown.forEach(e => { const h = mapHubOf(e); if (h) { (hub[h.id] = hub[h.id] || { h, evs: [] }).evs.push(e); } else if (mapPickHero([e])) solo.push(e); });
+  const wx = ln => (ln + 180) / 360 * 512, wy = la => { const r = Math.sin(la * Math.PI / 180); return (0.5 - Math.log((1 + r) / (1 - r)) / (4 * Math.PI)) * 512; };
+  const items = Object.values(hub).filter(g => mapPickHero(g.evs)).sort((a, b) => b.evs.length - a.evs.length).map(g => ({ pid: 'h' + g.h.id, x: wx(g.h.ln), y: wy(g.h.la) }))
+    .concat(solo.sort((a, b) => (mapImgs(b).length - mapImgs(a).length) || (a.i - b.i)).map(e => ({ pid: 'e' + e.i, x: wx(e.ln), y: wy(e.la) })));
+  // most important first: each place opens at the lowest zoom where it stays MAP_LEVEL_GAP px clear of every more important
+  // place, both now and when that place opens later (so a small place can never take the spot of a big one)
+  mapLevels = new Map(); const done = [];
+  items.forEach(it => {
+    let need = MAP_LEVEL_Z[0];
+    for (const o of done) {
+      const d = Math.hypot(o.x - it.x, o.y - it.y), zj = d > 0 ? Math.log2(MAP_LEVEL_GAP / d) : 99;   // zoom at which the two are far enough apart
+      if (o.lv < zj && zj > need) need = zj;
+    }
+    const lv = MAP_LEVEL_Z.find(z => z >= need - 1e-9);
+    if (lv == null) return;   // too close to a bigger place at every zoom: stays a dot
+    it.lv = lv; mapLevels.set(it.pid, lv); done.push(it);
+  });
+}
 function renderPhotoPins() {
   const cv = mapMain.getContainer(), W = cv.clientWidth, H = cv.clientHeight, M = 60;
   const evs = mapShown.map(e => ({ e, p: mapMain.project([e.ln, e.la]) })).filter(a => a.p.x > -M && a.p.x < W + M && a.p.y > -M && a.p.y < H + M).sort((a, b) => a.e.i - b.e.i);
@@ -5739,12 +5786,18 @@ function renderPhotoPins() {
   const selIn = pl => mapStrip && pl.pts.some(a => mapStrip.ids.includes(a.e.i)) || pl.pts.some(a => a.e.i === mapSelId);
   // the best-known places (the hubs) win the photos first, then the places with the most moments
   // r364: a place that had a photo a moment ago keeps it (zooming in and out shouldn't shuffle which places get photos)
-  const pid = pl => pl.hub ? 'h' + pl.hub.id : 'e' + pl.pts[0].e.i, had = mapPhotoIds;
-  places.sort((a, b) => (selIn(b) - selIn(a)) || (had.has(pid(b)) - had.has(pid(a))) || ((b.hub ? 1 : 0) - (a.hub ? 1 : 0)) || (b.pts.length - a.pts.length) || (a.pts[0].e.i - b.pts[0].e.i));
+  // r367: steady levels. A place opens once the zoom reaches its level; the lower the level, the more it matters
+  mapComputeLevels();
+  const z = mapMain.getZoom(), had = mapPhotoIds;
+  const pidOf = pl => { if (pl.hub) return 'h' + pl.hub.id; let best = null, bl = 99; pl.pts.forEach(a => { const l = mapLevelOf('e' + a.e.i); if (l < bl) { bl = l; best = a; } }); pl.lead = best || pl.pts[0]; return 'e' + pl.lead.e.i; };
+  places.forEach(pl => { pl.pid = pidOf(pl); pl.lv = mapLevelOf(pl.pid); });
+  const pid = pl => pl.pid;
+  places.sort((a, b) => (selIn(b) - selIn(a)) || (a.lv - b.lv) || (had.has(b.pid) - had.has(a.pid)) || (b.pts.length - a.pts.length) || (a.pts[0].e.i - b.pts[0].e.i));
   const photos = [], dots = [];
   places.forEach(pl => {
-    const hero = mapPickHero(pl.pts.map(a => a.e));
-    if (hero && onScr(pl.p) && photos.length < MAP_MAXP && photos.every(q => Math.hypot(q.p.x - pl.p.x, q.p.y - pl.p.y) >= 96)) { pl.hero = hero; photos.push(pl); }
+    // open when the zoom has reached the place's level (spacing was settled when the levels were set); a picked place always opens
+    const hero = (pl.lv <= z + 0.001 || selIn(pl)) ? mapPickHero(pl.pts.map(a => a.e)) : null;
+    if (hero && onScr(pl.p) && photos.every(q => Math.hypot(q.p.x - pl.p.x, q.p.y - pl.p.y) >= 52)) { pl.hero = hero; photos.push(pl); }
     else dots.push(pl);
   });
   mapPhotoIds = new Set(photos.map(pid));
@@ -5774,6 +5827,7 @@ function renderPhotoPins() {
         wrap.className = 'pm-wrap pdx-wrap';
         wrap.innerHTML = `<div class="pdx${no ? ' no' : ''}" style="--s:${sz}px" title="${escHtml(name + ' · ' + n + (n === 1 ? ' moment' : ' moments'))}">${no ? escHtml(no) : ''}</div>`;
       }
+      if (photo) { wrap.classList.add('grow'); wrap.style.setProperty('--d', (mapGrowN++ * 45) + 'ms'); setTimeout(() => wrap.classList.remove('grow'), 900 + mapGrowN * 45); }
       const m = new maplibregl.Marker({ element: wrap, anchor: 'center' }).setLngLat(pl.c).addTo(mapMain);
       rec = { m, el: wrap, ids, hub: pl.hub ? pl.hub.id : null, dot: !photo };
       wrap.addEventListener('click', ev => { ev.stopPropagation(); onPlaceTap(rec.ids, rec.name, rec.c); });
@@ -5782,14 +5836,22 @@ function renderPhotoPins() {
     rec.ids = ids; rec.name = name; rec.c = [pl.c[0], pl.c[1]];
     rec.el.classList.toggle('sel', rec.ids.includes(mapSelId) || !!(mapStrip && mapStrip.ids.join() === rec.ids.join()));
   };
+  mapGrowN = 0;
   lone.forEach(pl => add(pl, false));
   photos.forEach(pl => add(pl, true));
-  mapMarkers.forEach((rec, key) => { if (!keep.has(key)) { rec.m.remove(); mapMarkers.delete(key); } });
+  // r367: a photo that closes shrinks back into its dot instead of vanishing
+  mapMarkers.forEach((rec, key) => {
+    if (keep.has(key)) return; mapMarkers.delete(key);
+    if (!rec.dot && !mapReduceMotion()) { rec.el.classList.add('shrink'); rec.el.style.pointerEvents = 'none'; setTimeout(() => rec.m.remove(), 280); } else rec.m.remove();
+  });
   const bigMap = document.getElementById('bigMap');
   bigMap.classList.toggle('z-lab', mapMain.getZoom() >= 12.5);
   bigMap.classList.remove('z-sm');
+  bigMap.classList.toggle('has-sel', !!(mapSelId != null || mapStrip));   // r367: the picked pin lifts and the others dim a little
   renderPlaceLabels();
 }
+let mapGrowN = 0;
+function mapReduceMotion() { return document.documentElement.hasAttribute('data-reduce-motion') || !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches); }
 // ----- the moments strip: a place's moments, one card each, scrolling left to right -----
 let mapStrip = null;   // { ids, name, c }
 function onPlaceTap(ids, name, c) {
@@ -5955,8 +6017,9 @@ function fitMapToShown(extraBottom) {
   const pad = isWide ? { top: 60, bottom: 100, left: 40, right: 40 + (cardOn ? cardEl.offsetWidth : 0) }
     : side ? { top: 50, bottom: 80, left: 30, right: 30 + (cardOn ? cardEl.offsetWidth : 0) }
     : { top: 60, bottom: 130 + (extraBottom || 0), left: 30, right: 30 };
-  if (pts.length === 1) mapMain.flyTo({ center: pts[0], zoom: 11, padding: pad, duration: 600 });
-  else mapMain.fitBounds(b, { padding: pad, maxZoom: 12, duration: 600 });
+  // r367: a gentle arc instead of a jump
+  if (pts.length === 1) mapMain.flyTo({ center: pts[0], zoom: 11, padding: pad, duration: 1300, curve: 1.3, essential: true });
+  else mapMain.fitBounds(b, { padding: pad, maxZoom: 12, duration: 1300, linear: false, curve: 1.3, essential: true });
 }
 
 
@@ -6219,6 +6282,7 @@ function buildMainMap(style) {
 function setMapSel(id) {
   mapSelId = id;
   mapMarkers.forEach(rec => rec.el.classList.toggle('sel', id != null && rec.ids.includes(id)));
+  const bm = document.getElementById('bigMap'); if (bm) bm.classList.toggle('has-sel', id != null || !!mapStrip);
 }
 
 const kindBadge = k => { k = mkK(k); return `<span class="mc-kind" style="--kc:${MAP_KINDS[k].color}">${KIND_SVG[k]}${MAP_KINDS[k].label}</span>`; };
