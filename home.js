@@ -336,6 +336,19 @@
       return eventsByImg[key] || null;
     });
   }
+  // r373: each kind of card reads from its own small chunks (data/home/, made by build/home_pack.py) instead of whole data files.
+  // The pick is made from the count, the same way as before (nextOf), so the same cards come up; then only the chunk holding
+  // that card is fetched (a few KB).
+  var packIdxP = null;
+  function packIdx() { return packIdxP || (packIdxP = getJSON('data/home/index.json').then(function (d) { if (!d) packIdxP = null; return d || {}; })); }
+  function nextPack(kind) {
+    return packIdx().then(function (ix) {
+      var n = ix[kind] || 0, ch = ix.ch || 40; if (!n) return null;
+      var idx = []; for (var i = 0; i < n; i++) idx.push(i);
+      var k = nextOf(kind, idx); if (k == null) return null;
+      return getJSON('data/home/' + kind + '-' + Math.floor(k / ch) + '.json').then(function (arr) { return arr ? arr[k % ch] || null : null; });
+    });
+  }
   var makers = {
     scripture: function () {
       var r = nextOf('scripture', VOTD), n = feed.cnt++;
@@ -346,110 +359,85 @@
       });
     },
     place: function () {
-      return Promise.all([getJSON('data/events.json'), loadMapImages()]).then(function (r) {
-        var pool = (r[0] || []).filter(function (e) { return e.s && e.r && e.r[0] && imgOf(e.im); });
-        var e = nextOf('place', pool); if (!e) return null;
-        var im = imgOf(e.im);
+      return nextPack('place').then(function (e) {
+        if (!e) return null;
+        var im = e.im;
         return photoCard('place', 'A place · ' + (e.p || ''), e.t, e.s, wm(im), im.c || '',
-          verseBtn(e.r[0][0], e.r[0][1], e.r[0][2], 'Read the passage') + btn('On the map', 'data-hm="map" data-la="' + e.la + '" data-ln="' + e.ln + '" data-name="' + esc(e.p || e.t) + '"', true));
+          verseBtn(e.r[0], e.r[1], e.r[2], 'Read the passage') + btn('On the map', 'data-hm="map" data-la="' + e.la + '" data-ln="' + e.ln + '" data-name="' + esc(e.p || e.t) + '"', true));
       });
     },
     art: function () {
-      return loadMapImages().then(function () {
-        var keys = Object.keys(MAPIMG).filter(function (k) { return MAPIMG[k].k === 'art' && MAPIMG[k].f; });
-        var key = nextOf('art', keys); if (!key) return null;
-        var im = MAPIMG[key];
-        return eventForImage(key).then(function (e) {
-          var act = e ? verseBtn(e.r[0][0], e.r[0][1], e.r[0][2], 'Read the passage') : '';
-          return photoCard('art', 'A painting' + (e && e.p ? ' · ' + e.p : ''), im.c || im.n || 'Painting', e ? e.s : '', wm(im, 800), im.a || '', act, '50% 30%');
-        });
+      return nextPack('art').then(function (x) {
+        if (!x) return null;
+        var im = x.im, e = x.e;
+        var act = e ? verseBtn(e.r[0], e.r[1], e.r[2], 'Read the passage') : '';
+        return photoCard('art', 'A painting' + (e && e.p ? ' · ' + e.p : ''), im.c || im.n || 'Painting', e ? e.s : '', wm(im, 800), im.a || '', act, '50% 30%');
       });
     },
     dig: function () {
-      return Promise.all([loadLibs(), loadMapImages()]).then(function () {
-        var x = nextOf('dig', SITES.filter(function (s) { return s.w && imgOf(s.im); })); if (!x) return null;
-        var place = String(x.pl || '').split(',')[0], im = imgOf(x.im), k = 'Archaeology' + (place ? ' · ' + place : '');
+      return nextPack('dig').then(function (x) {
+        if (!x) return null;
+        var place = String(x.pl || '').split(',')[0], im = x.im, k = 'Archaeology' + (place ? ' · ' + place : '');
         var act = btn('Read more', 'data-hm="site" data-id="' + esc(x.i) + '"');
         return im ? photoCard('dig', k, x.n, x.w, wm(im), im.c || '', act) : textCard('dig', k, x.n, x.w, act);
       }).catch(function () { return null; });
     },
     history: function () {
-      return loadLearn().then(function (L) {
-        var pool = [];
-        L.forEach(function (e) {
-          if (e.set) pool.push({ t: 'set', e: e });
-          (e.his || []).forEach(function (x) { pool.push({ t: 'his', e: e, x: x }); });
-        });
-        var it = nextOf('history', pool); if (!it) return null;
-        var e = it.e, study = btn('Study ' + chapName(e), 'data-hm="deep" data-b="' + e.b + '" data-c="' + e.c + '"');
-        if (it.t === 'set') {
-          if (e.im) return loadMapImages().then(function () { return photoCard('history', 'Where it happens · ' + chapName(e), e.t, e.set, wm({ u: e.im.u }, 800), e.im.c, study, '50% 30%'); });
+      return nextPack('history').then(function (it) {
+        if (!it) return null;
+        var e = it, study = btn('Study ' + chapName(e), 'data-hm="deep" data-b="' + e.b + '" data-c="' + e.c + '"');
+        if (it.k === 'set') {
+          if (e.im) return photoCard('history', 'Where it happens · ' + chapName(e), e.t, e.set, wm({ u: e.im.u }, 800), e.im.c, study, '50% 30%');
           return textCard('history', 'Where it happens · ' + chapName(e), e.t, e.set, study);
         }
-        return textCard('history', 'The history behind it · ' + chapName(e), it.x.h, it.x.t, study);
+        return textCard('history', 'The history behind it · ' + chapName(e), it.h, it.x, study);
       });
     },
     custom: function () {
-      return loadLearn().then(function (L) {
-        var pool = []; L.forEach(function (e) { (e.cus || []).forEach(function (x) { pool.push({ e: e, x: x }); }); });
-        var it = nextOf('custom', pool); if (!it) return null;
-        return textCard('custom', 'A custom you might miss · ' + chapName(it.e), it.x.h, it.x.t, btn('Study ' + chapName(it.e), 'data-hm="deep" data-b="' + it.e.b + '" data-c="' + it.e.c + '"'));
+      return nextPack('custom').then(function (it) {
+        if (!it) return null;
+        return textCard('custom', 'A custom you might miss · ' + chapName(it), it.h, it.x, btn('Study ' + chapName(it), 'data-hm="deep" data-b="' + it.b + '" data-c="' + it.c + '"'));
       });
     },
     // r182: a snippet from one of the Hebrew poetry guides
     poetry: function () {
-      return getJSON('data/poetry.json').then(function (PG) {
-        if (!poetryPool) {
-          var seen = {}; poetryPool = [];
-          Object.keys(PG || {}).forEach(function (k) { (PG[k].notes || []).forEach(function (n) { seen[n] = (seen[n] || 0) + 1; }); });
-          Object.keys(PG || {}).forEach(function (k) {
-            var g = PG[k];
-            (g.notes || []).forEach(function (n) { if (seen[n] === 1) poetryPool.push({ k: k, g: g, n: n }); });
-            if (g.kind !== 'stanzas') poetryPool.push({ k: k, g: g, n: g.sum, shape: 1 });
-          });
-        }
-        var it = nextOf('poetry', poetryPool); if (!it) return null;
+      return nextPack('poetry').then(function (it) {
+        if (!it) return null;
         var bc = it.k.split('/'), nm = (bc[0] === 'psalms' ? 'Psalm' : bookName(bc[0])) + ' ' + bc[1];
         var KN = { chiasm: 'a mirror poem', frame: 'with bookends', center: 'built around its center', refrain: 'with a refrain', acrostic: 'an alphabet poem', pairs: 'in pairs', stanzas: 'in movements' };
-        return textCard('poetry', 'Hebrew poetry · ' + nm + (it.shape ? ' · ' + (KN[it.g.kind] || '') : ''), it.g.form, it.n,
+        return textCard('poetry', 'Hebrew poetry · ' + nm + (it.shape ? ' · ' + (KN[it.kind] || '') : ''), it.form, it.n,
           btn('Read ' + nm, 'data-hm="read" data-b="' + bc[0] + '" data-c="' + bc[1] + '"') + btn('See its shape', 'data-hm="poem" data-k="' + esc(it.k) + '"', true));
       });
     },
     voice: function () {
-      return loadLearn().then(function (L) {
-        var pool = []; L.forEach(function (e) { (e.cm || []).forEach(function (x) { pool.push({ e: e, x: x }); }); });
-        var it = nextOf('voice', pool); if (!it) return null;
-        return textCard('voice', 'A commentator on ' + chapName(it.e) + (it.x.y ? ' · ' + it.x.y : ''), it.x.s, it.x.n, btn('More commentary', 'data-hm="cm" data-b="' + it.e.b + '" data-c="' + it.e.c + '"'));
+      return nextPack('voice').then(function (it) {
+        if (!it) return null;
+        return textCard('voice', 'A commentator on ' + chapName(it) + (it.y ? ' · ' + it.y : ''), it.s, it.n, btn('More commentary', 'data-hm="cm" data-b="' + it.b + '" data-c="' + it.c + '"'));
       });
     },
     person: function () {
-      return loadLibs().then(function () {
-        var x = nextOf('person', PEOPLE.filter(function (p) { return p.bio && p.k === 'person'; })); if (!x) return null;
+      return nextPack('person').then(function (x) {
+        if (!x) return null;
         return textCard('person', 'A person' + (x.sub ? ' · ' + x.sub : ''), x.n, x.bio, btn('Read more', 'data-hm="ent" data-id="' + esc(x.i) + '"'));
       }).catch(function () { return null; });
     },
     moment: function () {
-      return getJSON('data/bible-timeline.json').then(function (tl) {
-        var m = nextOf('moment', ((tl && tl.events) || []).filter(function (e) { return e.sum && e.t; })); if (!m) return null;
+      return nextPack('moment').then(function (m) {
+        if (!m) return null;
         var g = parseRef(m.r);
         return textCard('moment', 'A moment' + (m.d ? ' · ' + m.d : ''), m.t, m.sum, (g ? verseBtn(g.b, g.c, g.v, 'Read ' + m.r) : '') + btn('On the timeline', 'data-hmgo="timeline"', true));
       });
     },
     story: function () {
-      return getJSON('data/parallels.json').then(function (pa) {
-        var g = nextOf('story', ((pa && pa.groups) || []).filter(function (x) { return x.sh; })); if (!g) return null;
+      return nextPack('story').then(function (g) {
+        if (!g) return null;
         return textCard('story', 'A story in more than one Gospel', g.t, g.sh, btn('Compare the Gospels', 'data-hm="par" data-id="' + esc(g.id) + '"'));
       });
     },
     word: function () {
-      return (typeof loadWC === 'function' ? loadWC() : getJSON('data/word-counts.json')).then(function (wc) {
-        var pool = [];
-        try {
-          var top = (wc && wc.top) || {}, ww = (typeof WW !== 'undefined' && WW.w) || {};
-          Object.keys(top).forEach(function (bk) { ['nouns', 'verbs'].forEach(function (k) { (top[bk][k] || []).forEach(function (w) { if (ww[w.s]) pool.push({ w: w, bk: bk, blurb: ww[w.s] }); }); }); });
-        } catch (e) {}
-        var wd = nextOf('word', pool); if (!wd) return null;
-        return textCard('word', 'A Greek word · common in ' + bookName(wd.bk), '<span class="lc-gr">' + esc(wd.w.l) + '</span><span class="lc-tr">' + esc(wd.w.t) + ' · ' + esc(wd.w.g) + '</span>', wd.blurb, '', { rawTitle: true });
+      return nextPack('word').then(function (wd) {
+        if (!wd) return null;
+        return textCard('word', 'A Greek word · common in ' + bookName(wd.bk), '<span class="lc-gr">' + esc(wd.l) + '</span><span class="lc-tr">' + esc(wd.t) + ' · ' + esc(wd.g) + '</span>', wd.blurb, '', { rawTitle: true });
       });
     }
   };

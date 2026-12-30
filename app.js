@@ -579,7 +579,7 @@ function drawAccordion(sections) {
 
 // ---------- Boot ----------
 // the data the Deep Dive draws on, loaded once and shared
-function ddData() { return Promise.all([loadMapImages(), loadLibs(), loadBooks(), loadWC()]); }
+function ddData() { return Promise.all([loadMapImages(), loadLibs(), loadBooks(), loadWC()]).then(r => { ddData.done = true; return r; }); }
 // The map library (MapLibre, about 800 KB) is loaded the first time a map is needed, not before the app can open.
 // Its stylesheet goes in ahead of the app's own styles, so the app's map styling still wins.
 const ML_VER = '4.7.1';
@@ -618,11 +618,21 @@ async function init() {
   await loadChapter();
   goToScreen((window.Home && Home.startScreen()) || 'read');
   readLast = null; // the opening screen is not a place someone was reading
+  // r373: what other screens need is still fetched ahead of time, but one thing after another, so it never crowds out what
+  // is on screen: the map's events, pictures, library and style first (they used to arrive early through the Home feed),
+  // then the Deep Dive's data and the commentary summaries.
+  // A screen that needs one of these sooner simply asks for it; it is the same shared request.
   setTimeout(() => {
-    sumP();
-    ddData().then(() => { try { if (currentScreen === 'deepdive' && currentChapterData && currentChapterData.context) renderFolderContent(); } catch (e) {} });
-    const idle = window.requestIdleCallback || (f => setTimeout(f, 1500));
-    idle(() => mapLib());
+    const idle = window.requestIdleCallback ? (f => requestIdleCallback(f, { timeout: 2000 })) : (f => setTimeout(f, 400));
+    const steps = [
+      () => loadEvents(),                       // the map's events and pictures (the Deep Dive uses the pictures too)
+      () => mapLib(),                           // the map library
+      () => loadNatureStyle(),                  // the map's base style
+      () => ddData().then(() => { try { if (currentScreen === 'deepdive' && currentChapterData && currentChapterData.context) renderFolderContent(); } catch (e) {} }),
+      () => sumP()
+    ];
+    const next = () => { const f = steps.shift(); if (!f) return; Promise.resolve().then(f).catch(() => {}).then(() => idle(next)); };
+    next();
   }, 300);
 
   navButtons.forEach(btn => {
@@ -873,6 +883,8 @@ function leaveScreen(prev) {
 }
 function goToScreen(name) {
   const prevScreen = currentScreen;
+  // r373: a screen opened before the background warm-up reached its data asks for it now (the same shared requests)
+  if (name === 'deepdive' && prevScreen !== 'deepdive' && !ddData.done) { try { ddData().then(() => { try { if (currentScreen === 'deepdive' && currentChapterData && currentChapterData.context) renderFolderContent(); } catch (e) {} }); } catch (e) {} }
   if (name !== 'read' && typeof sheet !== 'undefined' && sheet && sheet.classList.contains('open')) { try { closeSheet(); } catch (e) { /* ignore */ } }   // r195: the verse panel belongs to Read
   if (prevScreen && prevScreen !== name) { try { leaveScreen(prevScreen); } catch (e) { /* ignore */ } }
   currentScreen = name;
