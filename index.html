@@ -5591,6 +5591,50 @@
   .rv-ly-g button{ display:flex; align-items:center; gap:7px; padding:5px 0; border:0; background:none; color:var(--parchment); font:500 13.5px 'IBM Plex Sans',sans-serif; text-align:left; cursor:pointer; }
   .rv-ly-g s{ flex:none; width:16px; height:16px; border-radius:4px; border:1.5px solid var(--c); text-decoration:none; }
   .rv-ly-g button.on s{ background:var(--c); box-shadow:inset 0 0 0 2.5px var(--ink-raised); }
+  /* r378: Map > Unseen: the gods of the nations on the map, and the heavens when zoomed out (unseen.js) */
+  .map-chips .mm-un{ flex:none; display:inline-flex; align-items:center; height:34px; padding:0 12px; margin-right:6px; border:1px solid #c8bde0; border-radius:999px; background:rgba(255,253,246,.92); color:#4a3f7a; font:600 13px 'IBM Plex Sans',sans-serif; cursor:pointer; box-shadow:0 2px 8px rgba(0,0,0,.08); }
+  .map-chips .mm-un .un-onl{ display:none; }
+  .map-wrap.un-on .maplibregl-marker:not(.un-mk){ display:none !important; }
+  .map-wrap.un-on .map-fbtn, .map-wrap.un-on #mapJBtn, .map-wrap.un-on #mapJPanel, .map-wrap.un-on #mapJBar, .map-wrap.un-on #mapStoryPill, .map-wrap.un-on #mapCount, .map-wrap.un-on #mapListBtn, .map-wrap.un-on #mapCard, .map-wrap.un-on #mapList, .map-wrap.un-on #mapFilters, .map-wrap.un-on .map-strip{ display:none !important; }
+  .map-wrap.un-on .mm-bar > :not(.mm-un):not(.mm-sp){ display:none !important; }
+  .map-wrap.un-on .map-chips .mm-un{ background:#3b3166; border-color:#3b3166; color:#fffaf0; }
+  .map-wrap.un-on .mm-un .un-onl{ display:inline; } .map-wrap.un-on .mm-un .un-off{ display:none; }
+  .map-wrap.mtt-on .mm-un{ display:none !important; }
+  .un-mk{ border:0; background:none; padding:0; cursor:pointer; font-family:'IBM Plex Sans',sans-serif; transition:opacity .2s; }
+  .un-land{ display:flex; flex-direction:column; align-items:center; text-align:center; pointer-events:auto; }
+  .un-land b{ font:600 12px 'Literata',Georgia,serif; letter-spacing:.14em; color:var(--c); text-shadow:0 0 3px #fffaf0, 0 0 6px #fffaf0, 0 0 10px #fffaf0; }
+  .un-land small{ margin-top:1px; padding:1px 7px 2px; border-radius:999px; background:var(--c); color:#fffaf0; font:600 10.5px 'IBM Plex Sans',sans-serif; white-space:nowrap; box-shadow:0 1px 4px rgba(0,0,0,.25); }
+  .un-pin{ display:flex; align-items:center; gap:4px; }
+  .un-pin i{ display:grid; place-items:center; width:20px; height:20px; border-radius:50%; background:#3b3166; color:#ffe7a0; font-style:normal; font-size:10px; box-shadow:0 0 0 2px rgba(255,231,160,.6), 0 0 12px rgba(255,214,120,.7); }
+  .un-pin.k-idol i{ background:#7a2e2e; } .un-pin.k-mount i{ background:#3b3166; } .un-pin.k-nt i{ background:#2f4f7a; }
+  .un-pin span{ display:flex; flex-direction:column; text-align:left; text-shadow:0 0 3px #fffaf0, 0 0 6px #fffaf0; }
+  .un-pin b{ font-size:12px; color:#2b2a26; } .un-pin small{ font-size:10.5px; color:#5a5470; }
+  .map-wrap.un-far .un-pin:not(.sel) span{ display:none; }
+  .map-wrap.un-far .un-pin:not(.sel):hover span{ display:flex; }
+  .map-wrap.un-vfar .un-land:not(.sel) b{ display:none; }
+  .un-mk.dim{ opacity:.35; } .un-mk.sel{ z-index:3; } .un-pin.sel i{ transform:scale(1.25); } .un-land.sel small{ box-shadow:0 0 0 2px #fffaf0, 0 0 14px var(--c); }
+  .un-panel .mtt-pd{ color:#4a3f7a; }
+  .un-ic{ flex:none; display:grid; place-items:center; width:16px; height:16px; border-radius:50%; background:#3b3166; color:#ffe7a0; font-style:normal; font-size:8px; margin-top:2px; }
+  .un-ic.k-idol{ background:#7a2e2e; } .un-ic.k-nt{ background:#2f4f7a; }
+  .un-up{ display:block; width:100%; margin:2px 0 10px; padding:9px 0; border:0; border-radius:10px; background:linear-gradient(90deg,#1c2448,#3b3166); color:#ffe7a0; font:600 13px 'IBM Plex Sans',sans-serif; cursor:pointer; letter-spacing:.02em; }
+  .un-view{ margin:6px 0 0; padding:7px 9px; border-radius:8px; background:#efeaf7; font:12.5px/1.45 'IBM Plex Sans',sans-serif; color:#4a4460; }
+  .un-cos{ position:absolute; inset:0; z-index:40; opacity:0; transition:opacity .35s ease; background:#070a18; }
+  .un-cos.in{ opacity:1; }
+  .un-cos canvas{ position:absolute; inset:0; width:100%; height:100%; }
+  .un-back{ position:absolute; top:14px; left:14px; z-index:2; padding:7px 13px; border:1px solid rgba(255,231,160,.5); border-radius:999px; background:rgba(20,26,56,.7); color:#ffe7a0; font:600 13px 'IBM Plex Sans',sans-serif; cursor:pointer; }
+  .un-card{ position:absolute; z-index:2; left:14px; right:14px; bottom:64px; max-height:44%; overflow:auto; padding:12px 16px 12px; border-radius:16px; background:rgba(14,18,40,.86); border:1px solid rgba(160,180,255,.25); color:#e8e6f5; backdrop-filter:blur(6px); }
+  .un-card .un-k{ margin:0; font:600 10.5px 'IBM Plex Mono',monospace; letter-spacing:.12em; color:#9fb0ff; text-transform:uppercase; }
+  .un-card h3{ margin:2px 0 4px; font:600 20px 'Literata',Georgia,serif; color:#ffe7a0; }
+  .un-card p{ margin:0 0 6px; font:14px/1.5 'IBM Plex Sans',sans-serif; }
+  .un-card .mtt-ref{ color:#ffd27a; }
+  .un-card .un-intro{ margin-top:8px; font-size:12.5px; color:#b9b6d2; }
+  .un-views{ margin-top:8px; font-size:12.5px; color:#c9c6e0; } .un-views summary{ cursor:pointer; font-weight:600; color:#9fb0ff; } .un-views p{ font-size:12.5px; color:#c9c6e0; }
+  .un-nav{ display:flex; gap:8px; justify-content:flex-end; margin-top:6px; } .un-nav button{ width:36px; height:32px; border:1px solid rgba(255,231,160,.4); border-radius:9px; background:none; color:#ffe7a0; font-size:17px; cursor:pointer; } .un-nav button:disabled{ opacity:.3; }
+  .un-steps{ position:absolute; z-index:2; left:10px; right:10px; bottom:12px; display:flex; gap:6px; overflow-x:auto; scrollbar-width:none; }
+  .un-steps button{ flex:1 0 auto; display:flex; align-items:center; gap:6px; padding:8px 11px; border:1px solid rgba(160,180,255,.3); border-radius:999px; background:rgba(20,26,56,.7); color:#cfd6ff; font:600 12px 'IBM Plex Sans',sans-serif; cursor:pointer; white-space:nowrap; }
+  .un-steps button em{ font-style:normal; display:grid; place-items:center; width:18px; height:18px; border-radius:50%; background:rgba(160,180,255,.25); font-size:10.5px; }
+  .un-steps button.on{ background:#ffe7a0; color:#1c2448; border-color:#ffe7a0; } .un-steps button.on em{ background:#1c2448; color:#ffe7a0; }
+  @media (min-width: 760px){ .un-card{ left:auto; right:24px; top:24px; bottom:auto; width:380px; max-height:calc(100% - 110px); } }
   /* r377: Through time moments: step through an era's key events; the map, the pins and (where known) the borders follow */
   .mtt-mo{ margin:4px 0 10px; padding-top:8px; border-top:1px solid #e3d8bd; }
   .mtt-moh{ display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:6px; }

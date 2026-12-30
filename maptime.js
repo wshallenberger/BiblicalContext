@@ -425,7 +425,7 @@
     var t = e.target; if (!t.closest || !t.closest('#screen-map')) return;
     var b;
     if ((b = t.closest('#mttMode [data-mm]'))) { set(b.dataset.mm === 'time'); return; }
-    if ((b = t.closest('.mtt-it'))) { pick(b.dataset.t, +b.dataset.i, true); return; }
+    if ((b = t.closest('#mttPanel .mtt-it'))) { pick(b.dataset.t, +b.dataset.i, true); return; }
     if ((b = t.closest('#mttX'))) { pick(null); return; }
     if ((b = t.closest('#mttMore'))) { open = !open; drawPanel(); return; }
     if ((b = t.closest('#mttPanel [data-mo]'))) { goMoment(+b.dataset.mo); return; }

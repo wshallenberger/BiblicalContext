@@ -6153,7 +6153,7 @@ function mapChipsDraw() {
     '<span class="mm-split" data-s="ev"><button type="button" class="mm-main" data-c="ev"><span class="l-lg"></span><span class="l-sm"></span></button><button type="button" class="mm-more" data-dd="ev" aria-expanded="false" aria-label="Change what the map shows">' + MM_CAR + '</button></span>' +
     '<span class="mm-split mm-pins" data-s="dig"><button type="button" class="mm-main" data-dd="dig" aria-label="Pins: choose which picture pins show"><span class="mm-dl">Pins</span><span class="mm-ks"></span></button><button type="button" class="mm-more" data-dd="dig" aria-expanded="false" aria-label="Show the kinds of pins">' + MM_CAR + '</button></span>' +
     '<button type="button" class="mm-dd" data-dd="stories" aria-expanded="false">' + MM_SVG_STORY + 'Stories' + MM_CAR + '</button>' +
-    '<span class="mm-sp"></span><button type="button" class="mm-tt" data-tt="1"><span class="tt-off"><span class="l-lg">Through time</span><span class="l-sm">Time</span></span><span class="tt-on">&lsaquo; Places</span></button>';
+    '<span class="mm-sp"></span><button type="button" class="mm-un" data-un="1" aria-label="Unseen: the spiritual map"><span class="un-off"><span class="l-lg">✦ Unseen</span><span class="l-sm">✦</span></span><span class="un-onl">&lsaquo; Places</span></button><button type="button" class="mm-tt" data-tt="1"><span class="tt-off"><span class="l-lg">Through time</span><span class="l-sm">Time</span></span><span class="tt-on">&lsaquo; Places</span></button>';
   const jr = !!document.querySelector('#screen-map .map-wrap.jr-on'), story = !!mapActiveStory();
   const act = (story || jr) ? 'stories' : mapChip === 'dig' ? 'dig' : 'ev';
   const ev = box.querySelector('[data-s="ev"]'), [lg, sm] = mapEvLabel();
@@ -6242,6 +6242,15 @@ async function mapStoriesOpen(btn) {
     <p class="mm-foot">Places are named in the Bible; the roads between them are drawn as simple curves, not exact routes.</p></div>`;
   p.hidden = false; mapPanelAt(p, btn);
 }
+// r378: Map > Unseen (unseen.js) loads only when it is first turned on
+function mapUnseen() {
+  if (window.Unseen) { Unseen.set(!Unseen.on()); return; }
+  if (mapUnseen.loading) return; mapUnseen.loading = true;
+  const sc = document.createElement('script'); sc.src = 'unseen.js';
+  sc.onload = () => { try { Unseen.set(true); } catch (e) { /* ignore */ } };
+  sc.onerror = () => { mapUnseen.loading = false; };
+  document.body.appendChild(sc);
+}
 // ----- r368: the gear (bottom right) holds the map's settings -----
 const MAP_OPT = { size: 'm', motion: 'on', tints: 'on', pnames: 'off' };
 try { Object.assign(MAP_OPT, JSON.parse(localStorage.getItem('foreverMapOpt') || '{}')); } catch (e) { /* ignore */ }
@@ -6314,7 +6323,8 @@ function mapChipsInit() {
   box.addEventListener('click', ev => {
     const b = ev.target.closest('button'); if (!b) return;
     if (b.dataset.c) { if (b.dataset.c === 'ev' && b.parentElement.classList.contains('on')) { mapEvOpen(b); return; } if (b.dataset.c === 'dig' && b.parentElement.classList.contains('on')) { mapDigOpen(b); return; } mapSetChip(b.dataset.c); return; }
-    if (b.dataset.tt) { mapMenuClose(); try { MapTime.set(!MapTime.on()); } catch (e) { /* ignore */ } return; }
+    if (b.dataset.tt) { mapMenuClose(); try { if (window.Unseen && Unseen.on()) Unseen.set(false); MapTime.set(!MapTime.on()); } catch (e) { /* ignore */ } return; }
+    if (b.dataset.un) { mapMenuClose(); mapUnseen(); return; }
     if (b.dataset.dd === 'ev') { mapEvOpen(b); return; }
     if (b.dataset.dd === 'dig') { mapDigOpen(b); return; }
     if (b.dataset.dd === 'stories') { mapStoriesOpen(b); return; }
