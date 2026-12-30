@@ -334,7 +334,7 @@
       m.innerHTML =
         '<div class="rv-row rv-col"><span>Layout</span>' + seg('layout', [['verses', 'Normal'], ['reader', 'Reader’s'], ['study', 'Study']]) + '</div>' +
         '<p class="rv-hint">Reader’s: no verse numbers, the text in paragraphs and poetry lines. Study: your notes in the margin, and layers you can turn on.</p>' +
-        '<div class="rv-ly" id="rvLy" hidden><div class="rv-ly-h">Layers</div><div class="rv-ly-g">' + [['q', 'Quotes', '#b8890b'], ['nm', 'Names of God', '#b0412e'], ['rp', 'Repeated words', '#8a5cb0'], ['gn', 'Kinds of writing', '#5f7f3a']].map(function (l) { return '<button type="button" data-ly="' + l[0] + '" style="--c:' + l[2] + '"><s aria-hidden="true"></s>' + l[1] + '</button>'; }).join('') + '</div></div>' +
+        '<div class="rv-ly" id="rvLy" hidden><div class="rv-ly-h">Layers</div><div class="rv-ly-g">' + [['q', 'Quotes', '#b8890b'], ['rt', 'Retellings', '#2b7f8e'], ['nm', 'Names of God', '#b0412e'], ['id', 'Idioms', '#3567a8'], ['rp', 'Repeated words', '#8a5cb0'], ['gn', 'Kinds of writing', '#5f7f3a']].map(function (l) { return '<button type="button" data-ly="' + l[0] + '" style="--c:' + l[2] + '"><s aria-hidden="true"></s>' + l[1] + '</button>'; }).join('') + '</div></div>' +
         '<div class="rv-pg" id="rvPoetry" hidden><div class="rv-row"><span>Poetry guide</span>' + seg('poetry', [['off', 'Off'], ['on', 'On']]) + '</div>' +
           '<p class="rv-hint"><b id="rvForm"></b>. The guide colors its parts.</p>' +
           '<div class="rv-links"><button type="button" class="rv-shape">See its shape ›</button><button type="button" class="rv-how">How Hebrew poetry works</button></div></div>' +

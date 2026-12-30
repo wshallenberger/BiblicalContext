@@ -4,11 +4,13 @@
  *   nm  Names of God: LORD, Lord GOD, LORD of Hosts, God Almighty, Most High... found in the BSB text itself
  *   rp  Repeated words: the words a chapter keeps coming back to, worked out from the text (data/study/df.json says how
  *       common each word is across the Bible, so ordinary words are left out)
+ *   rt  Retellings: passages told twice (data/study/r/<book>.json): Kings and Chronicles, the Gospels, Psalm 18 and 2 Samuel 22...
+ *   id  Idioms: sayings and figures of speech of the Bible's world (data/study/idioms.json)
  *   gn  Kinds of writing: rmode.js draws it (data/genre.json); here it is only a switch
  * Nothing here loads or runs unless the layout is Study. */
 (function () {
   'use strict';
-  var LAYERS = [['q', 'Quotes', '#b8890b'], ['nm', 'Names of God', '#b0412e'], ['rp', 'Repeated words', '#8a5cb0'], ['gn', 'Kinds of writing', '#5f7f3a']];
+  var LAYERS = [['q', 'Quotes', '#b8890b'], ['rt', 'Retellings', '#2b7f8e'], ['nm', 'Names of God', '#b0412e'], ['id', 'Idioms', '#3567a8'], ['rp', 'Repeated words', '#8a5cb0'], ['gn', 'Kinds of writing', '#5f7f3a']];
   function st() { try { return ViSettings.get(); } catch (e) { return {}; } }
   function on() { return st().layout === 'study'; }
   function has(id) { return on() && (st().lyr || []).indexOf(id) >= 0; }
@@ -23,6 +25,8 @@
   var OTB = ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 'joshua', 'judges', 'ruth', '1-samuel', '2-samuel', '1-kings', '2-kings', '1-chronicles', '2-chronicles', 'ezra', 'nehemiah', 'esther', 'job', 'psalms', 'proverbs', 'ecclesiastes', 'song-of-solomon', 'isaiah', 'jeremiah', 'lamentations', 'ezekiel', 'daniel', 'hosea', 'joel', 'amos', 'obadiah', 'jonah', 'micah', 'nahum', 'habakkuk', 'zephaniah', 'haggai', 'zechariah', 'malachi'];
   function isOT(b) { return OTB.indexOf(b) >= 0; }
   function bname(b) { try { return (window.Bk && Bk.name && Bk.name(b)) || b; } catch (e) {} return b.replace(/-/g, ' ').replace(/\b\w/g, function (c) { return c.toUpperCase(); }); }
+  function sname(b) { try { if (window.Bk && Bk.short) return Bk.short(b) || bname(b); } catch (e) {} return bname(b); }
+  function refShort(r) { return (r[0] === 'psalms' ? 'Ps' : sname(r[0])) + ' ' + r[1] + ':' + r[2] + (r[3] && r[3] !== r[2] ? '-' + r[3] : ''); }
   function refTxt(r) { var n = bname(r[0]); return (r[0] === 'psalms' ? 'Psalm' : n) + ' ' + r[1] + ':' + r[2] + (r[3] && r[3] !== r[2] ? '-' + r[3] : ''); }
 
   // ---------- marking words in a verse (across red-letter and glossary spans) ----------
@@ -236,15 +240,17 @@
   }
   function doQuotes(book, chap, d) {
     if (!d) return;
-    var q = d.q || {}, by = d.by || {}, pre = chap + ':';
+    var q = d.q || {}, by = d.by || {}, pre = chap + ':', prev = {};
     verseEls().forEach(function (el) {
-      var v = el.dataset.verse, list = q[pre + v], later = by[pre + v];
+      var v = el.dataset.verse, list = q[pre + v], later = by[pre + v], now = {};
       (list || []).forEach(function (x, i) {
-        var key = 'q:' + book + ':' + chap + ':' + v + ':' + i, t = vText(el), r = x.p ? findLoose(t, x.p) : null;
+        var key = 'q:' + book + ':' + chap + ':' + v + ':' + i, t = vText(el), r = x.p ? findLoose(t, x.p) : null, sk = JSON.stringify(x.src || []) + x.s;
         if (r) wrapRange(el, r[0], r[1], 'lym lyq lyq-' + x.s, { k: key });
-        addTag(v, 'q', 'ly-q ly-q-' + x.s, x.src && x.src.length ? refTxt(x.src[0]) : (x.t || 'Echo'), key);
+        now[sk] = 1;
+        if (!prev[sk]) addTag(v, 'q', 'ly-q ly-q-' + x.s, (x.src && x.src.length ? refShort(x.src[0]) : (x.t || 'Echo')).replace(/-/g, '\u2011'), key);   // one tag for a quotation that runs on over several verses
         CARDS[key] = function () { quoteCard(x); };
       });
+      prev = now;
       if (later && later.length) {
         var key2 = 'ql:' + book + ':' + chap + ':' + v;
         addTag(v, 'q', 'ly-q ly-q-later', 'quoted later ↗ ' + later.length, key2);
@@ -253,6 +259,92 @@
     });
   }
 
+
+  // ---------- Retellings ----------
+  function rng(b, r) { var n = b === 'psalms' ? 'Psalm' : bname(b); return n + ' ' + r[0] + ':' + r[1] + (r[2] !== r[0] ? '–' + r[2] + ':' + r[3] : (r[3] !== r[1] ? '–' + r[3] : '')); }
+  function inCh(r, c) { return c >= r[0] && c <= r[2]; }
+  function firstV(r, c) { return c === r[0] ? r[1] : 1; }
+  // words of b that are not in a (longest common subsequence), for the side by side view
+  function diffMark(a, b) {
+    var A = a.split(/(\s+)/), Bw = b.split(/(\s+)/), wa = [], wb = [];
+    A.forEach(function (x) { if (x.trim()) wa.push(x); }); Bw.forEach(function (x) { if (x.trim()) wb.push(x); });
+    var norm = function (w) { return w.toLowerCase().replace(/[^a-z0-9]/g, ''); }, n = wa.length, m = wb.length, L = [];
+    for (var i = 0; i <= n; i++) { L.push(new Array(m + 1).fill(0)); }
+    for (i = n - 1; i >= 0; i--) for (var j = m - 1; j >= 0; j--) L[i][j] = norm(wa[i]) === norm(wb[j]) ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+    var keep = {}; i = 0; j = 0;
+    while (i < n && j < m) { if (norm(wa[i]) === norm(wb[j])) { keep[j] = 1; i++; j++; } else if (L[i + 1][j] >= L[i][j + 1]) i++; else j++; }
+    return wb.map(function (w, k) { return keep[k] ? esc(w) : '<mark class="lyd">' + esc(w) + '</mark>'; }).join(' ');
+  }
+  function vtextOf(b, c, v) { return chapterOf(b, c).then(function (d) { var x = d && d.verses.filter(function (y) { return y.num === v; })[0]; return x ? x.text : ''; }); }
+  function sideBySide(e, chap) {
+    var box = document.getElementById('lySbs'); if (!box) return;
+    var pr = e.p.filter(function (x) { return x[0] === chap; }); if (!pr.length) pr = e.p;
+    box.innerHTML = '<p class="ly-p ly-dimp">Loading…</p>';
+    Promise.all(pr.map(function (x) { return Promise.all([vtextOf(currentBook, x[0], x[1]), vtextOf(e.o[0], x[2], x[3])]); })).then(function (rows) {
+      if (!box.isConnected) return;
+      box.innerHTML = '<div class="ly-sbs-h"><b>' + esc(bname(currentBook)) + '</b><b>' + esc(e.o[0] === 'psalms' ? 'Psalms' : bname(e.o[0])) + '</b></div>' + rows.map(function (r, i) {
+        var x = pr[i];
+        return '<div class="ly-sbs-r"><p><sup>' + x[0] + ':' + x[1] + '</sup>' + diffMark(r[1], r[0]) + '</p><p><sup>' + x[2] + ':' + x[3] + '</sup>' + diffMark(r[0], r[1]) + '</p></div>';
+      }).join('') + '<p class="ly-p ly-dimp">Highlighted words are the ones that differ.</p>';
+    });
+  }
+  function retellCard(e, notes, chap) {
+    var html = '<div class="ly-k" style="--c:#2b7f8e">TOLD TWICE</div>';
+    if (e.g) {
+      html += '<h3 class="ly-h">' + esc(e.t) + '</h3>' + (e.sh ? '<p class="ly-p">' + esc(e.sh) + '</p>' : '') +
+        '<h4 class="ly-h4">Also told in</h4>' + e.os.map(function (o) { return '<button type="button" class="ly-li" data-go="' + o[0] + ':' + o[1] + ':' + o[2] + '"><b>' + esc(rng(o[0], o.slice(1))) + '</b></button>'; }).join('') +
+        (e.d && e.d.length ? '<h4 class="ly-h4">In ' + esc(bname(currentBook)) + '</h4>' + e.d.map(function (x) { return '<p class="ly-p ly-bul">' + esc(x) + '</p>'; }).join('') : '') +
+        '<div class="ly-btns"><button type="button" class="ly-btn" data-par="' + esc(e.g) + '">Compare the Gospels ›</button></div>';
+    } else if (e.h) {
+      html += '<h3 class="ly-h">Also in ' + e.os.map(function (o) { return esc(rng(o[0], o.slice(1))); }).join(', ') + '</h3><p class="ly-p">' + esc(e.n) + '</p>' +
+        '<div class="ly-btns">' + e.os.map(function (o) { return '<button type="button" class="ly-btn" data-go="' + o[0] + ':' + o[1] + ':' + o[2] + '">Read ' + esc(rng(o[0], o.slice(1))) + ' ›</button>'; }).join('') + '</div>';
+    } else {
+      html += '<h3 class="ly-h">Also in ' + esc(rng(e.o[0], e.o.slice(1))) + '</h3><p class="ly-p">' + esc(notes[e.k] || '') + '</p>' +
+        '<div class="ly-btns"><button type="button" class="ly-btn ly-btn2" data-sbs="1">Side by side</button><button type="button" class="ly-btn" data-go="' + e.o[0] + ':' + e.o[1] + ':' + e.o[2] + '">Read ' + esc(e.o[0] === 'psalms' ? 'Psalm ' + e.o[1] : bname(e.o[0]) + ' ' + e.o[1]) + ' ›</button></div><div id="lySbs" class="ly-sbs"></div>';
+    }
+    openCard(html);
+    var sb = card.querySelector('[data-sbs]'); if (sb) sb.addEventListener('click', function () { sb.remove(); sideBySide(e, chap); });
+    var pb = card.querySelector('[data-par]'); if (pb) pb.addEventListener('click', function () { closeCard(); try { Par.open(pb.dataset.par, 'read'); } catch (x) {} });
+  }
+  function doRetell(book, chap, d) {
+    if (!d || !d.r) return;
+    var seen = {};
+    Object.keys(d.r).forEach(function (at) {
+      d.r[at].forEach(function (e, i) {
+        if (!inCh(e.s, chap)) return;
+        var v = firstV(e.s, chap), to = chap === e.s[2] ? e.s[3] : 999, key = 'rt:' + book + ':' + at + ':' + i;
+        var lab = e.g ? 'Also in ' + e.os.map(function (o) { return sname(o[0]); }).filter(function (x, j, a) { return a.indexOf(x) === j; }).join(', ') : 'Also in ' + (e.os || [e.o]).map(function (o) { return (o[0] === 'psalms' ? 'Ps' : sname(o[0])) + ' ' + o[1] + ':' + o[2]; }).join(', ');
+        if (seen[v + lab]) return; seen[v + lab] = 1;
+        addTag(v, 'rt', 'ly-t', lab.replace(/-/g, '\u2011'), key);
+        CARDS[key] = function () { retellCard(e, d.n || {}, chap); };
+        verseEls().forEach(function (el) { var n = Number(el.dataset.verse); if (n >= v && n <= to) el.classList.add('lyt-in'); });
+      });
+    });
+  }
+
+  // ---------- Idioms ----------
+  function doIdioms(book, d) {
+    if (!d || !d.length) return;
+    var ot = isOT(book), chap = currentChapterNum, list = d.filter(function (x) { var w = x[3]; return (!w || (w === 'ot' && ot) || (w === 'nt' && !ot) || (Array.isArray(w) && w.indexOf(book) >= 0)) && (x[4] || []).indexOf(book + ' ' + chap) < 0; });
+    var seen = {};
+    verseEls().forEach(function (el) {
+      var t = vText(el), v = el.dataset.verse, hits = [];
+      list.forEach(function (x, i) {
+        if ((x[4] || []).indexOf(book + ' ' + chap + ':' + v) >= 0) return;   // a verse where the words mean something else
+        var re = new RegExp(x[0], 'g'), m;
+        while ((m = re.exec(t))) { hits.push([m.index, m.index + m[0].length, x]); if (!m[0].length) re.lastIndex++; }
+      });
+      hits.sort(function (a, b) { return b[0] - a[0]; });
+      var last = Infinity;
+      hits.forEach(function (h) {
+        if (h[1] > last) return; last = h[0];
+        var key = 'id:' + h[2][1];
+        wrapRange(el, h[0], h[1], 'lym lyi', { k: key });
+        if (!CARDS[key]) CARDS[key] = (function (x) { return function () { openCard('<div class="ly-k" style="--c:#3567a8">IDIOM</div><h3 class="ly-h">' + esc(x[1]) + '</h3><p class="ly-p">' + esc(x[2]) + '</p>'); }; })(h[2]);
+        if (!seen[key]) { seen[key] = 1; addTag(v, 'id', 'ly-i', h[2][1], key); }
+      });
+    });
+  }
   // ---------- the bar of layer switches at the top of the chapter ----------
   function bar(counts) {
     var box = document.getElementById('verseList'); if (!box) return;
@@ -281,6 +373,8 @@
     if (has('nm')) doNames(book);
     var jobs = [];
     if (has('q')) jobs.push(getJ('data/study/q/' + book + '.json').then(function (d) { if (my === gen) doQuotes(book, chap, d); }));
+    if (has('rt')) jobs.push(getJ('data/study/r/' + book + '.json').then(function (d) { if (my === gen) doRetell(book, chap, d); }));
+    if (has('id')) jobs.push(getJ('data/study/idioms.json').then(function (d) { if (my === gen) doIdioms(book, d); }));
     if (has('rp')) jobs.push(getJ('data/study/df.json').then(function (df) { if (my === gen) doRepeat(book, chap, df); }));
     tags();
     Promise.all(jobs).then(function () {
