@@ -5618,8 +5618,10 @@
   .un-ic.k-idol{ background:#7a2e2e; } .un-ic.k-nt{ background:#2f4f7a; }
   .un-up{ display:block; width:100%; margin:2px 0 10px; padding:9px 0; border:0; border-radius:10px; background:linear-gradient(90deg,#1c2448,#3b3166); color:#ffe7a0; font:600 13px 'IBM Plex Sans',sans-serif; cursor:pointer; letter-spacing:.02em; }
   .un-view{ margin:6px 0 0; padding:7px 9px; border-radius:8px; background:#efeaf7; font:12.5px/1.45 'IBM Plex Sans',sans-serif; color:#4a4460; }
-  .un-cos{ position:absolute; inset:0; z-index:40; opacity:0; transition:opacity .35s ease; background:#070a18; }
-  .un-cos.in{ opacity:1; }
+  .un-cos{ position:absolute; inset:0; z-index:40; transition:opacity .35s ease; background:#070a18; }
+  .un-cos.peek{ transition:none; pointer-events:none; }
+  .un-cos .un-card, .un-cos .un-steps, .un-cos .un-back{ transition:opacity .35s ease; }
+  .un-cos.peek .un-card, .un-cos.peek .un-steps, .un-cos.peek .un-back{ opacity:0; pointer-events:none; }
   .un-cos canvas{ position:absolute; inset:0; width:100%; height:100%; }
   .un-back{ position:absolute; top:14px; left:14px; z-index:2; padding:7px 13px; border:1px solid rgba(255,231,160,.5); border-radius:999px; background:rgba(20,26,56,.7); color:#ffe7a0; font:600 13px 'IBM Plex Sans',sans-serif; cursor:pointer; }
   .un-card{ position:absolute; z-index:2; left:14px; right:14px; bottom:64px; max-height:44%; overflow:auto; padding:12px 16px 12px; border-radius:16px; background:rgba(14,18,40,.86); border:1px solid rgba(160,180,255,.25); color:#e8e6f5; backdrop-filter:blur(6px); }
@@ -5634,6 +5636,34 @@
   .un-steps button{ flex:1 0 auto; display:flex; align-items:center; gap:6px; padding:8px 11px; border:1px solid rgba(160,180,255,.3); border-radius:999px; background:rgba(20,26,56,.7); color:#cfd6ff; font:600 12px 'IBM Plex Sans',sans-serif; cursor:pointer; white-space:nowrap; }
   .un-steps button em{ font-style:normal; display:grid; place-items:center; width:18px; height:18px; border-radius:50%; background:rgba(160,180,255,.25); font-size:10.5px; }
   .un-steps button.on{ background:#ffe7a0; color:#1c2448; border-color:#ffe7a0; } .un-steps button.on em{ background:#1c2448; color:#ffe7a0; }
+  /* r379: tappable refs, every mention, giants, Acts */
+  .un-refs .un-r{ padding:0; border:0; background:none; font:inherit; color:inherit; text-decoration:underline dotted; text-underline-offset:3px; cursor:pointer; }
+  .un-refs .un-r:hover{ text-decoration-style:solid; }
+  .un-mb{ display:flex; align-items:center; gap:6px; width:100%; margin:9px 0 0; padding:8px 10px; border:1px solid #d9d0ea; border-radius:9px; background:#fbf8ff; color:#3b3166; font:600 12.5px 'IBM Plex Sans',sans-serif; cursor:pointer; text-align:left; }
+  .un-mb em{ font-style:normal; padding:0 6px; border-radius:999px; background:#3b3166; color:#ffe7a0; font-size:11px; } .un-mb i{ margin-left:auto; font-style:normal; opacity:.6; }
+  .un-ml{ display:flex; flex-direction:column; gap:2px; margin-top:4px; }
+  .un-mi{ display:block; padding:6px 8px; border:0; border-radius:7px; background:none; text-align:left; cursor:pointer; font:12.5px/1.45 'IBM Plex Sans',sans-serif; color:#3a3630; }
+  .un-mi:hover{ background:#f3eefb; } .un-mi b{ display:block; font:600 11px 'IBM Plex Mono',monospace; color:#8a6d0b; letter-spacing:.02em; }
+  .un-mn{ margin:6px 2px 4px; padding:6px 8px; border-radius:7px; background:#f3eefb; font:12px/1.45 'IBM Plex Sans',sans-serif; color:#4a4460; }
+  .un-mw{ margin:6px 2px; font:12.5px 'IBM Plex Sans',sans-serif; color:#777; }
+  .un-seg{ display:flex; gap:4px; margin:2px 0 9px; padding:3px; border-radius:11px; background:#efeaf7; }
+  .un-seg button{ flex:1; display:inline-flex; align-items:center; justify-content:center; gap:5px; padding:7px 0; border:0; border-radius:8px; background:none; color:#4a3f7a; font:600 13px 'IBM Plex Sans',sans-serif; cursor:pointer; }
+  .un-seg button.on{ background:#fffdf6; box-shadow:0 1px 4px rgba(0,0,0,.12); color:#2b2550; }
+  .un-gc{ padding:10px 12px 10px; border-radius:12px; background:#fbf6ee; border-left:3px solid #8a5a34; }
+  .un-gk{ margin:0; font:600 10.5px 'IBM Plex Mono',monospace; letter-spacing:.12em; color:#8a5a34; text-transform:uppercase; }
+  .un-gnav{ display:flex; gap:8px; justify-content:flex-end; margin-top:8px; }
+  .un-gnav button{ min-width:38px; height:32px; padding:0 12px; border:1px solid #c9b49c; border-radius:9px; background:#fffdf6; color:#6b4426; font:600 13px 'IBM Plex Sans',sans-serif; cursor:pointer; } .un-gnav button:disabled{ opacity:.35; }
+  .un-gc .mtt-rd{ display:block; }
+  .un-gp{ display:none; } .map-wrap.un-gi .un-gp{ display:flex; }
+  .un-gp i{ background:#8a5a34; color:#fff1dc; box-shadow:0 0 0 2px rgba(255,241,220,.7), 0 0 10px rgba(138,90,52,.6); }
+  .map-wrap.un-gi .un-pin:not(.un-gp), .map-wrap.un-gi .un-land small{ display:none; }
+  .map-wrap.un-gi .un-land b{ opacity:.55; } .map-wrap.un-gi .un-gp.dim{ opacity:.45; }
+  .un-ic.un-gn{ background:#8a5a34; color:#fff1dc; font:600 9px 'IBM Plex Sans',sans-serif; }
+  .mtt-it.on .un-ic.un-gn{ box-shadow:0 0 0 2px #e8d2b8; }
+  .un-acts{ display:flex; flex-wrap:wrap; align-items:center; gap:3px 5px; min-height:20px; margin:6px 0 2px !important; font:600 12px 'IBM Plex Sans',sans-serif !important; color:#ffe7a0; }
+  .un-acts i{ font-style:normal; opacity:.45; }
+  .un-replay, .un-tog{ margin:4px 0 2px; padding:6px 11px; border:1px solid rgba(255,231,160,.45); border-radius:999px; background:none; color:#ffe7a0; font:600 12px 'IBM Plex Sans',sans-serif; cursor:pointer; }
+  .un-tog{ background:rgba(138,90,52,.35); }
   @media (min-width: 760px){ .un-card{ left:auto; right:24px; top:24px; bottom:auto; width:380px; max-height:calc(100% - 110px); } }
   /* r377: Through time moments: step through an era's key events; the map, the pins and (where known) the borders follow */
   .mtt-mo{ margin:4px 0 10px; padding-top:8px; border-top:1px solid #e3d8bd; }
