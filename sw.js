@@ -5,11 +5,11 @@
  *   - Data (chapters, commentary, timeline, ...) is served from the phone's saved copy first and refreshed in the background.
  *   - ESV and NLT text (/api/...) is NEVER saved: the publishers do not allow it, so those versions need a connection.
  */
-const VER = 'r385';
+const VER = 'r386';
 const SHELL = 'vi-shell-' + VER;
 const DATA = 'vi-data';                     // chapters and pictures; survives updates; this is what "Download for offline use" fills
 const CDN = ['fonts.googleapis.com', 'fonts.gstatic.com', 'unpkg.com'];
-const SHELL_FILES = ['./', 'index.html', 'books.js', 'bcpick.js', 'app.js', 'settings.js', 'music.js', 'saved.js', 'profile.js', 'prayer.js', 'sync.js', 'ink.js', 'notes.js', 'notedock.js', 'study.js', 'feedback.js', 'sources.js', 'plans.js', 'search.js', 'parallels.js', 'compare.js', 'genealogy.js', 'viz.js', 'layers.js', 'rmode.js', 'margin.js', 'poetryviz.js', 'journeys.js', 'maptime.js', 'unseen.js', 'jplan.js', 'commentary.js', 'glossary.js', 'glossverse.js', 'home.js', 'split.js', 'vtrans.js', 'translations.js', 'pwa.js', 'manifest.webmanifest',
+const SHELL_FILES = ['./', 'index.html', 'books.js', 'bcpick.js', 'app.js', 'settings.js', 'music.js', 'saved.js', 'profile.js', 'prayer.js', 'sync.js', 'ink.js', 'notes.js', 'notedock.js', 'study.js', 'feedback.js', 'sources.js', 'plans.js', 'search.js', 'parallels.js', 'compare.js', 'genealogy.js', 'viz.js', 'layers.js', 'rmode.js', 'margin.js', 'poetryviz.js', 'journeys.js', 'maptime.js', 'unseen.js', 'sbible.js', 'jplan.js', 'commentary.js', 'glossary.js', 'glossverse.js', 'home.js', 'split.js', 'vtrans.js', 'translations.js', 'pwa.js', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png', 'images/brand/logo.png', 'images/brand/logo-dark.png', 'images/brand/logo-tour.webp', 'images/learn/learn-watercolor.webp', 'images/learn/learn-manuscript.webp', 'images/learn/learn-map.webp', 'images/learn/learn-botanical.webp',
   'data/translations/registry.json', 'data/manifest.json'];
 
@@ -87,7 +87,7 @@ async function staleWhileRevalidate(req) {
   return res || Response.error();
 }
 
-// r385: painted map tiles never change (a new painting gets a new folder), so a saved tile is used as it is
+// r386: painted map tiles never change (a new painting gets a new folder), so a saved tile is used as it is
 const TILES = 'vi-tiles-1';
 async function tileFirst(req) {
   const c = await caches.open(TILES);

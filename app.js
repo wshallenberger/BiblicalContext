@@ -2673,6 +2673,18 @@ function renderChapter() {
   try { if (window.GV) GV.onChapter(currentBook, currentChapterNum); } catch (e) { /* the glossary is optional */ }
   try { if (window.MN) MN.apply(); } catch (e) { /* the Study margin is optional */ }
   try { studyLayers(); } catch (e) { /* the Study layers are optional */ }
+  try { studyBible(); } catch (e) { /* the Study Bible margins are optional */ }
+}
+// r386: the Study Bible margins (sbible.js) load only in Study on a wide screen
+function studyBible() {
+  if (window.SB) { SB.apply(currentBook, currentChapterNum); return; }
+  let on = false; try { on = ViSettings.get().layout === 'study' && window.innerWidth >= 1340; } catch (e) {}
+  if (!on || studyBible.loading) return;
+  studyBible.loading = true;
+  const s = document.createElement('script'); s.src = 'sbible.js';
+  s.onload = () => { try { SB.apply(currentBook, currentChapterNum); } catch (e) {} };
+  s.onerror = () => { studyBible.loading = false; };
+  document.body.appendChild(s);
 }
 // r375: the Study layers (layers.js) load only when the layout is Study, so Normal and Reader's carry none of it
 function studyLayers() {

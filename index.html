@@ -5830,6 +5830,8 @@
   html.tab:not(.desk).vwide .phone, html.tab:not(.desk):has(.phone.split) .phone, html.tab:not(.desk):has(.phone.study) .phone{ border-left:0; border-right:0; }
   html.desk body{ background:var(--page); }
   html.desk .phone{ left:calc((100vw - var(--dw)) / 2); right:calc((100vw - var(--dw)) / 2); border-left:1px solid var(--line); border-right:1px solid var(--line); }
+  /* r386: Study Bible margins: the column widens so a margin fits on each side of the text */
+  html.tab:has(.phone.sbw), html.desk:has(.phone.sbw){ --dw:min(100vw, 1640px); }
   /* ---------- r196: split view (split.js): one view full screen, or two side by side ---------- */
   .split-btn, .split-div, .split-menu{ display:none; }
   html.split-ok .split-btn{ display:grid; place-items:center; position:absolute; right:18px; bottom:calc(var(--pb, 14px) + env(safe-area-inset-bottom,0px)); z-index:9; width:var(--cs, 52px); height:var(--cs, 52px);
@@ -6245,6 +6247,38 @@
   .nd .nt-handbtn{ display:none; }
   .nt-newbtm{ display:flex; align-items:center; justify-content:center; gap:6px; width:100%; margin:18px 0 0; padding:12px 14px; border:1px dashed rgba(var(--gold-rgb),.6); border-radius:14px; background:none; color:var(--gold); font:600 14px 'IBM Plex Sans',sans-serif; cursor:pointer; }
   .nt-newbtm svg{ width:16px; height:16px; }
+
+  /* ---------- r386: Study Bible margins (sbible.js) ---------- */
+  #screen-read.sb-on{ --sbt:860px; }
+  #screen-read.sb-on #reader > :not(#sbLayer){ max-width:var(--sbt); margin-left:auto !important; margin-right:auto !important; box-sizing:border-box; }
+  #screen-read.sb-on .ly-tags{ display:none !important; }
+  #screen-read.sb-on #verseList.mn-on{ grid-template-columns:minmax(0, 1fr) 160px !important; column-gap:22px !important; }
+  .sb-layer{ position:absolute; left:0; top:0; width:100%; pointer-events:none; z-index:3; }
+  .sb-svg{ position:absolute; left:0; top:0; overflow:visible; pointer-events:none; }
+  .sb-svg path{ fill:none; stroke-width:1.6; stroke-dasharray:2 4; stroke-linecap:round; opacity:.8; }
+  .sb-svg .sb-hot path{ stroke-width:1.8; stroke-dasharray:5 4; opacity:1; }
+  .sbn{ position:absolute; box-sizing:border-box; pointer-events:auto; background:var(--ink-raised); border:1px solid color-mix(in srgb, var(--c) 28%, var(--line)); border-left:3px solid var(--c); border-radius:10px; padding:9px 11px 10px; font:13px/1.45 'IBM Plex Sans',sans-serif; color:var(--parchment); box-shadow:0 1px 3px rgba(var(--shadow-rgb),.08); transition:box-shadow .18s ease, transform .18s ease; outline:none; }
+  .sbn.hot, .sbn:focus-visible{ box-shadow:0 0 0 2px color-mix(in srgb, var(--c) 55%, transparent), 0 6px 18px rgba(var(--shadow-rgb),.16); z-index:2; }
+  .sbn-k{ display:flex; align-items:center; gap:6px; margin-bottom:2px; font:600 9.5px 'IBM Plex Mono',monospace; letter-spacing:.1em; text-transform:uppercase; color:var(--c); }
+  .sbn-k em{ margin-left:auto; font-style:normal; letter-spacing:.04em; color:var(--parchment-dim); }
+  .sbn h4{ margin:0 0 3px; font:600 14.5px/1.3 'Literata',serif; color:var(--parchment); }
+  .sbn p{ margin:0; }
+  .sbn-g{ display:flex; flex-wrap:wrap; align-items:baseline; gap:2px 8px; margin:3px 0 5px; padding:5px 8px; border-radius:7px; background:color-mix(in srgb, var(--c) 9%, var(--ink-raised)); }
+  .sbn-g b{ font:500 17px 'Cardo','Noto Serif Hebrew',serif; color:var(--c); } .sbn-g span{ font-size:12px; font-style:italic; color:var(--parchment-dim); }
+  .sbn-l{ margin:6px 0 0; padding:0; list-style:none; display:grid; gap:4px; } .sbn-l li{ padding:4px 7px; border-radius:6px; background:color-mix(in srgb, var(--c) 7%, var(--ink-raised)); font-size:12.5px; } .sbn-l b{ display:block; font:600 10.5px 'IBM Plex Mono',monospace; color:var(--c); }
+  .sbn-pic{ position:relative; margin:-9px -11px 8px; height:118px; border-radius:7px 7px 0 0; overflow:hidden; background:repeating-linear-gradient(135deg, color-mix(in srgb, var(--line) 70%, transparent) 0 10px, transparent 10px 20px); }
+  .sbn-pic img{ width:100%; height:100%; object-fit:cover; display:block; }
+  .sbn-pic span{ position:absolute; left:0; right:0; bottom:0; padding:14px 9px 5px; font-size:10.5px; line-height:1.3; color:#fff; background:linear-gradient(transparent, rgba(0,0,0,.62)); display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
+  .sbn-cr{ display:block; margin-top:5px; font-size:10px; color:var(--parchment-dim); }
+  .sbn p{ display:-webkit-box; -webkit-line-clamp:5; -webkit-box-orient:vertical; overflow:hidden; }
+  .sbn.hot p, .sbn:focus-visible p{ -webkit-line-clamp:unset; display:block; }
+  .sbn .sbn-l li:nth-child(n+4){ display:none; } .sbn.hot .sbn-l li, .sbn:focus-visible .sbn-l li{ display:block; }
+  .sbn.hot{ z-index:4; }
+  .sbn-pic{ height:100px !important; }
+  #screen-read.sb-on #verseList .lym{ text-decoration:none !important; background:none !important; border:0 !important; box-shadow:none !important; }
+  #verseList .sbx{ text-decoration:underline dotted color-mix(in srgb, var(--c) 70%, transparent); text-decoration-thickness:2px; text-underline-offset:4px; border-radius:3px; transition:background .15s ease; }
+  #verseList .sbx.sbr{ background:color-mix(in srgb, var(--c) 9%, transparent); }
+  #verseList .sbx.hot{ background:color-mix(in srgb, var(--c) 20%, transparent); }
 </style>
 </head>
 <body>

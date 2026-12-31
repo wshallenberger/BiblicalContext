@@ -352,6 +352,7 @@
   var NOUN = { q: ['quote', 'quotes'], rt: ['retelling', 'retellings'], nm: ['name of God', 'names of God'], id: ['idiom', 'idioms'], rp: ['repeated word', 'repeated words'], gn: ['kind of writing', 'kinds of writing'] };
   function bar(counts) {
     var box = document.getElementById('verseList'); if (!box) return;
+    if (document.querySelector('#screen-read.sb-on')) return;   // r386: the Study Bible margins keep their own summary
     var old = box.querySelector('.ly-bar'); if (old) old.remove();
     if (!counts) return;
     var gk = box.querySelectorAll(':scope > .gk-key summary .gk-tag').length;
