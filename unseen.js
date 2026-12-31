@@ -205,21 +205,19 @@
     try { if (wide()) { var cam = mapMain.cameraFor ? mapMain.cameraFor([[28, 26], [48, 38]], pads(), 5.6) : null; if (cam) mapMain.easeTo({ center: cam.center, zoom: Math.max(cam.zoom, PEEK + 0.4), padding: { top: 0, bottom: 0, left: 0, right: 0 }, duration: dur }); else mapMain.fitBounds([[28, 26], [48, 38]], { padding: pads(), maxZoom: 5.6, duration: dur }); } else mapMain.flyTo({ center: [35.9, 31.9], zoom: 6.5, padding: pads(), duration: dur }); } catch (e) {}
   }
 
-  // ----- the heavens: seven steps, faded in as you zoom out -----
-  var STARS = null, NAT = null, COUNCIL = null, ACTS = null;
-  var ISR = 52, SERP = 3, SONS = [5, 6, 7];
+  // ----- the heavens: ten steps, faded in as you zoom out (r389: drawn as the council above the nations) -----
+  var STARS = null, ACTS = null, CL = [];
   function seed() {
     var s = 7, r = function () { s = (s * 16807) % 2147483647; return s / 2147483647; };
-    STARS = []; for (var k = 0; k < 260; k++) STARS.push([r(), r(), r() * 1.2 + 0.2, r()]);
-    NAT = []; for (k = 0; k < 70; k++) { var a = k / 70 * Math.PI * 2 + (r() - 0.5) * 0.05; NAT.push({ a: a, rr: 0.80 + r() * 0.14, lit: r() }); }
-    COUNCIL = []; for (k = 0; k < 24; k++) COUNCIL.push(k / 24 * Math.PI * 2);
-    // each place in Acts takes the free star nearest its direction from Jerusalem (north is up)
-    var used = {}; used[ISR] = 1;
-    ACTS = (data.cosmos.acts || []).map(function (p) {
-      if (p.a == null) return { n: p.n, r: p.r, i: ISR };
-      var want = (p.a + Math.PI * 2) % (Math.PI * 2), best = -1, bd = 9;
-      NAT.forEach(function (n, k) { if (used[k]) return; var d = Math.abs(n.a - want); d = Math.min(d, Math.PI * 2 - d); if (d < bd) { bd = d; best = k; } });
-      used[best] = 1; return { n: p.n, r: p.r, i: best };
+    STARS = []; for (var k = 0; k < 220; k++) STARS.push([r(), r(), r() * 1.2 + 0.2, r()]);
+    // nine nations along the earth (the middle one becomes Israel), seven people each: about seventy
+    CL = []; for (k = 0; k < 9; k++) CL.push({ x: 100 + k * 100, y: 392 });
+    // each place in Acts goes to the nation on its side of Jerusalem (west to the left)
+    ACTS = (data.cosmos.acts || []).map(function (p, i) {
+      if (p.a == null) return { n: p.n, r: p.r, i: 4 };
+      var dx = Math.cos(p.a), want = 500 + dx * 420, best = 0, bd = 1e9;
+      CL.forEach(function (c, k) { if (k === 4) return; var d = Math.abs(c.x - want) + (i % 2) * 30; if (d < bd) { bd = d; best = k; } });
+      return { n: p.n, r: p.r, i: best };
     });
   }
   function stepIdx(flag) { var st = data.cosmos.steps; for (var k = 0; k < st.length; k++) if (st[k][flag]) return k; return -1; }
@@ -229,7 +227,7 @@
     cos = document.createElement('div'); cos.className = 'un-cos peek'; cos.id = 'unCos'; cos.style.opacity = '0';
     var c = data.cosmos;
     cos.innerHTML = '<canvas id="unCv"></canvas><button type="button" class="un-back" data-unback="1">‹ Back to the map</button>' +
-      '<div class="un-card" id="unCard"></div><div class="un-steps" role="tablist">' + c.steps.map(function (s, k) { return '<button type="button" role="tab" data-unstep="' + k + '"><em>' + (k + 1) + '</em>' + esc(s.t) + '</button>'; }).join('') + '</div>';
+      '<div class="un-card" id="unCard"></div><div class="un-steps" role="tablist">' + c.steps.map(function (s, k) { return '<button type="button" role="tab" data-unstep="' + k + '"><em>' + (k + 1) + '</em><span><b>' + esc(s.t) + '</b>' + (s.sr ? '<small>' + esc(s.sr) + '</small>' : '') + '</span></button>'; }).join('') + '</div>';
     wrap().appendChild(cos);
     full = false; step = 0; shown = 0; from = 0;
     go(0, true);
@@ -298,76 +296,169 @@
     var W = cv.clientWidth, H = cv.clientHeight, dpr = Math.min(2, window.devicePixelRatio || 1);
     if (cv.width !== Math.round(W * dpr)) { cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); }
     var x = cv.getContext('2d'); x.setTransform(dpr, 0, 0, dpr, 0, 0);
-    var g = x.createRadialGradient(W / 2, H * 0.42, 10, W / 2, H * 0.42, Math.max(W, H) * 0.8);
-    g.addColorStop(0, '#1c2448'); g.addColorStop(1, '#070a18'); x.fillStyle = g; x.fillRect(0, 0, W, H);
+    var g = x.createRadialGradient(W / 2, H * 0.3, 10, W / 2, H * 0.3, Math.max(W, H) * 0.9);
+    g.addColorStop(0, '#16224a'); g.addColorStop(1, '#060a1a'); x.fillStyle = g; x.fillRect(0, 0, W, H);
     var tw = (now || 0) / 1000;
-    STARS.forEach(function (q) { x.globalAlpha = 0.35 + 0.35 * Math.sin(tw * 1.3 + q[3] * 9); x.fillStyle = '#cfd8ff'; x.beginPath(); x.arc(q[0] * W, q[1] * H, q[2] * 0.8, 0, 7); x.fill(); });
+    STARS.forEach(function (q) { x.globalAlpha = 0.3 + 0.3 * Math.sin(tw * 1.3 + q[3] * 9); x.fillStyle = '#cfd8ff'; x.beginPath(); x.arc(q[0] * W, q[1] * H, q[2] * 0.75, 0, 7); x.fill(); });
     x.globalAlpha = 1;
-    var wd = wide(), aw = wd ? W - 420 : W, cx = aw / 2, cy = H * (wd ? 0.45 : 0.31), R = Math.min(aw * (wd ? 0.33 : 0.34), H * (wd ? 0.32 : 0.24));
-    // how far through each step we are (0 to 1 for each transition)
-    var eden = lerp(0, 1, s), sons = lerp(0, 1, s - 1), given = lerp(0, 1, s - 2), judged = lerp(0, 1, s - 3), pent = lerp(0, 1, s - 4), all = lerp(0, 1, s - 5);
-    var lit = actsLit(now || 0);
-    // God at the centre
-    var gl = x.createRadialGradient(cx, cy, 2, cx, cy, R * 0.32); gl.addColorStop(0, 'rgba(255,236,170,1)'); gl.addColorStop(0.4, 'rgba(240,200,90,.55)'); gl.addColorStop(1, 'rgba(240,200,90,0)');
-    x.fillStyle = gl; x.beginPath(); x.arc(cx, cy, R * (0.32 + 0.06 * all), 0, 7); x.fill();
-    // the council ring: blue, turning red when judged, fading at the end
-    var ringCol = function (a) { return judged > 0 ? 'rgba(' + Math.round(lerp(120, 200, judged)) + ',' + Math.round(lerp(160, 70, judged)) + ',' + Math.round(lerp(255, 70, judged)) + ',' + a + ')' : 'rgba(120,160,255,' + a + ')'; };
-    COUNCIL.forEach(function (a, k) {
-      var rr = 0.45, col = ringCol(0.9 - 0.6 * all), rad = 3.2;
-      if (k === SERP) {   // Eden: one of the council falls away, red
-        rr = lerp(0.45, 0.8, eden); col = 'rgba(' + Math.round(lerp(120, 220, eden)) + ',' + Math.round(lerp(160, 60, eden)) + ',' + Math.round(lerp(255, 60, eden)) + ',' + (0.95 - 0.5 * given) + ')';
-        if (eden > 0 && eden < 1.01) { x.strokeStyle = 'rgba(220,70,70,' + (0.35 * eden * (1 - sons)) + ')'; x.setLineDash([3, 4]); x.beginPath(); x.moveTo(cx + Math.cos(a) * R * 0.45, cy + Math.sin(a) * R * 0.45); x.lineTo(cx + Math.cos(a) * R * rr, cy + Math.sin(a) * R * rr); x.stroke(); x.setLineDash([]); }
-      } else if (SONS.indexOf(k) >= 0) {   // Genesis 6: sons of God leave their place for the earth below
-        rr = lerp(0.45, 0.74, sons); if (sons > 0) col = 'rgba(' + Math.round(lerp(120, 210, sons)) + ',' + Math.round(lerp(160, 80, sons)) + ',' + Math.round(lerp(255, 80, sons)) + ',' + (0.95 - 0.55 * given) + ')';
-      }
-      var px = cx + Math.cos(a) * R * rr, py = cy + Math.sin(a) * R * rr;
-      x.fillStyle = col; x.beginPath(); x.arc(px, py, rad, 0, 7); x.fill();
-      if (SONS.indexOf(k) >= 0 && sons > 0.2) {   // and the Nephilim beside them
-        var na = (sons - 0.2) / 0.8 * (1 - 0.6 * given);
-        [-0.06, 0.06].forEach(function (d) { var qx = cx + Math.cos(a + d) * R * 0.86, qy = cy + Math.sin(a + d) * R * 0.86; x.fillStyle = 'rgba(200,90,70,' + na + ')'; x.beginPath(); x.arc(qx, qy, 4.2, 0, 7); x.fill(); });
-      }
+    // the drawing area: between the timeline and the card on a computer; above the card on a phone
+    var wd = wide(), ax = wd ? 214 : 6, aw = wd ? W - 214 - 380 : W - 12, ay = wd ? 24 : 50, ah = wd ? H - 48 : Math.max(220, H * 0.5 - 50);
+    var sx = aw / 1000, sy = Math.min(ah / 600, sx * 1.7), sc = Math.min(sx, sy) * (wd ? 1.08 : 1), ox = ax, oy = ay + (ah - 600 * sy) / 2;
+    var X = function (v) { return ox + v * sx; }, Y = function (v) { return oy + v * sy; };
+    function pk(k) { return Math.max(0, Math.min(1, s - k + 1)); }
+    var eden = pk(1), fall = pk(2), babel = pk(3), isr = pk(4), pri = pk(5), jud = pk(6), vic = pk(7), pent = pk(8), newc = pk(9);
+    var GOLD = '255,211,107', BLUE = '143,180,255', RED = '255,96,96';
+    function col(c, a) { return 'rgba(' + c + ',' + a + ')'; }
+    function mix(c1, c2, t) { var a = c1.split(','), b = c2.split(','); return a.map(function (v, i) { return Math.round(+v + (b[i] - v) * t); }).join(','); }
+    function glow(c, b) { x.shadowColor = 'rgba(' + c + ',.85)'; x.shadowBlur = b * sc; }
+    function noglow() { x.shadowBlur = 0; }
+    function dot(px, py, r, c, a) { if (a <= 0.01) return; x.globalAlpha = a; glow(c, 14); x.fillStyle = col(c, 1); x.beginPath(); x.arc(X(px), Y(py), r * sc, 0, 7); x.fill(); noglow(); x.globalAlpha = 1; }
+    function line(pts, c, a, w, dash) {
+      if (a <= 0.01) return; x.globalAlpha = a; x.strokeStyle = col(c, 1); x.lineWidth = (w || 1.6) * sc; x.setLineDash(dash ? dash.map(function (d) { return d * sc; }) : []);
+      x.beginPath(); x.moveTo(X(pts[0]), Y(pts[1]));
+      if (pts.length === 4) x.lineTo(X(pts[2]), Y(pts[3])); else x.bezierCurveTo(X(pts[2]), Y(pts[3]), X(pts[4]), Y(pts[5]), X(pts[6]), Y(pts[7]));
+      x.stroke(); x.setLineDash([]); x.globalAlpha = 1;
+    }
+    function branch(x1, y1, x2, y2, c, a, w) { var my = (y1 + y2) / 2; line([x1, y1, x1, my, x2, my, x2, y2], c, a, w); }
+    function pill(px, py, txt, c, a, opt) {
+      if (a <= 0.01) return; opt = opt || {};
+      var fs = (opt.fs || 18) * sc; x.font = (opt.it ? 'italic ' : '') + '500 ' + fs + 'px Literata, Georgia, serif';
+      var tw2 = x.measureText(txt).width, pw = tw2 + 30 * sc, ph = fs * 1.9;
+      x.globalAlpha = a; glow(c, opt.glow == null ? 12 : opt.glow);
+      x.fillStyle = opt.bg || 'rgba(14,20,44,.92)'; x.strokeStyle = col(c, 1); x.lineWidth = 1.6 * sc;
+      x.beginPath(); if (x.roundRect) x.roundRect(X(px) - pw / 2, Y(py) - ph / 2, pw, ph, ph / 2); else x.rect(X(px) - pw / 2, Y(py) - ph / 2, pw, ph);
+      x.fill(); noglow(); x.stroke();
+      x.fillStyle = opt.tc || '#ffe9b0'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(txt, X(px), Y(py) + 1 * sc);
+      x.globalAlpha = 1;
+    }
+    function caps(px, py, txt, c, a, fs) { if (a <= 0.01) return; x.globalAlpha = a; x.font = '600 ' + (fs || 11) * sc + 'px "IBM Plex Mono", monospace'; x.fillStyle = col(c, 1); x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(txt.split('').join(String.fromCharCode(8202)), X(px), Y(py)); x.globalAlpha = 1; }
+    function crown(px, py, r, c, a) {
+      if (a <= 0.01) return; x.globalAlpha = a; glow(c, 16);
+      x.fillStyle = 'rgba(30,14,18,.9)'; x.strokeStyle = col(c, 1); x.lineWidth = 1.6 * sc; x.beginPath(); x.arc(X(px), Y(py), r * sc, 0, 7); x.fill(); x.stroke(); noglow();
+      var k = r * 0.5; x.fillStyle = col(c, 1); x.beginPath();
+      x.moveTo(X(px - k), Y(py + k * 0.6)); x.lineTo(X(px - k), Y(py - k * 0.4)); x.lineTo(X(px - k * 0.5), Y(py)); x.lineTo(X(px), Y(py - k * 0.7)); x.lineTo(X(px + k * 0.5), Y(py)); x.lineTo(X(px + k), Y(py - k * 0.4)); x.lineTo(X(px + k), Y(py + k * 0.6)); x.closePath(); x.fill();
+      x.globalAlpha = 1;
+    }
+    var lit = actsLit(now || 0), litBy = {};
+    ACTS.forEach(function (p, k) { var t = Math.max(0, Math.min(1, lit - k)); litBy[p.i] = Math.max(litBy[p.i] || 0, t); });
+    // the earth
+    var eg = Math.max(newc, 0), rim = mix(BLUE, GOLD, eg);
+    x.save(); x.beginPath(); x.ellipse(X(500), Y(455 + 1500), 1500 * sx, 1500 * sy, 0, 0, 7);
+    var ef = x.createLinearGradient(0, Y(455), 0, Y(600)); ef.addColorStop(0, 'rgba(' + mix('40,70,130', '120,100,50', eg) + ',.55)'); ef.addColorStop(1, 'rgba(8,14,32,.9)');
+    x.fillStyle = ef; x.fill(); glow(rim, 22); x.strokeStyle = col(rim, 0.9); x.lineWidth = 2 * sc; x.stroke(); noglow(); x.restore();
+    // the prison below the earth (Genesis 6; 2 Peter 2:4; Jude 6)
+    var pa = fall * (1 - 0.6 * vic) * (1 - newc);
+    if (pa > 0.01) { var pg = x.createRadialGradient(X(500), Y(575), 2, X(500), Y(575), 120 * sc); pg.addColorStop(0, col(RED, 0.45 * pa)); pg.addColorStop(1, col(RED, 0)); x.fillStyle = pg; x.fillRect(X(360), Y(520), 280 * sx, 100 * sy); pill(500, 572, 'PRISON', RED, pa, { fs: 12, tc: '#ffb3b3' }); }
+    // Yahweh
+    var yg = 0.85 + 0.15 * Math.sin(tw * 1.6);
+    var rg = x.createRadialGradient(X(500), Y(62), 4, X(500), Y(62), 150 * sc); rg.addColorStop(0, col(GOLD, 0.55 * yg)); rg.addColorStop(1, col(GOLD, 0)); x.fillStyle = rg; x.fillRect(X(330), Y(-60), 340 * sx, 260 * sy);
+    x.save(); glow(GOLD, 26); x.fillStyle = 'rgba(30,24,10,.92)'; x.strokeStyle = col(GOLD, 1); x.lineWidth = 2.2 * sc;
+    var dh = 48 * sc, dcx = X(500), dcy = Y(62); x.beginPath(); x.moveTo(dcx, dcy - dh); x.lineTo(dcx + dh * 1.15, dcy); x.lineTo(dcx, dcy + dh); x.lineTo(dcx - dh * 1.15, dcy); x.closePath(); x.fill(); x.stroke(); x.restore();
+    x.font = '600 ' + 17 * sc + 'px Literata, Georgia, serif'; x.fillStyle = '#ffe9b0'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('YAHWEH', X(500), Y(63));
+    x.globalAlpha = 0.9; x.strokeStyle = col(GOLD, 1); x.lineWidth = 2 * sc; x.beginPath(); x.moveTo(dcx, dcy + dh); x.lineTo(dcx, Y(150) - 16 * sc); x.stroke(); x.globalAlpha = 1;
+    // the council ring
+    for (var k = 0; k < 12; k++) { var an = k / 12 * Math.PI * 2 + tw * 0.08; dot(500 + Math.cos(an) * 250, 150 + Math.sin(an) * 26, 4.2, GOLD, 0.95); }
+    x.globalAlpha = 0.25; x.strokeStyle = col(GOLD, 1); x.lineWidth = 1 * sc; x.beginPath(); x.ellipse(X(500), Y(150), 250 * sx, 26 * sy, 0, 0, 7); x.stroke(); x.globalAlpha = 1;
+    pill(500, 150, 'Divine Council', GOLD, 1);
+    // the sons of God
+    var SX = [180, 260, 340, 420, 500, 580, 660, 740, 820], SY = 250;
+    x.globalAlpha = 0.6; x.strokeStyle = col(GOLD, 1); x.lineWidth = 1.2 * sc; x.setLineDash([6 * sc, 6 * sc]); x.beginPath(); if (x.roundRect) x.roundRect(X(140), Y(220), 720 * sx, 70 * sy, 35 * sc); x.stroke(); x.setLineDash([]); x.globalAlpha = 1;
+    x.font = 'italic 500 ' + 16 * sc + 'px Literata, Georgia, serif'; x.fillStyle = '#ffe9b0'; x.textAlign = 'center'; x.fillText('sons of God', X(500), Y(276));
+    SX.forEach(function (sx, i) {
+      var c = GOLD, a = 1;
+      if (i === 8) { c = mix(GOLD, RED, eden); }                                   // the rebel in Eden
+      if (i !== 4 && i !== 8) { c = mix(GOLD, RED, jud); a = 1 - 0.7 * vic; }        // the rulers judged, then disarmed
+      if (i === 8) a = 1 - 0.7 * vic;
+      if ((i === 2 || i === 6) && pri > 0) c = mix(c, RED, pri);
+      branch(500, 169, sx, 244, mix(GOLD, c, 0.6), 0.55 * a, 1.3);
+      dot(sx, 247, 6.5, c, a);
+      // allotted to the nations at Babel (the middle one stays with Israel)
+      if (i !== 4) { var cl = CL[i], lc = mix(BLUE, RED, jud); branch(sx, 254, cl.x, cl.y - 12, lc, 0.5 * babel * (1 - 0.75 * vic), 1.3); }
     });
-    // the nations: lines to the council once given over; lit gold as Acts reaches them; all gold at the end
-    var acti = {}; ACTS.forEach(function (p, k) { acti[p.i] = k; });
-    var ix = cx + Math.cos(NAT[ISR].a) * R * NAT[ISR].rr * 1.25, iy = cy + Math.sin(NAT[ISR].a) * R * NAT[ISR].rr * 1.25;
-    NAT.forEach(function (n, k) {
-      var px = cx + Math.cos(n.a) * R * n.rr * 1.25, py = cy + Math.sin(n.a) * R * n.rr * 1.25, isr = k === ISR;
-      var c = Math.floor(n.a / (Math.PI * 2) * 24) % 24, ca = COUNCIL[c], qx = cx + Math.cos(ca) * R * 0.45, qy = cy + Math.sin(ca) * R * 0.45;
-      var ak = acti[k], al = ak == null ? 0 : Math.max(0, Math.min(1, lit - ak)) * Math.min(1, pent * 1.5);
-      if (given > 0 && !isr) {
-        x.strokeStyle = judged > 0 ? 'rgba(200,90,90,' + (0.25 * given * (1 - all) * (1 - al)) + ')' : 'rgba(120,160,255,' + (0.22 * given * (1 - all)) + ')';
-        x.lineWidth = 1; x.beginPath(); x.moveTo(px, py); x.lineTo(qx, qy); x.stroke();
-      }
-      if (isr && given > 0) { x.strokeStyle = 'rgba(240,200,90,' + (0.6 * given) + ')'; x.lineWidth = 1.5; x.beginPath(); x.moveTo(px, py); x.lineTo(cx, cy); x.stroke(); }
-      if (al > 0 && !isr) { x.strokeStyle = 'rgba(255,214,120,' + (0.35 * al * (1 - all)) + ')'; x.lineWidth = 1; x.beginPath(); x.moveTo(ix, iy); x.lineTo(px, py); x.stroke(); }
-      var relit = isr ? 1 : Math.max(al, all);
-      var dimmed = isr ? 0 : given * (1 - relit);
-      var r = 2.6 + 1.2 * relit;
-      x.fillStyle = relit > 0.02 ? 'rgba(255,' + Math.round(lerp(255, 214, relit)) + ',' + Math.round(lerp(255, 120, relit)) + ',' + (0.6 + 0.4 * relit) + ')' : 'rgba(220,228,255,' + (0.9 - 0.55 * dimmed) + ')';
-      x.beginPath(); x.arc(px, py, r, 0, 7); x.fill();
-      if (relit > 0.5) { x.fillStyle = 'rgba(255,214,120,' + (0.18 * relit) + ')'; x.beginPath(); x.arc(px, py, r * 3, 0, 7); x.fill(); }
+    // Eden and the rebel
+    if (eden > 0.01) {
+      var ea = eden * (1 - fall * 0.7);
+      x.globalAlpha = ea; glow(GOLD, 14); x.fillStyle = col(GOLD, 1);
+      x.beginPath(); x.arc(X(905), Y(92), 22 * sc, 0, 7); x.arc(X(885), Y(102), 16 * sc, 0, 7); x.arc(X(925), Y(102), 16 * sc, 0, 7); x.fill(); x.fillRect(X(905) - 4 * sc, Y(105), 8 * sc, 30 * sc); noglow(); x.globalAlpha = 1;
+      caps(905, 150, 'EDEN', GOLD, ea, 12);
+      var t = Math.min(1, eden * 1.4); line([820, 247, 860, 200, 880, 180, 900, 140 + (1 - t) * 100], RED, ea * t, 2, [6, 5]);
+      pill(820, 205, 'the rebel', RED, eden * (1 - fall), { fs: 12, tc: '#ffc2c2', glow: 6 });
+    }
+    // Genesis 6: some leave their place for the earth, and are held for judgment
+    var FX = [400, 450, 500, 550, 600];
+    FX.forEach(function (fx, i) {
+      if (fall <= 0.01) return;
+      var t1 = Math.min(1, fall * 1.6), t2 = Math.max(0, fall * 1.6 - 0.6);
+      var px = 500 + (fx - 500) * t1, py = 262 + 70 * t1 + 230 * t2 + (babel > 0 ? 0 : 0);
+      if (s >= 3) py = 562;
+      dot(px, Math.min(py, 562), 6, RED, (s >= 3 ? 0.5 : 0.95) * (1 - newc));
+      if (t1 > 0 && s < 3) line([500, 262, px, py - 10], RED, 0.6 * (1 - t2), 1.4, [4, 4]);
     });
-    // labels
-    x.font = '600 11px "IBM Plex Mono", monospace'; x.textAlign = 'center'; x.fillStyle = 'rgba(255,236,170,.9)';
-    x.fillText('GOD MOST HIGH', cx, cy + R * 0.32 + 14);
-    if (given > 0.3 && !(pent > 0.5 && all < 0.5)) { x.globalAlpha = given; x.fillText("THE LORD'S PORTION", ix, iy + 18); x.globalAlpha = 1; }
-    var ca2 = 0.8 * (1 - all);
-    x.fillStyle = 'rgba(170,195,255,' + ca2 + ')'; x.fillText(judged > 0.5 ? 'THE RULERS JUDGED' : 'THE COUNCIL', cx, cy - R * 0.45 - 12);
-    var sa = COUNCIL[SERP], la = eden * (1 - sons);
-    if (la > 0.05) { x.fillStyle = 'rgba(240,130,120,' + la + ')'; x.textAlign = 'left'; x.fillText('THE SERPENT', cx + Math.cos(sa) * R * 0.8 + 10, cy + Math.sin(sa) * R * 0.8 + 4); x.textAlign = 'center'; }
-    var na2 = sons * (1 - given);
-    if (na2 > 0.05) { x.fillStyle = 'rgba(240,140,120,' + na2 + ')'; x.fillText('THE NEPHILIM', cx, cy + R * 0.86 + 20); }
-    // Acts: the newest place reached, by its star
-    if (pent > 0.5 && all < 0.5 && lit > 0) {
-      var cur = ACTS[Math.min(ACTS.length - 1, Math.floor(lit - 0.001))], n = NAT[cur.i], fa = Math.min(1, lit - Math.floor(lit - 0.001));
-      var lx = cx + Math.cos(n.a) * R * (n.rr * 1.25 + 0.16), ly = cy + Math.sin(n.a) * R * (n.rr * 1.25 + 0.16);
-      x.textAlign = Math.cos(n.a) > 0.3 ? 'left' : Math.cos(n.a) < -0.3 ? 'right' : 'center';
-      x.font = '600 12px "IBM Plex Sans", sans-serif';
-      var tw2 = x.measureText(cur.n).width, al2 = x.textAlign, left = al2 === 'left' ? lx : al2 === 'right' ? lx - tw2 : lx - tw2 / 2;
-      if (left < 8) lx += 8 - left; else if (left + tw2 > W - 8) lx -= left + tw2 - (W - 8);
-      x.fillStyle = 'rgba(255,236,170,' + (0.4 + 0.6 * fa) + ')'; x.fillText(cur.n, lx, ly);
-      x.font = '500 10px "IBM Plex Mono", monospace'; x.fillStyle = 'rgba(255,214,120,' + (0.3 + 0.5 * fa) + ')'; x.fillText(cur.r.toUpperCase(), lx, ly + 13);
-      x.textAlign = 'center';
+    caps(500, 335, 'GENESIS 6:1-4', RED, fall * (1 - babel) * 0.9, 11);
+    // Babel: the tower, and the nations given their boundaries
+    if (babel > 0.01) {
+      var ba = babel * (1 - isr);
+      x.globalAlpha = ba; glow(GOLD, 18); x.fillStyle = 'rgba(60,46,20,.95)'; x.strokeStyle = col(GOLD, 0.9); x.lineWidth = 1.4 * sc;
+      for (var t = 0; t < 4; t++) { var bw = 120 - t * 26, by = 470 - t * 16; x.beginPath(); x.rect(X(500 - bw / 2), Y(by), bw * sx, 16 * sy); x.fill(); x.stroke(); }
+      noglow(); x.globalAlpha = 1; caps(500, 492, 'BABEL', GOLD, ba, 12);
+    }
+    CL.forEach(function (c, i) {
+      var a = i === 4 ? isr : babel; if (a <= 0.01) return;
+      var tc = i === 4 ? GOLD : BLUE;
+      var l = litBy[i] || 0; if (pent > 0.5 || newc > 0) tc = mix(tc, GOLD, Math.max(l, newc));
+      if (i !== 4) tc = mix(tc, BLUE, 0);
+      dot(c.x, c.y - 12, 4.5, tc, a);
+      for (var k2 = 0; k2 < 7; k2++) { var row = k2 < 3 ? 0 : 1, kk = row ? k2 - 3 : k2, n = row ? 4 : 3, px2 = c.x + (kk - (n - 1) / 2) * 14, py2 = c.y + 8 + row * 13; branch(c.x, c.y - 8, px2, py2 - 3, tc, 0.35 * a, 1); dot(px2, py2, 3, tc, a * 0.95); }
+    });
+    caps(500, 515, '~70 NATIONS', BLUE, babel * (1 - newc) * (1 - isr * 0.3) * 0.9, 11);
+    // Israel, the LORD's portion
+    if (isr > 0.01) {
+      line([500, 169, 500, 362], GOLD, isr * 0.9, 2.2);
+      crown(500, 370, 14, GOLD, isr);
+      pill(500, 432, 'Israel', GOLD, isr * (1 - pent * 0.3), { fs: 13 });
+      caps(500, 455, "THE LORD'S PORTION", GOLD, isr * (1 - pri), 10);
+    }
+    // the princes of Daniel 10
+    if (pri > 0.01) {
+      var pa2 = pri * (1 - vic * 0.6);
+      crown(340, 247, 11, RED, pa2); crown(660, 247, 11, RED, pa2); crown(500, 247, 11, GOLD, pri);
+      pill(340, 205, 'Prince of Greece', RED, pa2 * (1 - jud), { fs: 11, tc: '#ffc2c2', glow: 6 });
+      pill(660, 205, 'Prince of Persia', RED, pa2 * (1 - jud), { fs: 11, tc: '#ffc2c2', glow: 6 });
+      pill(500, 205, 'Michael', GOLD, pri * (1 - jud), { fs: 11, glow: 6 });
+      caps(300, 440, 'GREECE', BLUE, pri * (1 - jud), 10); caps(700, 440, 'PERSIA', BLUE, pri * (1 - jud), 10);
+    }
+    // Psalm 82: the rulers judged
+    if (jud > 0.01) {
+      var ja = jud * (1 - vic);
+      x.globalAlpha = ja * 0.8; x.strokeStyle = col(RED, 1); x.lineWidth = 1.4 * sc; x.setLineDash([5 * sc, 5 * sc]); x.beginPath(); if (x.roundRect) x.roundRect(X(150), Y(300), 700 * sx, 40 * sy, 20 * sc); x.stroke(); x.setLineDash([]); x.globalAlpha = 1;
+      caps(500, 320, 'PSALM 82 · THE RULERS JUDGED', RED, ja, 11);
+    }
+    // the cross: Christ's victory over the powers
+    if (vic > 0.01) {
+      var va = vic * (1 - pent * 0.5);
+      var vg = x.createRadialGradient(X(500), Y(318), 2, X(500), Y(318), 70 * sc); vg.addColorStop(0, col(GOLD, 0.7 * va)); vg.addColorStop(1, col(GOLD, 0)); x.fillStyle = vg; x.fillRect(X(420), Y(240), 160 * sx, 160 * sy);
+      x.globalAlpha = va; glow(GOLD, 18); x.fillStyle = col(GOLD, 1);
+      x.fillRect(X(500) - 4 * sc, Y(318) - 22 * sc, 8 * sc, 44 * sc); x.fillRect(X(500) - 18 * sc, Y(318) - 12 * sc, 36 * sc, 8 * sc); noglow(); x.globalAlpha = 1;
+      caps(500, 352, "CHRIST'S VICTORY", GOLD, vic * (1 - pent), 11);
+    }
+    // Pentecost: from Jerusalem out to the nations
+    if (pent > 0.01) {
+      var fl = 0.8 + 0.2 * Math.sin(tw * 6);
+      x.globalAlpha = pent; glow('255,140,60', 18); x.fillStyle = 'rgba(255,170,80,' + fl + ')';
+      x.beginPath(); x.moveTo(X(500), Y(372)); x.bezierCurveTo(X(486), Y(388), X(490), Y(402), X(500), Y(406)); x.bezierCurveTo(X(510), Y(402), X(514), Y(388), X(500), Y(372)); x.fill(); noglow(); x.globalAlpha = 1;
+      ACTS.forEach(function (p, k) {
+        var t = Math.max(0, Math.min(1, lit - k)) * (1 - newc); if (t <= 0 || p.i === 4) return;
+        var c = CL[p.i], mx = (500 + c.x) / 2;
+        line([500, 400, mx, 330, mx, 330, c.x, c.y - 14], GOLD, 0.55 * t, 1.4);
+      });
+      var cur = ACTS[Math.min(ACTS.length - 1, Math.floor(lit - 0.001))];
+      if (lit > 0 && cur && newc < 0.5) { var cc = CL[cur.i]; caps(cc.x, cc.y + 50, cur.n.toUpperCase() + ' · ' + cur.r.toUpperCase(), GOLD, Math.min(1, lit - Math.floor(lit - 0.001)) * (1 - newc), 10); }
+    }
+    // the new creation
+    if (newc > 0.01) {
+      var ng = x.createRadialGradient(X(500), Y(470), 10, X(500), Y(470), 420 * sc); ng.addColorStop(0, col(GOLD, 0.35 * newc)); ng.addColorStop(1, col(GOLD, 0)); x.fillStyle = ng; x.fillRect(X(80), Y(330), 840 * sx, 280 * sy);
+      pill(500, 540, 'New Creation', GOLD, newc, { fs: 17 });
+      caps(500, 572, 'FROM EVERY NATION · THEY WILL REIGN FOREVER', GOLD, newc, 10);
     }
     var shownN = Math.floor(lit + 0.0001);
     if (shownN !== actsShown) { actsShown = shownN; var el = $('unActs'); if (el) el.innerHTML = ACTS.slice(0, shownN).map(function (p) { return '<span>' + esc(p.n) + '</span>'; }).join('<i>›</i>'); }

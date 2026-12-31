@@ -5693,7 +5693,17 @@
   .un-acts i{ font-style:normal; opacity:.45; }
   .un-replay, .un-tog{ margin:4px 0 2px; padding:6px 11px; border:1px solid rgba(255,231,160,.45); border-radius:999px; background:none; color:#ffe7a0; font:600 12px 'IBM Plex Sans',sans-serif; cursor:pointer; }
   .un-tog{ background:rgba(138,90,52,.35); }
-  @media (min-width: 760px){ .un-card{ left:auto; right:24px; top:24px; bottom:auto; width:380px; max-height:calc(100% - 110px); } }
+  @media (min-width: 760px){ .un-card{ left:auto; right:20px; top:20px; bottom:auto; width:350px; max-height:calc(100% - 40px); } }
+  .un-steps button span{ display:flex; flex-direction:column; align-items:flex-start; line-height:1.15; } .un-steps button small{ display:none; }
+  @media (min-width: 760px){
+    .un-steps{ left:14px; right:auto; top:60px; bottom:auto; width:190px; flex-direction:column; gap:1px; overflow:visible; }
+    .un-steps button{ flex:none; width:100%; justify-content:flex-start; padding:7px 10px; border-radius:12px; border-color:transparent; background:transparent; white-space:normal; text-align:left; }
+    .un-steps button:hover{ background:rgba(40,50,96,.55); }
+    .un-steps button em{ width:22px; height:22px; flex:none; border:1px solid rgba(255,211,107,.45); background:rgba(14,20,44,.8); color:#ffd36b; }
+    .un-steps button b{ font:600 12.5px 'IBM Plex Sans',sans-serif; color:#e8ecff; } .un-steps button small{ display:block; margin-top:1px; font:11px 'IBM Plex Sans',sans-serif; color:#8f9bd0; }
+    .un-steps button.on{ background:rgba(255,211,107,.12); border-color:rgba(255,211,107,.45); } .un-steps button.on b{ color:#ffe7a0; } .un-steps button.on em{ background:#ffd36b; color:#1c2448; }
+    .un-steps::before{ content:''; position:absolute; left:20px; top:14px; bottom:14px; width:1px; background:rgba(255,211,107,.25); z-index:-1; }
+  }
   /* r377: Through time moments: step through an era's key events; the map, the pins and (where known) the borders follow */
   .mtt-mo{ margin:4px 0 10px; padding-top:8px; border-top:1px solid #e3d8bd; }
   .mtt-moh{ display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:6px; }
