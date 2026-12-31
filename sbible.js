@@ -11,6 +11,12 @@
   var SUMN = { ws: ['word study', 'word studies'], q: ['quote', 'quotes'], cm: ['commentary', 'commentary'], ar: ['archaeology', 'archaeology'], pp: ['person', 'people'], th: ['theme', 'themes'], hs: ['history', 'history'], gl: ['glossary', 'glossary'], gp: ['Gospel parallel', 'Gospel parallels'], rt: ['retelling', 'retellings'], mp: ['map', 'maps'], id: ['idiom', 'idioms'], nm: ['name of God', 'names of God'] };
   var GRP = { wd: 'ws', rp: 'ws' };   // r398: Greek/Hebrew words and repeated words are word studies too
   function grp(k) { return GRP[k] || k; }
+  // r399: every kind of margin note can be turned off in the Read options (settings 'sbo': the kinds turned off)
+  var TG = [['ws', 'Word studies', '#6b4fa0'], ['cm', 'Commentary', '#a07a12'], ['q', 'Quotes', '#b8890b'], ['gp', 'Gospel parallels', '#2b7f8e'], ['mp', 'Maps', '#3d6e57'],
+    ['ar', 'Archaeology', '#6b5a2a'], ['pp', 'People', '#a0522d'], ['gl', 'Glossary', '#7a6a3a'], ['th', 'Themes', '#4f6b3a'], ['hs', 'History', '#4d6b7a'],
+    ['id', 'Idioms', '#3567a8'], ['nm', 'Names of God', '#b0412e'], ['fl', 'The flow', '#7a5a2a']];
+  function tg(k) { return k === 'wd' || k === 'rp' ? 'ws' : k === 'rt' ? 'gp' : k; }
+  function vis(n) { var o = st().sbo || []; return o.indexOf(tg(n.k)) < 0; }
   var IDX = null, P = {}, gen = 0, on = false, cur = null, items = [], layer = null, svg = null, hot = -1, ro = null, rt = 0;
   function $(id) { return document.getElementById(id); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -18,7 +24,7 @@
   function st() { try { return ViSettings.get(); } catch (e) { return {}; } }
   function wideOK() {
     var h = document.documentElement;
-    return window.innerWidth >= 1180 && (h.classList.contains('tab') || h.classList.contains('desk')) && !document.querySelector('.phone.split');
+    return window.innerWidth >= 1100 && (h.classList.contains('tab') || h.classList.contains('desk')) && !document.querySelector('.phone.split');
   }
   function wanted() { return st().layout === 'study' && wideOK() && (!window.VT || VT.current() === 'bsb'); }
   function phone() { var s = $('screen-read'); return s && s.closest('.phone'); }
@@ -112,7 +118,7 @@
   }
   function summary() {   // r398: one line of pills; point at a pill for its notes, or open the whole list from the arrow
     var list = $('verseList'); if (!list || !cur) return;
-    var by = {}; cur.n.forEach(function (n, i) { var g = grp(n.k); if (SUMN[g]) (by[g] = by[g] || []).push(i); });
+    var by = {}; cur.n.forEach(function (n, i) { var g = grp(n.k); if (SUMN[g] && vis(n)) (by[g] = by[g] || []).push(i); });
     var gk = list.querySelector(':scope > .gk-key'), kinds = gk ? Array.prototype.map.call(gk.querySelectorAll('summary .gk-tag'), function (t) { return t.textContent; }) : [];
     var chips = Object.keys(SUMN).filter(function (k) { return by[k]; }).map(function (k) {
       var n = by[k].length, c = (K[k] || K[k === 'ws' ? 'ws' : 'th'])[1];
@@ -127,7 +133,7 @@
   }
   var pinned = null, dropT = 0;
   function rowsFor(k) {
-    return cur.n.map(function (n, i) { return [n, i]; }).filter(function (x) { return grp(x[0].k) === k; }).map(function (x) {
+    return cur.n.map(function (n, i) { return [n, i]; }).filter(function (x) { return grp(x[0].k) === k && vis(x[0]); }).map(function (x) {
       var n = x[0], gl = n.g ? n.g.split(' · ')[0] : (n.gx && n.gx[0][0]) || '';
       return '<button type="button" class="sb-di" data-sbgo="' + x[1] + '" style="--c:' + K[n.k][1] + '"><em>' + (n.rep ? n.rep[1][0] : n.vs ? n.vs[0] : n.v) + '</em><b>' + esc(n.t) + '</b>' + (gl ? '<span>' + esc(gl) + '</span>' : n.k === 'cm' ? '<span>' + esc(n.b.slice(0, 70)) + '…</span>' : '') + '</button>';
     }).join('');
@@ -145,7 +151,7 @@
     if (pin) pinned = k;
     document.querySelectorAll('#verseList .sb-chip, #verseList .sb-all').forEach(function (b) { var o = b.dataset.sbk === k || (k === 'all' && b.classList.contains('sb-all')); b.classList.toggle('on', o); if (b.classList.contains('sb-all')) b.setAttribute('aria-expanded', String(k === 'all' && !!pin)); });
     if (k === 'gn') box.innerHTML = gnBody();
-    else if (k === 'all') box.innerHTML = Object.keys(SUMN).filter(function (g) { return cur.n.some(function (n) { return grp(n.k) === g; }); }).map(function (g) {
+    else if (k === 'all') box.innerHTML = Object.keys(SUMN).filter(function (g) { return cur.n.some(function (n) { return grp(n.k) === g && vis(n); }); }).map(function (g) {
       return '<div class="sb-grp"><h5 style="--c:' + (K[g] || K.th)[1] + '">' + SUMN[g][1] + '</h5><div>' + rowsFor(g) + '</div></div>'; }).join('') + (document.querySelector('#verseList > .gk-key') ? '<div class="sb-grp"><h5 style="--c:#5f7f3a">Kinds of writing</h5>' + gnBody() + '</div>' : '');
     else box.innerHTML = rowsFor(k);
     box.style.setProperty('--c', k === 'gn' ? '#5f7f3a' : k === 'all' ? '#8a7a5a' : (K[k] || K.th)[1]);
@@ -182,10 +188,15 @@
     var w = Math.max(170, Math.min(300, Math.min(lw, rw)));
     var lx = L.left - R.left - gap - w;
     // where each note wants to sit: beside the first word it points at, or its verse
+    cur.n.forEach(function (n, i) {   // turned-off kinds fade out where they are
+      var el = layer.querySelector('.sbn[data-sbi="' + i + '"]'), v = vis(n);
+      if (el) el.classList.toggle('sbn-gone', !v);
+      if (items[i]) items[i].groups.forEach(function (g) { g.forEach(function (sp) { sp.classList.toggle('sbx-off', !v); }); });
+    });
     var order = cur.n.map(function (n, i) {
       var sp = items[i] && items[i].groups[0] && items[i].groups[0][0], ref = sp || vEl(n.vs ? n.vs[0] : n.v), y = ref ? ref.getBoundingClientRect().top - top0 : 0;
       return { i: i, y: y };
-    }).sort(function (a, b) { return a.y - b.y || a.i - b.i; });
+    }).filter(function (o) { return vis(cur.n[o.i]); }).sort(function (a, b) { return a.y - b.y || a.i - b.i; });
     var last = { l: L.top - top0 - 4, r: L.top - top0 - 4 }, alt = 0, repAlt = 1;
     order.forEach(function (o) {
       var n = cur.n[o.i], el = layer.querySelector('.sbn[data-sbi="' + o.i + '"]');
@@ -203,6 +214,7 @@
     layer.style.height = H + 'px';
     svg.setAttribute('width', rd.clientWidth); svg.setAttribute('height', H);
     rails();
+    if (!layer.classList.contains('sb-anim')) requestAnimationFrame(function () { requestAnimationFrame(function () { if (layer) layer.classList.add('sb-anim'); }); });   // moves animate after the first placing
   }
   function rails() { if (svg) svg.innerHTML = '<g class="sb-hot"></g>'; }
   function verses(n) {   // the verses a note is about, when it has no exact words (at most ten)
@@ -216,6 +228,7 @@
   function point(i) {
     if (hot === i || !layer) return;
     unpoint(); hot = i; if (i < 0) return;
+    if (!vis(cur.n[i])) { hot = -1; return; }
     var it = items[i], n = cur.n[i], el = layer.querySelector('.sbn[data-sbi="' + i + '"]'); if (!it || !el) return;
     el.classList.add('hot');
     it.groups.forEach(function (g) { g.forEach(function (s) { s.classList.add('hot'); }); });
@@ -251,6 +264,7 @@
     if (s) s.classList.toggle('sb-on', v);
     if (ph) ph.classList.toggle('sbw', v);
     if (!v) clear();
+    try { if (window.NDock) NDock.sync(); } catch (e) {}   // the notes panel covers the margin in Study, and sits beside the text otherwise
   }
   function apply(b, c) {
     var my = ++gen;
@@ -300,5 +314,7 @@
     clearTimeout(rz); rz = setTimeout(layout, 200);
   });
   document.addEventListener('vi-layout', function () { setTimeout(function () { apply(currentBook, currentChapterNum); }, 60); });
-  window.SB = { apply: apply, on: function () { return on; }, layout: layout };
+  function refilter() { if (!on || !cur) return; unpoint(); closeDrop(); summary(); layout(); }
+  window.SB = { apply: apply, on: function () { return on; }, layout: layout, refilter: refilter, kinds: TG, tg: tg,
+    can: function () { return wideOK() && (!window.VT || VT.current() === 'bsb'); } };
 })();

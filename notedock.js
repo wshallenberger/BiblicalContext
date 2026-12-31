@@ -22,6 +22,13 @@
   function $(id) { return document.getElementById(id); }
   function scr() { try { return currentScreen; } catch (e) { return 'read'; } }
   function side() { return root.classList.contains('tab-side'); }
+  function over() { return scr() === 'read' && !!document.querySelector('#screen-read.sb-on'); }
+  function overW() {
+    var vl = document.getElementById('verseList'), pr = ph.getBoundingClientRect(), dflt = 420;
+    if (vl) dflt = pr.right - vl.getBoundingClientRect().right - 14;
+    var w = S.wo || dflt;
+    return Math.round(Math.max(300, Math.min(pr.width * 0.6, w)));
+  }
   function splitOn() { try { return !!(window.Split && Split.on()); } catch (e) { return false; } }
   function usable() { return !splitOn(); }
 
@@ -127,7 +134,10 @@
     ph.classList.toggle('nd-side', shown && sd);
     ph.classList.toggle('nd-bottom', shown && !sd);
     if (shown && sd) ph.classList.remove('vi-glide');      // r236: the Verse Inspector's slide-left is undone, or the app stays off-centre with the notes open
-    ph.style.setProperty('--ndw', Math.round(Math.max(0.22, Math.min(0.7, S.w)) * 1000) / 10 + '%');
+    var ov = shown && sd && over();   // r399: in the Study layout the notes slide over the right-hand margin; the text stays put
+    ph.classList.toggle('nd-over', ov);
+    if (ov) ph.style.setProperty('--ndw', overW() + 'px');
+    else ph.style.setProperty('--ndw', Math.round(Math.max(0.22, Math.min(0.7, S.w)) * 1000) / 10 + '%');
     ph.style.setProperty('--ndsp', String(Math.max(0.22, Math.min(0.8, S.sp))));
     ph.style.setProperty('--ndh', Math.round(Math.max(0.24, Math.min(0.86, S.h)) * 1000) / 10 + '%');
     ph.style.setProperty('--ndhpx', Math.round(ph.clientHeight * Math.max(0.24, Math.min(0.86, S.h))) + 'px');
@@ -213,13 +223,14 @@
     el.addEventListener('lostpointercapture', function () { if (on) { on = false; ph.classList.remove('nd-drag'); } });
   }
   drag($('ndGrip'), function (e, r) {
-    if (side()) S.w = Math.max(0.22, Math.min(0.7, (r.right - e.clientX) / r.width));
+    if (side() && ph.classList.contains('nd-over')) S.wo = Math.round(Math.max(300, Math.min(r.width * 0.6, r.right - e.clientX)));
+    else if (side()) S.w = Math.max(0.22, Math.min(0.7, (r.right - e.clientX) / r.width));
     else S.h = Math.max(0.24, Math.min(0.86, (r.bottom - e.clientY) / r.height));
     layout();
   }, function () { if (!side()) hide(); });       // on a phone, a tap on the bar closes the notes
   drag($('ndHGrip'), function (e, r) { S.sp = Math.max(0.22, Math.min(0.8, (e.clientY - r.top) / r.height)); layout(); });
   // a double tap on the line puts it back in the middle
-  $('ndGrip').addEventListener('dblclick', function () { if (side()) S.w = 0.38; else S.h = 0.5; save(); layout(); });
+  $('ndGrip').addEventListener('dblclick', function () { if (ph.classList.contains('nd-over')) S.wo = 0; else if (side()) S.w = 0.38; else S.h = 0.5; save(); layout(); });
 
   window.NDock = { show: show, hide: hide, visible: function () { return shown; }, usable: usable, sync: sync, style: function () { return Object.assign({}, ST); } };
   function init() { sync(true); }

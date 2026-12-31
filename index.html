@@ -5597,6 +5597,7 @@
   mark.lyd{ background:color-mix(in srgb, #2b7f8e 22%, transparent); color:inherit; border-radius:3px; padding:0 1px; }
   .rv-ly{ margin:2px 0 8px; } .rv-ly[hidden]{ display:none; }
   .rv-ly-h{ font:600 14px 'IBM Plex Sans',sans-serif; color:var(--parchment); margin:0 0 4px; }
+  .rv-sb .rv-ly-h{ display:flex; align-items:center; gap:6px; } .rv-sball{ margin-left:auto; padding:2px 8px; border:1px solid var(--line); border-radius:999px; background:none; color:var(--parchment-dim); font:500 11px 'IBM Plex Sans',sans-serif; cursor:pointer; } .rv-sball + .rv-sball{ margin-left:0; } .rv-sball:hover{ color:var(--parchment); border-color:var(--parchment-dim); }
   .rv-ly-g{ display:grid; grid-template-columns:1fr 1fr; gap:2px 10px; }
   .rv-ly-g button{ display:flex; align-items:center; gap:7px; padding:5px 0; border:0; background:none; color:var(--parchment); font:500 13.5px 'IBM Plex Sans',sans-serif; text-align:left; cursor:pointer; }
   .rv-ly-g s{ flex:none; width:16px; height:16px; border-radius:4px; border:1.5px solid var(--c); text-decoration:none; }
@@ -6128,12 +6129,14 @@
   /* beside the text (a sideways tablet, a computer) */
   .phone.nd-side .nd{ top:0; right:0; bottom:0; width:var(--ndw); border-left:1px solid var(--line); }
   .phone.nd-side .screen-area{ margin-right:var(--ndw); }
+  .phone.nd-side.nd-over .screen-area{ margin-right:0; } .phone.nd-side.nd-over .bottom-nav{ right:0; }   /* r399: over the Study margin */
+  .phone.nd-side.nd-over .nd{ box-shadow:-10px 0 28px rgba(var(--shadow-rgb),.14); }
   .phone.nd-side .bottom-nav{ right:var(--ndw); }
   .phone.nd-side .nd-grip{ position:absolute; left:-7px; top:0; bottom:0; width:14px; z-index:3; display:grid; place-items:center; cursor:col-resize; touch-action:none; }
   .phone.nd-side .nd-grip i{ width:5px; height:44px; }
-  html.tab-side .phone.nd-side.side-open .reader{ padding-left:max(24px, calc((100% - 700px) / 2)); padding-right:max(24px, calc((100% - 700px) / 2)); }
+  html.tab-side .phone.nd-side.side-open:not(.nd-over) .reader{ padding-left:max(24px, calc((100% - 700px) / 2)); padding-right:max(24px, calc((100% - 700px) / 2)); }
   html.tab-side .phone.nd-side.side-open #screen-read .quick-nav{ padding-right:max(14px, calc((100% - 760px) / 2)); }
-  html.tab-side .phone.nd-side.side-open .bottom-nav{ right:var(--ndw); }
+  html.tab-side .phone.nd-side.side-open:not(.nd-over) .bottom-nav{ right:var(--ndw); }
   /* the Verse Inspector opens under the notes */
   .phone.nd-side.side-open .nd{ bottom:auto; height:calc(var(--ndsp) * 100%); }
   .phone.nd-side.side-open .nd-hgrip{ display:grid; place-items:center; position:absolute; left:0; right:0; bottom:-8px; height:16px; z-index:20; cursor:row-resize; touch-action:none; }
@@ -6265,7 +6268,7 @@
   .nt-newbtm svg{ width:16px; height:16px; }
 
   /* ---------- r386: Study Bible margins (sbible.js) ---------- */
-  #screen-read.sb-on{ --sbt:min(720px, calc(100vw - 600px)); }   /* r398: narrower text on a smaller laptop, so the margins still fit */
+  #screen-read.sb-on{ --sbt:min(720px, max(500px, calc(100vw - 600px))); }   /* r398: narrower text on a smaller laptop, so the margins still fit */
   #screen-read.sb-on #reader > :not(#sbLayer){ max-width:var(--sbt); margin-left:auto !important; margin-right:auto !important; box-sizing:border-box; }
   #screen-read.sb-on .ly-tags{ display:none !important; }
   #screen-read.sb-on #verseList.mn-on{ display:block !important; }
@@ -6331,6 +6334,11 @@
   #verseList .sbx{ text-decoration:underline dotted color-mix(in srgb, var(--c) 70%, transparent); text-decoration-thickness:2px; text-underline-offset:4px; border-radius:3px; transition:background .15s ease; }
   #verseList .sbx.sbr{ background:color-mix(in srgb, var(--c) 9%, transparent); }
   #verseList .sbx.hot{ background:color-mix(in srgb, var(--c) 20%, transparent); }
+  #verseList .sbx.sbx-off{ text-decoration:none; background:none; }   /* r399: a kind turned off leaves no marks in the text */
+  #sbLayer.sb-anim .sbn{ transition:top .38s cubic-bezier(.2,.75,.25,1), left .38s cubic-bezier(.2,.75,.25,1), width .3s ease, opacity .24s ease, transform .24s ease, box-shadow .18s ease, visibility 0s; }
+  #sbLayer .sbn.sbn-gone{ opacity:0; transform:scale(.96); pointer-events:none; visibility:hidden; }
+  #sbLayer.sb-anim .sbn.sbn-gone{ transition:opacity .22s ease, transform .22s ease, visibility 0s linear .22s; }
+  @media (prefers-reduced-motion: reduce){ #sbLayer.sb-anim .sbn{ transition:none; } }
 </style>
 </head>
 <body>

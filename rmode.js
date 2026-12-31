@@ -302,6 +302,9 @@
 
   // ---------- the view button in the reader ----------
   // Layout, the poetry guide (only on a chapter that has one), and the reading settings, so they can be changed without leaving the chapter.
+  var SBK = [['ws', 'Word studies', '#6b4fa0'], ['cm', 'Commentary', '#a07a12'], ['q', 'Quotes', '#b8890b'], ['gp', 'Gospel parallels', '#2b7f8e'], ['mp', 'Maps', '#3d6e57'],
+    ['ar', 'Archaeology', '#6b5a2a'], ['pp', 'People', '#a0522d'], ['gl', 'Glossary', '#7a6a3a'], ['th', 'Themes', '#4f6b3a'], ['hs', 'History', '#4d6b7a'],
+    ['id', 'Idioms', '#3567a8'], ['nm', 'Names of God', '#b0412e'], ['fl', 'The flow', '#7a5a2a']];   // the same kinds as sbible.js
   var SHORT = { literata: 'Literata', lora: 'Lora', source: 'Source', georgia: 'Georgia', plex: 'Plex Sans', atkinson: 'Atkinson' };
   function seg(k, opts) { return '<div class="rv-seg">' + opts.map(function (o) { return '<button type="button" data-rk="' + k + '" data-rv="' + o[0] + '">' + o[1] + '</button>'; }).join('') + '</div>'; }
   function paintMenu() {
@@ -309,7 +312,9 @@
     var s = st(), V = window.ViSettings || {};
     m.querySelectorAll('[data-rk]').forEach(function (b) { b.classList.toggle('on', String(s[b.dataset.rk]) === b.dataset.rv); });
     m.querySelectorAll('[data-rf]').forEach(function (b) { b.classList.toggle('on', s.font === b.dataset.rf); });
-    var ly = $('rvLy'); if (ly) { ly.hidden = s.layout !== 'study'; ly.querySelectorAll('[data-ly]').forEach(function (b) { b.classList.toggle('on', (s.lyr || []).indexOf(b.dataset.ly) >= 0); }); }
+    var marg = s.layout === 'study' && window.SB && SB.can && SB.can();   // r399: on a wide screen Study is the margins, and each kind can be turned off
+    var ly = $('rvLy'); if (ly) { ly.hidden = s.layout !== 'study' || !!marg; ly.querySelectorAll('[data-ly]').forEach(function (b) { b.classList.toggle('on', (s.lyr || []).indexOf(b.dataset.ly) >= 0); }); }
+    var sb = $('rvSb'); if (sb) { sb.hidden = !marg; var off = s.sbo || []; sb.querySelectorAll('[data-sbo]').forEach(function (b) { b.classList.toggle('on', off.indexOf(b.dataset.sbo) < 0); }); sb.querySelectorAll('[data-ly]').forEach(function (b) { b.classList.toggle('on', (s.lyr || []).indexOf(b.dataset.ly) >= 0); }); }
     var sz = V.sizes || [1], i = typeof s.size === 'number' ? s.size : 1;
     var sv = $('rvSize'); if (sv) sv.textContent = Math.round((sz[i] || 1) * 100) + '%';
     var a = m.querySelector('[data-rz="-1"]'), z = m.querySelector('[data-rz="1"]');
@@ -334,8 +339,11 @@
       var F = (window.ViSettings && ViSettings.fonts) || [];
       m.innerHTML =
         '<div class="rv-row rv-col"><span>Layout</span>' + seg('layout', [['verses', 'Normal'], ['reader', 'Reader’s'], ['study', 'Study']]) + '</div>' +
-        '<p class="rv-hint">Reader’s: no verse numbers, the text in paragraphs and poetry lines. Study: your notes in the margin, and layers you can turn on.</p>' +
+        '<p class="rv-hint">Reader’s: no verse numbers, the text in paragraphs and poetry lines. Study: notes in the margins beside the text; turn each kind on or off.</p>' +
         '<div class="rv-ly" id="rvLy" hidden><div class="rv-ly-h">Layers</div><div class="rv-ly-g">' + [['q', 'Quotes', '#b8890b'], ['rt', 'Retellings', '#2b7f8e'], ['nm', 'Names of God', '#b0412e'], ['id', 'Idioms', '#3567a8'], ['rp', 'Repeated words', '#8a5cb0'], ['gn', 'Kinds of writing', '#5f7f3a']].map(function (l) { return '<button type="button" data-ly="' + l[0] + '" style="--c:' + l[2] + '"><s aria-hidden="true"></s>' + l[1] + '</button>'; }).join('') + '</div></div>' +
+        '<div class="rv-ly rv-sb" id="rvSb" hidden><div class="rv-ly-h">In the margins<button type="button" class="rv-sball" data-sball="1">All on</button><button type="button" class="rv-sball" data-sball="0">All off</button></div><div class="rv-ly-g">' +
+          SBK.map(function (l) { return '<button type="button" data-sbo="' + l[0] + '" style="--c:' + l[2] + '"><s aria-hidden="true"></s>' + l[1] + '</button>'; }).join('') +
+          '<button type="button" data-ly="gn" style="--c:#5f7f3a"><s aria-hidden="true"></s>Kinds of writing</button></div></div>' +
         '<div class="rv-pg" id="rvPoetry" hidden><div class="rv-row"><span>Poetry guide</span>' + seg('poetry', [['off', 'Off'], ['on', 'On']]) + '</div>' +
           '<p class="rv-hint"><b id="rvForm"></b>. The guide colors its parts.</p>' +
           '<div class="rv-links"><button type="button" class="rv-shape">See its shape ›</button><button type="button" class="rv-how">How Hebrew poetry works</button></div></div>' +
@@ -360,6 +368,8 @@
     m.addEventListener('click', function (ev) {
       var V = window.ViSettings, b;
       if ((b = ev.target.closest('[data-rk]')) && V) { V.set(b.dataset.rk, b.dataset.rv); paintMenu(); return; }
+      if ((b = ev.target.closest('[data-sbo]')) && V) { var o = (V.get().sbo || []).slice(), k = o.indexOf(b.dataset.sbo); if (k >= 0) o.splice(k, 1); else o.push(b.dataset.sbo); V.set('sbo', o); paintMenu(); try { SB.refilter(); } catch (e) {} return; }
+      if ((b = ev.target.closest('[data-sball]')) && V) { V.set('sbo', b.dataset.sball === '1' ? [] : SBK.map(function (l) { return l[0]; })); paintMenu(); try { SB.refilter(); } catch (e) {} return; }
       if ((b = ev.target.closest('[data-ly]')) && V) { var l = (V.get().lyr || []).slice(), j = l.indexOf(b.dataset.ly); if (j >= 0) l.splice(j, 1); else l.push(b.dataset.ly); V.set('lyr', l); paintMenu(); return; }
       if ((b = ev.target.closest('[data-rf]')) && V) { V.set('font', b.dataset.rf); paintMenu(); return; }
       if ((b = ev.target.closest('[data-rz]')) && V) { var i = V.get().size + Number(b.dataset.rz); if (i >= 0 && i < V.sizes.length) V.set('size', i); paintMenu(); return; }
