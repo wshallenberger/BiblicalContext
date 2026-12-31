@@ -219,7 +219,7 @@
     var box = $('verseList'); if (!box) return;
     box.classList.remove('gk-has');
     box.querySelectorAll('.gk-key,.gk-tag').forEach(function (x) { x.remove(); });
-    box.querySelectorAll('[data-gk]').forEach(function (x) { x.removeAttribute('data-gk'); });
+    box.querySelectorAll('[data-gk]').forEach(function (x) { x.removeAttribute('data-gk'); x.removeAttribute('data-gkm'); });
   }
   function applyGenre(book, chap) {
     clearGenre();
@@ -232,6 +232,7 @@
       var to = i + 1 < runs.length ? runs[i + 1][0] - 1 : vmax;
       if (seen.indexOf(r[1]) < 0) seen.push(r[1]);
       for (var v = r[0]; v <= to; v++) els(v).forEach(function (e) { e.setAttribute('data-gk', r[1]); });
+      for (var u = r[0]; u < to; u++) els(u).forEach(function (e) { e.setAttribute('data-gkm', ''); });   // r393: one bar down the whole run
       var tag = document.createElement('span'); tag.className = 'gk-tag'; tag.setAttribute('data-gk', r[1]); tag.textContent = GKN[r[1]] || r[1]; tag.title = GKD[r[1]] || '';
       for (var w = r[0]; w <= to; w++) if (insertAt(w, null, tag)) break;
     });
