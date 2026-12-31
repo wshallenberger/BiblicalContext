@@ -5,7 +5,7 @@
 (function () {
   'use strict';
   var KEY = 'vi_set';
-  var DEF = { theme: 'light', font: 'literata', size: 1, lh: 'normal', vnums: 'on', redletter: 'on', resetpos: 'on', navhide: 'on', layout: 'verses', lyr: ['q', 'rt', 'nm', 'id', 'rp'], poetry: 'on', genre: 'off', gloss: 'off', vorder: ['cm', 'gr', 'cp', 'gl'], vtabs: [], fav: [], hide: [] };
+  var DEF = { theme: 'light', font: 'literata', size: 1, lh: 'normal', vnums: 'on', redletter: 'on', resetpos: 'on', navhide: 'on', layout: 'verses', lyr: ['q', 'rt', 'nm', 'id', 'rp', 'gn'], poetry: 'on', genre: 'off', gloss: 'off', vorder: ['cm', 'gr', 'cp', 'gl'], vtabs: [], fav: [], hide: [] };
   var VOICES = [
     { id: 'piper', name: 'John Piper' }, { id: 'keller', name: 'Tim Keller' }, { id: 'guzik', name: 'David Guzik' },
     { id: 'henry', name: 'Matthew Henry' }, { id: 'spurgeon', name: 'Charles Spurgeon' }, { id: 'lewis', name: 'C.S. Lewis' },
@@ -48,7 +48,8 @@
       resetpos: o.resetpos === 'off' ? 'off' : 'on',
       navhide: o.navhide === 'off' ? 'off' : 'on',
       layout: o.layout === 'reader' ? 'reader' : (o.layout === 'study' || o.layout === 'notes') ? 'study' : 'verses',   // r375: Normal (verses), Reader's, Study (was Notetaker)
-      lyr: Array.isArray(o.lyr) ? o.lyr.filter(function (x) { return ['q', 'rt', 'nm', 'id', 'rp', 'gn'].indexOf(x) >= 0; }) : ['q', 'rt', 'nm', 'id', 'rp'].concat(o.genre === 'on' ? ['gn'] : []),   // r375: Study layers that are on
+      lyr: (function () { var L = Array.isArray(o.lyr) ? o.lyr.filter(function (x) { return ['q', 'rt', 'nm', 'id', 'rp', 'gn'].indexOf(x) >= 0; }) : ['q', 'rt', 'nm', 'id', 'rp', 'gn']; if (o.lyv !== 2 && L.indexOf('gn') < 0) L.push('gn'); return L; })(),   // r375: Study layers that are on; r385: Kinds of writing on for everyone once
+      lyv: 2,
       poetry: o.pgv !== 2 ? 'on' : (o.poetry === 'off' ? 'off' : 'on'),   // r181: the guide's colours are on for everyone once, then the reader's choice
       pgv: 2,
       genre: o.genre === 'on' ? 'on' : 'off',          // r182: colours by kind of writing, off unless chosen

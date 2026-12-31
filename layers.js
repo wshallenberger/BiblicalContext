@@ -202,6 +202,7 @@
       var fv = Math.min.apply(null, Object.keys(r.vs).map(Number)); if (first === null || fv < first) first = fv;
     });
     addTag(first, 'rp', 'ly-r', info.map(function (x) { return x[0] + ' ×' + x[1]; }).join(' · '), key);
+    RPN = info.length;
     CARDS[key] = function () {
       openCard('<div class="ly-k" style="--c:#8a5cb0">REPEATED WORDS</div><h3 class="ly-h">What this chapter keeps saying</h3>' +
         '<div class="ly-rw">' + info.map(function (x) { return '<p><b>' + esc(x[0]) + '</b> <span>' + x[1] + ' times · verses ' + x[2].join(', ') + '</span></p>'; }).join('') + '</div>' +
@@ -345,31 +346,36 @@
       });
     });
   }
-  // ---------- the bar of layer switches at the top of the chapter ----------
+  // ---------- r385: a summary line at the top of the chapter: how often each layer turns up here ----------
+  // (the layers are switched on and off in the Read options, not on every page)
+  var RPN = 0;
+  var NOUN = { q: ['quote', 'quotes'], rt: ['retelling', 'retellings'], nm: ['name of God', 'names of God'], id: ['idiom', 'idioms'], rp: ['repeated word', 'repeated words'], gn: ['kind of writing', 'kinds of writing'] };
   function bar(counts) {
     var box = document.getElementById('verseList'); if (!box) return;
     var old = box.querySelector('.ly-bar'); if (old) old.remove();
-    var lyr = st().lyr || [], el = document.createElement('div');
-    el.className = 'ly-bar'; el.setAttribute('role', 'group'); el.setAttribute('aria-label', 'Study layers');
-    el.innerHTML = LAYERS.map(function (l) {
-      var o = lyr.indexOf(l[0]) >= 0, n = l[0] === 'q' && counts && counts.q;
-      return '<button type="button" class="ly-chip' + (o ? ' on' : '') + '" data-lyc="' + l[0] + '" aria-pressed="' + o + '" style="--c:' + l[2] + '"><i aria-hidden="true"></i>' + l[1] + (o && n ? ' <em>' + n + '</em>' : '') + '</button>';
-    }).join('');
+    if (!counts) return;
+    var gk = box.querySelectorAll(':scope > .gk-key summary .gk-tag').length;
+    var lyr = st().lyr || [], parts = [];
+    LAYERS.forEach(function (l) {
+      if (lyr.indexOf(l[0]) < 0) return;
+      var n = l[0] === 'gn' ? gk : l[0] === 'rp' ? RPN : (counts[l[0]] || 0); if (!n) return;
+      parts.push('<span class="ly-n" style="--c:' + l[2] + '"><i aria-hidden="true"></i><b>' + n + '</b> ' + NOUN[l[0]][n === 1 ? 0 : 1] + '</span>');
+    });
+    if (!parts.length) return;
+    var el = document.createElement('div');
+    el.className = 'ly-bar ly-sum'; el.setAttribute('role', 'note');
+    el.innerHTML = '<span class="ly-st">In this chapter</span>' + parts.join('');
     var at = box.querySelector(':scope > .gk-key') || box.querySelector(':scope > .pg-card') || box.querySelector(':scope > .ps-title');
     box.insertBefore(el, at ? at : box.firstChild);
   }
-  document.addEventListener('click', function (ev) {
-    var b = ev.target.closest && ev.target.closest('#verseList .ly-chip'); if (!b) return;
-    ev.stopPropagation(); toggle(b.dataset.lyc);
-  });
 
   // ---------- run for the chapter on screen ----------
   var gen = 0;
   function apply(book, chap) {
     TAGS = {}; CARDS = Object.keys(CARDS).filter(function (k) { return k.indexOf('nm:') === 0; }).reduce(function (o, k) { o[k] = CARDS[k]; return o; }, {});
     if (!on()) return;
-    var my = ++gen, counts = {};
-    bar(counts);
+    var my = ++gen, counts = {}; RPN = 0;
+    bar(null);
     if (has('nm')) doNames(book);
     var jobs = [];
     if (has('q')) jobs.push(getJ('data/study/q/' + book + '.json').then(function (d) { if (my === gen) doQuotes(book, chap, d); }));
@@ -380,7 +386,7 @@
     Promise.all(jobs).then(function () {
       if (my !== gen || book !== currentBook || chap !== currentChapterNum) return;
       Object.keys(TAGS).forEach(function (v) { TAGS[v].forEach(function (t) { counts[t[0]] = (counts[t[0]] || 0) + 1; }); });
-      tags(); bar(counts);
+      tags(); bar(counts); setTimeout(function () { if (my === gen) bar(counts); }, 400);   // Kinds of writing may land a moment later
     });
   }
   window.LY = { LAYERS: LAYERS, apply: apply, tags: tags, toggle: toggle, on: on, close: closeCard };
