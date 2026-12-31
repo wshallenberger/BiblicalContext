@@ -5510,6 +5510,10 @@
   /* r374: the book picker in Read the Word's coloured groups */
   .bcp-dg{ margin:8px 0 0; }
   .bcp-dg > summary{ padding:11px 12px; }
+  .bcp-dg > .bcp-gh{ display:flex; align-items:baseline; gap:8px; padding:11px 12px; color:var(--parchment); background:color-mix(in srgb, var(--c) 8%, transparent); }
+  .bcp-dg > .bcp-gh b{ font:500 15px 'Literata',serif; color:color-mix(in srgb, var(--c) 72%, var(--parchment)); }
+  .bcp-dg > .bcp-gh span{ flex:1; min-width:0; font:12px 'IBM Plex Sans',sans-serif; color:var(--parchment-dim); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .bcp-dg > .bcp-gh em{ font:normal 600 10.5px 'IBM Plex Mono',monospace; color:var(--c); background:color-mix(in srgb, var(--c) 16%, transparent); border-radius:999px; padding:2px 7px; }
   .bcp-dg > summary b{ font-size:15px; }
   .bcp-dg .bcp-b{ padding:11px 14px 11px 16px; border-bottom:1px solid color-mix(in srgb, var(--c) 18%, var(--line)); }
   .bcp-dg .bcp-b:first-of-type{ border-top:1px solid color-mix(in srgb, var(--c) 22%, var(--line)); }

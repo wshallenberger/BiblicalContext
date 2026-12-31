@@ -172,13 +172,14 @@ window.GoldBar = (function () {
       var bs = books().filter(function (b) { return gname(b) === g.n; }); if (!bs.length) return;
       var t = g.t === 'Old' ? 'Old Testament' : 'New Testament';
       if (both && t !== tst) { h += (cols ? (tst ? '</div>' : '') + '<div class="bcp-col">' : '') + '<h4 class="bcp-t">' + t + '</h4>'; tst = t; }
-      h += '<details class="dh-g bcp-dg" data-g="' + esc(g.n) + '" style="--c:' + gcol(g.n) + '"' + (openG[g.n] ? ' open' : '') + '><summary><b>' + esc(Bk.groupLabel(g.n)) + '</b><span>' + esc(g.b || '') + '</span><em>' + bs.length + '</em></summary>' +
-        bs.map(function (b) { return row(b, b.slug === cur); }).join('') + '</details>';
+      // r387: every group is always open: coloured panels, nothing to collapse
+      h += '<div class="dh-g bcp-dg" data-g="' + esc(g.n) + '" style="--c:' + gcol(g.n) + '"><div class="bcp-gh"><b>' + esc(Bk.groupLabel(g.n)) + '</b><span>' + esc(g.b || '') + '</span><em>' + bs.length + '</em></div>' +
+        bs.map(function (b) { return row(b, b.slug === cur); }).join('') + '</div>';
     });
     body.innerHTML = cols ? '<div class="bcp-cols">' + h + '</div></div>' : h;
     body.scrollTop = 0;
     // the open group of the current book is scrolled into view, with its header showing
-    var cb = body.querySelector('.bcp-b.cur'); if (cb) { var d = cb.closest('details'); if (d && d.offsetTop > body.clientHeight * 0.6) body.scrollTop = d.offsetTop - 8; }
+    var cb = body.querySelector('.bcp-b.cur'); if (cb && cb.offsetTop > body.clientHeight * 0.6) body.scrollTop = cb.offsetTop - body.clientHeight * 0.35;
   }
 
   var drawRaw = draw; draw = function () { drawRaw(); mark(); };
