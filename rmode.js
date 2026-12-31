@@ -240,7 +240,7 @@
     var key = document.createElement('details'); key.className = 'gk-key';
     key.innerHTML = '<summary><span class="gk-kt">Kinds of writing</span>' + seen.map(function (k) { return '<span class="gk-tag" data-gk="' + k + '">' + esc(GKN[k] || k) + '</span>'; }).join('') + '<span class="pg-chev" aria-hidden="true"></span></summary>' +
       '<div class="gk-body">' + seen.map(function (k) { return '<p><span class="gk-dot" data-gk="' + k + '"></span><b>' + esc(GKN[k]) + '.</b> ' + esc(GKD[k] || '') + '</p>'; }).join('') +
-      '<p class="gk-note">The colors mark the main kind of each passage. Turn them off with the Kinds of writing layer at the top of the chapter.</p></div>';
+      '<p class="gk-note">The colors mark the main kind of each passage. You can turn them off under Layers in the Read options.</p></div>';
     var at = box.querySelector(':scope > .pg-card') || box.querySelector(':scope > .ps-title'); box.insertBefore(key, at ? at.nextSibling : box.firstChild);   // after the poetry guide, if there is one
   }
   function after(book, chap) {

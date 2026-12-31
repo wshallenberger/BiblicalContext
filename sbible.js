@@ -5,9 +5,9 @@
  * the two. Loaded by app.js only in Study on a wide screen; data loads per chapter. Phones keep the plain Study layout. */
 (function () {
   'use strict';
-  var K = { fl: ['The flow', '#7a5a2a'], rp: ['Repeated word', '#8a5cb0'], q: ['Quote', '#b8890b'], ar: ['Picture & find', '#6b5a2a'], wd: ['Greek word', '#6b4fa0'],
+  var K = { fl: ['The flow', '#7a5a2a'], rp: ['Repeated word', '#8a5cb0'], q: ['Quote', '#b8890b'], ar: ['Archaeology', '#6b5a2a'], wd: ['Greek word', '#6b4fa0'], cm: ['Commentary', '#a07a12'],
     th: ['Theme', '#4f6b3a'], hs: ['History', '#4d6b7a'], pp: ['People', '#a0522d'], gl: ['Glossary', '#7a6a3a'] };
-  var SUMN = { rp: ['repeated word', 'repeated words'], q: ['quote', 'quotes'], wd: ['Greek word', 'Greek words'], ar: ['picture & find', 'pictures & finds'], pp: ['person', 'people'], th: ['theme', 'themes'], hs: ['history note', 'history notes'], gl: ['glossary note', 'glossary notes'] };
+  var SUMN = { rp: ['repeated word', 'repeated words'], q: ['quote', 'quotes'], wd: ['Greek word', 'Greek words'], ar: ['archaeology note', 'archaeology notes'], pp: ['person', 'people'], cm: ['commentary', 'commentary'], th: ['theme', 'themes'], hs: ['history note', 'history notes'], gl: ['glossary note', 'glossary notes'] };
   var IDX = null, P = {}, gen = 0, on = false, cur = null, items = [], layer = null, svg = null, hot = -1, ro = null, rt = 0;
   function $(id) { return document.getElementById(id); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -48,32 +48,32 @@
     var m = new RegExp(words.map(function (w) { return w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }).join('[^A-Za-z0-9]+')).exec(t);
     return m ? [m.index, m.index + m[0].length] : null;
   }
-  function mark(i) {
-    var n = cur.n[i], spans = [];
+  function mark(i) {   // returns groups: one array of spans for each place the note points at
+    var n = cur.n[i], groups = [];
     if (n.rep) {
       var re = typeof n.rep[0] === 'string' ? new RegExp(n.rep[0], 'g') : new RegExp('\\b(' + n.rep[0].map(function (w) { return w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }).join('|') + ')\\b', 'g');
       n.rep[1].forEach(function (v) {
         var el = vEl(v); if (!el) return;
         var t = vText(el), m, hits = []; re.lastIndex = 0;
         while ((m = re.exec(t))) hits.push([m.index, m.index + m[0].length]);
-        hits.reverse().forEach(function (h) { spans = spans.concat(wrap(el, h[0], h[1], i)); });
+        hits.reverse().forEach(function (h) { var g = wrap(el, h[0], h[1], i); g.forEach(function (x) { x.classList.add('sbr'); }); if (g.length) groups.unshift(g); });
       });
-      spans.forEach(function (s) { s.classList.add('sbr'); });
     }
     (n.at || []).forEach(function (a) {
       var el = vEl(a[0]); if (!el) return;
       var t = vText(el), at = nth(t, a[1], a[2] || 0), r = at >= 0 ? [at, at + a[1].length] : loose(t, a[1]);
-      if (r) spans = spans.concat(wrap(el, r[0], r[1], i));
+      if (r) { var g = wrap(el, r[0], r[1], i); if (g.length) groups.push(g); }
     });
-    return spans;
+    return groups;
   }
-
   // ---------- the cards ----------
   function imgUrl(f) { var u = 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(f) + '?width=500'; try { return wmSnap(u); } catch (e) { return u; } }
   function card(n, i) {
     var k = K[n.k] || K.th, h = '<div class="sbn" tabindex="0" data-sbi="' + i + '" style="--c:' + k[1] + '">';
     if (n.img) h += '<div class="sbn-pic"><img alt="" loading="lazy" src="' + esc(imgUrl(n.img[0])) + '"><span>' + esc(n.img[1]) + '</span></div>';
     var vr = n.rep ? n.rep[1][0] + (n.rep[1].length > 1 ? '–' + n.rep[1][n.rep[1].length - 1] : '') : n.list ? n.at[0][0] + '–' + n.at[n.at.length - 1][0] : n.v;
+    if (n.vs && !n.rep && !n.list && n.vs[1] !== n.vs[0]) vr = n.vs[0] + '–' + n.vs[1];
+    if (n.k === 'cm') return h.replace('class="sbn"', 'class="sbn sbn-cm"') + '<div class="sbn-k">' + k[0] + '<em>v. ' + vr + '</em></div><blockquote>“' + esc(n.b) + '”</blockquote><cite>— ' + esc(n.t) + (n.w ? ', <i>' + esc(n.w) + '</i>' : '') + '</cite></div>';
     h += '<div class="sbn-k">' + k[0] + '<em>v. ' + vr + '</em></div><h4>' + esc(n.t) + '</h4>';
     if (n.g) h += '<div class="sbn-g"><b>' + esc(n.g.split(' · ')[0]) + '</b><span>' + esc(n.g.split(' · ')[1] || '') + (n.gd ? ' — ' + esc(n.gd) : '') + '</span></div>';
     if (n.b) h += '<p>' + esc(n.b) + '</p>';
@@ -91,12 +91,43 @@
   }
   function summary() {
     var list = $('verseList'); if (!list || !cur) return;
-    var c = {}; cur.n.forEach(function (n) { if (SUMN[n.k]) c[n.k] = (c[n.k] || 0) + 1; });
-    var parts = Object.keys(SUMN).filter(function (k) { return c[k]; }).map(function (k) { return '<span class="ly-n" style="--c:' + K[k][1] + '"><i aria-hidden="true"></i><b>' + c[k] + '</b> ' + SUMN[k][c[k] === 1 ? 0 : 1] + '</span>'; });
-    var el = document.createElement('div'); el.className = 'ly-bar ly-sum sb-sum'; el.setAttribute('role', 'note');
-    el.innerHTML = '<span class="ly-st">In this chapter</span>' + parts.join('');
-    var old = list.querySelector(':scope > .ly-sum'); if (old) old.remove();
-    var at = list.querySelector(':scope > .gk-key') || list.firstChild; list.insertBefore(el, at);
+    var by = {}; cur.n.forEach(function (n, i) { if (SUMN[n.k]) (by[n.k] = by[n.k] || []).push(i); });
+    var gk = list.querySelector(':scope > .gk-key'), kinds = gk ? Array.prototype.map.call(gk.querySelectorAll('summary .gk-tag'), function (t) { return t.textContent; }) : [];
+    var chips = Object.keys(SUMN).filter(function (k) { return by[k]; }).map(function (k) {
+      var n = by[k].length;
+      return '<button type="button" class="ly-n sb-chip" data-sbk="' + k + '" aria-expanded="false" style="--c:' + K[k][1] + '"><i aria-hidden="true"></i><b>' + n + '</b> ' + SUMN[k][n === 1 ? 0 : 1] + '<s aria-hidden="true"></s></button>';
+    });
+    if (kinds.length) chips.push('<button type="button" class="ly-n sb-chip" data-sbk="gn" aria-expanded="false" style="--c:#5f7f3a"><i aria-hidden="true"></i>' + esc(kinds.join(' · ')) + '<s aria-hidden="true"></s></button>');
+    var el = list.querySelector(':scope > .sb-sum') || document.createElement('div');
+    el.className = 'ly-bar ly-sum sb-sum'; el.setAttribute('role', 'group'); el.setAttribute('aria-label', 'In this chapter');
+    el.innerHTML = '<span class="ly-st">In this chapter</span>' + chips.join('') + '<div class="sb-drop" hidden></div>';
+    var old = list.querySelector(':scope > .ly-sum:not(.sb-sum)'); if (old) old.remove();
+    if (!el.parentNode) list.insertBefore(el, list.firstChild);
+  }
+  function drop(k, btn) {
+    var box = document.querySelector('#verseList .sb-sum .sb-drop'); if (!box) return;
+    var was = btn.getAttribute('aria-expanded') === 'true';
+    document.querySelectorAll('#verseList .sb-chip').forEach(function (b) { b.setAttribute('aria-expanded', 'false'); });
+    if (was) { box.hidden = true; return; }
+    btn.setAttribute('aria-expanded', 'true');
+    if (k === 'gn') {
+      var gk = document.querySelector('#verseList > .gk-key'), body = gk ? gk.cloneNode(true) : null;
+      if (body) { var sm = body.querySelector('summary'); if (sm) sm.remove(); }
+      box.innerHTML = body ? '<div class="sb-gk">' + body.innerHTML + '</div>' : '';
+    } else {
+      box.innerHTML = cur.n.map(function (n, i) { return [n, i]; }).filter(function (x) { return x[0].k === k; }).map(function (x) {
+        var n = x[0];
+        return '<button type="button" class="sb-di" data-sbgo="' + x[1] + '" style="--c:' + K[n.k][1] + '"><em>' + (n.rep ? n.rep[1][0] : n.vs ? n.vs[0] : n.v) + '</em><b>' + esc(n.k === 'cm' ? n.t : n.t) + '</b>' + (n.g ? '<span>' + esc(n.g.split(' · ')[0]) + '</span>' : n.k === 'cm' ? '<span>' + esc(n.b.slice(0, 70)) + '…</span>' : '') + '</button>';
+      }).join('');
+    }
+    box.style.setProperty('--c', k === 'gn' ? '#5f7f3a' : K[k][1]);
+    box.hidden = false;
+    setTimeout(layout, 0);
+  }
+  function go(i) {
+    var el = layer && layer.querySelector('.sbn[data-sbi="' + i + '"]'), rd = $('reader'); if (!el || !rd) return;
+    rd.scrollTo({ top: Math.max(0, parseFloat(el.style.top) - 140), behavior: 'smooth' });
+    hot = -2; point(i); el.classList.add('flash'); setTimeout(function () { el.classList.remove('flash'); }, 1200);
   }
   function layout() {
     if (!on || !cur) return;
@@ -113,7 +144,7 @@
     var lx = L.left - R.left - gap - w;
     // where each note wants to sit: beside the first word it points at, or its verse
     var order = cur.n.map(function (n, i) {
-      var sp = items[i] && items[i].spans[0], ref = sp || vEl(n.v), y = ref ? ref.getBoundingClientRect().top - top0 : 0;
+      var sp = items[i] && items[i].groups[0] && items[i].groups[0][0], ref = sp || vEl(n.vs ? n.vs[0] : n.v), y = ref ? ref.getBoundingClientRect().top - top0 : 0;
       return { i: i, y: y };
     }).sort(function (a, b) { return a.y - b.y || a.i - b.i; });
     var last = { l: L.top - top0 - 4, r: L.top - top0 - 4 }, alt = 0, repAlt = 1;
@@ -134,47 +165,42 @@
     svg.setAttribute('width', rd.clientWidth); svg.setAttribute('height', H);
     rails();
   }
-  // the dotted rails: a repeated word's every occurrence gets a dot in the gutter, all joined to its note
-  function rails() {
-    var rd = $('reader'), list = $('verseList'), R = rd.getBoundingClientRect(), L = list.getBoundingClientRect(), top0 = R.top - rd.scrollTop, out = '';
-    var nL = 0, nR = 0;
-    cur.n.forEach(function (n, i) {
-      if (!n.rep || !items[i] || !items[i].spans.length) return;
-      var el = layer.querySelector('.sbn[data-sbi="' + i + '"]'), left = items[i].side === 'l', c = K.rp[1];
-      var x = left ? L.left - R.left - 12 - (nL++ % 3) * 7 : L.right - R.left + 12 + (nR++ % 3) * 7;
-      var cy = parseFloat(el.style.top) + 20, cx = left ? parseFloat(el.style.left) + el.offsetWidth : parseFloat(el.style.left), ys = [cy];
-      items[i].spans.forEach(function (sp) {
-        var r = sp.getClientRects()[0]; if (!r) return;
-        var y = r.top + r.height / 2 - top0; ys.push(y);
-        out += '<circle cx="' + x + '" cy="' + y + '" r="3" fill="' + c + '"/>';
-      });
-      out += '<path class="sb-rail" data-sbi="' + i + '" d="M' + x + ',' + Math.min.apply(null, ys) + 'V' + Math.max.apply(null, ys) + 'M' + x + ',' + cy + 'H' + cx + '" stroke="' + c + '"/><circle cx="' + cx + '" cy="' + cy + '" r="3" fill="' + c + '"/>';
-    });
-    svg.innerHTML = '<g class="sb-rails">' + out + '</g><g class="sb-hot"></g>';
+  function rails() { if (svg) svg.innerHTML = '<g class="sb-hot"></g>'; }
+  function verses(n) {   // the verses a note is about, when it has no exact words (at most ten)
+    if (n.k === 'fl') return [];
+    var a = n.vs ? n.vs[0] : n.v, b = n.vs ? n.vs[1] : n.v;
+    if (b - a > 9) b = a;
+    var out = []; for (var v = a; v <= b; v++) { var el = vEl(v); if (el) out.push(el); }
+    return out;
   }
-  // pointing at a note or its words: a line from the note to each place it is about
+  // pointing at a note or its words: its words (or verses) light up, and a line runs from the note to each place
   function point(i) {
     if (hot === i || !layer) return;
     unpoint(); hot = i; if (i < 0) return;
-    var it = items[i], el = layer.querySelector('.sbn[data-sbi="' + i + '"]'); if (!it || !el) return;
-    el.classList.add('hot'); it.spans.forEach(function (s) { s.classList.add('hot'); });
-    var rd = $('reader'), R = rd.getBoundingClientRect(), top0 = R.top - rd.scrollTop, left = it.side === 'l', c = K[cur.n[i].k][1];
+    var it = items[i], n = cur.n[i], el = layer.querySelector('.sbn[data-sbi="' + i + '"]'); if (!it || !el) return;
+    el.classList.add('hot');
+    it.groups.forEach(function (g) { g.forEach(function (s) { s.classList.add('hot'); }); });
+    var vs = (n.vs || !it.groups.length) ? verses(n) : [];
+    vs.forEach(function (p) { p.classList.add('sb-vh'); p.style.setProperty('--c', K[n.k][1]); });
+    var rd = $('reader'), R = rd.getBoundingClientRect(), top0 = R.top - rd.scrollTop, left = it.side === 'l', c = K[n.k][1];
     var cx = left ? parseFloat(el.style.left) + el.offsetWidth : parseFloat(el.style.left), cy = parseFloat(el.style.top) + 20, out = '';
-    var targets = it.spans.length ? it.spans : [vEl(cur.n[i].v)];
+    var targets = it.groups.map(function (g) { return g[0]; });
+    if (!targets.length && vs.length) targets = [vs[0]];
     targets.forEach(function (sp) {
-      if (!sp) return;
       var r = sp.getClientRects()[0]; if (!r) return;
-      var tx = (left ? r.left : r.right) - R.left, ty = r.top + r.height / 2 - top0;
-      if (sp.tagName === 'P') { tx = (left ? r.left + 4 : r.right - 4) - R.left; ty = r.top + 12 - top0; }
+      var tx, ty;
+      if (sp.tagName === 'P') { tx = (left ? r.left - 4 : r.right + 4) - R.left; ty = r.top + 14 - top0; }
+      else { tx = (left ? r.left - 2 : r.right + 2) - R.left; ty = r.top + r.height / 2 - top0; }
       var mx = (cx + tx) / 2;
-      out += '<path d="M' + cx + ',' + cy + ' C' + mx + ',' + cy + ' ' + mx + ',' + ty + ' ' + tx + ',' + ty + '" stroke="' + c + '"/><circle cx="' + tx + '" cy="' + ty + '" r="3.2" fill="' + c + '"/>';
+      out += '<path d="M' + cx + ',' + cy + ' C' + mx + ',' + cy + ' ' + mx + ',' + ty + ' ' + tx + ',' + ty + '" stroke="' + c + '"/>';
     });
-    var g = svg && svg.querySelector('.sb-hot'); if (g) g.innerHTML = out;
+    var gq = svg && svg.querySelector('.sb-hot'); if (gq) gq.innerHTML = out;
   }
   function unpoint() {
     if (hot < 0 || !layer) { hot = -1; return; }
     var el = layer.querySelector('.sbn.hot'); if (el) el.classList.remove('hot');
     document.querySelectorAll('#verseList .sbx.hot').forEach(function (s) { s.classList.remove('hot'); });
+    document.querySelectorAll('#verseList .sb-vh').forEach(function (p) { p.classList.remove('sb-vh'); });
     var g = svg && svg.querySelector('.sb-hot'); if (g) g.innerHTML = '';
     hot = -1;
   }
@@ -196,11 +222,10 @@
       return getJ('data/sb/' + b + '/' + c + '.json').then(function (d) {
         if (my !== gen || !d || b !== currentBook || c !== currentChapterNum) return;
         clear(); cur = d; setOn(true);
-        try { if (window.MN) MN.apply(); } catch (e) {}   // the notes column takes its wide form in the wider page
         requestAnimationFrame(function () { requestAnimationFrame(function () {   // let the wider page settle first
           if (my !== gen) return;
-          items = cur.n.map(function (n, i) { return { spans: mark(i) }; });
-          summary(); layout();
+          items = cur.n.map(function (n, i) { return { groups: mark(i) }; });
+          summary(); layout(); setTimeout(function () { if (my === gen && on) { summary(); layout(); } }, 700);
           if (!ro && window.ResizeObserver) { ro = new ResizeObserver(function () { clearTimeout(rt); rt = setTimeout(layout, 120); }); }
           if (ro) { ro.disconnect(); ro.observe($('verseList')); }
         }); });
@@ -211,6 +236,11 @@
     if (!on || !e.target.closest) return;
     var c = e.target.closest('#sbLayer .sbn, #verseList .sbx');
     if (c) point(Number(c.dataset.sbi != null ? c.dataset.sbi : c.dataset.sb)); else if (hot >= 0) unpoint();
+  });
+  document.addEventListener('click', function (e) {
+    if (!on || !e.target.closest) return;
+    var c = e.target.closest('#verseList .sb-chip'); if (c) { drop(c.dataset.sbk, c); return; }
+    var d = e.target.closest('#verseList .sb-di'); if (d) { go(Number(d.dataset.sbgo)); return; }
   });
   document.addEventListener('focusin', function (e) { if (on && e.target.closest && e.target.closest('#sbLayer .sbn')) point(Number(e.target.dataset.sbi)); });
   var rz = 0;
