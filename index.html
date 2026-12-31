@@ -6265,7 +6265,7 @@
   .nt-newbtm svg{ width:16px; height:16px; }
 
   /* ---------- r386: Study Bible margins (sbible.js) ---------- */
-  #screen-read.sb-on{ --sbt:720px; }
+  #screen-read.sb-on{ --sbt:min(720px, calc(100vw - 600px)); }   /* r398: narrower text on a smaller laptop, so the margins still fit */
   #screen-read.sb-on #reader > :not(#sbLayer){ max-width:var(--sbt); margin-left:auto !important; margin-right:auto !important; box-sizing:border-box; }
   #screen-read.sb-on .ly-tags{ display:none !important; }
   #screen-read.sb-on #verseList.mn-on{ display:block !important; }
@@ -6275,13 +6275,18 @@
   .sbn-cm blockquote{ margin:2px 0 4px; font:italic 400 14px/1.5 'Literata',serif; color:var(--parchment); }
   .sbn-cm cite{ display:block; font:600 11px 'IBM Plex Sans',sans-serif; font-style:normal; color:var(--c); } .sbn-cm cite i{ font-weight:400; color:var(--parchment-dim); }
   .sbn.flash{ animation:sbFlash 1.2s ease; } @keyframes sbFlash{ 0%,100%{ transform:none; } 20%{ transform:scale(1.03); } }
-  #verseList .sb-sum{ position:relative; }
-  #verseList .sb-sum .sb-chip{ border:0; background:none; padding:3px 6px; margin:-3px -2px; border-radius:7px; font:inherit; color:inherit; cursor:pointer; }
-  #verseList .sb-sum .sb-chip:hover, #verseList .sb-sum .sb-chip[aria-expanded="true"]{ background:color-mix(in srgb, var(--c) 12%, transparent); }
-  #verseList .sb-sum .sb-chip s{ display:inline-block; width:0; height:0; margin-left:5px; border-left:4px solid transparent; border-right:4px solid transparent; border-top:5px solid var(--parchment-dim); vertical-align:2px; transition:transform .15s; }
-  #verseList .sb-sum .sb-chip[aria-expanded="true"] s{ transform:rotate(180deg); }
-  #verseList .sb-sum .sb-drop{ flex-basis:100%; display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; padding-top:8px; border-top:1px dashed color-mix(in srgb, var(--c) 35%, var(--line)); }
+  #verseList .sb-sum{ position:relative; flex-wrap:nowrap !important; overflow:visible !important; gap:8px; }   /* r398: always one line */
+  #verseList .sb-sum .ly-st{ flex:none; }
+  #verseList .sb-pills{ flex:1; min-width:0; display:flex; align-items:center; gap:2px 10px; overflow:hidden; white-space:nowrap; -webkit-mask-image:linear-gradient(90deg, #000 calc(100% - 26px), transparent); mask-image:linear-gradient(90deg, #000 calc(100% - 26px), transparent); }
+  #verseList .sb-sum .sb-chip{ flex:none; border:0; background:none; padding:3px 6px; margin:-3px -2px; border-radius:7px; font:inherit; color:inherit; cursor:pointer; }
+  #verseList .sb-sum .sb-chip:hover, #verseList .sb-sum .sb-chip.on{ background:color-mix(in srgb, var(--c) 13%, transparent); }
+  #verseList .sb-all{ flex:none; width:26px; height:26px; margin:-4px -4px -4px 0; border-radius:8px; border:1px solid var(--line); background:var(--ink-raised); cursor:pointer; display:grid; place-items:center; }
+  #verseList .sb-all s{ width:0; height:0; border-left:4.5px solid transparent; border-right:4.5px solid transparent; border-top:5.5px solid var(--parchment-dim); transition:transform .15s; }
+  #verseList .sb-all:hover, #verseList .sb-all.on{ border-color:var(--parchment-dim); } #verseList .sb-all.on s{ transform:rotate(180deg); }
+  #verseList .sb-sum .sb-drop{ position:absolute; left:-1px; right:-1px; top:calc(100% + 6px); z-index:40; display:flex; flex-wrap:wrap; gap:6px; padding:10px; max-height:min(60vh, 520px); overflow:auto; border:1px solid color-mix(in srgb, var(--c) 35%, var(--line)); border-radius:12px; background:var(--ink-raised); box-shadow:0 8px 24px rgba(var(--shadow-rgb),.16); }
   #verseList .sb-sum .sb-drop[hidden]{ display:none; }
+  #verseList .sb-grp{ flex-basis:100%; } #verseList .sb-grp + .sb-grp{ margin-top:6px; padding-top:8px; border-top:1px dashed var(--line); }
+  #verseList .sb-grp h5{ margin:0 0 6px; font:600 10px 'IBM Plex Mono',monospace; letter-spacing:.1em; text-transform:uppercase; color:var(--c); } #verseList .sb-grp > div{ display:flex; flex-wrap:wrap; gap:6px; }
   #verseList .sb-di{ display:inline-flex; align-items:baseline; gap:6px; padding:5px 9px; border:1px solid color-mix(in srgb, var(--c) 30%, var(--line)); border-radius:9px; background:var(--ink-raised); color:var(--parchment); font:12.5px 'IBM Plex Sans',sans-serif; cursor:pointer; text-align:left; }
   #verseList .sb-di em{ font:600 10.5px 'IBM Plex Mono',monospace; font-style:normal; color:var(--c); } #verseList .sb-di b{ font-weight:600; } #verseList .sb-di span{ color:var(--parchment-dim); font-family:'Cardo',serif; }
   #verseList .sb-di:hover{ border-color:var(--c); }
@@ -6312,6 +6317,7 @@
   .sbn-also{ margin-top:5px !important; font-size:12px; color:var(--parchment-dim); } .sbn-also b{ font:600 9.5px 'IBM Plex Mono',monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--c); margin-right:4px; }
   .sbn-go{ display:inline-block; margin-top:6px; padding:3px 9px; border-radius:999px; border:1px solid color-mix(in srgb, var(--c) 45%, var(--line)); background:color-mix(in srgb, var(--c) 8%, transparent); color:var(--c); font:600 11px 'IBM Plex Sans',sans-serif; cursor:pointer; }
   .sbn-go:hover{ background:color-mix(in srgb, var(--c) 16%, transparent); }
+  .sbn-rc{ margin-top:6px !important; padding-top:5px; border-top:1px dashed color-mix(in srgb, var(--c) 30%, var(--line)); font-size:12px; color:var(--parchment-dim); }
   .sbn-gm{ margin:3px 0 5px; padding:0 8px; font-size:11px; font-style:italic; color:var(--parchment-dim); }
   #screen-read.sb-on .sbr[data-gt]{ position:relative; }
   #screen-read.sb-on .sbr[data-gt]:hover::after{ content:attr(data-gt); position:absolute; left:50%; bottom:calc(100% + 4px); transform:translateX(-50%); z-index:30; white-space:nowrap; padding:3px 8px; border-radius:6px; font:12.5px 'Cardo','IBM Plex Sans',serif; font-style:normal; color:var(--parchment); background:var(--ink-raised); border:1px solid color-mix(in srgb, var(--c, #8a5cb0) 45%, var(--line)); box-shadow:0 3px 10px rgba(var(--shadow-rgb),.18); pointer-events:none; }

@@ -2678,7 +2678,7 @@ function renderChapter() {
 // r386: the Study Bible margins (sbible.js) load only in Study on a wide screen
 function studyBible() {
   if (window.SB) { SB.apply(currentBook, currentChapterNum); return; }
-  let on = false; try { on = ViSettings.get().layout === 'study' && window.innerWidth >= 1340; } catch (e) {}
+  let on = false; try { on = ViSettings.get().layout === 'study' && window.innerWidth >= 1180; } catch (e) {}
   if (!on || studyBible.loading) return;
   studyBible.loading = true;
   const s = document.createElement('script'); s.src = 'sbible.js';
