@@ -302,7 +302,7 @@
     STARS.forEach(function (q) { x.globalAlpha = 0.3 + 0.3 * Math.sin(tw * 1.3 + q[3] * 9); x.fillStyle = '#cfd8ff'; x.beginPath(); x.arc(q[0] * W, q[1] * H, q[2] * 0.75, 0, 7); x.fill(); });
     x.globalAlpha = 1;
     // the drawing area: between the timeline and the card on a computer; above the card on a phone
-    var wd = wide(), ax = wd ? 214 : 6, aw = wd ? W - 214 - 380 : W - 12, ay = wd ? 24 : 50, ah = wd ? H - 48 : Math.max(220, H * 0.5 - 50);
+    var wd = wide(), ax = wd ? 214 : 6, aw = wd ? W - 214 - 380 : W - 12, ay = wd ? 24 : 50, ah = wd ? H - 48 : Math.max(220, H * 0.5 - 62);
     var sx = aw / 1000, sy = Math.min(ah / 600, sx * 1.7), sc = Math.min(sx, sy) * (wd ? 1.08 : 1), ox = ax, oy = ay + (ah - 600 * sy) / 2;
     var X = function (v) { return ox + v * sx; }, Y = function (v) { return oy + v * sy; };
     function pk(k) { return Math.max(0, Math.min(1, s - k + 1)); }
@@ -343,12 +343,12 @@
     ACTS.forEach(function (p, k) { var t = Math.max(0, Math.min(1, lit - k)); litBy[p.i] = Math.max(litBy[p.i] || 0, t); });
     // the earth
     var eg = Math.max(newc, 0), rim = mix(BLUE, GOLD, eg);
-    x.save(); x.beginPath(); x.ellipse(X(500), Y(455 + 1500), 1500 * sx, 1500 * sy, 0, 0, 7);
-    var ef = x.createLinearGradient(0, Y(455), 0, Y(600)); ef.addColorStop(0, 'rgba(' + mix('40,70,130', '120,100,50', eg) + ',.55)'); ef.addColorStop(1, 'rgba(8,14,32,.9)');
-    x.fillStyle = ef; x.fill(); glow(rim, 22); x.strokeStyle = col(rim, 0.9); x.lineWidth = 2 * sc; x.stroke(); noglow(); x.restore();
+    var E = 528; x.save(); x.beginPath(); x.rect(0, 0, W, Y(612)); x.clip(); x.beginPath(); x.ellipse(X(500), Y(E + 1500), 1500 * sx, 1500 * sy, 0, 0, 7);
+    var ef = x.createLinearGradient(0, Y(E), 0, Y(612)); ef.addColorStop(0, 'rgba(' + mix('40,70,130', '120,100,50', eg) + ',.55)'); ef.addColorStop(1, 'rgba(8,14,32,0)');
+    x.fillStyle = ef; x.fill(); glow(rim, 22); var rf = x.createLinearGradient(0, Y(E), 0, Y(612)); rf.addColorStop(0, col(rim, 0.95)); rf.addColorStop(0.55, col(rim, 0.5)); rf.addColorStop(1, col(rim, 0)); x.strokeStyle = rf; x.lineWidth = 2 * sc; x.stroke(); noglow(); x.restore();
     // the prison below the earth (Genesis 6; 2 Peter 2:4; Jude 6)
     var pa = fall * (1 - 0.6 * vic) * (1 - newc);
-    if (pa > 0.01) { var pg = x.createRadialGradient(X(500), Y(575), 2, X(500), Y(575), 120 * sc); pg.addColorStop(0, col(RED, 0.45 * pa)); pg.addColorStop(1, col(RED, 0)); x.fillStyle = pg; x.fillRect(X(360), Y(520), 280 * sx, 100 * sy); pill(500, 572, 'PRISON', RED, pa, { fs: 12, tc: '#ffb3b3' }); }
+    if (pa > 0.01) { var pg = x.createRadialGradient(X(500), Y(582), 2, X(500), Y(582), 90 * sc); pg.addColorStop(0, col(RED, 0.45 * pa)); pg.addColorStop(1, col(RED, 0)); x.fillStyle = pg; x.fillRect(X(380), Y(E + 4), 240 * sx, 90 * sy); pill(500, 582, 'PRISON', RED, pa, { fs: 12, tc: '#ffb3b3' }); }
     // Yahweh
     var yg = 0.85 + 0.15 * Math.sin(tw * 1.6);
     var rg = x.createRadialGradient(X(500), Y(62), 4, X(500), Y(62), 150 * sc); rg.addColorStop(0, col(GOLD, 0.55 * yg)); rg.addColorStop(1, col(GOLD, 0)); x.fillStyle = rg; x.fillRect(X(330), Y(-60), 340 * sx, 260 * sy);
@@ -389,9 +389,9 @@
     FX.forEach(function (fx, i) {
       if (fall <= 0.01) return;
       var t1 = Math.min(1, fall * 1.6), t2 = Math.max(0, fall * 1.6 - 0.6);
-      var px = 500 + (fx - 500) * t1, py = 262 + 70 * t1 + 230 * t2 + (babel > 0 ? 0 : 0);
-      if (s >= 3) py = 562;
-      dot(px, Math.min(py, 562), 6, RED, (s >= 3 ? 0.5 : 0.95) * (1 - newc));
+      var px = 500 + (fx - 500) * t1, py = 262 + 70 * t1 + 250 * t2 + (babel > 0 ? 0 : 0);
+      if (s >= 3) py = 582;
+      dot(px, Math.min(py, 582), 6, RED, (s >= 3 ? 0.5 : 0.95) * (1 - newc));
       if (t1 > 0 && s < 3) line([500, 262, px, py - 10], RED, 0.6 * (1 - t2), 1.4, [4, 4]);
     });
     caps(500, 335, 'GENESIS 6:1-4', RED, fall * (1 - babel) * 0.9, 11);
@@ -399,8 +399,8 @@
     if (babel > 0.01) {
       var ba = babel * (1 - isr);
       x.globalAlpha = ba; glow(GOLD, 18); x.fillStyle = 'rgba(60,46,20,.95)'; x.strokeStyle = col(GOLD, 0.9); x.lineWidth = 1.4 * sc;
-      for (var t = 0; t < 4; t++) { var bw = 120 - t * 26, by = 470 - t * 16; x.beginPath(); x.rect(X(500 - bw / 2), Y(by), bw * sx, 16 * sy); x.fill(); x.stroke(); }
-      noglow(); x.globalAlpha = 1; caps(500, 492, 'BABEL', GOLD, ba, 12);
+      for (var t = 0; t < 4; t++) { var bw = 120 - t * 26, by = E - 14 - t * 16; x.beginPath(); x.rect(X(500 - bw / 2), Y(by), bw * sx, 16 * sy); x.fill(); x.stroke(); }
+      noglow(); x.globalAlpha = 1; caps(592, E - 22, 'BABEL', GOLD, ba, 12);
     }
     CL.forEach(function (c, i) {
       var a = i === 4 ? isr : babel; if (a <= 0.01) return;
@@ -410,7 +410,7 @@
       dot(c.x, c.y - 12, 4.5, tc, a);
       for (var k2 = 0; k2 < 7; k2++) { var row = k2 < 3 ? 0 : 1, kk = row ? k2 - 3 : k2, n = row ? 4 : 3, px2 = c.x + (kk - (n - 1) / 2) * 14, py2 = c.y + 8 + row * 13; branch(c.x, c.y - 8, px2, py2 - 3, tc, 0.35 * a, 1); dot(px2, py2, 3, tc, a * 0.95); }
     });
-    caps(500, 515, '~70 NATIONS', BLUE, babel * (1 - newc) * (1 - isr * 0.3) * 0.9, 11);
+    caps(150, 442, '~70 NATIONS', BLUE, babel * (1 - pent) * 0.9, 11);
     // Israel, the LORD's portion
     if (isr > 0.01) {
       line([500, 169, 500, 362], GOLD, isr * 0.9, 2.2);
@@ -457,8 +457,8 @@
     // the new creation
     if (newc > 0.01) {
       var ng = x.createRadialGradient(X(500), Y(470), 10, X(500), Y(470), 420 * sc); ng.addColorStop(0, col(GOLD, 0.35 * newc)); ng.addColorStop(1, col(GOLD, 0)); x.fillStyle = ng; x.fillRect(X(80), Y(330), 840 * sx, 280 * sy);
-      pill(500, 540, 'New Creation', GOLD, newc, { fs: 17 });
-      caps(500, 572, 'FROM EVERY NATION · THEY WILL REIGN FOREVER', GOLD, newc, 10);
+      pill(500, 556, 'New Creation', GOLD, newc, { fs: 16 });
+      caps(500, 586, 'FROM EVERY NATION · THEY WILL REIGN FOREVER', GOLD, newc, 10);
     }
     var shownN = Math.floor(lit + 0.0001);
     if (shownN !== actsShown) { actsShown = shownN; var el = $('unActs'); if (el) el.innerHTML = ACTS.slice(0, shownN).map(function (p) { return '<span>' + esc(p.n) + '</span>'; }).join('<i>›</i>'); }
