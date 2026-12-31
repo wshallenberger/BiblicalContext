@@ -6302,7 +6302,12 @@
   .sbn-pic{ position:relative; margin:-9px -11px 8px; height:118px; border-radius:7px 7px 0 0; overflow:hidden; background:repeating-linear-gradient(135deg, color-mix(in srgb, var(--line) 70%, transparent) 0 10px, transparent 10px 20px); }
   .sbn-pic img{ width:100%; height:100%; object-fit:cover; display:block; }
   .sbn-pic span{ position:absolute; left:0; right:0; bottom:0; padding:14px 9px 5px; font-size:10.5px; line-height:1.3; color:#fff; background:linear-gradient(transparent, rgba(0,0,0,.62)); display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
-  .sbn-cr{ display:block; margin-top:5px; font-size:10px; color:var(--parchment-dim); }
+  .sbn-cr{ display:block; margin-top:5px; font-size:10px; color:var(--parchment-dim); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .sbn-gx{ margin:3px 0 0; } .sbn-gx + .sbn-gx, .sbn-gx + .sbn-gm{ margin-top:3px; } .sbn-gx:last-of-type{ margin-bottom:5px; }
+  .sbn-gx em{ margin-left:auto; font:normal 10.5px 'IBM Plex Mono',monospace; color:var(--parchment-dim); }
+  .sbn-gm{ margin:3px 0 5px; padding:0 8px; font-size:11px; font-style:italic; color:var(--parchment-dim); }
+  #screen-read.sb-on .sbr[data-gt]{ position:relative; }
+  #screen-read.sb-on .sbr[data-gt]:hover::after{ content:attr(data-gt); position:absolute; left:50%; bottom:calc(100% + 4px); transform:translateX(-50%); z-index:30; white-space:nowrap; padding:3px 8px; border-radius:6px; font:12.5px 'Cardo','IBM Plex Sans',serif; font-style:normal; color:var(--parchment); background:var(--ink-raised); border:1px solid color-mix(in srgb, var(--c, #8a5cb0) 45%, var(--line)); box-shadow:0 3px 10px rgba(var(--shadow-rgb),.18); pointer-events:none; }
   .sbn p{ display:-webkit-box; -webkit-line-clamp:5; -webkit-box-orient:vertical; overflow:hidden; }
   .sbn.hot p, .sbn:focus-visible p{ -webkit-line-clamp:unset; display:block; }
   .sbn .sbn-l li:nth-child(n+4){ display:none; } .sbn.hot .sbn-l li, .sbn:focus-visible .sbn-l li{ display:block; }

@@ -3520,6 +3520,16 @@ function rdSide(on) {
 let rdSideT = 0;
 function rdGlide(ph, rd) {
   const d = document.documentElement;
+  {
+    // r394: in the Study layout the Inspector slides over the right-hand margin only; the page does not move
+    const vw = window.innerWidth, pr = ph.getBoundingClientRect();
+    const sbOn = d.classList.contains('tab-side') && !ph.classList.contains('split') && !ph.classList.contains('nd-side') && currentScreen === 'read' && document.querySelector('#screen-read.sb-on'), vl = sbOn && document.getElementById('verseList');
+    if (vl) {
+      const tr = vl.getBoundingClientRect().right, out0 = Math.max(0, vw - pr.right);
+      const w0 = Math.round(Math.min(620, Math.max(360, vw - tr - 14)));
+      return { shift: 0, out: out0, w: w0, cover: Math.max(0, w0 - out0) };
+    }
+  }
   if (!d.classList.contains('tab-side') || d.classList.contains('vwide') || ph.classList.contains('split') || ph.classList.contains('nd-side')) return null;
   if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return null;
   const vw = window.innerWidth, pr = ph.getBoundingClientRect(), margin = Math.max(0, pr.left);

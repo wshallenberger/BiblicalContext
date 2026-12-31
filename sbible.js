@@ -48,6 +48,11 @@
     var m = new RegExp(words.map(function (w) { return w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }).join('[^A-Za-z0-9]+')).exec(t);
     return m ? [m.index, m.index + m[0].length] : null;
   }
+  function gTip(n, v) {   // r394: the Greek under this use of a repeated word, shown on hover
+    if (n.gx) { for (var j = 0; j < n.gx.length; j++) if (n.gx[j][0] && n.gx[j][3].indexOf(v) >= 0) return n.gx[j][0] + ' ' + n.gx[j][1] + ' — ' + n.gx[j][2]; return ''; }
+    if (n.g) return n.g.split(' · ')[0] + ' ' + (n.g.split(' · ')[1] || '') + (n.gd ? ' — ' + n.gd : '');
+    return '';
+  }
   function mark(i) {   // returns groups: one array of spans for each place the note points at
     var n = cur.n[i], groups = [];
     if (n.rep) {
@@ -56,7 +61,8 @@
         var el = vEl(v); if (!el) return;
         var t = vText(el), m, hits = []; re.lastIndex = 0;
         while ((m = re.exec(t))) hits.push([m.index, m.index + m[0].length]);
-        hits.reverse().forEach(function (h) { var g = wrap(el, h[0], h[1], i); g.forEach(function (x) { x.classList.add('sbr'); }); if (g.length) groups.unshift(g); });
+        var gt = gTip(n, v);
+        hits.reverse().forEach(function (h) { var g = wrap(el, h[0], h[1], i); g.forEach(function (x) { x.classList.add('sbr'); if (gt) x.setAttribute('data-gt', gt); }); if (g.length) groups.unshift(g); });
       });
     }
     (n.at || []).forEach(function (a) {
@@ -70,15 +76,19 @@
   function imgUrl(f) { var u = 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(f) + '?width=500'; try { return wmSnap(u); } catch (e) { return u; } }
   function card(n, i) {
     var k = K[n.k] || K.th, h = '<div class="sbn" tabindex="0" data-sbi="' + i + '" style="--c:' + k[1] + '">';
-    if (n.img) h += '<div class="sbn-pic"><img alt="" loading="lazy" src="' + esc(imgUrl(n.img[0])) + '"><span>' + esc(n.img[1]) + '</span></div>';
+    if (n.img) h += '<div class="sbn-pic"><img alt="' + esc(n.img[1]) + '" loading="lazy" src="' + esc(imgUrl(n.img[0])) + '"></div>';   // r394: no caption over the picture
     var vr = n.rep ? n.rep[1][0] + (n.rep[1].length > 1 ? '–' + n.rep[1][n.rep[1].length - 1] : '') : n.list ? n.at[0][0] + '–' + n.at[n.at.length - 1][0] : n.v;
     if (n.vs && !n.rep && !n.list && n.vs[1] !== n.vs[0]) vr = n.vs[0] + '–' + n.vs[1];
     if (n.k === 'cm') return h.replace('class="sbn"', 'class="sbn sbn-cm"') + '<div class="sbn-k">' + k[0] + '<em>v. ' + vr + '</em></div><blockquote>“' + esc(n.b) + '”</blockquote><cite>— ' + esc(n.t) + (n.w ? ', <i>' + esc(n.w) + '</i>' : '') + '</cite></div>';
     h += '<div class="sbn-k">' + k[0] + '<em>v. ' + vr + '</em></div><h4>' + esc(n.t) + '</h4>';
-    if (n.g) h += '<div class="sbn-g"><b>' + esc(n.g.split(' · ')[0]) + '</b><span>' + esc(n.g.split(' · ')[1] || '') + (n.gd ? ' — ' + esc(n.gd) : '') + '</span></div>';
+    if (n.gx && (n.gx.length > 1 || !n.g)) h += n.gx.map(function (x) {
+      return x[0] ? '<div class="sbn-g sbn-gx"><b>' + esc(x[0]) + '</b><span>' + esc(x[1]) + ' — ' + esc(x[2]) + '</span><em>v. ' + x[3].join(', ') + '</em></div>'
+        : '<div class="sbn-gm">v. ' + x[3].join(', ') + ': worded differently in Greek</div>';
+    }).join('');
+    else if (n.g) h += '<div class="sbn-g"><b>' + esc(n.g.split(' · ')[0]) + '</b><span>' + esc(n.g.split(' · ')[1] || '') + (n.gd ? ' — ' + esc(n.gd) : '') + '</span></div>';
     if (n.b) h += '<p>' + esc(n.b) + '</p>';
     if (n.list) h += '<ul class="sbn-l">' + n.list.map(function (x) { return '<li><b>' + esc(x[0]) + '</b>' + esc(x[1]) + '</li>'; }).join('') + '</ul>';
-    if (n.img && n.img[2]) h += '<small class="sbn-cr">' + esc(n.img[2]) + '</small>';
+    if (n.img && n.img[2]) h += '<small class="sbn-cr" title="' + esc(n.img[2]) + '">' + esc(n.img[2]) + '</small>';
     return h + '</div>';
   }
 
@@ -117,7 +127,7 @@
     } else {
       box.innerHTML = cur.n.map(function (n, i) { return [n, i]; }).filter(function (x) { return x[0].k === k; }).map(function (x) {
         var n = x[0];
-        return '<button type="button" class="sb-di" data-sbgo="' + x[1] + '" style="--c:' + K[n.k][1] + '"><em>' + (n.rep ? n.rep[1][0] : n.vs ? n.vs[0] : n.v) + '</em><b>' + esc(n.k === 'cm' ? n.t : n.t) + '</b>' + (n.g ? '<span>' + esc(n.g.split(' · ')[0]) + '</span>' : n.k === 'cm' ? '<span>' + esc(n.b.slice(0, 70)) + '…</span>' : '') + '</button>';
+        return '<button type="button" class="sb-di" data-sbgo="' + x[1] + '" style="--c:' + K[n.k][1] + '"><em>' + (n.rep ? n.rep[1][0] : n.vs ? n.vs[0] : n.v) + '</em><b>' + esc(n.k === 'cm' ? n.t : n.t) + '</b>' + (n.g || (n.gx && n.gx[0][0]) ? '<span>' + esc(n.g ? n.g.split(' · ')[0] : n.gx[0][0]) + '</span>' : n.k === 'cm' ? '<span>' + esc(n.b.slice(0, 70)) + '…</span>' : '') + '</button>';
       }).join('');
     }
     box.style.setProperty('--c', k === 'gn' ? '#5f7f3a' : K[k][1]);
