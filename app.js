@@ -5503,12 +5503,22 @@ function mapDrawOn(src, coords, ms) {
   const a = mapDrawAnim[src] || (mapDrawAnim[src] = {});
   const put = cs => { try { mapMain.getSource(src).setData({ type: 'FeatureCollection', features: cs.length > 1 ? [{ type: 'Feature', properties: {}, geometry: { type: 'LineString', coordinates: cs } }] : [] }); } catch (e) { /* ignore */ } };
   if (a.sig === sig) { if (!a.raf) put(coords); return; }
-  a.sig = sig; cancelAnimationFrame(a.raf); a.raf = 0;
+  // r384: the part already drawn stays put; only the new part draws on (stepping back just trims the line)
+  const old = a.cs || [], same = (p, q) => p && q && Math.abs(p[0] - q[0]) < 1e-9 && Math.abs(p[1] - q[1]) < 1e-9;
+  let from = 0;
+  if (old.length > 1) {
+    const last = old[old.length - 1];
+    if (coords.length >= old.length && same(coords[0], old[0]) && same(coords[old.length - 1], last)) from = old.length;   // the line grew
+    else if (coords.length < old.length && same(coords[0], old[0])) from = coords.length;   // stepped back: just trim
+    else for (let i = coords.length - 1; i >= 0; i--) if (same(coords[i], last)) { from = i + 1; break; }
+    if (!from && same(coords[coords.length - 1], old[old.length - 1])) from = coords.length;
+  }
+  a.sig = sig; a.cs = coords; cancelAnimationFrame(a.raf); a.raf = 0;
   const reduce = document.documentElement.hasAttribute('data-reduce-motion') || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
-  if (reduce || coords.length < 3) { put(coords); return; }
-  const t0 = performance.now(), dur = ms || 1400;
+  if (reduce || coords.length < 3 || from >= coords.length) { put(coords); return; }
+  const t0 = performance.now(), rest = coords.length - from, dur = from ? Math.min(ms || 1400, 350 + rest * 40) : (ms || 1400);
   const step = now => {
-    const u = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - u, 2.2), n = Math.max(2, Math.round(e * coords.length));
+    const u = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - u, 2.2), n = Math.max(2, from + Math.round(e * rest));
     put(coords.slice(0, n));
     a.raf = u < 1 ? requestAnimationFrame(step) : 0;
   };
@@ -5518,7 +5528,7 @@ function updateStoryPath() {
   if (!mapMain || !mapMainReady) return;
   const evs = mapStoryEvents(), coords = [];
   let prev = null;
-  const hubCount = {}; evs.forEach(e => { const h = mapHubOf(e); if (h) hubCount[h.id] = (hubCount[h.id] || 0) + 1; });
+  const hubCount = {}; (mapWalk ? mapWalk.seq : evs).forEach(e => { const h = mapHubOf(e); if (h) hubCount[h.id] = (hubCount[h.id] || 0) + 1; });   // r384: counted on the whole walk, so stops already drawn never move
   evs.forEach(e => {
     const h = mapHubOf(e), p = h && hubCount[h.id] > 1 ? [h.ln, h.la] : [e.ln, e.la]; // events inside a place that stays grouped all route through its centre
     if (prev && Math.hypot(p[0] - prev[0], p[1] - prev[1]) < 0.003) return;
@@ -5536,6 +5546,7 @@ function updateStoryPath() {
       mapMain.addLayer({ id: 'story-arrows', type: 'symbol', source: 'story-path', layout: { 'symbol-placement': 'line', 'symbol-spacing': 80, 'icon-image': 'story-arrow', 'icon-size': 0.6, 'icon-allow-overlap': true, 'icon-ignore-placement': true } }, firstSym);
     } catch (err) { return; }
   }
+  { const sid = (mapActiveStory() || {}).id || ''; if (sid !== updateStoryPath.sid) { updateStoryPath.sid = sid; mapDrawAnim['story-path'] = {}; } }
   if (mapActiveStory()) mapDrawOn('story-path', coords, 1600); else { mapDrawAnim['story-path'] = {}; mapMain.getSource('story-path').setData(data); }
   ['story-casing', 'story-line', 'story-arrows'].forEach(id => { if (mapMain.getLayer(id)) mapMain.setLayoutProperty(id, 'visibility', coords.length > 1 && mapActiveStory() ? 'visible' : 'none'); });
 }
@@ -6152,7 +6163,7 @@ function mapChipsDraw() {
   if (!box.childElementCount) box.innerHTML =
     '<span class="mm-split" data-s="ev"><button type="button" class="mm-main" data-c="ev"><span class="l-lg"></span><span class="l-sm"></span></button><button type="button" class="mm-more" data-dd="ev" aria-expanded="false" aria-label="Change what the map shows">' + MM_CAR + '</button></span>' +
     '<span class="mm-split mm-pins" data-s="dig"><button type="button" class="mm-main" data-dd="dig" aria-label="Pins: choose which picture pins show"><span class="mm-dl">Pins</span><span class="mm-ks"></span></button><button type="button" class="mm-more" data-dd="dig" aria-expanded="false" aria-label="Show the kinds of pins">' + MM_CAR + '</button></span>' +
-    '<button type="button" class="mm-dd" data-dd="stories" aria-expanded="false">' + MM_SVG_STORY + 'Stories' + MM_CAR + '</button>' +
+    '<button type="button" class="mm-dd" data-dd="stories" aria-expanded="false">' + MM_SVG_STORY + '<span class="mm-stl">Stories</span>' + MM_CAR + '</button>' +
     '<span class="mm-sp"></span><button type="button" class="mm-mode" data-dd="mode" aria-expanded="false" aria-haspopup="true"><span class="mm-mi" aria-hidden="true"></span><span class="mm-ml"></span>' + MM_CAR + '</button>';
   { const v = mapView(), mb = box.querySelector('.mm-mode'), M = MAP_VIEWS.find(x => x.v === v);
     if (mb && M) { mb.querySelector('.mm-mi').innerHTML = M.ic; mb.querySelector('.mm-ml').textContent = M.n; mb.dataset.v = v; mb.setAttribute('aria-label', 'Map view: ' + M.n + '. Change view'); } }

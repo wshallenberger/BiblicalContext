@@ -5607,7 +5607,9 @@
   .map-chips .mm-mode[data-v="time"]{ background:#8a6d0b; border-color:#8a6d0b; color:#fffaf0; }
   .map-chips .mm-mode[data-v="unseen"]{ background:#3b3166; border-color:#3b3166; color:#fffaf0; }
   .map-chips .mm-mode[data-v="places"]{ color:#4a3f7a; }
-  @media (max-width: 620px){ .map-chips .mm-mode[data-v="places"] .mm-ml{ display:none; } .map-chips .mm-mode[data-v="places"]{ padding:6px 10px; } }
+  /* r384: the view chip always reads "Places ▾" (or its view); on a phone Stories and Pins give up their words instead */
+  @media (max-width: 420px){ .map-chips .mm-dd[data-dd="stories"] .mm-stl{ display:none; } .mm-bar .map-chips .mm-dd[data-dd="stories"] svg, .mm-bar[id] [data-dd="stories"] svg{ display:inline-block; } .map-chips .mm-dd[data-dd="stories"]{ padding:6px 10px; gap:4px; } }
+  @media (max-width: 400px){ .map-chips .mm-pins .mm-dl{ display:none; } }
   .mm-views .mm-row{ gap:11px; }
   .mm-vw .mm-vi{ flex:none; width:30px; height:30px; align-self:center; display:inline-flex; align-items:center; justify-content:center; border-radius:50%; background:#efe6d2; color:#6b5a2a; }
   .mm-vw .mm-vi svg{ width:16px; height:16px; } .mm-vw .mm-vi b{ font-size:15px; }

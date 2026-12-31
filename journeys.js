@@ -191,8 +191,8 @@
         '<div class="jr-mid"><span class="jr-k">' + (pos + 1) + ' of ' + n + (seq && seq.length < cur.stops.length ? ' · short version' : '') + '</span><b>' + esc(s.n) + '</b><span class="jr-t">' + esc(s.t) + '</span>' +
         (s.note ? '<span class="jr-note">' + esc(s.note) + '</span>' : '') + legTxt(cur, k) +
         (s.r ? '<button type="button" class="jr-ref" data-jr="ref">' + esc(refText(s.r)) + ' &rsaquo;</button>' : '') + '</div>' +
-        '<button type="button" class="jr-step" data-jr="next"' + (pos >= n - 1 ? ' disabled' : '') + ' aria-label="Next stop">&rsaquo;</button></div>' + profile(cur, k)
-        : '<p class="jr-blurb">' + esc(cur.blurb) + '</p>' + (cur.km ? '<p class="jr-tot">About ' + fmt(mi(cur.km)) + ' miles (' + fmt(cur.km) + ' km) in all, measured in straight lines between the stops' + (cur.walk ? ': ' + daysTxt(cur.km) + ' on foot at 15–20 miles a day' : '') + '.</p>' + profile(cur, -1) : '') + '<div class="jr-ask">' + (sh ? '<p class="jr-q">Go through it stop by stop?</p>' : '') +
+        '<button type="button" class="jr-step" data-jr="next"' + (pos >= n - 1 ? ' disabled' : '') + ' aria-label="Next stop">&rsaquo;</button></div>'
+        : '<p class="jr-blurb">' + esc(cur.blurb) + '</p>' + (cur.km ? '<p class="jr-tot">About ' + fmt(mi(cur.km)) + ' miles (' + fmt(cur.km) + ' km) in all, measured in straight lines between the stops' + (cur.walk ? ': ' + daysTxt(cur.km) + ' on foot at 15–20 miles a day' : '') + '.</p>' : '') + '<div class="jr-ask">' + (sh ? '<p class="jr-q">Go through it stop by stop?</p>' : '') +
           '<button type="button" class="jr-begin" data-jr="begin">' + (sh ? 'The full story <small>' + cur.stops.length + ' stops</small>' : 'Go through it <small>' + cur.stops.length + ' stops</small>') + '</button>' +
           (sh ? '<button type="button" class="jr-begin alt" data-jr="short">The short version <small>' + sh.length + ' key stops</small></button>' : '') + '</div>');
     bar.hidden = false;
