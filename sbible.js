@@ -76,7 +76,7 @@
   // ---------- the cards ----------
   function imgUrl(f) { var u = 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(f) + '?width=500'; try { return wmSnap(u); } catch (e) { return u; } }
   function card(n, i) {
-    var k = K[n.k] || K.th, h = '<div class="sbn" tabindex="0" data-sbi="' + i + '" style="--c:' + k[1] + '">';
+    var k = (n.k === 'wd' && cur && cur.h) ? ['Hebrew word', K.wd[1]] : (K[n.k] || K.th), h = '<div class="sbn" tabindex="0" data-sbi="' + i + '" style="--c:' + k[1] + '">';
     if (n.k === 'mp') h += '<div class="sbn-map" data-sbmap="' + i + '"></div>';
     if (n.img) h += '<div class="sbn-pic" title="' + esc(n.img[1]) + '"><img alt="" loading="lazy" src="' + esc(imgUrl(n.img[0])) + '"></div>';   // r394: no caption over the picture
     var vr = n.rep ? n.rep[1][0] + (n.rep[1].length > 1 ? '–' + n.rep[1][n.rep[1].length - 1] : '') : n.list ? n.at[0][0] + '–' + n.at[n.at.length - 1][0] : n.v;
@@ -85,15 +85,16 @@
     h += '<div class="sbn-k">' + k[0] + '<em>v. ' + vr + '</em></div><h4>' + esc(n.t) + '</h4>';
     if (n.gx && (n.gx.length > 1 || !n.g)) h += n.gx.map(function (x) {
       return x[0] ? '<div class="sbn-g sbn-gx"><b>' + esc(x[0]) + '</b><span>' + esc(x[1]) + ' — ' + esc(x[2]) + '</span><em>v. ' + x[3].join(', ') + '</em></div>'
-        : '<div class="sbn-gm">v. ' + x[3].join(', ') + ': worded differently in Greek</div>';
+        : '<div class="sbn-gm">v. ' + x[3].join(', ') + ': worded differently in ' + (cur && cur.h ? 'Hebrew' : 'Greek') + '</div>';
     }).join('');
     else if (n.g) h += '<div class="sbn-g"><b>' + esc(n.g.split(' · ')[0]) + '</b><span>' + esc(n.g.split(' · ')[1] || '') + (n.gd ? ' — ' + esc(n.gd) : '') + '</span></div>';
-    if (n.k === 'mp') h += '<p class="sbn-pl">' + n.pl.map(function (p) { return esc(p[0]); }).join(' · ') + '</p>';
+    if (n.k === 'mp') h += '<p class="sbn-pl">' + n.pl.map(function (p) { return esc(p[0].replace(/\s*\(.*\)$/, '')); }).join(' · ') + '</p>';
     if (n.b) h += '<p>' + esc(n.b) + '</p>';
     if (n.also) h += '<p class="sbn-also"><b>' + (n.k === 'gp' ? 'Also in' : 'Also told in') + '</b> ' + esc(n.also) + '</p>';
     if (n.k === 'gp' && n.par) h += '<button type="button" class="sbn-go" data-sbpar="' + esc(n.par) + '">Compare side by side ›</button>';
     if (n.k === 'mp') h += '<button type="button" class="sbn-go" data-sbmapgo="1">Open the map ›</button>';
     if (n.ws) h += '<button type="button" class="sbn-go" data-sbws="' + esc(n.ws) + '">Open the word study ›</button>';
+    if (n.by) h += '<ul class="sbn-l">' + n.by.map(function (x) { return '<li><b>' + esc(x[0]) + '</b>' + esc(x[1]) + '</li>'; }).join('') + '</ul>';
     if (n.list) h += '<ul class="sbn-l">' + n.list.map(function (x) { return '<li><b>' + esc(x[0]) + '</b>' + esc(x[1]) + '</li>'; }).join('') + '</ul>';
     if (n.img && n.img[2]) h += '<small class="sbn-cr" title="' + esc(n.img[2]) + '">' + esc(n.img[2]) + '</small>';
     return h + '</div>';
@@ -112,7 +113,7 @@
     var gk = list.querySelector(':scope > .gk-key'), kinds = gk ? Array.prototype.map.call(gk.querySelectorAll('summary .gk-tag'), function (t) { return t.textContent; }) : [];
     var chips = Object.keys(SUMN).filter(function (k) { return by[k]; }).map(function (k) {
       var n = by[k].length;
-      return '<button type="button" class="ly-n sb-chip" data-sbk="' + k + '" aria-expanded="false" style="--c:' + K[k][1] + '"><i aria-hidden="true"></i><b>' + n + '</b> ' + SUMN[k][n === 1 ? 0 : 1] + '<s aria-hidden="true"></s></button>';
+      return '<button type="button" class="ly-n sb-chip" data-sbk="' + k + '" aria-expanded="false" style="--c:' + K[k][1] + '"><i aria-hidden="true"></i><b>' + n + '</b> ' + (k === 'wd' && cur.h ? (n === 1 ? 'Hebrew word' : 'Hebrew words') : SUMN[k][n === 1 ? 0 : 1]) + '<s aria-hidden="true"></s></button>';
     });
     if (kinds.length) chips.push('<button type="button" class="ly-n sb-chip" data-sbk="gn" aria-expanded="false" style="--c:#5f7f3a"><i aria-hidden="true"></i>' + esc(kinds.join(' · ')) + '<s aria-hidden="true"></s></button>');
     var el = list.querySelector(':scope > .sb-sum') || document.createElement('div');
