@@ -5381,7 +5381,7 @@
   .map-chips .mm-dd[aria-expanded="true"]:not(.on){ background:#f1e6c8; }
   .mm-tt .tt-on{ display:none; }
   .map-wrap.mtt-on .map-chips.mm-bar{ display:flex !important; }
-  .map-wrap.mtt-on .mm-bar > :not(.mm-tt){ display:none !important; }
+  .map-wrap.mtt-on .mm-bar > :not(.mm-mode){ display:none !important; }
   .map-wrap.mtt-on .mm-tt{ background:#8a6d0b; border-color:#8a6d0b; color:#fffaf0; }
   .map-wrap.mtt-on .mm-tt .tt-on{ display:inline; } .map-wrap.mtt-on .mm-tt .tt-off{ display:none; }
   .map-fpanel.mm-panel{ top:54px; bottom:auto; left:10px; right:auto; width:min(350px, calc(100% - 20px)); max-height:calc(100% - 150px); z-index:9; pointer-events:auto; }
@@ -5473,11 +5473,11 @@
   #bigMap.no-names .mp-place.atlas{ display:none !important; }
   html[data-theme="dark"] .mp-place.atlas.r svg text{ fill:#f0d9b5; fill-opacity:.32; }
   /* bigger pins for places with more to see, and the pin-size setting */
-  .pm.pp{ width:calc(var(--ps, 54px) * var(--pk, 1)); height:calc(var(--ps, 54px) * var(--pk, 1)); }
-  .pp-wrap.ps-lg .pp{ --ps:64px; }
-  .pp-wrap.ps-xl .pp{ --ps:80px; border-width:3.5px; }
-  .pp-wrap.ps-xl .pm-k{ width:25px; height:25px; } .pp-wrap.ps-xl .pm-k svg{ width:14px; height:14px; }
-  .pp-wrap.ps-xl .pm-lab.hub{ font-size:12.5px; padding:3px 11px; letter-spacing:.03em; }
+  .pm.pp{ width:calc(var(--ps, 46px) * var(--pk, 1)); height:calc(var(--ps, 46px) * var(--pk, 1)); }
+  .pp-wrap.ps-lg .pp{ --ps:52px; }
+  .pp-wrap.ps-xl .pp{ --ps:58px; border-width:3px; }
+  .pp-wrap.ps-xl .pm-k{ width:21px; height:21px; } .pp-wrap.ps-xl .pm-k svg{ width:12px; height:12px; }
+  .pp-wrap.ps-xl .pm-lab.hub{ font-size:12px; padding:2px 9px; letter-spacing:.02em; }
   .pp-wrap.ps-lg .pm-lab.hub{ font-size:11.5px; }
   .pp-wrap.ps-xl{ z-index:4; }
   #bigMap[data-psize="s"]{ --pk:.82; } #bigMap[data-psize="l"]{ --pk:1.18; }
@@ -5596,7 +5596,23 @@
   .map-chips .mm-un .un-onl{ display:none; }
   .map-wrap.un-on .maplibregl-marker:not(.un-mk){ display:none !important; }
   .map-wrap.un-on .map-fbtn, .map-wrap.un-on #mapJBtn, .map-wrap.un-on #mapJPanel, .map-wrap.un-on #mapJBar, .map-wrap.un-on #mapStoryPill, .map-wrap.un-on #mapCount, .map-wrap.un-on #mapListBtn, .map-wrap.un-on #mapCard, .map-wrap.un-on #mapList, .map-wrap.un-on #mapFilters, .map-wrap.un-on .map-strip{ display:none !important; }
-  .map-wrap.un-on .mm-bar > :not(.mm-un):not(.mm-tt){ display:none !important; }
+  .map-wrap.un-on .mm-bar > :not(.mm-mode){ display:none !important; }
+  /* r381: a quick second tap is a second tap, never a zoom */
+  html{ touch-action:manipulation; }
+  button, a, [role="button"], [role="tab"], .maplibregl-marker{ touch-action:manipulation; }
+  /* r381: one chip for the map's view */
+  .map-chips .mm-mode{ gap:6px; }
+  .map-chips .mm-mode .mm-mi{ display:inline-flex; width:15px; height:15px; align-items:center; justify-content:center; }
+  .map-chips .mm-mode .mm-mi svg{ width:15px; height:15px; } .map-chips .mm-mode .mm-mi b{ font-size:13px; line-height:1; }
+  .map-chips .mm-mode[data-v="time"]{ background:#8a6d0b; border-color:#8a6d0b; color:#fffaf0; }
+  .map-chips .mm-mode[data-v="unseen"]{ background:#3b3166; border-color:#3b3166; color:#fffaf0; }
+  .map-chips .mm-mode[data-v="places"]{ color:#4a3f7a; }
+  @media (max-width: 620px){ .map-chips .mm-mode[data-v="places"] .mm-ml{ display:none; } .map-chips .mm-mode[data-v="places"]{ padding:6px 10px; } }
+  .mm-views .mm-row{ gap:11px; }
+  .mm-vw .mm-vi{ flex:none; width:30px; height:30px; align-self:center; display:inline-flex; align-items:center; justify-content:center; border-radius:50%; background:#efe6d2; color:#6b5a2a; }
+  .mm-vw .mm-vi svg{ width:16px; height:16px; } .mm-vw .mm-vi b{ font-size:15px; }
+  .mm-vw .mm-vi.v-time{ background:#8a6d0b; color:#fffaf0; } .mm-vw .mm-vi.v-unseen{ background:#3b3166; color:#ffe7a0; }
+  .mm-vw.on{ --c:#8a6d0b; }
   /* r380: in Unseen and Through time the way back sits top left, clear of the side panel */
   .map-wrap.un-on .mm-bar .mm-sp, .map-wrap.mtt-on .mm-bar .mm-sp{ display:none !important; }
   .map-wrap.un-on .map-chips.mm-bar{ display:flex !important; }

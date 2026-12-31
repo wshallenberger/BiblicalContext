@@ -100,7 +100,7 @@
     var b = new maplibregl.LngLatBounds();
     cur.stops.forEach(function (s) { b.extend([s.ln, s.la]); });
     var bar = $('mapJBar'), h = bar && !bar.hidden ? bar.offsetHeight : 0;
-    try { mapMain.fitBounds(b, { padding: { top: 50, left: 40, right: 50, bottom: 70 + h }, maxZoom: 8, duration: 1300, linear: false, curve: 1.3, essential: true }); } catch (e) {}
+    try { mapMain.fitBounds(b, { padding: { top: 76, left: 36, right: 66, bottom: 70 + h }, maxZoom: 8, duration: 1300, linear: false, curve: 1.3, essential: true }); } catch (e) {}
   }
   function start(id) {
     load().then(function () {

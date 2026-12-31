@@ -192,7 +192,7 @@
       if (ll.length === 1) mapMain.flyTo({ center: ll[0], zoom: st.z || 8, padding: pads(), duration: reduced() ? 0 : 1100 });
       else {
         var b = [[180, 90], [-180, -90]]; ll.forEach(function (q) { b[0][0] = Math.min(b[0][0], q[0]); b[0][1] = Math.min(b[0][1], q[1]); b[1][0] = Math.max(b[1][0], q[0]); b[1][1] = Math.max(b[1][1], q[1]); });
-        mapMain.fitBounds(b, { padding: padAdj(), maxZoom: 8.6, duration: reduced() ? 0 : 1100 });
+        mapMain.fitBounds(b, { padding: pads(), maxZoom: 8.6, duration: reduced() ? 0 : 1100 });
       }
     } catch (e) {}
   }
@@ -201,10 +201,8 @@
     if (W) return { top: 70, left: 30, bottom: 110, right: (pn ? pn.offsetWidth + 24 : 0) + 40 };
     return { top: 70, left: 30, bottom: Math.min((pn ? pn.offsetHeight : 0) + 120, H * 0.6), right: 70 };
   }
-  // fitBounds adds the map's own padding (left by earlier flyTo/easeTo calls) to the one passed, so pass only the difference
-  function padAdj() { var p = pads(), c = {}; try { c = mapMain.getPadding() || {}; } catch (e) {} var o = {}; ['top', 'right', 'bottom', 'left'].forEach(function (k) { o[k] = Math.max(0, p[k] - (c[k] || 0)); }); return o; }
   function homeView(dur) {
-    try { if (wide()) { var cam = mapMain.cameraForBounds([[28, 26], [48, 38]], { padding: padAdj(), maxZoom: 5.6 }); mapMain.easeTo({ center: cam.center, zoom: Math.max(cam.zoom, PEEK + 0.4), duration: dur }); } else mapMain.flyTo({ center: [35.9, 31.9], zoom: 6.5, padding: pads(), duration: dur }); } catch (e) {}
+    try { if (wide()) { var cam = mapMain.cameraFor ? mapMain.cameraFor([[28, 26], [48, 38]], pads(), 5.6) : null; if (cam) mapMain.easeTo({ center: cam.center, zoom: Math.max(cam.zoom, PEEK + 0.4), padding: { top: 0, bottom: 0, left: 0, right: 0 }, duration: dur }); else mapMain.fitBounds([[28, 26], [48, 38]], { padding: pads(), maxZoom: 5.6, duration: dur }); } else mapMain.flyTo({ center: [35.9, 31.9], zoom: 6.5, padding: pads(), duration: dur }); } catch (e) {}
   }
 
   // ----- the heavens: seven steps, faded in as you zoom out -----

@@ -6153,7 +6153,9 @@ function mapChipsDraw() {
     '<span class="mm-split" data-s="ev"><button type="button" class="mm-main" data-c="ev"><span class="l-lg"></span><span class="l-sm"></span></button><button type="button" class="mm-more" data-dd="ev" aria-expanded="false" aria-label="Change what the map shows">' + MM_CAR + '</button></span>' +
     '<span class="mm-split mm-pins" data-s="dig"><button type="button" class="mm-main" data-dd="dig" aria-label="Pins: choose which picture pins show"><span class="mm-dl">Pins</span><span class="mm-ks"></span></button><button type="button" class="mm-more" data-dd="dig" aria-expanded="false" aria-label="Show the kinds of pins">' + MM_CAR + '</button></span>' +
     '<button type="button" class="mm-dd" data-dd="stories" aria-expanded="false">' + MM_SVG_STORY + 'Stories' + MM_CAR + '</button>' +
-    '<span class="mm-sp"></span><button type="button" class="mm-un" data-un="1" aria-label="Unseen: the spiritual map"><span class="un-off"><span class="l-lg">✦ Unseen</span><span class="l-sm">✦</span></span><span class="un-onl">&lsaquo; Places</span></button><button type="button" class="mm-tt" data-tt="1"><span class="tt-off"><span class="l-lg">Through time</span><span class="l-sm">Time</span></span><span class="tt-on">&lsaquo; Places</span></button>';
+    '<span class="mm-sp"></span><button type="button" class="mm-mode" data-dd="mode" aria-expanded="false" aria-haspopup="true"><span class="mm-mi" aria-hidden="true"></span><span class="mm-ml"></span>' + MM_CAR + '</button>';
+  { const v = mapView(), mb = box.querySelector('.mm-mode'), M = MAP_VIEWS.find(x => x.v === v);
+    if (mb && M) { mb.querySelector('.mm-mi').innerHTML = M.ic; mb.querySelector('.mm-ml').textContent = M.n; mb.dataset.v = v; mb.setAttribute('aria-label', 'Map view: ' + M.n + '. Change view'); } }
   const jr = !!document.querySelector('#screen-map .map-wrap.jr-on'), story = !!mapActiveStory();
   const act = (story || jr) ? 'stories' : mapChip === 'dig' ? 'dig' : 'ev';
   const ev = box.querySelector('[data-s="ev"]'), [lg, sm] = mapEvLabel();
@@ -6191,12 +6193,12 @@ async function mapSetBook(book, chapter) {
 }
 // the drop-down panels (only one open at a time)
 function mapMenuClose(except) {
-  ['ev', 'dig', 'stories'].forEach(k => { if (except !== k) { const p = document.getElementById('mm-' + k); if (p) p.hidden = true; } });
+  ['ev', 'dig', 'stories', 'mode'].forEach(k => { if (except !== k) { const p = document.getElementById('mm-' + k); if (p) p.hidden = true; } });
   if (except !== 'gear') mapGearOpen(false);
   document.querySelectorAll('#mapChips [data-dd]').forEach(b => b.setAttribute('aria-expanded', String(b.dataset.dd === except)));
 }
 function mapPanelAt(p, btn) {
-  const wrap = p.parentElement, r = btn.closest('.mm-split, .mm-dd').getBoundingClientRect(), w = wrap.getBoundingClientRect();
+  const wrap = p.parentElement, r = btn.closest('.mm-split, .mm-dd, .mm-mode').getBoundingClientRect(), w = wrap.getBoundingClientRect();
   p.style.left = Math.max(10, Math.min(r.left - w.left, w.width - p.offsetWidth - 10)) + 'px';
 }
 function mapEvOpen(btn) {
@@ -6240,6 +6242,76 @@ async function mapStoriesOpen(btn) {
   p.innerHTML = `<div class="mf-head"><b>Stories</b><button type="button" class="mf-x" aria-label="Close stories">&times;</button></div><div class="mf-body">
     ${MAP_JR_GROUPS.map(grp).join('')}
     <p class="mm-foot">Places are named in the Bible; the roads between them are drawn as simple curves, not exact routes.</p></div>`;
+  p.hidden = false; mapPanelAt(p, btn);
+}
+// r381: MapLibre's fitBounds adds the padding left behind by any earlier flyTo/easeTo to the padding it is given. On a phone, where
+// the panels are tall, that doubled padding sent the camera far off (zoomed right out, or somewhere unrelated). Here the padding
+// passed is the padding used: the camera is worked out with exactly that padding, then the map moves there.
+function mapFitFix(m) {
+  if (!m || m._fitFix) return; m._fitFix = true;
+  const orig = m.fitBounds.bind(m);
+  const P = v => typeof v === 'number' ? { top: v, bottom: v, left: v, right: v } : Object.assign({ top: 0, bottom: 0, left: 0, right: 0 }, v || {});
+  // the camera that fits these bounds inside this padding (used with padding 0 on the move)
+  m.cameraFor = function (bounds, pad, maxZoom) {
+    const was = P(m.getPadding()); let cam = null;
+    try { m.transform.padding = { top: 0, bottom: 0, left: 0, right: 0 }; const co = { padding: P(pad) }; if (maxZoom != null) co.maxZoom = maxZoom; cam = m.cameraForBounds(bounds, co); }
+    catch (e) { cam = null; } finally { try { m.transform.padding = was; } catch (e) { /* ignore */ } }
+    return cam;
+  };
+  m.fitBounds = function (bounds, o, ev) {
+    o = o || {};
+    const want = P(o.padding), was = P(m.getPadding());
+    let cam = null;
+    const zero = { top: 0, bottom: 0, left: 0, right: 0 };
+    try {
+      m.transform.padding = zero;   // measure against the bare map, without moving it
+      const co = { padding: want }; ['maxZoom', 'offset', 'bearing'].forEach(k => { if (o[k] != null) co[k] = o[k]; });
+      cam = m.cameraForBounds(bounds, co);
+    } catch (e) { cam = null; } finally { try { m.transform.padding = was; } catch (e) { /* ignore */ } }
+    if (!cam) { try { return orig(bounds, Object.assign({}, o, { padding: 0 }), ev); } catch (e) { return m; } }
+    const opt = Object.assign({}, o, { center: cam.center, zoom: cam.zoom, padding: zero });
+    if (cam.bearing != null) opt.bearing = cam.bearing;
+    delete opt.maxZoom; delete opt.offset; delete opt.linear;
+    return o.linear ? m.easeTo(opt, ev) : m.flyTo(opt, ev);
+  };
+}
+// r381: MapLibre zooms on any quick double tap inside the map, pins and buttons on it included. A tap that starts on one of
+// those turns double-tap zoom off for a moment, so the second tap goes to the pin or button instead.
+function mapPinTapGuard(m) {
+  const el = m.getContainer(); let t = 0;
+  const hold = ev => {
+    if (!ev.target.closest || !ev.target.closest('.maplibregl-marker, .maplibregl-ctrl, button')) return;
+    try { m.doubleClickZoom.disable(); } catch (e) { /* ignore */ }
+    clearTimeout(t); t = setTimeout(() => { try { m.doubleClickZoom.enable(); } catch (e) { /* ignore */ } }, 700);
+  };
+  el.addEventListener('touchstart', hold, { capture: true, passive: true });
+  el.addEventListener('mousedown', hold, { capture: true, passive: true });
+}
+// r381: one chip picks the map's view (Places, Through time, Unseen), so the top line fits on a phone
+const MAP_VIEWS = [
+  { v: 'places', n: 'Places', d: 'Pins, pictures and stories', ic: '<svg viewBox="0 0 16 16"><path d="M8 15s5-4.6 5-8.5A5 5 0 0 0 3 6.5C3 10.4 8 15 8 15z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="8" cy="6.5" r="1.8" fill="currentColor"/></svg>' },
+  { v: 'time', n: 'Through time', d: 'Borders and places, era by era', ic: '<svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 4.5V8l2.4 1.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>' },
+  { v: 'unseen', n: 'Unseen', d: 'The gods of the nations, giants, the heavens', ic: '<b>✦</b>' },
+];
+function mapView() { const w = document.querySelector('#screen-map .map-wrap'); return w && w.classList.contains('un-on') ? 'unseen' : w && w.classList.contains('mtt-on') ? 'time' : 'places'; }
+function mapSetView(v) {
+  mapMenuClose();
+  const cur = mapView(); if (v === cur) return;
+  try {
+    if (cur === 'unseen' && window.Unseen) Unseen.set(false);
+    if (cur === 'time' && window.MapTime) MapTime.set(false);
+    if (v === 'time') MapTime.set(true);
+    else if (v === 'unseen') mapUnseen();
+  } catch (e) { /* ignore */ }
+  mapChipsDraw(); setTimeout(mapChipsDraw, 60);
+}
+function mapModeOpen(btn) {
+  const p = document.getElementById('mm-mode'); if (!p) return;
+  if (!p.hidden) { mapMenuClose(); return; }
+  mapMenuClose('mode');
+  const cur = mapView();
+  p.innerHTML = '<div class="mf-head"><b>Map view</b><button type="button" class="mf-x" aria-label="Close">&times;</button></div><div class="mf-body mm-views">' +
+    MAP_VIEWS.map(M => `<button type="button" class="mm-row mm-vw${M.v === cur ? ' on' : ''}" data-view="${M.v}" aria-pressed="${M.v === cur}"><i class="mm-vi v-${M.v}">${M.ic}</i><span><b>${M.n}</b><em>${M.d}</em></span></button>`).join('') + '</div>';
   p.hidden = false; mapPanelAt(p, btn);
 }
 // r378: Map > Unseen (unseen.js) loads only when it is first turned on
@@ -6313,9 +6385,9 @@ function mapChipsInit() {
   const wrap = document.querySelector('#screen-map .map-wrap'); if (!wrap || document.getElementById('mapChips')) return;
   const box = document.createElement('div'); box.className = 'map-chips mm-bar'; box.id = 'mapChips'; box.setAttribute('role', 'toolbar'); box.setAttribute('aria-label', 'Map menu');
   wrap.appendChild(box);
-  ['ev', 'dig', 'stories'].forEach(k => {
+  ['ev', 'dig', 'stories', 'mode'].forEach(k => {
     const sp = document.createElement('div'); sp.className = 'map-fpanel mm-panel'; sp.id = 'mm-' + k; sp.hidden = true; sp.setAttribute('role', 'dialog');
-    sp.setAttribute('aria-label', k === 'ev' ? 'What the map shows' : k === 'dig' ? 'Pictures on the map' : 'Stories');
+    sp.setAttribute('aria-label', k === 'ev' ? 'What the map shows' : k === 'dig' ? 'Pictures on the map' : k === 'mode' ? 'Map view' : 'Stories');
     wrap.appendChild(sp);
     sp.addEventListener('click', ev => { if (ev.target.closest('.mf-x')) mapMenuClose(); });
   });
@@ -6328,8 +6400,10 @@ function mapChipsInit() {
     if (b.dataset.dd === 'ev') { mapEvOpen(b); return; }
     if (b.dataset.dd === 'dig') { mapDigOpen(b); return; }
     if (b.dataset.dd === 'stories') { mapStoriesOpen(b); return; }
+    if (b.dataset.dd === 'mode') { mapModeOpen(b); return; }
   });
   const pe = document.getElementById('mm-ev'), pd = document.getElementById('mm-dig'), ps = document.getElementById('mm-stories');
+  document.getElementById('mm-mode').addEventListener('click', ev => { const b = ev.target.closest('[data-view]'); if (b) mapSetView(b.dataset.view); });
   pe.addEventListener('click', ev => { const b = ev.target.closest('[data-c]'); if (b) mapSetChip(b.dataset.c); });
   pe.addEventListener('change', ev => {
     if (ev.target.id === 'mmBook') mapSetBook(ev.target.value, 'all').then(() => { const c = document.getElementById('mmChap'); const bk = manifest.books.find(b => b.slug === mapF.book); if (c) { c.hidden = !bk; c.innerHTML = '<option value="all">All chapters</option>' + (bk ? bk.availableChapters.map(n => `<option value="${n}">Chapter ${n}</option>`).join('') : ''); } });
@@ -6383,14 +6457,16 @@ function fitMapToShown(extraBottom) {
   if (pts.length > 4 && (!mapActiveStory() || mapStory === 'jesus')) {   // r365: Jesus' whole life keeps Egypt just off screen so Galilee and Judea fill the map // ignore far outliers (r364: but a story, like Paul's, is framed whole, Jerusalem to Rome) (the flight to Egypt) so the default view stays on Israel
     const med = a => a.slice().sort((x, y) => x - y)[Math.floor(a.length / 2)];
     const mx = med(pts.map(p => p[0])), my = med(pts.map(p => p[1]));
-    const near = pts.filter(p => Math.abs(p[0] - mx) < 2 && Math.abs(p[1] - my) < 2); if (near.length) pts = near;
+    // r381: how far is "far" depends on the book: Ruth stays near Bethlehem, Acts reaches across the sea
+    const dist = pts.map(p => Math.hypot((p[0] - mx) * Math.cos(my * Math.PI / 180), p[1] - my)), lim = Math.max(2, med(dist) * 3);
+    const near = pts.filter((p, k) => dist[k] <= lim); if (near.length) pts = near;
   }
   const b = new maplibregl.LngLatBounds(pts[0], pts[0]); pts.forEach(p => b.extend(p));
   const isWide = isWideNow();
   const side = mapSideCard(), cardEl = document.getElementById('mapCard'), cardOn = !cardEl.hidden && extraBottom;
   const pad = isWide ? { top: 60, bottom: 100, left: 40, right: 40 + (cardOn ? cardEl.offsetWidth : 0) }
     : side ? { top: 50, bottom: 80, left: 30, right: 30 + (cardOn ? cardEl.offsetWidth : 0) }
-    : { top: 60, bottom: 130 + (extraBottom || 0), left: 30, right: 30 };
+    : { top: 76, bottom: 130 + (extraBottom || 0), left: 30, right: 62 };   // r381: clear of the chips above and the zoom buttons on the right
   // r367: a gentle arc instead of a jump
   if (pts.length === 1) mapMain.flyTo({ center: pts[0], zoom: 11, padding: pad, duration: 1300, curve: 1.3, essential: true });
   else mapMain.fitBounds(b, { padding: pad, maxZoom: 12, duration: 1300, linear: false, curve: 1.3, essential: true });
@@ -6621,6 +6697,8 @@ function buildMainMap(style) {
   mapMain = new maplibregl.Map({ container: 'bigMap', style, center: [35.34, 32.15], zoom: 6.6, minZoom: 3, attributionControl: false, trackResize: false });   // resized by the observer below, once a frame
   mapMain.addControl(new maplibregl.AttributionControl({ compact: true }));
   mapAttribShut(mapMain);   // r366: the credits start folded into the small (i) button
+  mapFitFix(mapMain);   // r381: fitBounds padding means the whole padding, not extra on top of what earlier moves left
+  mapPinTapGuard(mapMain);   // r381: two quick taps on a pin or a map button are two taps, not a zoom
   mapMain.dragRotate.disable(); mapMain.touchZoomRotate.disableRotation();
   mapMain.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
   // keep the attribution just above whatever sits at the bottom (filter dock, or the event card when open)
@@ -6824,7 +6902,7 @@ function walkFinish() {
     else if (a === 'back') walkRender(true);
   }));
   mapInset();
-  if (mapMain) { const pts = w.seq.map(e => [e.ln, e.la]); const b = new maplibregl.LngLatBounds(pts[0], pts[0]); pts.forEach(p => b.extend(p)); mapMain.fitBounds(b, { padding: { top: 60, bottom: Math.min(card.offsetHeight, card.parentElement.clientHeight * 0.5) + 140, left: 30, right: 30 }, maxZoom: 10, duration: 700 }); }
+  if (mapMain) { const pts = w.seq.map(e => [e.ln, e.la]); const b = new maplibregl.LngLatBounds(pts[0], pts[0]); pts.forEach(p => b.extend(p)); mapMain.fitBounds(b, { padding: { top: 76, bottom: Math.min(card.offsetHeight, card.parentElement.clientHeight * 0.5) + 140, left: 30, right: 62 }, maxZoom: 10, duration: 700 }); }
 }
 function walkBar() {
   const w = mapWalk, n = w.seq.length, k = w.k, left = n - 1 - k, e = w.seq[k];
