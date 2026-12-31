@@ -4738,6 +4738,40 @@ function initOvMap(ctx) {
   });
 }
 
+// ---------- r395: the small map in the Study layout's margin (one at a time, non-interactive) ----------
+let sbMapInst = null, sbMapSeq = 0;
+window.sbMiniMap = function (el, pl) {
+  window.sbMiniMap.clear();
+  if (!el || !pl || !pl.length) return;
+  const seq = ++sbMapSeq;
+  const go = () => Promise.all([loadNatureStyle()]).then(([style]) => {
+    if (seq !== sbMapSeq || !document.body.contains(el)) return;
+    try {
+      const lngs = pl.map(p => p[2]), lats = pl.map(p => p[1]);
+      const c = [(Math.min(...lngs) + Math.max(...lngs)) / 2, (Math.min(...lats) + Math.max(...lats)) / 2];
+      sbMapInst = new maplibregl.Map({ container: el, style, center: c, zoom: 8, interactive: false, attributionControl: false });
+      const span = Math.max(Math.max(...lngs) - Math.min(...lngs), Math.max(...lats) - Math.min(...lats));
+      if (pl.length > 1) sbMapInst.fitBounds([[Math.min(...lngs), Math.min(...lats)], [Math.max(...lngs), Math.max(...lats)]], { padding: { top: 22, bottom: 22, left: 24, right: 90 }, maxZoom: 12.5, duration: 0 });
+      else sbMapInst.jumpTo({ center: c, zoom: 8.5 });
+      sbMapInst.on('load', () => {
+        try { bibleOnlyStyle(sbMapInst); } catch (e) {}
+        pl.forEach(p => {
+          const d = document.createElement('div'); d.className = 'sbm-pin';
+          d.innerHTML = '<i></i><span>' + escHtml(p[0]) + '</span>';
+          new maplibregl.Marker({ element: d, anchor: 'left', offset: [-5, 0] }).setLngLat([p[2], p[1]]).addTo(sbMapInst);
+        });
+      });
+    } catch (e) { /* no map: the card keeps its list of places */ }
+  });
+  if (typeof maplibregl === 'undefined') mapLib().then(ok => { if (ok && seq === sbMapSeq) go(); }); else go();
+};
+window.sbMiniMap.clear = function () { sbMapSeq++; if (sbMapInst) { try { sbMapInst.remove(); } catch (e) {} sbMapInst = null; } };
+window.sbOpenMap = function (book, ch) {
+  goToScreen('map');
+  let n = 0;
+  const t = setInterval(() => { if (mapMainReady || ++n > 60) { clearInterval(t); if (mapMainReady) mapSetBook(book, String(ch)); } }, 150);
+};
+
 // ---------- Scroll hint for the Overview ----------
 function updateOvMore() {
   const more = document.getElementById('ovMore');

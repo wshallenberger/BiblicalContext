@@ -6,8 +6,9 @@
 (function () {
   'use strict';
   var K = { fl: ['The flow', '#7a5a2a'], rp: ['Repeated word', '#8a5cb0'], q: ['Quote', '#b8890b'], ar: ['Archaeology', '#6b5a2a'], wd: ['Greek word', '#6b4fa0'], cm: ['Commentary', '#a07a12'],
-    th: ['Theme', '#4f6b3a'], hs: ['History', '#4d6b7a'], pp: ['People', '#a0522d'], gl: ['Glossary', '#7a6a3a'] };
-  var SUMN = { rp: ['repeated word', 'repeated words'], q: ['quote', 'quotes'], wd: ['Greek word', 'Greek words'], ar: ['archaeology note', 'archaeology notes'], pp: ['person', 'people'], cm: ['commentary', 'commentary'], th: ['theme', 'themes'], hs: ['history note', 'history notes'], gl: ['glossary note', 'glossary notes'] };
+    th: ['Theme', '#4f6b3a'], hs: ['History', '#4d6b7a'], pp: ['People', '#a0522d'], gl: ['Glossary', '#7a6a3a'],
+    gp: ['Gospel parallel', '#2b7f8e'], rt: ['Told again', '#2b7f8e'], mp: ['Map', '#3d6e57'], id: ['Idiom', '#3567a8'], nm: ['Name of God', '#b0412e'], ws: ['Word study', '#6b4fa0'] };
+  var SUMN = { rp: ['repeated word', 'repeated words'], q: ['quote', 'quotes'], wd: ['Greek word', 'Greek words'], ar: ['archaeology note', 'archaeology notes'], pp: ['person', 'people'], cm: ['commentary', 'commentary'], th: ['theme', 'themes'], hs: ['history note', 'history notes'], gl: ['glossary note', 'glossary notes'], gp: ['Gospel parallel', 'Gospel parallels'], rt: ['retelling', 'retellings'], mp: ['map', 'maps'], id: ['idiom', 'idioms'], nm: ['name of God', 'names of God'], ws: ['word study', 'word studies'] };
   var IDX = null, P = {}, gen = 0, on = false, cur = null, items = [], layer = null, svg = null, hot = -1, ro = null, rt = 0;
   function $(id) { return document.getElementById(id); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -76,7 +77,8 @@
   function imgUrl(f) { var u = 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(f) + '?width=500'; try { return wmSnap(u); } catch (e) { return u; } }
   function card(n, i) {
     var k = K[n.k] || K.th, h = '<div class="sbn" tabindex="0" data-sbi="' + i + '" style="--c:' + k[1] + '">';
-    if (n.img) h += '<div class="sbn-pic"><img alt="' + esc(n.img[1]) + '" loading="lazy" src="' + esc(imgUrl(n.img[0])) + '"></div>';   // r394: no caption over the picture
+    if (n.k === 'mp') h += '<div class="sbn-map" data-sbmap="' + i + '"></div>';
+    if (n.img) h += '<div class="sbn-pic" title="' + esc(n.img[1]) + '"><img alt="" loading="lazy" src="' + esc(imgUrl(n.img[0])) + '"></div>';   // r394: no caption over the picture
     var vr = n.rep ? n.rep[1][0] + (n.rep[1].length > 1 ? '–' + n.rep[1][n.rep[1].length - 1] : '') : n.list ? n.at[0][0] + '–' + n.at[n.at.length - 1][0] : n.v;
     if (n.vs && !n.rep && !n.list && n.vs[1] !== n.vs[0]) vr = n.vs[0] + '–' + n.vs[1];
     if (n.k === 'cm') return h.replace('class="sbn"', 'class="sbn sbn-cm"') + '<div class="sbn-k">' + k[0] + '<em>v. ' + vr + '</em></div><blockquote>“' + esc(n.b) + '”</blockquote><cite>— ' + esc(n.t) + (n.w ? ', <i>' + esc(n.w) + '</i>' : '') + '</cite></div>';
@@ -86,7 +88,12 @@
         : '<div class="sbn-gm">v. ' + x[3].join(', ') + ': worded differently in Greek</div>';
     }).join('');
     else if (n.g) h += '<div class="sbn-g"><b>' + esc(n.g.split(' · ')[0]) + '</b><span>' + esc(n.g.split(' · ')[1] || '') + (n.gd ? ' — ' + esc(n.gd) : '') + '</span></div>';
+    if (n.k === 'mp') h += '<p class="sbn-pl">' + n.pl.map(function (p) { return esc(p[0]); }).join(' · ') + '</p>';
     if (n.b) h += '<p>' + esc(n.b) + '</p>';
+    if (n.also) h += '<p class="sbn-also"><b>' + (n.k === 'gp' ? 'Also in' : 'Also told in') + '</b> ' + esc(n.also) + '</p>';
+    if (n.k === 'gp' && n.par) h += '<button type="button" class="sbn-go" data-sbpar="' + esc(n.par) + '">Compare side by side ›</button>';
+    if (n.k === 'mp') h += '<button type="button" class="sbn-go" data-sbmapgo="1">Open the map ›</button>';
+    if (n.ws) h += '<button type="button" class="sbn-go" data-sbws="' + esc(n.ws) + '">Open the word study ›</button>';
     if (n.list) h += '<ul class="sbn-l">' + n.list.map(function (x) { return '<li><b>' + esc(x[0]) + '</b>' + esc(x[1]) + '</li>'; }).join('') + '</ul>';
     if (n.img && n.img[2]) h += '<small class="sbn-cr" title="' + esc(n.img[2]) + '">' + esc(n.img[2]) + '</small>';
     return h + '</div>';
@@ -94,7 +101,7 @@
 
   // ---------- laying out ----------
   function clear() {
-    if (layer) { layer.remove(); layer = null; svg = null; }
+    if (layer) { try { if (window.sbMiniMap && sbMiniMap.clear) sbMiniMap.clear(); } catch (e) {} layer.remove(); layer = null; svg = null; }
     document.querySelectorAll('#verseList .sbx').forEach(function (s) { var p = s.parentNode; while (s.firstChild) p.insertBefore(s.firstChild, s); p.removeChild(s); p.normalize(); });
     var sm = document.querySelector('#verseList .sb-sum'); if (sm) sm.remove();
     items = []; hot = -1;
@@ -147,6 +154,12 @@
       layer.innerHTML = '<svg class="sb-svg" aria-hidden="true"></svg>';
       rd.appendChild(layer); svg = layer.firstChild;
       cur.n.forEach(function (n, i) { var d = document.createElement('div'); d.innerHTML = card(n, i); layer.appendChild(d.firstChild); });
+      // r395: the small map draws only when its card scrolls into view (the map library loads then, not before)
+      var mp = layer.querySelector('.sbn-map');
+      if (mp && window.sbMiniMap && 'IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (es) { es.forEach(function (x) { if (x.isIntersecting) { io.disconnect(); var n = cur.n[Number(mp.dataset.sbmap)]; if (n) sbMiniMap(mp, n.pl); } }); }, { root: rd, rootMargin: '200px' });
+        io.observe(mp);
+      }
     }
     var R = rd.getBoundingClientRect(), L = list.getBoundingClientRect(), top0 = R.top - rd.scrollTop;
     var gap = 28, edge = 16, lw = L.left - R.left - gap - edge, rx = L.right - R.left + gap, rw = rd.clientWidth - (L.right - R.left) - gap - edge;
@@ -251,6 +264,10 @@
     if (!on || !e.target.closest) return;
     var c = e.target.closest('#verseList .sb-chip'); if (c) { drop(c.dataset.sbk, c); return; }
     var d = e.target.closest('#verseList .sb-di'); if (d) { go(Number(d.dataset.sbgo)); return; }
+    var b = e.target.closest('#sbLayer .sbn-go'); if (!b) return;
+    if (b.dataset.sbpar) { try { Par.open(b.dataset.sbpar, 'read'); } catch (x) {} return; }
+    if (b.dataset.sbws) { try { Gl.open('ws-' + b.dataset.sbws, { label: 'Read', fn: function () { goToScreen('read'); } }); } catch (x) {} return; }
+    if (b.dataset.sbmapgo) { try { if (window.sbOpenMap) sbOpenMap(currentBook, currentChapterNum); } catch (x) {} return; }
   });
   document.addEventListener('focusin', function (e) { if (on && e.target.closest && e.target.closest('#sbLayer .sbn')) point(Number(e.target.dataset.sbi)); });
   var rz = 0;
