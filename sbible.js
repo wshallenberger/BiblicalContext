@@ -88,13 +88,13 @@
         : '<div class="sbn-gm">v. ' + x[3].join(', ') + ': worded differently in ' + (cur && cur.h ? 'Hebrew' : 'Greek') + '</div>';
     }).join('');
     else if (n.g) h += '<div class="sbn-g"><b>' + esc(n.g.split(' · ')[0]) + '</b><span>' + esc(n.g.split(' · ')[1] || '') + (n.gd ? ' — ' + esc(n.gd) : '') + '</span></div>';
-    if (n.k === 'mp') h += '<p class="sbn-pl">' + n.pl.map(function (p) { return esc(p[0].replace(/\s*\(.*\)$/, '')); }).join(' · ') + '</p>';
+    if (n.k === 'mp') h += '<p class="sbn-pl">' + n.pl.map(function (p) { return esc(p[0].replace(/\s*\(.*\)$/, '').split(',')[0]); }).join(' · ') + '</p>';
     if (n.b) h += '<p>' + esc(n.b) + '</p>';
     if (n.also) h += '<p class="sbn-also"><b>' + (n.k === 'gp' ? 'Also in' : 'Also told in') + '</b> ' + esc(n.also) + '</p>';
     if (n.k === 'gp' && n.par) h += '<button type="button" class="sbn-go" data-sbpar="' + esc(n.par) + '">Compare side by side ›</button>';
     if (n.k === 'mp') h += '<button type="button" class="sbn-go" data-sbmapgo="1">Open the map ›</button>';
     if (n.ws) h += '<button type="button" class="sbn-go" data-sbws="' + esc(n.ws) + '">Open the word study ›</button>';
-    if (n.by) h += '<ul class="sbn-l">' + n.by.map(function (x) { return '<li><b>' + esc(x[0]) + '</b>' + esc(x[1]) + '</li>'; }).join('') + '</ul>';
+    if (n.by) h += '<ul class="sbn-l">' + n.by.map(function (x) { return '<li><b>' + esc(x[0]) + '</b>' + esc(x[1]) + '</li>'; }).join('') + '</ul>' + (n.by.length > 3 ? '<span class="sbn-more">+ ' + (n.by.length - 3) + ' more</span>' : '');
     if (n.list) h += '<ul class="sbn-l">' + n.list.map(function (x) { return '<li><b>' + esc(x[0]) + '</b>' + esc(x[1]) + '</li>'; }).join('') + '</ul>';
     if (n.img && n.img[2]) h += '<small class="sbn-cr" title="' + esc(n.img[2]) + '">' + esc(n.img[2]) + '</small>';
     return h + '</div>';

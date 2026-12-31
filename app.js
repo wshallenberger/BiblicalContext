@@ -4757,7 +4757,7 @@ window.sbMiniMap = function (el, pl) {
         try { bibleOnlyStyle(sbMapInst); } catch (e) {}
         pl.forEach(p => {
           const d = document.createElement('div'); d.className = 'sbm-pin';
-          d.innerHTML = '<i></i><span>' + escHtml(p[0].replace(/\s*\(.*\)$/, '')) + '</span>';
+          d.innerHTML = '<i></i><span>' + escHtml(p[0].replace(/\s*\(.*\)$/, '').split(',')[0]) + '</span>';
           new maplibregl.Marker({ element: d, anchor: 'left', offset: [-5, 0] }).setLngLat([p[2], p[1]]).addTo(sbMapInst);
         });
       });
