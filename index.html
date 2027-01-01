@@ -5159,6 +5159,12 @@
   #tour .tic span{ font-size:11px; }
   #tour .tic.on{ color:var(--parchment); }
   #tour .tic.on svg{ border-color:rgba(138,109,11,.6); background:rgba(138,109,11,.16); box-shadow:0 0 0 3px rgba(138,109,11,.12); }
+  #tour .tic.tpulse svg{ animation:ticPulse 1.8s ease-in-out infinite; }   /* r407: the places not tried yet pulse */
+  @keyframes ticPulse{ 0%,100%{ box-shadow:0 0 0 0 rgba(138,109,11,0); border-color:rgba(138,109,11,.22); } 50%{ box-shadow:0 0 0 5px rgba(138,109,11,.18), 0 0 14px rgba(212,170,40,.35); border-color:rgba(138,109,11,.6); } }
+  #tour .tsep{ margin:10px 0 0; padding-top:9px; border-top:1px solid rgba(138,109,11,.22); }
+  .t-pulse{ animation:tBtnPulse 1.8s ease-in-out infinite !important; }   /* a real button the guide points at (outside the guide's layer) */
+  @keyframes tBtnPulse{ 0%,100%{ box-shadow:0 0 0 0 rgba(138,109,11,0); } 50%{ box-shadow:0 0 0 6px rgba(212,170,40,.28), 0 0 18px rgba(212,170,40,.55); } }
+  @media (prefers-reduced-motion: reduce){ #tour .tic.tpulse svg, .t-pulse{ animation:none !important; box-shadow:0 0 0 3px rgba(212,170,40,.45) !important; } }
   #tour .tresh{ display:block; font:700 15px/1.3 'Literata',serif; color:var(--parchment); margin-bottom:3px; }
   #tour .tglows{ position:absolute; inset:0; pointer-events:none; }
   #tour .tglow{ border-width:2px; box-shadow:0 0 0 4px rgba(255,236,170,.35), 0 0 24px rgba(212,170,40,.55); }

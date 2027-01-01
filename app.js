@@ -7141,8 +7141,8 @@ const tourMfOpen = (sel, only) => {
 const TOUR_NAV = ['#navBtnBook', '#navBtnStudy', '.nav-btn-center', '#navBtnVisualize', '#navBtnMore'];
 const TOUR_MAIN = [
   { kind: 'welcome', cls: 'twelc' },
-  { n: 1, t: 'What this app is for', res: true, target: TOUR_NAV, pos: 'above', fit: true,
-    b: 'Four places to start, found in the round buttons below:' },
+  { n: 1, t: 'What this app is for', res: true, pos: 'center',
+    b: 'Four places to start, found in the round buttons at the bottom of the screen:' },
   { n: 2, t: 'Try Read', target: '#navBtnBook', pos: 'above', wait: 'screen:booknav', auto: () => goToScreen('booknav'),
     b: 'Tap <b>Read</b> to continue.' },
   { n: 3, t: 'Read', target: '#navFindTop', pos: 'below', wait: 'bcpick', hint: 'Tap the drop-down at the top',
@@ -7151,20 +7151,21 @@ const TOUR_MAIN = [
   { n: 4, t: 'Pick a book and chapter', target: '#bcp .bcp-panel', pos: 'bottom', sm: true, wait: 'screen:read', hint: 'Pick a book and chapter',
     auto: () => { try { BCPick.close(); } catch (e) {} goToScreen('read'); },
     b: 'Tap a book, then a chapter.' },
-  { n: 5, t: 'Read the Word', target: '#screen-read', pos: 'bottom',
-    b: 'Here you can read the Word like normal.' },
-  { n: 6, t: 'Make it yours', target: '#screen-read', glow: '#rdView', pos: 'dock', sm: true, col: true, tryit: true, hint: 'Try a setting, then tap any verse', wait: 'sheet',
+  { n: 5, t: 'Read the Word', target: '#rdView', pos: 'below', sm: true, wait: 'rvmenu', hint: 'Tap the lines button', auto: () => tourReadMenu(true),
+    enter: () => { try { const sc = document.getElementById('screen-read'); sc.classList.remove('rd-compact'); } catch (e) {} },
+    b: 'Here you can read the Word like normal.<span class="tnote">Tap the <b>lines button</b> at the top right to continue.</span>' },
+  { n: 6, t: 'Make it yours', target: '#rdViewMenu', pos: 'dock', sm: true, col: true, tryit: true, hint: 'Try a setting, then tap any verse', wait: 'sheet',
     enter: () => tourReadMenu(true), leave: () => tourReadMenu(false), auto: () => { tourReadMenu(false); openSummary(1); },
-    b: () => 'The lines button holds your reading options: the <b>Normal</b>, <b>Reader’s</b> and <b>Study</b> layouts, text size and style.' + (document.documentElement.classList.contains('tab') && window.innerWidth >= 1100 ? ' On this screen, <b>Study</b> puts notes in the margins beside the text.' : '') + ' Try one, then tap any verse to open the <b>Verse Inspector</b>.' },
-  { n: 7, t: 'Verse Inspector', target: '#sheet', glow: '#sheet .sx-tabs', pos: 'top', fit: true, sm: true, col: true, explore: true, wait: 'screen:deepdive', hint: 'Explore, then tap Chapter Deep Dive',
-    b: '<ul class="tbul"><li><b>Commentary</b>: what pastors and authors say about this verse</li><li><b>Greek</b> or <b>Hebrew</b>: the original words, one by one</li><li><b>Compare Versions</b>: the verse in other translations</li><li><b>Glossary</b>: people, places and words in this verse</li></ul>Tap <b>Chapter Deep Dive</b> to continue.' },
+    b: () => '<ul class="tbul"><li><b>Layout</b>: Normal, Reader’s or Study</li><li><b>Text</b>: size, font, and light or dark</li></ul><p class="tsep">' + (document.documentElement.classList.contains('desk') ? 'Click' : 'Tap') + ' any verse to open the <b>Verse Inspector</b>.</p>' },
+  { n: 7, t: 'Verse Inspector', target: '#sheet', glow: '#sheet .sx-tabs', pulse: '#diveBtn', pos: 'top', fit: true, sm: true, col: true, explore: true, wait: 'screen:deepdive', hint: 'Explore, then tap Chapter Deep Dive',
+    b: '<ul class="tbul"><li><b>Commentary</b>: what pastors and authors say</li><li><b>Greek</b> or <b>Hebrew</b>: the original words</li><li><b>Compare Versions</b>: other translations</li><li><b>Glossary</b>: people, places and words</li></ul>Tap the glowing <b>Chapter Deep Dive</b> button to continue.' },
   { n: 8, t: 'Chapter Deep Dive', target: ['#screen-deepdive', '#navBtnVisualize'], pos: 'dock', sm: true, col: true, explore: true, wait: 'screen:timeline', hint: 'Scroll around, then tap Visualize below',
     b: () => 'Study the setting, history, customs, archaeology and other context of any Bible chapter.' + (window.innerWidth >= 1000 && document.documentElement.classList.contains('tab') ? ' The sections are in the list on the left.' : ' Switch sections with the tabs at the top.') + '<span class="tnote">When you are ready, tap <b>Visualize</b> below.</span>' },
   { n: 9, t: 'Visualize', target: '.screen.active .hubseg', pos: 'below', wait: 'screen:map', auto: () => goToScreen('map'),
     b: '<ul class="tbul"><li><b>Timeline</b>: the whole Bible in order, and the family tree</li><li><b>Map</b>: where it happened</li><li><b>Connections</b>: how the books link up</li><li><b>More</b>: word heatmaps and Hebrew poetry</li></ul>Tap <b>Map</b> to continue.' },
-  { n: 10, t: 'Want a guide for using the map?', ask: true, pos: 'center',
-    enter: () => { try { mapFiltOpen(false); } catch (e) {} },
-    b: 'Learn how to explore places, follow a story, and use the filters.' },
+  { n: 10, t: 'The map', target: '#mapChips', pos: 'below', sm: true, col: true, free: true, explore: true, next: 'Next', hint: 'Try the bar, then tap Next',
+    enter: () => { try { mapFiltOpen(false); mapMenuClose(); } catch (e) {} },
+    b: () => '<ul class="tbul"><li><b>' + (window.innerWidth < 600 ? 'All' : 'Everything') + '</b>: every place, or pick a Testament or one book</li><li><b>Pins</b>: turn photo pins for places, archaeology and paintings on or off</li><li><b>Stories</b>: follow a journey stop by stop</li><li><b>Places</b>: switch the map to <b>Unseen</b> or <b>Through time</b></li></ul>Tap a pin to see its photos and verses.' },
   { n: 11, t: 'Try the other tabs', target: '.screen.active .hubseg', pos: 'below', sm: true, col: true, free: true, explore: true, next: 'Next', hint: 'Try the tabs, then Next',
     b: 'Timeline, Connections and More are one tap away at the top. Look around, then tap <b>Next</b>.' },
   { n: 12, t: 'Keep Daily Butter close', pos: 'center', finish: true, install: true, b: () => tourInstallText() }
@@ -7234,6 +7235,7 @@ function tourStart() {
   tourGo(0);
 }
 function tourEnd(markDone) {
+  document.querySelectorAll('.t-pulse').forEach(x => x.classList.remove('t-pulse'));
   if (!tour) return;
   clearInterval(tour.timer);
   const s = tour.cur;
@@ -7248,6 +7250,8 @@ function tourGo(i) {
   try { if (prev && prev.leave) prev.leave(); } catch (e) {}
   if (i >= tour.list.length) { tourEnd(true); return; }
   tour.i = i; tour.cur = tour.list[i]; tour.min = false; tour.peek = null;
+  document.querySelectorAll('.t-pulse').forEach(x => x.classList.remove('t-pulse'));
+  if (tour.cur.pulse) document.querySelectorAll(tour.cur.pulse).forEach(x => x.classList.add('t-pulse'));
   try { if (tour.cur.enter) tour.cur.enter(); } catch (e) {}
   tourRender();
 }
@@ -7280,7 +7284,7 @@ function tourRender() {
     else foot = `<div class="tfoot"><button type="button" class="tskip" data-a="skip">Skip guide</button><button type="button" class="tgo" data-a="${s.finish ? 'finish' : 'next'}">${s.finish ? 'Finish' : (s.next || 'Next')}</button></div>`;
     const pk = tour.peek == null ? 0 : tour.peek;
     const list = s.res ? '<p class="tnote">Tap each one to see what you can do there</p><div class="tres">' + TOUR_RES.map((r, k) =>
-      `<button type="button" class="tic${k === pk ? ' on' : ''}" data-a="peek" data-i="${k}" aria-pressed="${k === pk}">${TOUR_ICO[r.k]}<span>${r.t}</span></button>`).join('') + '</div>' +
+      `<button type="button" class="tic${k === pk ? ' on' : ''}${(tour.seen || new Set([0])).has(k) ? '' : ' tpulse'}" data-a="peek" data-i="${k}" aria-pressed="${k === pk}">${TOUR_ICO[r.k]}<span>${r.t}</span></button>`).join('') + '</div>' +
       `<div class="tresw">${TOUR_RES.map((r, k) => `<div class="tresx${k === pk ? '' : ' off'}"${k === pk ? '' : ' aria-hidden="true"'}><b class="tresh">${r.h}</b><ul class="tfeat">${r.f.map(x => `<li>${x}</li>`).join('')}</ul></div>`).join('')}</div>` : '';
     const minBtn = s.col ? '<button type="button" class="tmin" data-a="min" aria-label="Collapse this tip">&minus;</button>' : '';
     html = `${minBtn}<h3>${s.t}</h3><div class="tbody">${typeof s.b === 'function' ? s.b() : s.b}</div>${list}${foot}${tourDots(s)}`;
@@ -7333,6 +7337,11 @@ function tourPlace() {
   const holes = sels.map(q => tourHoleOf(q, pr)).filter(Boolean);
   // the dim layer, with a rounded cut-out for each highlighted area
   const dim = el.querySelector('.tdim').style;
+  { // r407: a Verse Inspector open beside the app covers the column's edge: the dim stops where it starts (no dark seam under it)
+    const sh = document.getElementById('sheet'), side = phone.classList.contains('side-open') && sh && sh.classList.contains('open');
+    const ov = side ? pr.right - sh.getBoundingClientRect().left : 0;
+    el.style.right = ov > 0 ? ov + 'px' : '';
+  }
   if (s.free) dim.display = 'none';
   else {
     dim.display = '';
@@ -7395,7 +7404,7 @@ function tourPlace() {
   c.top = c.bottom = c.left = c.right = ''; c.transform = 'translateX(-50%)'; c.maxHeight = (H - 24) + 'px';
   const u = holes.length ? { t: Math.min(...holes.map(o => o.y)), b: Math.max(...holes.map(o => o.y + o.h)) } : null;
   let pos = s.pos || 'center';
-  if (s.fit && u && !tour.min) { // keep the tip above the highlighted panel, shrinking it if it has to
+  if (s.fit && u && !tour.min && u.t - 20 >= cardEl.scrollHeight * .8) { // keep the tip above the highlighted panel, shrinking it a little if it has to
     c.maxHeight = Math.max(64, u.t - 20) + 'px';
     if (cardEl.scrollHeight > cardEl.clientHeight + 1) cardEl.classList.add('xs');
   }
@@ -7434,7 +7443,7 @@ document.addEventListener('click', e => {
   else if (act === 'auto') { try { s.auto(); } catch (er) {} }
   else if (act === 'yesmap') { tour.list.splice(tour.i + 1, 0, ...TOUR_MAP); tourGo(tour.i + 1); }
   else if (act === 'nomap') tourGo(tour.i + 1);
-  else if (act === 'peek') { const k = Number(a.dataset.i); if (tour.peek !== k) { tour.peek = k; tourRender(); } }
+  else if (act === 'peek') { const k = Number(a.dataset.i); (tour.seen = tour.seen || new Set([0])).add(k); if (tour.peek !== k) { tour.peek = k; tourRender(); } }
   else if (act === 'min') { tour.min = true; tourRender(); }
   else if (act === 'expand') { tour.min = false; tourRender(); }
 }, true);
@@ -7457,6 +7466,7 @@ init();
   const set = v => {
     if (v === on) return;
     if (v) { const b = document.getElementById('rdView'); if (b && b.getAttribute('aria-expanded') === 'true') return; }   // never hide an open menu's button
+    if (v && typeof tour !== 'undefined' && tour && tour.cur && tour.cur.wait === 'rvmenu') return;   // r407: the guide is pointing at the lines button
     on = v; sc.classList.toggle('rd-compact', v);
   };
   rd.addEventListener('scroll', () => {

@@ -389,7 +389,7 @@
     btn.addEventListener('click', function (ev) {
       ev.stopPropagation();
       var open = m.hidden; m.hidden = !open; btn.setAttribute('aria-expanded', String(open));
-      if (open) { fill(); paintMenu(); loadGuide().then(paintMenu); }
+      if (open) { fill(); paintMenu(); loadGuide().then(paintMenu); try { if (typeof tourNote === 'function') tourNote('rvmenu'); } catch (e) {} }
     });
     document.addEventListener('click', function (ev) { if (!m.hidden && !ev.target.closest('#rdViewMenu') && !ev.target.closest('#rdView')) close(); });
   }
