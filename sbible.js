@@ -197,7 +197,7 @@
     var order = cur.n.map(function (n, i) {
       var sp = items[i] && items[i].groups[0] && items[i].groups[0][0], ref = sp || vEl(n.vs ? n.vs[0] : n.v), y = ref ? ref.getBoundingClientRect().top - top0 : 0;
       return { i: i, y: y };
-    }).filter(function (o) { return vis(cur.n[o.i]); }).sort(function (a, b) { return a.y - b.y || a.i - b.i; });
+    }).filter(function (o) { return items[o.i] && vis(cur.n[o.i]); }).sort(function (a, b) { return a.y - b.y || a.i - b.i; });
     var last = { l: L.top - top0 - 4, r: L.top - top0 - 4 }, alt = 0, repAlt = 1;
     order.forEach(function (o) {
       var n = cur.n[o.i], el = layer.querySelector('.sbn[data-sbi="' + o.i + '"]');
