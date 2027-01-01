@@ -7118,11 +7118,11 @@ const TOUR_ICO = {
 };
 const TOUR_RES = [
   { k: 'read', t: 'Read', h: 'Read the Word', f: ['Reading plans and topics',
-    'Verse Inspector: tap any verse to view additional information', 'Poetry Guide, reading options and more'] },
+    'Verse Inspector: tap any verse to view additional information', 'Layouts: Normal, Reader’s and Study, plus the Poetry Guide'] },
   { k: 'study', t: 'Study', h: 'Study the Word', f: ['Chapter Deep Dive: summary, setting, history, customs, translations and art',
     'Commentary from pastors and authors', 'Compare the Gospels or Bible translations', 'The indexed glossary'] },
-  { k: 'vis', t: 'Visualize', h: 'Visualize the Word', f: ['Timeline: the big eras, or every moment',
-    'Map: places with photos, filters and journeys', 'Connections: how the books point to each other', 'More: Word Heatmap and Size It Up'] },
+  { k: 'vis', t: 'Visualize', h: 'Visualize the Word', f: ['Timeline: the big eras or every moment, and the family tree',
+    'Map: places, stories, Unseen and Through time', 'Connections: how the books point to each other', 'More: word heatmaps and Hebrew poetry'] },
   { k: 'home', t: 'Home', h: 'Make it your own', f: ['The Bible Clock or a verse of the day', 'Continue reading and your reading plan',
     'Learn something new', 'Change the blocks with the pencil'] }
 ];
@@ -7155,13 +7155,13 @@ const TOUR_MAIN = [
     b: 'Here you can read the Word like normal.' },
   { n: 6, t: 'Make it yours', target: '#screen-read', glow: '#rdView', pos: 'dock', sm: true, col: true, tryit: true, hint: 'Try a setting, then tap any verse', wait: 'sheet',
     enter: () => tourReadMenu(true), leave: () => tourReadMenu(false), auto: () => { tourReadMenu(false); openSummary(1); },
-    b: 'The lines button holds your reading options: the <b>Reader’s</b> layout, colors for <b>kinds of writing</b>, the <b>Poetry Guide</b>, and text size. Try one, then tap any verse to open the <b>Verse Inspector</b>.' },
+    b: () => 'The lines button holds your reading options: the <b>Normal</b>, <b>Reader’s</b> and <b>Study</b> layouts, text size and style.' + (document.documentElement.classList.contains('tab') && window.innerWidth >= 1100 ? ' On this screen, <b>Study</b> puts notes in the margins beside the text.' : '') + ' Try one, then tap any verse to open the <b>Verse Inspector</b>.' },
   { n: 7, t: 'Verse Inspector', target: '#sheet', glow: '#sheet .sx-tabs', pos: 'top', fit: true, sm: true, col: true, explore: true, wait: 'screen:deepdive', hint: 'Explore, then tap Chapter Deep Dive',
     b: '<ul class="tbul"><li><b>Commentary</b>: what pastors and authors say about this verse</li><li><b>Greek</b> or <b>Hebrew</b>: the original words, one by one</li><li><b>Compare Versions</b>: the verse in other translations</li><li><b>Glossary</b>: people, places and words in this verse</li></ul>Tap <b>Chapter Deep Dive</b> to continue.' },
   { n: 8, t: 'Chapter Deep Dive', target: ['#screen-deepdive', '#navBtnVisualize'], pos: 'dock', sm: true, col: true, explore: true, wait: 'screen:timeline', hint: 'Scroll around, then tap Visualize below',
-    b: 'Study the setting, history, customs, archaeology and other context of any Bible chapter.<span class="tnote">When you are ready, tap <b>Visualize</b> below.</span>' },
+    b: () => 'Study the setting, history, customs, archaeology and other context of any Bible chapter.' + (window.innerWidth >= 1000 && document.documentElement.classList.contains('tab') ? ' The sections are in the list on the left.' : ' Switch sections with the tabs at the top.') + '<span class="tnote">When you are ready, tap <b>Visualize</b> below.</span>' },
   { n: 9, t: 'Visualize', target: '.screen.active .hubseg', pos: 'below', wait: 'screen:map', auto: () => goToScreen('map'),
-    b: '<ul class="tbul"><li><b>Timeline</b>: the whole Bible in order, year by year, and the family tree</li><li><b>Map</b>: where it happened</li><li><b>Connections</b>: how the books link up</li><li><b>More</b>: word heatmaps and Hebrew poetry</li></ul>Tap <b>Map</b> to continue.' },
+    b: '<ul class="tbul"><li><b>Timeline</b>: the whole Bible in order, and the family tree</li><li><b>Map</b>: where it happened</li><li><b>Connections</b>: how the books link up</li><li><b>More</b>: word heatmaps and Hebrew poetry</li></ul>Tap <b>Map</b> to continue.' },
   { n: 10, t: 'Want a guide for using the map?', ask: true, pos: 'center',
     enter: () => { try { mapFiltOpen(false); } catch (e) {} },
     b: 'Learn how to explore places, follow a story, and use the filters.' },
@@ -7174,7 +7174,7 @@ const TOUR_MAP = [
     b: 'Each pin is a place from the Bible. Tap one to see its photos and the verses set there. Drag and pinch to move around. Go ahead and try it.' },
   { m: 2, t: 'The menu', target: '#mapChips', pos: 'right', side: true, col: true, free: true, explore: true, next: 'Next', hint: 'Try a button, then tap Next',
     enter: () => { try { mapMenuClose(); } catch (e) {} },
-    b: 'One bar across the top. <b>Everything</b> shows every place; its little arrow switches to the Old or New Testament, or one book. <b>Pins</b> shows the three kinds of picture pins, Locations, Archaeology and Paintings; its arrow lets you turn each kind off or on. <b>Through time</b> turns the map into a walk through the eras.' },
+    b: () => 'One bar across the top. <b>' + (window.innerWidth < 600 ? 'All' : 'Everything') + '</b> shows every place; its little arrow switches to the Old or New Testament, or one book. <b>Pins</b> (the three coloured dots) shows the picture pins, Locations, Archaeology and Paintings; its arrow turns each kind off or on. <b>Stories</b> draws journeys. <b>Places</b>, on the right, switches the whole map to <b>Unseen</b>, the spiritual realm, or <b>Through time</b>, a walk through the eras.' },
   { m: 3, t: 'Stories', target: '#mm-stories', pos: 'right', side: true, col: true, free: true, explore: true, next: 'Next', hint: 'Try a journey, then tap Next',
     enter: () => { try { const p = document.getElementById('mm-stories'); if (p && p.hidden) mapStoriesOpen(document.querySelector('#mapChips [data-dd="stories"]')); } catch (e) {} },
     b: '<b>Stories</b> draws journeys: the whole life of Jesus or Paul, or one journey at a time. Pick one, then go through the full story or a short version of 10 stops or fewer.' },
@@ -7312,6 +7312,7 @@ function tourHoleOf(sel, pr) {
     if (y2 > lim && lim - y > 60) y2 = lim;
   }
   if (x2 <= x || y2 <= y) return null;
+  if (!gl && x2 - x < r.width * .3) return null;   // r405: mostly outside the app's column (the Verse Inspector beside it on a computer or sideways iPad)
   if (gl) { const d = Math.min(x2 - x, y2 - y); return { x, y, w: x2 - x, h: y2 - y, r: d / 2 }; }
   const cs = getComputedStyle(t);
   let rad = parseFloat(cs.borderTopLeftRadius) || 0;
@@ -7387,7 +7388,7 @@ function tourPlace() {
   // the card
   const cardEl = el.querySelector('.tcard'), c = cardEl.style;
   // while the highlighted thing is not on screen yet (a screen is changing), keep the tip out of sight instead of letting it jump
-  const missing = !!sels.length && !holes.length && !s.free;
+  const missing = !!sels.length && !holes.length && !s.free && !sels.some(q => { const t = document.querySelector(q); return t && t.getBoundingClientRect().width > 4; });
   tour.miss = missing ? (tour.miss || 0) + 1 : 0;
   c.visibility = missing && tour.miss < 8 ? 'hidden' : '';
   cardEl.classList.remove('xs');
