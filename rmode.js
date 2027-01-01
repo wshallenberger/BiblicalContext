@@ -304,7 +304,7 @@
   // Layout, the poetry guide (only on a chapter that has one), and the reading settings, so they can be changed without leaving the chapter.
   var SBK = [['ws', 'Word studies', '#6b4fa0'], ['cm', 'Commentary', '#a07a12'], ['q', 'Quotes', '#b8890b'], ['gp', 'Gospel parallels', '#2b7f8e'], ['mp', 'Maps', '#3d6e57'],
     ['ar', 'Archaeology', '#6b5a2a'], ['pp', 'People', '#a0522d'], ['gl', 'Glossary', '#7a6a3a'], ['th', 'Themes', '#4f6b3a'], ['hs', 'History', '#4d6b7a'],
-    ['id', 'Idioms', '#3567a8'], ['nm', 'Names of God', '#b0412e'], ['fl', 'The flow', '#7a5a2a']];   // the same kinds as sbible.js
+    ['id', 'Idioms', '#3567a8'], ['nm', 'Names of God', '#b0412e'], ['po', 'Poetry', '#8a4a72'], ['fl', 'The flow', '#7a5a2a']];   // the same kinds as sbible.js
   var SHORT = { literata: 'Literata', lora: 'Lora', source: 'Source', georgia: 'Georgia', plex: 'Plex Sans', atkinson: 'Atkinson' };
   function seg(k, opts) { return '<div class="rv-seg">' + opts.map(function (o) { return '<button type="button" data-rk="' + k + '" data-rv="' + o[0] + '">' + o[1] + '</button>'; }).join('') + '</div>'; }
   function paintMenu() {

@@ -1656,13 +1656,15 @@ function tlToggleOv(id) {
 }
 // the exact references behind the book or arc that is chosen
 function tlOpenRef(bi, ref) {
-  const nm = TL_BOOKS[bi][0], m = String(ref).match(/\d+/), ch = m ? Number(m[0]) : 1;
+  const nm = TL_BOOKS[bi][0], p = tlParseRef(ref, bi), ch = p ? p.ch : 1;
   const mb = typeof manifest !== 'undefined' && manifest && manifest.books.find(b => b.name === nm);
-  if (mb && mb.availableChapters.includes(ch)) openPassage(mb.slug, ch, 1, false);
+  if (mb && mb.availableChapters.includes(ch)) openPassage(mb.slug, ch, (p && p.vs) || 1, false);
   else window.open('https://www.biblegateway.com/passage/?search=' + encodeURIComponent(nm + ' ' + ref) + '&version=BSB', '_blank', 'noopener');
 }
 // "13:8" -> chapter 13, verse 8; "5:6-12" -> 5, 6 to 12; "18:13-20:19" -> 18 from 13; "1-16" or "104" -> the whole chapter
-function tlParseRef(r) {
+function tlParseRef(r, bi) {
+  // r400: in a one-chapter book (Jude, Philemon, Obadiah, 2 and 3 John) a bare number is a verse: "11" = 1:11
+  if (bi != null && /^\d+(-\d+)?$/.test(String(r || '').trim())) { const mb1 = tlSlugOf(bi); if (mb1 && mb1.availableChapters.length === 1) r = '1:' + String(r).trim(); }
   const m = String(r || '').match(/^(\d+)(?::(\d+)(?:-(\d+)(?!:))?)?/); if (!m) return null;
   const ch = Number(m[1]), vs = m[2] ? Number(m[2]) : null, ve = m[3] ? Number(m[3]) : (vs && /^\d+:\d+-\d+:/.test(r) ? 999 : vs);
   return { ch, vs, ve };
@@ -1673,11 +1675,11 @@ function tlSlugOf(bi) {
 }
 // both passages are in the app: they can be read side by side
 function tlSbsOk(a) {
-  const A = tlSlugOf(a[0]), B = tlSlugOf(a[1]), ra = tlParseRef(a[2]), rb = tlParseRef(a[3]);
+  const A = tlSlugOf(a[0]), B = tlSlugOf(a[1]), ra = tlParseRef(a[2], a[0]), rb = tlParseRef(a[3], a[1]);
   return !!(A && B && ra && rb && A.availableChapters.includes(ra.ch) && B.availableChapters.includes(rb.ch));
 }
 function tlSideBySide(a) {
-  const A = tlSlugOf(a[0]), B = tlSlugOf(a[1]), ra = tlParseRef(a[2]), rb = tlParseRef(a[3]);
+  const A = tlSlugOf(a[0]), B = tlSlugOf(a[1]), ra = tlParseRef(a[2], a[0]), rb = tlParseRef(a[3], a[1]);
   openHarmony(A.slug, ra.ch, ra.vs, ra.ve, B.slug, rb.ch, rb.vs, rb.ve);
 }
 const tlRefName = (bi, r) => (bi === 18 ? 'Psalm' : TL_BOOKS[bi][0]) + (r ? ' ' + r : '');

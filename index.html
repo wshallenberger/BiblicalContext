@@ -6323,6 +6323,7 @@
   .sbn-rc{ margin-top:6px !important; padding-top:5px; border-top:1px dashed color-mix(in srgb, var(--c) 30%, var(--line)); font-size:12px; color:var(--parchment-dim); }
   .sbn-gm{ margin:3px 0 5px; padding:0 8px; font-size:11px; font-style:italic; color:var(--parchment-dim); }
   #screen-read.sb-on .sbr[data-gt]{ position:relative; }
+  #screen-read.sb-on .sbr[data-gt].sbt::after,
   #screen-read.sb-on .sbr[data-gt]:hover::after{ content:attr(data-gt); position:absolute; left:50%; bottom:calc(100% + 4px); transform:translateX(-50%); z-index:30; white-space:nowrap; padding:3px 8px; border-radius:6px; font:12.5px 'Cardo','IBM Plex Sans',serif; font-style:normal; color:var(--parchment); background:var(--ink-raised); border:1px solid color-mix(in srgb, var(--c, #8a5cb0) 45%, var(--line)); box-shadow:0 3px 10px rgba(var(--shadow-rgb),.18); pointer-events:none; }
   .sbn p{ display:-webkit-box; -webkit-line-clamp:5; -webkit-box-orient:vertical; overflow:hidden; }
   .sbn.hot p, .sbn:focus-visible p{ -webkit-line-clamp:unset; display:block; }

@@ -7,14 +7,14 @@
   'use strict';
   var K = { fl: ['The flow', '#7a5a2a'], rp: ['Word study', '#6b4fa0'], q: ['Quote', '#b8890b'], ar: ['Archaeology', '#6b5a2a'], wd: ['Word study', '#6b4fa0'], cm: ['Commentary', '#a07a12'],
     th: ['Theme', '#4f6b3a'], hs: ['History', '#4d6b7a'], pp: ['People', '#a0522d'], gl: ['Glossary', '#7a6a3a'],
-    gp: ['Gospel parallel', '#2b7f8e'], rt: ['Told again', '#2b7f8e'], mp: ['Map', '#3d6e57'], id: ['Idiom', '#3567a8'], nm: ['Name of God', '#b0412e'], ws: ['Word study', '#6b4fa0'] };
-  var SUMN = { ws: ['word study', 'word studies'], q: ['quote', 'quotes'], cm: ['commentary', 'commentary'], ar: ['archaeology', 'archaeology'], pp: ['person', 'people'], th: ['theme', 'themes'], hs: ['history', 'history'], gl: ['glossary', 'glossary'], gp: ['Gospel parallel', 'Gospel parallels'], rt: ['retelling', 'retellings'], mp: ['map', 'maps'], id: ['idiom', 'idioms'], nm: ['name of God', 'names of God'] };
+    gp: ['Gospel parallel', '#2b7f8e'], rt: ['Told again', '#2b7f8e'], mp: ['Map', '#3d6e57'], id: ['Idiom', '#3567a8'], nm: ['Name of God', '#b0412e'], ws: ['Word study', '#6b4fa0'], po: ['Poetry', '#8a4a72'] };
+  var SUMN = { ws: ['word study', 'word studies'], q: ['quote', 'quotes'], cm: ['commentary', 'commentary'], ar: ['archaeology', 'archaeology'], pp: ['person', 'people'], th: ['theme', 'themes'], hs: ['history', 'history'], gl: ['glossary', 'glossary'], gp: ['Gospel parallel', 'Gospel parallels'], rt: ['retelling', 'retellings'], mp: ['map', 'maps'], id: ['idiom', 'idioms'], nm: ['name of God', 'names of God'], po: ['poetry note', 'poetry'] };
   var GRP = { wd: 'ws', rp: 'ws' };   // r398: Greek/Hebrew words and repeated words are word studies too
   function grp(k) { return GRP[k] || k; }
   // r399: every kind of margin note can be turned off in the Read options (settings 'sbo': the kinds turned off)
   var TG = [['ws', 'Word studies', '#6b4fa0'], ['cm', 'Commentary', '#a07a12'], ['q', 'Quotes', '#b8890b'], ['gp', 'Gospel parallels', '#2b7f8e'], ['mp', 'Maps', '#3d6e57'],
     ['ar', 'Archaeology', '#6b5a2a'], ['pp', 'People', '#a0522d'], ['gl', 'Glossary', '#7a6a3a'], ['th', 'Themes', '#4f6b3a'], ['hs', 'History', '#4d6b7a'],
-    ['id', 'Idioms', '#3567a8'], ['nm', 'Names of God', '#b0412e'], ['fl', 'The flow', '#7a5a2a']];
+    ['id', 'Idioms', '#3567a8'], ['nm', 'Names of God', '#b0412e'], ['po', 'Poetry', '#8a4a72'], ['fl', 'The flow', '#7a5a2a']];
   function tg(k) { return k === 'wd' || k === 'rp' ? 'ws' : k === 'rt' ? 'gp' : k; }
   function vis(n) { var o = st().sbo || []; return o.indexOf(tg(n.k)) < 0; }
   var IDX = null, P = {}, gen = 0, on = false, cur = null, items = [], layer = null, svg = null, hot = -1, ro = null, rt = 0;
@@ -77,7 +77,8 @@
     (n.at || []).forEach(function (a) {
       var el = vEl(a[0]); if (!el) return;
       var t = vText(el), at = nth(t, a[1], a[2] || 0), r = at >= 0 ? [at, at + a[1].length] : loose(t, a[1]);
-      if (r) { var g = wrap(el, r[0], r[1], i); if (g.length) groups.push(g); }
+      if (r) { var g = wrap(el, r[0], r[1], i); if (g.length) groups.push(g);
+        if ((n.k === 'ws' || n.k === 'wd') && n.g) { var gt2 = gTip(n, a[0]); if (gt2) g.forEach(function (x) { x.classList.add('sbr'); x.setAttribute('data-gt', gt2); }); } }   // r400: the Greek/Hebrew line on word studies too
     });
     return groups;
   }
@@ -307,6 +308,23 @@
     if (!pinned && !e.target.closest('#verseList .sb-sum')) { clearTimeout(dropT); dropT = setTimeout(function () { if (!pinned) closeDrop(); }, 250); }
     else if (e.target.closest('#verseList .sb-sum')) clearTimeout(dropT);
   });
+  // r400: iPad and other touch screens have no hover. The first tap on a marked word shows its Greek/Hebrew line and points to
+  // its note (instead of opening the Verse Inspector); a second tap on it, or any other tap, carries on as usual.
+  var ptype = 'mouse', tapped = null;
+  document.addEventListener('pointerdown', function (e) { ptype = e.pointerType || 'mouse'; }, true);
+  function untap() { if (!tapped) return; document.querySelectorAll('#verseList .sbt').forEach(function (x) { x.classList.remove('sbt'); }); tapped = null; }
+  window.addEventListener('click', function (e) {
+    if (!on || ptype === 'mouse' || !e.target.closest) return;
+    var x = e.target.closest('#verseList .sbx');
+    if (!x || x.classList.contains('sbx-off')) { untap(); return; }
+    var i = Number(x.dataset.sb);
+    if (tapped === x) { untap(); return; }   // second tap: let the verse open as normal
+    untap(); tapped = x;
+    var v = x.closest('.verse');
+    (v || document).querySelectorAll('.sbx[data-sb="' + i + '"]').forEach(function (y) { y.classList.add('sbt'); });
+    point(i);
+    e.stopPropagation(); e.preventDefault();
+  }, true);   // on window, so it runs before the layer marks' own tap handler
   document.addEventListener('focusin', function (e) { if (on && e.target.closest && e.target.closest('#sbLayer .sbn')) point(Number(e.target.dataset.sbi)); });
   var rz = 0;
   window.addEventListener('resize', function () {
@@ -314,7 +332,7 @@
     clearTimeout(rz); rz = setTimeout(layout, 200);
   });
   document.addEventListener('vi-layout', function () { setTimeout(function () { apply(currentBook, currentChapterNum); }, 60); });
-  function refilter() { if (!on || !cur) return; unpoint(); closeDrop(); summary(); layout(); }
+  function refilter() { if (!on || !cur) return; untap(); unpoint(); closeDrop(); summary(); layout(); }
   window.SB = { apply: apply, on: function () { return on; }, layout: layout, refilter: refilter, kinds: TG, tg: tg,
     can: function () { return wideOK() && (!window.VT || VT.current() === 'bsb'); } };
 })();
