@@ -2125,7 +2125,8 @@ function tlApplyWide() {
   const ph = document.querySelector('.phone'); if (!ph) return;
   const on = isWideEnv() && (currentScreen === 'timeline' || currentScreen === 'map' || currentScreen === 'parallels' || currentScreen === 'genealogy' || currentScreen === 'heatmap' || currentScreen === 'poetry' || (currentScreen === 'search' && isWideNow()));
   // r220: on a computer or iPad the app is a narrower column; Visualize screens get the wide frame
-  const root = document.documentElement, vw = on || currentScreen === 'vizmore' || currentScreen === 'sizeup' || (currentScreen === 'search' && root.classList.contains('vwide'));   // r306: search keeps the frame it was opened from, so no fade going in or out
+  const root = document.documentElement, vw = on || currentScreen === 'vizmore' || currentScreen === 'sizeup' || (currentScreen === 'deepdive' && root.classList.contains('tab') && window.innerWidth >= 1000) ||   // r405: Deep Dive on a computer or sideways iPad gets the wide frame with its section rail
+     (currentScreen === 'search' && root.classList.contains('vwide'));   // r306: search keeps the frame it was opened from, so no fade going in or out
   const setV = () => root.classList.toggle('vwide', vw);
   let started = false;
   if (isWideNow() !== on) {

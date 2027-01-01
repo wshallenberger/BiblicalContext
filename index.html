@@ -5847,6 +5847,23 @@
   html.tab:not(.desk).vwide .phone, html.tab:not(.desk):has(.phone.split) .phone, html.tab:not(.desk):has(.phone.study) .phone{ border-left:0; border-right:0; }
   html.desk body{ background:var(--page); }
   html.desk .phone{ left:calc((100vw - var(--dw)) / 2); right:calc((100vw - var(--dw)) / 2); border-left:1px solid var(--line); border-right:1px solid var(--line); }
+  /* r405: Deep Dive on a computer or sideways iPad: the same cards, with the section list kept on screen as a rail on the left.
+     Keyed to the Deep Dive's own width (a container query), so a narrow window, an upright iPad or a split pane keeps the tab strip. */
+  #folderWrap{ container:ddw / inline-size; }
+  @container ddw (min-width: 900px){
+    #folderContent{ display:grid; grid-template-columns:212px minmax(0,1fr); column-gap:28px; align-items:start; padding:16px 28px 16px 16px; }
+    #folderContent > .dd-back{ grid-column:1; grid-row:1; justify-self:start; margin-bottom:4px; }
+    #folderContent > .tabbar{ grid-column:1; grid-row:2 / span 60; position:sticky; top:0; align-self:start; flex-direction:column; align-items:stretch; gap:3px; padding:0 0 calc(var(--navh, 80px) + 10px); }
+    #folderContent > .tabbar .pick-btn{ justify-content:space-between; padding:9px 12px; margin-bottom:10px; border-radius:9px; font-size:14px; }
+    #folderContent > .tabbar .tab-arrow{ display:none !important; }
+    #folderContent > .tabbar .folder-tabs{ flex:none; flex-direction:column; gap:2px; overflow:visible; border-left:0; padding-left:0; }
+    #folderContent > .tabbar .folder-tab{ justify-content:flex-start; padding:9px 12px; border-color:transparent; border-radius:9px; transition:background .18s ease, color .18s ease; }
+    #folderContent > .tabbar .folder-tab span{ font-size:13.5px; text-align:left; white-space:normal; }
+    #folderContent > .tabbar .folder-tab:hover{ background:rgba(var(--gold-rgb),.07); color:var(--parchment); }
+    #folderContent > .tabbar .folder-tab.active{ background:rgba(var(--gold-rgb),.16); border-color:transparent; color:var(--gold); }
+    #folderContent > .tabbar .folder-tab.active span{ font-weight:600; }
+    #folderContent > .tab-panel{ grid-column:2; grid-row:1 / span 61; min-width:0; }
+  }
   /* r386: Study Bible margins: the column widens so a margin fits on each side of the text */
   html.tab:has(.phone.sbw), html.desk:has(.phone.sbw){ --dw:min(100vw, 1640px); }
   /* ---------- r196: split view (split.js): one view full screen, or two side by side ---------- */
